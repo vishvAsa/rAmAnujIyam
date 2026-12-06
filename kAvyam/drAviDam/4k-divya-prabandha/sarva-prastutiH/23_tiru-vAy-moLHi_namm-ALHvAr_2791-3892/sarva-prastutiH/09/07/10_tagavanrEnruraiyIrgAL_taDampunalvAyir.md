@@ -177,25 +177,24 @@ The great Ācāryas, who go about delving and gathering the most delicious meani
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some swans “Inform my state to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), before I die”.
+In the tenth pAsuram, parAnguSa nAyaki tells some swans “Inform my state to emperumAn, before I die”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -233,50 +232,27 @@ Oh swans who have acquired your food in the vast garden and are living together 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thagavu anRu enRu uraiyIrgaL* – You tell him that he is not merciless
-  to destroy his own existence. That is – he is being merciless. Since
-  mercy is his identity and since she knows his secret, she is saying
-  that he is merciless.
-- *thadam punalvAy irai thErndhu* – Searching for food in very flooded
-  ponds. They are engaged in activities which only lead to union.
-- *miga inbam pada mEvum* – You are uniting to have overwhelming bliss.
-  They are uniting so intimately to have both parties become lost.
-- *men nadaiya annangAL* – They were walking around in such a manner
-  that we can observe their abundance of union in their steps.
-- *miga mEni melivu eydhi* – You have lost your intimate walks; you have
-  seen my state; are you able to sustain yourself after seeing my state?
-  My body’s weakness is in line with your abundant union.
-- *mEgalaiyum Idazhindhu* – Garment also loosened; when it hangs
-  loosely, it needs support.
-- *en aga mEni ozhiyAmE* – Everything outside is gone; now, before the
-  inner nature also goes; she is saying “before I die”.
-- *thirumUzhikkaLaththArkku* – One who is remaining here to protect
-  those who cannot live without him.
-- *thirumUzhikkaLaththArkku – thagavu anRu enRu uraiyIrgaL* – Enough of
-  pampering him and speaking with sugar-coated words; now, you inform
-  him about his nature directly. When asked “If she did that
-  previously”, when her venerable mother said as in [thiruvAimozhi
-  2.4.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/)
-  “*ena thavaLa vaNNar thagavugaL*” (In what manner your qualities such
-  as compassion etc exist?), she could not tolerate that and said as
-  in [thiruvAimozhi
-  2.4.6](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-6-thagavudaiyavane/)
-  “*thagavudaiyavanE*” (he is compassionate) and said “Oh! will he give
-  up his mercy?”; she is speaking about that now.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thagavu anRu enRu uraiyIrgaL* – You tell him that he is not merciless to destroy his own existence. That is – he is being merciless. Since mercy is his identity and since she knows his secret, she is saying that he is merciless.
+- *thadam punalvAy irai thErndhu* – Searching for food in very flooded ponds. They are engaged in activities which only lead to union.
+- *miga inbam pada mEvum* – You are uniting to have overwhelming bliss. They are uniting so intimately to have both parties become lost.
+- *men nadaiya annangAL* – They were walking around in such a manner that we can observe their abundance of union in their steps.
+- *miga mEni melivu eydhi* – You have lost your intimate walks; you have seen my state; are you able to sustain yourself after seeing my state? My body’s weakness is in line with your abundant union.
+- *mEgalaiyum Idazhindhu* – Garment also loosened; when it hangs loosely, it needs support.
+- *en aga mEni ozhiyAmE* – Everything outside is gone; now, before the inner nature also goes; she is saying “before I die”.
+- *thirumUzhikkaLaththArkku* – One who is remaining here to protect those who cannot live without him.
+- *thirumUzhikkaLaththArkku – thagavu anRu enRu uraiyIrgaL* – Enough of pampering him and speaking with sugar-coated words; now, you inform him about his nature directly. When asked “If she did that previously”, when her venerable mother said as in thiruvAimozhi 2.4.5 “*ena thavaLa vaNNar thagavugaL*” (In what manner your qualities such as compassion etc exist?), she could not tolerate that and said as in thiruvAimozhi 2.4.6 “*thagavudaiyavanE*” (he is compassionate) and said “Oh! will he give up his mercy?”; she is speaking about that now.
 </details>
 </details>
 </details>

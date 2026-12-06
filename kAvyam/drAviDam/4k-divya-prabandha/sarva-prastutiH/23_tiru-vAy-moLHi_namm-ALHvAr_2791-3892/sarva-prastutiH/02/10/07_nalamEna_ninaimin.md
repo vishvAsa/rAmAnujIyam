@@ -172,25 +172,24 @@ Your mind this advice good, let it not dredge in hell.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is victorious when one acts favourably on hearing the word ‘thirumalai'”.
+In the seventh pAsuram – AzhwAr says “It is victorious when one acts favourably on hearing the word ‘thirumalai'”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is best to be favourable towards thirumalai which is the abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who helps during praLayam (deluge)”.
+Subsequently, AzhwAr says “It is best to be favourable towards thirumalai which is the abode of emperumAn who helps during praLayam (deluge)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is victorious for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to approach thirumalai and reside there permanently”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. AzhwAr says “It is victorious for the AthmA to approach thirumalai and reside there permanently”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,95 +219,41 @@ valam – ultimate goal
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Instead of being immersed in this hell named samsAram (material realm), keep this as the ultimate goal in your intellect: to acquire the favourable aspects of the relationship (as SEsha/servant and SEshi/master) in thirumalai which is having the well placed moon with no blemish (due to rubbing on the peaks). This thirumalai is the eternally residing temple of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lifted up the earth (as varAha perumAL) once upon a time (during praLayam (destruction)).
+Instead of being immersed in this hell named samsAram (material realm), keep this as the ultimate goal in your intellect: to acquire the favourable aspects of the relationship (as SEsha/servant and SEshi/master) in thirumalai which is having the well placed moon with no blemish (due to rubbing on the peaks). This thirumalai is the eternally residing temple of emperumAn who lifted up the earth (as varAha perumAL) once upon a time (during praLayam (destruction)).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nalam ena ninaimin* – You keep my instructions as the most valuable
-  advice in your intellect. Also explained as – keep this as the
-  ultimate/best goal in your intellect.
-- *naragu azhundhAdhE* – For
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/), naraka (hell)
-  is well defined \[i.e., separation from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is hellish for them\]; this is explained through the beautiful SrI
-  rAmAyaNa SlOkam ayOdhyA kANdam 30.18 “*yasthvayA saha sa svarga:
-  nirayO yasthvayA vinA \| ithi jAnan parAm prIthim gachcha rAmamayAsaha
-  \|\|*” ([sIthA
-  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) says to
-  [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) – To
-  be with you is heaven for me and to be separated from you is hell for
-  me; knowing this great love of mine towards you, you go along with me
-  to the forest); *yasthvayA saha sa svarga: …* – SrI rAma said to sIthA
-  “To be in the forest is sorrowful and to be in the palace is very
-  comfortable”. But it is not like that; sukam and dhukkam are
-  determined based on the individual who goes through the situations;
-  \[sIthA pirAtti says\] whatever experience I get with you \[even in
-  the forest\] – that is joyful for me and if I am separated from you
-  \[even if I am in the palace\], it is sorrowful for me. *ithi jAnan* –
-  If you don’t have such feelings \[towards me\], you have to learn it
-  from others \[me\]! *parAm prIthim* –  my love towards you is not the
-  same as your love towards me \[my love towards you is greater\]. SrI
-  rAma asks “You are saying that you have greater love towards me. What
-  should I do now?” *gachcha rAma mayA saha* (Oh rAma! Just come along
-  with me to the forest) – as said in SrI rAmAyaNam ayOdhyA kANdam 27.9
-  “*agrathasthE gamishyAmi*” (I will go before you), as I start towards
-  the forest, you let me go first and just follow me. iLaiya perumAL
-  (lakshmaNa) also said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*na cha
-  sIthA thvayA hInA …*” (Just as sIthA cannot live in separation from
-  you, I too cannot live in separation from you. We will only survive
-  for a moment in separation from you just like a fish can only live for
-  a moment when separated from water) \[It is not just females (his
-  consorts) who cannot bear his separation, even males (all his devotees
-  irrespective of their gender) cannot handle his separation\].
-- *nilam …* – In the beginning of varAha kalpam (kalpa is one day of
-  brahmA),
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  assumed the form of a huge wild-boar, dived into the causal ocean and
-  rescued the earth that was attached to the walls of the aNdam
-  (universe);
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  such kind heart as a natural quality; such emperumAn’s eternal
-  residence unlike those incarnations who live for a short period (in
-  the material realm) and return to paramapadham (spiritual realm).
-- *malam aRu* – since the hill is very tall touching the sky, whenever
-  the moon passes by, he rubs on the peaks and becomes radiant like a
-  knife that is sharpened by rubbing it on a sharpener. Alternatively,
-  [piLLAn](http://acharyas.koyil.org/index.php/pillan/) explains this as
-  “the divine hill itself will bestow pure knowledge”.
-- *valamuRai eydhi* – Approaching
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  a favourable manner unlike kAlayavana, jarAsandha et al \[who
-  approached emperumAn to fight with him\].
-- *maruvudhal valamE* – to do so will give strength; also explained as
-  *maruvudhal va**r**amE* which means, to do so is the best thing.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nalam ena ninaimin* – You keep my instructions as the most valuable advice in your intellect. Also explained as – keep this as the ultimate/best goal in your intellect.
+- *naragu azhundhAdhE* – For AzhwArs, naraka (hell) is well defined \[i.e., separation from bhagavAn is hellish for them\]; this is explained through the beautiful SrI rAmAyaNa SlOkam ayOdhyA kANdam 30.18 “*yasthvayA saha sa svarga: nirayO yasthvayA vinA \| ithi jAnan parAm prIthim gachcha rAmamayAsaha \|\|*” (sIthA pirAtti says to SrI rAma – To be with you is heaven for me and to be separated from you is hell for me; knowing this great love of mine towards you, you go along with me to the forest); *yasthvayA saha sa svarga: …* – SrI rAma said to sIthA “To be in the forest is sorrowful and to be in the palace is very comfortable”. But it is not like that; sukam and dhukkam are determined based on the individual who goes through the situations; \[sIthA pirAtti says\] whatever experience I get with you \[even in the forest\] – that is joyful for me and if I am separated from you \[even if I am in the palace\], it is sorrowful for me. *ithi jAnan* – If you don’t have such feelings \[towards me\], you have to learn it from others \[me\]! *parAm prIthim* –  my love towards you is not the same as your love towards me \[my love towards you is greater\]. SrI rAma asks “You are saying that you have greater love towards me. What should I do now?” *gachcha rAma mayA saha* (Oh rAma! Just come along with me to the forest) – as said in SrI rAmAyaNam ayOdhyA kANdam 27.9 “*agrathasthE gamishyAmi*” (I will go before you), as I start towards the forest, you let me go first and just follow me. iLaiya perumAL (lakshmaNa) also said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*na cha sIthA thvayA hInA …*” (Just as sIthA cannot live in separation from you, I too cannot live in separation from you. We will only survive for a moment in separation from you just like a fish can only live for a moment when separated from water) \[It is not just females (his consorts) who cannot bear his separation, even males (all his devotees irrespective of their gender) cannot handle his separation\].
+- *nilam …* – In the beginning of varAha kalpam (kalpa is one day of brahmA), bhagavAn assumed the form of a huge wild-boar, dived into the causal ocean and rescued the earth that was attached to the walls of the aNdam (universe); emperumAn has such kind heart as a natural quality; such emperumAn’s eternal residence unlike those incarnations who live for a short period (in the material realm) and return to paramapadham (spiritual realm).
+- *malam aRu* – since the hill is very tall touching the sky, whenever the moon passes by, he rubs on the peaks and becomes radiant like a knife that is sharpened by rubbing it on a sharpener. Alternatively, piLLAn explains this as “the divine hill itself will bestow pure knowledge”.
+- *valamuRai eydhi* – Approaching emperumAn in a favourable manner unlike kAlayavana, jarAsandha et al \[who approached emperumAn to fight with him\].
+- *maruvudhal valamE* – to do so will give strength; also explained as *maruvudhal va**r**amE* which means, to do so is the best thing.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is best to be favourable towards thirumalai which is the abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who helps during praLayam (deluge)”.
+Seventh pAsuram. AzhwAr says “It is best to be favourable towards thirumalai which is the abode of emperumAn who helps during praLayam (deluge)”.
 
 *nalamena ninaimin naragazhundhAdhE*  
 *nilamunam idandhAn nIduRai kOyil*  
 *malamaRu madhisEr mAlirunjOlai*  
 *valamuRai eydhi maruvudhal valamE*
 
-Instead of being immersed in this hell named samsAram (material realm), keep this as the ultimate goal in your intellect: to acquire the favourable aspects of the relationship (as SEsha/servant and SEshi/master) in thirumalai which is having the well placed moon with no blemish (due to rubbing on the peaks). This thirumalai is the eternally residing temple of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lifted up the earth (as varAha perumAL) once upon a time (during praLayam (destruction)).
+Instead of being immersed in this hell named samsAram (material realm), keep this as the ultimate goal in your intellect: to acquire the favourable aspects of the relationship (as SEsha/servant and SEshi/master) in thirumalai which is having the well placed moon with no blemish (due to rubbing on the peaks). This thirumalai is the eternally residing temple of emperumAn who lifted up the earth (as varAha perumAL) once upon a time (during praLayam (destruction)).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

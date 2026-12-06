@@ -183,25 +183,24 @@ You do in all things mysteriously abide; where can I find you indeed?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Where will I see you who are amazing to be present in close proximity yet disallowing me from seeing you?”
+In the tenth pAsuram, AzhwAr says “Where will I see you who are amazing to be present in close proximity yet disallowing me from seeing you?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am subsequent to your incarnations and you as antharyAmi cannot be seen by my external eyes; where will I see you?”
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “I am subsequent to your incarnations and you as antharyAmi cannot be seen by my external eyes; where will I see you?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,65 +244,27 @@ Oh one who is an amazing person incarnating with your true nature as said in “
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *piRandha mAyA* – Oh amazing lord who being akarmavaSya (being
-  uncontrolled by karma), incarnated as a human with the original
-  spiritual, divine form!
-- *bhAratham porudha mAyA* – This battle is as amazing as his birth! It
-  is the amazing aspect where sathya prathigya (one who stands by his
-  vows) became asathya prathigya (one who ignored his own vows). He
-  vowed not to take up arms but ended up doing so \[momentarily against
-  bhIshma\] and he turned day into night.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *piRandha mAyA* – Oh amazing lord who being akarmavaSya (being uncontrolled by karma), incarnated as a human with the original spiritual, divine form!
+- *bhAratham porudha mAyA* – This battle is as amazing as his birth! It is the amazing aspect where sathya prathigya (one who stands by his vows) became asathya prathigya (one who ignored his own vows). He vowed not to take up arms but ended up doing so \[momentarily against bhIshma\] and he turned day into night.
 - *nI innE* – While you remain sulabha (easily approachable).
-- *siRandha …* – For the five causal elements such as pruthivi (earth)
-  etc.
-- *piRavum* – for the effect of the five elements such as dhEva etc
-  \[variegated forms\].
-- *Aya perumAnE* – Oh sarvESvara who is the AthmA \[of all such
-  entities\]! The speciality of air \[siRandha kAl\] is, while it is one
-  among the causal elements, it is also that which sustains all beings.
-- *kaRandha …* – Oh greatly amazing lord who is present in every entity
-  yet invisible to the external eyes just as the invisible ghee which is
-  present in the visible milk! It is said in brahmavith upanishath
-  “*gavAmanEka varNAnAm kshIrasyathvEka varNathA \| kshIravath paSyathi
-  gyAnam linginas thu gavAmyathA \|\| gruthamiva payasi nigUdam bhUthE
-  bhUthE cha vasathi vigyAnam \| sathathammanthE thavyam manasA mandhA
-  na bhUthEna \|\| sarva bhUthAthi vAsamayath bhUthEshu cha vasathyapi
-  \| sarvAnugrAhakathvEna thadhasmayaham vAsudhEva ithi*” (The milk of
-  different coloured cows remain the same; similarly AthmA which is made
-  of gyAnam should be seen; bodily differences such as dhEva etc are
-  similar to \[differently coloured\] cows; just as ghee remains hidden
-  in the milk, bhagavAn is hidden inside all entities; one should churn
-  with the mortar named mind; that which is the abode of all entities
-  and that which resides in every entity, is the one which gives the
-  strength for all entities; I am that vAsudhEva \[who gives strength to
-  every entity\]).
-- *kaRandha pAl* – The ghee which appears over time and due to the
-  churning, will not be visible while extracting the milk \[from the
-  cow\]; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  saying “unless one has the samskAram (effect) of having totally
-  surrendered to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  one cannot easily see him”.
-- *unnai engE kANgEnE* – To see you in paramapadham, my bodily
-  connection should be eliminated; I am subsequent to your incarnations;
-  I am not attaining archAvathAra
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  I desire; your being antharyAmi is invisible for my external eyes;
-  now, I can only perish with this craving to see you.
+- *siRandha …* – For the five causal elements such as pruthivi (earth) etc.
+- *piRavum* – for the effect of the five elements such as dhEva etc \[variegated forms\].
+- *Aya perumAnE* – Oh sarvESvara who is the AthmA \[of all such entities\]! The speciality of air \[siRandha kAl\] is, while it is one among the causal elements, it is also that which sustains all beings.
+- *kaRandha …* – Oh greatly amazing lord who is present in every entity yet invisible to the external eyes just as the invisible ghee which is present in the visible milk! It is said in brahmavith upanishath “*gavAmanEka varNAnAm kshIrasyathvEka varNathA \| kshIravath paSyathi gyAnam linginas thu gavAmyathA \|\| gruthamiva payasi nigUdam bhUthE bhUthE cha vasathi vigyAnam \| sathathammanthE thavyam manasA mandhA na bhUthEna \|\| sarva bhUthAthi vAsamayath bhUthEshu cha vasathyapi \| sarvAnugrAhakathvEna thadhasmayaham vAsudhEva ithi*” (The milk of different coloured cows remain the same; similarly AthmA which is made of gyAnam should be seen; bodily differences such as dhEva etc are similar to \[differently coloured\] cows; just as ghee remains hidden in the milk, bhagavAn is hidden inside all entities; one should churn with the mortar named mind; that which is the abode of all entities and that which resides in every entity, is the one which gives the strength for all entities; I am that vAsudhEva \[who gives strength to every entity\]).
+- *kaRandha pAl* – The ghee which appears over time and due to the churning, will not be visible while extracting the milk \[from the cow\]; AzhwAr is saying “unless one has the samskAram (effect) of having totally surrendered to emperumAn, one cannot easily see him”.
+- *unnai engE kANgEnE* – To see you in paramapadham, my bodily connection should be eliminated; I am subsequent to your incarnations; I am not attaining archAvathAra emperumAn as I desire; your being antharyAmi is invisible for my external eyes; now, I can only perish with this craving to see you.
 </details>
 </details>
 </details>

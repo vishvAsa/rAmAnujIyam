@@ -239,25 +239,24 @@ Who created both you and the deities you revere.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to those who are created by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “You and the dhEvathAs you worship are the same \[when it comes to being created by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]; hence, you take shelter of thirunagari where sarvESvaran who is eternal wealth, is standing mercifully”.
+In second pAsuram, AzhwAr says to those who are created by emperumAn “You and the dhEvathAs you worship are the same \[when it comes to being created by bhagavAn\]; hence, you take shelter of thirunagari where sarvESvaran who is eternal wealth, is standing mercifully”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -296,162 +295,43 @@ sarvESvaran, the first benefactor who created the dhEvathAs you determine \[to 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAdi nIr vaNangum dheyvamum* – While the dhEvathAs themselves
-  withdraw them from being glorified due to not having true glories but
-  glories which are built only through fake statements and fake
-  speeches, you try hard and make them stand upright by false praises
-  which are not present in them – such dhEvathAs.
-- *nAdi* – Like a thief is searched and caught, these dhEvathAs are to
-  be searched and found. They are the one who stole goat; since they
-  brought a goat for sacrifice as said in [thiruvAimozhi
-  4.6.7](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-6-7-anangukku/)
-  “*aNangukku aru marundhu angu Or Adum kaLLum*” (What is the benefit of
-  your praying to the other dhEvathA to cut a goat). As said in “*kaLLar
-  achcham kAdu koLLAdhu*” (the fear of the thieves is beyond the
-  capacity of the forest), the dhEvathAs will fear for those who come to
-  surrender unto them to be those who have come to catch them.
-- *nIr* – You who are having rAjasa and thAmasa quality.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “You” to highlight that he cannot co-exist with them. They (those
-  dhEvathAs) have nothing to sustain themselves other than your faith in
-  them.
-- *nIr vaNangum dheyvamum ummaiyum* – While creating the dhEvathAs you
-  worship who are having rAjasa and thAmasa quality, along with
-  yourself.
-- *mun padaiththAn* – During creation, he first created them and then
-  created you. As said in svEthAsvathara upanishath “*yO brahmANam
-  vidhadhAthi pUrvam*“ (first
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  created brahmA), bhagavAn created brahmA first followed by everyone
-  else here.
-- *nIr vaNangum dheyvamum ummaiyum* *mun padaiththAn* – Unless he
-  created those dhEvathAs how would you all worship them?
-- *padaiththAn* – If he does not create those dhEvathAs who will you
-  worship? Only when you worship, they become worshippable deities.
-- *vIdil sIr …* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  having natural opulence unlike those dhEvathAs whose wealth are under
-  the disposal/control of an individual
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
-  based on their own past karma and when that karma is exhausted, their
-  wealth will also be exhausted.
-- *vIdil sIr* – bhagavAn’s wealth is unlike the wealth of the dhEvathAs
-  you worship which have a boundary/limit; their wealth is based on
-  their karma and when the puNya (virtues) diminishes, their wealth too
-  will decrease; or when the mercy of emperumAn who benedicts the
-  opulence reduces, their wealth will decrease too. uththara mImAmsA
-  3.2.37 “*pala matha:*” (all benefits are received from that supreme
-  lord).
-- *vIdil sIr* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is having eternally auspicious qualities. As said in “*thasmin yath
-  anthas thadhupAsithavyam*” (that which is inside him is also to be
-  meditated upon), just as we meditate upon emperumAn, we shall also
-  meditate upon his auspicious qualities.
-- *pugazh* – Being famous for protecting everyone. Would he who protects
-  everyone be not considered as the protector? SrI rAmAyaNam kishkinthA
-  kANdam 15.19 “*yaSasaSchaikabhAjanam*” (one who is the abode of
-  glories).
-- *Adhip pirAn* – Not only he is famous for protecting others, he also
-  has natural relationship with everyone.
-- *pirAn* – Not just naturally related to everyone, but also the
-  benefactor for everyone. One who is benefactor; naturally related and
-  famous; one can surrender unto some one who has all the opulence and
-  eternally auspicious qualities only; it is not apt to surrender unto
-  some one who does not have these. That which is the cause for
-  everything is to be meditated upon – chAndhOgya upanishath “*kAraNam
-  thu dhyEya:*”.
-- *avan mEvi uRai kOyil* –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  remains with anguish in paramapadham. Considering the sufferings of
-  samsAris, he remains in paramapadham thinking “what are they going
-  through?”. Only for the liberated souls who were previously suffering
-  in this material realm, there is no necessity to think about the
-  sorrows of this material realm, as said in chAndhOgya upanishath
-  8.12.3 “*nOpajanam smaran idham SarIram*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will not contemplate about the material body after reaching the
-  spiritual realm). bhagavAn does not have the shortcoming of “when
-  enjoying, by thinking about sorrows, one’s joy may be reduced”. While
-  bhattar mercifully explained
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  mercifully resides in paramapadham thinking about the suffering of the
-  samsAris, in his divine heart with anguish”, a person named
-  “*paNdithar*” presented a question to him saying “AchchAn and piLLai
-  AzhwAn heard this and asked if it is appropriate to consider emperumAn
-  who is with great joy in paramapadham to be in anguish?”. bhattar
-  mercifully explained “Did you not ask them if the SrI rAmAyaNa SlOkam
-  in ayOdhyA kANdam 2.42 ‘*vyasanEShu cha manushyAnAm*‘ (SrI rAma
-  becomes anguished seeing others suffer) explained in context of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  glorification or in his shortcoming? If something is explained as an
-  auspicious quality \[here\], would it not be present there too?”. He
-  is explained as said in SrIvishNu purANam 6.5.84 “*samastha kalyANa
-  guNAthmakOsau*” (one who is having all auspicious qualities
-  naturally). Other than saying that he does not experience anything
-  based on karma without his own desire and If there is no personal
-  experience for him based on his own mercy \[towards others\], it will
-  indicate that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is not even a [chEthana (sentient
-  being)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  \[since any chEthana will have personal experience/emotions\]. It is
-  said in mahOpanishath, “*sa EkAki na ramEtha*” ([SrIman
-  nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), who
-  was alone during deluge, was not joyful) while he has nithya vibhUthi
-  (spiritual realm) and auspicious qualities.
-- *Adhip pirAn avan mEvi uRai kOyil* – As there is none who is lesser
-  than him in paramapadham (to protect),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  happily comes and resides in this abode
-  ([AzhwArthirunagari](http://azhwarthirunagari.koyil.org)) where
-  samsAris seek protection, like a mother would give up the comforts of
-  her own bed etc and lie down next to the cradle of her child.
-- *mAda mALigai …* – Anyway, you like beautiful towns; doesn’t this
-  place appear to be similar to that which is desired by liberated
-  souls? Being surrounded with mansions and palaces and hence looking
-  very beautiful.
-- *adhanaip pAdi Adi* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying –
-  “*adhanuL ninRa Adhip pirAn*” (the Adhip pirAn who resides in this
-  town) is also extraneous. The abode itself is the attainable goal as
-  said in garuda purANam 11th chapter “*vishNOrAyathanEvasEth*” (one
-  should live in the divine abode of vishNu) and
-  “*dhESOyamsarvakAmadhuk*” (the abode which can fulfill all desires).
-- *pAdi Adi …* – Singing out of overwhelming love, dancing by swaying
-  the body and calling out
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  names in a disorderly manner. AzhwAr thinks that like himself others
-  would also behave the same way as soon as they hear the name of
-  emperumAn’s abode.
-- *pal ulagIr* – It is not that some one is approaching
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) with very
-  humble and obedient attitude and AzhwAr is instructing him; looking at
-  the suffering everywhere in the world as said in “*ivai enna
-  ulagiyaRkai*” (How sad is the situation here), AzhwAr is instructing
-  everyone.
-- *parandhE* – Like how everyone would arrive from all directions to
-  SrIrangam for periya thirunAL (adhyayana uthsavam), AzhwAr is saying
-  “go over in all directions and sing the glories everywhere”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAdi nIr vaNangum dheyvamum* – While the dhEvathAs themselves withdraw them from being glorified due to not having true glories but glories which are built only through fake statements and fake speeches, you try hard and make them stand upright by false praises which are not present in them – such dhEvathAs.
+- *nAdi* – Like a thief is searched and caught, these dhEvathAs are to be searched and found. They are the one who stole goat; since they brought a goat for sacrifice as said in thiruvAimozhi 4.6.7 “*aNangukku aru marundhu angu Or Adum kaLLum*” (What is the benefit of your praying to the other dhEvathA to cut a goat). As said in “*kaLLar achcham kAdu koLLAdhu*” (the fear of the thieves is beyond the capacity of the forest), the dhEvathAs will fear for those who come to surrender unto them to be those who have come to catch them.
+- *nIr* – You who are having rAjasa and thAmasa quality. AzhwAr is saying “You” to highlight that he cannot co-exist with them. They (those dhEvathAs) have nothing to sustain themselves other than your faith in them.
+- *nIr vaNangum dheyvamum ummaiyum* – While creating the dhEvathAs you worship who are having rAjasa and thAmasa quality, along with yourself.
+- *mun padaiththAn* – During creation, he first created them and then created you. As said in svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*“ (first bhagavAn created brahmA), bhagavAn created brahmA first followed by everyone else here.
+- *nIr vaNangum dheyvamum ummaiyum* *mun padaiththAn* – Unless he created those dhEvathAs how would you all worship them?
+- *padaiththAn* – If he does not create those dhEvathAs who will you worship? Only when you worship, they become worshippable deities.
+- *vIdil sIr …* – emperumAn is having natural opulence unlike those dhEvathAs whose wealth are under the disposal/control of an individual (bhagavAn), based on their own past karma and when that karma is exhausted, their wealth will also be exhausted.
+- *vIdil sIr* – bhagavAn’s wealth is unlike the wealth of the dhEvathAs you worship which have a boundary/limit; their wealth is based on their karma and when the puNya (virtues) diminishes, their wealth too will decrease; or when the mercy of emperumAn who benedicts the opulence reduces, their wealth will decrease too. uththara mImAmsA 3.2.37 “*pala matha:*” (all benefits are received from that supreme lord).
+- *vIdil sIr* – emperumAn who is having eternally auspicious qualities. As said in “*thasmin yath anthas thadhupAsithavyam*” (that which is inside him is also to be meditated upon), just as we meditate upon emperumAn, we shall also meditate upon his auspicious qualities.
+- *pugazh* – Being famous for protecting everyone. Would he who protects everyone be not considered as the protector? SrI rAmAyaNam kishkinthA kANdam 15.19 “*yaSasaSchaikabhAjanam*” (one who is the abode of glories).
+- *Adhip pirAn* – Not only he is famous for protecting others, he also has natural relationship with everyone.
+- *pirAn* – Not just naturally related to everyone, but also the benefactor for everyone. One who is benefactor; naturally related and famous; one can surrender unto some one who has all the opulence and eternally auspicious qualities only; it is not apt to surrender unto some one who does not have these. That which is the cause for everything is to be meditated upon – chAndhOgya upanishath “*kAraNam thu dhyEya:*”.
+- *avan mEvi uRai kOyil* – bhagavAn remains with anguish in paramapadham. Considering the sufferings of samsAris, he remains in paramapadham thinking “what are they going through?”. Only for the liberated souls who were previously suffering in this material realm, there is no necessity to think about the sorrows of this material realm, as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm). bhagavAn does not have the shortcoming of “when enjoying, by thinking about sorrows, one’s joy may be reduced”. While bhattar mercifully explained “emperumAn mercifully resides in paramapadham thinking about the suffering of the samsAris, in his divine heart with anguish”, a person named “*paNdithar*” presented a question to him saying “AchchAn and piLLai AzhwAn heard this and asked if it is appropriate to consider emperumAn who is with great joy in paramapadham to be in anguish?”. bhattar mercifully explained “Did you not ask them if the SrI rAmAyaNa SlOkam in ayOdhyA kANdam 2.42 ‘*vyasanEShu cha manushyAnAm*‘ (SrI rAma becomes anguished seeing others suffer) explained in context of emperumAn‘s glorification or in his shortcoming? If something is explained as an auspicious quality \[here\], would it not be present there too?”. He is explained as said in SrIvishNu purANam 6.5.84 “*samastha kalyANa guNAthmakOsau*” (one who is having all auspicious qualities naturally). Other than saying that he does not experience anything based on karma without his own desire and If there is no personal experience for him based on his own mercy \[towards others\], it will indicate that bhagavAn is not even a chEthana (sentient being) \[since any chEthana will have personal experience/emotions\]. It is said in mahOpanishath, “*sa EkAki na ramEtha*” (SrIman nArAyaNa, who was alone during deluge, was not joyful) while he has nithya vibhUthi (spiritual realm) and auspicious qualities.
+- *Adhip pirAn avan mEvi uRai kOyil* – As there is none who is lesser than him in paramapadham (to protect), emperumAn happily comes and resides in this abode (AzhwArthirunagari) where samsAris seek protection, like a mother would give up the comforts of her own bed etc and lie down next to the cradle of her child.
+- *mAda mALigai …* – Anyway, you like beautiful towns; doesn’t this place appear to be similar to that which is desired by liberated souls? Being surrounded with mansions and palaces and hence looking very beautiful.
+- *adhanaip pAdi Adi* – AzhwAr is saying – “*adhanuL ninRa Adhip pirAn*” (the Adhip pirAn who resides in this town) is also extraneous. The abode itself is the attainable goal as said in garuda purANam 11th chapter “*vishNOrAyathanEvasEth*” (one should live in the divine abode of vishNu) and “*dhESOyamsarvakAmadhuk*” (the abode which can fulfill all desires).
+- *pAdi Adi …* – Singing out of overwhelming love, dancing by swaying the body and calling out emperumAn‘s names in a disorderly manner. AzhwAr thinks that like himself others would also behave the same way as soon as they hear the name of emperumAn’s abode.
+- *pal ulagIr* – It is not that some one is approaching AzhwAr with very humble and obedient attitude and AzhwAr is instructing him; looking at the suffering everywhere in the world as said in “*ivai enna ulagiyaRkai*” (How sad is the situation here), AzhwAr is instructing everyone.
+- *parandhE* – Like how everyone would arrive from all directions to SrIrangam for periya thirunAL (adhyayana uthsavam), AzhwAr is saying “go over in all directions and sing the glories everywhere”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to those who are created by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “You and the dhEvathAs you worship are the same \[when it comes to being created by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]; hence, you take shelter of thirunagari where sarvESvaran who is eternal wealth, is standing mercifully”.
+Second pAsuram. AzhwAr says to those who are created by emperumAn “You and the dhEvathAs you worship are the same \[when it comes to being created by bhagavAn\]; hence, you take shelter of thirunagari where sarvESvaran who is eternal wealth, is standing mercifully”.
 
 *nAdi nIr vaNangum dheyvamum ummaiyum mun padaiththAn*  
 *vIdil sIrp pugazh AdhippirAn avan mEvi uRai kOyil*  

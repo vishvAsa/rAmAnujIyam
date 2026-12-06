@@ -166,25 +166,24 @@ The Āḻvār says that he was not qualified to compose poems, as he did not hav
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I don’t have the quality and desire to sing his praises, he engaged me as a tool in singing his praises, to have me celebrated by the world! What a supreme lord he is!”.
+In the fifth pAsuram, AzhwAr says “While I don’t have the quality and desire to sing his praises, he engaged me as a tool in singing his praises, to have me celebrated by the world! What a supreme lord he is!”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -222,37 +221,25 @@ Since I did not have knowledge, ability etc to sing the poems which have well fo
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *sIr kaNdu koNdu* – Being immersed in his auspicious qualities.
-- *thirundhu …* – The poems which are orderly, proper (in words and
-  meanings) and sweet.
-- *nErpada …* – Even if these qualities are lacking, based on the
-  goodness of the composer of the poem, the poem will also have some
-  goodness; but I don’t have such goodness in me. Hence …
+- *thirundhu …* – The poems which are orderly, proper (in words and meanings) and sweet.
+- *nErpada …* – Even if these qualities are lacking, based on the goodness of the composer of the poem, the poem will also have some goodness; but I don’t have such goodness in me. Hence …
 - *ErvilA ennai* – Er – beauty; I who don’t have it.
-- *thannAkki* – Saying “making me as good as him”; or saying “making me
-  exist \[exclusively\] for him”.
-- *ennAl thannai …* – Having me as a tool, he sung sweet poems, so that
-  everyone in the world praises him
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
-  He made everyone, irrespective of being wise or ignorant, praise him.
-- *paramarE* – We need not know his greatness through the phrase in
-  SvEthAsvathara upanishath “*na thath samaScha*” (there is none equal
-  to him); just by seeing him use me as a tool to sing his glories, one
-  can understand his greatness.
+- *thannAkki* – Saying “making me as good as him”; or saying “making me exist \[exclusively\] for him”.
+- *ennAl thannai …* – Having me as a tool, he sung sweet poems, so that everyone in the world praises him \[emperumAn\]. He made everyone, irrespective of being wise or ignorant, praise him.
+- *paramarE* – We need not know his greatness through the phrase in SvEthAsvathara upanishath “*na thath samaScha*” (there is none equal to him); just by seeing him use me as a tool to sing his glories, one can understand his greatness.
 </details>
 </details>
 </details>

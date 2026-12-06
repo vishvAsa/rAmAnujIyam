@@ -66,57 +66,44 @@ Meaning apart, the diction of this decad is such as to melt even stony hearts. T
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-kondapendir/)
+Previous decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the second decad, previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explained the aptness of the natural relative [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being the goal and highlighted the following aspects with the desire to serve him while he is mercifully resting:
+In the second decad, previously, AzhwAr mercifully explained the aptness of the natural relative sarvESvaran being the goal and highlighted the following aspects with the desire to serve him while he is mercifully resting:
 
-1.  the lotus-eyed nature of
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    who is the recipient of such service 2.  his matching relationship 3.  being favoured by SrI mahAlakshmi 4.  his beautiful form 5.  his beautiful and gentle smile 6.  his vehicle and weapons which are there for the sake of his devotees 7.  his distinguished paraphernalia 8.  his being the creator of all universes 9.  his great tenderness 10. his being served by SrI mahAlakshmi and bhUmip pirAtti
+1.  the lotus-eyed nature of emperumAn who is the recipient of such service 2.  his matching relationship 3.  being favoured by SrI mahAlakshmi 4.  his beautiful form 5.  his beautiful and gentle smile 6.  his vehicle and weapons which are there for the sake of his devotees 7.  his distinguished paraphernalia 8.  his being the creator of all universes 9.  his great tenderness 10. his being served by SrI mahAlakshmi and bhUmip pirAtti
 
-Meditating upon these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully prays at the divine feet of sarvESvara who is mercifully reclining in thiruppuLingudi saying “you who have such greatness, should mercifully shower your glance at us who are exclusive servitors for you; while you lift your divine feet and place them on my head and acknowledge me, you should do that by mercifully arriving along with SrI mahAlakshmi; you should mercifully walk towards me matching the desire to do so; you should appear with a smiling face in front of me; with your divine weapons, you should be on periya thiruvadi (garudAzhwAr) while standing in front of me; you should mercifully be in front of me with your distinguished paraphernalia; you should mercifully be here for the well being of all universes; you should make me enjoy such tender form of yours; you should engage me at your divine feet just as you engage your divine consorts”.
+Meditating upon these, AzhwAr mercifully prays at the divine feet of sarvESvara who is mercifully reclining in thiruppuLingudi saying “you who have such greatness, should mercifully shower your glance at us who are exclusive servitors for you; while you lift your divine feet and place them on my head and acknowledge me, you should do that by mercifully arriving along with SrI mahAlakshmi; you should mercifully walk towards me matching the desire to do so; you should appear with a smiling face in front of me; with your divine weapons, you should be on periya thiruvadi (garudAzhwAr) while standing in front of me; you should mercifully be in front of me with your distinguished paraphernalia; you should mercifully be here for the well being of all universes; you should make me enjoy such tender form of yours; you should engage me at your divine feet just as you engage your divine consorts”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “All entities other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) are incidental relatives; he is the only natural relative”; if he is the natural relative, engagement with such relative cannot be avoided. While AzhwAr went to thiruppuLingudi where such natural relative is mercifully reclining to engage in all manners with him, he did not enquire about AzhwAr’s well-being; he did not mercifully shower his cool glance and he did not speak a few consoling words; due to not seeing any of these, AzhwAr became distressed; even that distress will be eliminated  if he presents himself. Something bigger than that occurred too – AzhwAr started fearing “emperumAn is reclining in the same posture to strain his own divine form; what will happen to him?” Previously in [thiruvAimozhi 5.8](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-aravamudhe/) “*ArAvamudhE*“, AzhwAr became upset thinking “he is not eliminating my sorrow”; here AzhwAr is becoming upset thinking “he is neither eliminating my sorrow nor his sorrow”. Hence with such sorrow as said in [thiruvAimozhi 8.3.5](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-3-5-kodiyar-mada/) “*kodiyAr mAdak kOLUr agaththum puLingudiyum, madiyAdhinnE*” (thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi), AzhwAr says with great sorrow “You should mercifully shower your cool glance to eliminate my sorrow; you should mercifully place your divine feet on my head; you should mercifully show the divine presence of your highness and divine consorts; there cannot be anything less than the benefit that was received by sanjaya”. mahAbhAratham udhyOga parvam 49 “*yathra krushNau cha krushNA cha sathyabhAmA cha bhAminI …*” (where krishNa, arjuna, dhraupadhi and the beautiful sathyabhAmA are (intimately) present, even abhimanyu or nakula/sahadhEva have not even gone – sanjaya (after seeing it) says to dhrudhrAshtra), kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed that divine vision to him which cannot be seen by one’s own sons) – generally when mother and father are present together, it is not that the children cannot be there; but they \[krishNa, sathyabAmA, arjuna, dhraupadhi\] were present in such a manner that even the children cannot enter; in such state, emperumAn invited me inside and showed that divine sight. \[AzhwAr says\] In this manner you should show me the divine sight of your highness and your divine consorts being together; being joyful in granting my such divine sight, you should mercifully walk around a few steps; I wish to see your gentle smile which occurred due to seeing favourable person \[me\]; you should mercifully speak to me”; in this manner AzhwAr speaks to emperumAn in privacy after closing the doors, revealing his heart and urging “I should get these immediately”. In the previous decad, AzhwAr enjoyed prApthi (goal – bhagavAn); in this decad, AzhwAr is desiring the prApthi palam (subsequent activity after attaining the goal).
+In the previous decad, AzhwAr said “All entities other than emperumAn are incidental relatives; he is the only natural relative”; if he is the natural relative, engagement with such relative cannot be avoided. While AzhwAr went to thiruppuLingudi where such natural relative is mercifully reclining to engage in all manners with him, he did not enquire about AzhwAr’s well-being; he did not mercifully shower his cool glance and he did not speak a few consoling words; due to not seeing any of these, AzhwAr became distressed; even that distress will be eliminated  if he presents himself. Something bigger than that occurred too – AzhwAr started fearing “emperumAn is reclining in the same posture to strain his own divine form; what will happen to him?” Previously in thiruvAimozhi 5.8 “*ArAvamudhE*“, AzhwAr became upset thinking “he is not eliminating my sorrow”; here AzhwAr is becoming upset thinking “he is neither eliminating my sorrow nor his sorrow”. Hence with such sorrow as said in thiruvAimozhi 8.3.5 “*kodiyAr mAdak kOLUr agaththum puLingudiyum, madiyAdhinnE*” (thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi), AzhwAr says with great sorrow “You should mercifully shower your cool glance to eliminate my sorrow; you should mercifully place your divine feet on my head; you should mercifully show the divine presence of your highness and divine consorts; there cannot be anything less than the benefit that was received by sanjaya”. mahAbhAratham udhyOga parvam 49 “*yathra krushNau cha krushNA cha sathyabhAmA cha bhAminI …*” (where krishNa, arjuna, dhraupadhi and the beautiful sathyabhAmA are (intimately) present, even abhimanyu or nakula/sahadhEva have not even gone – sanjaya (after seeing it) says to dhrudhrAshtra), kaNNan emperumAn showed that divine vision to him which cannot be seen by one’s own sons) – generally when mother and father are present together, it is not that the children cannot be there; but they \[krishNa, sathyabAmA, arjuna, dhraupadhi\] were present in such a manner that even the children cannot enter; in such state, emperumAn invited me inside and showed that divine sight. \[AzhwAr says\] In this manner you should show me the divine sight of your highness and your divine consorts being together; being joyful in granting my such divine sight, you should mercifully walk around a few steps; I wish to see your gentle smile which occurred due to seeing favourable person \[me\]; you should mercifully speak to me”; in this manner AzhwAr speaks to emperumAn in privacy after closing the doors, revealing his heart and urging “I should get these immediately”. In the previous decad, AzhwAr enjoyed prApthi (goal – bhagavAn); in this decad, AzhwAr is desiring the prApthi palam (subsequent activity after attaining the goal).
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-1-pandai-nalale/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-2-kudik-kidandhu/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-3-kidandha-nal/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-4-pulingudik-kidandhu/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-5-pavalampol-kanivay/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-6-kaysinap-paravai/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-7-em-idar-kadivan/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-8-engal-kanmugappe/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-9-virridangondu/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-10-koduvinaip-padaigal/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-11-kuvudhal-varudhal/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

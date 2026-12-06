@@ -193,25 +193,24 @@ The Āḻvār prays that the Lord be pleased to appear before him, even as He ha
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should mercifully appear in front of me as you appeared for SrI gajEndhrAzhwAn”.
+In the fifth pAsuram, AzhwAr says “You should mercifully appear in front of me as you appeared for SrI gajEndhrAzhwAn”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -265,60 +264,28 @@ Oh one who is mercifully resting in invigorating thiruppuLingudi which is having
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pavaLam …* – You who are explained as unchangeable in chAndhOgya
-  upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in
-  paramapadham\]), should smile due to seeing your favourable devotee
-  and revealing the internal connection through your smile.
-- *nin pal nilA muththam* – The teeth lining which has the \[crescent\]
-  moon of teeth.
-- *thavazh kadhir muRuval seydhu* – “*kadhir thavazh muRuval seydhu*” –
-  the radiance is sneaking out being uncontrollable inside. In the lips,
-  the moon like teeth are floating. muththam – lips. Smiling to emanate
-  radiance.
-- *nin thirukkaN thAmarai thayanga ninRu aruLAy* – This is the smile of
-  the eyes. thayangugai – the fresh radiance or the swaying of the eyes
-  like that of the ocean.
-- *ninRu aruLAy* – I should see how you take a few steps and after that
-  being unable to do anything, just remain stunned.
-- *pavaLam …* – Oh one who is mercifully resting in invigorating
-  thiruppuLingudi which is having the thAmirabharaNi river which has the
-  conches under the creepers of corals! padar – thURu – bushes. In this
-  town, the entities will not live in fear of harmful entities. While
-  this is the nature of the town, why am I fearing “Will I attain you?
-  Or not?” in this town?
-- *kavaLam …* – Elephant which is always joyful. By this, it is implied
-  that the elephant was mad.  The elephant which had not gone through
-  sorrows previously.
-- *idar keda* – As said by gajEndhrAzhwAn himself in siRiya thirumadal
-  “*vArAy en Ar idarai nIkkAy*“, this is the huge nature of the sorrow
-  it went through.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  heart itself became broken hearing about the great suffering the
-  elephant went through as identified in “*Anaiyin thuyaram*”
-  (elephant’s sorrow).
-- *thadaththu* – To eliminate the danger of being caught by a lowly
-  crocodile, since water is not the natural habitat for the elephant.
-  thadam – shore and pond.
-- *kAy sinap paRavai UrndhAnE* – periya thiruvadi (garuda) has great
-  anger on enemies. Did you not carry such periya thiruvadi on yourself
-  since you considered that he was not fast enough for you \[to remove
-  the danger of gajEndhrAzhwAn\] and arrive \[at the pond\]? My state is
-  the same as that of the elephant! You should mercifully appear in
-  front of me just as you did for the elephant.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pavaLam …* – You who are explained as unchangeable in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\]), should smile due to seeing your favourable devotee and revealing the internal connection through your smile.
+- *nin pal nilA muththam* – The teeth lining which has the \[crescent\] moon of teeth.
+- *thavazh kadhir muRuval seydhu* – “*kadhir thavazh muRuval seydhu*” – the radiance is sneaking out being uncontrollable inside. In the lips, the moon like teeth are floating. muththam – lips. Smiling to emanate radiance.
+- *nin thirukkaN thAmarai thayanga ninRu aruLAy* – This is the smile of the eyes. thayangugai – the fresh radiance or the swaying of the eyes like that of the ocean.
+- *ninRu aruLAy* – I should see how you take a few steps and after that being unable to do anything, just remain stunned.
+- *pavaLam …* – Oh one who is mercifully resting in invigorating thiruppuLingudi which is having the thAmirabharaNi river which has the conches under the creepers of corals! padar – thURu – bushes. In this town, the entities will not live in fear of harmful entities. While this is the nature of the town, why am I fearing “Will I attain you? Or not?” in this town?
+- *kavaLam …* – Elephant which is always joyful. By this, it is implied that the elephant was mad.  The elephant which had not gone through sorrows previously.
+- *idar keda* – As said by gajEndhrAzhwAn himself in siRiya thirumadal “*vArAy en Ar idarai nIkkAy*“, this is the huge nature of the sorrow it went through. emperumAn‘s heart itself became broken hearing about the great suffering the elephant went through as identified in “*Anaiyin thuyaram*” (elephant’s sorrow).
+- *thadaththu* – To eliminate the danger of being caught by a lowly crocodile, since water is not the natural habitat for the elephant. thadam – shore and pond.
+- *kAy sinap paRavai UrndhAnE* – periya thiruvadi (garuda) has great anger on enemies. Did you not carry such periya thiruvadi on yourself since you considered that he was not fast enough for you \[to remove the danger of gajEndhrAzhwAn\] and arrive \[at the pond\]? My state is the same as that of the elephant! You should mercifully appear in front of me just as you did for the elephant.
 </details>
 </details>
 </details>

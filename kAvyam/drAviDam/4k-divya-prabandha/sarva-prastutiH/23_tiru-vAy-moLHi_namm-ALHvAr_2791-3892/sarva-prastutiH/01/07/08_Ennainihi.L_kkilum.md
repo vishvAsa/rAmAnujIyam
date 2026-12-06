@@ -266,32 +266,31 @@ In the previous pASuram, AzhvAr pointed that BhagavAn won't want to leave him. I
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, When asked “What if such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) leaves you?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Even if he wants to separate from me, he cannot separate my heart from him”.
+Subsequently, When asked “What if such emperumAn leaves you?”, AzhwAr replies “Even if he wants to separate from me, he cannot separate my heart from him”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 Eighth pAsuram – Why should we say “I will leave him, he will leave me”? No, even if he wants to leave me, more than me, my heart which is fully captured by his auspicious qualities, cannot be separated from him, even if he himself tried.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-ennai – me (who was bestowed with gyAnam (knowledge), prEmam (love) by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself and one who cannot look at anyone else)  
+ennai – me (who was bestowed with gyAnam (knowledge), prEmam (love) by bhagavAn himself and one who cannot look at anyone else)  
 negizhkkilum – push me aside  
-nal – well-wishing (captured by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to be partial towards him)  
+nal – well-wishing (captured by emperumAn to be partial towards him)  
 ennudai nenjam thannai – my heart  
 agalvikka – to separate from him  
 thAnum – himself (who is sarvasakthi (omnipotent))  
@@ -317,64 +316,34 @@ This indicates – if he can leave nithyasUris (which is not possible), he can l
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+- *pinnai nedum paNaith thOL magizh pIdu udai* – Similar to srI rAmAyaNam AraNya kANdam 37.38 “apramEyam hi thaththEja: yasya sA janakAthmajA” (srI rAma who is with unbelievable radiance due to having janaka’s daughter on his side).
 
-- *pinnai nedum paNaith thOL magizh pIdu udai* – Similar to srI
-  rAmAyaNam AraNya kANdam 37.38 “apramEyam hi thaththEja: yasya sA
-  janakAthmajA” (srI rAma who is with unbelievable radiance due to
-  having janaka’s daughter on his side).
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ennai negizhkkilum* – It is very difficult to separate me (who has
-  been bestowed with faultless knowledge/bhakthi by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself); even if he can do that,
-- *ennudai nal nenjam thannai agalvikka* – How can he separate my heart
-  which was immersed in him as explained in periya thiruvanthAdhi 1
-  “*nenjE! iyaRRuvAy emmodu nI kUdi*” (Oh heart! being together with me,
-  work with me) and in thiruvAimozhi 1.1.1 “*thozhudhu ezhu en mananE*”
-  (Oh mind! worship and be uplifted)?
-- *thAnum killAn* – He is sarvasakthi (omnipotent), would he not be able
-  to dispose of your heart? No, he cannot.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai negizhkkilum* – It is very difficult to separate me (who has been bestowed with faultless knowledge/bhakthi by emperumAn himself); even if he can do that,
+- *ennudai nal nenjam thannai agalvikka* – How can he separate my heart which was immersed in him as explained in periya thiruvanthAdhi 1 “*nenjE! iyaRRuvAy emmodu nI kUdi*” (Oh heart! being together with me, work with me) and in thiruvAimozhi 1.1.1 “*thozhudhu ezhu en mananE*” (Oh mind! worship and be uplifted)?
+- *thAnum killAn* – He is sarvasakthi (omnipotent), would he not be able to dispose of your heart? No, he cannot.
 
 Did he not keep you in samsAram until now? Why would not he do that again?
 
 - *ini* – No, he will not do that any more.
 
-What is the reason for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “*ini*” confidently?
+What is the reason for AzhwAr saying “*ini*” confidently?
 
-- *pinnai …* – How can
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  dispose of those who surrender unto him with the purushakAram
-  (recommendation) of nappinnai in the assembly of nithyasUris
-  (eternally liberated souls)?
-- *pinnai nedum paNaith thOL magizh pIdu udai* – One whose glories are
-  celebrated for embracing the wide, well-rounded and fresh bamboo like
-  shoulder.
-- *amarar muzhu mudhalAnE* – As explained in yajur vEdham achchithram
-  “*yathrarshaya: prathamajA yE purANA:*” (those nithyasUris – the
-  residents of paramapadham, ones who can visualize everything, ones who
-  have no beginning and ones who have most enjoyable fresh forms though
-  they are ancient),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the sustenance, activities etc for nithyasUris.
-- *thAnum killAn* – srI rAmAyaNam sundhara kANdam 51.32
-  “…*haryarukhsagaNa sannidhau…*” (srI rAma vowed in the assembly of
-  vAnaras (monkeys) that he will destroy those who kidnapped sIthA).
-  When nappinnai’s purushakAram is there, why would he dispose me of?
-  \[Just like srI rAma protected sIthA per his vow, he will protect me
-  too\].
+- *pinnai …* – How can emperumAn dispose of those who surrender unto him with the purushakAram (recommendation) of nappinnai in the assembly of nithyasUris (eternally liberated souls)?
+- *pinnai nedum paNaith thOL magizh pIdu udai* – One whose glories are celebrated for embracing the wide, well-rounded and fresh bamboo like shoulder.
+- *amarar muzhu mudhalAnE* – As explained in yajur vEdham achchithram “*yathrarshaya: prathamajA yE purANA:*” (those nithyasUris – the residents of paramapadham, ones who can visualize everything, ones who have no beginning and ones who have most enjoyable fresh forms though they are ancient), emperumAn is the sustenance, activities etc for nithyasUris.
+- *thAnum killAn* – srI rAmAyaNam sundhara kANdam 51.32 “…*haryarukhsagaNa sannidhau…*” (srI rAma vowed in the assembly of vAnaras (monkeys) that he will destroy those who kidnapped sIthA). When nappinnai’s purushakAram is there, why would he dispose me of? \[Just like srI rAma protected sIthA per his vow, he will protect me too\].
 </details>
 </details>
 </details>

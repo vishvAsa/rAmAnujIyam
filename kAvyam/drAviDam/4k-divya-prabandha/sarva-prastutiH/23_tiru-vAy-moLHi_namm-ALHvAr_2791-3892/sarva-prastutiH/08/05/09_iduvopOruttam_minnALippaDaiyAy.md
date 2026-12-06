@@ -175,25 +175,24 @@ The Āḻvār is now left a-guessing what precisely the Lord’s intentions migh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “krishNa who has amazing qualities, mercifully descended to SrI mathurA to eliminate the sufferings of everyone fully; what is such krishNa mercifully thinking to do for me who is suffering after desiring to see him?”.
+In the ninth pAsuram, AzhwAr says “krishNa who has amazing qualities, mercifully descended to SrI mathurA to eliminate the sufferings of everyone fully; what is such krishNa mercifully thinking to do for me who is suffering after desiring to see him?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -230,58 +229,31 @@ karudhum – is he mercifully thinking?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-As I am saying repeatedly “Oh one who is having divine chakra which has radiance as its ornament, as a weapon! Oh one who hoisted periya thiruvadi, who is your vehicle with huge wings, as your flag! Is this befitting?” and while sobbing and crying, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the amazing personality, descended into SrI mathurA which is having garden with flowing honey, to eliminate the burden of the vast earth. In what way is emperumAn mercifully thinking?”
+As I am saying repeatedly “Oh one who is having divine chakra which has radiance as its ornament, as a weapon! Oh one who hoisted periya thiruvadi, who is your vehicle with huge wings, as your flag! Is this befitting?” and while sobbing and crying, emperumAn, the amazing personality, descended into SrI mathurA which is having garden with flowing honey, to eliminate the burden of the vast earth. In what way is emperumAn mercifully thinking?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *idhuvO poruththam* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  still not showed up even after calling out in this manner, rolls his
-  eyes and again says “*idhuvO poruththam*” (is this befitting your
-  nature?)
-- *min Azhip padaiyAy* – Oh one who is having the divine chakra which
-  destroys the enemies of the devotees and which resembles lightning in
-  a cloud! Could you not eliminate my hurdles using that divine chakra?
-- *ERum …* – Oh one who hoisted on his own vehicle, the garuda bird
-  which has rising wings as his flag! Is he not the one who engages his
-  devotees in all types of services?
-- *enRu enRu Engi azhudhakkAl* – if I keep sobbing and crying throughout
-  this pAsuram
-- *edhuvEyAgak karudhum kol* -Is he thinking to present himself for this
-  crying out? Or is he thinking that I will keep crying out? Alternative
-  explanation – How is his divine heart feeling hurt for this crying
-  out?
-- *immA gyAlam poRai thIrppAn* – To eliminate the burden of this vast
-  earth.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idhuvO poruththam* – AzhwAr seeing that emperumAn has still not showed up even after calling out in this manner, rolls his eyes and again says “*idhuvO poruththam*” (is this befitting your nature?)
+- *min Azhip padaiyAy* – Oh one who is having the divine chakra which destroys the enemies of the devotees and which resembles lightning in a cloud! Could you not eliminate my hurdles using that divine chakra?
+- *ERum …* – Oh one who hoisted on his own vehicle, the garuda bird which has rising wings as his flag! Is he not the one who engages his devotees in all types of services?
+- *enRu enRu Engi azhudhakkAl* – if I keep sobbing and crying throughout this pAsuram
+- *edhuvEyAgak karudhum kol* -Is he thinking to present himself for this crying out? Or is he thinking that I will keep crying out? Alternative explanation – How is his divine heart feeling hurt for this crying out?
+- *immA gyAlam poRai thIrppAn* – To eliminate the burden of this vast earth.
 - *madhu vAr sOlai* – Having garden which has flowing honey.
-- *uththara madhurai* – Oh one who took birth amidst the enemies such as
-  kamsa et al in SrI mathurA of the north! Oh one who remained in the
-  womb and took birth as said in SrI rAmAyaNam bAla kANdam 18.10
-  “*thathaScha dhvAdhaSE mAsE*” (subsequently, on the twelfth month of
-  chaithra, SrI rAma took birth) instead of AvirbhAvam (appearing
-  spontaneously)!
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  the nature of descending as one amongst the humans to eliminate the
-  enemies of his devotees having *bhUbhAra nirasanam* (eliminating the
-  burden of the earth) as the reason. What is such emperumAn thinking
-  for my crying out?
+- *uththara madhurai* – Oh one who took birth amidst the enemies such as kamsa et al in SrI mathurA of the north! Oh one who remained in the womb and took birth as said in SrI rAmAyaNam bAla kANdam 18.10 “*thathaScha dhvAdhaSE mAsE*” (subsequently, on the twelfth month of chaithra, SrI rAma took birth) instead of AvirbhAvam (appearing spontaneously)! AzhwAr is saying – emperumAn has the nature of descending as one amongst the humans to eliminate the enemies of his devotees having *bhUbhAra nirasanam* (eliminating the burden of the earth) as the reason. What is such emperumAn thinking for my crying out?
 </details>
 </details>
 </details>

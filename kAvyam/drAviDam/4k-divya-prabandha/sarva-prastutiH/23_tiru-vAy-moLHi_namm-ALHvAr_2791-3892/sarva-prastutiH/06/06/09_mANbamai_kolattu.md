@@ -164,25 +164,24 @@ Says the mother, in a fit of depression: “Although born to entice the Lord by 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter lost her beauty being captivated by the divine beauty of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who incarnated as SrI vAmana et al”.
+In the ninth pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her beauty being captivated by the divine beauty of emperumAn who incarnated as SrI vAmana et al”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -213,53 +212,29 @@ poRpu – her beauty.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having a beautiful form, who being vAmana deceived mahAbali and us to fulfil his desire; he is having the form which is lofty due to having his desire fulfilled like a radiant mountain and is having reddish splendour; he is having the appearance which is attractive for everyone and is having unlimited greatness, to be enjoyed by us; my daughter whose bosoms are tender to bear the separation and are decorated with ornaments, lost her beauty for  such emperumAn who is complete as chakravarthi thirumagan.
+emperumAn is having a beautiful form, who being vAmana deceived mahAbali and us to fulfil his desire; he is having the form which is lofty due to having his desire fulfilled like a radiant mountain and is having reddish splendour; he is having the appearance which is attractive for everyone and is having unlimited greatness, to be enjoyed by us; my daughter whose bosoms are tender to bear the separation and are decorated with ornaments, lost her beauty for  such emperumAn who is complete as chakravarthi thirumagan.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mANbu* … – For SrI vAmana who has beautiful decoration and amazing
-  form. mANbu – azhagu – beauty. mAyam can also mean mischief.
-- *sEN sudar* … – As he was given water \[by mahAbali\], he grew. For
-  the one who has a form which is having beautiful splendour like a
-  lofty, radiant mountain.
-- *kAN perum thORRaththu* – thORRam – azhagu – beauty. Said to be having
-  a form which is pleasing to the eyes and infinitely enjoyable. It can
-  also imply the greatness of the incarnation as said in SrI rAmAyaNam
-  bAla kANdam 3.10 “*janma rAmasya sumahath*” (The great incarnation of
-  SrI rAma).
-- *em kAguththa nambikku* – chakravarththith thirumagan who is complete
-  in all qualities.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is the one
-  who says as in [thiruvAimozhi
-  3.6.8](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-6-8-thuyarame-tharu/)
-  “*thayarathaRku magan thannai anRi maRRilEn*” (I won’t exist for any
-  one other than the son of dhaSaratha). SrI rAmAyaNam kishkinthA kANdam
-  15.21 “*guNAnAm AkarO mahAn*” (the abode of all good qualities).
-- *en pUN punai men mulai* – One who is having bosoms which are
-  decorated with ornaments and which cannot bear the separation \[of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
-- *thORRadhu poRpE* – poRpu means azhagu (beauty). Since it is said
-  “*pUN punai men mulai*“, she lost the beauty which was acquired by the
-  decoration. My daughter who will give joy to him by making him not
-  think about anyone else due to her beautiful bosoms as said in mUnRAm
-  thiruvandhAdhi 3 “*malarAL thanaththuLLAn*” (one who resides in the
-  bosom of SrI mahAlakshmi who resides in the flower), has now been
-  defeated here.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mANbu* … – For SrI vAmana who has beautiful decoration and amazing form. mANbu – azhagu – beauty. mAyam can also mean mischief.
+- *sEN sudar* … – As he was given water \[by mahAbali\], he grew. For the one who has a form which is having beautiful splendour like a lofty, radiant mountain.
+- *kAN perum thORRaththu* – thORRam – azhagu – beauty. Said to be having a form which is pleasing to the eyes and infinitely enjoyable. It can also imply the greatness of the incarnation as said in SrI rAmAyaNam bAla kANdam 3.10 “*janma rAmasya sumahath*” (The great incarnation of SrI rAma).
+- *em kAguththa nambikku* – chakravarththith thirumagan who is complete in all qualities. AzhwAr is the one who says as in thiruvAimozhi 3.6.8 “*thayarathaRku magan thannai anRi maRRilEn*” (I won’t exist for any one other than the son of dhaSaratha). SrI rAmAyaNam kishkinthA kANdam 15.21 “*guNAnAm AkarO mahAn*” (the abode of all good qualities).
+- *en pUN punai men mulai* – One who is having bosoms which are decorated with ornaments and which cannot bear the separation \[of emperumAn\].
+- *thORRadhu poRpE* – poRpu means azhagu (beauty). Since it is said “*pUN punai men mulai*“, she lost the beauty which was acquired by the decoration. My daughter who will give joy to him by making him not think about anyone else due to her beautiful bosoms as said in mUnRAm thiruvandhAdhi 3 “*malarAL thanaththuLLAn*” (one who resides in the bosom of SrI mahAlakshmi who resides in the flower), has now been defeated here.
 </details>
 </details>
 </details>

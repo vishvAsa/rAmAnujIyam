@@ -169,25 +169,24 @@ That refuge they had none but Him.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Let us reach thirumOgUr where sarvESvara who is having all auspicious qualities dwells, to have all our sorrows eliminated; this is good advice”.
+In the third pAsuram, AzhwAr says “Let us reach thirumOgUr where sarvESvara who is having all auspicious qualities dwells, to have all our sorrows eliminated; this is good advice”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,47 +219,29 @@ Calling out many times “Other than you, we do not have any other refuge” whi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *anRi …* – Even prayOjanAntharapara (those who expect benefits other
-  than kainkaryam) are speaking the words of ananyaprayOjana, to have
-  his presence. Forever calling out incoherently saying “Other than your
-  highness, we have no refuge”.
-- *ninRu* – Remaining put there, until they accomplish the task just as
-  the ananyaprayOjanas would do.
-- *nAnmugan …* – chathurmuka (four-headed) brahmA, rudhra and all the
-  celestial beings approach him.
-- *venRu …* – This is the abode of the one who has as his main routine,
-  protecting \[the surrendered ones\] from their enemies, protecting
-  this three-layered universe which is meant for them.
-- *nanRu nAm ini naNgudhum* – (ini nAm nanRu naNugudhum (now, we will
-  approach him well)) – as he is the protector of all, we, who have
-  desire to be protected, should approach him well. We will approach him
-  as ananyaprayOjana unlike kAlayavana, jarAsandha et al who approached
-  krishNa in SrI mathurA and unlike brahmA et al who approached
-  kshIrAbdhi (milk ocean) as said in thiruviruththam 92 “*nINagar nILeri
-  vaiththaruLAy*” (Please burn down the great town of lankA).
-- *namadhu idar kedavE* – The sorrow of us who are as said in
-  [thiruvAimozhi
-  5.1.9](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-9-avarar-thunai/)
-  “*AvAr Ar thuNai*” (who will be my companion?).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anRi …* – Even prayOjanAntharapara (those who expect benefits other than kainkaryam) are speaking the words of ananyaprayOjana, to have his presence. Forever calling out incoherently saying “Other than your highness, we have no refuge”.
+- *ninRu* – Remaining put there, until they accomplish the task just as the ananyaprayOjanas would do.
+- *nAnmugan …* – chathurmuka (four-headed) brahmA, rudhra and all the celestial beings approach him.
+- *venRu …* – This is the abode of the one who has as his main routine, protecting \[the surrendered ones\] from their enemies, protecting this three-layered universe which is meant for them.
+- *nanRu nAm ini naNgudhum* – (ini nAm nanRu naNugudhum (now, we will approach him well)) – as he is the protector of all, we, who have desire to be protected, should approach him well. We will approach him as ananyaprayOjana unlike kAlayavana, jarAsandha et al who approached krishNa in SrI mathurA and unlike brahmA et al who approached kshIrAbdhi (milk ocean) as said in thiruviruththam 92 “*nINagar nILeri vaiththaruLAy*” (Please burn down the great town of lankA).
+- *namadhu idar kedavE* – The sorrow of us who are as said in thiruvAimozhi 5.1.9 “*AvAr Ar thuNai*” (who will be my companion?).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Let us reach thirumOgUr where sarvESvara who is having all auspicious qualities dwells, to have all our sorrows eliminated; this is good advice”.
+Third pAsuram. AzhwAr says “Let us reach thirumOgUr where sarvESvara who is having all auspicious qualities dwells, to have all our sorrows eliminated; this is good advice”.
 
 *anRi yAm oru pugalidam ilam enRenRalaRRi*  
 *ninRu nAnmugan aranodu dhEvargaL nAda*  

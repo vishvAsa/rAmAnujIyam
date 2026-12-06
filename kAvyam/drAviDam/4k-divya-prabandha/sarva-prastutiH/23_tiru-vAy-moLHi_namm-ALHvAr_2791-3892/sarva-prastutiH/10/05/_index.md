@@ -61,46 +61,39 @@ The advice conveyed, in this swan-song of the Āḻvār, is short and sweet, the
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the fifth decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the nature of bhakthi \[yOgam\] which is a tool for enjoyment, and to explain further about the qualities of such bhakthi, highlights the following aspects about the worshippable sarvESvaran:
+In the fifth decad, AzhwAr explained the nature of bhakthi \[yOgam\] which is a tool for enjoyment, and to explain further about the qualities of such bhakthi, highlights the following aspects about the worshippable sarvESvaran:
 
-1.  his distinguished name, which is the identity for the
-    \[distinguished ashtAkshara\] manthram 2.  his having qualities which are revealed in the meanings of the name 3.  his activities such as creation 4.  his reclining on the ocean as a refuge for others 5.  he being the grantor of liberation 6.  his easy approachability for the sake of protecting others 7.  he being the means and goal, 8.  he being enjoyable for great personalities 9.  he being easily approachable for those who fully seek nothing but
-    him 10. his greatness in protecting his devotees
+1.  his distinguished name, which is the identity for the \[distinguished ashtAkshara\] manthram 2.  his having qualities which are revealed in the meanings of the name 3.  his activities such as creation 4.  his reclining on the ocean as a refuge for others 5.  he being the grantor of liberation 6.  his easy approachability for the sake of protecting others 7.  he being the means and goal, 8.  he being enjoyable for great personalities 9.  he being easily approachable for those who fully seek nothing but him 10. his greatness in protecting his devotees
 
 Meditating upon these aspects, AzhwAr says “If one enjoys such sarvESvara, meditating upon the principles highlighted in the aforementioned manthra, worshipping him with materials such as flowers, with all the three faculties (mind, body and speech), all the hurdles will go away on their own; ultimate goal will also be attained” and briefly concludes the process of bhakthi yOgam which leads to the goal, to be understood clearly.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
 In the previous decad, AzhwAr explained how bhakthi \[yOgam\] led to its goal; AzhwAr sees that emperumAn is not patient to let the process work and is eager to take AzhwAr to paramapadham; that is – what is said in thiruvAimozhi 9.10.5 “*maraNamAnAl*” (on death) is considered to be too long by emperumAn, and does not wait till that time and desires to take AzhwAr to paramapadham – thinking about this, AzhwAr thinks further “as it is inevitable for me to leave, as the residents of this world should know the mood and activities of bhakthimAns (devotees practicing bhakthi yOgam), let us advice them”. AzhwAr is as merciful as emperumAnAr \[Though emperumAnAr is after AzhwAr, since AchAryas have closer proximity with emperumAnAr, they can relate to AzhwAr by comparing him with emperumAnAr\]. AzhwAr thinks “Why should they be missing out on this?” and started giving advice on the nature of such bhakthi; since emperumAn is eagerly waiting to take AzhwAr to paramapadham, and since those who listen to this should become faithful, AzhwAr made the pAsurams brief and started instructing the following aspects:
 
 - the divine name to hold on for such bhakthi
-- the manthra which is to be meditated/uttered for those who engage in
-  this
+- the manthra which is to be meditated/uttered for those who engage in this
 - the means for mOksham is meditation upon the meaning of the manthram
 - perform bhakthi in the aforementioned manner
-- surrender unto him with all the three faculties (mind, speech and
-  body)
-- he is easily approachable for those who surrender unto him in this
-  manner
+- surrender unto him with all the three faculties (mind, speech and body)
+- he is easily approachable for those who surrender unto him in this manner
 - he is easily worshippable since he is Sriya:pathi
-- the one (SrI mahAlakshmi) who facilitates such surrender and presents
-  AthmA’s efforts in grand manner to emperumAn is with him
-- while surrendering one need not have any specific qualification, one
-  who has ruchi (taste) is qualified to surrender unto him
+- the one (SrI mahAlakshmi) who facilitates such surrender and presents AthmA’s efforts in grand manner to emperumAn is with him
+- while surrendering one need not have any specific qualification, one who has ruchi (taste) is qualified to surrender unto him
 - serve him with materials such as flowers etc
 - as you surrender unto him, all your hurdles will be gone
 
@@ -108,27 +101,16 @@ Explaining in this manner, AzhwAr advises saying “we (I) will not remain here 
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-1-kannan-kazhalinai/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-2-naranan-emman/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-3-thane-ulagellam/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-4-alvan-azhinir/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-5-nadir-naldhorum/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-6-meyan-vengadam/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-7-madhavan-enrenru/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-8-sara-edhangal/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-9-amararkku-ariyanai/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-10-vinai-vallirul/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-11-nediyan-arul/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

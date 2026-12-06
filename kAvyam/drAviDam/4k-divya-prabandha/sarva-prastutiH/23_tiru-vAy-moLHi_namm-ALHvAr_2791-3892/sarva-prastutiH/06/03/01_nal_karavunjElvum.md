@@ -194,25 +194,24 @@ Poison and nectar and many such opposites.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have seen sarvESvaran who is having contrary entities as his wealth/form, in thiruviNNagar”.
+In the first pAsuram, AzhwAr says “I have seen sarvESvaran who is having contrary entities as his wealth/form, in thiruviNNagar”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have seen emperumAn who is sarvavyApaka (omnipresent)  and is having contrary entities which cause pleasure/pain, as his wealth/form, in thiruviNNagar”.
+In the first pAsuram, AzhwAr says “I have seen emperumAn who is sarvavyApaka (omnipresent)  and is having contrary entities which cause pleasure/pain, as his wealth/form, in thiruviNNagar”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,93 +248,28 @@ emperumAn is having the poverty of having contracted forms, the wealth of having
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *nalguravum selvum* – Poverty and its opposite, wealth.
-- *naragum suvarggamum* – Hell which is the abode of sorrow, and heaven
-  which is the abode of joy.
-- *vel pagaiyum natpum* – Hostility which eliminates any scope of truce
-  and \[friendly\] relationship which is opposite of that.
-- *vidamum amudhamum Ay* – Poison which will kill and nectar which will
-  bring back life in a dead person. The nectar both redeems lost life
-  and is also enjoyable. AzhwAr likes both poverty which is undesired
-  and wealth which is desired, considering them both to be owned by
-  emperumAn. “*Ay*” (being) is added to every word \[i.e., nalguravumAy,
-  selvumAy and so on\].
-- *pal vagaiyum parandha perumAn* – Even emperumAn who is most
-  knowledgeable withdrew saying in [SrI bhagavath gIthA
-  10.19](http://githa.koyil.org/index.php/10-19/) “*nAsthyanthO
-  vistharasya mE* ” (there is no end to the full expansion of my
-  wealth), while trying to explain his wealth; such wealth cannot be
-  spoken by AzhwAr who is in the mood of loving devotion. Yet, he should
-  speak at least a little bit. An entity is not seen without its
-  attributes; he is not speaking mAyAvAdha philosophy which speaks about
-  brahmam without any attributes, as in “*nirviSEsham vasthu*” (entity
-  (brahmam) is devoid of any attributes). If that is the case \[i.e.,
-  entity is devoid of attributes\], there is no need for mOksha SAsthram
-  (the sacred text which speaks about liberation \[which leads to
-  eternal kainkaryam to bhagavAn\]). When accepting the existence of an
-  entity, the attribute will only show the differentiation \[between
-  this entity and others\]. When something becomes an attribute for an
-  entity, the attribute cannot be explained unless it is considered as
-  anyayOga vyavachchEdham (exclusive distinction – an attribute which is
-  exclusively held by this entity) \[“rAma is the only archer” – this
-  establishes the exclusive nature of archery in rAma\]; since all other
-  entities are his \[emperumAn’s\] attributes, anyayOga vyavachchEdham
-  is inapplicable; but, how can contrary attributes be present in a
-  single entity? It is applicable as per ayOga vyavachchEdham
-  (co-existing distinction) \[“rAma is archer only” – this implies, he
-  is not the only archer, but archery is his main skill, and he will
-  have other qualities as well\] and AzhwAr is setting out to enjoy such
-  emperumAn. What is the purpose of his explaining such contrary
-  attributes in him? That is to see him truly and enjoy him. For a
-  prince, both his father’s grand assembly which is the enjoyable spot
-  and the prison house are equally treated as “my father’s wealth”.
-  AzhwAr’s meditation here \[in this samsAram\] is similar to that of
-  the mukthAthmA’s (liberated souls) about the material realm. Though it
-  is said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham
-  SarIram*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will not contemplate about the material body after reaching the
-  spiritual realm), for the mukthAthmA, this material realm is desirable
-  when considered as bhagavAn’s wealth; for AzhwAr too, similar to
-  mukthAthmAs, to have his views only based on the thinking that, this
-  material realm is owned by bhagavAn, emperumAn removed his ignorance.
-  When looked at it from own perspective, it is seen to be thyAjyam
-  (given up); one will urge to give up this world where there is room
-  for both knowledge and ignorance, and to reach the spiritual abode
-  where there is no scope for ignorance.
-- *pal vagaiyum parandha perumAn* – emperumAn who is expanded in
-  multifarious ways through his wealth.
-- *parandha perumAn ennai ALvAnai* – AzhwAr thinks that emperumAn has
-  permeated everything to capture him; just as a town is rounded up to
-  capture a single person.
-- *selvam malgu kudith thiruviNNagark kaNdEnE* – Like seeing an oasis in
-  a desert.
-- *selvam malgu kudi* – thiruviNNagar which is having greatly opulent
-  communities. As said in SrI rAmAyaNam bAla kANdam 18.28 “*lakshmaNO
-  lakshmI sampanna:*” (lakshmaNa who is endowed with wealth of
-  kainkaryam), like iLaiya perumAL (lakshmaNa) who had the same
-  relationship with SrI rAma as SrI bharathAzhwAn, he served SrI rAma,
-  while bharathAzhwAn could not – similar to such lakshmaNa.
-- *thiruviNNagark kaNdEnE* – Just as one gets food when/where he is
-  hungry, AzhwAr enjoyed per his desire \[of seeing emperumAn\] right
-  here \[in thiruviNNagar\], instead of assuming a different body,
-  reaching a different \[spiritual\] abode and seeing emperumAn there.
-  As said in periya thirumozhi 6.8.1 “*nAn senRu naRaiyUril kaNdEnE*” (I
-  went to thirunaRaiyUr and saw the emperumAn there).
+- *naragum suvarggamum* – Hell which is the abode of sorrow, and heaven which is the abode of joy.
+- *vel pagaiyum natpum* – Hostility which eliminates any scope of truce and \[friendly\] relationship which is opposite of that.
+- *vidamum amudhamum Ay* – Poison which will kill and nectar which will bring back life in a dead person. The nectar both redeems lost life and is also enjoyable. AzhwAr likes both poverty which is undesired and wealth which is desired, considering them both to be owned by emperumAn. “*Ay*” (being) is added to every word \[i.e., nalguravumAy, selvumAy and so on\].
+- *pal vagaiyum parandha perumAn* – Even emperumAn who is most knowledgeable withdrew saying in SrI bhagavath gIthA 10.19 “*nAsthyanthO vistharasya mE* ” (there is no end to the full expansion of my wealth), while trying to explain his wealth; such wealth cannot be spoken by AzhwAr who is in the mood of loving devotion. Yet, he should speak at least a little bit. An entity is not seen without its attributes; he is not speaking mAyAvAdha philosophy which speaks about brahmam without any attributes, as in “*nirviSEsham vasthu*” (entity (brahmam) is devoid of any attributes). If that is the case \[i.e., entity is devoid of attributes\], there is no need for mOksha SAsthram (the sacred text which speaks about liberation \[which leads to eternal kainkaryam to bhagavAn\]). When accepting the existence of an entity, the attribute will only show the differentiation \[between this entity and others\]. When something becomes an attribute for an entity, the attribute cannot be explained unless it is considered as anyayOga vyavachchEdham (exclusive distinction – an attribute which is exclusively held by this entity) \[“rAma is the only archer” – this establishes the exclusive nature of archery in rAma\]; since all other entities are his \[emperumAn’s\] attributes, anyayOga vyavachchEdham is inapplicable; but, how can contrary attributes be present in a single entity? It is applicable as per ayOga vyavachchEdham (co-existing distinction) \[“rAma is archer only” – this implies, he is not the only archer, but archery is his main skill, and he will have other qualities as well\] and AzhwAr is setting out to enjoy such emperumAn. What is the purpose of his explaining such contrary attributes in him? That is to see him truly and enjoy him. For a prince, both his father’s grand assembly which is the enjoyable spot and the prison house are equally treated as “my father’s wealth”. AzhwAr’s meditation here \[in this samsAram\] is similar to that of the mukthAthmA’s (liberated souls) about the material realm. Though it is said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), for the mukthAthmA, this material realm is desirable when considered as bhagavAn’s wealth; for AzhwAr too, similar to mukthAthmAs, to have his views only based on the thinking that, this material realm is owned by bhagavAn, emperumAn removed his ignorance. When looked at it from own perspective, it is seen to be thyAjyam (given up); one will urge to give up this world where there is room for both knowledge and ignorance, and to reach the spiritual abode where there is no scope for ignorance.
+- *pal vagaiyum parandha perumAn* – emperumAn who is expanded in multifarious ways through his wealth.
+- *parandha perumAn ennai ALvAnai* – AzhwAr thinks that emperumAn has permeated everything to capture him; just as a town is rounded up to capture a single person.
+- *selvam malgu kudith thiruviNNagark kaNdEnE* – Like seeing an oasis in a desert.
+- *selvam malgu kudi* – thiruviNNagar which is having greatly opulent communities. As said in SrI rAmAyaNam bAla kANdam 18.28 “*lakshmaNO lakshmI sampanna:*” (lakshmaNa who is endowed with wealth of kainkaryam), like iLaiya perumAL (lakshmaNa) who had the same relationship with SrI rAma as SrI bharathAzhwAn, he served SrI rAma, while bharathAzhwAn could not – similar to such lakshmaNa.
+- *thiruviNNagark kaNdEnE* – Just as one gets food when/where he is hungry, AzhwAr enjoyed per his desire \[of seeing emperumAn\] right here \[in thiruviNNagar\], instead of assuming a different body, reaching a different \[spiritual\] abode and seeing emperumAn there. As said in periya thirumozhi 6.8.1 “*nAn senRu naRaiyUril kaNdEnE*” (I went to thirunaRaiyUr and saw the emperumAn there).
 </details>
 </details>
 </details>

@@ -245,30 +245,29 @@ In the first pASuram, AzhvAr advises us to give up attachment to everything else
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 Can we give up things which we are used to for a very long time?
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-Can we give up things which we are used to for a very long time? [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that when we understand their defects such as impermanence, etc., they can be easily given up.
+Can we give up things which we are used to for a very long time? nammAzhwAr says that when we understand their defects such as impermanence, etc., they can be easily given up.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, to facilitate the process of renunciation (giving up), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) identifies the impermanent nature of the aspects which are to be given up.
+Subsequently, to facilitate the process of renunciation (giving up), nammAzhwAr identifies the impermanent nature of the aspects which are to be given up.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-In the first pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) instructs everyone to give up all aspects other than bhagavath vishayam and surrender unto [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). When some one questions “You are asking us to give up worldly attachments. But we have been used to it since time immemorial. How we can we give them up now?”. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) replies through this pAsuram “when you understand the defects of the worldly aspects, they can be given up”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the first pAsuram, nammAzhwAr instructs everyone to give up all aspects other than bhagavath vishayam and surrender unto emperumAn. When some one questions “You are asking us to give up worldly attachments. But we have been used to it since time immemorial. How we can we give them up now?”. nammAzhwAr replies through this pAsuram “when you understand the defects of the worldly aspects, they can be given up”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-uyir – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul)  
+uyir – AthmA (soul)  
 man – filled with likeable aspects  
 AkkaigaL – bodies which are the cause for bondage  
 minnin – more than a lightning  
@@ -282,71 +281,39 @@ unnumin – meditate upon him
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) accepts many bodies (birth after birth) which are liked by him. But these bodies are so impermanent that they are not even having the permanent nature of a lightning which appears and disappears in a flash. Seeing this, you meditate upon the supreme lord who is the master.
+jIvAthmA accepts many bodies (birth after birth) which are liked by him. But these bodies are so impermanent that they are not even having the permanent nature of a lightning which appears and disappears in a flash. Seeing this, you meditate upon the supreme lord who is the master.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-AzhwAr says when one analyses and understands the impermanent nature of the body etc which are related to the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), then those impermanent aspects can be easily given up.
+AzhwAr says when one analyses and understands the impermanent nature of the body etc which are related to the jIvAthmA, then those impermanent aspects can be easily given up.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+Also, for the singular usage of uyir (jIvAthmA – soul) and plural usage of AkkaigaL (sarIram – bodies), periyavAchchAn piLLai quotes bhagavath gIthA 2.22 “*vAsAmsi jIrNAni*” slOkam, where emperumAn explains that just as a person acquires new clothes when the old ones are unusable, the AthmA too will acquire a new body when the old one becomes unusable (at the time of death). So, the same AthmA, continually acquires a new body birth after birth.
 
-Also, for the singular usage of uyir ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) – soul) and plural usage of AkkaigaL (sarIram – bodies), periyavAchchAn piLLai quotes bhagavath gIthA 2.22 “*vAsAmsi jIrNAni*” slOkam, where [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) explains that just as a person acquires new clothes when the old ones are unusable, the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) too will acquire a new body when the old one becomes unusable (at the time of death). So, the same [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), continually acquires a new body birth after birth.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *minnin nilaiyila* – In the case of lightning we, at the least, know
-  that it exists only for a moment. It is both insignificant and
-  impermanent. But, the body, even though impermanent, creates an
-  illusion in the mind that it is permanent and leads to all kinds of
-  troubles. Just like when someone places his hand on a snake thinking
-  that it resembles sandalwood paste which has beautiful fragrance,
-  coolness, softness etc and if he is informed that he is keeping his
-  hand on a snake, he cannot resist taking his hand away (seeing the
-  danger). Similarly, when the real defects of this temporary body (and
-  material realm) such as insignificance and impermanence are
-  highlighted, one can easily give it up.
-- *mannuyir AkkaigaL* – the bodies in which the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is well seated; it is also explained as the different bodies pursued
-  by the eternal
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  nampiLLai gives a beautiful example – “*thiRandhu kidandha vAsalgaL
-  thORum nuzhaindhu thiriyum padhArththam pOlEyiRE ivan thirivadhu*”
-  (Just like a dog that will enter into any house that has an open door
-  and come out,
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  enters so many bodies through the cycle of birth and death). Here, the
-  usage of
-  singular [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is considered as a representative for all
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  which pursue many bodies.
-- *ennum idaththu* – the defects are so much – even more than
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  auspicious qualities.
-- nIrE – you can understand it just by observing yourself (since the
-  impermanence is quite obvious). There is no need for pramANam
-  (sAsthram, etc) or AchArya upadhEsam (instructions from an AchArya) to
-  understand this.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *minnin nilaiyila* – In the case of lightning we, at the least, know that it exists only for a moment. It is both insignificant and impermanent. But, the body, even though impermanent, creates an illusion in the mind that it is permanent and leads to all kinds of troubles. Just like when someone places his hand on a snake thinking that it resembles sandalwood paste which has beautiful fragrance, coolness, softness etc and if he is informed that he is keeping his hand on a snake, he cannot resist taking his hand away (seeing the danger). Similarly, when the real defects of this temporary body (and material realm) such as insignificance and impermanence are highlighted, one can easily give it up.
+- *mannuyir AkkaigaL* – the bodies in which the AthmA is well seated; it is also explained as the different bodies pursued by the eternal jIvAthmA. nampiLLai gives a beautiful example – “*thiRandhu kidandha vAsalgaL thORum nuzhaindhu thiriyum padhArththam pOlEyiRE ivan thirivadhu*” (Just like a dog that will enter into any house that has an open door and come out, AthmA enters so many bodies through the cycle of birth and death). Here, the usage of singular AthmA is considered as a representative for all AthmAs which pursue many bodies.
+- *ennum idaththu* – the defects are so much – even more than bhagavAn‘s auspicious qualities.
+- nIrE – you can understand it just by observing yourself (since the impermanence is quite obvious). There is no need for pramANam (sAsthram, etc) or AchArya upadhEsam (instructions from an AchArya) to understand this.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. Subsequently, to facilitate the process of renunciation (giving up), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) identifies the transient nature of the aspects which are to be given up.
+Second pAsuram. Subsequently, to facilitate the process of renunciation (giving up), nammAzhwAr identifies the transient nature of the aspects which are to be given up.
 
 *minnin nilaiyila mannuyir AkkaigaL*  
 *ennum idaththu iRai unnumin nIrE*
 
-[jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) accepts many bodies (birth after birth) which are liked by him. But these bodies are so transient that they are not even having the brief life of a lightning which appears and disappears in a flash. Seeing this, you meditate upon the supreme lord who is the master.
+jIvAthmA accepts many bodies (birth after birth) which are liked by him. But these bodies are so transient that they are not even having the brief life of a lightning which appears and disappears in a flash. Seeing this, you meditate upon the supreme lord who is the master.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

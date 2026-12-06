@@ -165,25 +165,24 @@ Me Your grace evades and this my mind does pain.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, after [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) called out to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he was with great distress and still emperumAn did not arrive; he feels pained thinking “is he not having the quality of protecting those who are without means and anguished?”
+In the third pAsuram, after AzhwAr called out to see emperumAn, he was with great distress and still emperumAn did not arrive; he feels pained thinking “is he not having the quality of protecting those who are without means and anguished?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -226,43 +225,21 @@ I am calling out for you, being without refuge and having such relationship with
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *azhaikkinRa adi nAyEn …* – Being unqualified and inferior, I am still
-  calling out for you due to my distress. He cannot avoid calling out
-  for him, due to the taste towards him. But if he attains, he thinks he
-  will cause disrepute to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). A
-  dog will reveal its desire to its owner by its tail only; if the tail
-  is small, it will be difficult to inform its thoughts; similarly, my
-  heart is paining here. With this,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that his sorrow is beyond words. Also implies that though AzhwAr is
-  not having any means, he is still desiring for emperumAn.
-- *mazhaikku …* – Oh one who protected the cowherds and the cows by
-  seeing their distress as the reason, when indhra rained hail!
-- *pizhaikkinRadhu aruL enRu pEdhuRuvanE* –
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
-  mercifully explains “I am worried ‘you are going to lose your great
-  quality of protecting everyone by not help me’ “.
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
-  mercifully heard that and said – the meaning is nice; but, it does not
-  fit [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  current state of mind; hence AzhwAr is saying “I am worried thinking
-  ‘Am I outside this great quality of lifting the hill to protect the
-  cows and cowherds from getting affected by the rain?’ “
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *azhaikkinRa adi nAyEn …* – Being unqualified and inferior, I am still calling out for you due to my distress. He cannot avoid calling out for him, due to the taste towards him. But if he attains, he thinks he will cause disrepute to emperumAn. A dog will reveal its desire to its owner by its tail only; if the tail is small, it will be difficult to inform its thoughts; similarly, my heart is paining here. With this, AzhwAr is saying that his sorrow is beyond words. Also implies that though AzhwAr is not having any means, he is still desiring for emperumAn.
+- *mazhaikku …* – Oh one who protected the cowherds and the cows by seeing their distress as the reason, when indhra rained hail!
+- *pizhaikkinRadhu aruL enRu pEdhuRuvanE* – ALavandhAr mercifully explains “I am worried ‘you are going to lose your great quality of protecting everyone by not help me’ “. emperumAnAr mercifully heard that and said – the meaning is nice; but, it does not fit AzhwAr‘s current state of mind; hence AzhwAr is saying “I am worried thinking ‘Am I outside this great quality of lifting the hill to protect the cows and cowherds from getting affected by the rain?’ “
 </details>
 </details>
 </details>

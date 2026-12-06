@@ -294,25 +294,24 @@ ivaiyum avaiyum uvaiyum ivarum avarum uvarum yavaiyum yavarum tannuLLE Agiyum Ak
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted saying that kaNNan emperumAn who is the cause of the creation etc of the universe, being the sustainer of all by being the antharAthmA (in-dwelling super-soul) in everything, being sriya:pathi (spouse of srI mahAlakshmi), being a great enjoyer, being his lord, mercifully arrives in his vicinity to give him the pleasure of being together with emperumAn.
+In the first pAsuram – AzhwAr becomes delighted saying that kaNNan emperumAn who is the cause of the creation etc of the universe, being the sustainer of all by being the antharAthmA (in-dwelling super-soul) in everything, being sriya:pathi (spouse of srI mahAlakshmi), being a great enjoyer, being his lord, mercifully arrives in his vicinity to give him the pleasure of being together with emperumAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that srIman nArAyaNan who is the most supreme due to his being the cause of everything and being the in-dwelling soul of everything, who is most easily approachable, arrives in his vicinity.
+In the first pAsuram – AzhwAr says that srIman nArAyaNan who is the most supreme due to his being the cause of everything and being the in-dwelling soul of everything, who is most easily approachable, arrives in his vicinity.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-First pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the cause of creation etc, who is the in-dwelling soul of everything, could not leave his vicinity. For AzhwAr, enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s qualities and his wealth are not different from each other (Here AzhwAr is enjoying various aspects of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s creation in this material realm also). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is recollecting the aspect he enjoyed in great detail in [first decad](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/) (in [1.1.4 “*nAm avan*“](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-4-nam-avan/) pAsuram) and is enjoying the same in brief here.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – AzhwAr says that kaNNan emperumAn who is the cause of creation etc, who is the in-dwelling soul of everything, could not leave his vicinity. For AzhwAr, enjoying bhagavAn‘s qualities and his wealth are not different from each other (Here AzhwAr is enjoying various aspects of bhagavAn‘s creation in this material realm also). AzhwAr is recollecting the aspect he enjoyed in great detail in first decad (in 1.1.4 “*nAm avan*“ pAsuram) and is enjoying the same in brief here.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -337,96 +336,37 @@ sUzhal uLAn – present in the surroundings
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who creates, protects and annihilates (consuming) all the achEthanas (insentientn entities) and chEthanas (sentient entities), being the in-dwelling soul of everything, being the supremely independent cause of everything, being the lord, showed his easy approachability in the form of krishNa, being a great enjoyer, having given me great joy, is in my surroundings along with srI mahAlakshmi.
+bhagavAn who creates, protects and annihilates (consuming) all the achEthanas (insentientn entities) and chEthanas (sentient entities), being the in-dwelling soul of everything, being the supremely independent cause of everything, being the lord, showed his easy approachability in the form of krishNa, being a great enjoyer, having given me great joy, is in my surroundings along with srI mahAlakshmi.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ivaiyum avaiyum …* – Collectively identifying achEthana (insentient)
-  and chEthana (sentient) entities which/who are near, far and
-  in-between.
-- *thannuLLE Agiyum* – As explained in chAndhOgya upanishath 6.2.1
-  “*sadhEva*” (sath/truth alone) – Out of his own will,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  bearing
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  to ensure the sustenance of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-- *Akkiyum* – As explained in thaiththirIya upanishath “*bahu syAm*”
-  (let me become many), separating the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  from him and make them eligible to be distinguished, by their names
-  and forms.
-- *kAkkum* – Mercifully protecting those entities which are were created
-  \[creation means transformation from subtle form to gross form\].
-- *avaiyuL thanimudhal* –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  presence as
-  [antharAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (in-dwelling soul) is that which gives the chEthanas (sentients)
-  eligibility for pravruththi (action) and nivruththi (inaction). Isn’t
-  that already explained as part of “*Akkiyum*” (srushti)? “*Akkiyum*”
-  explains thaiththirIya upanishath “*thadanupravisya*” –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  entering into them (being present in them) as antharyAmi, to establish
-  their identity and to acquire a name. Here,  the state of bhagavAn
-  being the antharyAmi, which means all words identifying the entity
-  (chEthana/achEthana) will lead up to the antharyAmi
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)),
-  is explained.
-- *emmAn* – He made me fully exist for him by showing his preference
-  towards his own wealth.
-- *kaNNapirAn –* Such
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is krishNa and he bestows great favours being visible in front of us.
-- *en amudham* – Unlike the amrutham which was retrieved by churning
-  milky ocean (thiruppARkadal) which expects its consumer to have big
-  qualifications (like being a dhEvathA etc), my amrutham
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  is easily approachable by all.
-- *suvaiyan* – That amrutham cannot be enjoyer (it can only be enjoyed
-  by others). But
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is a parama-rasika (great enjoyer).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ivaiyum avaiyum …* – Collectively identifying achEthana (insentient) and chEthana (sentient) entities which/who are near, far and in-between.
+- *thannuLLE Agiyum* – As explained in chAndhOgya upanishath 6.2.1 “*sadhEva*” (sath/truth alone) – Out of his own will, bhagavAn bearing jIvAthmA to ensure the sustenance of jIvAthmA.
+- *Akkiyum* – As explained in thaiththirIya upanishath “*bahu syAm*” (let me become many), separating the jIvAthmAs from him and make them eligible to be distinguished, by their names and forms.
+- *kAkkum* – Mercifully protecting those entities which are were created \[creation means transformation from subtle form to gross form\].
+- *avaiyuL thanimudhal* – bhagavAn‘s presence as antharAthmA (in-dwelling soul) is that which gives the chEthanas (sentients) eligibility for pravruththi (action) and nivruththi (inaction). Isn’t that already explained as part of “*Akkiyum*” (srushti)? “*Akkiyum*” explains thaiththirIya upanishath “*thadanupravisya*” – bhagavAn‘s entering into them (being present in them) as antharyAmi, to establish their identity and to acquire a name. Here,  the state of bhagavAn being the antharyAmi, which means all words identifying the entity (chEthana/achEthana) will lead up to the antharyAmi (emperumAn), is explained.
+- *emmAn* – He made me fully exist for him by showing his preference towards his own wealth.
+- *kaNNapirAn –* Such bhagavAn is krishNa and he bestows great favours being visible in front of us.
+- *en amudham* – Unlike the amrutham which was retrieved by churning milky ocean (thiruppARkadal) which expects its consumer to have big qualifications (like being a dhEvathA etc), my amrutham (bhagavAn) is easily approachable by all.
+- *suvaiyan* – That amrutham cannot be enjoyer (it can only be enjoyed by others). But bhagavAn is a parama-rasika (great enjoyer).
 
 The reason for his enjoying attitude is highlighted:
 
-- *thiruvin maNALan* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s amrutham
-  (nectar) is a (divine) couple \[srI mahAlakshmi and srIman
-  nArAyaNan\].
-- *ennudaich chUzhaluLAnE* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is inseparable from [periya
-  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) as
-  explained in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will not
-  leave
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  even for a moment – thAyAr’s words), approached me as if it is a great
-  benefit for him to be in my vicinity. As explained in srI rAmAyaNam
-  kishkinthA kANdam 4.21 “*yasya prasAdhE sathatham prasIdhEyurimA:
-  prajA: \| sa rAmO vAnarEndhrasya prasAdhamabhikAnkshathE \|\|*” (That
-  srI rAma whose blessings which keep the residents of ayOdhyA with
-  pure-heart, was looking for sugrIva’s blessings out of his pure-heart)
-  and srI rAmAyaNam kishkinthA kANdam 4.18 “… *lOkanAtha: purA bhUthvA
-  sugrIvam nAthamichchthi*” (though he is the ancient master of all of
-  universe, he desires to have sugrIva as his master), such great
-  emperumAn would not want to let go of me and constantly stays in my
-  vicinity.
+- *thiruvin maNALan* – AzhwAr‘s amrutham (nectar) is a (divine) couple \[srI mahAlakshmi and srIman nArAyaNan\].
+- *ennudaich chUzhaluLAnE* – emperumAn who is inseparable from periya pirAttiyAr as explained in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will not leave emperumAn even for a moment – thAyAr’s words), approached me as if it is a great benefit for him to be in my vicinity. As explained in srI rAmAyaNam kishkinthA kANdam 4.21 “*yasya prasAdhE sathatham prasIdhEyurimA: prajA: \| sa rAmO vAnarEndhrasya prasAdhamabhikAnkshathE \|\|*” (That srI rAma whose blessings which keep the residents of ayOdhyA with pure-heart, was looking for sugrIva’s blessings out of his pure-heart) and srI rAmAyaNam kishkinthA kANdam 4.18 “… *lOkanAtha: purA bhUthvA sugrIvam nAthamichchthi*” (though he is the ancient master of all of universe, he desires to have sugrIva as his master), such great emperumAn would not want to let go of me and constantly stays in my vicinity.
 </details>
 </details>
 </details>

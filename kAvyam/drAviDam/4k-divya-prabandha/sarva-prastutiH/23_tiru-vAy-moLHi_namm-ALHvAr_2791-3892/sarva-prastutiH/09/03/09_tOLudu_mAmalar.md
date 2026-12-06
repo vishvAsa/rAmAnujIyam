@@ -166,27 +166,26 @@ The Lord refutes the stand taken by the Āḻvār, in the preceding song, that o
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I surrender unto your divine feet, as said in ‘*anyath pUrNAth apAm kumbAth’,* as you become pleased easily even by the favourable attitude of the one who surrendered, it is difficult to perform any service for you due to your simplicity”.
+In the ninth pAsuram, AzhwAr says “Even if I surrender unto your divine feet, as said in ‘*anyath pUrNAth apAm kumbAth’,* as you become pleased easily even by the favourable attitude of the one who surrendered, it is difficult to perform any service for you due to your simplicity”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
-
-Alternatively – some explain “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking about his disqualification in these three pAsurams \[8, 9, 10\]”; but that is not there for AzhwAr after thiruvAimozhi 8.8 “*kaNgaL sivandhu*“. Some others explain “AzhwAr is speaking about the upAya bhAvam (being the means) of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), where praying to him to attain something, is itself considered superfluous \[he will do even without praying\]”. These are not the focus here. Our AchAryas explain this as “AzhwAr speaking about emperumAn’s Seela guNam (simplicity) which will make one melt in his presence and hence one will not be able to serve him properly”.
+Alternatively – some explain “AzhwAr is speaking about his disqualification in these three pAsurams \[8, 9, 10\]”; but that is not there for AzhwAr after thiruvAimozhi 8.8 “*kaNgaL sivandhu*“. Some others explain “AzhwAr is speaking about the upAya bhAvam (being the means) of emperumAn, where praying to him to attain something, is itself considered superfluous \[he will do even without praying\]”. These are not the focus here. Our AchAryas explain this as “AzhwAr speaking about emperumAn’s Seela guNam (simplicity) which will make one melt in his presence and hence one will not be able to serve him properly”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,33 +222,21 @@ Since it is superfluous to think “we will set out to worship you by gathering 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thozhudhu …* – When we think “Let us offer praiseworthy flower etc,
-  serve him and seek uplifting”, doesn’t your simplicity make such
-  efforts look superfluous? You are as explained in mahAbhAratham
-  udhyOga parvam 89.13 “*anyath pUrNAth apAm kumbAth*” (krishNa does not
-  desire for anything more than a pot filled with water).
-- *Adhalin* – Since you are ultimately simple. Instead of having the
-  fault of “being difficult to worship”, you are having the natural
-  greatness of being easily worshippable. Oh one who is being united
-  with AdhiSEsha due to such simplicity!
-- *thazhuvum ARu aRiyEn* – I don’t know the means to unite with your
-  divine feet. Due to my weakness, it is difficult to reach first; even
-  if I reach, I will be unable to do any service, thinking about your
-  ultimate simplicity.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thozhudhu …* – When we think “Let us offer praiseworthy flower etc, serve him and seek uplifting”, doesn’t your simplicity make such efforts look superfluous? You are as explained in mahAbhAratham udhyOga parvam 89.13 “*anyath pUrNAth apAm kumbAth*” (krishNa does not desire for anything more than a pot filled with water).
+- *Adhalin* – Since you are ultimately simple. Instead of having the fault of “being difficult to worship”, you are having the natural greatness of being easily worshippable. Oh one who is being united with AdhiSEsha due to such simplicity!
+- *thazhuvum ARu aRiyEn* – I don’t know the means to unite with your divine feet. Due to my weakness, it is difficult to reach first; even if I reach, I will be unable to do any service, thinking about your ultimate simplicity.
 </details>
 </details>
 </details>

@@ -170,25 +170,24 @@ As a matter of fact, the Lord’s attachment to the Gnostic’s (Jñāni’s) ph
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I remain contented having determined that no one can separate sarvESvaran who is residing in my heart, from me”.
+In the fourth pAsuram, AzhwAr says “I remain contented having determined that no one can separate sarvESvaran who is residing in my heart, from me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,55 +219,25 @@ I have placed his divine feet on my head; the protector of all who is mercifully
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thalai mEl punaindhEn saraNangaL* – I got to decorate my head with
-  those divine feet which are said in thirukkuRundhAndagam 6 as “*amarar
-  sennippUvinai*” (the divine feet borne by nithyasUris on their heads).
-  Instead of just praying to have them, I got to keep those divine feet
-  on my head.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thalai mEl punaindhEn saraNangaL* – I got to decorate my head with those divine feet which are said in thirukkuRundhAndagam 6 as “*amarar sennippUvinai*” (the divine feet borne by nithyasUris on their heads). Instead of just praying to have them, I got to keep those divine feet on my head.
 
 Now, AzhwAr is explaining the efforts of emperumAn to facilitate AzhwAr getting this result; emperumAn performed penance staying in the beautiful pond \[deluge\] as said in periya thirumadal “*vaN thadaththin uL kidandhum*” to facilitate the AzhwAr getting this result.
 
-- *Alin ilai mEl thuyinRAn* – He did not see many who would pursue
-  bhagavAn to attain the result; he thought of engaging in an activity
-  which will become famous; we have not seen anyone who would reject
-  this. After becoming satisfied with such stay on the banyan leaf, he
-  descended along with the nithyasUris to thirumalai and stood there;
-  after becoming satisfied with that also, he arrived and entered
-  AzhwAr’s heart; since there is no one to reject him here, he stood
-  there like a plant/tree. emperumAn entered AzhwAr’s heart as said in
-  [mUnRAm thiruvandhAdhi
-  76](https://divyaprabandham.koyil.org/index.php/2018/05/munram-thiruvandhadhi-76/)
-  “*poruppidaiyE ninRum punal kuLiththum*” (standing on the hilltop and
-  taking bath in the river). He did as said in periyAzhwAr thirumozhi
-  5.4.9 “*panikkadalil paLLi kOLaip pazhaga vittu Odi vandhu en manak
-  kadalil vAzha valla*” (giving up the reclining posture on the
-  AdhiSEsha in kshIrAbdhi, he came running to the ocean of my heart).
-  Such emperumAn.
-- *nilai pErkkal AgAmai* – I tried in many ways to drive him out, but he
-  did not listen to that.
-- *nichchiththirundhEn* – I remained as said in thaiththirIya upanishath
-  “*na bibhEthi*” (need not be afraid). When emperumAn’s nature is
-  known, there is nothing wrong for the AthmA to remain fearless.
-  thaiththirIya upanishath says “*Anandham brahmaNO vidhvAn nabibhEthi
-  kuthaSchana ithi*” – After knowing that one’s sorrow will be drowned
-  in his bliss, there is nothing wrong in saying that one’s sorrow will
-  be eliminated. *kuthaSchana* – one need not fear for mistakes
-  committed knowingly \[Though such surrendered person will not commit
-  mistakes knowingly\].
+- *Alin ilai mEl thuyinRAn* – He did not see many who would pursue bhagavAn to attain the result; he thought of engaging in an activity which will become famous; we have not seen anyone who would reject this. After becoming satisfied with such stay on the banyan leaf, he descended along with the nithyasUris to thirumalai and stood there; after becoming satisfied with that also, he arrived and entered AzhwAr’s heart; since there is no one to reject him here, he stood there like a plant/tree. emperumAn entered AzhwAr’s heart as said in mUnRAm thiruvandhAdhi 76 “*poruppidaiyE ninRum punal kuLiththum*” (standing on the hilltop and taking bath in the river). He did as said in periyAzhwAr thirumozhi 5.4.9 “*panikkadalil paLLi kOLaip pazhaga vittu Odi vandhu en manak kadalil vAzha valla*” (giving up the reclining posture on the AdhiSEsha in kshIrAbdhi, he came running to the ocean of my heart). Such emperumAn.
+- *nilai pErkkal AgAmai* – I tried in many ways to drive him out, but he did not listen to that.
+- *nichchiththirundhEn* – I remained as said in thaiththirIya upanishath “*na bibhEthi*” (need not be afraid). When emperumAn’s nature is known, there is nothing wrong for the AthmA to remain fearless. thaiththirIya upanishath says “*Anandham brahmaNO vidhvAn nabibhEthi kuthaSchana ithi*” – After knowing that one’s sorrow will be drowned in his bliss, there is nothing wrong in saying that one’s sorrow will be eliminated. *kuthaSchana* – one need not fear for mistakes committed knowingly \[Though such surrendered person will not commit mistakes knowingly\].
 </details>
 </details>
 </details>

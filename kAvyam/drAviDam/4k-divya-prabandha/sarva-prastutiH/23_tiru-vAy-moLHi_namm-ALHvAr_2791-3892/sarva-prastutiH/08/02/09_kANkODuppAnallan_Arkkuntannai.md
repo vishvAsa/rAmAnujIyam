@@ -185,25 +185,24 @@ Earth, Svarga and all, which He did span and pervade.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mothers say “If you are determined like this, will you not lose everything you have?” and she says “Already I have lost my femininity and shyness; what is there to lose anymore?”
+In the ninth pAsuram, parAnguSa nAyaki‘s mothers say “If you are determined like this, will you not lose everything you have?” and she says “Already I have lost my femininity and shyness; what is there to lose anymore?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,61 +256,30 @@ emperumAn does not manifest himself to be seen by even the most knowledgeable on
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kAN koduppAn allan Arkkum thannai* – He is of such nature that he
-  will not show himself to those who try to see him with their own
-  efforts, even if they are most knowledgeable.
-- *kai sey …* – Showing his beautiful alms seeking dwarf form which is
-  beyond creation. mAyam thannAl – kruthrima (deceit). Here the deceit
-  is – arriving as a mendicant while he is the lord of spiritual and
-  material realms, making himself as a seeker of alms while he is the
-  lord of SrI mahAlakshmi and showing small feet, but measuring the
-  world with large feet.
-- *kai seyappAladhAna kOla vadivu* – Having a form which is having
-  beauty beyond creation. Implying natural beauty. Alternatively,
-  implying that it is like a beautiful art which acquired life.
-- *mAN kuRaL vadivu* – Being a prideless alms seeker with a beautiful
-  vAmana form.
-- *kOla vadivu* – The form which was assumed by emperumAn to minimize
-  his greatness, is in itself so great that one would seek to ward off
-  evil eyes.
-- *kAtti* – Manifesting the natural alms seeking dwarf form to mahAbali
-  to deceive him.
-- *maNNum viNNum niRaiya malarndha* – Grew out to fill all the worlds
-  immediately after receiving the water in his hands.
-- *sEN sudarth thOLgaL pala thazhaiththa* – Having well grown, many
-  shoulders which resemble well-branched kalpatharu (wish fulfilling
-  celestial tree).
-- *dhEva pirARku* – One who became the benefactor for dhEvas (celestial
-  entities) by redeeming the kingdom which was lost by indhra.
-- *en niRaivinOdu nAN koduththEn* – I lost two kingdoms \[femininity and
-  shyness\]. indhra regained his kingdom. mahAbali manifested his
-  generosity. But I lost my obedience and shyness which are my great
-  wealth.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAN koduppAn allan Arkkum thannai* – He is of such nature that he will not show himself to those who try to see him with their own efforts, even if they are most knowledgeable.
+- *kai sey …* – Showing his beautiful alms seeking dwarf form which is beyond creation. mAyam thannAl – kruthrima (deceit). Here the deceit is – arriving as a mendicant while he is the lord of spiritual and material realms, making himself as a seeker of alms while he is the lord of SrI mahAlakshmi and showing small feet, but measuring the world with large feet.
+- *kai seyappAladhAna kOla vadivu* – Having a form which is having beauty beyond creation. Implying natural beauty. Alternatively, implying that it is like a beautiful art which acquired life.
+- *mAN kuRaL vadivu* – Being a prideless alms seeker with a beautiful vAmana form.
+- *kOla vadivu* – The form which was assumed by emperumAn to minimize his greatness, is in itself so great that one would seek to ward off evil eyes.
+- *kAtti* – Manifesting the natural alms seeking dwarf form to mahAbali to deceive him.
+- *maNNum viNNum niRaiya malarndha* – Grew out to fill all the worlds immediately after receiving the water in his hands.
+- *sEN sudarth thOLgaL pala thazhaiththa* – Having well grown, many shoulders which resemble well-branched kalpatharu (wish fulfilling celestial tree).
+- *dhEva pirARku* – One who became the benefactor for dhEvas (celestial entities) by redeeming the kingdom which was lost by indhra.
+- *en niRaivinOdu nAN koduththEn* – I lost two kingdoms \[femininity and shyness\]. indhra regained his kingdom. mahAbali manifested his generosity. But I lost my obedience and shyness which are my great wealth.
 - *ini en kodukkEn* – What more can I give now?
-- *ennudai nannudhal nangaimIrgAL* – Since you don’t realise my
-  suffering, you can remain beautiful, with complete femininity and can
-  also advice me. Previously in the fourth pAsuram she said “*ini en
-  kodukkEn?*“; what is the difference between her statement here and
-  there? There, she lost herself to emperumAn’s presence on periya
-  thiruvadi and his holding the divine chakra in his hand, became
-  attached to mAyakkUththan emperumAn and went to unite with him, but
-  did not get that and hence felt lost there; here she is saying that
-  she lost herself to SrI vAmana’s beauty and simplicity and lost
-  everything like mahAbali.
+- *ennudai nannudhal nangaimIrgAL* – Since you don’t realise my suffering, you can remain beautiful, with complete femininity and can also advice me. Previously in the fourth pAsuram she said “*ini en kodukkEn?*“; what is the difference between her statement here and there? There, she lost herself to emperumAn’s presence on periya thiruvadi and his holding the divine chakra in his hand, became attached to mAyakkUththan emperumAn and went to unite with him, but did not get that and hence felt lost there; here she is saying that she lost herself to SrI vAmana’s beauty and simplicity and lost everything like mahAbali.
 </details>
 </details>
 </details>

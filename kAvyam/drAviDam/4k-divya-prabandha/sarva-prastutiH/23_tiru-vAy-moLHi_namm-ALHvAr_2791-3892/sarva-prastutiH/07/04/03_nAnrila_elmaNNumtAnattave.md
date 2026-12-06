@@ -161,25 +161,24 @@ The Lord incarnated as the Great Boar, slew the demon Hiraṇyākṣa (the golde
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is reminiscing the incarnation of mahAvarAha (great boar).
+In the third pAsuram, AzhwAr is reminiscing the incarnation of mahAvarAha (great boar).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -215,58 +214,31 @@ At the time when earth was submerged in the deluge, emperumAn, the great benefac
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAnRila Ezh maNNum thAnaththavE* – Picking up the seven lands without
-  shaking. While picking up mother earth, who has seven islands within
-  her, he picks them up without shaking and places them in their
-  original location. While performing great tasks, he does it without
-  any deficiency as before, with everything continuing to happen as
-  usual. As the one who is the support is present, they will not have
-  any worries. The seven islands did not shake, and went back to their
-  location.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAnRila Ezh maNNum thAnaththavE* – Picking up the seven lands without shaking. While picking up mother earth, who has seven islands within her, he picks them up without shaking and places them in their original location. While performing great tasks, he does it without any deficiency as before, with everything continuing to happen as usual. As the one who is the support is present, they will not have any worries. The seven islands did not shake, and went back to their location.
 - *pinnum* – Further.
-- *nAnRila Ezh malai thAnaththavE* – The seven main mountains which
-  appear to be nailed on earth, went back to their original location.
-  There was not even a small damage for the mountains. The reason for
-  repeatedly saying “pinnum” with each situation, is to imply “emperumAn
-  could have just any one of those! But he did all of these”.
-- *nAnRila Ezh kadal thAnaththavE* – We could say due to their hard
-  nature, the mountains remained in tact; but these \[oceans\] do not
-  have that hardness; water is a fluid matter; he placed them in such a
-  manner that even the oceans went back to their exact previous
-  location. It is implied “The hardness in the mountain and the fluid
-  nature of the water are irrelevant; whatever he wills, that is what
-  will happen”.
+- *nAnRila Ezh malai thAnaththavE* – The seven main mountains which appear to be nailed on earth, went back to their original location. There was not even a small damage for the mountains. The reason for repeatedly saying “pinnum” with each situation, is to imply “emperumAn could have just any one of those! But he did all of these”.
+- *nAnRila Ezh kadal thAnaththavE* – We could say due to their hard nature, the mountains remained in tact; but these \[oceans\] do not have that hardness; water is a fluid matter; he placed them in such a manner that even the oceans went back to their exact previous location. It is implied “The hardness in the mountain and the fluid nature of the water are irrelevant; whatever he wills, that is what will happen”.
 
 When asked “Do they all remain in tact in this manner, when he protects them carefully?”, he says,
 
-- *UnRi idhandhu eyiRRil koNda nALE* – Piercing the earth with his tusk
-  fully, taking it out of the wall of the universe and lifting it up,
-  and while lifting it up with his tusk \[these entities were not
-  disturbed even a little bit\]. When he sets out to protect them
-  properly as said in periya thirumozhi 3.4.3 “*maNNellAm idandheduththu
-  madhangaL seydhu*” (digging out the earth and lifting it up and
-  performing wild acts), would they miss out \[on his protection\]? Both
-  immovable objects and movable objects went back to their original
-  positions.
+- *UnRi idhandhu eyiRRil koNda nALE* – Piercing the earth with his tusk fully, taking it out of the wall of the universe and lifting it up, and while lifting it up with his tusk \[these entities were not disturbed even a little bit\]. When he sets out to protect them properly as said in periya thirumozhi 3.4.3 “*maNNellAm idandheduththu madhangaL seydhu*” (digging out the earth and lifting it up and performing wild acts), would they miss out \[on his protection\]? Both immovable objects and movable objects went back to their original positions.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is reminiscing the incarnation of mahAvarAha (great boar).
+Third pAsuram. AzhwAr is reminiscing the incarnation of mahAvarAha (great boar).
 
 *nAnRila Ezh maNNum thAnaththavE pinnum*  
 *nAnRila Ezh malai thAnaththavE pinnum*  

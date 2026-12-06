@@ -159,25 +159,24 @@ That the Lord is most easily accessible to the devout and much beyond the reach 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart desires to see the divine feet of [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is naturally inclined towards being with his devotees”.
+In the fifth pAsuram, AzhwAr says “My heart desires to see the divine feet of sarvESvara who is naturally inclined towards being with his devotees”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -207,49 +206,31 @@ karudhum – is thinking.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the lord who destroys the enemies and who gives joy to nithyasUris who have no enemies, who first created brahmA, is mercifully resting on the serpernt mattress which has stripes and radiance; my intellect is thinking to see the divine feet of such emperumAn. kariyAnai is shortened as kariyAn. kariyAnthanai is also an accepted way of reciting \[in place of kariyAn kazhal\].
+emperumAn being the lord who destroys the enemies and who gives joy to nithyasUris who have no enemies, who first created brahmA, is mercifully resting on the serpernt mattress which has stripes and radiance; my intellect is thinking to see the divine feet of such emperumAn. kariyAnai is shortened as kariyAn. kariyAnthanai is also an accepted way of reciting \[in place of kariyAn kazhal\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ammAnai* –
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *amarar pirAnai* – The benefactor who reveals himself to nithyasUris
-  and lets them to enjoy him.
-- *periyAnai* – Their svarUpa (nature), sthithi (existence) are at his
-  disposal and he cannot be conceived by them \[fully\].
-- *piramanai mun padaiththAnai* – One who is the father of chathurmukha
-  (brahmA), “*ari Aya”* (as narasimha) should be recited after these. In
-  the created world, when prahlAdhAzhwAn vowed \[for the presence of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  the pillar\], immediately, emperumAn incarnated, transforming himself
-  \[into a lion-human form\]
-- *vari vAL …* – Not only he helps his devotees, he is also naturally
-  inclined towards being together with them.
-- *vari vAL aravu* – The serpent which has beauty and radiance. vari –
-  beauty.
-- *kariyAn* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  mercifully rests just as a dark cloud is resting on whitish
-  complexioned thiruvananthAzhwAn.
-- *kANak karudhum karuththE* – My mind was eager to see. It is desiring
-  to see his divine feet which are having contrasting complexion \[red
-  colour\] to his divine form \[black colour\] which in turn is having
-  contrasting complexion \[white colour\] of the mattress.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ammAnai* – sarvESvara.
+- *amarar pirAnai* – The benefactor who reveals himself to nithyasUris and lets them to enjoy him.
+- *periyAnai* – Their svarUpa (nature), sthithi (existence) are at his disposal and he cannot be conceived by them \[fully\].
+- *piramanai mun padaiththAnai* – One who is the father of chathurmukha (brahmA), “*ari Aya”* (as narasimha) should be recited after these. In the created world, when prahlAdhAzhwAn vowed \[for the presence of emperumAn in the pillar\], immediately, emperumAn incarnated, transforming himself \[into a lion-human form\]
+- *vari vAL …* – Not only he helps his devotees, he is also naturally inclined towards being together with them.
+- *vari vAL aravu* – The serpent which has beauty and radiance. vari – beauty.
+- *kariyAn* – emperumAn mercifully rests just as a dark cloud is resting on whitish complexioned thiruvananthAzhwAn.
+- *kANak karudhum karuththE* – My mind was eager to see. It is desiring to see his divine feet which are having contrasting complexion \[red colour\] to his divine form \[black colour\] which in turn is having contrasting complexion \[white colour\] of the mattress.
 </details>
 </details>
 </details>

@@ -210,25 +210,24 @@ Mention of the Lord’s resplendent feet, in the preceding song, set the Āḻv�
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) pacifies his heart which is longing, with grief, thinking about the enjoyable nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine feet saying “if we, who are unqualified, desire for him, is there any benefit in that?”.
+In seventh pAsuram – AzhwAr pacifies his heart which is longing, with grief, thinking about the enjoyable nature of emperumAn‘s divine feet saying “if we, who are unqualified, desire for him, is there any benefit in that?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though the all pervading [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is easily approachable, if we have no means to attain the goal, can we attain him?”.
+Subsequently, AzhwAr says “Though the all pervading emperumAn is easily approachable, if we have no means to attain the goal, can we attain him?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram. On thinking about the enjoyable nature of the divine feet on reciting “*nin naRpoRchOdhiththAL*” (your beautiful enjoyable radiant divine feet), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s divine heart starts longing for it with great grief; seeing that, AzhwAr says “Without knowing your nature, if you desire for something good, would you achieve it?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. On thinking about the enjoyable nature of the divine feet on reciting “*nin naRpoRchOdhiththAL*” (your beautiful enjoyable radiant divine feet), AzhwAr‘s divine heart starts longing for it with great grief; seeing that, AzhwAr says “Without knowing your nature, if you desire for something good, would you achieve it?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,53 +261,24 @@ Oh heart! We are having the routine of always grieving (due to desire for the go
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *engyAnRum …* – What is the use even if cry greatly life after life?
-- *nenjE!* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  says to his heart “Don’t you know you? Previously, were you not always
-  the cause for bondage?” and the heart replies “But, why should we not
-  attain the goal? Is a slightly favourable attitude \[towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-  sufficient to attain the goal?”.
-- *mey gyAnam inRi vinaiy iyal piRappu azhundhi* – Isn’t this our
-  previous state? We don’t have true knowledge. As said in SrIvishNu
-  purANam 6.5.87 “*thadhgyAnam agyAnamathO ‘nyadhuktham*” (that
-  knowledge which leads to brahmam is true knowledge, all other
-  knowledge are as good as ignorance), “*vidhyAnyA SilpanaipuNam*”
-  (Other knowledge are like mundane skills which are useless for
-  self/god realization) – we had some knowledge but we do not have true
-  knowledge. Did we just lack true knowledge? Our state is such that we
-  are assuming births that will lead to sins and again be trapped in
-  bondage.
-- *engyAnRum engum ozhivaRa niRaindhu ninRa* – pervading at all times in
-  all entities without missing even a single entity.
-- *mey gyAnach chOdhik kaNNanai* – Are we trying to reach some one who
-  does not know our situation? Though
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is eternal, its knowledge is subject to expansion and contraction.
-  Unlike that, krishNa is the one who has radiant true knowledge \[at
-  all times\]; as said by SakunthalA towards dhushyantha in
-  mahAbhAratham sambhava parvam 38.29 “*EkO’hamasmIthi cha manyasE
-  thvam…* ” (You think I am alone here, forgetting that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is present everywhere and you are committing sins in his presence).
-- *nenjE! mey gyAnach chOdhik kaNNanai mEvudhumE –* Two explanations for
-  kaNNan (sulabhan (easily approachable), nirvAhakan (controller))
-  Should we try to reach him thinking that he is easily approachable?
-  Can we reach krishNa who is the controller?
+- *nenjE!* – AzhwAr says to his heart “Don’t you know you? Previously, were you not always the cause for bondage?” and the heart replies “But, why should we not attain the goal? Is a slightly favourable attitude \[towards emperumAn\] sufficient to attain the goal?”.
+- *mey gyAnam inRi vinaiy iyal piRappu azhundhi* – Isn’t this our previous state? We don’t have true knowledge. As said in SrIvishNu purANam 6.5.87 “*thadhgyAnam agyAnamathO ‘nyadhuktham*” (that knowledge which leads to brahmam is true knowledge, all other knowledge are as good as ignorance), “*vidhyAnyA SilpanaipuNam*” (Other knowledge are like mundane skills which are useless for self/god realization) – we had some knowledge but we do not have true knowledge. Did we just lack true knowledge? Our state is such that we are assuming births that will lead to sins and again be trapped in bondage.
+- *engyAnRum engum ozhivaRa niRaindhu ninRa* – pervading at all times in all entities without missing even a single entity.
+- *mey gyAnach chOdhik kaNNanai* – Are we trying to reach some one who does not know our situation? Though AthmA is eternal, its knowledge is subject to expansion and contraction. Unlike that, krishNa is the one who has radiant true knowledge \[at all times\]; as said by SakunthalA towards dhushyantha in mahAbhAratham sambhava parvam 38.29 “*EkO’hamasmIthi cha manyasE thvam…* ” (You think I am alone here, forgetting that bhagavAn is present everywhere and you are committing sins in his presence).
+- *nenjE! mey gyAnach chOdhik kaNNanai mEvudhumE –* Two explanations for kaNNan (sulabhan (easily approachable), nirvAhakan (controller)) Should we try to reach him thinking that he is easily approachable? Can we reach krishNa who is the controller?
 </details>
 </details>
 </details>

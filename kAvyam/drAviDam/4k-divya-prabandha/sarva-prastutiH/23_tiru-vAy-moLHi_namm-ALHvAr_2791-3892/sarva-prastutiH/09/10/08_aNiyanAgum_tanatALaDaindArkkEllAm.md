@@ -166,25 +166,24 @@ The loving worship, referred to here, is the disinterested love of God, with no 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Surrender unto sarvESvaran; he will eliminate your sorrows and samsAra (bondage in material realm) which is the root cause of your sorrows”.
+In the eighth pAsuram, AzhwAr says “Surrender unto sarvESvaran; he will eliminate your sorrows and samsAra (bondage in material realm) which is the root cause of your sorrows”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,42 +217,28 @@ To those who attained emperumAn’s ultimately enjoyable divine feet, he will re
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aNiyan Agum thana thAL adaindhArkku ellAm* – For those who surrender
-  unto his divine feet, he will become easily approachable without any
-  restrictions. He is the one who said, as in SrI rAmAyaNam yudhdha
-  kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*”
-  (even if you were insulted a little bit, what is the use of my getting
-  back sIthA?) towards a newly surrendered animal \[sugrIva mahArAja\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aNiyan Agum thana thAL adaindhArkku ellAm* – For those who surrender unto his divine feet, he will become easily approachable without any restrictions. He is the one who said, as in SrI rAmAyaNam yudhdha kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*” (even if you were insulted a little bit, what is the use of my getting back sIthA?) towards a newly surrendered animal \[sugrIva mahArAja\].
 - *piNiyum sArA* – All your sorrows will disappear.
-- *piRavi keduththu ALum* – Birth which is the cause for such sorrows,
-  will be eliminated by him and he will accept your service.
-- *maNi pon Eyndha madhiL sUzh thirukkaNNapuram* – It should be seen as
-  “in thirukkaNNapuram” which is surrounded by fort made of precious
-  gems and gold.
-- *paramEtti than pAdhamE* *– paNimin nALum* – He remains here without
-  losing any aspect of his in paramapadham. Perform the activities which
-  are natural for the self, at his divine feet. As emperumAn, who is
-  served by nithyasUris there, has arrived here, you also try to
-  surrender unto his divine feet.
+- *piRavi keduththu ALum* – Birth which is the cause for such sorrows, will be eliminated by him and he will accept your service.
+- *maNi pon Eyndha madhiL sUzh thirukkaNNapuram* – It should be seen as “in thirukkaNNapuram” which is surrounded by fort made of precious gems and gold.
+- *paramEtti than pAdhamE* *– paNimin nALum* – He remains here without losing any aspect of his in paramapadham. Perform the activities which are natural for the self, at his divine feet. As emperumAn, who is served by nithyasUris there, has arrived here, you also try to surrender unto his divine feet.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Surrender unto sarvESvaran; he will eliminate your sorrows and samsAra (bondage in material realm) which is the root cause of your sorrows”.
+Eighth pAsuram. AzhwAr says “Surrender unto sarvESvaran; he will eliminate your sorrows and samsAra (bondage in material realm) which is the root cause of your sorrows”.
 
 *aNiyan Agum thana thAL adaindhArkkellAm*  
 *piNiyum sArA piRavi keduththALum*  

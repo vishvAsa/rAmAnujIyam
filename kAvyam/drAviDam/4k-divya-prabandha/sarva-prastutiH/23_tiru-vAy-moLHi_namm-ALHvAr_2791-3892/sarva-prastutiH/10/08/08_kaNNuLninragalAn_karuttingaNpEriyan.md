@@ -168,25 +168,24 @@ The Lord is subtle beyond comprehension and, in any case, none, not even the Ā�
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn of thiruppEr nagar who is perfectly enjoyable and whose nature is beyond our mind/speech, is remaining the object of my eyes always, showing love to never leave, entered my heart; he is not stopping to favour me according to my level”.
+In the eighth pAsuram, AzhwAr says “emperumAn of thiruppEr nagar who is perfectly enjoyable and whose nature is beyond our mind/speech, is remaining the object of my eyes always, showing love to never leave, entered my heart; he is not stopping to favour me according to my level”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,56 +216,30 @@ emperumAn who is residing in thiruppEr, being eternally enjoyable for my externa
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaN uL ninRu agalAn* – He is not knowing that there is some other
-  opulence for his constant sight.
-- *karuththin kaN periyan* – Eliminating the lack of focus due to having
-  ubhaya vibhUthi (spiritual and material realm as his wealth),
-  emperumAn was eager to carry AzhwAr to paramapadham, to command the
-  AdhivAhikas (those who guide the AthmAs in their journey towards
-  paramapadham) and he himself coming ahead and carrying AzhwAr. It is
-  not possible to conceive his urge in fulfilling our objective;
-  iyaththArahithan (one who cannot be described as having certain
-  qualities). This is not just implying the commonly known principle
-  which is explained in kaushIdhaki upanishath “*yasyAmatham*” (for whom
-  brahmam is not known). He remains in this manner for our task; because
-  “*karuththin kaN periyan*” (too great to comprehend in my heart)
-  should align with “*en manaththup pugundhAn*” (entered my heart).
-- *eNNil nuN poruL* – One can only understand emperumAn if emperumAn
-  voluntarily reveals himself, otherwise, one cannot understand
-  emperumAn by self-effort. But one cannot give up the effort to
-  understand him.
-- *Ezhisaiyin suvai thAnE* – He is of the nature that one should try
-  very hard to enjoy him. This is how sweet he is.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaN uL ninRu agalAn* – He is not knowing that there is some other opulence for his constant sight.
+- *karuththin kaN periyan* – Eliminating the lack of focus due to having ubhaya vibhUthi (spiritual and material realm as his wealth), emperumAn was eager to carry AzhwAr to paramapadham, to command the AdhivAhikas (those who guide the AthmAs in their journey towards paramapadham) and he himself coming ahead and carrying AzhwAr. It is not possible to conceive his urge in fulfilling our objective; iyaththArahithan (one who cannot be described as having certain qualities). This is not just implying the commonly known principle which is explained in kaushIdhaki upanishath “*yasyAmatham*” (for whom brahmam is not known). He remains in this manner for our task; because “*karuththin kaN periyan*” (too great to comprehend in my heart) should align with “*en manaththup pugundhAn*” (entered my heart).
+- *eNNil nuN poruL* – One can only understand emperumAn if emperumAn voluntarily reveals himself, otherwise, one cannot understand emperumAn by self-effort. But one cannot give up the effort to understand him.
+- *Ezhisaiyin suvai thAnE* – He is of the nature that one should try very hard to enjoy him. This is how sweet he is.
 - *vaNNam …* – This is how great he is.
-- *en manaththu – seRindhu – pugundhAn* – He entered in me to remain
-  inseparable as he remains with his divine consort, sIthAp pirAtti as
-  said in SrI rAmAyaNam sundhara kANdam 21.6 “*ananyA rAghavENAham*” (I
-  always remain united with SrI rAma); as said in [thiruvAimozhi
-  2.3.4](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-4-enadhu-aviyul/)
-  “*enadhAvi uL kalandha*” (mixed seamlessly in my AthmA). AzhwAr
-  unnecessarily doubted “Would emperumAn who is greater than all,
-  voluntarily pursue me like this?”;  he did not see any reason for
-  that.
+- *en manaththu – seRindhu – pugundhAn* – He entered in me to remain inseparable as he remains with his divine consort, sIthAp pirAtti as said in SrI rAmAyaNam sundhara kANdam 21.6 “*ananyA rAghavENAham*” (I always remain united with SrI rAma); as said in thiruvAimozhi 2.3.4 “*enadhAvi uL kalandha*” (mixed seamlessly in my AthmA). AzhwAr unnecessarily doubted “Would emperumAn who is greater than all, voluntarily pursue me like this?”;  he did not see any reason for that.
 - *thiNNam* – Certainly. There is no failing in this.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn of thiruppEr nagar who is perfectly enjoyable and whose nature is beyond our mind/speech, is remaining the object of my eyes always, showing love to never leave, entered my heart; he is not stopping to favour me according to my level”.
+Eighth pAsuram. AzhwAr says “emperumAn of thiruppEr nagar who is perfectly enjoyable and whose nature is beyond our mind/speech, is remaining the object of my eyes always, showing love to never leave, entered my heart; he is not stopping to favour me according to my level”.
 
 *kaNNuL ninRagalAn karuththin kaN periyan*  
 *eNNil nuN poruL Ezhisaiyin suvai thAnE  

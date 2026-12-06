@@ -187,25 +187,24 @@ es
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains emperumAn’s love towards AzhwAr’s body and thirumalai due to its being the abode where emperumAn can enjoy AzhwAr.
+In the fourth pAsuram, AzhwAr mercifully explains emperumAn’s love towards AzhwAr’s body and thirumalai due to its being the abode where emperumAn can enjoy AzhwAr.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -248,65 +247,34 @@ emperumAn, being all the worlds and creatures, destroyed the demoniac persons wh
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enkol ammAn thiruvaruLgaL* – For sarvESvaran, there is no scope for
-  bewilderment without any reason! \[Even after doing so much for me, he
-  is still thinking that he has not done anything for me\]
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enkol ammAn thiruvaruLgaL* – For sarvESvaran, there is no scope for bewilderment without any reason! \[Even after doing so much for me, he is still thinking that he has not done anything for me\]
 - *ulagu …* – Why is he anguishing as if he is having any shortcoming?
-- *nangu en udalam kai vidAn* – Just as a prideful prince will be at the
-  gates of a lowly woman.
-- *nangu en udalam* – sarvESvaran will tell those who asked him “This is
-  the divine body which gave AzhwAr to us”.
+- *nangu en udalam kai vidAn* – Just as a prideful prince will be at the gates of a lowly woman.
+- *nangu en udalam* – sarvESvaran will tell those who asked him “This is the divine body which gave AzhwAr to us”.
 - *nangu* – Well. Very much.
-- *en udalam* – He remained “Whatever AzhwAr considers as his, that is
-  desirable for us”. He said “Is there anything that can be given up in
-  my ‘*adangezhil sampaththu*‘ (fully beautiful wealth – [thiruvAimozhi
-  1.2.7](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-7-adangu-ezhil/))?”
-- *gyAlaththu …* – How long has he roamed around and tried to acquire
-  this result? A chEthana (sentient being) can say that the activities
-  of the lord who is common to all, are for the chEthana. \[On
-  emperumAn’s thrivikrama avathAram\] It appears that whatever is said
-  by indhra as “I got my kingdom”, mahAbali as “I got my magnanimity
-  established”, and some say “I became pale” \[thirumangai AzhwAr said
-  periya thirumozhi 9.4.2 “*munnam kuRaLuruvAy mUvadi maN koNdaLandha –
-  mannan saridhaikkE mAlAgip pon payandhEn*” (I became bewildered and
-  acquired paleness on hearing the incident of emperumAn previously
-  accepting three feet of land and measuring the world)\], are all
-  making AzhwAr say “he has done this for me”.
-- *thenkoL …* – thirumAlirunjOlai which is an ornament for the southern
-  direction.
-- *nangaL kunRam* – The secluded place where the devotees interact with
-  emperumAn.
-- *nangaL kunRam kai vidAn – nangu en udalam kai vidAn* – emperumAn
-  considers thirumalai as prApakam (means) and AzhwAr’s divine body as
-  prApyam (goal). AzhwAr’s divine body is the goal and his presence in
-  thirumalai is for that purpose only.
-- *naNNA asurar naliyavE* – As said in pazhamozhi nAnURu “*nedum pagai
-  thaRcheyyath thAnE kedum*” (As one performs the right duties, the old
-  enemies will be destroyed naturally), as emperumAn resides in this
-  abode without leaving, the demoniac clan got destroyed. pAsuram should
-  be rearranged as “ulagum uyirum thAnEyAy – gyAlaththUdE nadandhuzhaki,
-  thenkoL dhisaikkuth thiladhamAy ninRa thirumAlirunjOlai nangaL kunRam
-  – naNNA asurar naliya – kai vidAn – nangennudalam kai vidAn – enkol
-  ammAn thiruvaruLgaL”.
+- *en udalam* – He remained “Whatever AzhwAr considers as his, that is desirable for us”. He said “Is there anything that can be given up in my ‘*adangezhil sampaththu*‘ (fully beautiful wealth – thiruvAimozhi 1.2.7)?”
+- *gyAlaththu …* – How long has he roamed around and tried to acquire this result? A chEthana (sentient being) can say that the activities of the lord who is common to all, are for the chEthana. \[On emperumAn’s thrivikrama avathAram\] It appears that whatever is said by indhra as “I got my kingdom”, mahAbali as “I got my magnanimity established”, and some say “I became pale” \[thirumangai AzhwAr said periya thirumozhi 9.4.2 “*munnam kuRaLuruvAy mUvadi maN koNdaLandha – mannan saridhaikkE mAlAgip pon payandhEn*” (I became bewildered and acquired paleness on hearing the incident of emperumAn previously accepting three feet of land and measuring the world)\], are all making AzhwAr say “he has done this for me”.
+- *thenkoL …* – thirumAlirunjOlai which is an ornament for the southern direction.
+- *nangaL kunRam* – The secluded place where the devotees interact with emperumAn.
+- *nangaL kunRam kai vidAn – nangu en udalam kai vidAn* – emperumAn considers thirumalai as prApakam (means) and AzhwAr’s divine body as prApyam (goal). AzhwAr’s divine body is the goal and his presence in thirumalai is for that purpose only.
+- *naNNA asurar naliyavE* – As said in pazhamozhi nAnURu “*nedum pagai thaRcheyyath thAnE kedum*” (As one performs the right duties, the old enemies will be destroyed naturally), as emperumAn resides in this abode without leaving, the demoniac clan got destroyed. pAsuram should be rearranged as “ulagum uyirum thAnEyAy – gyAlaththUdE nadandhuzhaki, thenkoL dhisaikkuth thiladhamAy ninRa thirumAlirunjOlai nangaL kunRam – naNNA asurar naliya – kai vidAn – nangennudalam kai vidAn – enkol ammAn thiruvaruLgaL”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains emperumAn’s love towards AzhwAr’s body and thirumalai due to its being the abode where emperumAn can enjoy AzhwAr.
+Fourth pAsuram. AzhwAr mercifully explains emperumAn’s love towards AzhwAr’s body and thirumalai due to its being the abode where emperumAn can enjoy AzhwAr.
 
 *enkol ammAn thiruvaruLgaL? ulagum uyirum thAnEyAy*  
 *nangen udalam kai vidAn gyAlaththUdE nadandhuzhakki  

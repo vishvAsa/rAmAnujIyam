@@ -164,25 +164,24 @@ Pray let me know why You indulge in such sports vile.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having variegated aspects such as abhimAnam (pride) etc which lead to sorrow.
+In the seventth pAsuram, AzhwAr meditates upon emperumAn having variegated aspects such as abhimAnam (pride) etc which lead to sorrow.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,50 +216,25 @@ Oh one who conducts without differentiation in your supreme state and in your in
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *thuyarangaL …* – Oh krishNa who causes sorrows!
-- *sudar nIL mudiyAy* – Meditating upon his wealth is also as harmful as
-  his divine crown. piLLAn explains this as AzhwAr reminiscing what he
-  experienced previously in [thiruvAimozhi
-  7.7.10](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-7-10-nirri-murraththul/)
-  “*muRRa im mU ulagum viriginRa sudar mudikkE* *oRRumaik koNdadhu*” (my
-  heart became attached to the radiant, divine crown \[of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-  which is spreading like radiance, having the complexion of shining
-  gems and pervading the world which has three types of chEthanas and
-  achEthanas). Because it has to be enquired and learned from him, it is
-  said to be tormenting.
-- *thuyaram sey …* – The pride of being “*dhAsOham*” (I am a servitor)
-  is priceless. Unlike that, the pride which causes sorrow by thinking
-  “*sOham*” (I am he \[supreme lord\]).
-- *madhan …* – Arrogance caused by worldly joy, and the lust which leads
-  to destruction as said in [SrI bhagavath gIthA
-  2.62](http://githa.koyil.org/index.php/2-62/) and [SrI bhagavath gIthA
-  2.63](http://githa.koyil.org/index.php/2-62/) “sangAth sanjAyathE
-  kAma: … *budhdhinASAth praNaSyathi*” (from attachment occurs lust …
-  due to destruction of intelligence, he himself perishes). bhagavath
-  kAmam is unlike that \[it leads to uplifting\].
-- *thulaiyAy* – as pramANam (authentic text) which measures \[one’s
-  state/progress\].
-- *nilaiyAy nadaiyAy* – Explains sthAvara \[plants, stationary\] and
-  jangama \[animals, mobile\]. Also explains existence and movements
-  \[of previously explained aspects\]. You are causing sorrows in this
-  manner!
-- *ivai enna suNdAyangaLE* – This is enjoyable sport for you. But this
-  is causing sorrow for us.
+- *sudar nIL mudiyAy* – Meditating upon his wealth is also as harmful as his divine crown. piLLAn explains this as AzhwAr reminiscing what he experienced previously in thiruvAimozhi 7.7.10 “*muRRa im mU ulagum viriginRa sudar mudikkE* *oRRumaik koNdadhu*” (my heart became attached to the radiant, divine crown \[of emperumAn\] which is spreading like radiance, having the complexion of shining gems and pervading the world which has three types of chEthanas and achEthanas). Because it has to be enquired and learned from him, it is said to be tormenting.
+- *thuyaram sey …* – The pride of being “*dhAsOham*” (I am a servitor) is priceless. Unlike that, the pride which causes sorrow by thinking “*sOham*” (I am he \[supreme lord\]).
+- *madhan …* – Arrogance caused by worldly joy, and the lust which leads to destruction as said in SrI bhagavath gIthA 2.62 and SrI bhagavath gIthA 2.63 “sangAth sanjAyathE kAma: … *budhdhinASAth praNaSyathi*” (from attachment occurs lust … due to destruction of intelligence, he himself perishes). bhagavath kAmam is unlike that \[it leads to uplifting\].
+- *thulaiyAy* – as pramANam (authentic text) which measures \[one’s state/progress\].
+- *nilaiyAy nadaiyAy* – Explains sthAvara \[plants, stationary\] and jangama \[animals, mobile\]. Also explains existence and movements \[of previously explained aspects\]. You are causing sorrows in this manner!
+- *ivai enna suNdAyangaLE* – This is enjoyable sport for you. But this is causing sorrow for us.
 </details>
 </details>
 </details>

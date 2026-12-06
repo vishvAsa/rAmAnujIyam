@@ -184,25 +184,24 @@ That shall, true to vedic dictum, endure the test of time!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I don’t need the bhagavath anubhavam (enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) which is considered as the independent goal; but I would like to unite with bhAgavathas and engage in bhagavath anubhavam for the pleasure of bhAgavathas”.
+In the seventh pAsuram, AzhwAr says “I don’t need the bhagavath anubhavam (enjoying bhagavAn) which is considered as the independent goal; but I would like to unite with bhAgavathas and engage in bhagavath anubhavam for the pleasure of bhAgavathas”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,61 +236,44 @@ vAykka – should occur.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), incarnates with the intent to engage in creation, to have his distinguished, great qualities which highlight his kAraNathva, remains firmly always, meditating upon creation, being explained by the term “para brahmam”, created the three worlds which are the primary material causes; instead of attaining the presence under the very tender divine feet of such distinguished supreme lord, to have the joy of being united with the very best bhAgavathas who were enslaved by his such qualities should always occur for us.
+emperumAn, incarnates with the intent to engage in creation, to have his distinguished, great qualities which highlight his kAraNathva, remains firmly always, meditating upon creation, being explained by the term “para brahmam”, created the three worlds which are the primary material causes; instead of attaining the presence under the very tender divine feet of such distinguished supreme lord, to have the joy of being united with the very best bhAgavathas who were enslaved by his such qualities should always occur for us.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thani mA …* – To have the incomparable, best qualities remain
-  forever.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thani mA …* – To have the incomparable, best qualities remain forever.
 - *thAn* – one who has primordial matter as his body.
-- *thAn thOnRi* – Being complete while there is no one who could pray to
-  him to engage in creation, for his own satisfaction, appeared saying
-  as in thaitithirIya upanishath “*bahu syAm*” (let me become many).
-- *muni mAp pirama mudhal viththAy* – Being the parabrahma, the ultimate
-  cause, which vows. muni – desireless. As a mother would worry for her
-  son who has gone to a distant country, parabrahma himself being the
-  three causes (upAdhAna kAraNa (material cause), nimiththa kAraNa
-  (ancillary cause) and sahAkAri kAraNa (instrumental cause)) worrying
-  for the jIvAthmAs who are in subdued state.
-- *ulaga mUnRum muLaippiththa* – He made sure that all the resulting
-  entities blossom from him; this is how his sankalpam of creating many
-  universes was.
-- *thani …* – Entering under the divine feet of the unparalelled supreme
-  lord; this is the objective of creation. For a chEthana (sentient
-  being), it is apt to surrender unto the divine feet of the benefactor.
+- *thAn thOnRi* – Being complete while there is no one who could pray to him to engage in creation, for his own satisfaction, appeared saying as in thaitithirIya upanishath “*bahu syAm*” (let me become many).
+- *muni mAp pirama mudhal viththAy* – Being the parabrahma, the ultimate cause, which vows. muni – desireless. As a mother would worry for her son who has gone to a distant country, parabrahma himself being the three causes (upAdhAna kAraNa (material cause), nimiththa kAraNa (ancillary cause) and sahAkAri kAraNa (instrumental cause)) worrying for the jIvAthmAs who are in subdued state.
+- *ulaga mUnRum muLaippiththa* – He made sure that all the resulting entities blossom from him; this is how his sankalpam of creating many universes was.
+- *thani …* – Entering under the divine feet of the unparalelled supreme lord; this is the objective of creation. For a chEthana (sentient being), it is apt to surrender unto the divine feet of the benefactor.
 - *anRi* – leaving that aside.
-- *avan adiyAr …* – To eternally have the greatly distinguished union
-  with such SrIvaishNavas who have offered themselves to him seeing such
-  benefactorship.
-- *nangatkE* – For us who desire for this and think “this is the
-  ultimate goal”, this should occur forever.
+- *avan adiyAr …* – To eternally have the greatly distinguished union with such SrIvaishNavas who have offered themselves to him seeing such benefactorship.
+- *nangatkE* – For us who desire for this and think “this is the ultimate goal”, this should occur forever.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I don’t need the bhagavath anubhavam (enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) which is considered as the independent goal; but I would like to unite with bhAgavathas and engage in bhagavath anubhavam for the pleasure of bhAgavathas”.
+Seventh pAsuram. AzhwAr says “I don’t need the bhagavath anubhavam (enjoying bhagavAn) which is considered as the independent goal; but I would like to unite with bhAgavathas and engage in bhagavath anubhavam for the pleasure of bhAgavathas”.
 
 *thani mAp pugazhE engyAnRum niRkumpadiyAyth thAn thOnRi*  
 *muni mAp pirama mudhal viththAy ulagamUnRum muLaippiththa*  
 *thanimAth theyvath thaLir adik kIzhp pugudhal anRi avan adiyAr*  
 *nani mAk kalavi inbamE nALum vAykka nangatkE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), incarnates with the intent to engage in creation, to have his distinguished, great qualities which highlight his kAraNathva \[being the cause\], remain firmly always, meditating upon creation, being explained by the term “para brahmam”; he created the three worlds which are the primary material causes; instead of attaining the presence under the very tender divine feet of such distinguished supreme lord, to have the joy of being united with the very best bhAgavathas who were enslaved by his such qualities should always occur for us.
+emperumAn, incarnates with the intent to engage in creation, to have his distinguished, great qualities which highlight his kAraNathva \[being the cause\], remain firmly always, meditating upon creation, being explained by the term “para brahmam”; he created the three worlds which are the primary material causes; instead of attaining the presence under the very tender divine feet of such distinguished supreme lord, to have the joy of being united with the very best bhAgavathas who were enslaved by his such qualities should always occur for us.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

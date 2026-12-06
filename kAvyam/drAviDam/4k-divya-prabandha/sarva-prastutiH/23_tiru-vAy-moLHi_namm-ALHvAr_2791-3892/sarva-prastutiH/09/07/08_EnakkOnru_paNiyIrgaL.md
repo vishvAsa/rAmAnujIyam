@@ -170,25 +170,24 @@ The Nāyakī says, there is no use of these bees and beetles making merry in the
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to some beetles and dragonflies “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is mercifully residing in a well-protected abode so that we need not fear for his beauty. Now, the only desire is to eliminate my suffering. Hence, inform him about my suffering”.
+In the eighth pAsuram, parAnguSa nAyaki says to some beetles and dragonflies “emperumAn is mercifully residing in a well-protected abode so that we need not fear for his beauty. Now, the only desire is to eliminate my suffering. Hence, inform him about my suffering”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,47 +216,28 @@ paNiyIr – should tell.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh groups of beetles and dragonflies who are seeking the enjoyable honey in the vast garden and uniting and residing there to cause joy for the mind! You should tell a word for me to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is eternally residing in thirumUzhikkaLam which is surrounded by heavy and firm fort, who is having the complexion of kAyAm pU which is staying in its own habitat, and whose divine crown is decorated with attractive thiruththuzhAy.
+Oh groups of beetles and dragonflies who are seeking the enjoyable honey in the vast garden and uniting and residing there to cause joy for the mind! You should tell a word for me to emperumAn who is eternally residing in thirumUzhikkaLam which is surrounded by heavy and firm fort, who is having the complexion of kAyAm pU which is staying in its own habitat, and whose divine crown is decorated with attractive thiruththuzhAy.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enakku onRu paNiyIrgaL* – My position is such that if you don’t say a
-  word on my behalf I will die.
-- *irum pozhilvAy irai thErndhu* – Entering the vast garden and
-  searching for food.
-- *manakku inbam pada mEvum* – You are uniting to bring joy in the mind.
-  They united nicely so that I don’t feel my sorrow in separation – they
-  united in such an intimate manner that even while separated their
-  bliss will not become extinct.
-- *kanak koL …* – For the one who is eternally residing in
-  thirumUzhikkaLam which is surrounded by heavy and firm fort on all
-  sides. When one thinks about his beauty, one will seek protection
-  \[for him\] certainly.  A deep sorrow will affect one when not being
-  united with him; another sorrow will affect one on thinking about the
-  danger that will befall him; one such sorrow is eliminated first
-  \[since the town is well protected\].
-- *punak koL kAyA mEnip pU thuzhAy mudiyArkkE* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  complexion resembles the complexion of kAyAm pU (purple coloured
-  flower) in its natural habitat. for the one who is also beautifully
-  decorated on top of that physical beauty. This is his physical beauty;
-  this is his decoration. Please tell on behalf of me who enjoyed that
-  physical beauty and decoration and separated from him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enakku onRu paNiyIrgaL* – My position is such that if you don’t say a word on my behalf I will die.
+- *irum pozhilvAy irai thErndhu* – Entering the vast garden and searching for food.
+- *manakku inbam pada mEvum* – You are uniting to bring joy in the mind. They united nicely so that I don’t feel my sorrow in separation – they united in such an intimate manner that even while separated their bliss will not become extinct.
+- *kanak koL …* – For the one who is eternally residing in thirumUzhikkaLam which is surrounded by heavy and firm fort on all sides. When one thinks about his beauty, one will seek protection \[for him\] certainly.  A deep sorrow will affect one when not being united with him; another sorrow will affect one on thinking about the danger that will befall him; one such sorrow is eliminated first \[since the town is well protected\].
+- *punak koL kAyA mEnip pU thuzhAy mudiyArkkE* – emperumAn‘s complexion resembles the complexion of kAyAm pU (purple coloured flower) in its natural habitat. for the one who is also beautifully decorated on top of that physical beauty. This is his physical beauty; this is his decoration. Please tell on behalf of me who enjoyed that physical beauty and decoration and separated from him.
 </details>
 </details>
 </details>

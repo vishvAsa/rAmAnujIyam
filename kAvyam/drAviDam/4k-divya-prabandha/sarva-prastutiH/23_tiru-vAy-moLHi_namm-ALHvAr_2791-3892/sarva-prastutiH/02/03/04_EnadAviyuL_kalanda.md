@@ -262,25 +262,24 @@ PiLLAn also gives the same interpretation - "paNDE unakku sheShamAi irrukiRa ivv
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being unable to return [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s favour, becomes perplexed.
+In the fourth pAsuram – AzhwAr being unable to return emperumAn‘s favour, becomes perplexed.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says he cannot return [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s favours.
+Subsequently, AzhwAr says he cannot return emperumAn‘s favours.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) recollects [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s favour which he mentioned in “*vaiththAyAl*” and becomes perplexed. When asked “Can you not submit something you own and be satisfied?” he agrees and submits his own self but then repents for doing so.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr recollects emperumAn‘s favour which he mentioned in “*vaiththAyAl*” and becomes perplexed. When asked “Can you not submit something you own and be satisfied?” he agrees and submits his own self but then repents for doing so.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -288,121 +287,67 @@ Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) rec
 pozhil Ezhum – all worlds  
 uNda – (while being destroyed during praLayam (annihilation)) placed in your stomach and protected them  
 endhAy – Oh lord/master!  
-enadhAvi uL – inside my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which is to be rejected due its fallen nature)  
+enadhAvi uL – inside my AthmA (which is to be rejected due its fallen nature)  
 kalandha – mixed seamlessly (like water mixing with water)  
 peru – (considering that as his benefit) huge  
 nal – good (since its nirhEthukam – without any effort from AzhwAr)  
 udhavi – for the favour  
 kaimmARu – as return of favour  
-enadhAvi – my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+enadhAvi – my AthmA  
 thandhu ozhindhEn – submitted (to you)  
 ini – now  
 mILvadhu – (for that) return  
 uNdE – is not there
 
 When analysing deeper,  
-enadhu Aviyum – for my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul)  
-Avi – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+enadhu Aviyum – for my AthmA (soul)  
+Avi – AthmA  
 nI – you
 
 Thus,  
-enadhu Avi Ar? – the actions of [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which is submitted) are not under my control  
+enadhu Avi Ar? – the actions of AthmA (which is submitted) are not under my control  
 yAn Ar – the doership of mine (who is submitting) is not under my control  
-thandha – one who created (the existence of this [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which has the ability to give, act etc)  
+thandha – one who created (the existence of this AthmA which has the ability to give, act etc)  
 nI – you only  
 koNdAkkinAy – subsequently accepted
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh lord who placed all worlds (while being destroyed during praLayam (annihilation)) in your stomach and protected them! You mixed seamlessly inside my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which is to be rejected due to its fallen nature) and did huge good favour; as a return for such favour, I submitted my self unto you which cannot be revoked; on analysing deeper, you are my soul ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s AthmA), neither the actions of the AthmA (that is submitted) and nor the doership of the AthmA that is submitting is under my control; (really) you (who) created (the existence of this AthmA which has the ability to give, act etc) have subsequently accepted this AthmA.
+Oh lord who placed all worlds (while being destroyed during praLayam (annihilation)) in your stomach and protected them! You mixed seamlessly inside my AthmA (which is to be rejected due to its fallen nature) and did huge good favour; as a return for such favour, I submitted my self unto you which cannot be revoked; on analysing deeper, you are my soul (AthmA‘s AthmA), neither the actions of the AthmA (that is submitted) and nor the doership of the AthmA that is submitting is under my control; (really) you (who) created (the existence of this AthmA which has the ability to give, act etc) have subsequently accepted this AthmA.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enadhu Avi uL kalandha* – You have entered into me (AthmA) who has toiled in this samsAram since time immemorial.
+- *enadhu Avi* – (like saying “my AthmA” with much shame) showing an example – Like vaSishta (great sage) entering chaNdALa’s (outcast) place. AzhwAr always considers himself as highlighted in thiruvAimozhi 3.3.4 “*nIchanEn*” (I am the most fallen).
+- *uL kalandha* – Not just bestowing enjoyment and liberation for my AthmA; as highlighted in first pAsuram “*ellAm thanuLLE kalandhozhindhOm*“, uniting/bonding fully with me.
+- *udhavi*, *nal udhavi*, *peru nal udhavi* – udhavi – favouring; nal udhavi – favouring without any effort from AzhwAr, peru nal udhavi – favouring others as if it is a favour for oneself. *kaimmARu* – *prathyupakAram* – in return for such huge favour.
+- *enadhu Avi thandhu ozhindhEn* – I submitted my self under the lotus feet of your highness.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+bhagavAn asks “For how many baths (days), this will last?”
 
-- *enadhu Avi uL kalandha* – You have entered into me (AthmA) who has
-  toiled in this samsAram since time immemorial.
-- *enadhu Avi* – (like saying “my AthmA” with much shame) showing an
-  example – Like vaSishta (great sage) entering chaNdALa’s (outcast)
-  place. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  always considers himself as highlighted in thiruvAimozhi 3.3.4
-  “*nIchanEn*” (I am the most fallen).
-- *uL kalandha* – Not just bestowing enjoyment and liberation for my
-  AthmA; as highlighted in first pAsuram “*ellAm thanuLLE
-  kalandhozhindhOm*“, uniting/bonding fully with me.
-- *udhavi*, *nal udhavi*, *peru nal udhavi* – udhavi – favouring; nal
-  udhavi – favouring without any effort from AzhwAr, peru nal udhavi –
-  favouring others as if it is a favour for oneself. *kaimmARu* –
-  *prathyupakAram* – in return for such huge favour.
-- *enadhu Avi thandhu ozhindhEn* – I submitted my self under the lotus
-  feet of your highness.
+- *ini mILvadhu enbadhu uNdE* – Given it as *sadhyO dhaSAham* – those 10 days completed too; When selling goods, the seller would say you can return the product within 10 days from the date of purchase, but not after that. AzhwAr saying even those 10 days are gone now – so there is no option for revoking his submission.
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) asks “For how many baths (days), this will last?”
+bhagavAn says “Good! Now, you analyse and see whose you have submitted and to whom”. When AzhwAr analyses it, he realises that he has submitted something to bhagavAn, which is already owned by bhagavAn.
 
-- *ini mILvadhu enbadhu uNdE* – Given it as *sadhyO dhaSAham* – those 10
-  days completed too; When selling goods, the seller would say you can
-  return the product within 10 days from the date of purchase, but not
-  after that. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  saying even those 10 days are gone now – so there is no option for
-  revoking his submission.
-
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) says “Good! Now, you analyse and see whose you have submitted and to whom”. When [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) analyses it, he realises that he has submitted something to bhagavAn, which is already owned by bhagavAn.
-
-- *enadhu Aviyum nI* – you are the in-dwelling super soul of my soul
-  too. We have considered the AthmA as ours for long (since time
-  immemorial), though it is already owned by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  Today, we submitted that to him. What would
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  who is omniscient, think about this act of ours? Once realising 
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  reaction, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  feels ashamed of his submission. If we don’t perform AthmasamarpaNam
-  (submitting oneself), that will lead to *sarva mukthi prasangam*
-  (everyone irrespective of surrendering or not, should have become
-  liberated); but if we submit ourselves to him, that would mean that we
-  offered something which is already owned by him; so, what is to done?
-  When perplexed one should submit oneself; but when one acquires
-  clarity, one cannot be satisfied that “I have offered myself”;
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) too said
-  in sthOthra rathnam SlOkams 52 and 53 “… *mayA samarpitha: , … athavA
-  kinnu samarpayAmi thE*” (I have offered myself, (After knowing that
-  everything is yours) what can I offer to you?) \[In arumpadham, there
-  is detailed explanation for this section, since this is a very
-  in-depth principle to understand\].
-- *pozhil Ezhum uNda endhAy* – should we have to say this based on your
-  natural lordship over everyone? Is it not sufficient to say you are
-  the lord of everyone since you have protected everyone by placing
-  everyone in your stomach during annihilation?
-- *endhAy* – Just like you protected the world during annihilation, you
-  bonded with me and protected me from destruction due to separation
-  from you
-- *enadhu Avi Ar? yAn Ar?* – Who owns the entity that is being
-  submitted? Who owns the submitter?  How can I say “I have submitted my
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  (when it is really not owned by me)”?
-- *thandha nI koNdu AkkinaiyE* – you who first created the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  accepted it too. How can AthmA be created when it is eternal? It is
-  because of his eternal desire that the AthmAs are eternally existing
-  as explained by
-  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/)
-  in SrIvaikuNta sthavam 36 “*ichchAtha Eva viSvapadhArthasaththA…*”
-  (the creation of all entities is based on your vow/desire).
+- *enadhu Aviyum nI* – you are the in-dwelling super soul of my soul too. We have considered the AthmA as ours for long (since time immemorial), though it is already owned by bhagavAn. Today, we submitted that to him. What would emperumAn, who is omniscient, think about this act of ours? Once realising emperumAn‘s reaction, AzhwAr feels ashamed of his submission. If we don’t perform AthmasamarpaNam (submitting oneself), that will lead to *sarva mukthi prasangam* (everyone irrespective of surrendering or not, should have become liberated); but if we submit ourselves to him, that would mean that we offered something which is already owned by him; so, what is to done? When perplexed one should submit oneself; but when one acquires clarity, one cannot be satisfied that “I have offered myself”; ALavandhAr too said in sthOthra rathnam SlOkams 52 and 53 “… *mayA samarpitha: , … athavA kinnu samarpayAmi thE*” (I have offered myself, (After knowing that everything is yours) what can I offer to you?) \[In arumpadham, there is detailed explanation for this section, since this is a very in-depth principle to understand\].
+- *pozhil Ezhum uNda endhAy* – should we have to say this based on your natural lordship over everyone? Is it not sufficient to say you are the lord of everyone since you have protected everyone by placing everyone in your stomach during annihilation?
+- *endhAy* – Just like you protected the world during annihilation, you bonded with me and protected me from destruction due to separation from you
+- *enadhu Avi Ar? yAn Ar?* – Who owns the entity that is being submitted? Who owns the submitter?  How can I say “I have submitted my AthmA (when it is really not owned by me)”?
+- *thandha nI koNdu AkkinaiyE* – you who first created the AthmA, accepted it too. How can AthmA be created when it is eternal? It is because of his eternal desire that the AthmAs are eternally existing as explained by kUraththAzhwAn in SrIvaikuNta sthavam 36 “*ichchAtha Eva viSvapadhArthasaththA…*” (the creation of all entities is based on your vow/desire).
 </details>
 </details>
 </details>

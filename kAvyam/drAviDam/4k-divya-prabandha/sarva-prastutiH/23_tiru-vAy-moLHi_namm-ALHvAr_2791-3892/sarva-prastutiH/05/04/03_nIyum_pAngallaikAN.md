@@ -186,21 +186,21 @@ The Nāyakī is in the same predicament as Sītā during her captivity in Laṅk
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from** [**nanjIyar**](http://acharyas.koyil.org/index.php/nanjiyar/)**‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) becomes sad thinking “kAkuthstha (SrI rAma) who is of the nature of eliminating all sorrows and uplifting, has not come; and I, being a dependent, do not know the means to finish myself”.
+In the third pAsuram, parAnguSa nAyaki becomes sad thinking “kAkuthstha (SrI rAma) who is of the nature of eliminating all sorrows and uplifting, has not come; and I, being a dependent, do not know the means to finish myself”.
 
-**Highlights from** [**vAdhi kEsari azhagiya maNavALa jIyar**](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)**‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from** [**periyavAchchAn piLLai**](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)**‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from** [**nampiLLai**](http://acharyas.koyil.org/index.php/nampillai/)**‘s introduction as documented by** [**vadakkuth thiruvIdhip piLLai**](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,7 +219,7 @@ kadu – cruel
 silai – having SrI SArnga \[divine bow\]  
 en kAguththan – \[kAkuthstha\] SrI rAma, chakravarthi thirumangan (divine son of emperor dhaSaratha), who is born in the family heritage which gives great importance to helping others  
 vArAn – has not helped me like he helped sIthA, the divine daughter of king SrI janaka  
-val vinaiyEn – I who am having great sins (which stop even [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) from helping)  
+val vinaiyEn – I who am having great sins (which stop even emperumAn from helping)  
 peN – woman (who does not even have the independence to kill herself)  
 piRandhu – having been born  
 mAyum vagai – ways to finish myself  
@@ -233,124 +233,32 @@ Oh heart! you, the main cause for all actions, are not obedient; the already ext
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from** [**thirukkurukaippirAn piLLAn**](http://acharyas.koyil.org/index.php/pillan/)**‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from** [**nanjIyar**](http://acharyas.koyil.org/index.php/nanjiyar/)**‘s vyAkyAnam**
+**Highlights from nanjIyar‘s vyAkyAnam**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+See nampiLLai‘s vyAkyAnam.
 
-**Highlights from** [**periyavAchchAn piLLai**](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)**‘s vyAkyAnam**
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+See nampiLLai‘s vyAkyAnam.
 
-**Highlights from** [**nampiLLai**](http://acharyas.koyil.org/index.php/nampillai/)**‘s vyAkyAnam as documented by** [**vadakkuth thiruvIdhip piLLai**](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 
-- *nIyum pAngallai kAN nenjamE* – SrI rAma, after reaching the other
-  side of gangA, saw iLaiya perumAL (lakshmaNa) and told him “Son! you
-  too go back to our capital (ayOdhyA)”, being bewildered that he can
-  complete his vanavAsam (exile from the kingdom to the forest) without
-  him; similarly,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying to
-  his divine heart “*nIyum pAngallai kAN*” (you too are not obedient
-  towards me). As said in “*mana Eva …*” (mind (heart) is the cause for
-  one’s bondage and liberation), he can attain everything only with the
-  help of his heart. Still, out of sadness, AzhwAr is saying this.
-- *nIL iravu* … – Initially, it was just lengthy night; subsequently, it
-  became endless. It appeared to be both without a beginning and
-  endless. There are some cases where there would have been a beginning
-  which ceased to exist (like creating a product from a raw material –
-  the raw material existed before but is gone now), but yet is endless –
-  this night is not like that \[there was no beginning to start with\].
-- *UzhiyAy* – Ordinary persons such as “*sAththan, kUththan*” (common
-  names), when they acquire wealth, they will leave aside their common
-  names and will live with special titles such as “*chOzhak kOnAr,
-  thoNdamAnAr*” (respectable names); in the same way, the night acquired
-  the name “kalpam”  (a day of brahmA).
-- *nINdadhAl* – Even for the kalpa, there is an end, but there is no end
-  for this \[night\].
-- *kAyum kadum silai* … – Even the one who has the strength of the bow
-  which eliminated the lengthy night of a woman (sIthAp pirAtti), has
-  not come. One who is having the bow which roasts the enemies, which
-  would show no mercy towards the enemies even if perumAL (SrI rAma)
-  wants to show mercy. I have not seen his SAngam (bow, favouritism)
-  towards me.
-- *en kAguththan* – [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) considers his
-  help to sIthAp pirAtti as help to her own self. Even the one she
-  considered as refuge as said in [thiruvAimozhi
-  3.6.8](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-6-8-thuyarame-tharu/)
-  “*thayarathaRku magan thannai anRi maRRilEn thanjam*” (I will not have
-  anyone other than the divine son of dhaSaratha as my refuge), has not
-  come. [thiruppAvai
-  12](https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-12-kanaiththilam-karrerumai/)
-  “*sinaththinAl …*” (out of anger) – while eliminating the
-  hurdles/enemies of pirAtti, instead of thinking that he is doing a
-  favour to her, he considers him having his own anger subdued \[by
-  killing the demons\].
-- *kAguththan* – Previously, she said “*kaNNanum vArAnAl*” (krishNa has
-  not come); that son of king who was not crowned, did not come
-  \[krishNa coming in the clan of yayAthi, where yayAthi refused to
-  crown his son \[who is the ancestor of krishNa\] for not helping
-  him\]; but I was not helped by even those who are born in the family
-  of crowned kings who have protected others. Even the descendant of
-  kakuthsthaa has not come \[kakuthstha is well known to have helped
-  others\].
-- *vArAnAl* – The one who does not wait for enemies to come to him and
-  rather would go to his enemies, has not come. SrI rAmAyaNam ayOdhyA
-  kANdam 1.29 is explained here. *abhiyAthA* – He considers it his duty
-  to go to the enemies’ place \[to defeat them\] instead of waiting for
-  them to come. *praharthA cha* – While standing in the front row of the
-  battle field, when asked “who will hit first?”, that will be his (SrI
-  rAma’s). *sEnAnaya viSAradha:* – Even while he is not physically
-  present, he is able to arrange the army perfectly, and win the battle
-  easily.
-- *mAyum vagai aRiyEn* – After knowing that he has not come, the only
-  way to attain joy is by finishing myself, but I do not know how to do
-  it.
-- *val vinaiyEn* – I have committed such sin that, I cannot even attain
-  death, if such death is considered joyful. How strange that, my sin is
-  making me live instead of making me die! It is only my sin which is
-  causing this unfavourable state for me that makes both living and
-  dying difficult to attain.
-- *peN piRandhE* – Is it possible to dies as and when they desire,
-  having been born in a dependent birth? I have committed great sin to
-  be born in this female birth, where one is to live for others. It is
-  said in mahAbhAratham “*pApAnAmAkarassthriya:*” (this female form is
-  considered as embodiment of sins). SrI rAmAyaNam sundhara kANdam 36.30
-  is explained here. *nachAsya mAthA* – After sIthAp pirAtti saw
-  thiruvadi (hanuman), out of praNaya rOsham (romantic anger) towards
-  [perumAL (SrI
-  rAma)](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  considering hanuman to be sent by him, she spoke to hanuman angrily; 
-  hanuman pacified her saying “only due to not knowing the location of
-  your highness, SrI rAma did not come for your rescue. It is not due to
-  lack of attachment towards you; you can only blame him if he delays
-  coming to you even after knowing your location”; further hanuman said
-  “it has been ten months since you separated from him, you too have
-  survived until now, without finishing yourself”.  sIthA said “Oh! is
-  that what you think? Now listen to me. For people, their attachment
-  would be split among many entities such as mother, father, brother,
-  relatives; but perumAL has all those attachment towards me; so he will
-  do whatever it takes like building a bridge across the ocean etc and
-  will come to me seeking for me like a thirsty person crying ‘water!
-  water!’; when a thirsty person arrives in a water shelter with great
-  difficulty and finds the water pots broken he will not survive;
-  similarly, if he arrives here only to find me dead, he will not live
-  either; so, I sustained myself for him. You can make this statement,
-  only if you see me alive after meeting him”. *dhUtha* – previously,
-  she addressed hanuman as “*vAnara*” (monkey) etc, and now her anger is
-  turned towards hanuman \[dhUtha – [SrI
-  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  messenger\] and said “you are sent by SrI rAma \[so you too would have
-  the same attitude\]”.
-- *val vinaiyEn peN piRandhE – mAyum vagai aRiyEn* – One can as and when
-  they desire, if they are men like dhaSaratha, bhIshma et al; either
-  gyAnavAn (very wise) \[like bhIshma\] or svathanthra (one who
-  considers themselves to be independent) \[like dhaSaratha\] to die as
-  and when they desire; would it be possible for ignorant persons who
-  are born as women?
+- *nIyum pAngallai kAN nenjamE* – SrI rAma, after reaching the other side of gangA, saw iLaiya perumAL (lakshmaNa) and told him “Son! you too go back to our capital (ayOdhyA)”, being bewildered that he can complete his vanavAsam (exile from the kingdom to the forest) without him; similarly, AzhwAr is saying to his divine heart “*nIyum pAngallai kAN*” (you too are not obedient towards me). As said in “*mana Eva …*” (mind (heart) is the cause for one’s bondage and liberation), he can attain everything only with the help of his heart. Still, out of sadness, AzhwAr is saying this.
+- *nIL iravu* … – Initially, it was just lengthy night; subsequently, it became endless. It appeared to be both without a beginning and endless. There are some cases where there would have been a beginning which ceased to exist (like creating a product from a raw material – the raw material existed before but is gone now), but yet is endless – this night is not like that \[there was no beginning to start with\].
+- *UzhiyAy* – Ordinary persons such as “*sAththan, kUththan*” (common names), when they acquire wealth, they will leave aside their common names and will live with special titles such as “*chOzhak kOnAr, thoNdamAnAr*” (respectable names); in the same way, the night acquired the name “kalpam”  (a day of brahmA).
+- *nINdadhAl* – Even for the kalpa, there is an end, but there is no end for this \[night\].
+- *kAyum kadum silai* … – Even the one who has the strength of the bow which eliminated the lengthy night of a woman (sIthAp pirAtti), has not come. One who is having the bow which roasts the enemies, which would show no mercy towards the enemies even if perumAL (SrI rAma) wants to show mercy. I have not seen his SAngam (bow, favouritism) towards me.
+- *en kAguththan* – parAnguSa nAyaki considers his help to sIthAp pirAtti as help to her own self. Even the one she considered as refuge as said in thiruvAimozhi 3.6.8 “*thayarathaRku magan thannai anRi maRRilEn thanjam*” (I will not have anyone other than the divine son of dhaSaratha as my refuge), has not come. thiruppAvai 12 “*sinaththinAl …*” (out of anger) – while eliminating the hurdles/enemies of pirAtti, instead of thinking that he is doing a favour to her, he considers him having his own anger subdued \[by killing the demons\].
+- *kAguththan* – Previously, she said “*kaNNanum vArAnAl*” (krishNa has not come); that son of king who was not crowned, did not come \[krishNa coming in the clan of yayAthi, where yayAthi refused to crown his son \[who is the ancestor of krishNa\] for not helping him\]; but I was not helped by even those who are born in the family of crowned kings who have protected others. Even the descendant of kakuthsthaa has not come \[kakuthstha is well known to have helped others\].
+- *vArAnAl* – The one who does not wait for enemies to come to him and rather would go to his enemies, has not come. SrI rAmAyaNam ayOdhyA kANdam 1.29 is explained here. *abhiyAthA* – He considers it his duty to go to the enemies’ place \[to defeat them\] instead of waiting for them to come. *praharthA cha* – While standing in the front row of the battle field, when asked “who will hit first?”, that will be his (SrI rAma’s). *sEnAnaya viSAradha:* – Even while he is not physically present, he is able to arrange the army perfectly, and win the battle easily.
+- *mAyum vagai aRiyEn* – After knowing that he has not come, the only way to attain joy is by finishing myself, but I do not know how to do it.
+- *val vinaiyEn* – I have committed such sin that, I cannot even attain death, if such death is considered joyful. How strange that, my sin is making me live instead of making me die! It is only my sin which is causing this unfavourable state for me that makes both living and dying difficult to attain.
+- *peN piRandhE* – Is it possible to dies as and when they desire, having been born in a dependent birth? I have committed great sin to be born in this female birth, where one is to live for others. It is said in mahAbhAratham “*pApAnAmAkarassthriya:*” (this female form is considered as embodiment of sins). SrI rAmAyaNam sundhara kANdam 36.30 is explained here. *nachAsya mAthA* – After sIthAp pirAtti saw thiruvadi (hanuman), out of praNaya rOsham (romantic anger) towards perumAL (SrI rAma), considering hanuman to be sent by him, she spoke to hanuman angrily; hanuman pacified her saying “only due to not knowing the location of your highness, SrI rAma did not come for your rescue. It is not due to lack of attachment towards you; you can only blame him if he delays coming to you even after knowing your location”; further hanuman said “it has been ten months since you separated from him, you too have survived until now, without finishing yourself”.  sIthA said “Oh! is that what you think? Now listen to me. For people, their attachment would be split among many entities such as mother, father, brother, relatives; but perumAL has all those attachment towards me; so he will do whatever it takes like building a bridge across the ocean etc and will come to me seeking for me like a thirsty person crying ‘water! water!’; when a thirsty person arrives in a water shelter with great difficulty and finds the water pots broken he will not survive; similarly, if he arrives here only to find me dead, he will not live either; so, I sustained myself for him. You can make this statement, only if you see me alive after meeting him”. *dhUtha* – previously, she addressed hanuman as “*vAnara*” (monkey) etc, and now her anger is turned towards hanuman \[dhUtha – SrI rAma‘s messenger\] and said “you are sent by SrI rAma \[so you too would have the same attitude\]”.
+- *val vinaiyEn peN piRandhE – mAyum vagai aRiyEn* – One can as and when they desire, if they are men like dhaSaratha, bhIshma et al; either gyAnavAn (very wise) \[like bhIshma\] or svathanthra (one who considers themselves to be independent) \[like dhaSaratha\] to die as and when they desire; would it be possible for ignorant persons who are born as women?
 </details>
 </details>
 </details>

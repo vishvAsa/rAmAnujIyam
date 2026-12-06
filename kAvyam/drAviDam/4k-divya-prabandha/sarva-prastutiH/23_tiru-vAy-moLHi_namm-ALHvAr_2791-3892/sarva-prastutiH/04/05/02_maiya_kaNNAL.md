@@ -225,25 +225,24 @@ And get all dire ills and evils rooted out.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s lakshmInAthathva (being the divine lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) which is the cause for this great wealth.
+In second pAsuram, AzhwAr mercifully explains emperumAn‘s lakshmInAthathva (being the divine lord of SrI mahAlakshmi) which is the cause for this great wealth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I sang the praises of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the relationship with [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) which is the cause for this greatness, to remove all troubles which are related to this material realm”.
+Subsequently, AzhwAr says “I sang the praises of emperumAn who is having the relationship with SrI mahAlakshmi which is the cause for this greatness, to remove all troubles which are related to this material realm”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s Sriya:pathithva (being the lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) which is the cause for this great wealth. By the grace of brahmA who conducts the world by the grace of emperumAn as per emperumAn’s desire, through nAradha et al, SrImath rAmAyaNam came about; here, AzhwAr mercifully highlights the greatness of his prabandham over such great SrI rAmAyaNam. As said in thiruvAimozhi 8.8.11 “*thirumAlAl aruLappatta SatakOpan*” (nammAzhwAr, who was blessed by SrIman nArAyaNa), these prabandhams of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) came about as a result the mercy of the divine couple. “*sIthAyAScharitham mahath*” (the epic which narrates sIthA’s greatness) is equally applicable for both (SrI rAmAyaNam and thiruvAimozhi); AzhwAr too said in thiruviruththam 48 “*thirumAlavan kavi yAdhu kaRREn*” (In what way will I know SrIman nArAyaNa’s glories?). vAlmIki composed \[SrI rAmAyaNam\] and made SrI rAma listen to it alone \[without the presence of sIthA\]; AzhwAr made him listen along with SrI mahAlakshmi and performed mangaLASAsanam to the couple \[praising them\]; AzhwAr glorified “*maiya kaNNAL malar mEl uRaivAL uRai mArbinan*” (one who who is having on his chest, the dark-eyed SrI mahAlakshmi, seated on a lotus flower).
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. AzhwAr mercifully explains emperumAn‘s Sriya:pathithva (being the lord of SrI mahAlakshmi) which is the cause for this great wealth. By the grace of brahmA who conducts the world by the grace of emperumAn as per emperumAn’s desire, through nAradha et al, SrImath rAmAyaNam came about; here, AzhwAr mercifully highlights the greatness of his prabandham over such great SrI rAmAyaNam. As said in thiruvAimozhi 8.8.11 “*thirumAlAl aruLappatta SatakOpan*” (nammAzhwAr, who was blessed by SrIman nArAyaNa), these prabandhams of AzhwAr came about as a result the mercy of the divine couple. “*sIthAyAScharitham mahath*” (the epic which narrates sIthA’s greatness) is equally applicable for both (SrI rAmAyaNam and thiruvAimozhi); AzhwAr too said in thiruviruththam 48 “*thirumAlavan kavi yAdhu kaRREn*” (In what way will I know SrIman nArAyaNa’s glories?). vAlmIki composed \[SrI rAmAyaNam\] and made SrI rAma listen to it alone \[without the presence of sIthA\]; AzhwAr made him listen along with SrI mahAlakshmi and performed mangaLASAsanam to the couple \[praising them\]; AzhwAr glorified “*maiya kaNNAL malar mEl uRaivAL uRai mArbinan*” (one who who is having on his chest, the dark-eyed SrI mahAlakshmi, seated on a lotus flower).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -259,7 +258,7 @@ kOlam – having beauty
 thadam – expansive (out of great excitement in love)  
 kaNNan – having divine eyes  
 viNNOr – letting nithyasUris (eternally free souls of paramapadham) experience (such mutual and enjoyable togetherness)  
-perumAn thannai – [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who is their lord  
+perumAn thannai – sarvESvara, who is their lord  
 moyya – collected together (like when they recite sAma gAnam \[that part of vEdha which is sung as hymns\])  
 sollAl – made with words  
 isai – having tune  
@@ -276,165 +275,33 @@ peRREn – got
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Most enjoyable lakshmi who is born in and residing in the lotus flower, and since having high heritage and a form which is embodiment of the fragrance of the flower, who is having eyes which look as if they are applied with black pigment; [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is having the chest which is the most enjoyable abode where she eternally resides and having reddish, beautiful, expansive, divine eyes and who is the lord of nithyasUris, is letting them experience \[such mutual and enjoyable togetherness of him and [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\]; I got to praise such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to destroy all sorrows which cause grief, with garlands of words collected together, while being in this vast world, and experience in my heart, his happiness.
+Most enjoyable lakshmi who is born in and residing in the lotus flower, and since having high heritage and a form which is embodiment of the fragrance of the flower, who is having eyes which look as if they are applied with black pigment; sarvESvara is having the chest which is the most enjoyable abode where she eternally resides and having reddish, beautiful, expansive, divine eyes and who is the lord of nithyasUris, is letting them experience \[such mutual and enjoyable togetherness of him and SrI mahAlakshmi\]; I got to praise such emperumAn to destroy all sorrows which cause grief, with garlands of words collected together, while being in this vast world, and experience in my heart, his happiness.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maiya kaNNAL* – She is said as SrI rAmAyaNam sundhara kANdam 16.5
-  “*asithEkshaNA”* (black-eyed). If [periya
-  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
-  glances
-  at [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  with her divine eyes once, he will cool down as if drenched in heavy
-  rain; she is said in thiruviruththam 52 as “*mazhaik kaN madandhai*”
-  (lady having cool rain like eyes). Those who are not seen by her
-  become virUpaksha (having deformed-eyes like rudhra). SrIrangarAja
-  sthavam “*nama: SrIranganAyakyai yath bhrU vibhrama bhEthatha: \|*
-  *IsEsithavya vaishamya nimnOnnatham idham jagath \|\|”* (I worship SrI
-  ranganAchchiyAr whose eyebrow movements (her desire and reaction
-  revealed through that) determine the fate of
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  (whether one is rich or poor, learned or illiterate, etc).); one being
-  [azhagiya maNavALap perumAL (SrI
-  ranganAthan)](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  and another being bikshuka (rudhra, who begs for alms) \[are based on
-  her divine glance\].
-- *malar mEl uRaivAL* – One who is born in the fresh lotus flower,
-  having the buds/fragrance of the flower as the raw material.
-  Previously (maiya kaNNAL) explains her beautiful features; here her
-  tenderness is explained.
-- *uRai mArbinan* – One who has the chest which is the permanent
-  residence of [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
-  for whom even residing on a flower is difficult to handle \[she is so
-  tender\]. Just as SrI janaka rAja’s divine daughter (sIthA) never once
-  thought about \[going to\] mithilA after marrying perumAL \[SrI
-  rAma\], she never thought about the lotus flower after realizing the
-  nature of his chest; as said in as said in chAndhOgya upanishath
-  8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate
-  about the material body after reaching the spiritual realm), she would
-  not think about the lotus flower as mukthAthmAs would not think about
-  their \[previous\] lives in the material realm.
-- *seyya kOlath thadam kaNNan* – When heavy rains fall on a particular
-  region, the whole region will cool down; similarly, her eyes become
-  drenched in his black-coloured form, and she becomes black-eyed; his
-  form is known, as in thiruviruththam 94 “*maippadi mEni*”
-  (black-coloured form). She is constantly seeing that form. \[In the
-  same way\]
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  constantly glancing at her reddish form and that reddish complexion
-  gets transferred to his eyes and he becomes puNdarikAksha (\[red\]
-  lotus-eyed); she is known, as in thiruvAimozhi 9.4.1 “*seyyAL
-  thirumArbinil sEr thirumAl*” (SrIman nArAyaNan who is united in his
-  chest with the reddish [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)).
-  In this manner, in both their eyes, the form of each other can be
-  seen; his form/complexion can be seen in her eyes and vice versa. This
-  is their eye-body contact. One who is having reddish, attractive, wide
-  divine eyes. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  recites his poems in praise of emperumAn, to express his great joy,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  looks at
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
-  pirAtti tells “Why don’t you
-  hear [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  pAsuram without getting diverted?” – they both heard AzhwAr’s pAsurams
-  in this manner.
-- *viNNOr perumAn thannai* – The abode which is nurtured under the
-  protection of these eyes is explained here. Having those who enjoy
-  these beautiful eyes and their \[divine couple’s\] togetherness
-  instead of these being wasted like a moon shining in the forest; as
-  said in thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai
-  maganai*” (Lotus-eyed lord, the leader who is worshipped by
-  nithyasUris).
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  [periya
-  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
-  the assembly of nithyasUris heard
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s pAsurams
-  together.
-- *moyya sollAl* – Being amazed by the distinct nature of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  vEdham set out to praise but returned unable to do so saying as in
-  thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech
-  returned unable to comprehend
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  quality of bliss); unlike such vEdham, I got to sing emperumAn’s
-  glories. moy indicates collection/abundance and greatness; the poem
-  which is with tightly connected words instead of loosely connected
-  words and the poem which is strong enough to consume \[glorify\]
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *isai mAlaigaL* – Like garlands with abundant fragrance, having
-  tune/music which will mesmerize those who listen to the pAsurams.
-- *Eththi uLLap peRREn –* The rule of “*mana:pUrva: vAguththara:*”
-  (first conceptualize in the mind and then speak through the mouth)
-  does not apply in
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s case. He
-  does not need to think for the words of praise; since
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  thoughts control AzhwAr, the words will naturally fit in well; AzhwAr
-  himself said in thiruvAimozhi 7.9.2 “*en mun sollum*” (bhagavAn who
-  remains inside me and teaches me the words first, as an AchArya would
-  do \[which I will repeat\]). Since these pAsurams are explained in
-  thiruvAimozhi 7.9.3 “*nA mudhal vandhu pugundhu nal in kavi thU mudhal
-  paththarkkuth thAn thannaich chonna*” (Entering my tongue, he sings
-  beautiful pAsurams about himself for the enjoyment of mumukshus (those
-  who are focussed on liberation)), the words will naturally form nice
-  pAsurams. As happened in [thiruvAimozhi
-  3.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-mudiyane/)
-  “*mudiyAnE*” decad where the different faculties of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) craved for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  individually, here AzhwAr enjoys emperumAn individually. \[Explaining
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state
-  through this pAsuram\] periya thirumozhi 8.10.9 “*nAttinAy ennai
-  unakku mun thoNdAga*” (you placed me in front you as your servitor),
-  you engaged me who had no experience / interest in servitude and said 
-  “He is mine”; with your acknowledgement, I drove away may accumulated
-  sins, along with their traces. “*pAttinAl …*” – through those
-  pAsurams, you revealed your presence in my heart as sarvagya
-  (omniscient), sarvaSaktha (omnipotent). “*kaNNapuraththuRai ammAnE*” –
-  the dhivya dhESam which made me sing is thirukkaNNapuram. This is
-  “*mukkOttai*” of [thirumangai
-  AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/)
-  \[mukkOttai is a temple of a dhEvathAntharam, where anyone who goes
-  and prays sincerely will be blessed with great knowledge and ability
-  such as singing etc. Similar to that, thirumAlirunchOlai is said to be
-  the mukkOttai of
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\]. In
-  this way, as his mouth sings the glories, just like us, AzhwAr too
-  meditated upon those pAsurams.
-- *veyya nOygaL muzhudhum* – “*avaSyam anubhOkthavyam*” (one must
-  experience the effects of one’s karma), even those karmas are
-  destroyed.
-- *viyan gyAlaththu vIyavE* – The clarity acquired through the bhagavath
-  anubhavam (experience of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  made AzhwAr say that even while being in this material realm, all my
-  sins are eradicated. Another explanation – unlike the shadow of palm
-  tree which is only useful for itself, all the karmas of everyone in
-  this material realm where I live are destroyed. Yet another
-  explanation – since AzhwAr says “*viyal gyAlam*” (vast world) as if it
-  is a different place, some say that “AzhwAr mercifully recites
-  ‘*vIRRindhu Ezhulagu*‘ as if he is speaking from paramapadham
-  (spiritual realm)”. Due to his mood, it appears that he is one among
-  those residents of paramapadham as his divine heart is always attached
-  there. *viyal gyAlam* means wonderful world and vast world.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maiya kaNNAL* – She is said as SrI rAmAyaNam sundhara kANdam 16.5 “*asithEkshaNA”* (black-eyed). If periya pirAttiyAr glances at sarvESvaran with her divine eyes once, he will cool down as if drenched in heavy rain; she is said in thiruviruththam 52 as “*mazhaik kaN madandhai*” (lady having cool rain like eyes). Those who are not seen by her become virUpaksha (having deformed-eyes like rudhra). SrIrangarAja sthavam “*nama: SrIranganAyakyai yath bhrU vibhrama bhEthatha: \|* *IsEsithavya vaishamya nimnOnnatham idham jagath \|\|”* (I worship SrI ranganAchchiyAr whose eyebrow movements (her desire and reaction revealed through that) determine the fate of jIvAthmAs (whether one is rich or poor, learned or illiterate, etc).); one being azhagiya maNavALap perumAL (SrI ranganAthan) and another being bikshuka (rudhra, who begs for alms) \[are based on her divine glance\].
+- *malar mEl uRaivAL* – One who is born in the fresh lotus flower, having the buds/fragrance of the flower as the raw material. Previously (maiya kaNNAL) explains her beautiful features; here her tenderness is explained.
+- *uRai mArbinan* – One who has the chest which is the permanent residence of SrI mahAlakshmi, for whom even residing on a flower is difficult to handle \[she is so tender\]. Just as SrI janaka rAja’s divine daughter (sIthA) never once thought about \[going to\] mithilA after marrying perumAL \[SrI rAma\], she never thought about the lotus flower after realizing the nature of his chest; as said in as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), she would not think about the lotus flower as mukthAthmAs would not think about their \[previous\] lives in the material realm.
+- *seyya kOlath thadam kaNNan* – When heavy rains fall on a particular region, the whole region will cool down; similarly, her eyes become drenched in his black-coloured form, and she becomes black-eyed; his form is known, as in thiruviruththam 94 “*maippadi mEni*” (black-coloured form). She is constantly seeing that form. \[In the same way\] emperumAn is constantly glancing at her reddish form and that reddish complexion gets transferred to his eyes and he becomes puNdarikAksha (\[red\] lotus-eyed); she is known, as in thiruvAimozhi 9.4.1 “*seyyAL thirumArbinil sEr thirumAl*” (SrIman nArAyaNan who is united in his chest with the reddish SrI mahAlakshmi). In this manner, in both their eyes, the form of each other can be seen; his form/complexion can be seen in her eyes and vice versa. This is their eye-body contact. One who is having reddish, attractive, wide divine eyes. AzhwAr recites his poems in praise of emperumAn, to express his great joy, emperumAn looks at pirAtti and pirAtti tells “Why don’t you hear AzhwAr‘s pAsuram without getting diverted?” – they both heard AzhwAr’s pAsurams in this manner.
+- *viNNOr perumAn thannai* – The abode which is nurtured under the protection of these eyes is explained here. Having those who enjoy these beautiful eyes and their \[divine couple’s\] togetherness instead of these being wasted like a moon shining in the forest; as said in thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai maganai*” (Lotus-eyed lord, the leader who is worshipped by nithyasUris). emperumAn, periya pirAttiyAr and the assembly of nithyasUris heard AzhwAr‘s pAsurams together.
+- *moyya sollAl* – Being amazed by the distinct nature of bhagavAn, vEdham set out to praise but returned unable to do so saying as in thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech returned unable to comprehend emperumAn‘s quality of bliss); unlike such vEdham, I got to sing emperumAn’s glories. moy indicates collection/abundance and greatness; the poem which is with tightly connected words instead of loosely connected words and the poem which is strong enough to consume \[glorify\] bhagavAn.
+- *isai mAlaigaL* – Like garlands with abundant fragrance, having tune/music which will mesmerize those who listen to the pAsurams.
+- *Eththi uLLap peRREn –* The rule of “*mana:pUrva: vAguththara:*” (first conceptualize in the mind and then speak through the mouth) does not apply in AzhwAr‘s case. He does not need to think for the words of praise; since bhagavAn‘s thoughts control AzhwAr, the words will naturally fit in well; AzhwAr himself said in thiruvAimozhi 7.9.2 “*en mun sollum*” (bhagavAn who remains inside me and teaches me the words first, as an AchArya would do \[which I will repeat\]). Since these pAsurams are explained in thiruvAimozhi 7.9.3 “*nA mudhal vandhu pugundhu nal in kavi thU mudhal paththarkkuth thAn thannaich chonna*” (Entering my tongue, he sings beautiful pAsurams about himself for the enjoyment of mumukshus (those who are focussed on liberation)), the words will naturally form nice pAsurams. As happened in thiruvAimozhi 3.8 “*mudiyAnE*” decad where the different faculties of AzhwAr craved for emperumAn individually, here AzhwAr enjoys emperumAn individually. \[Explaining AzhwAr‘s state through this pAsuram\] periya thirumozhi 8.10.9 “*nAttinAy ennai unakku mun thoNdAga*” (you placed me in front you as your servitor), you engaged me who had no experience / interest in servitude and said “He is mine”; with your acknowledgement, I drove away may accumulated sins, along with their traces. “*pAttinAl …*” – through those pAsurams, you revealed your presence in my heart as sarvagya (omniscient), sarvaSaktha (omnipotent). “*kaNNapuraththuRai ammAnE*” – the dhivya dhESam which made me sing is thirukkaNNapuram. This is “*mukkOttai*” of thirumangai AzhwAr \[mukkOttai is a temple of a dhEvathAntharam, where anyone who goes and prays sincerely will be blessed with great knowledge and ability such as singing etc. Similar to that, thirumAlirunchOlai is said to be the mukkOttai of nammAzhwAr\]. In this way, as his mouth sings the glories, just like us, AzhwAr too meditated upon those pAsurams.
+- *veyya nOygaL muzhudhum* – “*avaSyam anubhOkthavyam*” (one must experience the effects of one’s karma), even those karmas are destroyed.
+- *viyan gyAlaththu vIyavE* – The clarity acquired through the bhagavath anubhavam (experience of bhagavAn) made AzhwAr say that even while being in this material realm, all my sins are eradicated. Another explanation – unlike the shadow of palm tree which is only useful for itself, all the karmas of everyone in this material realm where I live are destroyed. Yet another explanation – since AzhwAr says “*viyal gyAlam*” (vast world) as if it is a different place, some say that “AzhwAr mercifully recites ‘*vIRRindhu Ezhulagu*‘ as if he is speaking from paramapadham (spiritual realm)”. Due to his mood, it appears that he is one among those residents of paramapadham as his divine heart is always attached there. *viyal gyAlam* means wonderful world and vast world.
 </details>
 </details>
 </details>

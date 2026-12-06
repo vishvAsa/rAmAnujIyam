@@ -174,35 +174,34 @@ In family ties, with all fanciful notions of the final goal.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, while explaining anthima smruthi (remembrance during final moments), the presence of [ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is emphasised; mAyAvAdhis (those who propound the philosophy of everything other than brahmam being illusion) say “there is no such difference between these entities; this AthmA and brahmam are the same” highlighting the chEthana who is a nithya samsAri (one who has been in samsAra eternally) to be the same as brahmam, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) condemns them.
+In the ninth pAsuram, while explaining anthima smruthi (remembrance during final moments), the presence of ISvara and AthmA is emphasised; mAyAvAdhis (those who propound the philosophy of everything other than brahmam being illusion) say “there is no such difference between these entities; this AthmA and brahmam are the same” highlighting the chEthana who is a nithya samsAri (one who has been in samsAra eternally) to be the same as brahmam, AzhwAr condemns them.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-kUdiRRAgil – if it is possible (that the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who is a nithya samsAri is the same as brahmam who is greatly distinguished)  
+kUdiRRAgil – if it is possible (that the jIvAthmA who is a nithya samsAri is the same as brahmam who is greatly distinguished)  
 nal – good  
 uRaippu – will it not be an unachievable feat that is attained?  
 kUdAmaiyai – seen as impossible to occur in this world, such as rabbit having a horn  
 kUdinAl – only if those occur  
-adhu – that [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+adhu – that jIvAthmA
 
 (being the vEdham \[having it as his (garuda’s) body\] which is faultless pramANam (source of knowledge))  
 Adal – having beautiful movements (due to close proximity to bhagavAn)  
@@ -233,51 +232,33 @@ illai allarE – they are not absent.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-If it is possible \[for [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to become sarvESvara\], will it not be an unachievable, good feat that is attained? Only if those which are seen as impossible to occur in this world, such as rabbit having a horn, occur, that jIvAthmA will become sarvESvara who has amazing svarUpa (nature), rUpa (form), guNa (qualities), who is enjoyable by his devotees, who is having periya thiruvadi who is having beautiful movements, as his great flag; that jIvAthmA will remain itself; yOgis who imagine such mOksham \[of AthmA becoming brahmam\] by their intelligence, who remain in the same state in future, present and past times and who run and roam around, are present; they are not absent. Implies that even such great yOgis \[who imagine AthmA to become brahmam\] exist and condemns them.
+If it is possible \[for AthmA to become sarvESvara\], will it not be an unachievable, good feat that is attained? Only if those which are seen as impossible to occur in this world, such as rabbit having a horn, occur, that jIvAthmA will become sarvESvara who has amazing svarUpa (nature), rUpa (form), guNa (qualities), who is enjoyable by his devotees, who is having periya thiruvadi who is having beautiful movements, as his great flag; that jIvAthmA will remain itself; yOgis who imagine such mOksham \[of AthmA becoming brahmam\] by their intelligence, who remain in the same state in future, present and past times and who run and roam around, are present; they are not absent. Implies that even such great yOgis \[who imagine AthmA to become brahmam\] exist and condemns them.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *kUdiRRAgil nal uRaippu* – Re-emphasising.
-- *kUdAmai …* – If non-existing entities such as rabbit horn, lotus on
-  the sky, sterile woman’s son comes to existence, samsAri chEthana
-  (bound soul) can become the one having periya thiruvadi who is dancing
-  blissfully due to being sarvESvara’s vehicle, as his flag, having
-  amazing qualities and activities, and one decorating the shoulders of
-  periya thiruvadi.
-- *adhu adhuvE* –
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will remain itself; an entity cannot become another entity.
+- *kUdAmai …* – If non-existing entities such as rabbit horn, lotus on the sky, sterile woman’s son comes to existence, samsAri chEthana (bound soul) can become the one having periya thiruvadi who is dancing blissfully due to being sarvESvara’s vehicle, as his flag, having amazing qualities and activities, and one decorating the shoulders of periya thiruvadi.
+- *adhu adhuvE* – AthmA will remain itself; an entity cannot become another entity.
 
-When asked “Is there someone who speaks about samsAri chEthana to be the one \[emperumAn\] who is greater than nithyasidhdhas (eternal residents of paramapadham)?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “Is there someone who speaks about samsAri chEthana to be the one \[emperumAn\] who is greater than nithyasidhdhas (eternal residents of paramapadham)?” AzhwAr says,
 
-- *vIdaip paNNi oru parisE* – Instead of basing it from SAsthram, just
-  based on their intelligence, imagining that the elimination of
-  ignorance is liberation \[mAyAvAdha philosophy says when the AthmA
-  gets rid of ignorance, it becomes brahmam\].
-- *edhirvum nigazhvum kazhivumAy* – Those who are present in past.
-  future and present times.
-- *Odith thiriyum yOgigaLum uLarum* – The great yOgis who roam around
-  without any \[worldly\] expectation are present.
-- *illai allarE* – Their absence is inapplicable. Time is eternal; there
-  is no end to the sins which are committed. In this should there not be
-  such great yOgis
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being
-  sarcastic\]? Is there anything impossible in samsAram?
+- *vIdaip paNNi oru parisE* – Instead of basing it from SAsthram, just based on their intelligence, imagining that the elimination of ignorance is liberation \[mAyAvAdha philosophy says when the AthmA gets rid of ignorance, it becomes brahmam\].
+- *edhirvum nigazhvum kazhivumAy* – Those who are present in past. future and present times.
+- *Odith thiriyum yOgigaLum uLarum* – The great yOgis who roam around without any \[worldly\] expectation are present.
+- *illai allarE* – Their absence is inapplicable. Time is eternal; there is no end to the sins which are committed. In this should there not be such great yOgis \[AzhwAr being sarcastic\]? Is there anything impossible in samsAram?
 </details>
 </details>
 </details>

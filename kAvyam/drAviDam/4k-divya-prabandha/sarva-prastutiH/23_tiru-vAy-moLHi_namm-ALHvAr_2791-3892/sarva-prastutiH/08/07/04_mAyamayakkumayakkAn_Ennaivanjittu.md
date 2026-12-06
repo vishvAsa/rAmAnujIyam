@@ -163,25 +163,24 @@ The Āḻvār is now quite clear in his mind, that the Lord is really regaling i
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn, being with a form which cannot be easily seen even by the nithyasUris, being the apt lord who enslaved me as krishNa, the cowherd boy, will not bewilder me; there is no doubt that he entered in me and mercifully united with me”.
+In the fourth pAsuram, AzhwAr says “emperumAn, being with a form which cannot be easily seen even by the nithyasUris, being the apt lord who enslaved me as krishNa, the cowherd boy, will not bewilder me; there is no doubt that he entered in me and mercifully united with me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,45 +216,28 @@ My swAmy being obedient as one among the ignorant cowherd boys and having unboun
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ennai vanjiththu mAya mayakku mayakkAn* – emperumAn as krishNa, told
-  the unfavourable ones such as dhuryOdhana et al “I won’t take up arms”
-  but took to arms; turned day into night and deceived them; but did he
-  do any such thing towards pANdavas? \[No\] Hence, he will not bewilder
-  me who fully exists for him, through his amazing, deceitful acts.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai vanjiththu mAya mayakku mayakkAn* – emperumAn as krishNa, told the unfavourable ones such as dhuryOdhana et al “I won’t take up arms” but took to arms; turned day into night and deceived them; but did he do any such thing towards pANdavas? \[No\] Hence, he will not bewilder me who fully exists for him, through his amazing, deceitful acts.
 
 When asked “What is the reason for your saying this?” AzhwAr says,
 
-- *Ayan amararkku ari ERu enadhu ammAn* – Though he is having supreme
-  greatness over nithyasUris, he, my ultimate well-wisher, incarnated as
-  krishNa and accepted my servitude; \[hence\] he will not bewilder me
-  with his deceitful acts.
+- *Ayan amararkku ari ERu enadhu ammAn* – Though he is having supreme greatness over nithyasUris, he, my ultimate well-wisher, incarnated as krishNa and accepted my servitude; \[hence\] he will not bewilder me with his deceitful acts.
 
 When asked “How did you get this benefit?” AzhwAr says,
 
-- *thEsam thigazhum than thiruvaruL seydhu – thUya sudarch chOdhith
-  thanadhu ennuL vaiththAn* – He arrived inside me and showered his
-  mercy, to be well known all over the world.
-- *than thiruvaruL* – The distinguished mercy which is seen only in him
-  and no one else. He placed his distinguished divine form which is
-  opposite to all defects, having great radiance and is in pure goodness
-  state, inside me. He manifested his divine form which manifests that
-  he is ananyasAdhya (not attained by the effort of anyone else) as said
-  in muNdaka upanishath 3.2.3 “*thasyaisha AthmA vivruNuthE thanUmsvAm*”
-  (bhagavAn shows his true form to those who are dear to him).
+- *thEsam thigazhum than thiruvaruL seydhu – thUya sudarch chOdhith thanadhu ennuL vaiththAn* – He arrived inside me and showered his mercy, to be well known all over the world.
+- *than thiruvaruL* – The distinguished mercy which is seen only in him and no one else. He placed his distinguished divine form which is opposite to all defects, having great radiance and is in pure goodness state, inside me. He manifested his divine form which manifests that he is ananyasAdhya (not attained by the effort of anyone else) as said in muNdaka upanishath 3.2.3 “*thasyaisha AthmA vivruNuthE thanUmsvAm*” (bhagavAn shows his true form to those who are dear to him).
 </details>
 </details>
 </details>

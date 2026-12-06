@@ -186,31 +186,30 @@ The Āḻvār bitterly complains that:
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are bewildering me by manifesting the sensual pleasures through Sabdha (sound) etc to make me not know that you are the infinite goal”.
+In the fourth pAsuram, AzhwAr says “You are bewildering me by manifesting the sensual pleasures through Sabdha (sound) etc to make me not know that you are the infinite goal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are able to accomplish impossible tasks, are bewildering my mind with the senses and are ensuring that I don’t reach your enjoyable divine feet”.
+Subsequently, AzhwAr says “You who are able to accomplish impossible tasks, are bewildering my mind with the senses and are ensuring that I don’t reach your enjoyable divine feet”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-yAdhum – all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentient entities)  
-yAvarum – all [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentient beings)
+yAdhum – all achEthanas (insentient entities)  
+yAvarum – all chEthanas (sentient beings)
 
 (without any expectation)  
 inRi – without leaving anything behind  
@@ -245,55 +244,35 @@ pOdhi kaNdAy – moved away from my vision
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is placing all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) in his divine stomach in a corner, without leaving anything behind and is reclining on top of a banyan tree’s leaf, with childishness; oh such emperumAn who is the medicine for eliminating the sin of me, who is an embodiment of sin! You are showing me the five senses which have distinguished strength, to not know the apt goal and to bewilder me in the worldly pleasures; you ensured that I do not reach your infinitely enjoyable divine foot and have moved away from my vision.
+emperumAn is placing all achEthanas and chEthanas in his divine stomach in a corner, without leaving anything behind and is reclining on top of a banyan tree’s leaf, with childishness; oh such emperumAn who is the medicine for eliminating the sin of me, who is an embodiment of sin! You are showing me the five senses which have distinguished strength, to not know the apt goal and to bewilder me in the worldly pleasures; you ensured that I do not reach your infinitely enjoyable divine foot and have moved away from my vision.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sUdhu* …. – apt goal. That is “For this
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  attachment towards worldly pleasures will lead to destruction and
-  experiencing
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  will uplift”. To ensure that I do not realise this.
-- *Or aivaraik kAtti – suzhaRRi* – Manifesting the worldly pleasures
-  derived from Sabdha (sound) etc, and bewildering me; like consuming
-  bewilderment-inducing food item.
-- *un adip pOdhu nAn aNugA vagai seydhu* – Ensuring that I don’t reach
-  your divine feet, which are like fresh flowers. Like someone who stops
-  a person, who washed his/her hair to decorate with flowers, from
-  wearing those flowers.
-- *pOdhi kaNdAy* – If you remain in close proximity, I will not suffer
-  like this! Like those who move away thinking “if we remained here, we
-  cannot avoid showing compassion”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUdhu* …. – apt goal. That is “For this AthmA, attachment towards worldly pleasures will lead to destruction and experiencing bhagavAn will uplift”. To ensure that I do not realise this.
+- *Or aivaraik kAtti – suzhaRRi* – Manifesting the worldly pleasures derived from Sabdha (sound) etc, and bewildering me; like consuming bewilderment-inducing food item.
+- *un adip pOdhu nAn aNugA vagai seydhu* – Ensuring that I don’t reach your divine feet, which are like fresh flowers. Like someone who stops a person, who washed his/her hair to decorate with flowers, from wearing those flowers.
+- *pOdhi kaNdAy* – If you remain in close proximity, I will not suffer like this! Like those who move away thinking “if we remained here, we cannot avoid showing compassion”.
 
 emperumAn says “It is difficult for me to do whatever you are saying”; AzhwAr responds “Yes, \[as if\] you have never accomplished any difficult task”.
 
-- *yAdhum yAvarum …* – Placing all chEthanas and achEthanas in your
-  stomach, reclining on a closed \[non-blossomed\] banyan tree leaf, you
-  assumed a form and rested there, as if you need a protector. Did you
-  not do that?
+- *yAdhum yAvarum …* – Placing all chEthanas and achEthanas in your stomach, reclining on a closed \[non-blossomed\] banyan tree leaf, you assumed a form and rested there, as if you need a protector. Did you not do that?
 
 Do we need to highlight a historical incident to prove that you can do the impossible tasks? \[We have one example in myself\]
 
-- *vinaiyEn vinai thIr marundhE* – Oh one who is the medicine to cure
-  the sin of me who is an embodiment of sin! Have you not eliminated my
-  attachment towards the worldly pleasures through Sabdha etc, and made
-  me suffer \[in separation like this\]!
+- *vinaiyEn vinai thIr marundhE* – Oh one who is the medicine to cure the sin of me who is an embodiment of sin! Have you not eliminated my attachment towards the worldly pleasures through Sabdha etc, and made me suffer \[in separation like this\]!
 </details>
 </details>
 </details>

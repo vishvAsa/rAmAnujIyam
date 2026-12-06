@@ -226,25 +226,24 @@ The phrase 'j~nalam koL pAdan' in the above pASuram is interpreted as a referenc
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s greatness is only (to be) revealed through vEdham.
+In tenth pAsuram – AzhwAr says that such emperumAn‘s greatness is only (to be) revealed through vEdham.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) started talking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s nIrmai (Arjavam/sincerity in this case) and said “Am I qualified to speak about that? Should it not be spoken by vEdham fiercely like great tides rising out of an ocean?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – AzhwAr started talking about emperumAn‘s nIrmai (Arjavam/sincerity in this case) and said “Am I qualified to speak about that? Should it not be spoken by vEdham fiercely like great tides rising out of an ocean?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,51 +261,33 @@ nIran – one who has the quality of nIrmai (Arjavam – sincerity in this case)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), being the lord of all, having the divine feet which spread over all worlds without discrimination to establish his lordship over them, the one who is my master due to that, is the most sincere one who is spoken by vEdham like the rising tides of an ocean.
+emperumAn, being the lord of all, having the divine feet which spread over all worlds without discrimination to establish his lordship over them, the one who is my master due to that, is the most sincere one who is spoken by vEdham like the rising tides of an ocean.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *nAdhan* – Controller of all.
-- *gyAlam koL pAdhan* – One who spread his lotus feet over the heads of
-  all, irrespective of their being vasishta (most learned/disciplined)
-  or chaNdALa (most ignorant/indisciplined).
-- *ennammAn* – one who transformed me to be totally existing for him by
-  manifesting these two qualities of supremacy and simplicity.
+- *gyAlam koL pAdhan* – One who spread his lotus feet over the heads of all, irrespective of their being vasishta (most learned/disciplined) or chaNdALa (most ignorant/indisciplined).
+- *ennammAn* – one who transformed me to be totally existing for him by manifesting these two qualities of supremacy and simplicity.
 
 Another explanation:
 
-- *nAdhan* – The one who has mEnmai (supremacy/lordship) over all as
-  explained in the [first
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-1-odum-pulleri/).
-- *gyAlam koL pAdhan* – The one who has nIrmai (simplicity/easy
-  -approachability) in his avathArams as explained in the [second
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-2-ammanay/).
-- *ennammAn* – One who is present in thirumalai so that I too can
-  approach him.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
-  about [third
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-3-kannavan/)
-  where he said “*kaNNAvAn*” (one who is visible).
-- *Odham pOl kiLar vEdha nIranE* – While speaking about his glories such
-  as these, one should depend on vEdham which speaks about his nIrmai
-  (Arjavam) just like a fierce ocean with rising tides \[i.e., vEdham
-  establishing the glories most clearly and loudly\]. nIrmai – Arjavam –
-  honesty/sincerity.
+- *nAdhan* – The one who has mEnmai (supremacy/lordship) over all as explained in the first pAsuram.
+- *gyAlam koL pAdhan* – The one who has nIrmai (simplicity/easy -approachability) in his avathArams as explained in the second pAsuram.
+- *ennammAn* – One who is present in thirumalai so that I too can approach him. AzhwAr is thinking about third pAsuram where he said “*kaNNAvAn*” (one who is visible).
+- *Odham pOl kiLar vEdha nIranE* – While speaking about his glories such as these, one should depend on vEdham which speaks about his nIrmai (Arjavam) just like a fierce ocean with rising tides \[i.e., vEdham establishing the glories most clearly and loudly\]. nIrmai – Arjavam – honesty/sincerity.
 </details>
 </details>
 </details>

@@ -173,25 +173,24 @@ Saint Rāmānuja was having a stroll in the verandah of the mutt, just after a m
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon emperumAn’s nirhEthuka samSlEsham (union without reason) and says “Such emperumAn’s divine feet are easily available for me!”
+In the third pAsuram, AzhwAr meditates upon emperumAn’s nirhEthuka samSlEsham (union without reason) and says “Such emperumAn’s divine feet are easily available for me!”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -224,50 +223,30 @@ Seeing the easily approachable way for me for reaching the divine feet of the on
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pidiththEn* – As he placed his divine feet on my head as said in
-  [thiruvAimozhi
-  10.6.6](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-6-thalaimela-thalinaigal/)
-  “*thalai mEla thALiNaigaL*” (his divine feet on my head), I caught
-  them firmly.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pidiththEn* – As he placed his divine feet on my head as said in thiruvAimozhi 10.6.6 “*thalai mEla thALiNaigaL*” (his divine feet on my head), I caught them firmly.
 - *piRavi keduththEn* – I eliminated the birth completely.
 - *keduththEn* – I have not seen where it \[birth\] has gone.
-- *piNi sArEn* – I won’t acquire disease which will follow birth
-  wherever it goes.
-- *madiththEn …* – mUIa prakruthi is the mAyA (ignorance) which makes
-  one remain in samsAram (material realm) – I made it retract. Just as
-  krishNa made the nAgAsthram (snake based weapon) to retract after
-  knocking down arjuna’s crown. Once, emperumAnAr was walking and he
-  mercifully turned around before reaching the end of the place; embAr
-  who was watching this from behind the doors, sneaked his head in and
-  asked “are you meditating upon thirumAlirunjOlai \[decad\] in your
-  divine heart?” emperumAnAr mercifully said “yes, that is it”.
-- *kodi …* – It has become easy for me to attain the divine feet of the
-  one who is standing in thiruppEr which is having towers and mansions
-  having flags! While SAsthram instructs us to follow strenuous process
-  saying “Close the eyes, placing bermuda grass on them, drink
-  panchagavyam (five products given by cow), stay upside down, lift your
-  leg up”, I have got this secret route!
-- *enakku …* – One who was fully immersed in the worldly pleasures, is
-  now seeing himself at emperumAn’s divine feet.
+- *piNi sArEn* – I won’t acquire disease which will follow birth wherever it goes.
+- *madiththEn …* – mUIa prakruthi is the mAyA (ignorance) which makes one remain in samsAram (material realm) – I made it retract. Just as krishNa made the nAgAsthram (snake based weapon) to retract after knocking down arjuna’s crown. Once, emperumAnAr was walking and he mercifully turned around before reaching the end of the place; embAr who was watching this from behind the doors, sneaked his head in and asked “are you meditating upon thirumAlirunjOlai \[decad\] in your divine heart?” emperumAnAr mercifully said “yes, that is it”.
+- *kodi …* – It has become easy for me to attain the divine feet of the one who is standing in thiruppEr which is having towers and mansions having flags! While SAsthram instructs us to follow strenuous process saying “Close the eyes, placing bermuda grass on them, drink panchagavyam (five products given by cow), stay upside down, lift your leg up”, I have got this secret route!
+- *enakku …* – One who was fully immersed in the worldly pleasures, is now seeing himself at emperumAn’s divine feet.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon emperumAn’s nirhEthuka samSlEsham (union without reason) and says “Such emperumAn’s divine feet are easily available for me!”
+Third pAsuram. AzhwAr meditates upon emperumAn’s nirhEthuka samSlEsham (union without reason) and says “Such emperumAn’s divine feet are easily available for me!”
 
 *pidiththEn piRavi keduththEn piNi sArEn*  
 *madiththEn manai vAzhkkaiyuL niRpadhOr mAyaiyai  

@@ -202,25 +202,24 @@ Lord Raṅganātha, the cloud-hued Lord enshrined in the walled city of Sriranga
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For those who like this decad which is submitted to thirumOgUr, all their sorrows will be eliminated”.
+In the end, AzhwAr says “For those who like this decad which is submitted to thirumOgUr, all their sorrows will be eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,41 +248,28 @@ nammAzhwAr, the leader of AzhwArthirunagari, presented the thousand pAsurams as 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Eththumin* – emperumAn said “Those who enjoy my activities should see
-  me and sing to fulfil the purpose of having a mouth” and danced for
-  that purpose, with pots.
-- *kurugUrch chatakOpan kuRREvalgaL* – AzhwAr’s confidential service.
-  Meditating upon his dance with pots, he engaged in service through
-  speech.
-- *vAyththa AyiraththuL ivai* – This decad occurred among the thousand
-  pAsurams which are meant for sarvESvaran.
-- *vaN thirumOgUrkku Iththa paththu* – The decad which is submitted to
-  the most magnanimous thirumOgUr. As said in “*rathnahArIcha
-  pArthiva:*” (one who owns the most precious gemstone is the king), due
-  to the sweetness in this decad, he offered it to thirumOgUr.
-- *ivai Eththa vallArkku idar kedum* – For those who can recite and
-  practice this decad, at the time of death, kALamEgam emperumAn will
-  become the companion so that one need not worry thinking “I have no
-  companion in this journey”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Eththumin* – emperumAn said “Those who enjoy my activities should see me and sing to fulfil the purpose of having a mouth” and danced for that purpose, with pots.
+- *kurugUrch chatakOpan kuRREvalgaL* – AzhwAr’s confidential service. Meditating upon his dance with pots, he engaged in service through speech.
+- *vAyththa AyiraththuL ivai* – This decad occurred among the thousand pAsurams which are meant for sarvESvaran.
+- *vaN thirumOgUrkku Iththa paththu* – The decad which is submitted to the most magnanimous thirumOgUr. As said in “*rathnahArIcha pArthiva:*” (one who owns the most precious gemstone is the king), due to the sweetness in this decad, he offered it to thirumOgUr.
+- *ivai Eththa vallArkku idar kedum* – For those who can recite and practice this decad, at the time of death, kALamEgam emperumAn will become the companion so that one need not worry thinking “I have no companion in this journey”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For those who like this decad which is submitted to thirumOgUr, all their sorrows will be eliminated”.
+Eleventh pAsuram. AzhwAr says “For those who like this decad which is submitted to thirumOgUr, all their sorrows will be eliminated”.
 
 *Eththumin namargAL! enRu thAn kudamAdu*  
 *kUththanaik kurugUrch chatakOpan kuRREvalgaL*  
@@ -303,16 +289,6 @@ nammAzhwAr, the leader of AzhwArthirunagari, presented the thousand pAsurams as 
 *ईत्त पत्तिवै एत्त वल्लार्क्कु इडर् कॆडुमे*
 
 “नम्मुडैयवर्गळ् ऎल्लारुम् एत्तुङ्गळ्” ऎऩ्ऱु ताऩ् कुडत्तैक् कॊण्डु कूत्ताडिऩवऩै, तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वारुडैय अन्दरङ्ग कैङ्गर्यङ्गळाय् इवै ऎम्बॆरुमाऩुक्कुत् तगुदियाग वाय्त्त आयिरम् पासुरङ्गळुक्कुळ्ळे उयर्न्ददाऩ तिरुमोगूर्क्कु समर्प्पिक्कप्पट्ट इन्दप् पत्तुप् पासुरङ्गळै अऩ्बुडऩ् पाडवल्लवर्गळुक्कु सरीरत्तिऩ् मुडिविल् तुणै इल्लै ऎऩ्ऱ तुक्कम् तीरुम्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -327,17 +303,6 @@ nammAzhwAr, the leader of AzhwArthirunagari, presented the thousand pAsurams as 
   
 नम्माळ्वाररु आळ्वार् तिरुनगरिगॆ नायकरादवरु. अवरु साविर पासुरगळन्नु नृत्यगारनिगॆ गुप्त सेवॆय मूलक समर्पिसिदरु. आ नृत्यगारनु “यारु ननगॆ संबंधिसिदवरो अवरु नन्नन्नु हॊगळि” ऎंदु मडिकॆगळ जॊतॆगॆ नर्तिसिदरु. आ साविर पासुरगळल्लि ई हत्तु पासुरगळन्नु विशिष्टवाद तिरुमोगूरिगॆ अर्पिसलागिदॆ. यारु ई हत्तु पासुरगळन्नु प्रीतियिंद हाडुत्तारो, अवर कष्टगळु निर्मूलनॆयागुत्तदॆ.  
 नम्माळ्वार् तिरुवडिगळे शरणम्
-
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-1-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -350,17 +315,6 @@ nammAzhwAr, the leader of AzhwArthirunagari, presented the thousand pAsurams as 
 ईत्त पत्तिवै एत्त वल्लार्कु इडर् कॆडुमे
 
 आळ्वार्तिरुनगरिकि स्वामि अयिन नम्माळ्वार्लु, ई वॆय्यि पाशुरमुलनु रहस्य कैंकर्यमुगा “नाकु संबंधिंचिन वारंदरु! नन्नु स्तुतिंचंडि” अंटू कुंडलतो नाट्यमाडे आ नर्तकिकि अंदजेशारु; वाटिलो, ई पदिगमु विशिष्टमैन तिरुमोगूर्कि समर्पिंचबडिंदि. प्रेमतो ई पदिगान्नि सेविंचगलिगिन वारि दुःखालु तॊलगुतायि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-1-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

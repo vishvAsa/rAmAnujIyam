@@ -200,26 +200,24 @@ That I may worship you ever, by word, deed and thought gaily.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Just like you have created these dhEvas et al (celestial beings, humans, animals, plants etc) to have their own qualities, you should make me enjoy with pleasing words and mind, speech and body which are attached to you”.
+AzhwAr says to emperumAn “Just like you have created these dhEvas et al (celestial beings, humans, animals, plants etc) to have their own qualities, you should make me enjoy with pleasing words and mind, speech and body which are attached to you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires for external experience based on this internal experience.
+Subsequently, AzhwAr desires for external experience based on this internal experience.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Also explained as – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asking 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Having created dhEvas et al, you should help me enjoy this experience of enjoying you (which is the purpose of creation) externally instead of stopping with internal experience”.
+See nanjIyar‘s introduction. Also explained as – AzhwAr asking emperumAn “Having created dhEvas et al, you should help me enjoy this experience of enjoying you (which is the purpose of creation) externally instead of stopping with internal experience”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Just like you have created dhEvas et al, you should make me enjoy you”. Also explained as AzhwAr saying “Just like you have established a particular aspect in dhEva et al, you should establish the aspect of enjoying you in me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. AzhwAr says to emperumAn “Just like you have created dhEvas et al, you should make me enjoy you”. Also explained as AzhwAr saying “Just like you have established a particular aspect in dhEva et al, you should establish the aspect of enjoying you in me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -252,60 +250,33 @@ Oh lord who expanded (as said in thaiththiriya upanishadh “*bahu syAm*” (let
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+periyavAchchAn piLLai beautifully connects “*magizh koL sindhai sol seygai*“.   
 
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) beautifully connects “*magizh koL sindhai sol seygai*“. **  **
-
-- *magizh koL sindhai* – my heart should be filled with love when I hear
-  about you.
+- *magizh koL sindhai* – my heart should be filled with love when I hear about you.
 - *sol* – the overflowing words reflecting such love
 - seygai – the action that follows those loving words
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *magizh koL dheyvam* – celestial beings (residing in heaven etc) who have better bhOgya (joy), bhOgOprakaraNa (tools for enjoyment) and bhOga sthAnam (abodes of enjoyment) in comparison with those of humans.
+- *ulOgam* – As said in “*lOkyatha ithi lOka:*” (because it is seen, it is called lOka), achith (insentient matter), which is perceivable through our five senses (eyes, ears, nose, tongue, skin).
+- *alOgam* – alOka – chith (sentient – soul), that which cannot be perceived by our senses and can only be understood through SAsthram.
+- *magizh koL sOdhi* – Those radiant objects. It can be explained as chandhra (moon), sUrya (sun). Oh sarvESvara who created these!
+- *malarndha* – Since it is his own expansion as said in thaiththiriya upanishadh “*bahu syAm*“, AzhwAr says “*malarndha*” (blossomed). brahmam (bhagavAn) with chith (sentients) and achith (insentient) is both cause and effect \[In causal state (before creation), brahmam has chith and achith in subtle state and after creation, chith and achith become manifested in gross state\].
 
-- *magizh koL dheyvam* – celestial beings (residing in heaven etc) who
-  have better bhOgya (joy), bhOgOprakaraNa (tools for enjoyment) and
-  bhOga sthAnam (abodes of enjoyment) in comparison with those of
-  humans.
-- *ulOgam* – As said in “*lOkyatha ithi lOka:*” (because it is seen, it
-  is called lOka), achith (insentient matter), which is perceivable
-  through our five senses (eyes, ears, nose, tongue, skin).
-- *alOgam* – alOka – chith (sentient – soul), that which cannot be
-  perceived by our senses and can only be understood through SAsthram.
-- *magizh koL sOdhi* – Those radiant objects. It can be explained as
-  chandhra (moon), sUrya (sun). Oh
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who created these!
-- *malarndha* – Since it is his own expansion as said in thaiththiriya
-  upanishadh “*bahu syAm*“,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
-  “*malarndha*” (blossomed). [brahmam
-  (bhagavAn)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  with [chith
-  (sentients)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and [achith
-  (insentient)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  is both cause and effect \[In causal state (before creation), brahmam
-  has chith and achith in subtle state and after creation, chith and
-  achith become manifested in gross state\].
+When asked by emperumAn “Whatever you have said is done by me! What should I do now for you?”,
 
-When asked by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Whatever you have said is done by me! What should I do now for you?”,
-
-- *magizh koL* … – you should make my heart become joyful by
-  experiencing you; you should make the same to my speech too; my
-  actions should become loving service to you; I too should exclusively
-  experience you and feel blissful; you should arrive here for me to
-  experience you always.
+- *magizh koL* … – you should make my heart become joyful by experiencing you; you should make the same to my speech too; my actions should become loving service to you; I too should exclusively experience you and feel blissful; you should arrive here for me to experience you always.
 </details>
 </details>
 </details>

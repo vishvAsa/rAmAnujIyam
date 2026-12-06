@@ -165,25 +165,24 @@ Whose walls rise up to the sky, is indeed our haven.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Approach emperumAn in thirukkaNNapuram with the purushakAram (recommendation) of nappinnaip pirAtti”.
+In the fourth pAsuram, AzhwAr says “Approach emperumAn in thirukkaNNapuram with the purushakAram (recommendation) of nappinnaip pirAtti”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,40 +216,30 @@ All of you worship emperumAn who is the beloved lord of nappinnaip pirAtti, who 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAnai nOkki* – One who is having eyes which make deer feel anguished.
-  Her eyes are such that, deer will feel ashamed having lost to her.
-- *madap pinnai than kELvan* – One who is the beloved lord of nappinnaip
-  pirAtti who has qualities such as femininity.
-- *thEnai* – One who is ultimately enjoyable. I am asking you to drink
-  this neem juice \[sarcasm\].
-- *vAdA malar ittu nIr iRaijumin* – Offer fresh flowers and approach
-  him. Approaching him is as tasteful as mixing honey and fresh flowers.
-- *vAnai …* – The town which is surrounded by fort which appears to be
-  scraping the sky and pushing it. Saying that the town is
-  well-protected and cannot be approached by evil entities.
-- *thAn nayandha perumAn* – sarVESvaran residing here with eagerness
-  thinking “this is the apt place to engage with my devotees”.
-- *saraN AgumE* – He is your protector. Just as the fort protects him,
-  he will be the fort for you.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAnai nOkki* – One who is having eyes which make deer feel anguished. Her eyes are such that, deer will feel ashamed having lost to her.
+- *madap pinnai than kELvan* – One who is the beloved lord of nappinnaip pirAtti who has qualities such as femininity.
+- *thEnai* – One who is ultimately enjoyable. I am asking you to drink this neem juice \[sarcasm\].
+- *vAdA malar ittu nIr iRaijumin* – Offer fresh flowers and approach him. Approaching him is as tasteful as mixing honey and fresh flowers.
+- *vAnai …* – The town which is surrounded by fort which appears to be scraping the sky and pushing it. Saying that the town is well-protected and cannot be approached by evil entities.
+- *thAn nayandha perumAn* – sarVESvaran residing here with eagerness thinking “this is the apt place to engage with my devotees”.
+- *saraN AgumE* – He is your protector. Just as the fort protects him, he will be the fort for you.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Approach emperumAn in thirukkaNNapuram with the purushakAram (recommendation) of nappinnaip pirAtti”.
+Fourth pAsuram. AzhwAr says “Approach emperumAn in thirukkaNNapuram with the purushakAram (recommendation) of nappinnaip pirAtti”.
 
 *mAnai nOkki madap pinnai than kELvanai*  
 *thEnai vAdA malar ittu nIr iRainjumin*  

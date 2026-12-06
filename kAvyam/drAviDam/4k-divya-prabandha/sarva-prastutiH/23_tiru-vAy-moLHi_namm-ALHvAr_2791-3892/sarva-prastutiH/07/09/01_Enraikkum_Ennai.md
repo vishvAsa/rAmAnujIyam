@@ -192,25 +192,24 @@ The Saint thaws down in gratitude over the Lord’s enormous grace in getting hy
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You have made me who is very lowly to be the most knowledgeable and engaged me in singing thiruvAimozhi; I cannot hold myself together thinking about the favour you have done to me”.
+In the first pAsuram, AzhwAr says “You have made me who is very lowly to be the most knowledgeable and engaged me in singing thiruvAimozhi; I cannot hold myself together thinking about the favour you have done to me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,115 +241,46 @@ Acknowledging first time so that it is eternal, specially blessing me and conduc
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 When asked “What favour has he done to melt you like this?”, AzhwAr says,
 
-- *enRaikkum ennai uyyak koNdu* – When sarvESvara pursues and accepts a
-  person once, that person could meditate upon that acceptance forever
-  and be uplifted. As said in [SrI bhagavath gIthA
-  18.77](http://githa.koyil.org/index.php/18-77/) “*thachcha samsmruthya
-  samsmruthya*” (thinking about it every time) – subsequently thinking
-  about it forever one can sustain oneself. Just as those who were hit
-  by SrI rAma’s arrows will keep talking about incessantly as said in
-  SrI rAmAyaNam yudhdha kANdam 60.3 “*smaran rAghava bANAnAm*”
-  (remembering SrI rAma’s arrow, I became anguished), those who are hit
-  by his qualities will also keep talking for ever about the same. The
-  wound caused by arrow can be healed, but there is no antidote for the
-  mark caused by his qualities. Hence, when sarvESvara pursues a person
-  once, that can be thought about forever.
+- *enRaikkum ennai uyyak koNdu* – When sarvESvara pursues and accepts a person once, that person could meditate upon that acceptance forever and be uplifted. As said in SrI bhagavath gIthA 18.77 “*thachcha samsmruthya samsmruthya*” (thinking about it every time) – subsequently thinking about it forever one can sustain oneself. Just as those who were hit by SrI rAma’s arrows will keep talking about incessantly as said in SrI rAmAyaNam yudhdha kANdam 60.3 “*smaran rAghava bANAnAm*” (remembering SrI rAma’s arrow, I became anguished), those who are hit by his qualities will also keep talking for ever about the same. The wound caused by arrow can be healed, but there is no antidote for the mark caused by his qualities. Hence, when sarvESvara pursues a person once, that can be thought about forever.
 
 When asked “Did he discard after accepting once?” AzhwAr says,
 
-- *pOgiya anRaikkanRu* – Day after day, he pursued in this manner.
-  Seeing the nature of both
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  AzhwAr, it cannot be handled. If we see the nature of AzhwAr who
-  became the target of his pursuing, he cannot handle it \[being
-  overwhelmed\]; if we see emperumAn, just as a person who steals from a
-  close friend will feel anguished thinking “Oh! what have I done”,
-  emperumAn will feel “I have not done anything for him” even after
-  doing everything, as if he has not done anything.
-- *ennaith thannAkki* – AzhwAr is saying that he who was ignorant and
-  incapable as said in “*aRivilEn*” (ignorant), was transformed to have
-  gyAnam (knowledge) and Sakthi (power) matching
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself.
-- *ennaith thannAkki* – \[another explanation\] making him to belong to
-  emperumAn.
-- *ennAl thannai* – By me who was given strength by emperumAn who is
-  beyond the reach of Sruthi (vEdham), smruthi and ithihAsa etc. He who
-  is beyond the conception of pramANams (tools to gain knowledge) as
-  said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (Speech
-  returned), and in kaushIdhakI upanishath “*yasyA matham thasya matham
-  – avigyAtham vijAnathAm*” (one who thinks he cannot know, can know and
-  one who thinks he knows, does not know).
-- *in thamizh pAdiya* – While the meanings and emotions are great in
-  this, even the mere words themselves are so sweet.
-- *pAdiya* – Saying “he made me sing” or “he sang”. As said in
-  thaiththirIya upanishath “*Ethath sAma gAyannAsthE*” (The liberated
-  soul is singing sAma gAnam), having experienced togetherness with
-  AzhwAr,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will become blissful and sing saying “*thennA*“.
+- *pOgiya anRaikkanRu* – Day after day, he pursued in this manner. Seeing the nature of both emperumAn and AzhwAr, it cannot be handled. If we see the nature of AzhwAr who became the target of his pursuing, he cannot handle it \[being overwhelmed\]; if we see emperumAn, just as a person who steals from a close friend will feel anguished thinking “Oh! what have I done”, emperumAn will feel “I have not done anything for him” even after doing everything, as if he has not done anything.
+- *ennaith thannAkki* – AzhwAr is saying that he who was ignorant and incapable as said in “*aRivilEn*” (ignorant), was transformed to have gyAnam (knowledge) and Sakthi (power) matching emperumAn himself.
+- *ennaith thannAkki* – \[another explanation\] making him to belong to emperumAn.
+- *ennAl thannai* – By me who was given strength by emperumAn who is beyond the reach of Sruthi (vEdham), smruthi and ithihAsa etc. He who is beyond the conception of pramANams (tools to gain knowledge) as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (Speech returned), and in kaushIdhakI upanishath “*yasyA matham thasya matham – avigyAtham vijAnathAm*” (one who thinks he cannot know, can know and one who thinks he knows, does not know).
+- *in thamizh pAdiya* – While the meanings and emotions are great in this, even the mere words themselves are so sweet.
+- *pAdiya* – Saying “he made me sing” or “he sang”. As said in thaiththirIya upanishath “*Ethath sAma gAyannAsthE*” (The liberated soul is singing sAma gAnam), having experienced togetherness with AzhwAr, emperumAn will become blissful and sing saying “*thennA*“.
 
 When asked “How did this sweet prabandham appear?”, AzhwAr says
 
-- *Isanai* – Should we say explicitly? Is sarvESvaran not capable of
-  doing anything! Is this difficult for him?
+- *Isanai* – Should we say explicitly? Is sarvESvaran not capable of doing anything! Is this difficult for him?
 
 When asked “You are singing his praises! Why are saying that he is the singer?” AzhwAr says,
 
-- *AdhiyAy ninRa* – He became the reason for my singing of poems – I
-  sang due to him.
+- *AdhiyAy ninRa* – He became the reason for my singing of poems – I sang due to him.
 
 When asked “How did he become the cause?”, AzhwAr says,
 
-- *en sOdhiyai* – He disrobed the shawl he was wearing and manifested
-  his divine beauty. Just as many will sing the praises when the curtain
-  is raised, I too called out for him and that ended up as
-  thiruvAimozhi. By manifesting his divine physical beauty, he placed
-  the inner meaning for the pAsurams.
+- *en sOdhiyai* – He disrobed the shawl he was wearing and manifested his divine beauty. Just as many will sing the praises when the curtain is raised, I too called out for him and that ended up as thiruvAimozhi. By manifesting his divine physical beauty, he placed the inner meaning for the pAsurams.
 
 When asked “If you had also sung praises on him, why would you suffer like this?” AzhwAr says,
 
-- *en solli niRpanO* –  Did I also walk towards him and end up being
-  pursued by him? \[No, he himself pursued first\] Alternatively – Am I
-  feeling content due to the limited result? \[No unlimited experience
-  is the result\] As those who pursued various paths will have \[some\]
-  reward, did I also pursue some means and consider myself to be
-  deserving of the result? Am I relaxed to let me feel content after
-  getting the reward? How will I hold myself together? This is as said
-  in SrIvishNu purANam 3.4.4 “*krishNa dhvaipAyanam vyAsam vidhdhi
-  nArAyaNam priyam\| kOhyanya: puNdarIkAkshAn mahAbhAratha kruthbhavEth
-  \|\|*” (Know that krishNa dhvaipAyana vyAsa, is nArAyaNa himself; Who
-  else other than the lotus-eyed lord can write mahAbhAratham!).
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) explains
-  this in this manner – “When
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  sets out to do something, is there anything difficult?” Alternatively,
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) says
-  “If AzhwAr sings this, he will stop at some point; if emperumAn
-  himself speaks, it will go on infinitely; when a young child starts
-  writing, he will write something and stop; if the father or the
-  teacher writes, it will make some sense \[as proper writing\]; but if
-  emperumAn gets AzhwAr to write, just as in the example of parent-child
-  writing case, the father will pull it to one side and the child will
-  pull it to the other side and will end up being meaningless scribbles;
-  in this manner, while he engaged me in this singing exercise, he made
-  me sing, without being affected by the defects caused by my singing”.
+- *en solli niRpanO* –  Did I also walk towards him and end up being pursued by him? \[No, he himself pursued first\] Alternatively – Am I feeling content due to the limited result? \[No unlimited experience is the result\] As those who pursued various paths will have \[some\] reward, did I also pursue some means and consider myself to be deserving of the result? Am I relaxed to let me feel content after getting the reward? How will I hold myself together? This is as said in SrIvishNu purANam 3.4.4 “*krishNa dhvaipAyanam vyAsam vidhdhi nArAyaNam priyam\| kOhyanya: puNdarIkAkshAn mahAbhAratha kruthbhavEth \|\|*” (Know that krishNa dhvaipAyana vyAsa, is nArAyaNa himself; Who else other than the lotus-eyed lord can write mahAbhAratham!). ALavandhAr explains this in this manner – “When sarvESvara sets out to do something, is there anything difficult?” Alternatively, emperumAnAr says “If AzhwAr sings this, he will stop at some point; if emperumAn himself speaks, it will go on infinitely; when a young child starts writing, he will write something and stop; if the father or the teacher writes, it will make some sense \[as proper writing\]; but if emperumAn gets AzhwAr to write, just as in the example of parent-child writing case, the father will pull it to one side and the child will pull it to the other side and will end up being meaningless scribbles; in this manner, while he engaged me in this singing exercise, he made me sing, without being affected by the defects caused by my singing”.
 </details>
 </details>
 </details>

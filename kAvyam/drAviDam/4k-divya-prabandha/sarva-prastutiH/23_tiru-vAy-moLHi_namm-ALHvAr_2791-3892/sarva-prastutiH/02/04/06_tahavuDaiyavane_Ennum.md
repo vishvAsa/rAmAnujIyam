@@ -210,25 +210,24 @@ tagavu uDaiyavanE ennum; pinnum miga virumbum; uLLam uga urugi ninRu uLLuLE pirA
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “I started finding faults in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities and unable to bear it she started speaking about his qualities and became immersed in them”.
+In the sixth pAsuram – parAnkuSa nAyaki‘s mother says “I started finding faults in emperumAn‘s qualities and unable to bear it she started speaking about his qualities and became immersed in them”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “my daughter being very weak, starts speaking about your most enjoyable nature and keeps repeating about that”.
+Subsequently, parAnkuSa nAyaki‘s mother says “my daughter being very weak, starts speaking about your most enjoyable nature and keeps repeating about that”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram – Seeing her daughter’s exhaustion, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother said “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is merciless”; unable to bear that, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) said “*thagavudaiyavanE*” (merciful) – mercy is his intrinsic quality.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – Seeing her daughter’s exhaustion, parAnkuSa nAyaki‘s mother said “emperumAn is merciless”; unable to bear that, parAnkuSa nAyaki said “*thagavudaiyavanE*” (merciful) – mercy is his intrinsic quality.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -259,47 +258,24 @@ Being herself who is melted like water to have a broken heart, parAnkusa nAyaki 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thagavu udaiyavanE ennum* – Alas! How can we say that there is no
-  mercy deep in his heart? It is only our fault (that he is not coming).
-  parAnkuSa nAyaki is so attached to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  that she shows her love for him as if he comes at once in front of her
-  to shut the mouth of the mother who was saying “*thagavillai*” (he has
-  no mercy).
-- *pinnum miga virumbum* – she is saying as if
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  in front of her (uru veLippAdu – visualizing the form of emperumAn
-  being in front of AzhwAr even in his absence).
-- *pirAn ennum* – What is the favour done by him in separation? He did
-  not give an opportunity for the mother to further worry about her
-  separation and appeared in front of her. parAnkuSa nAyaki wonders
-  “What a great favour is this!”
-- *enadhu aga uyirkku amudhE ennum* – uyir is explained as AthmA here.
-  She says “One who is enjoyable for my AthmA”. amudhu – amrutha –
-  nectar which gives immortality. Here
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  explained as the nectar which saves the eternal jIvAthmA from being
-  destroyed. She is speaking the words which are generally spoken while
-  being together enjoying each other.
-- *uLLam uga urugi ninRu* – Mind which does not have a form, assumed a
-  form and melted and became lost fully. This is understood from the
-  expressions.
-- *uL uLE* – vAchA magOcharam (beyond the capacity of words). It can
-  also be explained as “melting more and more”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thagavu udaiyavanE ennum* – Alas! How can we say that there is no mercy deep in his heart? It is only our fault (that he is not coming). parAnkuSa nAyaki is so attached to emperumAn that she shows her love for him as if he comes at once in front of her to shut the mouth of the mother who was saying “*thagavillai*” (he has no mercy).
+- *pinnum miga virumbum* – she is saying as if emperumAn is in front of her (uru veLippAdu – visualizing the form of emperumAn being in front of AzhwAr even in his absence).
+- *pirAn ennum* – What is the favour done by him in separation? He did not give an opportunity for the mother to further worry about her separation and appeared in front of her. parAnkuSa nAyaki wonders “What a great favour is this!”
+- *enadhu aga uyirkku amudhE ennum* – uyir is explained as AthmA here. She says “One who is enjoyable for my AthmA”. amudhu – amrutha – nectar which gives immortality. Here emperumAn is explained as the nectar which saves the eternal jIvAthmA from being destroyed. She is speaking the words which are generally spoken while being together enjoying each other.
+- *uLLam uga urugi ninRu* – Mind which does not have a form, assumed a form and melted and became lost fully. This is understood from the expressions.
+- *uL uLE* – vAchA magOcharam (beyond the capacity of words). It can also be explained as “melting more and more”.
 </details>
 </details>
 </details>

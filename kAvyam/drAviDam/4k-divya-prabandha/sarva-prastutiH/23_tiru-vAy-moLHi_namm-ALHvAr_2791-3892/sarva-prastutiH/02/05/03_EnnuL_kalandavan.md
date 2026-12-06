@@ -220,25 +220,24 @@ ennuL kalandavan minnum cuDar malaikku se'nkani vAi se'nkamalam kaN pAdam kai ka
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “not just rudhra et al, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the abode for all worlds; Such emperumAn suffered in separation from me, as all these worlds would suffer in his separation; he united with me and became very splendorous”.
+In the third pAsuram, AzhwAr says “not just rudhra et al, emperumAn is the abode for all worlds; Such emperumAn suffered in separation from me, as all these worlds would suffer in his separation; he united with me and became very splendorous”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says ““just like no entity would exist when removed from him, he thought he did not exist while separated from me; he then united with me and became radiant”.
+Subsequently, AzhwAr says ““just like no entity would exist when removed from him, he thought he did not exist while separated from me; he then united with me and became radiant”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who sustains all entities other than himself, sustained himself by holding on to me and united with me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr says “sarvESvaran who sustains all entities other than himself, sustained himself by holding on to me and united with me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,73 +261,32 @@ illai – not present
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who united inside me, who is shining radiantly like a mountain, has beautiful exalted bodily features (as previously explained – reddish fruit like mouth, lotus like eyes, feet and hand); all the worlds sustain themselves by firmly and fully being positioned in his stomach; there is no object that exists which is not related with him.
+emperumAn who united inside me, who is shining radiantly like a mountain, has beautiful exalted bodily features (as previously explained – reddish fruit like mouth, lotus like eyes, feet and hand); all the worlds sustain themselves by firmly and fully being positioned in his stomach; there is no object that exists which is not related with him.
 
 It is natural for all objects to lose their existence in separation \[from emperumAn\]. The thought of “ISwara will not sustain himself in separation from AzhwAr” is an act of his magnanimity.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *en uL kalandhavan* – Just as it is said in samkshEpa rAmAyaNam
-  “*agasthya brAthA*” (brother of sage agasthya – is a well-recognisable
-  identity for his brother even over his own name) – being united with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is the
-  unique identity for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  Like “*nArAyaNan*” and “*vAsudhEvan*” (which highlight his supremacy),
-  “*en uL kalandhavan*” is his name (which highlights his simplicity).
-- *sem kani vAy sem kamalam* – the reddish ripened mouth looked like a
-  reddish/fresh lotus flower.
-- *minnum sudar malaikku* – Like a huge mountain – as said
-  in [thiruvAimozhi
-  2.4.11](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-11-vattamil-pugazh/)
-  “*vAttamil pugazh vAmanan*” (vAmana who has no worries and has
-  auspicious qualities) – when vAmana grew, he became like a mountain
-  and acquired radiance too;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  identifying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  mountain due to his sustaining himself by being firmly placed in the
-  ground and his strong nature.
-- *kaN pAdham kai kamalam* – Like pearl necklace, prepared by an expert
-  in stringing the pearls, will sell for good price,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too being an
-  expert in such matters, is enjoying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  feature by feature.
-- *mannu muzhu Ezh ulagum than vayiRRin uLa* – All worlds are depending
-  fully on his sankalpam (divine will) and thus are eternally existing.
-  Though material realm keeps changing, there is continuous existence of
-  this realm in one form or the other, so material realm is eternal too
-  – this is called *pravAha rUpa nithyathvam*.
-- *than uL …* – The object that does not depend on his divine will (if
-  it exists), comes to be called as nAsthi (non-existing). But there is
-  no object, that is abrahmAthmakam (not having
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  as antharyAmi). He himself said in [SrI bhagavath
-  gIthA](http://githa.koyil.org/) 10.39 “… *na thadhasthi vinA yath
-  syAth …*” (whatever exists, if it does not depend on me, that ceases
-  to exist).
-- *than uL kalavAdhadhu epporuLum thAn ilaiyE* – When those objects do
-  not depend on him, they are as good as non-existing due to the true
-  nature of all objects (being dependent on him); he feels to be
-  non-existing when separated from
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) due to their
-  loving relationship.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en uL kalandhavan* – Just as it is said in samkshEpa rAmAyaNam “*agasthya brAthA*” (brother of sage agasthya – is a well-recognisable identity for his brother even over his own name) – being united with AzhwAr is the unique identity for emperumAn. Like “*nArAyaNan*” and “*vAsudhEvan*” (which highlight his supremacy), “*en uL kalandhavan*” is his name (which highlights his simplicity).
+- *sem kani vAy sem kamalam* – the reddish ripened mouth looked like a reddish/fresh lotus flower.
+- *minnum sudar malaikku* – Like a huge mountain – as said in thiruvAimozhi 2.4.11 “*vAttamil pugazh vAmanan*” (vAmana who has no worries and has auspicious qualities) – when vAmana grew, he became like a mountain and acquired radiance too; AzhwAr is identifying emperumAn as mountain due to his sustaining himself by being firmly placed in the ground and his strong nature.
+- *kaN pAdham kai kamalam* – Like pearl necklace, prepared by an expert in stringing the pearls, will sell for good price, AzhwAr too being an expert in such matters, is enjoying emperumAn feature by feature.
+- *mannu muzhu Ezh ulagum than vayiRRin uLa* – All worlds are depending fully on his sankalpam (divine will) and thus are eternally existing. Though material realm keeps changing, there is continuous existence of this realm in one form or the other, so material realm is eternal too – this is called *pravAha rUpa nithyathvam*.
+- *than uL …* – The object that does not depend on his divine will (if it exists), comes to be called as nAsthi (non-existing). But there is no object, that is abrahmAthmakam (not having bhagavAn as antharyAmi). He himself said in SrI bhagavath gIthA 10.39 “… *na thadhasthi vinA yath syAth …*” (whatever exists, if it does not depend on me, that ceases to exist).
+- *than uL kalavAdhadhu epporuLum thAn ilaiyE* – When those objects do not depend on him, they are as good as non-existing due to the true nature of all objects (being dependent on him); he feels to be non-existing when separated from AzhwAr due to their loving relationship.
 </details>
 </details>
 </details>

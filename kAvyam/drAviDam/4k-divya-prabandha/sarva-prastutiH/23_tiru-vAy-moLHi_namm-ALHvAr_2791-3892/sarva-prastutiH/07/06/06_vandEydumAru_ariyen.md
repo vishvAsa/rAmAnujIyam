@@ -172,25 +172,24 @@ Here again, the Saint repeats that he has no “Means” other than the Lord rec
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have no means in me to attain you who are infinitely enjoyable; you should accept me yourself”.
+In the sixth pAsuram, AzhwAr says “I have no means in me to attain you who are infinitely enjoyable; you should accept me yourself”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -235,64 +234,27 @@ I don’t know the means to reach the SrImAn who revealed his merciful presence 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vandhu eydhum ARu aRiyEn* – I don’t know the means to come and reach
-  you there. When you yourself manifest your physical beauty, I should
-  not reject it; but I cannot pursue any means and reach you. When asked
-  “what if you lost me?”;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Is
-  your form such that, I will lose you”.
-- *malgu neelach chudar thazhaippa* – Should I give up due to lack of
-  physical beauty in him? Should I give up due to lack of purushakAram
-  (recommendation) to attain him? Should I give up due to lack of desire
-  in me?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhu eydhum ARu aRiyEn* – I don’t know the means to come and reach you there. When you yourself manifest your physical beauty, I should not reject it; but I cannot pursue any means and reach you. When asked “what if you lost me?”; AzhwAr responds “Is your form such that, I will lose you”.
+- *malgu neelach chudar thazhaippa* – Should I give up due to lack of physical beauty in him? Should I give up due to lack of purushakAram (recommendation) to attain him? Should I give up due to lack of desire in me?
 - *malgu neelach chudar* – abundant bluish radiance
-- *thazhaippa* – since it \[radiance\] is not acquired due to karma, it
-  grows infinitely; it keeps growing to let us not define it within
-  certain boundaries.
-- *sem sudarch chOdhigaL pUththu* – The lustre which is having reddish
-  radiance, blossomed like a flower which blossoms at various times of
-  the day.
-- *oru mANikkam sErvadhupOl* – To be enjoyed, like a gemstone resting.
-  “*malgu neelach chudar thazhaippa*” indicates the beautiful
-  complexion; “*sem sudarch chOdhigaL pUththu*” indicates the divine
-  limbs; “*oru mANikkam sErvadhupOl*” indicates the divine form which is
-  the abode for both the complexion and the limbs. It is seen here that,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  features are explained in a concealed manner, subsequently,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  explaining them in an explicit manner.
-- *andaramEl …* –  andharam – middle portion. Middle portion for the
-  body is waist. The divine feet with the divine waist decorated with
-  the divine pIthAmbaram; divine navel, divine hands, the reddish divine
-  chest which is comparable to these aforementioned limbs, due to the
-  merciful presence of periya pirAttiyAr, divine eyes, divine
-  mouth/lips.
-- *sem sudarch chOdhi vida* – to release the lustre with reddish
-  radiance.
-- *uRai en thirumArbanaiyE* – this \[presence of periya pirAttiyAr on
-  his chest\] also appears to be a divine ornament; one who has my lady
-  lord, periya pirAttiyAr on his divine chest. As
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  mercifully reclines on thiruvananthAzhwAn (AdhiSEshan) having him as
-  the mattress on thiruppARkadal (milky ocean) so that the water does
-  not bother him, periya pirAttiyAr is staying on emperumAn \[his
-  chest\] who is seen as a multi-coloured bed-spread.  It is said SrI
-  rAmAyaNam sundhara kANdam 38.20 “*paryAyENa prasuptha:*” (Due to being
-  very tired, I was resting on SrI rAma’s lap).
+- *thazhaippa* – since it \[radiance\] is not acquired due to karma, it grows infinitely; it keeps growing to let us not define it within certain boundaries.
+- *sem sudarch chOdhigaL pUththu* – The lustre which is having reddish radiance, blossomed like a flower which blossoms at various times of the day.
+- *oru mANikkam sErvadhupOl* – To be enjoyed, like a gemstone resting. “*malgu neelach chudar thazhaippa*” indicates the beautiful complexion; “*sem sudarch chOdhigaL pUththu*” indicates the divine limbs; “*oru mANikkam sErvadhupOl*” indicates the divine form which is the abode for both the complexion and the limbs. It is seen here that, emperumAn‘s features are explained in a concealed manner, subsequently, AzhwAr is explaining them in an explicit manner.
+- *andaramEl …* –  andharam – middle portion. Middle portion for the body is waist. The divine feet with the divine waist decorated with the divine pIthAmbaram; divine navel, divine hands, the reddish divine chest which is comparable to these aforementioned limbs, due to the merciful presence of periya pirAttiyAr, divine eyes, divine mouth/lips.
+- *sem sudarch chOdhi vida* – to release the lustre with reddish radiance.
+- *uRai en thirumArbanaiyE* – this \[presence of periya pirAttiyAr on his chest\] also appears to be a divine ornament; one who has my lady lord, periya pirAttiyAr on his divine chest. As emperumAn mercifully reclines on thiruvananthAzhwAn (AdhiSEshan) having him as the mattress on thiruppARkadal (milky ocean) so that the water does not bother him, periya pirAttiyAr is staying on emperumAn \[his chest\] who is seen as a multi-coloured bed-spread.  It is said SrI rAmAyaNam sundhara kANdam 38.20 “*paryAyENa prasuptha:*” (Due to being very tired, I was resting on SrI rAma’s lap).
 </details>
 </details>
 </details>

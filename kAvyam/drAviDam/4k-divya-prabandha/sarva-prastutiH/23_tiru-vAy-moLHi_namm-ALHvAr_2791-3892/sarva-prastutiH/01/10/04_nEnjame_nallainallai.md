@@ -302,25 +302,24 @@ kaNThAvarodhana vidhau smaraNam kutaste ॥
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplates his own lowly nature and mercifully instructs his heart “Even if you are unable to sustain yourself in separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), you have to hold on to him”.
+In fourth pAsuram – AzhwAr contemplates his own lowly nature and mercifully instructs his heart “Even if you are unable to sustain yourself in separation from emperumAn, you have to hold on to him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being delighted on seeing that his heart is following his orders, tells it “You try to enjoy him incessantly”.
+Subsequently, AzhwAr being delighted on seeing that his heart is following his orders, tells it “You try to enjoy him incessantly”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) glorifies his heart on seeing it following his orders and worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), instructs his heart “Even if I leave him citing my lowly nature, you hold on to him”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr glorifies his heart on seeing it following his orders and worshipping emperumAn, instructs his heart “Even if I leave him citing my lowly nature, you hold on to him”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -341,91 +340,40 @@ thodar kaNdAy – try to engage with him
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh heart! What you have done is very good. When I have you, what can I not accomplish? After having your acceptance, is there anything impossible for us? Thus, even if we are being finished (due to separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), you keep engaging with him who is the eternally youthful enjoyer of the infinitely enjoyable [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+Oh heart! What you have done is very good. When I have you, what can I not accomplish? After having your acceptance, is there anything impossible for us? Thus, even if we are being finished (due to separation from emperumAn), you keep engaging with him who is the eternally youthful enjoyer of the infinitely enjoyable SrI mahAlakshmi.
 
-Being finished means [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) suffering in separation due to considering himself lowly and shying away from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+Being finished means AzhwAr suffering in separation due to considering himself lowly and shying away from emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+- *thunjum pOdhum vidAdhu thodar kaNdAy* – Here two slOkams are quoted – srI rAmAyaNam ayOdhyA kANdam 31.5 “*na cha sIthA thvayA hInA*” (sIthA who is separated from you will not survive) and srI rAmAyaNam ayOdhyA kANdam 27.17 “*yasthvayA saha …*” (When I am with you it is heaven and when I am separated from you it is hell).
 
-- *thunjum pOdhum vidAdhu thodar kaNdAy* – Here two slOkams are quoted –
-  srI rAmAyaNam ayOdhyA kANdam 31.5 “*na cha sIthA thvayA hInA*” (sIthA
-  who is separated from you will not survive) and srI rAmAyaNam ayOdhyA
-  kANdam 27.17 “*yasthvayA saha …*” (When I am with you it is heaven and
-  when I am separated from you it is hell).
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nenjamE nallai nallai* – Just like parents embrace their children who
-  obediently completed a task,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) embraces his
-  heart and glorifies it.
-- *nenjamE nallai nallai* – Why is the repetition in appreciating his
-  heart? Just like
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sends a
-  messenger to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  it appears to him that he also needs to send a messenger to his own
-  heart which already reached
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  leaving AzhwAr behind as explained in thiruviruththam 30 “*en
-  nenjinAraik kaNdAl ennaich cholli avaridai nIr innam selleerO*” (If
-  you see my respectable heart, you ask on behalf of me why he has not
-  reached bhagavAn with my message yet?). Since it is “*mundhuRRa
-  nenju*” (the heart which headed towards emperumAn even before me),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) glorifies it
-  repeatedly.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nenjamE nallai nallai* – Just like parents embrace their children who obediently completed a task, AzhwAr embraces his heart and glorifies it.
+- *nenjamE nallai nallai* – Why is the repetition in appreciating his heart? Just like AzhwAr sends a messenger to bhagavAn, it appears to him that he also needs to send a messenger to his own heart which already reached bhagavAn leaving AzhwAr behind as explained in thiruviruththam 30 “*en nenjinAraik kaNdAl ennaich cholli avaridai nIr innam selleerO*” (If you see my respectable heart, you ask on behalf of me why he has not reached bhagavAn with my message yet?). Since it is “*mundhuRRa nenju*” (the heart which headed towards emperumAn even before me), AzhwAr glorifies it repeatedly.
 
 When the heart asks “Why are you praising me like this?”
 
-- *unnaip peRRAl en seyyOm* – When you are in sync with me and speak the
-  same principles, what can I not accomplish?
-  [ISwaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is there to bless the result; you are there to not push it aside;
-  thus, is there anything not possible to accomplish?
-- *ini enna kuRaivinam* – In previous phrase, it looked like I
-  mistakenly said that “**I** can accomplish anything” . But when
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is ready to unconditionally help us, what is it that we can do? When
-  he is the means eternally without any expectation, there is nothing
-  for us to independently pursue.
+- *unnaip peRRAl en seyyOm* – When you are in sync with me and speak the same principles, what can I not accomplish? ISwaran is there to bless the result; you are there to not push it aside; thus, is there anything not possible to accomplish?
+- *ini enna kuRaivinam* – In previous phrase, it looked like I mistakenly said that “**I** can accomplish anything” . But when bhagavAn is ready to unconditionally help us, what is it that we can do? When he is the means eternally without any expectation, there is nothing for us to independently pursue.
 
-When asked “But, is there nothing we need to do?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Yes, there is something for us to do” \[Further explaining, that when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) pursues us, we have to hold on to him instead of ignoring the great opportunity\].
+When asked “But, is there nothing we need to do?” AzhwAr says “Yes, there is something for us to do” \[Further explaining, that when emperumAn pursues us, we have to hold on to him instead of ignoring the great opportunity\].
 
-- *maindhanai* – can any one leave this \[eternally youthful\]
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?.
-  maindhu – sweetness, beauty, strength.
-- *malarAL maNavALanai* – I am telling you to never leave
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is inseparable from periya pirAttiyAr herself as she said in
-  thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will never leave even
-  for a moment).
-- *thunjum pOdhum vidAdhu thodar kaNdAy* – Even if I say I am
-  “unqualified” and try to leave, you have to hold on to him. vislEsham
-  (separation) is explained as vinAsam (destruction). For him thunjudhal
-  (getting destroyed) means separation as explained in srI rAmAyaNam
-  ayOdhyA kANdam 31.5 “*muhUrththamapi jIvAva:*” (we will stay alive for
-  only a moment after separating from you – said by srI lakshmaNa to srI
-  rAma). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
-  “even I  tell you leave him, you don’t leave him”.  He further says
-  “You drink
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) just
-  like drinking medicine” and “You enjoy
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) from
-  whom [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
-  is saying ‘*agalagillEn iRaiyum*‘”.
+- *maindhanai* – can any one leave this \[eternally youthful\] emperumAn?. maindhu – sweetness, beauty, strength.
+- *malarAL maNavALanai* – I am telling you to never leave emperumAn who is inseparable from periya pirAttiyAr herself as she said in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will never leave even for a moment).
+- *thunjum pOdhum vidAdhu thodar kaNdAy* – Even if I say I am “unqualified” and try to leave, you have to hold on to him. vislEsham (separation) is explained as vinAsam (destruction). For him thunjudhal (getting destroyed) means separation as explained in srI rAmAyaNam ayOdhyA kANdam 31.5 “*muhUrththamapi jIvAva:*” (we will stay alive for only a moment after separating from you – said by srI lakshmaNa to srI rAma). AzhwAr says “even I  tell you leave him, you don’t leave him”.  He further says “You drink bhagavAn just like drinking medicine” and “You enjoy emperumAn from whom pirAtti is saying ‘*agalagillEn iRaiyum*‘”.
 </details>
 </details>
 </details>

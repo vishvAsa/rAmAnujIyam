@@ -179,25 +179,24 @@ Nothing more is needed, the Āḻvār now says, than even the mere sight of the 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do I even need to unite and interact with bhAgavathas? Just being present with them is sufficient. Or just seeing the groups of them, is sufficient”.
+In the eighth pAsuram, AzhwAr says “Do I even need to unite and interact with bhAgavathas? Just being present with them is sufficient. Or just seeing the groups of them, is sufficient”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -234,77 +233,43 @@ vAykka – should occur.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) created the causal ocean with naturally cool water, and is resting in it as revealed in vEdham, having distinguished, matchless, many divine feet, divine shoulders and divine crowns/heads similar to a carbuncle hill having gardens of rising, beautiful, well grown kaRpaka trees and a radiant sun with many dense rays; union with servitors of such emperumAn should occur for us, forever. kUttam – sErththi – union. Alternatively, kUttam means sangam (crowd), and here [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays for the presence of such crowd in front of him.
+emperumAn created the causal ocean with naturally cool water, and is resting in it as revealed in vEdham, having distinguished, matchless, many divine feet, divine shoulders and divine crowns/heads similar to a carbuncle hill having gardens of rising, beautiful, well grown kaRpaka trees and a radiant sun with many dense rays; union with servitors of such emperumAn should occur for us, forever. kUttam – sErththi – union. Alternatively, kUttam means sangam (crowd), and here AzhwAr prays for the presence of such crowd in front of him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nALum vAykka …* – For us who have this as the purushArtham (goal),
-  this should occur forever.
-- *naLir nIrk kadalaip padaiththu* – Creating the ocean which has
-  coolness as its nature. Also implies the water that is apt for his
-  resting.
-- *saman ilAdha thALum thOLum mudigaLum* – His limbs which have no
-  similes.
-- *pala parappi* – Decorating the whole ocean with his form to eliminate
-  the vacuum in there.
-- *nILum padar pUm kaRpagak kAvum* – Divine feet which resemble
-  ultimately enjoyable flower and divine shoulders which resemble a
-  garden of kaRpaka tree. This is how his divine feet and shoulders are.
-- *niRai pal nAyiRRin kOLum* – This resonates with what is said in
-  [thiruvAimozhi
-  8.8.10](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-10-thalgalai-enakke/)
-  “*mudigaLAyiraththAy*” (having thousand divine heads). kOL – thEjas
-  (radiance). The head which appears to be made of millions of suns
-  together. kOL – graham (planet). Since planets emit light, here also
-  kOL implies radiance.
-- *maNi malai pOl kidandhAn* – His resting looks like a carbuncle hill
-  which is laid down.
-- *thamargaL kUttamE nALum vAykka* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
-  praying for eternal occurrence of \[seeing\] such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is resting so beautifully that one cannot take one’s eyes off him;
-  AzhwAr is saying that he should be part of those SrIvaishNavas who are
-  captivated in his beauty of resting as said in [thirumAlai
-  23](https://divyaprabandham.koyil.org/index.php/2016/10/thirumalai-23/)
-  “*kidandhadhOr kidakkai*” (unparalleled resting posture); or he is
-  saying that it is sufficient to just see such groups of SrIvaishNavas.
-  Just as a hungry person will say “bring me lot of rice”, AzhwAr is
-  saying \[“want to see the groups of SrIvaishNavas”, instead of just
-  saying “want to see SrIvaishNavas”\] matching is desire. It is said in
-  mArkaNdEya purANam “*sadhbhirEva sahAsItha*” (should be with elders)
-  and in perumAL thirumozhi 2.1 “*Ittam kaNdidak kUdumEl*” (if we can
-  see the presence of bhAagvathas). Previously, AzhwAr said “I would
-  like to unite with SrIvaishNavas who are captivated by his
-  benefactorship”; here he is saying “it is sufficient to just see the
-  groups of SrIvaishNavas who are captivated by his resting posture”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nALum vAykka …* – For us who have this as the purushArtham (goal), this should occur forever.
+- *naLir nIrk kadalaip padaiththu* – Creating the ocean which has coolness as its nature. Also implies the water that is apt for his resting.
+- *saman ilAdha thALum thOLum mudigaLum* – His limbs which have no similes.
+- *pala parappi* – Decorating the whole ocean with his form to eliminate the vacuum in there.
+- *nILum padar pUm kaRpagak kAvum* – Divine feet which resemble ultimately enjoyable flower and divine shoulders which resemble a garden of kaRpaka tree. This is how his divine feet and shoulders are.
+- *niRai pal nAyiRRin kOLum* – This resonates with what is said in thiruvAimozhi 8.8.10 “*mudigaLAyiraththAy*” (having thousand divine heads). kOL – thEjas (radiance). The head which appears to be made of millions of suns together. kOL – graham (planet). Since planets emit light, here also kOL implies radiance.
+- *maNi malai pOl kidandhAn* – His resting looks like a carbuncle hill which is laid down.
+- *thamargaL kUttamE nALum vAykka* – AzhwAr is not praying for eternal occurrence of \[seeing\] such emperumAn who is resting so beautifully that one cannot take one’s eyes off him; AzhwAr is saying that he should be part of those SrIvaishNavas who are captivated in his beauty of resting as said in thirumAlai 23 “*kidandhadhOr kidakkai*” (unparalleled resting posture); or he is saying that it is sufficient to just see such groups of SrIvaishNavas. Just as a hungry person will say “bring me lot of rice”, AzhwAr is saying \[“want to see the groups of SrIvaishNavas”, instead of just saying “want to see SrIvaishNavas”\] matching is desire. It is said in mArkaNdEya purANam “*sadhbhirEva sahAsItha*” (should be with elders) and in perumAL thirumozhi 2.1 “*Ittam kaNdidak kUdumEl*” (if we can see the presence of bhAagvathas). Previously, AzhwAr said “I would like to unite with SrIvaishNavas who are captivated by his benefactorship”; here he is saying “it is sufficient to just see the groups of SrIvaishNavas who are captivated by his resting posture”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do I even need to unite and interact with bhAgavathas? Just being present with them is sufficient. Or just seeing the groups of them, is sufficient”.
+Eighth pAsuram. AzhwAr says “Do I even need to unite and interact with bhAgavathas? Just being present with them is sufficient. Or just seeing the groups of them, is sufficient”.
 
 *nALum vAykka nangatku naLir nIrk kadalaip padaiththuth than*  
 *thALum thOLum mudigaLum samanilAdha pala parappi*  
 *nILum padar pUngaRpagak kAvum niRai pannAyiRRin*  
 *kOLum udaiya maNimalaipOl kidandhAn thamargaL kUttamE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) created the causal ocean with naturally cool water, and is resting in it as revealed in vEdham, having distinguished, matchless, many divine feet, divine shoulders and divine crowns/heads similar to a carbuncle hill having gardens of rising, beautiful, well grown kaRpaka trees and a radiant sun with many dense rays; union with servitors of such emperumAn should occur for us, forever. kUttam – sErththi – union. Alternatively, kUttam means sangam (crowd), and here [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays for the presence of such crowd in front of him.
+emperumAn created the causal ocean with naturally cool water, and is resting in it as revealed in vEdham, having distinguished, matchless, many divine feet, divine shoulders and divine crowns/heads similar to a carbuncle hill having gardens of rising, beautiful, well grown kaRpaka trees and a radiant sun with many dense rays; union with servitors of such emperumAn should occur for us, forever. kUttam – sErththi – union. Alternatively, kUttam means sangam (crowd), and here AzhwAr prays for the presence of such crowd in front of him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

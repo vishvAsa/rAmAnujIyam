@@ -186,25 +186,24 @@ These birds are commissioned by the Nāyakī to go and meet the Lord in Heaven, 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to some big cranes “When you go to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), even if he does not come here, you can bring his message from there to me and repeat that everyday to sustain me”.
+In the ninth pAsuram, parAnguSa nAyaki says to some big cranes “When you go to emperumAn, even if he does not come here, you can bring his message from there to me and repeat that everyday to sustain me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -250,69 +249,34 @@ Oh big cranes who are moving around atop the water suppressing the tide, in sear
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pErththu maRROr kaLaikaN vinaiyAttiyEn nAn onRilEn* – She has crossed
-  the state of passing her time along with her associates. Even towards
-  his devotees, one should manifest his hollowness. I have no other
-  saviour than you.
-- *maRRu Or kaLaikaN* – For sIthAp pirAtti, even in lankA, she had
-  thrijadA; even when she was left alone in the forest, there was
-  vAlmIkI bhagavAn; when the husband abandons, one should at the least
-  have a father \[she does not have any one\].
-- *vinaiyAttiyEn* – Usually the husband will be the saviour; I am so
-  sinful to have such husband abandon me.
-- *nIrth thirai mEl ulavi* – The cranes are capable of crossing over the
-  ocean surrounding the universe and the virajA river \[which is the
-  boundary between spiritual realm and material realm\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pErththu maRROr kaLaikaN vinaiyAttiyEn nAn onRilEn* – She has crossed the state of passing her time along with her associates. Even towards his devotees, one should manifest his hollowness. I have no other saviour than you.
+- *maRRu Or kaLaikaN* – For sIthAp pirAtti, even in lankA, she had thrijadA; even when she was left alone in the forest, there was vAlmIkI bhagavAn; when the husband abandons, one should at the least have a father \[she does not have any one\].
+- *vinaiyAttiyEn* – Usually the husband will be the saviour; I am so sinful to have such husband abandon me.
+- *nIrth thirai mEl ulavi* – The cranes are capable of crossing over the ocean surrounding the universe and the virajA river \[which is the boundary between spiritual realm and material realm\].
 - *ulavi* – They are moving around water as they would do on land.
-- *irai thErum* – Just like their walk, their search for prey is also
-  complete.  While I am fasting here \[not having
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
-  you cannot consume your food; I will sustain only when I too have food
-  like you.
+- *irai thErum* – Just like their walk, their search for prey is also complete.  While I am fasting here \[not having emperumAn\], you cannot consume your food; I will sustain only when I too have food like you.
 - *pudhA* – big crane.
-- *kArth thiraL mA mugil pOl kaNNan* – All the fatigue will be removed
-  when his divine form is  seen! For her eyes – everything appears
-  black. One who appears like a cluster of blackness; also said as a
-  great cloud gathered around in rainy season.
+- *kArth thiraL mA mugil pOl kaNNan* – All the fatigue will be removed when his divine form is  seen! For her eyes – everything appears black. One who appears like a cluster of blackness; also said as a great cloud gathered around in rainy season.
 - mA mugil – The cloud which can give continuously.
-- *kaNNan* – His compassion inside the heart is \[white/pure\] unlike
-  the black external form.
-- *viNNavar kOnaik kaNdu* – While there are thirsty people here \[in
-  material realm\], he is feeding water to fishes. On seeing the
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is presenting himself to nithyasUris who have no scope for separation
-  from him.
-- *vArththaigaL koNdu* – Even if he does not come, he would have
-  something to say. More than seeing him, you are going to hear his
-  words.  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  the one who says in [thiruvAimozhi
-  4.7.3](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-7-3-iviladha-thivinaigal/)
-  “*pAvi nI enRu onRu sollAy*” (you are not telling me that I am a
-  sinner). Now [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  would even hear his words of refusal.
+- *kaNNan* – His compassion inside the heart is \[white/pure\] unlike the black external form.
+- *viNNavar kOnaik kaNdu* – While there are thirsty people here \[in material realm\], he is feeding water to fishes. On seeing the emperumAn who is presenting himself to nithyasUris who have no scope for separation from him.
+- *vArththaigaL koNdu* – Even if he does not come, he would have something to say. More than seeing him, you are going to hear his words.  AzhwAr is the one who says in thiruvAimozhi 4.7.3 “*pAvi nI enRu onRu sollAy*” (you are not telling me that I am a sinner). Now AzhwAr would even hear his words of refusal.
 
 How can I wait forever to hear from you?
 
-- *vArththaigaL – koNdaruLi – vandhirundhu – vaigalum – uraiyIr* – You
-  go to him once, hear his words, being merciful and come to me, uplift
-  me forever by speaking about that to me! Alternative explanation –
-  seeing krishNa, the lord of nithyasUris, hearing the words “*mA
-  Sucha:*” (do not worry) which lead to the result, show your compassion
-  towards me  by coming here and share with me those words forever.
+- *vArththaigaL – koNdaruLi – vandhirundhu – vaigalum – uraiyIr* – You go to him once, hear his words, being merciful and come to me, uplift me forever by speaking about that to me! Alternative explanation – seeing krishNa, the lord of nithyasUris, hearing the words “*mA Sucha:*” (do not worry) which lead to the result, show your compassion towards me  by coming here and share with me those words forever.
 </details>
 </details>
 </details>

@@ -192,25 +192,24 @@ A series of things oppress the Nāyakī in her present state of desolation, as s
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those entities which were harming me individually and together, are now competing with each other to hurt me”.
+In the eighth pAsuram, parAnguSa nAyaki says “Those entities which were harming me individually and together, are now competing with each other to hurt me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -261,58 +260,27 @@ The softened northerly breeze is rising up, fetching and carrying fresh fragranc
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pudhu maNam mugandhu koNdu eRiyumAlO pongu iLa vAdai* – The northerly
-  breeze which is generally soft, rose up and blew the fresh fragrance
-  as it understood about my having femininity.
-- *pun sekkarAlO* – Even the reddish sky has weakened; looking at the
-  inferior \[cruel\] nature of the subsequent times \[night\], just as
-  day time, evening has also become desirable.
-- *adhu maNandhu …* – He united in a manner which is beyond words. Even
-  vAlmeeki bhagavAn who compiled twenty four thousand SlOkams on the sad
-  aspect \[as SrI rAmAyaNam started with the sad incident of birds
-  getting killed\], did not say anything about the union, since it is
-  beyond words; as said in SrI rAmAyaNam bAla kANdam 2.40 “*SOka:
-  SlOkathvam Agatha:*” (that which started with SOkam (sadness)
-  beautifully fell in place as SlOkams), it is mainly focussed on the
-  SOkam \[Though vAlmeeki bhagavAn has explained some aspects of union
-  between perumAL and pirAtti, since it started with SOkam, there is
-  more importance for that\]. The mischievous acts such as sweet talks
-  and interactions during the union, of such obedient krishNa.
-- *kaNNanil kodidhu* – The interactions of krishNa who remained as our
-  property during union, are more harmful than he is. Looking at those
-  acts, he look nobler than they are.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pudhu maNam mugandhu koNdu eRiyumAlO pongu iLa vAdai* – The northerly breeze which is generally soft, rose up and blew the fresh fragrance as it understood about my having femininity.
+- *pun sekkarAlO* – Even the reddish sky has weakened; looking at the inferior \[cruel\] nature of the subsequent times \[night\], just as day time, evening has also become desirable.
+- *adhu maNandhu …* – He united in a manner which is beyond words. Even vAlmeeki bhagavAn who compiled twenty four thousand SlOkams on the sad aspect \[as SrI rAmAyaNam started with the sad incident of birds getting killed\], did not say anything about the union, since it is beyond words; as said in SrI rAmAyaNam bAla kANdam 2.40 “*SOka: SlOkathvam Agatha:*” (that which started with SOkam (sadness) beautifully fell in place as SlOkams), it is mainly focussed on the SOkam \[Though vAlmeeki bhagavAn has explained some aspects of union between perumAL and pirAtti, since it started with SOkam, there is more importance for that\]. The mischievous acts such as sweet talks and interactions during the union, of such obedient krishNa.
+- *kaNNanil kodidhu* – The interactions of krishNa who remained as our property during union, are more harmful than he is. Looking at those acts, he look nobler than they are.
 - *ini adhanil umbar* – further, more than that.
-- *madhu maNa malligai mandhak kOvai …* – Garland which was densely
-  prepared with jasmine which is having honey and fragrance, beautiful
-  fresh sandalwood paste are also tormenting me; further, the flute
-  sound is coming along with the tune named panchama and tormenting us;
-  alternative explanation – all of these are carrying the tune named
-  panchama and tormenting us.
-- *adhu maNandhu* – To unite with us; alternative explanation –  for the
-  gOpikAs with whom he united in this manner.
-- *in aruL AychchiyarkkE* – The cowherd girls who became target of his
-  mercy.
-  - *AychchiyarkkE Udhum* – That is, this flute sound will put those
-    \[elders\], who are guarding, to sleep and will pull the young girls
-    by their hair. It is like saying “the arrow shot at this person”
-    \[aimed at and hitting the target\]. Even if I survived the other
-    harmful entities, I will not survive this flute sound. If the
-    torments of all of those together are at one level, the torment of
-    the flute sound alone is at a higher level.
+- *madhu maNa malligai mandhak kOvai …* – Garland which was densely prepared with jasmine which is having honey and fragrance, beautiful fresh sandalwood paste are also tormenting me; further, the flute sound is coming along with the tune named panchama and tormenting us; alternative explanation – all of these are carrying the tune named panchama and tormenting us.
+- *adhu maNandhu* – To unite with us; alternative explanation –  for the gOpikAs with whom he united in this manner.
+- *in aruL AychchiyarkkE* – The cowherd girls who became target of his mercy.
+  - *AychchiyarkkE Udhum* – That is, this flute sound will put those \[elders\], who are guarding, to sleep and will pull the young girls by their hair. It is like saying “the arrow shot at this person” \[aimed at and hitting the target\]. Even if I survived the other harmful entities, I will not survive this flute sound. If the torments of all of those together are at one level, the torment of the flute sound alone is at a higher level.
 </details>
 </details>
 </details>

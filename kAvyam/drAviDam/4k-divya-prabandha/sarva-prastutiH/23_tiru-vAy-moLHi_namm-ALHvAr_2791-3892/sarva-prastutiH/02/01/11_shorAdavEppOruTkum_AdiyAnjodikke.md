@@ -292,25 +292,24 @@ Of one and all, shall surely enjoy for ever, Heavenly bliss.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who learned this decade will eternally live in paramapadham; this is certain”.
+In the end, AzhwAr says “those who learned this decade will eternally live in paramapadham; this is certain”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully says that the result of (learning) this decad is the attainment of paramapadham.
+Subsequently, AzhwAr mercifully says that the result of (learning) this decad is the attainment of paramapadham.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learned this decad, instead of staying in samsAram (material realm) where everything that is visible is suffering in separation from bhagavAn, will enter paramapadham (spiritual realm) where everyone who is visible is blissfully living in union with bhagavAn”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end – AzhwAr says “Those who learned this decad, instead of staying in samsAram (material realm) where everything that is visible is suffering in separation from bhagavAn, will enter paramapadham (spiritual realm) where everyone who is visible is blissfully living in union with bhagavAn”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -321,7 +320,7 @@ AdhiyAm – being the cause
 sOdhikkE – one who is known by the term “paramjyOthi” \[supreme effulgence\]  
 ArAdha – insatiable  
 kAdhal – having affection  
-kurukUrch chatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurukUrch chatakOpan – nammAzhwAr  
 Or – unique  
 Ayiram – in thousand pAsurams,  
 sonna avaRRuL – among those which are spoken  
@@ -334,92 +333,43 @@ vidAr kaNdIr – those who will never miss it
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Those who stick to these ten pAsurams amongst the unique thousand pAsurams which are spoken by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who has insatiable affection towards bhagavAn who is known as paramjyOthi and who is the cause of everything, will certainly never miss to reach paramapadham.
+Those who stick to these ten pAsurams amongst the unique thousand pAsurams which are spoken by AzhwAr who has insatiable affection towards bhagavAn who is known as paramjyOthi and who is the cause of everything, will certainly never miss to reach paramapadham.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sOrAdha epporutkum AdhiyAm sOdhikkE* – For descending upto
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and helping
-  AzhwAr sustain himself, bhagavAn is highlighted as the [Iswara
-  (controller)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  of all and because of bonding with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), he became
-  radiant \[jyOthi\]. Before bonding with AzhwAr, his
-  [sarvESwara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)thvam
-  (being the controller of all) seemed to have disappeared. If
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  fails AzhwAr, then his
-  [sarvESwara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)thvam
-  will completely vanish. But, after bonding with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to the full
-  satisfaction of AzhwAr, he becomes controller of all.
-- *sOdhikkE* – Instead of considering the loss/gain as
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  considers fulfilling AzhwAr’s desires as his own gain and not doing so
-  is his own loss – so after AzhwAr’s desire was fulfilled,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  form became radiant \[out of happiness\]. He became as explained in
-  samkshEpa rAmAyaNam “… *kruthakruthya: …*” (After crowning vibhIshaNa
-  as the king of lankA, srI rAma felt as one who has performed all his
-  duties and one who was relieved from fever).
-- *ArAdha kAdhal* – It is explained in this decad –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s great
-  affection towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  which makes him think that all the entities he sees are suffering in
-  separation from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  like he himself is going through.
-- *kAdhal kurukUrch chatakOpan* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  identified by his love/affection \[krishNa thrushNA thathvam\]. Only
-  he himself can explain his nature.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sOrAdha epporutkum AdhiyAm sOdhikkE* – For descending upto AzhwAr and helping AzhwAr sustain himself, bhagavAn is highlighted as the Iswara (controller) of all and because of bonding with AzhwAr, he became radiant \[jyOthi\]. Before bonding with AzhwAr, his sarvESwarathvam (being the controller of all) seemed to have disappeared. If emperumAn fails AzhwAr, then his sarvESwarathvam will completely vanish. But, after bonding with AzhwAr to the full satisfaction of AzhwAr, he becomes controller of all.
+- *sOdhikkE* – Instead of considering the loss/gain as AzhwAr‘s, bhagavAn considers fulfilling AzhwAr’s desires as his own gain and not doing so is his own loss – so after AzhwAr’s desire was fulfilled, bhagavAn‘s form became radiant \[out of happiness\]. He became as explained in samkshEpa rAmAyaNam “… *kruthakruthya: …*” (After crowning vibhIshaNa as the king of lankA, srI rAma felt as one who has performed all his duties and one who was relieved from fever).
+- *ArAdha kAdhal* – It is explained in this decad – AzhwAr‘s great affection towards emperumAn, which makes him think that all the entities he sees are suffering in separation from emperumAn like he himself is going through.
+- *kAdhal kurukUrch chatakOpan* – AzhwAr is identified by his love/affection \[krishNa thrushNA thathvam\]. Only he himself can explain his nature.
 - *sonna* – He spoke thiruvAimozhi with this great love.
-- *avaRRuL ivai paththum* – if we compare this decad with the rest of
-  thiruvAimozhi, this decad reveals
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s love fully
-  (unlike other decads).
-- *ivai paththum sOrAr vidAr kaNdIr vaikundham* – those who suffered
-  here for all entities which were seen that they are suffering in
-  separation, will give up this place and reach paramapadham where every
-  visible person is fully and joyfully engaging
-  with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and eternally be blissful there. By saying “*kaNdIr*“,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is raising
-  his hands and showing “see for yourself”.
-- *thiNNanavE* – this is most-certain; if we say something based on the
-  matters/persons of this material realm, there is room for doubt, but
-  when it is said based on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  abilities/greatness, there is no doubt.
+- *avaRRuL ivai paththum* – if we compare this decad with the rest of thiruvAimozhi, this decad reveals AzhwAr‘s love fully (unlike other decads).
+- *ivai paththum sOrAr vidAr kaNdIr vaikundham* – those who suffered here for all entities which were seen that they are suffering in separation, will give up this place and reach paramapadham where every visible person is fully and joyfully engaging with bhagavAn and eternally be blissful there. By saying “*kaNdIr*“, AzhwAr is raising his hands and showing “see for yourself”.
+- *thiNNanavE* – this is most-certain; if we say something based on the matters/persons of this material realm, there is room for doubt, but when it is said based on bhagavAn‘s abilities/greatness, there is no doubt.
 
-From the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) grieved for crane, ibis, sea, wind, cloud, moon, darkness, salt-pan, oil-lamp and became very week. At that time, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) arrives there and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to him “Never leave me hereafter” and explains the result for those who learned this decad.
+From the first pAsuram, AzhwAr grieved for crane, ibis, sea, wind, cloud, moon, darkness, salt-pan, oil-lamp and became very week. At that time, emperumAn arrives there and AzhwAr says to him “Never leave me hereafter” and explains the result for those who learned this decad.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
 </details>
 </details>
 </details>

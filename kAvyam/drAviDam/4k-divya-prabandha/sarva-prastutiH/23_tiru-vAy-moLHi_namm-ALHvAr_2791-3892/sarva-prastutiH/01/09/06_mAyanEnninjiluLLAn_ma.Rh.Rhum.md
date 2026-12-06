@@ -295,25 +295,24 @@ Just as we want to have physical contact with the object of our liking, BhagavAn
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is sarvAntharAthmA (in-dwelling super soul of everyone), who is unreachable for non-devotees and very much reachable for devotees, gets hold of my shoulders and that is his overflowing mercy towards me”.
+In sixth pAsuram – AzhwAr says “bhagavAn who is sarvAntharAthmA (in-dwelling super soul of everyone), who is unreachable for non-devotees and very much reachable for devotees, gets hold of my shoulders and that is his overflowing mercy towards me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “one who is sarvAntharAthmA held on to my shoulder and engaged with me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – AzhwAr says “one who is sarvAntharAthmA held on to my shoulder and engaged with me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -344,59 +343,36 @@ thOLiNaiyAn – stayed on my two shoulders
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Can the amazing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) stay in others’ hearts like he stays in my heart? Having all types of bodies (achith) and souls (chith) as his prakAram, having wind, fire as his prakAram, he is difficult to understand for those non-devotees and easy to understand for his devotees. He is not comprehensible for even the greatest persons. He is pure (to be approachable by his devotees) and the one who creates doubts/errors in those who are not devoted to him. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) stayed on my two shoulders just like he stays on garudAzhwAr’s shoulders.
+Can the amazing emperumAn stay in others’ hearts like he stays in my heart? Having all types of bodies (achith) and souls (chith) as his prakAram, having wind, fire as his prakAram, he is difficult to understand for those non-devotees and easy to understand for his devotees. He is not comprehensible for even the greatest persons. He is pure (to be approachable by his devotees) and the one who creates doubts/errors in those who are not devoted to him. Such emperumAn stayed on my two shoulders just like he stays on garudAzhwAr’s shoulders.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAyan en nenjin uLLAn* – What a great blessing! Such great
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with amazing qualities and activities entered my heart. What a union
-  is this which is impossible!
-- *maRRum yavarkkum adhuvE* – No one else has received what has been
-  received by me.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyan en nenjin uLLAn* – What a great blessing! Such great emperumAn with amazing qualities and activities entered my heart. What a union is this which is impossible!
+- *maRRum yavarkkum adhuvE* – No one else has received what has been received by me.
 
 When questioned as to what is the benefit which you got?
 
-- *kAyamum seevanum thAnE –* All types of beings (in various forms) and
-  the AthmAs which control those bodies are under his control.
-- *kAlum eriyum avanE* – wind and agni indicate all 5 elements (earth,
-  water, fire, air ether); they are also his form.
-- *sEyan* – For those who try to see him with self-efforts, he is very
-  difficult to reach.
-- *aNiyan* – For those who approach him through him,  he becomes a tool
-  in their hands to reveal himself.
-- *yavarkkum sindhaikkum gOcharamallan* – showing the limits for the
-  difficulty in reaching him. Even for the most intelligent persons, not
-  only is he invisible for the eyes but also incomprehensible for the
-  mind.
-- *thUyan* – such pure
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  for yasOdhA et al, presents himself as said in srIvishNu purANam
-  4.6.15 “*yadhi saknOshi…*” (if you are capable, free yourself) \[so
-  they can even bind him and threaten him with love\].
-- *thuyakkan mayakkan* – For those who are not attached to him, he
-  creates doubts, errors in their mind. Even with me, when I first said
-  in thiruvAimozhi 1.5.1 “*aruvinaiyEn*” (most sinful), he let my mind
-  wander around and then mingled with me and made me say in
-  thiruvAimozhi 1.5.5 “*un thEnE malarum thiruppAdham serumARu*” (let me
-  be at your lotus feet which is the source of honey).
-- *ennudaith thOLiNaiyAnE* – He stayed on my shoulder like staying on
-  garudAzhwAr’s shoulder.
+- *kAyamum seevanum thAnE –* All types of beings (in various forms) and the AthmAs which control those bodies are under his control.
+- *kAlum eriyum avanE* – wind and agni indicate all 5 elements (earth, water, fire, air ether); they are also his form.
+- *sEyan* – For those who try to see him with self-efforts, he is very difficult to reach.
+- *aNiyan* – For those who approach him through him,  he becomes a tool in their hands to reveal himself.
+- *yavarkkum sindhaikkum gOcharamallan* – showing the limits for the difficulty in reaching him. Even for the most intelligent persons, not only is he invisible for the eyes but also incomprehensible for the mind.
+- *thUyan* – such pure bhagavAn, for yasOdhA et al, presents himself as said in srIvishNu purANam 4.6.15 “*yadhi saknOshi…*” (if you are capable, free yourself) \[so they can even bind him and threaten him with love\].
+- *thuyakkan mayakkan* – For those who are not attached to him, he creates doubts, errors in their mind. Even with me, when I first said in thiruvAimozhi 1.5.1 “*aruvinaiyEn*” (most sinful), he let my mind wander around and then mingled with me and made me say in thiruvAimozhi 1.5.5 “*un thEnE malarum thiruppAdham serumARu*” (let me be at your lotus feet which is the source of honey).
+- *ennudaith thOLiNaiyAnE* – He stayed on my shoulder like staying on garudAzhwAr’s shoulder.
 </details>
 </details>
 </details>

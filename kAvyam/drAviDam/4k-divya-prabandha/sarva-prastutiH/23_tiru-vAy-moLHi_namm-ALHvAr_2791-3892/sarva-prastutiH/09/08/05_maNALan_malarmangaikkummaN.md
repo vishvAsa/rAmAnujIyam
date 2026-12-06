@@ -167,25 +167,24 @@ The Lord, Who holds durbar in Heaven, seated on His serpent couch, in the grand 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will I see thirunAvAy to eliminate the craving of my eyes and be satisfied?”
+In the fifth pAsuram, AzhwAr says “When will I see thirunAvAy to eliminate the craving of my eyes and be satisfied?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -210,49 +209,30 @@ enRukol – when?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-When will my eyes see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the enjoyer of [lakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is seated on lotus flower and SrI bhUmip pirAtti, who is the controller of all creatures, dhEvas et al in the \[material\] world, who accepts the service of the residents of paramapadham which is known as parama vyOma and who is residing desirously in thirunAvAy, to become complete and to become perfectly blissful here?
+When will my eyes see emperumAn who is the enjoyer of lakshmi who is seated on lotus flower and SrI bhUmip pirAtti, who is the controller of all creatures, dhEvas et al in the \[material\] world, who accepts the service of the residents of paramapadham which is known as parama vyOma and who is residing desirously in thirunAvAy, to become complete and to become perfectly blissful here?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maNALan …* – One who is dear to periya pirAttiyAr (SrI mahAlakshmi)
-  and SrI bhUmip pirAttiyAr. Should I lose even after the presence of
-  the one who performs purushakAram (SrI mahAlakshmi, who recommends us
-  to him) and the one (SrI bhUmi dhEvi) who teaches compassion to him?
-- *kaNNALan …* – One who is the controller of humans, celestial beings
-  et al in this world. It is because of his connection with his divine
-  consorts that he is protecting everyone.
-- *viNNALan* – This is how his private quarter is; one who controls the
-  nithyasUris by remaining in the dhivya paryankam (divine throne/cot)
-  in paramapadham along with his divine consorts.
-- *virumbi uRaiyum thirunAvAy* – The lord of both worlds (spiritual and
-  material realm) is residing in thirunAvAy as if it is a rare commodity
-  to get. Other than the place he desires, there is no other apt
-  destination.
-- *kaN Ara* – The eyes which acquired fatigue due to the craving in
-  seeing him. Ara – to become full/complete.
-- *kaLikkinRadhu ingu enRu kol* – Apart from becoming blissful in
-  paramapadham as said in thaiththirIya upanishath “*aham annam aham
-  annam aham annam*” (I am the food enjoyed by bhagavAn – repetition
-  implies emphasis), when will I become blissful here itself?
-- *kaNdE* – Due to firm belief in seeing bhagavAn,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “when will I become blissful seeing you?” instead of just saying “when
-  will I become blissful?”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNALan …* – One who is dear to periya pirAttiyAr (SrI mahAlakshmi) and SrI bhUmip pirAttiyAr. Should I lose even after the presence of the one who performs purushakAram (SrI mahAlakshmi, who recommends us to him) and the one (SrI bhUmi dhEvi) who teaches compassion to him?
+- *kaNNALan …* – One who is the controller of humans, celestial beings et al in this world. It is because of his connection with his divine consorts that he is protecting everyone.
+- *viNNALan* – This is how his private quarter is; one who controls the nithyasUris by remaining in the dhivya paryankam (divine throne/cot) in paramapadham along with his divine consorts.
+- *virumbi uRaiyum thirunAvAy* – The lord of both worlds (spiritual and material realm) is residing in thirunAvAy as if it is a rare commodity to get. Other than the place he desires, there is no other apt destination.
+- *kaN Ara* – The eyes which acquired fatigue due to the craving in seeing him. Ara – to become full/complete.
+- *kaLikkinRadhu ingu enRu kol* – Apart from becoming blissful in paramapadham as said in thaiththirIya upanishath “*aham annam aham annam aham annam*” (I am the food enjoyed by bhagavAn – repetition implies emphasis), when will I become blissful here itself?
+- *kaNdE* – Due to firm belief in seeing bhagavAn, AzhwAr is saying “when will I become blissful seeing you?” instead of just saying “when will I become blissful?”
 </details>
 </details>
 </details>

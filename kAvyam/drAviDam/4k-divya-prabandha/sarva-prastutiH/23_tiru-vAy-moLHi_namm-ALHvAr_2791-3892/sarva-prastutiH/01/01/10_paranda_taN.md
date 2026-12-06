@@ -274,25 +274,24 @@ The last line of Slokam 11 of svAmi DeSikan: param paSyan yogI - NammAzhvAr who 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) pervades in each atom of the drops of water in the ocean, in the subtlest [achith (matter)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) particles which exist from the earth to the sky and in the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s which exist inside each such particle. Even inside those [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s, he pervades most casually/conveniently as if he is staying (all by himself) in a huge universe. Yet, he is invisible to others and he is the one who annihilates everything. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) instructs his mind to worship the lotus feet of such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is clearly established in vEdham.
+bhagavAn pervades in each atom of the drops of water in the ocean, in the subtlest achith (matter) particles which exist from the earth to the sky and in the jIvAthmAs which exist inside each such particle. Even inside those jIvAthmAs, he pervades most casually/conveniently as if he is staying (all by himself) in a huge universe. Yet, he is invisible to others and he is the one who annihilates everything. nammAzhwAr instructs his mind to worship the lotus feet of such emperumAn who is clearly established in vEdham.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the convenience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s vyApthi (omni-presence that was explained previously) in this pAsuram.
+nammAzhwAr explains the convenience of bhagavAn‘s vyApthi (omni-presence that was explained previously) in this pAsuram.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-Previously [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explained that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has the material realm as his subordinate (like body for the soul), the one who is omni-present, the abode of everything, controller and the master. But when [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is bound inside a body, he becomes limited within the limitation of that body – would [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) also go through similar difficulties/limitations? No. He pervades without any limitations in the most convenient manner.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Previously nammAzhwAr explained that bhagavAn has the material realm as his subordinate (like body for the soul), the one who is omni-present, the abode of everything, controller and the master. But when jIvAthmA is bound inside a body, he becomes limited within the limitation of that body – would paramAthmA also go through similar difficulties/limitations? No. He pervades without any limitations in the most convenient manner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -310,7 +309,7 @@ karandha – in the most subtle manner (invisible)
 sil idam thoRum – Even in the most minute places  
 idam – in those places  
 thigazh – self-effulgent  
-poruL thoRum – in the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s  
+poruL thoRum – in the jIvAthmAs  
 karandhu – hiding inside in such a way that even those pervaded objects do not know his existence  
 engum – everywhere  
 parandhu uLan – being the omni-present one  
@@ -319,92 +318,46 @@ ivai uNda karan – one who consumed all these during samhAram and stayed firm
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Just like staying conveniently (all by himself) in the huge universe, he stays in each drop of the water in the naturally cool ocean in the most subtle matter. He is present even inside the most minute places and inside the self-effulgent [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s who reside in those minute places in such a manner that the pervaded objects do not realise his presence. He, being the omni-present being, consumed everything during samhAram (annihilation) and remained firm.
+Just like staying conveniently (all by himself) in the huge universe, he stays in each drop of the water in the naturally cool ocean in the most subtle matter. He is present even inside the most minute places and inside the self-effulgent jIvAthmAs who reside in those minute places in such a manner that the pervaded objects do not realise his presence. He, being the omni-present being, consumed everything during samhAram (annihilation) and remained firm.
 
-With this, it is established that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is omni-present in both kAraNa dhasai (causal stage) and kArya dhasai (resulting stage) even in the most subtle [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) in the most convenient way without any limitation.
+With this, it is established that bhagavAn is omni-present in both kAraNa dhasai (causal stage) and kArya dhasai (resulting stage) even in the most subtle chith and achith in the most convenient way without any limitation.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
 Included in the introduction itself.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *parandha thaN paravai uL nIr thoRum parandhu uLan* –  In the cool and
-  large ocean,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has
-  pervaded in every drop of water which itself is made of minute atomic
-  particles.
-- *parandha aNdam idhu ena* – One may question “Will the
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is explained in chAndhOgya upanishath 3.14 as ‘… *jyAyAn
-  antharikshAth …’* (though this
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is in my heart, he is greater than the earth etc) be cramped within
-  the minutest atomic particle?” – AzhwAr answers that saying “No, he
-  stays most conveniently in there just as he is staying in a huge
-  universe by himself”.
-- *nila visumbu ozhivaRa* – Is he only pervading the minute particles of
-  water? No, he is pervading earth, sky, this universe, all other
-  universes, etc – everywhere which is explained further.
-- *karandha sil idanthoRum* – everywhere – in the space between eye-lids
-  where minute beings live (and die quickly even by the force of closing
-  the eye-lids) – even in those subtlest beings, he is fully pervaded.
-- *idam thigazh poruL thoRum* – Even inside the jIvAthmAs of those
-  subtlest beings.
-- *karandhu* – hidden so that no one sees him, even those entities which
-  were pervaded by him do not see/know him.
-- *engum parandhuLan* – When a
-  [chEthana/jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  pervades the body in which he lives, he pervades through his knowledge
-  – gyAna vyApthi (i.e.,
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  exists in the heart and through the dharma bhUtha gyAna understands
-  and controls everything related to that body). But
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  vyApthi is not gyAna vyApthi – it is svarUpa vyApthi (pervaded
-  naturally and fully in every place).
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is vibhu (great) and
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is aNu (atomic – minute).
-- *ivai uNda karanE* – if
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is so huge and these atomic particles are miniscule, how can he stay
-  inside these comfortably without being cramped? He can do it because
-  he is omni-potent (all-capable). As explained by [thirumangai
-  AzhwAr](https://acharyas.koyil.org/index.php/2013/01/23/thirumangai-azhwar/)
-  in periya thirumozhi 11.5.3 “*thayiruNda pon vayiRu ivvEzhulugumuNdum
-  idamudaiththAl*” (krishNa’s golden (most-likable) stomach which
-  contains the curd/yoghurt eaten by him, has more space even after
-  consuming the 7 layers of planets) – Just like
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  as a small child could consume all of the world and still have space
-  left in his stomach, he can be great yet he can stay comfortably in
-  the minutest particle.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *parandha thaN paravai uL nIr thoRum parandhu uLan* –  In the cool and large ocean, bhagavAn has pervaded in every drop of water which itself is made of minute atomic particles.
+- *parandha aNdam idhu ena* – One may question “Will the bhagavAn who is explained in chAndhOgya upanishath 3.14 as ‘… *jyAyAn antharikshAth …’* (though this paramAthmA is in my heart, he is greater than the earth etc) be cramped within the minutest atomic particle?” – AzhwAr answers that saying “No, he stays most conveniently in there just as he is staying in a huge universe by himself”.
+- *nila visumbu ozhivaRa* – Is he only pervading the minute particles of water? No, he is pervading earth, sky, this universe, all other universes, etc – everywhere which is explained further.
+- *karandha sil idanthoRum* – everywhere – in the space between eye-lids where minute beings live (and die quickly even by the force of closing the eye-lids) – even in those subtlest beings, he is fully pervaded.
+- *idam thigazh poruL thoRum* – Even inside the jIvAthmAs of those subtlest beings.
+- *karandhu* – hidden so that no one sees him, even those entities which were pervaded by him do not see/know him.
+- *engum parandhuLan* – When a chEthana/jIvAthmA pervades the body in which he lives, he pervades through his knowledge – gyAna vyApthi (i.e., jIvAthmA exists in the heart and through the dharma bhUtha gyAna understands and controls everything related to that body). But bhagavAn‘s vyApthi is not gyAna vyApthi – it is svarUpa vyApthi (pervaded naturally and fully in every place). bhagavAn is vibhu (great) and jIvAthmA is aNu (atomic – minute).
+- *ivai uNda karanE* – if bhagavAn is so huge and these atomic particles are miniscule, how can he stay inside these comfortably without being cramped? He can do it because he is omni-potent (all-capable). As explained by thirumangai AzhwAr in periya thirumozhi 11.5.3 “*thayiruNda pon vayiRu ivvEzhulugumuNdum idamudaiththAl*” (krishNa’s golden (most-likable) stomach which contains the curd/yoghurt eaten by him, has more space even after consuming the 7 layers of planets) – Just like emperumAn as a small child could consume all of the world and still have space left in his stomach, he can be great yet he can stay comfortably in the minutest particle.
 - *karan* – who is firmly known by the most authoritative vEdham.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the convenience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s omni-presence in this pAsuram.
+Tenth pAsuram. nammAzhwAr explains the convenience of bhagavAn‘s omni-presence in this pAsuram.
 
 *parandha thaN paravai uL nIr thoRum parandhuLan*  
 *parandha aNdam idhu ena nila visumbu ozhivu aRak*  
 *karandha sil idam thoRum idam thigazh poruL thoRum*  
 *karandhu engum parandhuLan ivai uNda karanE*
 
-Just like staying conveniently (all by himself) in the huge universe, he stays in each drop of water in the naturally cool ocean in the most subtle matter. He is present even inside the most minute places and inside the self-effulgent [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s who reside in those minute places in such a manner that the pervaded objects do not realise his presence. He, being the omnipresent being, consumed everything during samhAram (annihilation) and remained firm.
+Just like staying conveniently (all by himself) in the huge universe, he stays in each drop of water in the naturally cool ocean in the most subtle matter. He is present even inside the most minute places and inside the self-effulgent jIvAthmAs who reside in those minute places in such a manner that the pervaded objects do not realise his presence. He, being the omnipresent being, consumed everything during samhAram (annihilation) and remained firm.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

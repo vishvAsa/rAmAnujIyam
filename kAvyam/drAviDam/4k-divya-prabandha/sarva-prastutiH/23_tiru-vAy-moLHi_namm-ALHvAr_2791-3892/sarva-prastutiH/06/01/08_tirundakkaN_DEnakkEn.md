@@ -165,25 +165,24 @@ Unless the emissary is a keen observer, he can’t be an effective messenger. Th
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to a maina “You see him properly and tell him a message so that if I hear his argument I can give him a proper response”.
+In the eighth pAsuram, parAnguSa nAyaki says to a maina “You see him properly and tell him a message so that if I hear his argument I can give him a proper response”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sends a maina towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the symbols of dominance/supremacy.
+Subsequently, parAnguSa nAyaki sends a maina towards emperumAn who is having the symbols of dominance/supremacy.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,74 +227,31 @@ Oh attractive maina who is having a small form as said in “*pulan koL mAN*“!
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thirundhak kaNdu* – You see him as I have identified him. Don’t just
-  see for yourself, but see that you can explain to others.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirundhak kaNdu* – You see him as I have identified him. Don’t just see for yourself, but see that you can explain to others.
 - *enakku* – for me who is going to survive hearing your message.
-- *onRu uraiyAy* – You don’t need to tell me everything about him, but
-  just one aspect is sufficient. \[Now\] She is not seeking to enjoy but
-  merely to sustain herself. When said as in SrI rAmAyaNam sundhara
-  kANdam 34.3 “*yAni rAmasya chinAni*” (SrI rAma’s features), one cannot
-  avoid saying about everything. Explained as – see him clearly and give
-  me a message. Also explained as – please give me a message for my
-  sake. Thus, by these two explanations, there is no other option than
-  sustaining oneself by hearing AchArya’s words or sustaining by his
-  grace.
-- *oN siRu pUvAy* – On seeing your efforts I realise that my request is
-  extraneous! Your action says that you are set out to help others!
-- *siRu pUvAy* – Their compact form is convenient unlike hanuman who had
-  to assume a huge form while crossing the ocean and a small form form
-  while entering the palaces of the enemies in lankA. oNmai – their
-  attractive beauty.
-- *serundhi* … – One need not even consider his beautiful features, just
-  the joyful abode is sufficient \[to bind oneself there\]. His
-  non-arrival is not his fault, but is due to the joyful nature of the
-  land.
-- *serundhi gyAzhal magizh punnai sUzh* – He will come if there is one
-  or two aspects that bind him there; when they surround him from all
-  four directions, how can he come? It appears that each side is having
-  a type of tree.
-- *perum thaN thAmaraik kaN* – The invigorating eyes which are broader
-  than those who can enjoy; having well-blossomed form, freshness,
-  coolness, fragrance etc.
-- *peru nIL mudi* – One who is crowned as the lord for both nithya
-  vibhUthi (spiritual realm) and leelA vibhUthi (material realm). Also
-  explained as – his lordship of thiruvaNvaNdUr is greater than being
-  the lord of both realms. Alternative explanation – as said in SrI
-  rAmAyaNam AraNya kANdam 37.108 “*yasya sA janakAthmajA*” (for that SrI
-  rAma whom sIthA is the consort), the crown which he is wearing after
-  captivating her.
+- *onRu uraiyAy* – You don’t need to tell me everything about him, but just one aspect is sufficient. \[Now\] She is not seeking to enjoy but merely to sustain herself. When said as in SrI rAmAyaNam sundhara kANdam 34.3 “*yAni rAmasya chinAni*” (SrI rAma’s features), one cannot avoid saying about everything. Explained as – see him clearly and give me a message. Also explained as – please give me a message for my sake. Thus, by these two explanations, there is no other option than sustaining oneself by hearing AchArya’s words or sustaining by his grace.
+- *oN siRu pUvAy* – On seeing your efforts I realise that my request is extraneous! Your action says that you are set out to help others!
+- *siRu pUvAy* – Their compact form is convenient unlike hanuman who had to assume a huge form while crossing the ocean and a small form form while entering the palaces of the enemies in lankA. oNmai – their attractive beauty.
+- *serundhi* … – One need not even consider his beautiful features, just the joyful abode is sufficient \[to bind oneself there\]. His non-arrival is not his fault, but is due to the joyful nature of the land.
+- *serundhi gyAzhal magizh punnai sUzh* – He will come if there is one or two aspects that bind him there; when they surround him from all four directions, how can he come? It appears that each side is having a type of tree.
+- *perum thaN thAmaraik kaN* – The invigorating eyes which are broader than those who can enjoy; having well-blossomed form, freshness, coolness, fragrance etc.
+- *peru nIL mudi* – One who is crowned as the lord for both nithya vibhUthi (spiritual realm) and leelA vibhUthi (material realm). Also explained as – his lordship of thiruvaNvaNdUr is greater than being the lord of both realms. Alternative explanation – as said in SrI rAmAyaNam AraNya kANdam 37.108 “*yasya sA janakAthmajA*” (for that SrI rAma whom sIthA is the consort), the crown which he is wearing after captivating her.
 - *peru nIL* – great growth.
-- *nAl thadam thOL* – The shoulders which have expanded like the
-  branches of kalpaka (celestial) tree, on embracing her. The divine
-  shoulders which four in number and well rounded.
-- *karum thiN …* – His form is similar to a dark, firm and great cloud.
-  Alternative explanation
-  \[[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)‘s
-  view\] – a form that resembles a firm, infinitely huge cloud, which is
-  having an invigorating complexion. Only the colour is comparable to
-  the cloud; his hardened heart is his special feature. Only if we find
-  a dark cloud which is also hard-hearted, it can match him
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-- *thirumEni adigaLaiyE* – Without having to explain anything else, just
-  on seeing his divine form, he will make one think “he is the lord for
-  everything”. Alternative explanation
-  \[[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)‘s
-  view\] – having such divine form, and yet keeping such form for his
-  own enjoyment.
+- *nAl thadam thOL* – The shoulders which have expanded like the branches of kalpaka (celestial) tree, on embracing her. The divine shoulders which four in number and well rounded.
+- *karum thiN …* – His form is similar to a dark, firm and great cloud. Alternative explanation \[bhattar‘s view\] – a form that resembles a firm, infinitely huge cloud, which is having an invigorating complexion. Only the colour is comparable to the cloud; his hardened heart is his special feature. Only if we find a dark cloud which is also hard-hearted, it can match him (emperumAn).
+- *thirumEni adigaLaiyE* – Without having to explain anything else, just on seeing his divine form, he will make one think “he is the lord for everything”. Alternative explanation \[bhattar‘s view\] – having such divine form, and yet keeping such form for his own enjoyment.
 </details>
 </details>
 </details>

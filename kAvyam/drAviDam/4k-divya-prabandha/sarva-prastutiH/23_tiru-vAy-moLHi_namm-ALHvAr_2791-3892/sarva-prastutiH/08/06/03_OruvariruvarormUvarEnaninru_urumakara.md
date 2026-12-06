@@ -157,26 +157,24 @@ And is indeed very sweet to contemplate.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram,
- [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who descended to thirukkadiththAnam along with pirAtti, and resides their fittingly well, is greatly attached to me and is very sweet everytime I think about him”.
+In the third pAsuram, AzhwAr says “emperumAn who descended to thirukkadiththAnam along with pirAtti, and resides their fittingly well, is greatly attached to me and is very sweet everytime I think about him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -203,44 +201,27 @@ thiththippAn – he feels sweet
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (SrI rAma) stood with one, two and subsequently three distinguished forms and remained beyond sense perception, having lakshmi in his divine chest, resides eternally in thirukkadiththAnam, fitting well there. Everytime such amazing benefactor is thought of, it feels sweet.
+emperumAn (SrI rAma) stood with one, two and subsequently three distinguished forms and remained beyond sense perception, having lakshmi in his divine chest, resides eternally in thirukkadiththAnam, fitting well there. Everytime such amazing benefactor is thought of, it feels sweet.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *oruvar …* – When asked “how did SrI rAma shoot his arrows?”
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “this
-  is how he did it”.
-- *oruvar iruvar Or mUvar ena ninRu uruvu karandhu* – He first appeared
-  as one, and then as two and then as three and then moved so swiftly to
-  be beyond sense perception. This is to be recited along with the
-  previous pAsuram as in “*oruvar iruvar Or mUvar ena ninRu uruvu
-  karandhu – serukkaduththanRu thigaiththa arakkarai urukkeda vALi
-  pozhindha oruvan avan – thirukkadiththAnamum ennudaich chindhaiyum
-  orukkaduththu uLLE uRaiyum pirAn kaNdIr*“.
-- *thiru amar mArvan* – He came along with pirAtti who says as in SrI
-  rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is
-  none who has not committed a wrongful deed).
-- *thiru amar mArvan thirukkadiththAnaththai maruvi uRaiginRa mAyap
-  pirAn uLLum thORum thiththippAn* – Whenever I think of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is having the divine chest where periya pirAtti eternally resides, who
-  fittingly resides in thirukkadiththAnam and who shows amazing love
-  towards me, he feels sweet as a new person every time.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oruvar …* – When asked “how did SrI rAma shoot his arrows?” AzhwAr says “this is how he did it”.
+- *oruvar iruvar Or mUvar ena ninRu uruvu karandhu* – He first appeared as one, and then as two and then as three and then moved so swiftly to be beyond sense perception. This is to be recited along with the previous pAsuram as in “*oruvar iruvar Or mUvar ena ninRu uruvu karandhu – serukkaduththanRu thigaiththa arakkarai urukkeda vALi pozhindha oruvan avan – thirukkadiththAnamum ennudaich chindhaiyum orukkaduththu uLLE uRaiyum pirAn kaNdIr*“.
+- *thiru amar mArvan* – He came along with pirAtti who says as in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed).
+- *thiru amar mArvan thirukkadiththAnaththai maruvi uRaiginRa mAyap pirAn uLLum thORum thiththippAn* – Whenever I think of emperumAn who is having the divine chest where periya pirAtti eternally resides, who fittingly resides in thirukkadiththAnam and who shows amazing love towards me, he feels sweet as a new person every time.
 </details>
 </details>
 </details>

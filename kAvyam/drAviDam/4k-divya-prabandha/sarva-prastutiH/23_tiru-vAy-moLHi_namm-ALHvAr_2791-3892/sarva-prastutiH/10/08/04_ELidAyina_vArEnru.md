@@ -168,25 +168,24 @@ Within my easy reach and my mind with joy does dance.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon the nature of emperumAn who is ready to bestow thirunAdu (paramapadham) to him, wonders “How easy it is!” and says “I am joyful with a mind which has enjoyed along with my senses”.
+In the fourth pAsuram, AzhwAr meditates upon the nature of emperumAn who is ready to bestow thirunAdu (paramapadham) to him, wonders “How easy it is!” and says “I am joyful with a mind which has enjoyed along with my senses”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -215,59 +214,29 @@ Being with the one who has the joyful heart, where my thirsty eyes are saying �
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *eLidhAyina ARu* – [iraNdAm thiruvandhAdhi
-  22](https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-22/)
-  “*ariyadheLidhAgum …*” (If emperumAn decides to grant us mOksham which
-  is difficult to attain, we will easily attain it) – even the most
-  difficult result will be easily attainable. Where did we see it?
-  “*kariyadhu …*” (\[By emperumAn’s grace\] Did gajEndhrAzhwAn not come
-  out victorious over the crocodile and serve emperumAn with the lotus
-  flower?) – Did the elephant not get emperumAn to arrive at the shore
-  of the pond without any proper decoration?
-- *eLidhAyina ARu enRu …* – Saying “That which is difficult to attain
-  has become easily attainable!”, my eyes which were thirsty as said in
-  [thiruvAimozhi
-  9.4.1](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-1-maiyar-karunganni/)
-  “*kANak karudhum en kaNNE*” (my eyes long to see him), became joyful.
-- *kaLidhu Agiya sindhaiyan Ay* – Having a delighted mind. My heart
-  which is said as in [thiruvaimozhi
-  3.8.1](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-1-mudiyane/)
-  “*nediyAnE**e**! enRu kidakkum en nenjamE*” (My heart will remain
-  still meditating upon his qualities), got to become joyful.
-- *kaLikkinREn* – I, who said in [thiruvAimozhi
-  3.8.7](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-7-aviye-aramudhe/)
-  “*kUviyum kANap peREn*” (even after calling out many times, I have not
-  seen and enjoyed you), am now enjoying. AzhwAr who was greatly craving
-  for emperumAn, along with his \[AzhwAr’s\] senses, has now got to
-  enjoy emperumAn with his \[AzhwAr’s\] senses.
-- *kiLi thAviya …* – emperumAn of thiruppEr which is surrounded by
-  eternally blossoming gardens.
-- *theLidhu …* – There is a high sky (higher world) reaching where, one
-  will never leave that abode and which will bring clarity in mind
-  unlike this material world which is said as in [thiruvAimozhi
-  10.6.1](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-1-arul-peruvar/)
-  “*iruL tharu mA gyAlam*” (the vast world which gives us ignorance) –
-  that is, emperumAn is determined to grant to me paramapadham, which is
-  beyond the abodes of brahmA et al.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *eLidhAyina ARu* – iraNdAm thiruvandhAdhi 22 “*ariyadheLidhAgum …*” (If emperumAn decides to grant us mOksham which is difficult to attain, we will easily attain it) – even the most difficult result will be easily attainable. Where did we see it? “*kariyadhu …*” (\[By emperumAn’s grace\] Did gajEndhrAzhwAn not come out victorious over the crocodile and serve emperumAn with the lotus flower?) – Did the elephant not get emperumAn to arrive at the shore of the pond without any proper decoration?
+- *eLidhAyina ARu enRu …* – Saying “That which is difficult to attain has become easily attainable!”, my eyes which were thirsty as said in thiruvAimozhi 9.4.1 “*kANak karudhum en kaNNE*” (my eyes long to see him), became joyful.
+- *kaLidhu Agiya sindhaiyan Ay* – Having a delighted mind. My heart which is said as in thiruvaimozhi 3.8.1 “*nediyAnE**e**! enRu kidakkum en nenjamE*” (My heart will remain still meditating upon his qualities), got to become joyful.
+- *kaLikkinREn* – I, who said in thiruvAimozhi 3.8.7 “*kUviyum kANap peREn*” (even after calling out many times, I have not seen and enjoyed you), am now enjoying. AzhwAr who was greatly craving for emperumAn, along with his \[AzhwAr’s\] senses, has now got to enjoy emperumAn with his \[AzhwAr’s\] senses.
+- *kiLi thAviya …* – emperumAn of thiruppEr which is surrounded by eternally blossoming gardens.
+- *theLidhu …* – There is a high sky (higher world) reaching where, one will never leave that abode and which will bring clarity in mind unlike this material world which is said as in thiruvAimozhi 10.6.1 “*iruL tharu mA gyAlam*” (the vast world which gives us ignorance) – that is, emperumAn is determined to grant to me paramapadham, which is beyond the abodes of brahmA et al.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon the nature of emperumAn who is ready to bestow thirunAdu (paramapadham) to him, wonders “How easy it is!” and says “I am joyful with a mind which has enjoyed along with my senses”.
+Fourth pAsuram. AzhwAr meditates upon the nature of emperumAn who is ready to bestow thirunAdu (paramapadham) to him, wonders “How easy it is!” and says “I am joyful with a mind which has enjoyed along with my senses”.
 
 *eLidhAyinavARenRu en kaNgaL kaLippak*  
 *kaLidhAgiya sindhaiyanAyk kaLikkinREn  

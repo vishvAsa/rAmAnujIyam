@@ -258,25 +258,24 @@ ulagu Ezhum Or mUvaDi koNDa Aayanar at Thiruvahindrapuram Indra Vimanam [[P244]]
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that though he did not even think about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), emperumAn pursued him without any reason.
+In the fifth pAsuram, AzhwAr says that though he did not even think about emperumAn, emperumAn pursued him without any reason.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his mind “Seeing us getting the results without even desiring for that, you too, can see us approaching him”.
+Subsequently, AzhwAr tells his mind “Seeing us getting the results without even desiring for that, you too, can see us approaching him”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains to his heart – What we said previously “eNNilum varum” (mere contemplation will bring him) is even too much! His nature is such \[that he will appear to us even without our contemplation\].
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – AzhwAr explains to his heart – What we said previously “eNNilum varum” (mere contemplation will bring him) is even too much! His nature is such \[that he will appear to us even without our contemplation\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -305,56 +304,27 @@ Oh mind! Did you see how the results are fructified for us even without contempl
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNdAyE nenjE* – See that what I have said about fructified results
-  is true \[In arumpadham, it is highlighted that one of the
-  explanations for “*[eNNilum
-  varum](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-2-kannulle-nirkum/)*”
-  – “even without our effort
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will come” is the focus here\].
-- *nenjE* – Oh heart/mind! I don’t need to explicitly tell you since you
-  are the origin of knowledge.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdAyE nenjE* – See that what I have said about fructified results is true \[In arumpadham, it is highlighted that one of the explanations for “*eNNilum varum*” – “even without our effort emperumAn will come” is the focus here\].
+- *nenjE* – Oh heart/mind! I don’t need to explicitly tell you since you are the origin of knowledge.
 - *karumangaL vAykkinRu* – While the actions fructify.
-- *Or eN thAnum inRiyE vandhiyalumARu kaNdAyE* – You see that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  appeared even without our thinking about him, where he considers
-  “eNNilum varum” (when contemplated, he will appear) is even too much
-  to expect. His supremacy can be explained, but his simplicity is
-  beyond the expression of words.
+- *Or eN thAnum inRiyE vandhiyalumARu kaNdAyE* – You see that emperumAn appeared even without our thinking about him, where he considers “eNNilum varum” (when contemplated, he will appear) is even too much to expect. His supremacy can be explained, but his simplicity is beyond the expression of words.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is showing examples to establish that results fructify even without desire in us.
+AzhwAr is showing examples to establish that results fructify even without desire in us.
 
-- *uNdAnai …* – Does the universe
-  ([achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  – insentient) have the ability to think that
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will protect by placing me in his stomach”? “*ulagEzhum*” is to be
-  applied for both in “*uNdAnai*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  consuming all universes) and “*Or mUvadi koNdAnai*” (measuring all
-  universes). Similarly, when he was measuring the universe, would the
-  universe realise that emperumAn is placing his lotus feet on my head?
-- *kaNdu koNdAnai nIyumE* – You, who have the ability to reject his
-  favour, are seeing it now. During praLayam (annihilation), the
-  universe does not have the ability to reject his favour. But here, we
-  have no reason to reject his favours. Since in those cases (measuring
-  worlds etc), they received his mercy unexpectedly, they could not
-  reject \[But you (heart/mind) having knowledge, could have rejected
-  his favour, but you did not – so you are to be appreciated\].
+- *uNdAnai …* – Does the universe (achith – insentient) have the ability to think that “emperumAn will protect by placing me in his stomach”? “*ulagEzhum*” is to be applied for both in “*uNdAnai*” (emperumAn consuming all universes) and “*Or mUvadi koNdAnai*” (measuring all universes). Similarly, when he was measuring the universe, would the universe realise that emperumAn is placing his lotus feet on my head?
+- *kaNdu koNdAnai nIyumE* – You, who have the ability to reject his favour, are seeing it now. During praLayam (annihilation), the universe does not have the ability to reject his favour. But here, we have no reason to reject his favours. Since in those cases (measuring worlds etc), they received his mercy unexpectedly, they could not reject \[But you (heart/mind) having knowledge, could have rejected his favour, but you did not – so you are to be appreciated\].
 </details>
 </details>
 </details>

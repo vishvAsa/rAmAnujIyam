@@ -207,25 +207,24 @@ Unto me here that this vassal may also offer Thee salutation.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “What else you desire for?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should mercifully come to accept my service as desired by me”.
+In the sixth pAsuram, emperumAn asks “What else you desire for?” and AzhwAr says “You should mercifully come to accept my service as desired by me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are greatly shining due to helping your devotee, should mercifully come for me to enjoy you and serve you”.
+Subsequently, AzhwAr says “You who are greatly shining due to helping your devotee, should mercifully come for me to enjoy you and serve you”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays for the kainkaryam unsaid in the previous pAsuram \[mentioned in the last two lines in 5.7.5\].
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. AzhwAr prays for the kainkaryam unsaid in the previous pAsuram \[mentioned in the last two lines in 5.7.5\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -269,75 +268,35 @@ emperumAn being a benefactor for me by assuming the form of a varAha and digging
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *EnamAy nilam kINda* – Your nature is such that those who are in
-  danger need not inform you about their situation. When it comes to
-  protecting others, you will not care for yourself.
-- *EnamAy nilam kINda en appanE kaNNA* – As mahAvarAha, you rescued
-  bhUmi from mahApraLayam (the great deluge) and as krishNa, you rescued
-  me from the samsAra praLayam (ocean of nescience).
-- *EnamAy nilam kINda en appanE kaNNA* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  help to bhUmi which was consumed in praLayam, as a help to AzhwAr
-  himself.
-- *en appanE kaNNA* – Do you have to assume a different form or
-  decoration to protect me \[like you had to do as varAha\]? \[Implies
-  that, why don’t you just help me, since you don’t have to do anything
-  special\]. As said in thiruvAimozhi 7.7.8 “*kaNNan kOL izhai vAL
-  mugam*” (krishNa’s face which is decorated by its own radiance),
-  krishNa’s face is
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  protection.
-- *enRum ennai ALudai vAna nAyaganE* – Even while
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  with those who are matching his greatness \[i.e., nithyasUris\], he
-  thinks about AzhwAr’s protection only. It is emperumAn who personally
-  ensured AzhwAr’s sustenance etc.
-- *maNi mANikkach chudarE* – emperumAn is not just bringing fame for
-  AzhwAr after AzhwAr sustains himself; instead right from the
-  beginning, he cared for AzhwAr, and once AzhwAr acquired desire
-  \[towards emperumAn\], emperumAn manifested to
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the form
-  which he manifests to nithyasUris.
-- *maNi mANikkach chudarE* – the best among gems; alternative
-  explanation – having the radiance of pearl and ruby.
-- *thEna mAm pozhil …* – Since there are honey bearing mango groves,
-  SrIvaramangala nagar is invigorating. To accept the service of the
-  residents of such abode, matching their true nature.
-- *vAna mA malaiyE* – His presence in accepting service of the residents
-  here is comparable to that of paramapadham where he is served by
-  nithyasUris. \[vAnamAmalai means mountain reaching upto the sky. It is
-  also the divine name of the
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  this dhivyadhESam\].
-- *adiyEn thozha vandhu aruLE* – You should appear to accept my service
-  and let me survive/live.
-- *vandhu aruLE* – To let me serve \[and thereby survive/live\], you
-  should walk up to me. Here serving means, as done in [thiruppAvai
-  24](https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-24-anru-ivvulagam/)
-  “*anRu ivvulagam aLandhAy adi pORRi*” (Let the one with the divine
-  feet which measured the world, live long), performing mangaLASAsanam
-  (wishing well) for that beautiful walk.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *EnamAy nilam kINda* – Your nature is such that those who are in danger need not inform you about their situation. When it comes to protecting others, you will not care for yourself.
+- *EnamAy nilam kINda en appanE kaNNA* – As mahAvarAha, you rescued bhUmi from mahApraLayam (the great deluge) and as krishNa, you rescued me from the samsAra praLayam (ocean of nescience).
+- *EnamAy nilam kINda en appanE kaNNA* – AzhwAr considers emperumAn‘s help to bhUmi which was consumed in praLayam, as a help to AzhwAr himself.
+- *en appanE kaNNA* – Do you have to assume a different form or decoration to protect me \[like you had to do as varAha\]? \[Implies that, why don’t you just help me, since you don’t have to do anything special\]. As said in thiruvAimozhi 7.7.8 “*kaNNan kOL izhai vAL mugam*” (krishNa’s face which is decorated by its own radiance), krishNa’s face is AzhwAr‘s protection.
+- *enRum ennai ALudai vAna nAyaganE* – Even while emperumAn is with those who are matching his greatness \[i.e., nithyasUris\], he thinks about AzhwAr’s protection only. It is emperumAn who personally ensured AzhwAr’s sustenance etc.
+- *maNi mANikkach chudarE* – emperumAn is not just bringing fame for AzhwAr after AzhwAr sustains himself; instead right from the beginning, he cared for AzhwAr, and once AzhwAr acquired desire \[towards emperumAn\], emperumAn manifested to AzhwAr, the form which he manifests to nithyasUris.
+- *maNi mANikkach chudarE* – the best among gems; alternative explanation – having the radiance of pearl and ruby.
+- *thEna mAm pozhil …* – Since there are honey bearing mango groves, SrIvaramangala nagar is invigorating. To accept the service of the residents of such abode, matching their true nature.
+- *vAna mA malaiyE* – His presence in accepting service of the residents here is comparable to that of paramapadham where he is served by nithyasUris. \[vAnamAmalai means mountain reaching upto the sky. It is also the divine name of the emperumAn in this dhivyadhESam\].
+- *adiyEn thozha vandhu aruLE* – You should appear to accept my service and let me survive/live.
+- *vandhu aruLE* – To let me serve \[and thereby survive/live\], you should walk up to me. Here serving means, as done in thiruppAvai 24 “*anRu ivvulagam aLandhAy adi pORRi*” (Let the one with the divine feet which measured the world, live long), performing mangaLASAsanam (wishing well) for that beautiful walk.
 - *vandhu aruLE* – You should accept my service by being in my vicinity.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are greatly shining due to helping your devotee, should mercifully come for me to enjoy you and serve you”.
+Sixth pAsuram. AzhwAr says “You who are greatly shining due to helping your devotee, should mercifully come for me to enjoy you and serve you”.
 
 *EnamAy nilam kINda en appanE kaNNA! enRum ennai ALudai  *  
 *vAna nAyaganE maNi mANikkach chudarE!*  

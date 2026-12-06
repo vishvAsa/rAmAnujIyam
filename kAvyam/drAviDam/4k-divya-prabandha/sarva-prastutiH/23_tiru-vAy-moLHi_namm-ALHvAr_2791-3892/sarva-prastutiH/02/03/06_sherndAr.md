@@ -238,33 +238,27 @@ BhagavAn achieves this 'bhakta cittaika bhogyatvam' by giving the devotee the ti
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram – As [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) unites with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and makes AzhwAr totally forget about the separation from emperumAn since time immemorial, AzhwAr says “Did I get you just today, have I not been united with your highness since time immemorial?”
+In the sixth pAsuram – As emperumAn unites with AzhwAr and makes AzhwAr totally forget about the separation from emperumAn since time immemorial, AzhwAr says “Did I get you just today, have I not been united with your highness since time immemorial?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, since being united with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is natural for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that his being united with emperumAn is always the case.
+Subsequently, since being united with bhagavAn is natural for the AthmA, AzhwAr says that his being united with emperumAn is always the case.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – AzhwAr said “*ini una pAdham sErndhEnE*” (now, I have reached your divine feet); Two explanations are given:
 
-Sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “[*ini una pAdham sErndhEnE*](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-5-iniyar-gyanangalal/)” (now, I have reached your divine feet); Two explanations are given:
-
-- Why should I specially say “*ini*” (now)? I have reached your feet,
-  when you specially blessed me and made me sing “*poy ninRa gyAnam*”
-  (thiruviruththam 1 – first pAsuram of his first prabandham).
-- Thinking about his true nature, natural servitorship towards emperumAn
-  is the permanent state. Since he feels his situation of being away
-  from emperumAn is accidental, he says this (that he has been united
-  with emperumAn since time immemorial).
+- Why should I specially say “*ini*” (now)? I have reached your feet, when you specially blessed me and made me sing “*poy ninRa gyAnam*” (thiruviruththam 1 – first pAsuram of his first prabandham).
+- Thinking about his true nature, natural servitorship towards emperumAn is the permanent state. Since he feels his situation of being away from emperumAn is accidental, he says this (that he has been united with emperumAn since time immemorial).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -278,7 +272,7 @@ thiN madhiyai – one who bestows strong mind which has complete faith
 thIrndhAr tham – for those who have such faith  
 manaththu – in their mind  
 piriyAdhu – without being separated  
-avar uyirai – their [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+avar uyirai – their AthmA  
 sOrndhE – moving/dying away (by engaging in worldly matters)  
 pOgal kodA – without letting them  
 sudarai – the naturally radiant emperumAn (who manifests his divine form to them)  
@@ -296,79 +290,26 @@ You are being the unbearable poison to the cruel sins of those who have reached 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sErndhAruNdu* (those who are united with emperumAn are present) –
-  Those who don’t follow the principle as said by rAvaNa in SrI
-  rAmAyaNam yudhdha kANdam 36.11 “*dhvidhA bhajyEyamapyEvam na namEyam
-  thu kasyachith*” (Let me be cut in to two pieces; even at that time I
-  will not worship any one).
-- *sErndhAr* – Those who have reached him like a ship that was lost,
-  reaching the shore.
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which is in this samsAram (material realm) since time immemorial,
-  reaching
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is like reaching the shore. *ikkarai ERinArgaLiRE avargaL* – Those are
-  the ones who reached the shore (nampiLLai quoting periyAzhwAr
-  thirumozhi 5.3.7, where
-  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) says
-  he reached the shore of paramapadham).
-- *thI vinaigatku aru nanjai* – He is like an unbearable poison for the
-  hurdles which stop them from attaining him.
-- *thiN madhiyai* – He is the bestower of strong intellect on those who
-  are already surrendered unto him. When ambarIsha was performing
-  penance,
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  assumes the form of indhra, goes to him and tells him “You ask me for
-  any boon”; ambarIsha replies “I don’t worship you; don’t disturb my
-  penance; I pray to you that you leave immediately”. This is explained
-  in SrIvishNu dharmam second chapter “*nAham AradhayAmi thvAm thava
-  badhdhOyamanjali:*” – he gives such strong intellect that even if he
-  himself tries to shake it, it will not be disturbed.
-- *thIrndhAr …* – He will not leave the hearts of those who cannot bear
-  his separation as explained in SrI rAmAyaNam ayOdhyA kANdam 31.5
-  “*jalAn mathsyAvivOdhdhruthau*” (like a fish taken out of water); he
-  will not let them melt fully out of separation and manifests radiance
-  highlighting that it is his benefit that they are with him.
-  thIrndhAruNdu (such resigned people are present) – those who have full
-  faith in
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  being the upAyam (means). Those people would consider emperumAn as
-  prApyam (goal) and prApakam (means). He will stay in their hearts such
-  that they don’t suffer in separation.
-- *arakkiyai mUkku IrndhAyai* – Just like eliminating the hurdles which
-  came to disrupt his union with sIthA pirAtti, he would eliminate the
-  hurdles of such fully dedicated devotees too. But did [SrI
-  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) cut off
-  the nose of sUrpaNakA (it was actually lakshmaNa)? Yes – one should
-  use their hand to cut off the nose and lakhsmaNa is explained as SrI
-  rAma’s right hand in SrI rAmAyaNam AraNya kANdam 34.13 and 34.14
-  “*rAmAsya dhakshiNO bAhu:*” (lakhsmaNa is SrI rAma’s right shoulder) –
-  so there is nothing wrong in saying “SrI rAma cut off sUrpaNakA’s
-  nose)
-- *adiyEn …* – I, who am your servitor, have reached you long ago –
-  isn’t it?
-- *adiyEn adaindhEn mudhal munnamE* – Since you have given such blissful
-  experience which made me forget the loss that was there since time
-  immemorial, it cannot be said that “I just got it today”. Just like
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) forgot the
-  union he had before he composed “*vAyum thiraiyugaLum*” and
-  subsequently remembered the separation only, here the abundant
-  experience from the union makes him wonder if he had this experience
-  forever.  *mudhal munnamE* – very ancient.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sErndhAruNdu* (those who are united with emperumAn are present) – Those who don’t follow the principle as said by rAvaNa in SrI rAmAyaNam yudhdha kANdam 36.11 “*dhvidhA bhajyEyamapyEvam na namEyam thu kasyachith*” (Let me be cut in to two pieces; even at that time I will not worship any one).
+- *sErndhAr* – Those who have reached him like a ship that was lost, reaching the shore. AthmA which is in this samsAram (material realm) since time immemorial, reaching sarvESvaran is like reaching the shore. *ikkarai ERinArgaLiRE avargaL* – Those are the ones who reached the shore (nampiLLai quoting periyAzhwAr thirumozhi 5.3.7, where periyAzhwAr says he reached the shore of paramapadham).
+- *thI vinaigatku aru nanjai* – He is like an unbearable poison for the hurdles which stop them from attaining him.
+- *thiN madhiyai* – He is the bestower of strong intellect on those who are already surrendered unto him. When ambarIsha was performing penance, sarvESvaran assumes the form of indhra, goes to him and tells him “You ask me for any boon”; ambarIsha replies “I don’t worship you; don’t disturb my penance; I pray to you that you leave immediately”. This is explained in SrIvishNu dharmam second chapter “*nAham AradhayAmi thvAm thava badhdhOyamanjali:*” – he gives such strong intellect that even if he himself tries to shake it, it will not be disturbed.
+- *thIrndhAr …* – He will not leave the hearts of those who cannot bear his separation as explained in SrI rAmAyaNam ayOdhyA kANdam 31.5 “*jalAn mathsyAvivOdhdhruthau*” (like a fish taken out of water); he will not let them melt fully out of separation and manifests radiance highlighting that it is his benefit that they are with him. thIrndhAruNdu (such resigned people are present) – those who have full faith in bhagavAn being the upAyam (means). Those people would consider emperumAn as prApyam (goal) and prApakam (means). He will stay in their hearts such that they don’t suffer in separation.
+- *arakkiyai mUkku IrndhAyai* – Just like eliminating the hurdles which came to disrupt his union with sIthA pirAtti, he would eliminate the hurdles of such fully dedicated devotees too. But did SrI rAma cut off the nose of sUrpaNakA (it was actually lakshmaNa)? Yes – one should use their hand to cut off the nose and lakhsmaNa is explained as SrI rAma’s right hand in SrI rAmAyaNam AraNya kANdam 34.13 and 34.14 “*rAmAsya dhakshiNO bAhu:*” (lakhsmaNa is SrI rAma’s right shoulder) – so there is nothing wrong in saying “SrI rAma cut off sUrpaNakA’s nose)
+- *adiyEn …* – I, who am your servitor, have reached you long ago – isn’t it?
+- *adiyEn adaindhEn mudhal munnamE* – Since you have given such blissful experience which made me forget the loss that was there since time immemorial, it cannot be said that “I just got it today”. Just like AzhwAr forgot the union he had before he composed “*vAyum thiraiyugaLum*” and subsequently remembered the separation only, here the abundant experience from the union makes him wonder if he had this experience forever.  *mudhal munnamE* – very ancient.
 </details>
 </details>
 </details>

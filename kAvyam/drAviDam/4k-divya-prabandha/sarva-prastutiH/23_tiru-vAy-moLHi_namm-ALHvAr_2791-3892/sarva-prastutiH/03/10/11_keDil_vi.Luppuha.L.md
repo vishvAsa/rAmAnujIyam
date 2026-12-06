@@ -798,25 +798,24 @@ Those that can recite these ten stanzas will be blessed by the Lord, right here,
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who practice this decad, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) would conduct them with great fame with vaishNavaSrI (the wealth of being a vaishNava) in this material realm, bring them along to thirunAdu (paramapadham – spiritual realm) and will present all his wealth at their disposal”.
+In the end – AzhwAr says “Those who practice this decad, emperumAn would conduct them with great fame with vaishNavaSrI (the wealth of being a vaishNava) in this material realm, bring them along to thirunAdu (paramapadham – spiritual realm) and will present all his wealth at their disposal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, AzhwAr explains the attainment of self-rule as result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -825,13 +824,13 @@ kEdu il – (since opposite to all defects) being imperishable
 vizhu – excellent (since auspicious)  
 pugazh – having qualities  
 kEsavanai – krishNa who is the destroyer of kESi (the demoniac horse)  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 pAdal – in the form of song  
 Or – unparalleled  
 AyiraththuL – among the thousand pAsurams  
-oru – the one which bestows experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+oru – the one which bestows experience of bhagavAn  
 ivai paththum – this decad  
 payiRRa vallArgatku – those who can recite to reflect the richness of the words and the meanings  
 avan – such krishNa  
@@ -852,73 +851,47 @@ tharum – will bestow
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), mercifully spoke in the form of a song this decad which bestows experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) among the unparalleled thousand pAsurams about krishNa who is the destroyer of kESi (the demoniac horse) and is having imperishable excellent qualities; such krishNa would conduct those who can recite to reflect the richness of the words and the meanings, with great fame to be seen by the people of country side and cities, with them having the wealth of servitude towards bhagavAn and bhAgavathas, bestow them mOkshAnandham (bliss of liberation) and let them independently enjoy the three types of chEthana and achEthana, like he would do and would bestow them unparalleled leadership.
+nammAzhwAr, the leader of AzhwArthirunagari, mercifully spoke in the form of a song this decad which bestows experience of bhagavAn among the unparalleled thousand pAsurams about krishNa who is the destroyer of kESi (the demoniac horse) and is having imperishable excellent qualities; such krishNa would conduct those who can recite to reflect the richness of the words and the meanings, with great fame to be seen by the people of country side and cities, with them having the wealth of servitude towards bhagavAn and bhAgavathas, bestow them mOkshAnandham (bliss of liberation) and let them independently enjoy the three types of chEthana and achEthana, like he would do and would bestow them unparalleled leadership.
 
 payiRRavallAr can also mean “those who can teach/train others”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *kEdu il* – Without any defect and having excellence.
-- *pugazh* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  glorified the kESihanthA (destroyer of kESi), krishNa, who is having
-  eternally present auspicious qualities.
-- *kurugUrch chatakOpan sonna* – As said in SrI rAmAyaNam bAla kANdam
-  “*raghuvara charitham muni praNItham*” (History of SrI rAghava (SrI
-  rAma) spoken by the sage vAlmIkI bhagavAn \[who only speaks about SrI
-  rAma\]), this is spoken by nammAzhwAr who is fixated on \[krishNa\]
-  avathAram.
-- *pAdal Or Ayiram* – As said in SrI rAmAyaNam bAla kANdam 4.8 “*pAtyE
-  gEyE cha madhuram*” (both words and music are sweet), the pAsurams
-  were born (sung) with music.
-- *ivaiyum oru paththum* – Like an expert in pearl makes a string of
-  pearls, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
-  “this unparalleled decad”.
-- *payiRRa vallArgatku* – those who can recite. payiRRa = payila which
-  means those who can practice. “*avan tharum*” (he will bestow) is to
-  be added here to frame the sentence properly.
+- *pugazh* – AzhwAr glorified the kESihanthA (destroyer of kESi), krishNa, who is having eternally present auspicious qualities.
+- *kurugUrch chatakOpan sonna* – As said in SrI rAmAyaNam bAla kANdam “*raghuvara charitham muni praNItham*” (History of SrI rAghava (SrI rAma) spoken by the sage vAlmIkI bhagavAn \[who only speaks about SrI rAma\]), this is spoken by nammAzhwAr who is fixated on \[krishNa\] avathAram.
+- *pAdal Or Ayiram* – As said in SrI rAmAyaNam bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (both words and music are sweet), the pAsurams were born (sung) with music.
+- *ivaiyum oru paththum* – Like an expert in pearl makes a string of pearls, AzhwAr says “this unparalleled decad”.
+- *payiRRa vallArgatku* – those who can recite. payiRRa = payila which means those who can practice. “*avan tharum*” (he will bestow) is to be added here to frame the sentence properly.
 - *nAdu* – aviSEshagyar (non-experts, simple-minded people)
 - *nagaramum* – those who are experts in principles
-- *nangudan kANa* – to see them with goodness. To glorify him saying
-  “what a great person!”.
-- *nalanidai Urdhi paNNi* – to make him conduct in goodness. goodness is
-  SrIvaishNavaSrI (wealth of being a SrIvaishNava).
-- *vIdum peRuththi* – bestow him parama purushArtha mOksham (the
-  ultimate liberation of engage in uninterrupted pure kainkaryam).
-- *than mUvulagukkum tharum oru nAyagam* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will make this AthmA as the unparalleled leader of the three types of
-  jIvAthmAs (nithya – eternally free souls in paramapadham, muktha –
-  liberated souls in paramapadham and badhdha – bound souls in samsAram)
-  who are subservient to emperumAn himself. emperumAn will present his
-  wealth/control to the AthmA to make him think that it is his (AthmA’s)
-  own wealth. That is – when emperumAn presents his wealth to this
-  AthmA, instead of staying aloof from it, the AthmA will also clearly
-  think that he is also part of that wealth of emperumAn.
+- *nangudan kANa* – to see them with goodness. To glorify him saying “what a great person!”.
+- *nalanidai Urdhi paNNi* – to make him conduct in goodness. goodness is SrIvaishNavaSrI (wealth of being a SrIvaishNava).
+- *vIdum peRuththi* – bestow him parama purushArtha mOksham (the ultimate liberation of engage in uninterrupted pure kainkaryam).
+- *than mUvulagukkum tharum oru nAyagam* – emperumAn will make this AthmA as the unparalleled leader of the three types of jIvAthmAs (nithya – eternally free souls in paramapadham, muktha – liberated souls in paramapadham and badhdha – bound souls in samsAram) who are subservient to emperumAn himself. emperumAn will present his wealth/control to the AthmA to make him think that it is his (AthmA’s) own wealth. That is – when emperumAn presents his wealth to this AthmA, instead of staying aloof from it, the AthmA will also clearly think that he is also part of that wealth of emperumAn.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

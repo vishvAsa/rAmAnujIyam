@@ -187,25 +187,24 @@ The Saint enquires of the Lord whether He would keep even His votaries, unto Him
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes astonished enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having contrasting aspects starting with forgetfulness, as his wealth.
+In the sixth pAsuram, AzhwAr becomes astonished enjoying emperumAn having contrasting aspects starting with forgetfulness, as his wealth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -247,56 +246,32 @@ Oh vAmana who mesmerized mahAbali’s heart by your form, walk and speech! Merci
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mayakkA* – Oh one who mesmerizes anyone who approaches you irrespective of who they are!
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “Where did we see that?” AzhwAr explains
 
-- *mayakkA* – Oh one who mesmerizes anyone who approaches you
-  irrespective of who they are!
-
-When asked “Where did we see that?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains
-
-- *vAmananE* – Oh you who mesmerized mahAbali himself to willingly pour
-  the water and give you the worlds after having his heart melted even
-  though he was torturing the dhEvas (celestial beings) on whose behalf
-  you went to him! As said in periya thirumadal “*mannai manam koLLa
-  vanjiththu nenjurukki*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  deceived mahAbali, the emperor to captivate his heart, by melting it).
-- *madhiyAm …* – You should bring clarity in me so that I don’t get
-  confused between favourable and unfavourable aspects.
-- *ayarppAyth thERRamumAy* – He himself said in [SrI bhagavath gIthA
-  15.15](http://githa.koyil.org/index.php/15-15/) “*maththa: smruthir
-  gyAnam apOhanam cha*” (knowledge to identify any entity and
-  forgetfulness originate from me). Being forgetfulness and clarity.
-  Here, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
-  focussing contrasting aspects of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  wealth but the variegated nature of the same \[since contrasting
-  aspects are already explained in [thiruvAimozhi
-  6.3](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-1-nalguravum-selvum/)
-  “*nalguravum selvum*“\].
+- *vAmananE* – Oh you who mesmerized mahAbali himself to willingly pour the water and give you the worlds after having his heart melted even though he was torturing the dhEvas (celestial beings) on whose behalf you went to him! As said in periya thirumadal “*mannai manam koLLa vanjiththu nenjurukki*” (emperumAn deceived mahAbali, the emperor to captivate his heart, by melting it).
+- *madhiyAm …* – You should bring clarity in me so that I don’t get confused between favourable and unfavourable aspects.
+- *ayarppAyth thERRamumAy* – He himself said in SrI bhagavath gIthA 15.15 “*maththa: smruthir gyAnam apOhanam cha*” (knowledge to identify any entity and forgetfulness originate from me). Being forgetfulness and clarity. Here, AzhwAr is not focussing contrasting aspects of emperumAn‘s wealth but the variegated nature of the same \[since contrasting aspects are already explained in thiruvAimozhi 6.3 “*nalguravum selvum*“\].
 - *azhalAyk kuLirAy* – coolness and heat.
 - *viyavAy viyappAy* – amazement and objects which cause amazement.
 - *venRigaLAy* – victories.
 - *vinaiyAyp payanAy* – puNya and pApa, and their respective result.
-- *pinnum nI thuyakkA* – Further, to cause bewilderment even in those
-  who taken refuge in you, you give them anyathA gyAnam (understanding
-  an object to be something else) and viparItha gyAnam (understanding
-  the object’s attributes incorrectly).
+- *pinnum nI thuyakkA* – Further, to cause bewilderment even in those who taken refuge in you, you give them anyathA gyAnam (understanding an object to be something else) and viparItha gyAnam (understanding the object’s attributes incorrectly).
 - *nI ninRa ARu* – The way you remain.
-- *iuvai enna thuyarangaLE* – You are having these as enjoyable sport;
-  but these are causing us great sorrow.
+- *iuvai enna thuyarangaLE* – You are having these as enjoyable sport; but these are causing us great sorrow.
 </details>
 </details>
 </details>

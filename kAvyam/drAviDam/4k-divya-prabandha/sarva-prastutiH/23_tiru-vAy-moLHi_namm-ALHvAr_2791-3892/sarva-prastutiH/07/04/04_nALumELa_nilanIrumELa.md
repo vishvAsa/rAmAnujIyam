@@ -167,25 +167,24 @@ This song brings out the extraordinary situation that prevailed at the time of t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protects during mahA praLayam (total deluge). Some AchAryas mercifully explain that AzhwAr is mercifully talking about the intermediary deluge as per purANam which says “mArkaNdEya witnessed everything which is seen outside, inside the divine stomach of emperumAn”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr is mercifully explaining the way emperumAn protects during mahA praLayam (total deluge). Some AchAryas mercifully explain that AzhwAr is mercifully talking about the intermediary deluge as per purANam which says “mArkaNdEya witnessed everything which is seen outside, inside the divine stomach of emperumAn”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -213,72 +212,42 @@ E – how amazing it was!
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-How amazing the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, consumed the world as said in “he ate with great hunger” to subdue the division between day and night, land and water, sky and planets, mountain bases and shining objects such as stars!
+How amazing the way emperumAn, the great benefactor, consumed the world as said in “he ate with great hunger” to subdue the division between day and night, land and water, sky and planets, mountain bases and shining objects such as stars!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nALum ezha* – To subdue the division of time. As said in SrIvishNu
-  purANam 1.2.25 “*nAhO narAthri:*” (no day and no night). ezha – pEra
-  (to remove). Due to sun’s movement and stagnation, differences such as
-  year, month, day, minute, second etc occur; when sun who divides the
-  time gets consumed, these divisions will also follow him and cease to
-  exist.
-- *nila nIrum ezha* – To have everything enter him, without distinction
-  between cause and effect.  We have seen that both cause \[primordial
-  matter\] and effect \[manifested matter in the form of great elements
-  etc\] exist at the same time; while highlighting the \[mUla\]
-  prakruthi thathva (primordial matter) thiruvAimozhi 10.7.10 “*mAmAyai
-  mangavottu”*  (relieve me from matter), he also highlighted “*ingu
-  ivvuyirEy pirakiruthi*” (the manifested matter which is together with
-  soul). He said this to differentiate between the mUla prakruthi and
-  his SarIram (body). He said “*uyirEy prakruthi*” (soul with matter),
-  to highlight the matter which is with soul. \[This is to explain that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
-  about intermediary deluge and not total deluge).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nALum ezha* – To subdue the division of time. As said in SrIvishNu purANam 1.2.25 “*nAhO narAthri:*” (no day and no night). ezha – pEra (to remove). Due to sun’s movement and stagnation, differences such as year, month, day, minute, second etc occur; when sun who divides the time gets consumed, these divisions will also follow him and cease to exist.
+- *nila nIrum ezha* – To have everything enter him, without distinction between cause and effect.  We have seen that both cause \[primordial matter\] and effect \[manifested matter in the form of great elements etc\] exist at the same time; while highlighting the \[mUla\] prakruthi thathva (primordial matter) thiruvAimozhi 10.7.10 “*mAmAyai mangavottu”*  (relieve me from matter), he also highlighted “*ingu ivvuyirEy pirakiruthi*” (the manifested matter which is together with soul). He said this to differentiate between the mUla prakruthi and his SarIram (body). He said “*uyirEy prakruthi*” (soul with matter), to highlight the matter which is with soul. \[This is to explain that AzhwAr is talking about intermediary deluge and not total deluge).
 - *viNNum kOLum ezha* – To subdue the sky and the planets in there.
 - *eri kAlum ezha* – To subdue the fire and air.
-- *malai thALum ezha* – To subdue the mountains along with their bases; 
-  to uproot them fully.
-- *sudar thAnum ezha* – To subdue those other radiant objects which are
-  not enlisted here.
-- *appan ULi ezha* – ULi – sound. ezha – to appear. Just as the sound
-  which occurs while everyone enters into SrIrangam through the gates of
-  adaiyavaLaindhAn (the last layer of the seven layers) during dangerous
-  times. When the creatures enter the divine stomach of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  many sounds occur due to the interaction between them; alternative
-  explanation – ammAL explains this sound as “the sound of him sucking
-  all of these into his mouth!”; with this it is thought that emperumAn
-  is joyfully protecting them \[by descending into this material realm\]
-  instead of pridefully sitting as the supreme lord \[in paramapadham\]
-  and protecting.
+- *malai thALum ezha* – To subdue the mountains along with their bases; to uproot them fully.
+- *sudar thAnum ezha* – To subdue those other radiant objects which are not enlisted here.
+- *appan ULi ezha* – ULi – sound. ezha – to appear. Just as the sound which occurs while everyone enters into SrIrangam through the gates of adaiyavaLaindhAn (the last layer of the seven layers) during dangerous times. When the creatures enter the divine stomach of emperumAn, many sounds occur due to the interaction between them; alternative explanation – ammAL explains this sound as “the sound of him sucking all of these into his mouth!”; with this it is thought that emperumAn is joyfully protecting them \[by descending into this material realm\] instead of pridefully sitting as the supreme lord \[in paramapadham\] and protecting.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protects during mahA praLayam (total deluge). Some AchAryas mercifully explain that AzhwAr is mercifully talking about the intermediary deluge as per purANam which says “mArkaNdEya witnessed everything which is seen outside, inside the divine stomach of emperumAn”.
+Fourth pAsuram. AzhwAr is mercifully explaining the way emperumAn protects during mahA praLayam (total deluge). Some AchAryas mercifully explain that AzhwAr is mercifully talking about the intermediary deluge as per purANam which says “mArkaNdEya witnessed everything which is seen outside, inside the divine stomach of emperumAn”.
 
 *nALum ezha nila nIrum ezha viNNum*  
 *kOLum ezha eri kAlum ezha malai*  
 *thALum ezhach chudar thAnum ezha appan*  
 *ULi ezha ulagam uNda UNE*
 
-How amazing the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, consumed the world as said in “He ate with great hunger” to subdue the division between day and night, land and water, sky and planets, mountain bases and shining objects such as stars!
+How amazing the way emperumAn, the great benefactor, consumed the world as said in “He ate with great hunger” to subdue the division between day and night, land and water, sky and planets, mountain bases and shining objects such as stars!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

@@ -210,25 +210,24 @@ The chanters of this decad are assured not merely of their ascent to heaven but 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the distinguished, radiant thirunAdu (paramapadham) will be at the disposal of those who are experts in this decad”.
+In the end, AzhwAr says “the distinguished, radiant thirunAdu (paramapadham) will be at the disposal of those who are experts in this decad”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -259,49 +258,29 @@ nammAzhwAr, the controller of AzhwArthirunagari, where many distinguished perso
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nillA allal* – Sorrows will think “this is not our abode” and leave
-  on their own.
-- *nIL vayal …* – This decad was spoken on thiruppEr which is surrounded
-  by vast fields.
-- *nallAr …* – This decad was mercifully spoken by AzhwAr who owns
-  thirunagari where those who are pleased enjoying AzhwAr, are living.
-  thiruviruththam 1 “*nallAr navil kurugUr*” (thirukkurugUr where noble
-  personalities reside). SankshEpa rAmAyaNam “*sarvadhA apigatha:
-  sadhbhi:*” (One who is reached by great personalities, just as the
-  rivers reach the ocean).
-- *sol Ar …* – Thousand thamizh pAsurams which are strung by words;
-  alternative explanation – the thousand thamizh pAsurams, where the
-  words are sufficient for sweetness as said in SrI rAmAyaNam bAla
-  kANdam 4.8 “*pAtyE gEyE cha madhuram*” (both words and music are
-  sweet).
-- *ippaththum vallAr thoNdar* – Those who can practice this are
-  SrIvaishNavas who serve through words as said in [thiruvAimozhi
-  10.7.1](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-1-senjorkavigal/)
-  “*senjoRkavigAL*” (Oh all of you who can sing poems with honest
-  words!)
-- *ALvadhu sUzh pon visumbE* – They will rule over the perfectly radiant
-  paramapadham! When those who practiced this decad reach paramapadham,
-  those who remain there will say as in thiruvAimozhi 10.9.6 “*ANmingaL
-  vAnagam*” (Rule over these higher worlds).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nillA allal* – Sorrows will think “this is not our abode” and leave on their own.
+- *nIL vayal …* – This decad was spoken on thiruppEr which is surrounded by vast fields.
+- *nallAr …* – This decad was mercifully spoken by AzhwAr who owns thirunagari where those who are pleased enjoying AzhwAr, are living. thiruviruththam 1 “*nallAr navil kurugUr*” (thirukkurugUr where noble personalities reside). SankshEpa rAmAyaNam “*sarvadhA apigatha: sadhbhi:*” (One who is reached by great personalities, just as the rivers reach the ocean).
+- *sol Ar …* – Thousand thamizh pAsurams which are strung by words; alternative explanation – the thousand thamizh pAsurams, where the words are sufficient for sweetness as said in SrI rAmAyaNam bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (both words and music are sweet).
+- *ippaththum vallAr thoNdar* – Those who can practice this are SrIvaishNavas who serve through words as said in thiruvAimozhi 10.7.1 “*senjoRkavigAL*” (Oh all of you who can sing poems with honest words!)
+- *ALvadhu sUzh pon visumbE* – They will rule over the perfectly radiant paramapadham! When those who practiced this decad reach paramapadham, those who remain there will say as in thiruvAimozhi 10.9.6 “*ANmingaL vAnagam*” (Rule over these higher worlds).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the distinguished, radiant thirunAdu (paramapadham) will be at the disposal of those who are experts in this decad”.
+Eleventh pAsuram. AzhwAr says “the distinguished, radiant thirunAdu (paramapadham) will be at the disposal of those who are experts in this decad”.
 
 *nillA allal nIL vayal sUzh thiruppEr mEl*  
 *nallAr palar vAzh kurugUrch chatakOpan  
@@ -321,16 +300,6 @@ nammAzhwAr, the controller of AzhwArthirunagari, where many distinguished person
 *वल्लार् तॊण्डर् आळ्वदु सूऴ् पॊऩ् विसुम्बे*
 
 तुक्कत्तुक्कु इडमल्लाद तेसमाय् पॆरिय परप्पै उडैय वयल्गळाले सूऴप्पट्ट तिरुप्पेर् विषयमाग उयर्न्द महाऩ्गळ् पलरुम् तिरुवाय्मॊऴि केट्टु वाऴुम् तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वारुडैय सॊऱ्कळ् सेर्न्दिरुक्कुम् आयिरम् तमिऴ् पासुरङ्गळुक्कुळ् इवै पत्तैयुम् कऱ्क वल्लवराऩ तॊण्डर्गळ् ताङ्गळ् निर्वाहगराय् नडत्तुवदु, पॆरियदागच् चूऴ्न्दिरुक्कुम् पॊऩ्मयमाऩ परमबदमे।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -343,18 +312,7 @@ nammAzhwAr, the controller of AzhwArthirunagari, where many distinguished person
 वल्लार् , तॊण्डराळ्वदु शूऴ् पॊन् विशुम्बे ॥***  
 आळ्वार् तिरुनगरिगे नायकराद नम्माळ्वार्, तिरुप्पेर् न मेलॆ हाडिद ई पदिगॆयन्नु हाडिदवरिगॆ, दुःखवे इल्लद वासस्थानवागिरुव , गद्दॆगळिंद तोटगळिंद आवृत्तवागिरुव तिरुप्पेर् नगरद मेलॆ हाडिरुव, साविर पासुरगळल्लि शब्दगळ मालॆयाद ई हत्तु पासुरगळन्नु हाडिदवरु , परमव्योमवॆंदे हॆसरागिरुव , ऎल्ला दिक्कुगळल्लियू व्यापिसिरुव , अपरिमितवागिरुव मत्तु तेजस्सन्नु हॊंदिरुव परमपदक्के नायकरागि नॆलॆसुवरु.  
   
-नम्माळ्वार् तिरुवडिगळे शरणम्  
-  
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-8-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+नम्माळ्वार् तिरुवडिगळे शरणम्
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -367,17 +325,6 @@ nammAzhwAr, the controller of AzhwArthirunagari, where many distinguished person
 वल्लार्‌ तॊंडर्‌ आळ्वदु शूळ् पॊन्‌ विशुंबे
 
 अनेक प्रमुख व्यक्तुलु तिरुवाय्मॊळिनि  श्रवणमु चेस्तू निवसिस्तुन्न आळ्वार्तिरुनगरिकि स्वामि अयिन नम्माळ्वार्लु, दुःखमुलु लेनि, विशालमैन पंट चेनुल मध्य उन्न तिरुप्पेर् पैन ई पदिगान्नि पाडारु. वारु पाडिन वॆय्यि पाशुरमुललो ई पदिगान्नि निष्ठगा अभ्यसिंचिन भक्तुलु नायकुलै परमव्योम अनि पिलुवबडु नित्यमू प्रकाशिंचे परमपदमुनि मुंदुंडि नडिपिस्तारु.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु-<https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-8-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

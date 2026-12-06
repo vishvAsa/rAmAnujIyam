@@ -198,25 +198,24 @@ The Lord’s tender solicitude for the Āḻvār, His amazing simplicity and ast
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thirukkAtkarai “I cannot think about the interactions I had with you”.
+In the second pAsuram, AzhwAr tells emperumAn in thirukkAtkarai “I cannot think about the interactions I had with you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,7 +236,7 @@ sollum thoRum – every moment, I speak
 urugum – the heart will melt and become fluid;
 
 (since that affection does not stop at a limit)  
-pAdilum – even if I tried to sustain myself by singing (as said in [thiruvAimozhi 1.7.10](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-10-agalil-agalum/) “*pAdi iLaippilam*” (I have no reason to take a break from glorifying his incomparable auspicious qualities))  
+pAdilum – even if I tried to sustain myself by singing (as said in thiruvAimozhi 1.7.10 “*pAdi iLaippilam*” (I have no reason to take a break from glorifying his incomparable auspicious qualities))  
 enadhu Ar uyir – my AthmA (self) which is the abode of the senses  
 vEm – became burnt;
 
@@ -255,83 +254,29 @@ Oh one who is standing as my eternal relative in attractive thirukkAtkarai which
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ninai thoRum* – He will set out to meditate; but he will lose
-  strength to continue meditating upon
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  still he will not forget; again he will set out to meditate; will not
-  be able to complete; how long did he think? How long did he stop?
-- *sollum thoRum* – It is obvious that what cannot be meditated, can
-  also be not spoken about. \[But how will
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speak about
-  emperumAn\] Unlike as said in “*mana:pUrvOvAguththara:*” (first in
-  mind and then speech), but as said in [thiruvAimozhi
-  3.8.2](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-2-nenjame/)
-  “*kuRaLAgiya vanjanE ennum eppOdhum en vAsagam*” (I will always say
-  “Oh mischievous one who assumed the form of a vAmana!”) AzhwAr’s mouth
-  will always speak about emperumAn; due to this impression, he will
-  speak without even thinking; and that will enter his heart through his
-  ears, soak there and will melt his heart, since it is on emperumAn who
-  has great qualities.
-- *nenju idindhu ugum* – The heart melts and becomes fluid. Just as a
-  flood will erode the banks and consume them as well, the heart
-  dissolved and became invisible.
-- *vinai koL …* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  auspicious qualities which will eliminate sins. The qualities which
-  eliminate the sins of everyone, ended up destroying me only;
-  alternatively, sIr – simplicity, vinai – activity, that is,
-  emperumAn’s humble interactions which are a result of his simplicity.
-  It is said in SrI rAmAyaNam kishkindhA kANdam 4.18 “*lOkanAtha: purA
-  bhUthvA sugrIvam nAtham ichchathi*” (One who is the lord of the
-  universe, is now desiring to have sugrIva as his leader).
-- *pAdilum* – Other than incoherently speaking, one will
-  enthusiastically sing as well; even while doing that.
-- *vEm enadhu Ar uyir* – Not only my mind, it even burnt the soul which
-  cannot be burnt. Just as snow which cools down everything will wither
-  a lotus only,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities which eliminate the sins of everyone, are harmful to me
-  only.
-- *vEm enadhu Ar uyir* – When [SrI bhagavth gIthA
-  2.24](http://githa.koyil.org/index.php/2-24/) said “*adhAhyam*”
-  (cannot be burnt), it meant that the AthmA cannot be burnt by fire,
-  but does not apply to bhagavAn’s qualities.
-- *sunai …* – The places which immersed
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) \[in
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
-  Oh one who is present as the eternal relative in thirukkAtkarai which
-  is having ponds and attractive gardens!
-- *ninaigilEn nAn unakku Atcheyyum nIrmaiyE* – I am unable to think how
-  I can serve you.
-- *nAn* – I who remained as said in thiruvAimozhi 3.3.1 “*vazhuvilA
-  adimai seyya vENdu nAm*” (I am desiring to perform continuous
-  service).
-- *unakku* – To you who are the apt lord.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  about the way
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  humbly interacted with him by saying “*Atcheyyum nIrmai*” due to his
-  (AzhwAr’s) humility \[as it was an intimate, confidential
-  interaction\]. While emperumAn humbly interacted with AzhwAr, AzhwAr
-  is saying in this manner, to not lose this opportunity of expression
-  as well. When embAr was asked “Why is AzhwAr saying that he does not
-  know how to serve emperumAn, while it was emperumAn who humbly served
-  AzhwAr?” embAr replies “will he lose this opportunity of expression
-  also?”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninai thoRum* – He will set out to meditate; but he will lose strength to continue meditating upon emperumAn, still he will not forget; again he will set out to meditate; will not be able to complete; how long did he think? How long did he stop?
+- *sollum thoRum* – It is obvious that what cannot be meditated, can also be not spoken about. \[But how will AzhwAr speak about emperumAn\] Unlike as said in “*mana:pUrvOvAguththara:*” (first in mind and then speech), but as said in thiruvAimozhi 3.8.2 “*kuRaLAgiya vanjanE ennum eppOdhum en vAsagam*” (I will always say “Oh mischievous one who assumed the form of a vAmana!”) AzhwAr’s mouth will always speak about emperumAn; due to this impression, he will speak without even thinking; and that will enter his heart through his ears, soak there and will melt his heart, since it is on emperumAn who has great qualities.
+- *nenju idindhu ugum* – The heart melts and becomes fluid. Just as a flood will erode the banks and consume them as well, the heart dissolved and became invisible.
+- *vinai koL …* – emperumAn‘s auspicious qualities which will eliminate sins. The qualities which eliminate the sins of everyone, ended up destroying me only; alternatively, sIr – simplicity, vinai – activity, that is, emperumAn’s humble interactions which are a result of his simplicity. It is said in SrI rAmAyaNam kishkindhA kANdam 4.18 “*lOkanAtha: purA bhUthvA sugrIvam nAtham ichchathi*” (One who is the lord of the universe, is now desiring to have sugrIva as his leader).
+- *pAdilum* – Other than incoherently speaking, one will enthusiastically sing as well; even while doing that.
+- *vEm enadhu Ar uyir* – Not only my mind, it even burnt the soul which cannot be burnt. Just as snow which cools down everything will wither a lotus only, emperumAn‘s qualities which eliminate the sins of everyone, are harmful to me only.
+- *vEm enadhu Ar uyir* – When SrI bhagavth gIthA 2.24 said “*adhAhyam*” (cannot be burnt), it meant that the AthmA cannot be burnt by fire, but does not apply to bhagavAn’s qualities.
+- *sunai …* – The places which immersed AzhwAr \[in emperumAn\]. Oh one who is present as the eternal relative in thirukkAtkarai which is having ponds and attractive gardens!
+- *ninaigilEn nAn unakku Atcheyyum nIrmaiyE* – I am unable to think how I can serve you.
+- *nAn* – I who remained as said in thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdu nAm*” (I am desiring to perform continuous service).
+- *unakku* – To you who are the apt lord. AzhwAr is saying about the way emperumAn humbly interacted with him by saying “*Atcheyyum nIrmai*” due to his (AzhwAr’s) humility \[as it was an intimate, confidential interaction\]. While emperumAn humbly interacted with AzhwAr, AzhwAr is saying in this manner, to not lose this opportunity of expression as well. When embAr was asked “Why is AzhwAr saying that he does not know how to serve emperumAn, while it was emperumAn who humbly served AzhwAr?” embAr replies “will he lose this opportunity of expression also?”
 </details>
 </details>
 </details>

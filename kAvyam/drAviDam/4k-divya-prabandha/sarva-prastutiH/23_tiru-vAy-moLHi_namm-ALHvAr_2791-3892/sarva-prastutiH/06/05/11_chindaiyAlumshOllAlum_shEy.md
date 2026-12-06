@@ -231,25 +231,24 @@ The chanters of this decad will be blest to render service unto the Divine coupl
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, explaining the purpose of this decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learned this decad will get to perform matching kainkaryam”.
+In the end, explaining the purpose of this decad, AzhwAr says “Those who learned this decad will get to perform matching kainkaryam”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the result as “Those who are able to practice this decad will become eternal servitors of Sriya:pathi (consort of SrImahAlakhsmi)”.
+In the end, AzhwAr explains the result as “Those who are able to practice this decad will become eternal servitors of Sriya:pathi (consort of SrImahAlakhsmi)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -286,43 +285,23 @@ Determining dhEvapirAn only as father and mother, and having attained him with t
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sindhaiyAlum* … – AzhwAr’s mind, speech and body are attached to
-  emperumAn in harmony. This decad explained AzhwAr’s great attachment
-  as seen in “*irangi*” \[mind\], “*maNivaNNavO*” \[speech\] and “*than
-  karangaL kUppith thozhum*” \[body\].
-- *dhEvapirAn* … – Determined that emperumAn who is said to be
-  “*ayarvaRum amarargaL adhipathi*” (the leader of nithyasUris), has
-  magnanimously descended to thiruththolaivillimangalam manifesting his
-  simplicity, is also all types of relative to self, and attained him.
-- *vaN kurugUravar chatakOpan* – Just as emperumAn is every type of
-  relative for AzhwAr, the residents of AzhwArthirunagari consider
-  AzhwAr as every type of relative. They remain as said in kaNNinuN
-  chiRuth thAmbu 4 “*annaiyAy aththanAy ennai ANdidum thanmaiyAn*” (one
-  who rules me being my mother and father) and in sthOthra rathnam 4
-  “*mAthA pithA yuvathayasthanayA vibhUthis sarvam*” (everything –
-  mother, father, wife, children, wealth).
-- *mundhai Ayiram* – Since it reveals the meanings of the ancient
-  vEdham. Just as sarvESvaran appeared as a mortal being, vEdham to
-  descended through AzhwAr in thamizh language.
-- *sem thamizh …* – Honest thamizh, fresh thamizh. Reveals the meanings
-  elaborately. Those who can practice this will get to serve
-  SrIya:pathi. Just as iLaiyaperumAL (lakshmaNa) served perumAL and
-  pirAtti together, they will also get to serve emperumAn who is with
-  pirAtti.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sindhaiyAlum* … – AzhwAr’s mind, speech and body are attached to emperumAn in harmony. This decad explained AzhwAr’s great attachment as seen in “*irangi*” \[mind\], “*maNivaNNavO*” \[speech\] and “*than karangaL kUppith thozhum*” \[body\].
+- *dhEvapirAn* … – Determined that emperumAn who is said to be “*ayarvaRum amarargaL adhipathi*” (the leader of nithyasUris), has magnanimously descended to thiruththolaivillimangalam manifesting his simplicity, is also all types of relative to self, and attained him.
+- *vaN kurugUravar chatakOpan* – Just as emperumAn is every type of relative for AzhwAr, the residents of AzhwArthirunagari consider AzhwAr as every type of relative. They remain as said in kaNNinuN chiRuth thAmbu 4 “*annaiyAy aththanAy ennai ANdidum thanmaiyAn*” (one who rules me being my mother and father) and in sthOthra rathnam 4 “*mAthA pithA yuvathayasthanayA vibhUthis sarvam*” (everything – mother, father, wife, children, wealth).
+- *mundhai Ayiram* – Since it reveals the meanings of the ancient vEdham. Just as sarvESvaran appeared as a mortal being, vEdham to descended through AzhwAr in thamizh language.
+- *sem thamizh …* – Honest thamizh, fresh thamizh. Reveals the meanings elaborately. Those who can practice this will get to serve SrIya:pathi. Just as iLaiyaperumAL (lakshmaNa) served perumAL and pirAtti together, they will also get to serve emperumAn who is with pirAtti.
 </details>
 </details>
 </details>

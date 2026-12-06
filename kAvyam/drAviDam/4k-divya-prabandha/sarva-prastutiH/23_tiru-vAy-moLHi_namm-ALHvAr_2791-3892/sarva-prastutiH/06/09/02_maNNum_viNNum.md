@@ -181,25 +181,24 @@ Unto the Āḻvār who invited the Lord to come down here and exhibit His superb
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “I will do as you say in paramapadham (spiritual realm) only” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Aren’t you the one who manifested your beauty to be enjoyed by everyone, by mercifully taking birth in this samsAram (material realm) as SrI vAmana? So, you should mercifully fulfil my desire right here”.
+In second pAsuram, emperumAn says “I will do as you say in paramapadham (spiritual realm) only” and AzhwAr replies “Aren’t you the one who manifested your beauty to be enjoyed by everyone, by mercifully taking birth in this samsAram (material realm) as SrI vAmana? So, you should mercifully fulfil my desire right here”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are having amazing power of reinstating undisputed ownership of the entire universe by manifesting your beauty to mahAbali, should arrive here to my delight”.
+Subsequently, AzhwAr says “You who are having amazing power of reinstating undisputed ownership of the entire universe by manifesting your beauty to mahAbali, should arrive here to my delight”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -238,77 +237,29 @@ Oh lord who manifested as vAmana to the delight of earth and the higher worlds a
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maNNum viNNum magizhak kuRaLAy* – To the extent that both the realms
-  would have been finished had you not appeared as SrI vAmana, you
-  appeared to the delight of even the unfavourable ones just as all the
-  entities will freshen up with a heavy rainfall.
-- *valam kAtti* – Since mahAbali had a little bit of audhArya
-  (magnanimity), he could not be killed by arrows like emperumAn did to
-  rAvaNa et al; so
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  stunned him with the strength of his beauty. Even while SukrAchArya et
-  al were trying to stop, mahAbali was won over by the beauty and was
-  offering \[what vAmana asked\].
-- *kuRaLAy* – He had become very small to be easily enjoyed, just like
-  huge measurement was shrunk into a small measurement \[without losing
-  the essence\].
-- *maNNum viNNum koNda* – One who placed earth and the sky under his
-  feet. Instead of saying it was given to indhra, here it is said that
-  he took it because – since mahAbali is demoniac in nature,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  took it himself (instead of accepting from mahAbali) and since his
-  devotee indhra and emperumAn are inseparable.
-- *mAya ammAnE* – Here, the following amazing aspects are implied –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  being the divine consort of SrI mahAlakshmi \[wealth personified\] and
-  still prayed to mahAbali; stunning mahAbali with his beauty, speaking
-  incoherently like a child as said in “*koLvan nAn mAvali*” (mahAbali!
-  I will accept), showing little feet first and while accepting the
-  offering enlarging the feet etc.
-- *ammAnE* – Wasn’t it his normal lordship as explained in jithanthE
-  sthOthram 2 “*dhEvAnAm dhAnavAm cha sAmAnyamadhidhaivatham*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  equal toward dhEvas \[celestial persons\] and demons) that made him do
-  that?
-- *naNNi unai nAn kaNdu ugandhu kUththAda* – Unlike indhra et al, I have
-  no desire for kingdom! I won’t become satisfied with the worldly
-  favours you have done. You have to arrive to make me dance on seeing
-  you. It is his responsibility to come here;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s only
-  responsibility is to become joyful on his arrival.
-- *nAn kaNu ugandhu kUththAda* – I am unlike mahAbali who had something
-  to give; and I am unlike indhra who was waiting to accept something
-  from you; would you only interact and give/accept things with those
-  who claim “mine” and “for me”? Could you not manifest yourself to
-  those who become joyful only on seeing you?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is only
-  interested in what is explained in mahAbhAratham udhyOga parvam
-  “*sambramais thushya gOvindha Ethanna: paramam dhanam*” (vidhura says
-  – Oh krishNa! You become joyful seeing our nervousness \[on seeing
-  you\]; this is our biggest wealth).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNNum viNNum magizhak kuRaLAy* – To the extent that both the realms would have been finished had you not appeared as SrI vAmana, you appeared to the delight of even the unfavourable ones just as all the entities will freshen up with a heavy rainfall.
+- *valam kAtti* – Since mahAbali had a little bit of audhArya (magnanimity), he could not be killed by arrows like emperumAn did to rAvaNa et al; so emperumAn stunned him with the strength of his beauty. Even while SukrAchArya et al were trying to stop, mahAbali was won over by the beauty and was offering \[what vAmana asked\].
+- *kuRaLAy* – He had become very small to be easily enjoyed, just like huge measurement was shrunk into a small measurement \[without losing the essence\].
+- *maNNum viNNum koNda* – One who placed earth and the sky under his feet. Instead of saying it was given to indhra, here it is said that he took it because – since mahAbali is demoniac in nature, emperumAn took it himself (instead of accepting from mahAbali) and since his devotee indhra and emperumAn are inseparable.
+- *mAya ammAnE* – Here, the following amazing aspects are implied – emperumAn being the divine consort of SrI mahAlakshmi \[wealth personified\] and still prayed to mahAbali; stunning mahAbali with his beauty, speaking incoherently like a child as said in “*koLvan nAn mAvali*” (mahAbali! I will accept), showing little feet first and while accepting the offering enlarging the feet etc.
+- *ammAnE* – Wasn’t it his normal lordship as explained in jithanthE sthOthram 2 “*dhEvAnAm dhAnavAm cha sAmAnyamadhidhaivatham*” (emperumAn is equal toward dhEvas \[celestial persons\] and demons) that made him do that?
+- *naNNi unai nAn kaNdu ugandhu kUththAda* – Unlike indhra et al, I have no desire for kingdom! I won’t become satisfied with the worldly favours you have done. You have to arrive to make me dance on seeing you. It is his responsibility to come here; AzhwAr‘s only responsibility is to become joyful on his arrival.
+- *nAn kaNu ugandhu kUththAda* – I am unlike mahAbali who had something to give; and I am unlike indhra who was waiting to accept something from you; would you only interact and give/accept things with those who claim “mine” and “for me”? Could you not manifest yourself to those who become joyful only on seeing you? AzhwAr is only interested in what is explained in mahAbhAratham udhyOga parvam “*sambramais thushya gOvindha Ethanna: paramam dhanam*” (vidhura says – Oh krishNa! You become joyful seeing our nervousness \[on seeing you\]; this is our biggest wealth).
 - *naNNi* – You must arrive where I am located.
-- *oru nAL* – Should you not do this again once more? Would you only
-  walk to the delight of earth and sky, in front of an asura (demon)?
-  Could you not do that in front of an ananya:prayOjana (one who has no
-  desire other than seeing you)?
-- *gyAlaththUdE nadavAyE* – Should you walk in front of mahAbali who
-  manifested his magnanimity instead of enjoying your beautiful walk?
-  Could you not walk in front of me who sustains only by your internal
-  and external beauty of your walk?
+- *oru nAL* – Should you not do this again once more? Would you only walk to the delight of earth and sky, in front of an asura (demon)? Could you not do that in front of an ananya:prayOjana (one who has no desire other than seeing you)?
+- *gyAlaththUdE nadavAyE* – Should you walk in front of mahAbali who manifested his magnanimity instead of enjoying your beautiful walk? Could you not walk in front of me who sustains only by your internal and external beauty of your walk?
 </details>
 </details>
 </details>

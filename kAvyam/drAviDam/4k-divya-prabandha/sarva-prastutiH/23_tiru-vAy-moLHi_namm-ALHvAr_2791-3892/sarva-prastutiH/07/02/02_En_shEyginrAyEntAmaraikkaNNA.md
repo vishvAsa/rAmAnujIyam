@@ -220,25 +220,24 @@ Are and spat, spanned and did many such things, them to protect?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Where will this girl’s state lead her to?”.
+In the second pAsuram, parAnguSa nAyaki‘s mother says “Where will this girl’s state lead her to?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently,  [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “While you are the protector in all manners, where is her state leading to?”.
+Subsequently,  parAnguSa nAyaki’s mother says “While you are the protector in all manners, where is her state leading to?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -265,7 +264,7 @@ en – what
 seygEn – shall I do?  
 ennum – says;
 
-(since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not appear for this Akinchanyam (lack of anything in self))  
+(since emperumAn did not appear for this Akinchanyam (lack of anything in self))  
 vev – (due to inward heat) to become hot  
 uyirththu uyirththu – repeatedly breathing heavily  
 urugum – will melt due to that situation;
@@ -304,111 +303,35 @@ She says “Oh one who is having very enjoyable eyes which are making me exist f
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en seyginRAy* – As the anguish increases, they will only ask him \[for a solution\].
+- *en thAmaraik kaNNA ennum* – She is saying “Can you not shower your mercy like cloud pouring into dried out crop which is seeking water?” It is said in SrIvishNu purANam 1.20.16 “*avalOkana dhAnEna bhUyOmAm pAlaya*” (Oh lord! protect me with your glance). She said “*thAmaraik kaN enRE thaLarum*“; while becoming conscious too, she would blabber the same thing. When she approached him \[previously\], he said through his eyes “My belongings and I are at your disposal”; only based on that, she fully submitted herself. Thinking about how he would glance at her and how he would embrace her with his hands, she would be overwhelmed with emotions and remain with tears in the eyes, as he she united with him and separated.
+- *en seygEn …* – She says “Can you not throw me into the wavy waters to eliminate my suffering?”. The water of divine kAvEri river would remain hot like moon for those who are in separation \[in separation, even the coolness of moon will be unbearable\].
+- *en seygEn* – What shall I do to reach you? As she did not attain him immediately, she would sigh thinking “This is how nicely we attained him” \[being sarcastic\]. As said in SrI rAmAyaNam sundhara kANdam 17.29 “*dhahanthIm iva niSvAsair vrukshAn pallava dhAriNa:*” (she who appears to be burning the tender shoots of the trees, with her sighing), she is trying use her sigh to eliminate her enemies. Her enemy now is the trees with tender shoots \[they are fresh, while she is suffering\]. They would all stand together and torment her. Even rAkshasi would sometimes sleep \[and give break for their torment\] but these trees stand firm all the time. They remain firm all the time.
+- *urugum* – She will remain there while melting.  She would melt so much that there is no entity to sigh anymore. She would breathe heavily with heat for long time and will melt due to that heat.
+- *mun seydha vinaiyE* – Seeing the means to firm up \[from the melted state\]. She says “Oh my perviously committed sins! Please stand in front of me”. If you stand in front of me, I will stop asking him “thAmaraik kaNNA – en seyginRAy” (oh lotus eyed lord! what are you planning to do?). She remains “As my suffering is a result of my own sins, who can I blame for that?” Both the divine daughter of king janaka and parAnguSa nAyaki have the same situation; both remain “everything good is because of him; and everything bad is because of me”. sIthAp pirAtti said in SrI rAmAyaNam sundhara kANdam 38.48 “*mamaiva dhushkrutham kinchith mahadhasthi na samSaya:*” (My sins are huge; there is no doubt).
+- *mugil vaNNA thaguvadhO ennum* – My sins aside, would you only act based on my karma? thaguvadhO – will it fit your magnanimity? She says “For your magnanimity due to which you shower mercy towards all like a cloud which pours rain on water and land, is this a fitting conduct?” She says “emperumAn is capable of manifesting himself saying ‘is this sin really powerful in my presence? Did I not cause it in the first place?’ ” Though this overwhelming attachment is a result of bhakthi (love/devotion), since it is stopping her from enjoying bhagavAn, she is highlighting it to be a sin. Whatever causes unfavourable results, that is called sin. When the text is read as “*thagavidhO*“, she says “If the result of my sin is to be experienced by me, what is the purpose of your mercy?” By saying “*mun seydha vinaiyE mugappadAy*“, the opinion of those \[pUrva mImAmsaka\] who say “the karma will remain as adhrushta (invisible) and give the result later” is expressed; by saying “*mugilvaNNA*“, it is the opinion of vEdhAnthis who say “result can be bestowed only by the supreme lord’s mercy”. The previous statement is similar to the words of sugrIva et al who said “those who are with defects do not belong in SrI rAma’s group”; subsequent words are like the philosophy of SrI rAma as in SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi thasya syAth’* (Even if faults are there in him, let them be). The previous statement is similar to SrI bhagavath gIthA 9.34 “*mAm namaskuru*” (worship me) \[onus is on AthmA\]; “*thagavidhO*” is like SrI bhagavath gIthA 18.66 “*mA Sucha:*” (do not grieve) \[onus is on bhagavAn\].
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+emperumAn asks “Where did you see my magnanimity fructifying to say “mugilvaNNA”?”
 
-- *en seyginRAy* – As the anguish increases, they will only ask him
-  \[for a solution\].
-- *en thAmaraik kaNNA ennum* – She is saying “Can you not shower your
-  mercy like cloud pouring into dried out crop which is seeking water?”
-  It is said in SrIvishNu purANam 1.20.16 “*avalOkana dhAnEna bhUyOmAm
-  pAlaya*” (Oh lord! protect me with your glance). She said “*thAmaraik
-  kaN enRE thaLarum*“; while becoming conscious too, she would blabber
-  the same thing. When she approached him \[previously\], he said
-  through his eyes “My belongings and I are at your disposal”; only
-  based on that, she fully submitted herself. Thinking about how he
-  would glance at her and how he would embrace her with his hands, she
-  would be overwhelmed with emotions and remain with tears in the eyes,
-  as he she united with him and separated.
-- *en seygEn …* – She says “Can you not throw me into the wavy waters to
-  eliminate my suffering?”. The water of divine kAvEri river would
-  remain hot like moon for those who are in separation \[in separation,
-  even the coolness of moon will be unbearable\].
-- *en seygEn* – What shall I do to reach you? As she did not attain him
-  immediately, she would sigh thinking “This is how nicely we attained
-  him” \[being sarcastic\]. As said in SrI rAmAyaNam sundhara kANdam
-  17.29 “*dhahanthIm iva niSvAsair vrukshAn pallava dhAriNa:*” (she who
-  appears to be burning the tender shoots of the trees, with her
-  sighing), she is trying use her sigh to eliminate her enemies. Her
-  enemy now is the trees with tender shoots \[they are fresh, while she
-  is suffering\]. They would all stand together and torment her. Even
-  rAkshasi would sometimes sleep \[and give break for their torment\]
-  but these trees stand firm all the time. They remain firm all the
-  time.
-- *urugum* – She will remain there while melting.  She would melt so
-  much that there is no entity to sigh anymore. She would breathe
-  heavily with heat for long time and will melt due to that heat.
-- *mun seydha vinaiyE* – Seeing the means to firm up \[from the melted
-  state\]. She says “Oh my perviously committed sins! Please stand in
-  front of me”. If you stand in front of me, I will stop asking him
-  “thAmaraik kaNNA – en seyginRAy” (oh lotus eyed lord! what are you
-  planning to do?). She remains “As my suffering is a result of my own
-  sins, who can I blame for that?” Both the divine daughter of king
-  janaka and [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) have the same
-  situation; both remain “everything good is because of him; and
-  everything bad is because of me”. sIthAp pirAtti said in SrI rAmAyaNam
-  sundhara kANdam 38.48 “*mamaiva dhushkrutham kinchith mahadhasthi na
-  samSaya:*” (My sins are huge; there is no doubt).
-- *mugil vaNNA thaguvadhO ennum* – My sins aside, would you only act
-  based on my karma? thaguvadhO – will it fit your magnanimity? She says
-  “For your magnanimity due to which you shower mercy towards all like a
-  cloud which pours rain on water and land, is this a fitting conduct?”
-  She says
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  capable of manifesting himself saying ‘is this sin really powerful in
-  my presence? Did I not cause it in the first place?’ ” Though this
-  overwhelming attachment is a result of bhakthi (love/devotion), since
-  it is stopping her from enjoying bhagavAn, she is highlighting it to
-  be a sin. Whatever causes unfavourable results, that is called sin.
-  When the text is read as “*thagavidhO*“, she says “If the result of my
-  sin is to be experienced by me, what is the purpose of your mercy?” By
-  saying “*mun seydha vinaiyE mugappadAy*“, the opinion of those \[pUrva
-  mImAmsaka\] who say “the karma will remain as adhrushta (invisible)
-  and give the result later” is expressed; by saying “*mugilvaNNA*“, it
-  is the opinion of vEdhAnthis who say “result can be bestowed only by
-  the supreme lord’s mercy”. The previous statement is similar to the
-  words of sugrIva et al who said “those who are with defects do not
-  belong in SrI rAma’s group”; subsequent words are like the philosophy
-  of SrI rAma as in SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi
-  thasya syAth’* (Even if faults are there in him, let them be). The
-  previous statement is similar to [SrI bhagavath gIthA
-  9.34](http://githa.koyil.org/index.php/9-34/) “*mAm namaskuru*”
-  (worship me) \[onus is on AthmA\]; “*thagavidhO*” is like [SrI
-  bhagavath gIthA 18.66](http://githa.koyil.org/index.php/18-66/) “*mA
-  Sucha:*” (do not grieve) \[onus is on bhagavAn\].
-
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Where did you see my magnanimity fructifying to say “mugilvaNNA”?”
-
-- *mun seydhu* … – You performed creation etc out of your natural
-  inclination; did you not create these and protect them when there was
-  no tool for the AthmAs to say “*thagavidhO*“? During the danger of
-  deluge, did you not secure them in your stomach, release them out when
-  it was apt and measure the world by walking all over and hence protect
-  in all manners!
-- *en kolO mudiginRadhu ivatkE* – It appears that the entity ([parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) will be
-  finished. Are you seeing or not, the difference between the earth
-  which you protect and her? (she has placed all her responsibility on
-  you and is helpless;) Is it her karma or your mercy which is going to
-  win? (Implies, what are you going to do for her? or what is going to
-  happen to her state?).
+- *mun seydhu* … – You performed creation etc out of your natural inclination; did you not create these and protect them when there was no tool for the AthmAs to say “*thagavidhO*“? During the danger of deluge, did you not secure them in your stomach, release them out when it was apt and measure the world by walking all over and hence protect in all manners!
+- *en kolO mudiginRadhu ivatkE* – It appears that the entity (parAnguSa nAyaki) will be finished. Are you seeing or not, the difference between the earth which you protect and her? (she has placed all her responsibility on you and is helpless;) Is it her karma or your mercy which is going to win? (Implies, what are you going to do for her? or what is going to happen to her state?).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “While you are the protector in all manners, where is her state leading to?”.
+Second pAsuram. parAnguSa nAyaki’s mother says “While you are the protector in all manners, where is her state leading to?”.
 
 *en seyginRAy en thAmaraik kaNNA ennum kaNNIr malga irukkum*  
 *en seygEn eRi nIrth thiruvarangaththAy ennum vevvuyirththuyirththurugum*  

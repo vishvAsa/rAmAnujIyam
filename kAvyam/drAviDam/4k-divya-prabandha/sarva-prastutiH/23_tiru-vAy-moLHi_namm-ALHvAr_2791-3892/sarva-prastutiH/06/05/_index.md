@@ -67,32 +67,32 @@ In V-6, we saw the Lord’s glory and grandeur, enumerated by Parāṅkuśa Nāy
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[![](https://divyaprabandham.koyil.org/wp-content/uploads/2018/01/tholaivillimangalam-perumal-azhwar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2018/01/tholaivillimangalam-perumal-azhwar.jpg)thiruththolaivillimangalam – dhEvarpirAn, nAchchiyArs and nammAzhwAr
+thiruththolaivillimangalam – dhEvarpirAn, nAchchiyArs and nammAzhwAr
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
-
-See nampiLLai’s introduction.
-
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
 See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth decad – previously, having been immersed in krishNa’s activities and becoming blissful, AzhwAr’s internal experience matured and triggered the desire for external experience. But due to not acquiring such external experience, AzhwAr became distressed and started recollecting previous experience of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the following aspects:
+See nampiLLai’s introduction.
+
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
+
+In the fifth decad – previously, having been immersed in krishNa’s activities and becoming blissful, AzhwAr’s internal experience matured and triggered the desire for external experience. But due to not acquiring such external experience, AzhwAr became distressed and started recollecting previous experience of emperumAn in the following aspects:
 
 1.  sarvESvaran being with distinguished symbols  
 2.  his distinguished enjoyability 3.  his activities for the protection \[of his devotees\] 4.  his having an attractive form 5.  his radiant ornaments etc 6.  his easily visible beauty 7.  his generous nature 8.  his having lotus-eyes which highlights his supremacy 9.  his ability to eliminate the hurdles 10. his great attachment
 
 Seeing the state of AzhwAr who is having great attachment towards such emperumAn, those who previously nurtured his attachment try to disrupt his meditation seeing his distress. And those who know AzhwAr’s nature tell them “if you who first nurtured his attachment and now stop him, you will end up being disliked by him” and explain his great attachment towards emperumAn. AzhwAr is mercifully singing this scenario in the following manner – \[AzhwAr in feminine mood as parAnguSa nAyaki\] a consort of dhEvapirAn, emperumAn of thiruththolaivillimangalam dhivya dhESam who enjoyed and was immersed in him. Seeing her attachment, her mothers bring her to dhEvapirAn and make her worship his divine feet. Subsequently, seeing her overwhelming attachment, they try to stop her engagement with him. Seeing this, her dear friend who knows her heart explains her emotions to her mothers saying “When you first engaged her with him, did you do it without any desire? Now, you give up your attachment towards her \[and let her go to emperumAn\]”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-Before and after this decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praised emperumAn; in this decad, he speaks about himself.  As per simhAvalOkana nyAyam \[logic of lion walking back and forth to inspect the situation\], AzhwAr is speaking in the mood of some one else, the great attachment he acquired in bhagavath vishayam starting from thiruviruththam 1st pAsuram “*poynninRa gyAnamum*” (false knowledge) until now. All our mudhaligaL (Acharyas, elders) would greatly like this decad saying “this decad is revealing AzhwAr’s nature”. Only AzhwAr who was blessed with divine wisdom by bhagavAn’s mercy to speak effortlessly about emperumAn who was said in thaiththirIya upanishath as “*yathO vAchO nivarthanthE*” (The speech returned unable to understand and glorify emperumAn), could speak about his own nature too.
+Before and after this decad, AzhwAr praised emperumAn; in this decad, he speaks about himself.  As per simhAvalOkana nyAyam \[logic of lion walking back and forth to inspect the situation\], AzhwAr is speaking in the mood of some one else, the great attachment he acquired in bhagavath vishayam starting from thiruviruththam 1st pAsuram “*poynninRa gyAnamum*” (false knowledge) until now. All our mudhaligaL (Acharyas, elders) would greatly like this decad saying “this decad is revealing AzhwAr’s nature”. Only AzhwAr who was blessed with divine wisdom by bhagavAn’s mercy to speak effortlessly about emperumAn who was said in thaiththirIya upanishath as “*yathO vAchO nivarthanthE*” (The speech returned unable to understand and glorify emperumAn), could speak about his own nature too.
 
 When SrIjanakarAjan thirumagaL (sIthAp pirAtti) was born, expert astrologers were invited and asked “How will she live?”, they said “She will have no shortcoming in her life; she will marry an emperor of the universe; yet she will have to live in the forest”; similarly when this girl (parAnguSa nAyaki) was born, her mother and others invited learned scholars and asked “How will she live?”; they replied “everything will be fine in the end; but there is a great danger for her; if she survives that, she will live prosperously. That is, if you don’t bring her to thiruththolaivillimangalam, she will survive”. But their clan is of the nature that they will bring  her to thiruththolaivillimangalam even at the cost of losing her; they are of the nature that “let her go there and be finished”. Only when sIthAp pirAtti did not have to go through vanavAsam (time in forest), she too will not enter thiruththolaivillimangalam. SrI naLa’s words should be recollected. \[When he was asked “Is it possible for us to build a bridge with rocks on the ocean?\] SrI naLa said “Is it conceivable that perumAL (SrI rAma) could mercifully go to the forest, pirAtti could be captured by the demoniac rAvaNa, and perumAL feel anguished? If such things can happen, this could happen too”.
 
@@ -106,50 +106,27 @@ Though they \[mother and others\] knew her nature, without realizing the situati
 
 \[SrI rAmAyaNam ayOdhyA kANdam 86.1 is highlighted as example for newer devotee instructing an existing devotee\] SrI guhap perumAL explained the good qualities of iLaiya perumAL to SrI bharathAzhwAn as seen in “*AchachakshE’tha sadhbhAvam lakshmaNasya mahAthmana:”*.
 
-- *AchachakshE* – He could speak about the glories which are beyond the
-  ability of speech.
+- *AchachakshE* – He could speak about the glories which are beyond the ability of speech.
 - *atha* – He spoke after knowing the greatness of SrI bharathAzhwAn.
-- *sadhbhAvam* – He explained lakshmaNa’s nature and qualities as said
-  in SrI rAmAyaNam bAla kANdam 18.27 “*bAlyAth prabruthi susnigdha:*”
-  (being very loving towards SrI rama since childhood) and in SrI
-  rAmAyaNam AraNya kANdam 15.7 “*paravAnasmi*” (I am totally dependent
-  on SrI rAma).
-- *lakshmaNasya mahAthmana:* – He started fetching water from the ocean
-  using his hands \[lakshmaNa’s glories are so vast\].
-- *bharathAya apramEyAya* – There is no restriction that only certain
-  persons can instruct certain other persons.
-- *guhO gahana gOchara:* – guha who dwells in forest knowing the nature
-  of the various varieties of trees, now became an expert in knowing
-  about SrI lakshmaNa and SrI bharathAzhwAn. Alternative explanation –
-  guha who had fallen apart and stayed in bushes due to separation from
-  SrI rAma, became bold, speaking about SrI lakshmaNa to SrI
-  bharathAzhwAn, after having met dhESika \[SrI lakshmaNa\].
+- *sadhbhAvam* – He explained lakshmaNa’s nature and qualities as said in SrI rAmAyaNam bAla kANdam 18.27 “*bAlyAth prabruthi susnigdha:*” (being very loving towards SrI rama since childhood) and in SrI rAmAyaNam AraNya kANdam 15.7 “*paravAnasmi*” (I am totally dependent on SrI rAma).
+- *lakshmaNasya mahAthmana:* – He started fetching water from the ocean using his hands \[lakshmaNa’s glories are so vast\].
+- *bharathAya apramEyAya* – There is no restriction that only certain persons can instruct certain other persons.
+- *guhO gahana gOchara:* – guha who dwells in forest knowing the nature of the various varieties of trees, now became an expert in knowing about SrI lakshmaNa and SrI bharathAzhwAn. Alternative explanation – guha who had fallen apart and stayed in bushes due to separation from SrI rAma, became bold, speaking about SrI lakshmaNa to SrI bharathAzhwAn, after having met dhESika \[SrI lakshmaNa\].
 
  
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-1-thuvalil-ma-mani-madam/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-2-kumirum-osai/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-3-urai-kol/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-4-nirkum-nanmarai-vanar/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-5-kuzhaiyum-val/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-6-nokkum-pakkam-ellam/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-7-annaimir/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-8-thirundhu-vedhamum/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-9-irangi-nalthorum/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-10-pinnaikol/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-11-sindhaiyalum/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

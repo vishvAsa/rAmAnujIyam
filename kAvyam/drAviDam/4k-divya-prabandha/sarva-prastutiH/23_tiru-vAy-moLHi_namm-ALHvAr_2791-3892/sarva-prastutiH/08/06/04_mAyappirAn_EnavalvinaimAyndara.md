@@ -159,25 +159,24 @@ Whereas the Lord gives ‘dharśan [darśana]’ to the votaries in the pilgrim 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having thirukkadiththAnam as his day time residence only, and is having my heart as his most beloved and mercifully resides in there eternally”.
+In the fourth pAsuram, AzhwAr says “emperumAn is having thirukkadiththAnam as his day time residence only, and is having my heart as his most beloved and mercifully resides in there eternally”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -208,45 +207,25 @@ The amazing benefactor who had thirukkadiththAnam which is having a very fragran
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAyap pirAn* – The benefactor who has amazing qualities and
-  activities.
-- *ena val vinai mAyndhu aRa* – To destroy all my sufferings in
-  separation from him; to eliminate all the sufferings which I underwent
-  in mAyakkUththA saying in [thiruvAimozhi
-  8.5.2](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-2-kana-varay/)
-  “*kANa vArAy enRu kaNNum vAyum thuvarndhu*” (saying “you should come
-  to be seen by me”, my eyes and mouth dried up) with its trace,
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyap pirAn* – The benefactor who has amazing qualities and activities.
+- *ena val vinai mAyndhu aRa* – To destroy all my sufferings in separation from him; to eliminate all the sufferings which I underwent in mAyakkUththA saying in thiruvAimozhi 8.5.2 “*kANa vArAy enRu kaNNum vAyum thuvarndhu*” (saying “you should come to be seen by me”, my eyes and mouth dried up) with its trace,
 - *nEsaththinAl* – due to the attachment he had towards me.
-- *nenjam nAdu* – \[How is it that the miniscule heart became so vast?\]
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  made [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  divine heart to be like paramapadham \[which is three times bigger
-  than this material realm\], by his union and separation.
-- *kudi koNdAn* – He eternally resided there along with his
-  paraphernalia; as said in periyAzhwAr thirumozhi 5.2.10
-  “*aravaththamaLiyinOdum …*” (emperumAn arrived with his serpent
-  mattress, SrI mahAlakshmi et al into my heart).
-- *thEsaththu amarar thirukkadiththAnaththai* – thirukkadiththAnam, the
-  ultimate destination for nithyasUris who have the glow due to their
-  eternal experiencing of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *vAsap pozhil mannu* – Having fragrant garden. To be recited as
-  “*thEsaththamarar thirukkadiththAnaththai kOyil koNdAn, nEsaththinAl
-  nenjam nAdu kudi koNdAn*“.
+- *nenjam nAdu* – \[How is it that the miniscule heart became so vast?\] emperumAn made AzhwAr‘s divine heart to be like paramapadham \[which is three times bigger than this material realm\], by his union and separation.
+- *kudi koNdAn* – He eternally resided there along with his paraphernalia; as said in periyAzhwAr thirumozhi 5.2.10 “*aravaththamaLiyinOdum …*” (emperumAn arrived with his serpent mattress, SrI mahAlakshmi et al into my heart).
+- *thEsaththu amarar thirukkadiththAnaththai* – thirukkadiththAnam, the ultimate destination for nithyasUris who have the glow due to their eternal experiencing of emperumAn.
+- *vAsap pozhil mannu* – Having fragrant garden. To be recited as “*thEsaththamarar thirukkadiththAnaththai kOyil koNdAn, nEsaththinAl nenjam nAdu kudi koNdAn*“.
 </details>
 </details>
 </details>

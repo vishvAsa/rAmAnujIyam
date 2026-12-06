@@ -174,25 +174,24 @@ Shoot from the ritual fire and darken the firmament.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though other dhivyadhESams where he desirously descended are his, and though he himself is mercifully residing there, my heart will not be together with anything other than thiruchchengunRUr and anyone other than the emperumAn who is present there”.
+In the fifth pAsuram, AzhwAr says “Though other dhivyadhESams where he desirously descended are his, and though he himself is mercifully residing there, my heart will not be together with anything other than thiruchchengunRUr and anyone other than the emperumAn who is present there”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -244,60 +243,30 @@ Alternatively, as AzhwAr declared that there is no means other than his divine f
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *alladhu Or araNum avanil vERillai* – Other abodes are not different
-  from him \[his abode thiruchchengunRUr thiruchchiRRARu\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *alladhu Or araNum avanil vERillai* – Other abodes are not different from him \[his abode thiruchchengunRUr thiruchchiRRARu\].
 - *adhu poruL* – This is the principle.
 - *Agilum* – Still.
-- *avanai alladhu en Avi amarndhu aNaigillAdhu* – My heart will not fit
-  well with anyone other than emperumAn who is mercifully standing in
-  thiruchchengunRUr; did thiruvadi (hanuman) say in SrI rAmAyaNam
-  uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (hanuman says –
-  my mind will not focus on anyone else) because SrIvaikuNtanAtha is not
-  the lord or it is inapt \[to attain him\]? Similarly, AzhwAr is also
-  associating himself only with the emperumAn in thiruchchengunRUr.
-  *amarndhaNaigai* – fitting well without any internal anxiety.
+- *avanai alladhu en Avi amarndhu aNaigillAdhu* – My heart will not fit well with anyone other than emperumAn who is mercifully standing in thiruchchengunRUr; did thiruvadi (hanuman) say in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (hanuman says – my mind will not focus on anyone else) because SrIvaikuNtanAtha is not the lord or it is inapt \[to attain him\]? Similarly, AzhwAr is also associating himself only with the emperumAn in thiruchchengunRUr. *amarndhaNaigai* – fitting well without any internal anxiety.
 - *AdhalAl* – Because he is of this nature.
 - *avan uRaiginRa* – thiruchchengunRUr where he is eternally residing.
-- *nalla nAnmaRaiyOr* – brAhmaNas who are ananyaprayOjanars (those who
-  don’t seek anything other than kainkaryam).
-- *vELvi uL maduththa naRum pugai* – The smoke which carries the
-  fragrance of the havis which was offered in the yAgam (sacrifice). If
-  they are ananyaprayOjanars, why are they engaging in yAgams? It is
-  svayam prayOjanam (for the sake of performing those yAgams as
-  kainkaryam) or they are doing this as abhichAram (exorcising) to
-  destroy the enemies of bhagavAn – the brAhmaNas of this town are
-  similar to emperumAnAr (emperumAnAr, while being at
-  thirunArAyaNapuram, arranged an abhichAra yAgam to destroy kirumi
-  kaNda chOLa who was causing lot of troubles to bhagavAn and
-  bhAgavathas\].
-- *visumbu oLi maRaikkum* – This is saying, the smoke will hide the
-  luminous objects in the sky such as sun, or saying, the smoke will
-  hide the light in the sky.
-- *nalla nIL mAdam* – No need for any of these karma \[yAgams etc\], the
-  fortified town itself will remain very difficult to penetrate for the
-  enemies.
-- *thiruchchengunRUril thiruchchiRRARu* – As said in periya thirumozhi
-  2.3.1 “*mAdamAmayilaith thiruvallikkENi*”
-  ([thiruvallikkENi](http://thiruvallikkENi.koyil.org) area inside the
-  fortified town of thirumayilai).
-- *enakku nal araNE* – For me who is fearing in unnecessary situation,
-  other than thiruchchiRRARu in thiruchchengunRUr, there is no other
-  abode where my fear will be eradicated. thiruchchiRRARu is the name of
-  the dhivyadhESam as well as the river.
+- *nalla nAnmaRaiyOr* – brAhmaNas who are ananyaprayOjanars (those who don’t seek anything other than kainkaryam).
+- *vELvi uL maduththa naRum pugai* – The smoke which carries the fragrance of the havis which was offered in the yAgam (sacrifice). If they are ananyaprayOjanars, why are they engaging in yAgams? It is svayam prayOjanam (for the sake of performing those yAgams as kainkaryam) or they are doing this as abhichAram (exorcising) to destroy the enemies of bhagavAn – the brAhmaNas of this town are similar to emperumAnAr (emperumAnAr, while being at thirunArAyaNapuram, arranged an abhichAra yAgam to destroy kirumi kaNda chOLa who was causing lot of troubles to bhagavAn and bhAgavathas\].
+- *visumbu oLi maRaikkum* – This is saying, the smoke will hide the luminous objects in the sky such as sun, or saying, the smoke will hide the light in the sky.
+- *nalla nIL mAdam* – No need for any of these karma \[yAgams etc\], the fortified town itself will remain very difficult to penetrate for the enemies.
+- *thiruchchengunRUril thiruchchiRRARu* – As said in periya thirumozhi 2.3.1 “*mAdamAmayilaith thiruvallikkENi*” (thiruvallikkENi area inside the fortified town of thirumayilai).
+- *enakku nal araNE* – For me who is fearing in unnecessary situation, other than thiruchchiRRARu in thiruchchengunRUr, there is no other abode where my fear will be eradicated. thiruchchiRRARu is the name of the dhivyadhESam as well as the river.
 </details>
 </details>
 </details>

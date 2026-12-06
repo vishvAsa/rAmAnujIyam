@@ -174,23 +174,22 @@ Where there is a will, there is a way. The Āḻvār feels poignantly why the Lo
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-No specific introduction.**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+No specific introduction.**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As I think about your beauty etc and call out saying ‘I want to see you’, you should mercifully come and appear somewhere for my upliftment”.
+In the sixth pAsuram, AzhwAr says “As I think about your beauty etc and call out saying ‘I want to see you’, you should mercifully come and appear somewhere for my upliftment”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -232,50 +231,33 @@ When I call out for you to enslave me in this manner saying “Oh one who is hav
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koNdal vaNNA* – Oh one who has a form which will remove the fatigue
-  of those who see you!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNdal vaNNA* – Oh one who has a form which will remove the fatigue of those who see you!
 - *kudak kUththA* – Oh one who has heart-captivating activities!
 - *vinaiyEn kaNNA kaNNA* – Oh krishNa who is my vision!
 - *vinaiyEn* – I have committed sin to lose my vision.
-- *en aNda vANA enRu* – Oh one who became the lord of the universe to
-  accept me! AzhwAr says “Just as his being with auspicious qualities is
-  for the sake of his devotees, his having wealth of these spiritual and
-  material realms is for me”.
-- *ennai ALa* –  Am I calling you for any worldly benefits? Am I not
-  calling you for engaging me in eternal service?
-- *kUppittu azhaiththakkAl* – Are you delaying your arrival thinking I
-  can wait to attain you in due course of time? Are you thinking “let me
-  go in due course of time” and remaining there even after hearing my
-  sorrowful cry?
-- *viN than mEl thAn* – You can appear in the sky where the water-filled
-  cloud is moving around.
-- *viN than mEl thAn* – You can appear in front of me manifesting your
-  presence as in paramapadham.
+- *en aNda vANA enRu* – Oh one who became the lord of the universe to accept me! AzhwAr says “Just as his being with auspicious qualities is for the sake of his devotees, his having wealth of these spiritual and material realms is for me”.
+- *ennai ALa* –  Am I calling you for any worldly benefits? Am I not calling you for engaging me in eternal service?
+- *kUppittu azhaiththakkAl* – Are you delaying your arrival thinking I can wait to attain you in due course of time? Are you thinking “let me go in due course of time” and remaining there even after hearing my sorrowful cry?
+- *viN than mEl thAn* – You can appear in the sky where the water-filled cloud is moving around.
+- *viN than mEl thAn* – You can appear in front of me manifesting your presence as in paramapadham.
 - *maN mEl thAn* – You can appear by incarnating \[in this world\].
-- *viri nIr kadal thAn* – You can appear in front of me manifesting your
-  merciful reclining posture in kshIrAbdhi. (milky ocean)
-- *maRRuth thAn* – You can appear in front of me as you appeared from
-  within the pillar (as narasimha) or as you appeared for the elephant,
-  gajEndhrAzhwAn.
+- *viri nIr kadal thAn* – You can appear in front of me manifesting your merciful reclining posture in kshIrAbdhi. (milky ocean)
+- *maRRuth thAn* – You can appear in front of me as you appeared from within the pillar (as narasimha) or as you appeared for the elephant, gajEndhrAzhwAn.
 - *thoNdanEn* – I who am desirous in serving your divine feet.
 - *un kazhal kANa* – To see your divine feet which sustain me.
-- *oru nAL vandhu thOnRAyE* – Am I insisting that you do this (showing
-  me your divine feet) for many days? To sustain me, you should
-  mercifully appear one day.
+- *oru nAL vandhu thOnRAyE* – Am I insisting that you do this (showing me your divine feet) for many days? To sustain me, you should mercifully appear one day.
 </details>
 </details>
 </details>

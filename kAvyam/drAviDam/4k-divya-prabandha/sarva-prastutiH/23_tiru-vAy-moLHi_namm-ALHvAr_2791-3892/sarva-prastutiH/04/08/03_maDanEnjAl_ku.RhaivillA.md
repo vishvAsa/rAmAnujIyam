@@ -223,25 +223,24 @@ Pūtanā, the demoness played the perfect mother and Kṛṣṇa, the Omniscient
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “I don’t need my modesty which is not desired by the greatly distinguished [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who showed great affection towards me previously”.
+In third pAsuram, parAnkuSa nAyaki says “I don’t need my modesty which is not desired by the greatly distinguished emperumAn who showed great affection towards me previously”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to explain anishta nivruththi (removal of unfavourable aspects) etc which make [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) the upAyam (means), in the subsequent pAsurams fully, first starts explaining the killing of pUthanA who appeared as an anUkUla Sathru (enemy in disguise), and says “There is no use of my modesty when it is not desired by [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who descended from the serpent bed”.
+Subsequently, parAnkuSa nAyaki desiring to explain anishta nivruththi (removal of unfavourable aspects) etc which make emperumAn the upAyam (means), in the subsequent pAsurams fully, first starts explaining the killing of pUthanA who appeared as an anUkUla Sathru (enemy in disguise), and says “There is no use of my modesty when it is not desired by krishNa who descended from the serpent bed”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram. [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “I don’t need my modesty which is not desired by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is capable of destroying the enemies, who is greatly distinguished and who was greatly affectionate towards me previously”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. parAnkuSa nAyaki says “I don’t need my modesty which is not desired by emperumAn who is capable of destroying the enemies, who is greatly distinguished and who was greatly affectionate towards me previously”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -258,11 +257,11 @@ migu gyAnam – knowledgeable about different tastes
 siRu kuzhavi – being an innocent toddler
 
 (to kill the enemy who appeared in this way)  
-padam nAgaththu aNai – on the serpent bed (where the serpent’s hoods are expanded due to coming in contact with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+padam nAgaththu aNai – on the serpent bed (where the serpent’s hoods are expanded due to coming in contact with emperumAn)  
 kidandha – one who rests  
 paru varai thOL – one who is having mountain like huge shoulders  
 param purudan – (as said in “*uththama:purusha:*“) being the supreme lord  
-nedu mAyan – [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having infinitely amazing qualities and activities  
+nedu mAyan – krishNa who is having infinitely amazing qualities and activities  
 kavarAdha – not desired by  
 niRaivinAl – completeness in my feminine nature  
 kuRaivu ilam – what use is there?
@@ -270,93 +269,36 @@ kuRaivu ilam – what use is there?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-pUthanA (the lady devil) arrived in the form of mother yaSOdhA who has no shortcoming in her affectionate heart; kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), being an innocent toddler, knowledgeable about different tastes, completely sucked \[her vital air\] from her breast which is covered with strong poison; what is the use of my completeness in my feminine nature when it is not desired by such emperumAn who rests on the serpent bed, who is having mountain like huge shoulders, who is the supreme lord and who is having infinitely amazing qualities and activities?
+pUthanA (the lady devil) arrived in the form of mother yaSOdhA who has no shortcoming in her affectionate heart; kaNNan emperumAn, being an innocent toddler, knowledgeable about different tastes, completely sucked \[her vital air\] from her breast which is covered with strong poison; what is the use of my completeness in my feminine nature when it is not desired by such emperumAn who rests on the serpent bed, who is having mountain like huge shoulders, who is the supreme lord and who is having infinitely amazing qualities and activities?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mada nenjAl kuRaivillA* – madappam – tenderness; that is having a
-  soft heart. pUthanA assumed the care which is usually shown by mother
-  yaSOdhA while she
-  nurses [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  While she had hatred inside her towards krishNa, externally she
-  manifested favourable intent.
-- *magaL thAy seydhu* – makkaL has become magaL – it indicates human
-  being. Though she was a devil, she assumed the form of a human being,
-  that too assuming krishNa’s mother’s form as said in periya thirumozhi
-  1.3.1 “*peRRa thAy pOl*” (like his own mother).
-- *oru pEychchi* – How wicked! Implying “Unparallel wickedness”. It can
-  also be considered as disregard for her as saying “some devil”, due to
-  [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
-  having anger on pUthanA’s act of trying to kill krishNa.
-- *vida nanjam* – Repetition of poison by saying “visham” and “nanjam” –
-  this implies the heavy nature of the poison; when compared to this,
-  other poisons appear to be nectar.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mada nenjAl kuRaivillA* – madappam – tenderness; that is having a soft heart. pUthanA assumed the care which is usually shown by mother yaSOdhA while she nurses krishNa. While she had hatred inside her towards krishNa, externally she manifested favourable intent.
+- *magaL thAy seydhu* – makkaL has become magaL – it indicates human being. Though she was a devil, she assumed the form of a human being, that too assuming krishNa’s mother’s form as said in periya thirumozhi 1.3.1 “*peRRa thAy pOl*” (like his own mother).
+- *oru pEychchi* – How wicked! Implying “Unparallel wickedness”. It can also be considered as disregard for her as saying “some devil”, due to parAnkuSa nAyaki having anger on pUthanA’s act of trying to kill krishNa.
+- *vida nanjam* – Repetition of poison by saying “visham” and “nanjam” – this implies the heavy nature of the poison; when compared to this, other poisons appear to be nectar.
 - *pEychchi vida* – To have her life taken away.
-- *nanja mulai suvaiththa* – One who consumed \[through\] the
-  poison-afflicted breast. As said in periya thirumozhi 1.3.1 “*uyirai
-  vaRRa vAngi uNda vAyan*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who sucked her life), he sucked in such a manner that along with milk,
-  her life too came out; to get her life out of her, as said in
-  SrIvishNu purANam 4.5.5 “*prAnasahitham papau*” (along with the life).
-- *migu gyAnach chiRu kuzhavi* – Though he was an infant, due to knowing
-  the different tastes, he spotted that “this is not my mother’s breast;
-  it is someone else’s breast” and fed on it. Alternative explanation –
-  though she comes as his mother, and though he may consider her to be
-  his mother, the nature of the object \[poisonous milk\] will have its
-  effect.
-- *pada nAgaNaik kidandha* – His resting place also matches what he
-  consumes. He consumes poison and reclines on a poisonous serpent.
-  Poison is the antidote for another poison. Two explanations – after
-  killing the enemy,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  goes and rests on the serpent; another explanation – as said in hari
-  vamsam 113.62 “*nAgaparyankamuthsrujya*” (he descends from the serpent
-  bed), he steps out from his bed and kills the enemy. When he hears the
-  cry of his devotee, his heart will not be satisfied with “*bhOga*”
-  (bhOga means enjoyment as well as serpent). Due to the joy of
-  sarvESvara resting on him, his (Adhi SEshan’s) hoods will be expanded.
-  Just as demoniac entities will be killed when they approach
-  \[emperumAn\] as said in mUnRAm thiruvanthAdhi 66 “*vAyndha madhu
-  kaidaparum vayiRurugi mANdAr*” (even the brave madhu and kaitap got
-  killed), when devotees approach emperumAn, they will end up with a
-  joyful life.
-- *paru varaith thOL* – The changes in the EkarUpa (unchanging form) of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  after coming in contact with thiruvananthAzhwAn (Adhi SEshan) is
-  explained. For emperumAn, except for no changes/impacts due to karma
-  \[puNya, pApa\], if we say that there is no change at all, then there
-  is no point in desiring to embrace such emperumAn.
-- *param purudan* – As a diamond pressed on a gold plate will shine more
-  than ever before,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  after reclining on Adhi SEsha, appears to be “*sarvAdhika*” (greater
-  than all).
-- *nedu mAyan* – After knowing the flavour of resting on my lap, he does
-  not rest on the lap of Adhi SEshan with satisfaction. (One who has
-  huge mountain like shoulders; being the supreme lord as said in
-  “*uththama:purusha:*‘;
-  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  has infinitely amazing qualities and activities.)
-- *kavarAdha* – If one who showed great attachment like this before,
-  disregards me now, what is the use of my sthrIthva (feminine nature)?
-- *niRaivu* – modesty. That is, the feminine nature, where a woman does
-  not reveal to others, what is in her mind.
+- *nanja mulai suvaiththa* – One who consumed \[through\] the poison-afflicted breast. As said in periya thirumozhi 1.3.1 “*uyirai vaRRa vAngi uNda vAyan*” (emperumAn who sucked her life), he sucked in such a manner that along with milk, her life too came out; to get her life out of her, as said in SrIvishNu purANam 4.5.5 “*prAnasahitham papau*” (along with the life).
+- *migu gyAnach chiRu kuzhavi* – Though he was an infant, due to knowing the different tastes, he spotted that “this is not my mother’s breast; it is someone else’s breast” and fed on it. Alternative explanation – though she comes as his mother, and though he may consider her to be his mother, the nature of the object \[poisonous milk\] will have its effect.
+- *pada nAgaNaik kidandha* – His resting place also matches what he consumes. He consumes poison and reclines on a poisonous serpent. Poison is the antidote for another poison. Two explanations – after killing the enemy, emperumAn goes and rests on the serpent; another explanation – as said in hari vamsam 113.62 “*nAgaparyankamuthsrujya*” (he descends from the serpent bed), he steps out from his bed and kills the enemy. When he hears the cry of his devotee, his heart will not be satisfied with “*bhOga*” (bhOga means enjoyment as well as serpent). Due to the joy of sarvESvara resting on him, his (Adhi SEshan’s) hoods will be expanded. Just as demoniac entities will be killed when they approach \[emperumAn\] as said in mUnRAm thiruvanthAdhi 66 “*vAyndha madhu kaidaparum vayiRurugi mANdAr*” (even the brave madhu and kaitap got killed), when devotees approach emperumAn, they will end up with a joyful life.
+- *paru varaith thOL* – The changes in the EkarUpa (unchanging form) of emperumAn after coming in contact with thiruvananthAzhwAn (Adhi SEshan) is explained. For emperumAn, except for no changes/impacts due to karma \[puNya, pApa\], if we say that there is no change at all, then there is no point in desiring to embrace such emperumAn.
+- *param purudan* – As a diamond pressed on a gold plate will shine more than ever before, emperumAn, after reclining on Adhi SEsha, appears to be “*sarvAdhika*” (greater than all).
+- *nedu mAyan* – After knowing the flavour of resting on my lap, he does not rest on the lap of Adhi SEshan with satisfaction. (One who has huge mountain like shoulders; being the supreme lord as said in “*uththama:purusha:*‘; krishNa who has infinitely amazing qualities and activities.)
+- *kavarAdha* – If one who showed great attachment like this before, disregards me now, what is the use of my sthrIthva (feminine nature)?
+- *niRaivu* – modesty. That is, the feminine nature, where a woman does not reveal to others, what is in her mind.
 </details>
 </details>
 </details>

@@ -167,25 +167,24 @@ Tirumaṅkai Āḻvār was so steeped in the enjoyment of the Lord in His Arcā 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After reaching the entrance of SrIvaikuNtam and being accepted by the elders, the nithyasUris who are present there became amazed and wondered ‘How amazing that the samsAris (those who were in samsAra before) come to SrIvaikuNtam! What a fortune!’ “.
+In the ninth pAsuram, AzhwAr says “After reaching the entrance of SrIvaikuNtam and being accepted by the elders, the nithyasUris who are present there became amazed and wondered ‘How amazing that the samsAris (those who were in samsAra before) come to SrIvaikuNtam! What a fortune!’ “.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,51 +213,27 @@ viyandhanar is to be applied in both “*emadhidam pugudhenRu – viyandhanar*�
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaigundham pugudhalum …* – As the SrIvaishNavas reached paramapadham,
-  the divine gate keepers said “Those who are devotees of
-  SrIvaikuNtanAthan, are our lords; hence you should accept our abodes”.
-  The residents of paramapadham also remain similar to AzhwAr who said
-  in [thiruvAimozhi
-  3.7.1](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-1-payilum-sudaroli/)
-  “*payilum thiruvudaiyAr evarElum – emmai ALum paramar*” (Those who
-  have the wealth of being together with bhagavAn to be eternally
-  engaged in him, even if they lack (high birth, knowledge, actions),
-  even in that same state, they are the supreme masters having us as
-  servitors in many births). The divine gate keepers will come forward
-  and welcome the SrIvaishNavas, hold the hands, take them to the
-  regions which are under their control and hand over the stick, which
-  is in their hands, to those SrIvaishNavas. As the ultimate goal of
-  those who reach paramapadham is kainkaryam and the routine of those
-  who are already present there is also kainkaryam, they will give
-  kainkaryam to the SrIvaishNavas and the SrIvaishNavs will also accept
-  it. “pugudha” – means “Come on! Enter!”
-- *vaidhaththu amararum munivarum* – They are guNa nishtar (munivars,
-  who are engaged in meditating on bhagavAn’s qualities) and kainkarya
-  nishtar (amarars, who are engaged in service) just like SrI
-  bharathAzhwAn and iLaiya perumAL (lakshmaNa)respectively.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaigundham pugudhalum …* – As the SrIvaishNavas reached paramapadham, the divine gate keepers said “Those who are devotees of SrIvaikuNtanAthan, are our lords; hence you should accept our abodes”. The residents of paramapadham also remain similar to AzhwAr who said in thiruvAimozhi 3.7.1 “*payilum thiruvudaiyAr evarElum – emmai ALum paramar*” (Those who have the wealth of being together with bhagavAn to be eternally engaged in him, even if they lack (high birth, knowledge, actions), even in that same state, they are the supreme masters having us as servitors in many births). The divine gate keepers will come forward and welcome the SrIvaishNavas, hold the hands, take them to the regions which are under their control and hand over the stick, which is in their hands, to those SrIvaishNavas. As the ultimate goal of those who reach paramapadham is kainkaryam and the routine of those who are already present there is also kainkaryam, they will give kainkaryam to the SrIvaishNavas and the SrIvaishNavs will also accept it. “pugudha” – means “Come on! Enter!”
+- *vaidhaththu amararum munivarum* – They are guNa nishtar (munivars, who are engaged in meditating on bhagavAn’s qualities) and kainkarya nishtar (amarars, who are engaged in service) just like SrI bharathAzhwAn and iLaiya perumAL (lakshmaNa)respectively.
 - *viyandhanar* – Became amazed.
-- *vaigundham puguvadhu maNNavar vidhiyE* – Became amazed thinking “Just
-  as seawater set out to climb a mountain, samsAris got the bhAgyam
-  \[mercy of bhagavAn\] of entering paramapadham!”
+- *vaigundham puguvadhu maNNavar vidhiyE* – Became amazed thinking “Just as seawater set out to climb a mountain, samsAris got the bhAgyam \[mercy of bhagavAn\] of entering paramapadham!”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After reaching the entrance of SrIvaikuNtam and being accepted by the elders, the nithyasUris who are present there became amazed and wondered ‘How amazing that the samsAris (those who were in samsAra before) come to SrIvaikuNtam! What a fortune!’ “.
+Ninth pAsuram. AzhwAr says “After reaching the entrance of SrIvaikuNtam and being accepted by the elders, the nithyasUris who are present there became amazed and wondered ‘How amazing that the samsAris (those who were in samsAra before) come to SrIvaikuNtam! What a fortune!’ “.
 
 *vaigundham pugudhalum vAsalil vAnavar*  
 *vaigundhan thamar emar emadhidam pugudhenRu  

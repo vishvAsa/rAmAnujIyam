@@ -174,25 +174,24 @@ The fell Asuras who did perpetrate deeds abominable.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The friendly women who cannot survive without being with them, will insult them during dangerous times; hence, you surrender unto [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is always friendly”.
+In the fifth pAsuram, AzhwAr says “The friendly women who cannot survive without being with them, will insult them during dangerous times; hence, you surrender unto emperumAn who is always friendly”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,82 +235,29 @@ Those peope who enjoyed the sweet enjoyability of women who have pleasant speech
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sadhuram enRu* – As living smartly. They would consider themselves to
-  be capable as they are saying “We are capable, we are capable”.
-- *thammaith thAmE sammadhiththu* – Agreeing among themselves. Even one
-  who has little bit of wealth will tell the women “I will make everyone
-  in public think about me as capable; you can second that”; there is no
-  one else ready to help for such acts; they have to do it themselves.
-- *inmozhiyAr* – Of those who have pleasant speech. While inside their
-  heart they may be like a sharp knife, they can attract others with
-  loving speech.
-- *madhura bOgam thuRRavarE* – Intimately experienced sweet enjoyments
-  with them.
-- *vaigi maRRonRu uRuvar* – The youthful state which is apt for
-  enjoyment and the wealth which is the principal for such enjoyment
-  will go; still the desire will not change; while going to the same
-  women, being a hurdle for their enjoyment with other \[youthful\]
-  persons, and those women will tell him respectfully “can you go away
-  for sometime?”; this person will say “I am going” but will remain
-  there; then they will send their servant maid and insult him; he will
-  still not go; subsequently, they will order him to leave; he will
-  still not go; then they will pull his legs and try to pull him away
-  from their residence; he will hold on to the pillar and remain there;
-  in this manner he will be insulted by them; thinking about the insult
-  which is attained and feeling disgusted about it,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “*maRRu
-  onRu*” (another one), not willing to explicitly speak about those.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sadhuram enRu* – As living smartly. They would consider themselves to be capable as they are saying “We are capable, we are capable”.
+- *thammaith thAmE sammadhiththu* – Agreeing among themselves. Even one who has little bit of wealth will tell the women “I will make everyone in public think about me as capable; you can second that”; there is no one else ready to help for such acts; they have to do it themselves.
+- *inmozhiyAr* – Of those who have pleasant speech. While inside their heart they may be like a sharp knife, they can attract others with loving speech.
+- *madhura bOgam thuRRavarE* – Intimately experienced sweet enjoyments with them.
+- *vaigi maRRonRu uRuvar* – The youthful state which is apt for enjoyment and the wealth which is the principal for such enjoyment will go; still the desire will not change; while going to the same women, being a hurdle for their enjoyment with other \[youthful\] persons, and those women will tell him respectfully “can you go away for sometime?”; this person will say “I am going” but will remain there; then they will send their servant maid and insult him; he will still not go; subsequently, they will order him to leave; he will still not go; then they will pull his legs and try to pull him away from their residence; he will hold on to the pillar and remain there; in this manner he will be insulted by them; thinking about the insult which is attained and feeling disgusted about it, AzhwAr says “*maRRu onRu*” (another one), not willing to explicitly speak about those.
 
 AzhwAr says “Instead, hold on to the one who will lead to good result and be uplifted”.
 
-- *adhir …* – To the one who incarnated in northern mathurA to destroy
-  the demoniac clan which has activities causing torment to the hearts
-  of chEthanas (sentient beings).
-- *edhir koL ALAy uyyal allAl* – Instead of being devotees who
-  acknowledge him and be uplifted; this is what we need to do to him –
-  when he pursues us, we should not turn our face away from him.
-  mahAbhAratham udhyOga parvam 89.13 “*anyath pUrNAth apAm kumbAth*” –
-  when dhrutharAshtra said a few words indicating “krishNa who is
-  partial towards pANdavas is coming; let us give some land and gold to
-  him and make him become favourable towards us”; he implied “by this,
-  we can take him in our side”. But he lacks harmony since he thinks one
-  thing but speaks something else; knowing this sanjaya \[his charioteer
-  and friend\] said “the one who is coming is not of that nature; all he
-  needs is a little bit; he is the one who gives coolness to water which
-  he drinks; just placing such water in a pot in the route he comes, is
-  sufficient”. When a guest comes to our home, sAmAnya SAsthram (basic
-  rules) ordains that he should be offered water to wash his feet; there
-  is nothing more needed matching his greatness. *anyath pAdhAvanE
-  janAth* – Placing water in a pot is sufficient to wash his feet.
-  Nothing more is needed. *anyath kuSala sampraSnAth* – For the one who
-  has arrived travelling so far, it is apt to enquire as in
-  thiruchchandha viruththam 61 “*nadandha kAlgaL nondhavO*” (Are your
-  feet hurting due to the long walk?) *nachEchchathi* – For one who has
-  already eaten, it is not possible to eat more; in this manner,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will become satisfied on seeing the individual’s efforts and become
-  full; whatever done by the individual subsequently will be extraneous.
-- *illai kaNdIr inbamE* – While there are some sorrows which appear like
-  joy, there is nothing which is true joy. The joy derived by samsAris
-  (materialistic persons) here is similar to the joy of a person facing
-  death sentence becoming thirsty, drinking water and feeling satisfied.
-  The joy for such samsAri is like resting under the hood of a swaying
-  snake and being joyful thinking that it will give shade instead of
-  knowing that it will swallow him.
+- *adhir …* – To the one who incarnated in northern mathurA to destroy the demoniac clan which has activities causing torment to the hearts of chEthanas (sentient beings).
+- *edhir koL ALAy uyyal allAl* – Instead of being devotees who acknowledge him and be uplifted; this is what we need to do to him – when he pursues us, we should not turn our face away from him. mahAbhAratham udhyOga parvam 89.13 “*anyath pUrNAth apAm kumbAth*” – when dhrutharAshtra said a few words indicating “krishNa who is partial towards pANdavas is coming; let us give some land and gold to him and make him become favourable towards us”; he implied “by this, we can take him in our side”. But he lacks harmony since he thinks one thing but speaks something else; knowing this sanjaya \[his charioteer and friend\] said “the one who is coming is not of that nature; all he needs is a little bit; he is the one who gives coolness to water which he drinks; just placing such water in a pot in the route he comes, is sufficient”. When a guest comes to our home, sAmAnya SAsthram (basic rules) ordains that he should be offered water to wash his feet; there is nothing more needed matching his greatness. *anyath pAdhAvanE janAth* – Placing water in a pot is sufficient to wash his feet. Nothing more is needed. *anyath kuSala sampraSnAth* – For the one who has arrived travelling so far, it is apt to enquire as in thiruchchandha viruththam 61 “*nadandha kAlgaL nondhavO*” (Are your feet hurting due to the long walk?) *nachEchchathi* – For one who has already eaten, it is not possible to eat more; in this manner, emperumAn will become satisfied on seeing the individual’s efforts and become full; whatever done by the individual subsequently will be extraneous.
+- *illai kaNdIr inbamE* – While there are some sorrows which appear like joy, there is nothing which is true joy. The joy derived by samsAris (materialistic persons) here is similar to the joy of a person facing death sentence becoming thirsty, drinking water and feeling satisfied. The joy for such samsAri is like resting under the hood of a swaying snake and being joyful thinking that it will give shade instead of knowing that it will swallow him.
 </details>
 </details>
 </details>

@@ -187,25 +187,24 @@ Kṛṣṇa has not returned home at the appointed time; meanwhile quite a numbe
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even the night has arrived, great sorrow is occurring and we are still not seeing him; now we cannot sustain in the presence of these harmful entities, without him”.
+In the tenth pAsuram, parAnguSa nAyaki says “Even the night has arrived, great sorrow is occurring and we are still not seeing him; now we cannot sustain in the presence of these harmful entities, without him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -252,51 +251,28 @@ The evening time, when he told that he will return, has arrived; the amazing per
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAlai …* – It looks like she has connected mAlai (garland) and mAl
-  (emperumAn). The time he marked for his return has arrived, but he has
-  not. When we see him, all the unfavourable aspects will feel like
-  favourable aspects.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAlai …* – It looks like she has connected mAlai (garland) and mAl (emperumAn). The time he marked for his return has arrived, but he has not. When we see him, all the unfavourable aspects will feel like favourable aspects.
 - *mA maNi pulamba* – To have the huge bells making sounds.
-- *val ERu …* – The bull will not return without uniting with the cow.
-  The attractive, friendly cows which united with the bulls which will
-  not return without fulfilling their desire \[of uniting with the
-  cow\], due to the bliss of the union, were roaming around joyfully.
-  While I am anguishing here, they are enjoying.
+- *val ERu …* – The bull will not return without uniting with the cow. The attractive, friendly cows which united with the bulls which will not return without fulfilling their desire \[of uniting with the cow\], due to the bliss of the union, were roaming around joyfully. While I am anguishing here, they are enjoying.
 
 When asked “Now, what did he do now?” she says “he is still working on his arrival”.
 
-- *kodiyana …* – To gather the cows which are scattered everywhere, all
-  the cowherds will take their flutes and play them in the evening time
-  to inform their arrival in the town, to eliminate the anger from the
-  heart of the cowherd girls, in a manner that the letters, words and
-  the meanings of their music cannot be understood; that \[music\] is
-  being harmful for her.
-- *vAl oLi …* – The wild jasmine which is having great brightness and
-  which is present everywhere, similar malabar jasmine and jasmine
-  flowers – the beetles which entered them, drank the honey in them and
-  made sound, are also dancing around; the insects, were expressing
-  their joy of union and were dancing.
-- *vElaiyum* –  Even the ocean, reached up to the sky and called out. It
-  reminded me of losing the courage during union and calling out, and
-  tormented me.
-- *ingu avanai vittu en solli uyvan* – Amidst the harmful entities, what
-  will I say and survive, in his absence? They are tormenting me
-  further; he has not come; is there anything called survival for me? I
-  am finished.
+- *kodiyana …* – To gather the cows which are scattered everywhere, all the cowherds will take their flutes and play them in the evening time to inform their arrival in the town, to eliminate the anger from the heart of the cowherd girls, in a manner that the letters, words and the meanings of their music cannot be understood; that \[music\] is being harmful for her.
+- *vAl oLi …* – The wild jasmine which is having great brightness and which is present everywhere, similar malabar jasmine and jasmine flowers – the beetles which entered them, drank the honey in them and made sound, are also dancing around; the insects, were expressing their joy of union and were dancing.
+- *vElaiyum* –  Even the ocean, reached up to the sky and called out. It reminded me of losing the courage during union and calling out, and tormented me.
+- *ingu avanai vittu en solli uyvan* – Amidst the harmful entities, what will I say and survive, in his absence? They are tormenting me further; he has not come; is there anything called survival for me? I am finished.
 </details>
 </details>
 </details>

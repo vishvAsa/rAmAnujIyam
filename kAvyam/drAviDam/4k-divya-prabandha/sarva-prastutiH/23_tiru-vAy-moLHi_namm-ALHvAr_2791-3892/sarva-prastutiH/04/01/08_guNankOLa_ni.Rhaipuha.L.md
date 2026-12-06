@@ -212,25 +212,24 @@ Even kings of flawless fame will get dislodged from their seat of distinction, i
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Without approaching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), one cannot get the enjoyments such as ruling an empire etc; even if one gets them by approaching emperumAn, such aspects will not remain permanent”.
+In eighth pAsuram – AzhwAr says “Without approaching emperumAn, one cannot get the enjoyments such as ruling an empire etc; even if one gets them by approaching emperumAn, such aspects will not remain permanent”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently AzhwAr says “Since these acquired kingdoms will not be long lasting without the grace of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), you recite the divine names of ananthaSAyi (emperumAn reclining on AdhiSEsha)”.
+Subsequently AzhwAr says “Since these acquired kingdoms will not be long lasting without the grace of bhagavAn, you recite the divine names of ananthaSAyi (emperumAn reclining on AdhiSEsha)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram. When asked “rAjyaSrI (wealth of ruling over the kingdom) is temporary only when there is no harmony with the citizens; if there is harmony, would it not remain permanent?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if there is harmony, without approaching emperumAn, one will not acquire such wealth; even if it was acquired by pursuing him, due to their \[worldly aspects\] nature, they will not remain forever; this being the case, approach him having himself as the goal”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. When asked “rAjyaSrI (wealth of ruling over the kingdom) is temporary only when there is no harmony with the citizens; if there is harmony, would it not remain permanent?”, AzhwAr says “Even if there is harmony, without approaching emperumAn, one will not acquire such wealth; even if it was acquired by pursuing him, due to their \[worldly aspects\] nature, they will not remain forever; this being the case, approach him having himself as the goal”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -270,23 +269,19 @@ Those kings who are the abode of qualities such as seelam (simplicity) etc, who 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *guNam koL* … – Those who are having good qualities – in abundance;
-  having complete fame; \[also explained as\] being famous for having
-  good qualities.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *guNam koL* … – Those who are having good qualities – in abundance; having complete fame; \[also explained as\] being famous for having good qualities.
 
 Even with such qualities, one will not be liked, if they are not apt –
 
@@ -298,45 +293,22 @@ Even such apt kings with good qualities will not be approached if they are miser
 
 Even in that case, if they consider themselves to be powerful, people will be afraid to approach them.
 
-- *iNangi* – being a sulabha (easily approachable) person, fitting well
-  together with the citizens.
-- *ulagudan Akkilum* – even if they worked together with the world;
-  working together as said in SamkshEpa rAmAyaNam “*rAmOrAjyam
-  upAsithvA*” (SrI rAma ruled the kingdom, working with everyone in a
-  harmonious manner).
-- *Angu avanai illAr* – If
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  mercy is not there in this matter, one will not get such rAjyaSrI
-  (wealth of kingdom).
+- *iNangi* – being a sulabha (easily approachable) person, fitting well together with the citizens.
+- *ulagudan Akkilum* – even if they worked together with the world; working together as said in SamkshEpa rAmAyaNam “*rAmOrAjyam upAsithvA*” (SrI rAma ruled the kingdom, working with everyone in a harmonious manner).
+- *Angu avanai illAr* – If bhagavAn‘s mercy is not there in this matter, one will not get such rAjyaSrI (wealth of kingdom).
 - *maNam koNda* … – Such wealth is acquired by bhagavAn’s mercy.
-- *maNam koNda bOgam* – Ever-fresh wealth. Even if one acquires such
-  wealth, due to its temporary nature, they will lose it.
-- *mILvillai* – This being the case, one can attain the goal which is
-  explained in chAndhOgya upanishath as “*na cha punar AvarthathE*”
-  (there is no return).
+- *maNam koNda bOgam* – Ever-fresh wealth. Even if one acquires such wealth, due to its temporary nature, they will lose it.
+- *mILvillai* – This being the case, one can attain the goal which is explained in chAndhOgya upanishath as “*na cha punar AvarthathE*” (there is no return).
 
 How is that attained?
 
-- *paNam koL* … – Engage in reciting the divine names of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is identified by thiruvananthAzhwAn (AdhiSEsha) who has expanded hoods
-  due to coming in contact with him. It implies that those who are
-  engaged in reciting his divine names will be treated by him as he
-  treats AdhiSEsha. Alternative explanation – One who is having a bed
-  which can handle very rough usage as said in
-  “*EvamvidhpAdhEnanAdyhArOhathi*” (Those who know him, climb his bed by
-  stepping on it).
-- *mILvillai* – \[Another explanation establishing “not just pleasures
-  in this earth, even pleasures in heaven are temporary”\] Instead of
-  performing virtuous actions without attachment in the result and
-  having emperumAn as goal, if one performs actions with the expectation
-  of enjoyment such as life in heaven etc., that is also not permanent
-  \[even if acquired by emperumAn’s grace\].
+- *paNam koL* … – Engage in reciting the divine names of emperumAn who is identified by thiruvananthAzhwAn (AdhiSEsha) who has expanded hoods due to coming in contact with him. It implies that those who are engaged in reciting his divine names will be treated by him as he treats AdhiSEsha. Alternative explanation – One who is having a bed which can handle very rough usage as said in “*EvamvidhpAdhEnanAdyhArOhathi*” (Those who know him, climb his bed by stepping on it).
+- *mILvillai* – \[Another explanation establishing “not just pleasures in this earth, even pleasures in heaven are temporary”\] Instead of performing virtuous actions without attachment in the result and having emperumAn as goal, if one performs actions with the expectation of enjoyment such as life in heaven etc., that is also not permanent \[even if acquired by emperumAn’s grace\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. AzhwAr says “Since these acquired kingdoms will not be long lasting without the grace of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), you recite the divine names of ananthaSAyi (emperumAn reclining on AdhiSEsha)”.
+Eighth pAsuram. AzhwAr says “Since these acquired kingdoms will not be long lasting without the grace of bhagavAn, you recite the divine names of ananthaSAyi (emperumAn reclining on AdhiSEsha)”.
 
 *guNam koL niRai pugazh mannar kodaik kadan pUNdirundhu*  
 *iNangi ulagudan Akkilum Angavanai illAr*  

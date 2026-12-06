@@ -160,25 +160,24 @@ Looking on it [as it were] with red eyes [spitting deadly poison].
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “for those who learn this decad, it will be the poison for their samsAram \[bondage in this material realm\]”.
+In the end, AzhwAr says “for those who learn this decad, it will be the poison for their samsAram \[bondage in this material realm\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -188,13 +187,13 @@ pAmbu – thiruvanthAzhwAn (AdhiSEsha)
 aNai – having as mattress  
 nam – for us  
 paranai – lord  
-thirumAlai – [Sriya:pathi (SrIman nArAyaNa)](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thirumAlai – Sriya:pathi (SrIman nArAyaNa)  
 adi – in the divine feet  
 sEr vagai – the way to reach  
 mudippAn – to fulfil  
 vaN – having unlimited wealth  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 Ayiraththu – among the thousand pAsurams  
 ippaththum – this decad  
@@ -210,48 +209,30 @@ nOkkum – will see.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-To fulfil the way of reaching the divine feet of our lord, [Sriya:pathi](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is having perfectly radiant AdhiSEsha as mattress, [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having unlimited wealth, mercifully spoke this decad among the thousand pAsurams; with his eyes becoming reddish, this decad \[personified\] will look at birth \[of his devotee\] to weaken it very much and destroy it. The decad itself is spoken as a man personified due to its ability to destroy the birth.
+To fulfil the way of reaching the divine feet of our lord, Sriya:pathi, who is having perfectly radiant AdhiSEsha as mattress, nammAzhwAr, the leader of AzhwArthirunagari which is having unlimited wealth, mercifully spoke this decad among the thousand pAsurams; with his eyes becoming reddish, this decad \[personified\] will look at birth \[of his devotee\] to weaken it very much and destroy it. The decad itself is spoken as a man personified due to its ability to destroy the birth.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sudarp pAmbaNai nam paranaith thirumAlai* – The eradication of birth
-  is explained as the result/benefit for those who learn this decad; the
-  goal attained as a result of such eradication of birth is explained
-  here – as explained in paryanka vidhyA, the benefit attained by
-  mukthAthmAs is to see and enjoy
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  merciful presence in the lap of thiruvananthAzhwAn along with periya
-  pirAttiyAr.
-- *adich chEr vagai …* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who has the
-  nature of being together with emperumAn’s divine feet. For AzhwAr,
-  gyAnam (knowledge) and Anandham (bliss) are not the identity;
-  SEshathvam (servitude) is.
-- *mudippAn sonna …* – Also explained as – this decad which was spoken
-  to eradicate the bondage in the material realm, will fulfil the goal
-  of reaching the divine feet of empeurmAn. It will ensure that the
-  birth is eliminated.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sudarp pAmbaNai nam paranaith thirumAlai* – The eradication of birth is explained as the result/benefit for those who learn this decad; the goal attained as a result of such eradication of birth is explained here – as explained in paryanka vidhyA, the benefit attained by mukthAthmAs is to see and enjoy emperumAn‘s merciful presence in the lap of thiruvananthAzhwAn along with periya pirAttiyAr.
+- *adich chEr vagai …* – AzhwAr who has the nature of being together with emperumAn’s divine feet. For AzhwAr, gyAnam (knowledge) and Anandham (bliss) are not the identity; SEshathvam (servitude) is.
+- *mudippAn sonna …* – Also explained as – this decad which was spoken to eradicate the bondage in the material realm, will fulfil the goal of reaching the divine feet of empeurmAn. It will ensure that the birth is eliminated.
 
 While doing that,
 
-- *ippaththum – than kaNgaL sivandhu – nOkkum* – That is, this decad is
-  dhrushti visham (poison which kills on being seen) for samsAram. That
-  is, the presence of this decad and birth together are contradictory.
+- *ippaththum – than kaNgaL sivandhu – nOkkum* – That is, this decad is dhrushti visham (poison which kills on being seen) for samsAram. That is, the presence of this decad and birth together are contradictory.
 </details>
 </details>
 </details>

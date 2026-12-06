@@ -281,25 +281,24 @@ svAmi DeSikan captures the main guNa from this pASuram through the phrase "nata 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In this 4th pAsuram, when asked if these incarnations of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) are comprehensible by any one, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) replies that they can be easily comprehended by the devotees and very difficult to comprehend for those who are not devotees.
+In this 4th pAsuram, when asked if these incarnations of bhagavAn are comprehensible by any one, nammAzhwAr replies that they can be easily comprehended by the devotees and very difficult to comprehend for those who are not devotees.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has many forms and names through these incarnations, is not comprehensible to those who are unfavourable towards him and comprehensible to the favourable ones – this will continue forever.
+Subsequently, nammAzhwAr says bhagavAn who has many forms and names through these incarnations, is not comprehensible to those who are unfavourable towards him and comprehensible to the favourable ones – this will continue forever.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.**  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -327,83 +326,32 @@ piNakku – eternal argument/doubt
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) has many names which highlight his divine forms and many other forms which are highlighted by those names. He is visible through such many thousands of those forms. Such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is having a state that is not understandable by those who are not devoted to him and is understandable by those devotees even though they may be very ignorant. For such unfavourable ones, he is never present with a form and name. For such favourable ones, he is never absent (implying always present) with a form and name.  Thus, there will be constant debate about his existence and non-existence. Here, AzhwAr blissfully says [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) many times in this pAsuram, realising the favours [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has done to him.
+emperumAn has many names which highlight his divine forms and many other forms which are highlighted by those names. He is visible through such many thousands of those forms. Such emperumAn is having a state that is not understandable by those who are not devoted to him and is understandable by those devotees even though they may be very ignorant. For such unfavourable ones, he is never present with a form and name. For such favourable ones, he is never absent (implying always present) with a form and name.  Thus, there will be constant debate about his existence and non-existence. Here, AzhwAr blissfully says emperumAn many times in this pAsuram, realising the favours bhagavAn has done to him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-No matter how great one may be, if one is unfavourable towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), they cannot understand “He is like this”. No matter how meek/ignorant one may be, if one is favourable towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), they can understand “He is like this”. Knowing “He is like this” implies – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has unlimited auspicious qualities assumes unlimited forms to protect his devotees. For the unfavourable ones, since they don’t understand this nature of his in a name and form, “He does not exist”. For the favourable ones, since they understand his nature properly, “He does exist”. Thus, there will always be this confusion about his existence.
+No matter how great one may be, if one is unfavourable towards bhagavAn, they cannot understand “He is like this”. No matter how meek/ignorant one may be, if one is favourable towards bhagavAn, they can understand “He is like this”. Knowing “He is like this” implies – bhagavAn who has unlimited auspicious qualities assumes unlimited forms to protect his devotees. For the unfavourable ones, since they don’t understand this nature of his in a name and form, “He does not exist”. For the favourable ones, since they understand his nature properly, “He does exist”. Thus, there will always be this confusion about his existence.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *yArum…* – The first “yArum” (whoever) indicates the unfavourable ones
-  – no matter how intelligent (most intelligent) they are, because they
-  will try to understand
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  (my master) with their self-efforts, they will fail to understand him.
-  In arumpadham some pAsurams are shown to explain this – mudhal
-  thiruvandhAdhi 56 “*nErE kadikkamalaththuL irundhum kANgilAn*” 
-  (despite being in the lotus flower from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  navel, he \[brahmA\] does not see
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
-  thiruvAimozhi 7.7.11 “*katkariya piraman sivan indhiran enRivarkkum
-  katkariya kaNNan*” (krishNa is difficult to be seen/understood by
-  brahmA, rudhra, indhra who are difficult to be seen by us)
-- *yArum… –* The second “*yArum*” (whoever) indicates the favourable
-  ones – no matter how ignorant (most ignorant) they are, because they
-  understand his glories as revealed by him. We saw this in the lives of
-  monkey (sugrIva), hunter girl (sabari), cow-herd girl (yasOdhA).
-- *[emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)*
-  – Being amazed by this great quality of being understandable and
-  not-understandable at the same time, AzhwAr declares him to be
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  (my master).
-  [ALavandhAr](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/)
-  too glorifies
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  in sthOthra rathnam 21 “*namO namO vAngmanasAthi bhUma yE namO namO
-  vAngmanasaikabhUmayE…*” (I offer my obeisances to you who are beyond
-  the mind and words; I offer my obeisances to you who are in reach of
-  mind and words).
-- *pErum Or Ayiram* – In mahAbhAratham bhIshma declares “…*dhEvo nAma
-  sahasravAn*” (that radiant worshippable
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  has thousands of names). There is no limit for the words (names) which
-  explain his guNams (auspicious qualities) and svarUpam (true nature).
-- *piRa palavudaiya* – having many divine forms. How can “*piRa*”
-  (other) refer to forms? This is based on precedence seen in sAsthram
-  where nAma (name) is followed by rUpa (form). In vishNu purANam 1.5.6,
-  it is said that “*nAma  rUpancha bhUthAnAm…*” (brahmA created names,
-  forms and activities for entities such as dhEvas et al). In chAndhOgya
-  upanishath 6.3.178, it is said that “*…anEna jIvEna AthmanAnupravisya
-  nAma rUpE vyAkaravANI…*” (I (brahmam) enter through
-  these [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  as antharyAmi and give them names and forms). Not only that, he
-  himself says subsequently in this pAsuram itself “*pErum Or uruvamum*”
-  (name and form).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yArum…* – The first “yArum” (whoever) indicates the unfavourable ones – no matter how intelligent (most intelligent) they are, because they will try to understand emperumAn (my master) with their self-efforts, they will fail to understand him. In arumpadham some pAsurams are shown to explain this – mudhal thiruvandhAdhi 56 “*nErE kadikkamalaththuL irundhum kANgilAn*” (despite being in the lotus flower from bhagavAn‘s navel, he \[brahmA\] does not see bhagavAn), thiruvAimozhi 7.7.11 “*katkariya piraman sivan indhiran enRivarkkum katkariya kaNNan*” (krishNa is difficult to be seen/understood by brahmA, rudhra, indhra who are difficult to be seen by us)
+- *yArum… –* The second “*yArum*” (whoever) indicates the favourable ones – no matter how ignorant (most ignorant) they are, because they understand his glories as revealed by him. We saw this in the lives of monkey (sugrIva), hunter girl (sabari), cow-herd girl (yasOdhA).
+- *emperumAn* – Being amazed by this great quality of being understandable and not-understandable at the same time, AzhwAr declares him to be emperumAn (my master). ALavandhAr too glorifies emperumAn in sthOthra rathnam 21 “*namO namO vAngmanasAthi bhUma yE namO namO vAngmanasaikabhUmayE…*” (I offer my obeisances to you who are beyond the mind and words; I offer my obeisances to you who are in reach of mind and words).
+- *pErum Or Ayiram* – In mahAbhAratham bhIshma declares “…*dhEvo nAma sahasravAn*” (that radiant worshippable bhagavAn has thousands of names). There is no limit for the words (names) which explain his guNams (auspicious qualities) and svarUpam (true nature).
+- *piRa palavudaiya* – having many divine forms. How can “*piRa*” (other) refer to forms? This is based on precedence seen in sAsthram where nAma (name) is followed by rUpa (form). In vishNu purANam 1.5.6, it is said that “*nAma  rUpancha bhUthAnAm…*” (brahmA created names, forms and activities for entities such as dhEvas et al). In chAndhOgya upanishath 6.3.178, it is said that “*…anEna jIvEna AthmanAnupravisya nAma rUpE vyAkaravANI…*” (I (brahmam) enter through these jIvAthmAs as antharyAmi and give them names and forms). Not only that, he himself says subsequently in this pAsuram itself “*pErum Or uruvamum*” (name and form).
 - *pErum oR uruvamum* – auspicious name and divine form
-- *uLadhillai* – For those who are unfavourable, it will be difficult to
-  understand even at a gross level (since they are not seeing any of the
-  auspicious qualities and the divine forms as they are).
-- *iladhillai* – For those who are favourable, since they see him with
-  his qualities and form, he cannot be made non-existent ever.
-- *piNakkE* – Since the devotees see everything, they will constantly be
-  performing mangaLAsAsanam. Since the others do not see anything, they
-  will not even approach him. In between these, AzhwAr is happy to see
-  the
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  eternally.
+- *uLadhillai* – For those who are unfavourable, it will be difficult to understand even at a gross level (since they are not seeing any of the auspicious qualities and the divine forms as they are).
+- *iladhillai* – For those who are favourable, since they see him with his qualities and form, he cannot be made non-existent ever.
+- *piNakkE* – Since the devotees see everything, they will constantly be performing mangaLAsAsanam. Since the others do not see anything, they will not even approach him. In between these, AzhwAr is happy to see the emperumAn eternally.
 </details>
 </details>
 </details>

@@ -174,32 +174,31 @@ Well, such a one where and how do I attain?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) elaborates what was highlighted in the previous pAsuram.
+In the sixth pAsuram, AzhwAr elaborates what was highlighted in the previous pAsuram.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since you are the antharyAmi of both causal and effectual entities, where can I come and attain you?”.
+Subsequently, AzhwAr says “Since you are the antharyAmi of both causal and effectual entities, where can I come and attain you?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 ennai – me  
 ALvAnE – (to reach up to this stage) oh one who ruled!  
-Ezh ulagangaLum – all worlds (wherein those who engage in sAdhanAnushtAnam (means to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) do their practice, and where they get their results)  
+Ezh ulagangaLum – all worlds (wherein those who engage in sAdhanAnushtAnam (means to attain emperumAn) do their practice, and where they get their results)  
 nIyE – at your disposal;  
 angu – in those worlds  
 avarkku – worshippers (who desire for results)  
@@ -216,7 +215,7 @@ uLavElum – as they are present (as explained popularly in pramANams (authentic
 avaiyum – those as well  
 nI – at your disposal;  
 mangiya – without name and form (during the state of deluge)  
-aruvAm nErppamum – [chith (sentient entities)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith (insentient entities)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) in subtle state  
+aruvAm nErppamum – chith (sentient entities) and achith (insentient entities) in subtle state  
 nIyE – at your disposal;  
 vAn – in supreme sky (paramapadham)  
 pulan iRandhadhum – the group of mukthAthmAs who are beyond our senses  
@@ -238,43 +237,27 @@ Oh one who ruled me! All worlds are at your disposal; all the demigods who are c
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *engu vandhuRugO* – Can a lame person reach one who is on top of the
-  peak of the mEru \[a huge mountain which anchors the universe\]?
-- *ennai ALvAnE* – Only if I reached this stage on my own, I could aim
-  to reach you \[on my own\]?
-- *EzhulagangaLum nIyE* – Oh one who has all the worlds at your
-  disposal! Unlike me who has desire, those others who are indifferent
-  towards you only are under your control!
-- *angavarkku amaiththa dheyvamum nIyE* – The dhEvathAs (demigods) who
-  rule over the residents of those worlds, are under your control.
-- *avaRRavai karumamum nIyE* – Are the responsibilities and actions of
-  those dhEvathAs under their own control? \[No – they are also under
-  your control\] Thus, it is expalined that all the effectual entities
-  are under your control.
-- *pongiya …* – More expansive when compared to one another, mahath etc
-  which are beyond these worlds, are also under your control.
-- *mangiya …* – Even the avyaktha (unmanifest matter) which has attained
-  the subtle state after deluge is under your control.
-- *vAn pulan iRandhadhum nIyE* – Unlike these, like the ether which can
-  pervade avayaktha, which is beyond the senses such as chakshur (eyes)
-  etc, the whole group of AthmAs are also under your control. AzhwAr is
-  saying “all the bound souls are also at your disposal”.
-- *innE AnAl … engu vandhuRugO* – As this is the true reality, where
-  will I come and attain you?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *engu vandhuRugO* – Can a lame person reach one who is on top of the peak of the mEru \[a huge mountain which anchors the universe\]?
+- *ennai ALvAnE* – Only if I reached this stage on my own, I could aim to reach you \[on my own\]?
+- *EzhulagangaLum nIyE* – Oh one who has all the worlds at your disposal! Unlike me who has desire, those others who are indifferent towards you only are under your control!
+- *angavarkku amaiththa dheyvamum nIyE* – The dhEvathAs (demigods) who rule over the residents of those worlds, are under your control.
+- *avaRRavai karumamum nIyE* – Are the responsibilities and actions of those dhEvathAs under their own control? \[No – they are also under your control\] Thus, it is expalined that all the effectual entities are under your control.
+- *pongiya …* – More expansive when compared to one another, mahath etc which are beyond these worlds, are also under your control.
+- *mangiya …* – Even the avyaktha (unmanifest matter) which has attained the subtle state after deluge is under your control.
+- *vAn pulan iRandhadhum nIyE* – Unlike these, like the ether which can pervade avayaktha, which is beyond the senses such as chakshur (eyes) etc, the whole group of AthmAs are also under your control. AzhwAr is saying “all the bound souls are also at your disposal”.
+- *innE AnAl … engu vandhuRugO* – As this is the true reality, where will I come and attain you?
 
 piLLAn explains that “*mangiya aruvAm nErppam*” means whole group of bound souls and “*vAn pulan iRandhadhu*” means whole group of liberated souls. In that case, the \[bound\] souls in subtle state which are as good as achith \[during deluge\], and the \[liberated\] souls in paramapadham which are beyond the senses, are explained. What is implied through this? Whether it is causal state, effectual state or in liberated state, everyone is looking for your support. Hence, is there anything I can do here?
 </details>

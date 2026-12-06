@@ -152,25 +152,24 @@ The Lord reclines on Ādiśesa, in the Milk ocean, the seat of His creative acti
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is an explanation for this \[ashtAkshara manthram/nAmam\] as said in SrIvishNu purANam 1.4.6 ‘*ApO nArA ithi prOkthA:’* (Water originated from paramapurusha, hence it is called nAra); understand the thirumanthram in this manner, recite it and approach him with flowers and anjali (joined palms)”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr says “There is an explanation for this \[ashtAkshara manthram/nAmam\] as said in SrIvishNu purANam 1.4.6 ‘*ApO nArA ithi prOkthA:’* (Water originated from paramapurusha, hence it is called nAra); understand the thirumanthram in this manner, recite it and approach him with flowers and anjali (joined palms)”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -186,36 +185,28 @@ nAL vAy nAdIr – always desirously approach him.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-The lord who is the controller of the world, has as his mattress, the divine serpent who has the mouth which is prideful and always praising him, in the huge causal ocean; offering flowers at the divine feet, always desirously approach him. *kOL vAy* could mean the strong mouth, which is the place of strength as said in [sthOthra rathnam 39](https://divyaprabandham.koyil.org/index.php/2017/01/sthothra-rathnam-39/) “*prakrushta vigyAna balaika dhAmani*” (AdhiSEshan who is the abode of great knowledge and ability); alternatively, *kOL* means radiance as said in the same SlOkam “*paNAmaNivrAtha mayUkha maNdala*” (shining brightly as a result of the light emitted from the precious stones in his hoods).
+The lord who is the controller of the world, has as his mattress, the divine serpent who has the mouth which is prideful and always praising him, in the huge causal ocean; offering flowers at the divine feet, always desirously approach him. *kOL vAy* could mean the strong mouth, which is the place of strength as said in sthOthra rathnam 39 “*prakrushta vigyAna balaika dhAmani*” (AdhiSEshan who is the abode of great knowledge and ability); alternatively, *kOL* means radiance as said in the same SlOkam “*paNAmaNivrAtha mayUkha maNdala*” (shining brightly as a result of the light emitted from the precious stones in his hoods).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *ALvAn* – One who accepts the service of everyone.
-- *Azhi nIr ALvAn* – This is how he accepts the service. Mercifully
-  reclining on the causal ocean with the intent to engage in creation,
-  and protecting all the chEthanas (sentient beings) at that time.
-- *kOL vAy* – Prideful mouth; also said as the mouth which is like death
-  for enemies.
-- *aravu aNaiyAn thAL vAy malar ittu* – AzhwAr is saying that emperumAn
-  is easily worshippable. Offering fresh flowers at the divine feet of
-  ananthaSAyi (one who is resting on AdhiSEshan).
-- *nAL vAy nAdIrE* – Approach him everyday; you will also get the same
-  benefit as that thiruvananthAzhwAn (AdhiSEshan).
+- *Azhi nIr ALvAn* – This is how he accepts the service. Mercifully reclining on the causal ocean with the intent to engage in creation, and protecting all the chEthanas (sentient beings) at that time.
+- *kOL vAy* – Prideful mouth; also said as the mouth which is like death for enemies.
+- *aravu aNaiyAn thAL vAy malar ittu* – AzhwAr is saying that emperumAn is easily worshippable. Offering fresh flowers at the divine feet of ananthaSAyi (one who is resting on AdhiSEshan).
+- *nAL vAy nAdIrE* – Approach him everyday; you will also get the same benefit as that thiruvananthAzhwAn (AdhiSEshan).
 </details>
 </details>
 </details>

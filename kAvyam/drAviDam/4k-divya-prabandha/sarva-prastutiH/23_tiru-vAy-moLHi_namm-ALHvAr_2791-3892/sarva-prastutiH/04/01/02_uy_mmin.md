@@ -226,25 +226,24 @@ And eke out miserable existence in the formidable forest yonder.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “they (these emperors) will even lose their queens to those who defeated them”.
+In second pAsuram – AzhwAr says “they (these emperors) will even lose their queens to those who defeated them”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, AzhwAr says “Since you may lose even your wife on top of losing your wealth, you take shelter of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), who is the supreme lord of all”.
+Subsequently, AzhwAr says “Since you may lose even your wife on top of losing your wealth, you take shelter of emperumAn, the lord of SrI mahAlakshmi, who is the supreme lord of all”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “These kings will not only lose their kingdom, but their enemies will even grab their queens with whom they enjoyed while ruling over everyone and will thus be in a pathetic state”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. AzhwAr says “These kings will not only lose their kingdom, but their enemies will even grab their queens with whom they enjoyed while ruling over everyone and will thus be in a pathetic state”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
@@ -254,70 +253,35 @@ Those kings who rule over the world saying \[to regional kings and others\] “y
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uymmin thiRai koNarndhu* – Instead of taking over kingdoms of their
-  enemies by battling in wars, these emperors would tell other kings “if
-  you want to save yourself, bring all your wealth and surrender that to
-  me” and take over others’ kingdom. These great rulers need not fight
-  battles, but can win over others just by their warning message of
-  asking for tribute.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uymmin thiRai koNarndhu* – Instead of taking over kingdoms of their enemies by battling in wars, these emperors would tell other kings “if you want to save yourself, bring all your wealth and surrender that to me” and take over others’ kingdom. These great rulers need not fight battles, but can win over others just by their warning message of asking for tribute.
 - *immaiyE* – in the same life where they ruled over others like this
-- *tham in suvai madavAraip piRar koLLa* – During his regime, such
-  emperor would bring the women folks and wealth of other kingdoms and
-  keep them; as he collected them, some one else would take over later;
-  we have seen this when the town of narakAsura was destroyed \[krishNa
-  came and rescued all the women folks and eventually married them all
-  too\]; proof for this is dhraupathi’s insult in the great assembly,
-  though pANdavas had performed rAjasUya yagya and were prideful before.
-  To have their infinitely enjoyable women grabbed by their enemies.
-- *thAm vittu* – To save their own life, they will themselves carry the
-  luggage of their women-folks and leave them willingly \[at the
-  enemies’ place\].  As said in “*Apadhartham dhanam rakshEth …*” (One
-  should save wealth for emergency situations; even by spending such
-  wealth, one should protect his wives; even at the cost of such wealth
-  and wives, one should save oneself).
-- *vem min* … – Thinking that “The enemy will torture me if I still
-  remain in this place”, one would go to the forest which lacks water
-  and human habitat. He will go to a forest where there is only mirage
-  and hot sunshine. Alternative explanation – He will go to a forest
-  where there is very hot sunshine.
-- *kumai thinbargaL* – When one is wealthy, he will have assistants to
-  finish any task; the current kings’ servants would say “we will go and
-  destroy them wherever they are; give us the orders” and the kings too
-  will order them to do that and fulfil their needs; so, even in such
-  forests, they will not be spared.
-- *kumaithinbargaL* – will be tortured. They started suffering with
-  dog-bites first.
+- *tham in suvai madavAraip piRar koLLa* – During his regime, such emperor would bring the women folks and wealth of other kingdoms and keep them; as he collected them, some one else would take over later; we have seen this when the town of narakAsura was destroyed \[krishNa came and rescued all the women folks and eventually married them all too\]; proof for this is dhraupathi’s insult in the great assembly, though pANdavas had performed rAjasUya yagya and were prideful before. To have their infinitely enjoyable women grabbed by their enemies.
+- *thAm vittu* – To save their own life, they will themselves carry the luggage of their women-folks and leave them willingly \[at the enemies’ place\].  As said in “*Apadhartham dhanam rakshEth …*” (One should save wealth for emergency situations; even by spending such wealth, one should protect his wives; even at the cost of such wealth and wives, one should save oneself).
+- *vem min* … – Thinking that “The enemy will torture me if I still remain in this place”, one would go to the forest which lacks water and human habitat. He will go to a forest where there is only mirage and hot sunshine. Alternative explanation – He will go to a forest where there is very hot sunshine.
+- *kumai thinbargaL* – When one is wealthy, he will have assistants to finish any task; the current kings’ servants would say “we will go and destroy them wherever they are; give us the orders” and the kings too will order them to do that and fulfil their needs; so, even in such forests, they will not be spared.
+- *kumaithinbargaL* – will be tortured. They started suffering with dog-bites first.
 
 This being the case,
 
-- *sem min* … – Quickly surrender unto the divine husband of [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
-  is adorning reddish shining crown. He has the crown which signifies
-  his ability to fulfil the desires of those who surrender unto him;
-  right next to him, the one who makes him give \[SrI mahAlakshmi\] is
-  also present; the loss \[for the AthmA\] is only due to not reaching
-  there quickly.
-- *ai sErminO* – Though he wants to give his crown to you, you seek out
-  only his divine feet. You expect/accept what is apt for you.
+- *sem min* … – Quickly surrender unto the divine husband of SrI mahAlakshmi who is adorning reddish shining crown. He has the crown which signifies his ability to fulfil the desires of those who surrender unto him; right next to him, the one who makes him give \[SrI mahAlakshmi\] is also present; the loss \[for the AthmA\] is only due to not reaching there quickly.
+- *ai sErminO* – Though he wants to give his crown to you, you seek out only his divine feet. You expect/accept what is apt for you.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. AzhwAr says “Since you may lose even your wife on top of losing your wealth, you take shelter of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), who is the supreme lord of all”.
+Second pAsuram. AzhwAr says “Since you may lose even your wife on top of losing your wealth, you take shelter of emperumAn, the lord of SrI mahAlakshmi, who is the supreme lord of all”.
 
 *uymmin thiRai koNarndhu enRulagANdavar immaiyE*  
 *thammin suvai madavAraip piRar koLLath thAm vittu*  

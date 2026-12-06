@@ -216,25 +216,24 @@ Mātavaṇ, who the giant tusker slew, is my beneficent Lord.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wants to explain the meaning for the name “nArAyaNa” which was cited in the previous pAsuram and mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s partiality towards him.
+Subsequently, AzhwAr wants to explain the meaning for the name “nArAyaNa” which was cited in the previous pAsuram and mercifully explains emperumAn‘s partiality towards him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about the meaning of the term “nArAyaNa” which was cited \[in the previous pAsuram\].
+In the second pAsuram – AzhwAr speaks about the meaning of the term “nArAyaNa” which was cited \[in the previous pAsuram\].
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram. The name “nArAyaNa” became the subject matter as cited in “*nArAyaNAnAlE*” – here [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) ventures into mercifully explaining its meaning.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. The name “nArAyaNa” became the subject matter as cited in “*nArAyaNAnAlE*” – here AzhwAr ventures into mercifully explaining its meaning.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -269,66 +268,31 @@ endhai – is my master who made me fully exist for him
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the name nArAyaNa which means he is the lord of all worlds and is the one who is being revealed by vEdham (which primarily speaks about this name); he is the cause for all activities; he is the activities themselves and he is the result of all such activities; he stood being worshipped and praised by the divine celestial beings, sages and humans; he appeared as krishNa, being the most generous lord, broke the tusk of the elephant named kuvalayApIdam; he revealed to me (that all these aspects which fall under the category of nAra (groups of eternal entities) are his wealth); he is krishNa, Sriya:pathi (lord of SrI mahAlakshmi), my master who made me fully exist for him.
+emperumAn who has the name nArAyaNa which means he is the lord of all worlds and is the one who is being revealed by vEdham (which primarily speaks about this name); he is the cause for all activities; he is the activities themselves and he is the result of all such activities; he stood being worshipped and praised by the divine celestial beings, sages and humans; he appeared as krishNa, being the most generous lord, broke the tusk of the elephant named kuvalayApIdam; he revealed to me (that all these aspects which fall under the category of nAra (groups of eternal entities) are his wealth); he is krishNa, Sriya:pathi (lord of SrI mahAlakshmi), my master who made me fully exist for him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAraNan* – when asked, what is the meaning of nAraNan
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains
-  further\] …
-- *muzhu Ezh ulagukkum nAdhan* – He is the lord of all. What is the
-  authority for that \[How can we validate that\]?
-- *vEdhamayan* – through many statements such as nArAyANa sUktham
-  “*nArAyaNa parambrahma*”
-  ([nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the supreme brahmam), he is explained as sarvaswAmi (lord of all) \[in
-  vEdham\].
-- *kAraNam kirisai karumam ivai mudhalvan* – In all the worlds, he is
-  the controller for all causes \[such as raw-materials – example: five
-  great elements\], results \[the result of such causes – example: the
-  universes\] and activities related to such results \[example: the
-  activities of the residents of universes\]. Also explained as the
-  controller for kriyA sAdhanam \[the three types of causes – nimiththa
-  kAraNam (instrumental cause), upAdhAna kAraNam (raw-material cause)
-  and sahAkArikA karaNam (ancillary cause)\], kriyA \[the activity that
-  arises of such cause\] and the kAryam \[the result of such cause\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAraNan* – when asked, what is the meaning of nAraNan \[AzhwAr explains further\] …
+- *muzhu Ezh ulagukkum nAdhan* – He is the lord of all. What is the authority for that \[How can we validate that\]?
+- *vEdhamayan* – through many statements such as nArAyANa sUktham “*nArAyaNa parambrahma*” (nArAyaNan is the supreme brahmam), he is explained as sarvaswAmi (lord of all) \[in vEdham\].
+- *kAraNam kirisai karumam ivai mudhalvan* – In all the worlds, he is the controller for all causes \[such as raw-materials – example: five great elements\], results \[the result of such causes – example: the universes\] and activities related to such results \[example: the activities of the residents of universes\]. Also explained as the controller for kriyA sAdhanam \[the three types of causes – nimiththa kAraNam (instrumental cause), upAdhAna kAraNam (raw-material cause) and sahAkArikA karaNam (ancillary cause)\], kriyA \[the activity that arises of such cause\] and the kAryam \[the result of such cause\].
 - *endhai* – my father
-- *sIraNangu* – The divine lady named [SrI mahAlakshmi – periya
-  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
-- *sIraNangamarar …* – Alternatively, *sIraNangu* is an adjective for
-  amarar (nithyasUris – eternally free souls) – i.e., those nithyasUris
-  who have divine qualities. Thus irrespective of being insignificant
-  individuals of this material realm or nithyasUris who have auspicious
-  qualities and divine nature, everyone accepts his supremacy and
-  praises him; such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the most generous person who broke the tusk of the elephant named
-  kuvalayApIdam as explained in SrIvishNu purANam “*… na samam
-  yudhdhamithyAhu:…* ” (this is not a fair battle between SrI rAma who
-  is positioned on the ground and the rAkshasas who are positioned in
-  their chariots).
-- *en mAdhavanE* – the aspect of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  \[husband of SrI mahAlakshmi\] which won him over me.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “[SrIman
-  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  my lord”.
+- *sIraNangu* – The divine lady named SrI mahAlakshmi – periya pirAttiyAr.
+- *sIraNangamarar …* – Alternatively, *sIraNangu* is an adjective for amarar (nithyasUris – eternally free souls) – i.e., those nithyasUris who have divine qualities. Thus irrespective of being insignificant individuals of this material realm or nithyasUris who have auspicious qualities and divine nature, everyone accepts his supremacy and praises him; such emperumAn is the most generous person who broke the tusk of the elephant named kuvalayApIdam as explained in SrIvishNu purANam “*… na samam yudhdhamithyAhu:…* ” (this is not a fair battle between SrI rAma who is positioned on the ground and the rAkshasas who are positioned in their chariots).
+- *en mAdhavanE* – the aspect of emperumAn \[husband of SrI mahAlakshmi\] which won him over me. AzhwAr is saying “SrIman nArAyaNan is my lord”.
 </details>
 </details>
 </details>

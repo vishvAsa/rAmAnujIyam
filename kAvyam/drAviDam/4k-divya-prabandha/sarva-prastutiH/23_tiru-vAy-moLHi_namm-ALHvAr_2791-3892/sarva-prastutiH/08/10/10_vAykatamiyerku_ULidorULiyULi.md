@@ -173,25 +173,24 @@ The Āḻvār is very keen that such an ardent desire to serve the one that stan
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Both my associates and I should get this result \[of bhAgavatha SEshathvam (servitude towards devotees)\]”.
+In the tenth pAsuram, AzhwAr says “Both my associates and I should get this result \[of bhAgavatha SEshathvam (servitude towards devotees)\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,72 +224,41 @@ vAykka – should occur.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) enslaved me by the showing his attractive, great, physical beauty of his divine form having the complexion of kAyAm (a dark purple coloured) flower, four divine shoulders and his divine hand having the attractive, divine chakra; for my associates and I, the servitors who are enjoying such lord without any separation, are my lords; it should occur for me to be in the clan which engage in service exclusively for them and to be in the praiseworthy act of pursuing them even in the intermediary kalpas which occur in every mahA kalpa.
+emperumAn enslaved me by the showing his attractive, great, physical beauty of his divine form having the complexion of kAyAm (a dark purple coloured) flower, four divine shoulders and his divine hand having the attractive, divine chakra; for my associates and I, the servitors who are enjoying such lord without any separation, are my lords; it should occur for me to be in the clan which engage in service exclusively for them and to be in the praiseworthy act of pursuing them even in the intermediary kalpas which occur in every mahA kalpa.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vAykka thamiyERku* – For me who has no simile due to being immersed
-  in the ultimate state of purushArtham (goal), I should get this result
-  only.
-- *Uzhi thORUzhi Uzhi* – Forever, without a break, this is the goal, as
-  long as the AthmA exists.
-- *mA kAyAm pU …* – He made me totally exist for him by showing his
-  beautiful kAyAm flower like divine form, divine shoulders which
-  resemble a well branched out kaRpaka (celestial) tree, and the divine
-  chakra which resemble a blossomed kaRpaka flower.
-- *nIkkam illA adiyAr* – When
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  plans to separate, as seen in SrI rAmAyaNam ayOdhyA kANdam 31.22
-  “*kurushva mAm*” (lakhsmaNa to SrI rAma – You should make me follow
-  you \[otherwise I will not be able to live\]), such devotees who are
-  the ultimate ones in being unable to separate from him, are my lords.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is starting
-  with those who were explained in previous pAsuram as “*adiyAr adiyAr
-  adiyAr*“. [thiruvAimozhi
-  8.10.2](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-2-viyan-muvulagu/)
-  “*sayamE adimai thalai ninRAr”* (serving without any expectaion) are
-  those who are like SrI bharathAzhwAn \[who acted for the pleasure of
-  SrI rAma exclusively\]. thiruvAimozhi 8.10.9 “*kOdhil adiyAr*”
-  (blemishless servitors) are those who are like SrI SathrugnAzhwAn
-  \[who did not indulge in rAma bhakthi\]. *nIkkam illA adiyAr*
-  (inseparable servitors) are those who are like iLaiya perumAL
-  \[lakshmaNa, who served without separating from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
-- *avarkkE kudigaLAy* – Instead of being irukaraiyar (those who hold on
-  to emperumAn and devotees), it is apt to be as said in “*nachEth
-  rAmAnujEth EshA chathurA chathuraksharI \| kAmavasthAm prapadhyanthE
-  janthavO hanthamAdhruSa: \|\|*” (If this great, four-lettered manthra
-  of rAmAnuja is not there, I don’t know the most fallen state persons
-  like me will reach).
-- *avarkkE …* – Let this good order of being exclusively devoted to them
-  occur for us (my associates and I).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAykka thamiyERku* – For me who has no simile due to being immersed in the ultimate state of purushArtham (goal), I should get this result only.
+- *Uzhi thORUzhi Uzhi* – Forever, without a break, this is the goal, as long as the AthmA exists.
+- *mA kAyAm pU …* – He made me totally exist for him by showing his beautiful kAyAm flower like divine form, divine shoulders which resemble a well branched out kaRpaka (celestial) tree, and the divine chakra which resemble a blossomed kaRpaka flower.
+- *nIkkam illA adiyAr* – When emperumAn plans to separate, as seen in SrI rAmAyaNam ayOdhyA kANdam 31.22 “*kurushva mAm*” (lakhsmaNa to SrI rAma – You should make me follow you \[otherwise I will not be able to live\]), such devotees who are the ultimate ones in being unable to separate from him, are my lords. AzhwAr is starting with those who were explained in previous pAsuram as “*adiyAr adiyAr adiyAr*“. thiruvAimozhi 8.10.2 “*sayamE adimai thalai ninRAr”* (serving without any expectaion) are those who are like SrI bharathAzhwAn \[who acted for the pleasure of SrI rAma exclusively\]. thiruvAimozhi 8.10.9 “*kOdhil adiyAr*” (blemishless servitors) are those who are like SrI SathrugnAzhwAn \[who did not indulge in rAma bhakthi\]. *nIkkam illA adiyAr* (inseparable servitors) are those who are like iLaiya perumAL \[lakshmaNa, who served without separating from emperumAn\].
+- *avarkkE kudigaLAy* – Instead of being irukaraiyar (those who hold on to emperumAn and devotees), it is apt to be as said in “*nachEth rAmAnujEth EshA chathurA chathuraksharI \| kAmavasthAm prapadhyanthE janthavO hanthamAdhruSa: \|\|*” (If this great, four-lettered manthra of rAmAnuja is not there, I don’t know the most fallen state persons like me will reach).
+- *avarkkE …* – Let this good order of being exclusively devoted to them occur for us (my associates and I).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Both my associates and I should get this result \[of bhAgavatha SEshathvam (servitude towards devotees)\]”.
+Tenth pAsuram. AzhwAr says “Both my associates and I should get this result \[of bhAgavatha SEshathvam (servitude towards devotees)\]”.
 
 *vAykka thamiyERku Uzhi thORUzhi Uzhi mAkAyAm*  
 *pUk koL mEni nAngu thOL pon Azhik kai en ammAn*  
 *nIkkam illA adiyAr tham adiyAr adiyAr adiyAr em*  
 *kOkkaL avarkkE kudigaLAych chellum nalla kOtpAdE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) enslaved me by showing his attractive, great, physical beauty of his divine form having the complexion of kAyAm (a dark purple coloured) flower, four divine shoulders and his divine hand having the attractive, divine chakra; for my associates and me, the servitors who are enjoying such lord without any separation, are our lords; it should occur for me to be in the clan which engages in service exclusively for them and to be in the praiseworthy act of pursuing them even in the intermediary kalpas which occur in every mahA kalpa.
+emperumAn enslaved me by showing his attractive, great, physical beauty of his divine form having the complexion of kAyAm (a dark purple coloured) flower, four divine shoulders and his divine hand having the attractive, divine chakra; for my associates and me, the servitors who are enjoying such lord without any separation, are our lords; it should occur for me to be in the clan which engages in service exclusively for them and to be in the praiseworthy act of pursuing them even in the intermediary kalpas which occur in every mahA kalpa.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

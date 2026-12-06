@@ -217,25 +217,24 @@ Even if Brahmā who is relatively superior to Śiva, attempted to sing the Lord�
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers brahmA who has ubhaya bhAvanA \[both karma bhAvanA – engaging in worldly activities and brahma bhAvanA – engaging in meditation etc upon bhagavAn\] as good as vanaspathi (plant) and says “if there were a greatly wise brahmA who has ultimate intelligence and even if he praises you, that will only conceal your greatness”.
+In the eighth pAsuram – AzhwAr considers brahmA who has ubhaya bhAvanA \[both karma bhAvanA – engaging in worldly activities and brahma bhAvanA – engaging in meditation etc upon bhagavAn\] as good as vanaspathi (plant) and says “if there were a greatly wise brahmA who has ultimate intelligence and even if he praises you, that will only conceal your greatness”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even if brahmA becomes reformed to have ultimate knowledge and starts praising you, would your radiance not be concealed \[by that\]?”.
+Subsequently, AzhwAr says “even if brahmA becomes reformed to have ultimate knowledge and starts praising you, would your radiance not be concealed \[by that\]?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram. Some explain this as – In previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that “those dhEvathAs starting with rudhra cannot praise [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)” and in this pAsuram, he says “even if brahmA who is the father of rudhra praised you, that will only cause you disgrace”. bhattar mercifully explains this as –  Even brahmA was included in previous pAsuram. Here, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “instead of this brahmA who has ubhaya bhAvanA, if there is a brahmA who is fully engaged with brahma bhAvanA alone, even his praising will lead to blemish for your highness”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. Some explain this as – In previous pAsuram, AzhwAr said that “those dhEvathAs starting with rudhra cannot praise emperumAn” and in this pAsuram, he says “even if brahmA who is the father of rudhra praised you, that will only cause you disgrace”. bhattar mercifully explains this as –  Even brahmA was included in previous pAsuram. Here, AzhwAr is saying “instead of this brahmA who has ubhaya bhAvanA, if there is a brahmA who is fully engaged with brahma bhAvanA alone, even his praising will lead to blemish for your highness”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -267,75 +266,25 @@ Oh one who has a divine form which is devoid of any blemishes and that is in the
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAsUNAch chudar udambAy* – Since you are being the opposite of
-  defects, being in the mode of sudhdha sathva (pure goodness), you are
-  having infinitely radiant divine form.
-- *malarAdhu kuviyAdhu* – He is as said in periya thirumozhi 7.10.1
-  “*arumbinai alarai*” (sprouting flower); As said in “*yuvAkumAra:*”
-  (youth and adolescent), he would manifest both states at the same
-  time. Also explained as said in SrIvishNu purANam 1.2.1
-  “*sadhaikarUparUpAya*” (having a divine form which matches his divine
-  nature), he would neither have growth or decay.
-- *mAsUNA gyAnamAy* – You who is having knowledge which cannot become
-  blemished due to a particular reason \[karma\]. *malarAdhu kuviyAdhu*
-  (expansion/contraction) is applicable to both his divine form (before
-  the phrase) and his knowledge (after the phrase). His divine form does
-  not acquire expansion/contraction as in the case of the changes that
-  manifest in the bodies of samsAris (bound souls) which are acquired by
-  their karma \[bodies -\> achith – matter – goes through changes to its
-  nature itself\]; nor his knowledge goes through changes like in the
-  case of samsAris whose knowledge expands/contracts \[chith – souls –
-  does not change itself, but its knowledge expands/contracts\] \[Thus,
-  it is established that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is changeless both in his nature and qualities and hence he is
-  different from both
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)\].
-- *muzhudhumAy* – having all other qualities which are not explicitly
-  highlighted here.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAsUNAch chudar udambAy* – Since you are being the opposite of defects, being in the mode of sudhdha sathva (pure goodness), you are having infinitely radiant divine form.
+- *malarAdhu kuviyAdhu* – He is as said in periya thirumozhi 7.10.1 “*arumbinai alarai*” (sprouting flower); As said in “*yuvAkumAra:*” (youth and adolescent), he would manifest both states at the same time. Also explained as said in SrIvishNu purANam 1.2.1 “*sadhaikarUparUpAya*” (having a divine form which matches his divine nature), he would neither have growth or decay.
+- *mAsUNA gyAnamAy* – You who is having knowledge which cannot become blemished due to a particular reason \[karma\]. *malarAdhu kuviyAdhu* (expansion/contraction) is applicable to both his divine form (before the phrase) and his knowledge (after the phrase). His divine form does not acquire expansion/contraction as in the case of the changes that manifest in the bodies of samsAris (bound souls) which are acquired by their karma \[bodies -\> achith – matter – goes through changes to its nature itself\]; nor his knowledge goes through changes like in the case of samsAris whose knowledge expands/contracts \[chith – souls – does not change itself, but its knowledge expands/contracts\] \[Thus, it is established that bhagavAn is changeless both in his nature and qualities and hence he is different from both chith and achith\].
+- *muzhudhumAy* – having all other qualities which are not explicitly highlighted here.
 - *muzhudhumAy* – his state of being the soul of the entire creation.
-- *muzhudhu iyanRAy* – This is re-establishing the same concept that was
-  highlighted in  [thiruvAimozhi
-  3.1.5](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-5-varundhadha/)
-  “*varambinRi muzhudhiyanRAy*“, one who controls everything \[by being
-  the antharyAmi (in-dwelling super soul\].
-- *mAsUNA …* – As said in varAha purANam “*chathurmukAyu: …*” (If there
-  is some one who has the life span of brahmA with crores of faces and
-  very pure mind, we are not sure if he can explain 1/10000th of your
-  qualities. Oh supreme among Gods! kindly show your mercy”, even if
-  there is such a brahmA who is the leader of dhEvathAs, his praises
-  would also cause blemish only to you. Only
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) perform
-  mangaLASAsanam knowing his greatness. A brahmA who has no blemishes
-  should be created. This is what is implied by “*uthprEkshithanAna
-  brahmA*” (an invented brahmA). Here, for the brahmA, at the end of his
-  life, his knowledge will end too; for this \[invented\] brahmA, there
-  should be no such defect. Since “*kOla*” (decoration) is seen as an
-  adjective for “*vazhippadugai”* (praising/worshipping), it relates to
-  the knowledge \[that is used to praise\]. If such brahmA praises you,
-  the radiance of your divine feet that does not get reduced by the
-  touch of anything else, will that not become minimized when considered
-  “are his divine feet only as great as explained by brahmA \[instead of
-  knowing their unlimited greatness\]?”. Due to his nature of servitude,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “*una pAdham*” (your feet) instead of “*un thirumEni*” (your divine
-  form).
+- *muzhudhu iyanRAy* – This is re-establishing the same concept that was highlighted in  thiruvAimozhi 3.1.5 “*varambinRi muzhudhiyanRAy*“, one who controls everything \[by being the antharyAmi (in-dwelling super soul\].
+- *mAsUNA …* – As said in varAha purANam “*chathurmukAyu: …*” (If there is some one who has the life span of brahmA with crores of faces and very pure mind, we are not sure if he can explain 1/10000th of your qualities. Oh supreme among Gods! kindly show your mercy”, even if there is such a brahmA who is the leader of dhEvathAs, his praises would also cause blemish only to you. Only AzhwArs perform mangaLASAsanam knowing his greatness. A brahmA who has no blemishes should be created. This is what is implied by “*uthprEkshithanAna brahmA*” (an invented brahmA). Here, for the brahmA, at the end of his life, his knowledge will end too; for this \[invented\] brahmA, there should be no such defect. Since “*kOla*” (decoration) is seen as an adjective for “*vazhippadugai”* (praising/worshipping), it relates to the knowledge \[that is used to praise\]. If such brahmA praises you, the radiance of your divine feet that does not get reduced by the touch of anything else, will that not become minimized when considered “are his divine feet only as great as explained by brahmA \[instead of knowing their unlimited greatness\]?”. Due to his nature of servitude, AzhwAr is saying “*una pAdham*” (your feet) instead of “*un thirumEni*” (your divine form).
 </details>
 </details>
 </details>

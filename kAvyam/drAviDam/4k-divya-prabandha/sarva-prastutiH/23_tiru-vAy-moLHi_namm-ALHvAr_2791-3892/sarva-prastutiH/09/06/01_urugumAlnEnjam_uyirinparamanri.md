@@ -179,25 +179,24 @@ The Āḻvār wants to know how to stem the on-rush of his Godlove and the resul
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart breaks greatly every time I think about the amazing interaction of emperumAn in thirukkAtkarai”.
+In the first pAsuram, AzhwAr says “My heart breaks greatly every time I think about the amazing interaction of emperumAn in thirukkAtkarai”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -227,74 +226,30 @@ Every time I think about the very amazing qualities such as saundharya, Seela et
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *urugumAl nenjam* – The heart which is the first tool for enjoyment is
-  breaking down. One needs the heart to enjoy and to become satisfied
-  with such enjoyment. Just as a \[supporting\] boat capsizes on entry
-  into the river for a person who sets out to swim, the heart which is
-  the entry point for enjoyment, breaks down. The heart is required for
-  AzhwAr to say as in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*thozhudhezhu*” (worship and rise) and in [thiruvAimozhi
-  1.10.6](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-6-niyum-nanum/)
-  “*nIyum nAnum innEr niRkil*” (when both of us stand in this manner
-  without rejecting his favour). He \[emperumAn\] does not understand
-  that he should create the partner for union! He is not thinking that
-  two persons are required for a union!
-- *uyirin param anRip perugumAl vEtkaiyum* – The affection grew so much
-  that the AthmA could not bear it. Oh dear! The affection is not
-  limited to the atomic size of this AthmA, but it keeps growing like a
-  flood.
-- *Al* – Indicates the greatness of the anguish. AzhwAr is saying
-  “*nenjam urugumAl, vEtkaiyum perugumAl*” to highlight the
-  uncontrollable anguish.
-- *en seygEn* – Should I stop the heart from breaking? Should I stop the
-  affection from growing? Or shall I avoid his qualities which are the
-  cause for these?
-- *thoNdanEn* – Shall I eliminate my desire which is the cause for such
-  breaking of the heart and increasing of affection? The desire is not
-  letting me withdraw saying that he is beyond us, and his greatness is
-  not letting me forget him and survive.
-- *theru ellAm kAvi kamazh* – AzhwAr is highlighting the reason for his
-  heart break and increase in affection.
-- *theru ellAm* – Not limiting to main streets, the fragrance of red
-  lily is present everywhere in smaller lanes as well as main streets.
-  \[Alternative explanation\] Since the ponds are present in every part
-  of the town, both inside and outside are equally very fragrant. The
-  fragrance of red lily in the streets and “*sarvagandha:*” (root of all
-  fragrance) is inside.
-- *thirukkAtkarai maruviya* – With this, the greatness over parathvam
-  (his presence in paramapadhdma) and avathAram (incarnations) is
-  explained. parathvam is too far away; \[vibhava\] avathAram is limited
-  by time \[but archAvathAram is eternal\].
-- *mAyan* – One who can drive others crazy with his beauty, simplicity
-  etc.
-- *mAyam* – His interaction while being together. He interacted with
-  AzhwAr as a needy person will interact with a generous, rich person.
-- *ninaidhoRE* – While thinking about the town, while thinking about the
-  beauty and while thinking about his simplicity of behaving as if he
-  does not have an abode and beauty.
-- *ninaidhoRum* – How long did he think? How long he avoided thinking?
-  emperumAn is capable of giving enjoyment to millions of contradictory
-  entities; AzhwAr is capable of enjoying a single quality of emperumAn
-  forever, immersing fully every moment in that quality as if it is
-  fresh every time; he says in [thiruvAimozhi
-  2.5.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-4-epporulum-thanay/)
-  “*appozhudhaikku appozhudhu en ArAvamudham*” (every moment, emperumAn
-  is like infinitely relishable nectar).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *urugumAl nenjam* – The heart which is the first tool for enjoyment is breaking down. One needs the heart to enjoy and to become satisfied with such enjoyment. Just as a \[supporting\] boat capsizes on entry into the river for a person who sets out to swim, the heart which is the entry point for enjoyment, breaks down. The heart is required for AzhwAr to say as in thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise) and in thiruvAimozhi 1.10.6 “*nIyum nAnum innEr niRkil*” (when both of us stand in this manner without rejecting his favour). He \[emperumAn\] does not understand that he should create the partner for union! He is not thinking that two persons are required for a union!
+- *uyirin param anRip perugumAl vEtkaiyum* – The affection grew so much that the AthmA could not bear it. Oh dear! The affection is not limited to the atomic size of this AthmA, but it keeps growing like a flood.
+- *Al* – Indicates the greatness of the anguish. AzhwAr is saying “*nenjam urugumAl, vEtkaiyum perugumAl*” to highlight the uncontrollable anguish.
+- *en seygEn* – Should I stop the heart from breaking? Should I stop the affection from growing? Or shall I avoid his qualities which are the cause for these?
+- *thoNdanEn* – Shall I eliminate my desire which is the cause for such breaking of the heart and increasing of affection? The desire is not letting me withdraw saying that he is beyond us, and his greatness is not letting me forget him and survive.
+- *theru ellAm kAvi kamazh* – AzhwAr is highlighting the reason for his heart break and increase in affection.
+- *theru ellAm* – Not limiting to main streets, the fragrance of red lily is present everywhere in smaller lanes as well as main streets. \[Alternative explanation\] Since the ponds are present in every part of the town, both inside and outside are equally very fragrant. The fragrance of red lily in the streets and “*sarvagandha:*” (root of all fragrance) is inside.
+- *thirukkAtkarai maruviya* – With this, the greatness over parathvam (his presence in paramapadhdma) and avathAram (incarnations) is explained. parathvam is too far away; \[vibhava\] avathAram is limited by time \[but archAvathAram is eternal\].
+- *mAyan* – One who can drive others crazy with his beauty, simplicity etc.
+- *mAyam* – His interaction while being together. He interacted with AzhwAr as a needy person will interact with a generous, rich person.
+- *ninaidhoRE* – While thinking about the town, while thinking about the beauty and while thinking about his simplicity of behaving as if he does not have an abode and beauty.
+- *ninaidhoRum* – How long did he think? How long he avoided thinking? emperumAn is capable of giving enjoyment to millions of contradictory entities; AzhwAr is capable of enjoying a single quality of emperumAn forever, immersing fully every moment in that quality as if it is fresh every time; he says in thiruvAimozhi 2.5.4 “*appozhudhaikku appozhudhu en ArAvamudham*” (every moment, emperumAn is like infinitely relishable nectar).
 </details>
 </details>
 </details>

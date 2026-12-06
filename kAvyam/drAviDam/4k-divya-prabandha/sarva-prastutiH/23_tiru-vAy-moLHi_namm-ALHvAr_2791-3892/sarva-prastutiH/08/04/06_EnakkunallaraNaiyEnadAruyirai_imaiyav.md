@@ -192,25 +192,24 @@ Which means:
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having such great nature which cannot be understood even by himself, he is all kinds of relatives for nithyasUris, he is mercifully resting in thiruppARkadal (kshIrAbdhi – milk ocean) as the refuge for brahmA et al; I got to see such emperumAn in thiruchchiRRARu in thiruchchengunRUr which is safe, to not fear thinking ‘what will happen to him?’
+In the sixth pAsuram, AzhwAr says “emperumAn is having such great nature which cannot be understood even by himself, he is all kinds of relatives for nithyasUris, he is mercifully resting in thiruppARkadal (kshIrAbdhi – milk ocean) as the refuge for brahmA et al; I got to see such emperumAn in thiruchchiRRARu in thiruchchengunRUr which is safe, to not fear thinking ‘what will happen to him?’
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -235,7 +234,7 @@ aRivu ariyAnai – difficult to know
 thadam – expansive  
 kadal – in the ocean  
 paLLi – mercifully resting  
-ammAnai – [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+ammAnai – sarvESvara  
 manam – in the heart  
 koL – held  
 sIr – having qualities of bhagavAn  
@@ -243,7 +242,7 @@ mU Ayiravar – three thousand
 vaN – having wealth of knowledge etc  
 sivanum – rudhra  
 ayanum – brahmA  
-thAnum – himself (who is [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+thAnum – himself (who is sarvESvara)  
 oppAr – to match (each one of them is capable of the creation etc of the universe)  
 vAzh – being the abode where they have wonderful life (of being engaged in bhagavath anubhavam and not having interest in activities such as creation etc as said in brahma sUthram “*jagath vyApAra varjanam*“)  
 ganam – density  
@@ -257,71 +256,32 @@ kaNdEn – got to see.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-I got to see [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who is the refuge for me to remain fearless, who is my sustenance, who is the father and mother for the nithyasUris, whose greatness is difficult even for himself to know, and who is mercifully resting in the expansive ocean, who is in the distinguished abode of thiruchchiRRARu in thicuchchengunRUr, which has dense, firm mansions, and whose qualities are held in the hearts of three thousand persons who are having wealth of knowledge etc, and are a match to rudhra, brahmA and himself and are having wonderful life in this divine abode.
+I got to see sarvESvara, who is the refuge for me to remain fearless, who is my sustenance, who is the father and mother for the nithyasUris, whose greatness is difficult even for himself to know, and who is mercifully resting in the expansive ocean, who is in the distinguished abode of thiruchchiRRARu in thicuchchengunRUr, which has dense, firm mansions, and whose qualities are held in the hearts of three thousand persons who are having wealth of knowledge etc, and are a match to rudhra, brahmA and himself and are having wonderful life in this divine abode.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enakku nal araNE* – One who became a refuge which removes the fear
-  for me who fears for matters as explained in thaiththirIya upanishath
-  Anandhavalli “… *athasO bhayangathO bhavathi*” (when he attains
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with devotion to be without fear for samsAram, he gets rid of fear of
-  samsAram).
-- *enadhu Ar uyirai* – One who became my sustainer by manifesting his
-  protection.
-- *imaiyavar thandhai thAy thannai* – One who is all kinds of relatives
-  for the nithyasUris who fear for emperumAn unnecessarily. It is said
-  in [thiruppallANdu
-  12](https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-12-pallandu-enru/)
-  “*sUzhndhirundhu Eththuvar pallANdE*” (In paramapadham, everyone will
-  surround him and perform mangaLASAsanam\[wishing well\] for him).
-- *thanakkum than thanmai aRivariyAnai* – Even for the naturally
-  omniscient
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  his glories cannot be comprehended. To start with there is no scope
-  for fear; only if one can comprehend someone can they trouble that
-  person.
-- *thadam kadal paLLi ammAnai* – One who mercifully rested in
-  thiruppARkadal, for the SvEtha dhvIpa residents to take shelter of
-  him, to destroy demons such as madhu kaitabha et al and to let brahmA
-  et al care for him.
-- *manak koL mU Ayiravar* – There are three thousand brAhmaNas who
-  behold bhagavAn’s qualities in their heart and unnecessarily fear for
-  his safety thinking “what is going to happen to such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with great qualities?” Even the brAhmaNas of this town are of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nature;
-  they are similar to the great sage SrI bharathwAja muni as said in SrI
-  rAmAyaNam yudhdha kANdam 127.1 “*vavandhEni yathO munim*” (SrI rAma
-  who is having his mind, speech and action in harmony, worshipped SrI
-  bharathwAja muni). SrI bhathwAja bhagavAn was constantly fearing for
-  their \[SrI rAma, sIthA and lakshmaNa\] safety as soon as they left
-  him, until they came back after killing rAvaNa.
-- *vaN sivanum ayanum thAnum oppAr vAzh* – They are all individually
-  capable of performing the duties of brahmA, rudhra and vishNu. This is
-  the greatness of these brAhmaNas over the three main deities.
-- *kanak koL thiN mAdam* – Even they are extraneous as the fortified
-  town itself will deter anyone from entering.
-- *thiruchchiRRARu adhanuL kaNdEnE* – As one’s fear removed inside the
-  place where such fear existed, there is an abode which makes us feel
-  fearless within this samsAram (material realm) – I got to see
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  there.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enakku nal araNE* – One who became a refuge which removes the fear for me who fears for matters as explained in thaiththirIya upanishath Anandhavalli “… *athasO bhayangathO bhavathi*” (when he attains emperumAn with devotion to be without fear for samsAram, he gets rid of fear of samsAram).
+- *enadhu Ar uyirai* – One who became my sustainer by manifesting his protection.
+- *imaiyavar thandhai thAy thannai* – One who is all kinds of relatives for the nithyasUris who fear for emperumAn unnecessarily. It is said in thiruppallANdu 12 “*sUzhndhirundhu Eththuvar pallANdE*” (In paramapadham, everyone will surround him and perform mangaLASAsanam\[wishing well\] for him).
+- *thanakkum than thanmai aRivariyAnai* – Even for the naturally omniscient emperumAn, his glories cannot be comprehended. To start with there is no scope for fear; only if one can comprehend someone can they trouble that person.
+- *thadam kadal paLLi ammAnai* – One who mercifully rested in thiruppARkadal, for the SvEtha dhvIpa residents to take shelter of him, to destroy demons such as madhu kaitabha et al and to let brahmA et al care for him.
+- *manak koL mU Ayiravar* – There are three thousand brAhmaNas who behold bhagavAn’s qualities in their heart and unnecessarily fear for his safety thinking “what is going to happen to such emperumAn with great qualities?” Even the brAhmaNas of this town are of AzhwAr‘s nature; they are similar to the great sage SrI bharathwAja muni as said in SrI rAmAyaNam yudhdha kANdam 127.1 “*vavandhEni yathO munim*” (SrI rAma who is having his mind, speech and action in harmony, worshipped SrI bharathwAja muni). SrI bhathwAja bhagavAn was constantly fearing for their \[SrI rAma, sIthA and lakshmaNa\] safety as soon as they left him, until they came back after killing rAvaNa.
+- *vaN sivanum ayanum thAnum oppAr vAzh* – They are all individually capable of performing the duties of brahmA, rudhra and vishNu. This is the greatness of these brAhmaNas over the three main deities.
+- *kanak koL thiN mAdam* – Even they are extraneous as the fortified town itself will deter anyone from entering.
+- *thiruchchiRRARu adhanuL kaNdEnE* – As one’s fear removed inside the place where such fear existed, there is an abode which makes us feel fearless within this samsAram (material realm) – I got to see emperumAn there.
 </details>
 </details>
 </details>

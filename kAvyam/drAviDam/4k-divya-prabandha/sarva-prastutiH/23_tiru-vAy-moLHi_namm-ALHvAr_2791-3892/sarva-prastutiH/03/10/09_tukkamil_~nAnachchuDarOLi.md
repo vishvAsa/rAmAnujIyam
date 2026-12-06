@@ -224,25 +224,24 @@ It is only the Omnipotent Lord who can achieve the seemingly impossible and blen
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I who enjoyed the ultimately amazing vatathaLaSAyi ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) lying in banyan tree leaf during total deluge), have no weakness”. It can also be said that AzhwAr is meditating upon total deluge.
+In ninth pAsuram – AzhwAr says “I who enjoyed the ultimately amazing vatathaLaSAyi (emperumAn lying in banyan tree leaf during total deluge), have no weakness”. It can also be said that AzhwAr is meditating upon total deluge.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I who am surrendered to emperumAn who is the protector in all manner and who is the companion when in danger,  have not weakness”.
+Subsequently, AzhwAr says “I who am surrendered to emperumAn who is the protector in all manner and who is the companion when in danger,  have not weakness”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -263,8 +262,8 @@ vikirutham seydhu – performs \[wondrous\] activities (to make others think of 
 nakka pirAnOdu – rudhra who has directions as cloth (naked) and who considers himself to be supreme  
 ayan – brahmA who is popularly known as aja (who is creator of such rudhra)  
 mudhalAga – starting with  
-ellArum – every [chEthana (sentient being)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
-evaiyum – [achEthana (insentient objects)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)  
+ellArum – every chEthana (sentient being)  
+evaiyum – achEthana (insentient objects)  
 okka – without any difference  
 thannuL odunga – to have them rest in a small portion inside him  
 vizhunga vallAnai – one who has the power to protect them by swallowing them  
@@ -275,52 +274,28 @@ ilan – do not have.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having knowledge without any trace of sorrow; he is having a very radiant divine form; he is greater than all, decorated with thiruththuzhAy (thuLasi) garland, with  greatly excellent multifarious amazing abilities, accepts forms that are dear to him and performs \[wondrous\] activities. Not only that, he has the power to protect by swallowing all sentient beings starting with rudhra who has directions as cloth (naked) and who considers himself to be supreme, brahmA who is popularly known as aja and insentient beings without any difference to have them rest in a small portion inside him. Having attained such emperumAn, I do not have any weakness (loss of strength).
+emperumAn is having knowledge without any trace of sorrow; he is having a very radiant divine form; he is greater than all, decorated with thiruththuzhAy (thuLasi) garland, with  greatly excellent multifarious amazing abilities, accepts forms that are dear to him and performs \[wondrous\] activities. Not only that, he has the power to protect by swallowing all sentient beings starting with rudhra who has directions as cloth (naked) and who considers himself to be supreme, brahmA who is popularly known as aja and insentient beings without any difference to have them rest in a small portion inside him. Having attained such emperumAn, I do not have any weakness (loss of strength).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *dhukkam il* … – sarvESvara who is having knowledge which is opposite
-  to all defects, infinitely radiant form and decorated with
-  thiruththuzhAy (thuLasi) garland which matches such beautiful form.
-  alangal – garland.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dhukkam il* … – sarvESvara who is having knowledge which is opposite to all defects, infinitely radiant form and decorated with thiruththuzhAy (thuLasi) garland which matches such beautiful form. alangal – garland.
 - *mikka* … – with unlimited multifarious amazing abilities
-- *vENdum uruvu koNdu vikirutham seydhu* – Accepting the forms that he
-  desires and engaging in wondrous activities. That is – explaining the
-  agatitha gatanA sAmarthyam (making the impossible happen) such as
-  accepting a small form, swallowing the big worlds and resting in a
-  banyan leaf.
-- *nakka pirAn* … –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is sarva rakshaka (protector of all) who has the ability to place all
-  chEthana and achEthana to save them from praLaya (total deluge).
-  chEthanas include rudhra who is popularly known as a favourer for his
-  devotees, brahmA who has the fame of being the father of such rudhra.
-  “*odunga vizhungugai*” means – as said in periya thirumozhi 11.5.3
-  “*EzhulaguNdum idam udaiththu*” (there is lot of space in his stomach
-  even after consuming all the worlds), the worlds settling down nicely
-  instead of appearing like cluster fig strung in a stick (without any
-  sequence/match). Such emperumAn …
-- *peRRu onRum thaLarvilanE* – Do I have any sorrow after taking shelter
-  of sarvaSakthi (omnipotent lord) without any expectation? During
-  naimiththika praLayam (partial deluge), since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  protects the 3 worlds which are to be protected by the dhEvathAs, he
-  is the real protector of all (including those dhEvathAs).
+- *vENdum uruvu koNdu vikirutham seydhu* – Accepting the forms that he desires and engaging in wondrous activities. That is – explaining the agatitha gatanA sAmarthyam (making the impossible happen) such as accepting a small form, swallowing the big worlds and resting in a banyan leaf.
+- *nakka pirAn* … – emperumAn who is sarva rakshaka (protector of all) who has the ability to place all chEthana and achEthana to save them from praLaya (total deluge). chEthanas include rudhra who is popularly known as a favourer for his devotees, brahmA who has the fame of being the father of such rudhra. “*odunga vizhungugai*” means – as said in periya thirumozhi 11.5.3 “*EzhulaguNdum idam udaiththu*” (there is lot of space in his stomach even after consuming all the worlds), the worlds settling down nicely instead of appearing like cluster fig strung in a stick (without any sequence/match). Such emperumAn …
+- *peRRu onRum thaLarvilanE* – Do I have any sorrow after taking shelter of sarvaSakthi (omnipotent lord) without any expectation? During naimiththika praLayam (partial deluge), since emperumAn protects the 3 worlds which are to be protected by the dhEvathAs, he is the real protector of all (including those dhEvathAs).
 </details>
 </details>
 </details>

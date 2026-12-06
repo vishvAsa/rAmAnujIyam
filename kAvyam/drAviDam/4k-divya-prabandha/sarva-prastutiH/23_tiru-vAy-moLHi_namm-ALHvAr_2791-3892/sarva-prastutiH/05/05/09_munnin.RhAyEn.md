@@ -175,25 +175,24 @@ The mates and the elders would want the Nāyakī to keep indoors, consistent wit
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) has entered my heart with all his beauty and never leaves there even for a moment so that I don’t forget him”.
+In the ninth pAsuram, parAnguSa nAyaki says “nambi has entered my heart with all his beauty and never leaves there even for a moment so that I don’t forget him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -208,7 +207,7 @@ annaiyarum – mothers (who seek out the well-being)
 munidhir – were angry \[on me\];  
 mannum – firmly rooted  
 mAdam – having mansions  
-thirukkuRungudi nambiyai – thirukkuRungudi [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
 nAn – I (who am setting out to go without caring for my femininity)  
 kaNda pin – after seeing  
 senni – on the head  
@@ -230,71 +229,49 @@ kazhiyAn – is not leaving
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Friends and mothers are angry at me saying that I am standing in front; after seeing [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) of thirukkuRungudi which is having firmly rooted tall mansions, he came with his tall divine crown on the head and countless ornaments, being infinitely enjoyable like sugar, milk and nectar, into my heart and is not leaving \[from there\].
+Friends and mothers are angry at me saying that I am standing in front; after seeing nambi of thirukkuRungudi which is having firmly rooted tall mansions, he came with his tall divine crown on the head and countless ornaments, being infinitely enjoyable like sugar, milk and nectar, into my heart and is not leaving \[from there\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mun ninRAy enRu* – It seems that [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) has not even
-  stood in front of her friends. She is like sIthAp pirAtti as said in
-  SrI rAmAyaNam ayOdhyA kANdam 33.8 “*yAnaSakyApurAdhrashtum
-  bUthairAkASakairapi*” (That sIthA who could not be seen by the great
-  elements too). Seeing her boldness \[in pursuing
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by
-  coming out\], irrespective of those who like her \[friends\] or who
-  censure her \[mothers\], start censuring her.
-- *mannu mAdam* – As said in SrIvishNu purANam 5.38.9 “*vAsudhEvagruham
-  thvEkam  na plAvayathi sAgara:*” (krishNa’s palace cannot be destroyed
-  even by the ocean), she is saying that these mansions will remain in
-  tact even during praLayam (deluge).
-- *nAn kaNda pin* – I who will not withdraw. I who am free of any
-  shyness.
-- *senni* … – Starting with the crown on the top of his head, one who is
-  having countless ornaments. One who is having countless divine
-  ornaments starting with the divine crown on his head which reveals his
-  supremacy.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mun ninRAy enRu* – It seems that parAnguSa nAyaki has not even stood in front of her friends. She is like sIthAp pirAtti as said in SrI rAmAyaNam ayOdhyA kANdam 33.8 “*yAnaSakyApurAdhrashtum bUthairAkASakairapi*” (That sIthA who could not be seen by the great elements too). Seeing her boldness \[in pursuing emperumAn by coming out\], irrespective of those who like her \[friends\] or who censure her \[mothers\], start censuring her.
+- *mannu mAdam* – As said in SrIvishNu purANam 5.38.9 “*vAsudhEvagruham thvEkam  na plAvayathi sAgara:*” (krishNa’s palace cannot be destroyed even by the ocean), she is saying that these mansions will remain in tact even during praLayam (deluge).
+- *nAn kaNda pin* – I who will not withdraw. I who am free of any shyness.
+- *senni* … – Starting with the crown on the top of his head, one who is having countless ornaments. One who is having countless divine ornaments starting with the divine crown on his head which reveals his supremacy.
 - *aNi kalan* – the divinely beautiful combination of ornaments.
 - *kannal pAl amudhu Agi* – This implies all types of tastes.
-- *vandhu* … – After arriving in my heart, he is not leaving. They
-  cannot censure the one who brought me out in to the fore front
-  \[emperumAn\]; they are only capable of censuring me saying “*mun
-  ninRAy*” (you stood in front). I too desire to forget him, but am
-  unable to do so \[you can suggest a way to forget him\].
+- *vandhu* … – After arriving in my heart, he is not leaving. They cannot censure the one who brought me out in to the fore front \[emperumAn\]; they are only capable of censuring me saying “*mun ninRAy*” (you stood in front). I too desire to forget him, but am unable to do so \[you can suggest a way to forget him\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) has entered my heart with all his beauty and never leaves from there even for a moment so that I don’t forget him”.
+Ninth pAsuram. parAnguSa nAyaki says “nambi has entered my heart with all his beauty and never leaves from there even for a moment so that I don’t forget him”.
 
 *mun ninRAy enRu thOzhimArgaLum annaiyarum munidhir*  
 *mannu mAdath thirukkuRungudi nambiyai nAn kaNda pin*  
 *senni nIL mudi AdhiyAya ulappil aNigalaththan*  
 *kannal pAl amudhAgi vandhu en nenjam kazhiyAnE*
 
-Friends and mothers are angry at me saying that I am standing in front; after seeing [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) of thirukkuRungudi which is having firmly rooted tall mansions, he came with his tall divine crown on the head and countless ornaments, being infinitely enjoyable like sugar, milk and nectar, into my heart and is not leaving \[from there\].
+Friends and mothers are angry at me saying that I am standing in front; after seeing nambi of thirukkuRungudi which is having firmly rooted tall mansions, he came with his tall divine crown on the head and countless ornaments, being infinitely enjoyable like sugar, milk and nectar, into my heart and is not leaving \[from there\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
 
 नवम पासुरम में, पराङ्कुश नायिका कहती है कि — ‘हमारे परम दयालु प्रभु ‘नम्बि’ अपने संपूर्ण, असीम और अनुपम सौंदर्य के साथ मेरे हृदय के भीतर प्रविष्ट हो चुके हैं। वे वहाँ इस प्रकार स्थापित हो गए हैं कि अब वे पल भर के लिए भी मेरे अंतस से दूर नहीं जाते, ताकि मैं चाहकर भी कभी उन्हें भूल न सकूँ।’
 
-**नवम पासुरम **
-
+**नवम पासुरम**
 *मुन् निन्ऱाय् ऎन्ऱु तोऴिमार्गळुम् अन्नैयरुम् मुनिदिर्  
 मन्नु माडत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
 सॆन्नि नीळ् मुडि आदियाय उलप्पिल् अणिगलत्तन्  

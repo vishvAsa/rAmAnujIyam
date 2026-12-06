@@ -170,25 +170,24 @@ My ignorant mind is indeed in a state of strife.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Seeing that you are difficult to be attained by dhEvas and asuras, my heart is becoming agitated”.
+In the fourth pAsuram, AzhwAr says “Seeing that you are difficult to be attained by dhEvas and asuras, my heart is becoming agitated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -224,55 +223,26 @@ Oh lord narasimha who is always difficult to know for dhEvas, celestial beings w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *uRuvadhu idhu enRu* – Considering that this servitude is best.
-- *unakku Atpattu* – Engaging in service to you. If one knows “our true
-  nature is to be subservient to bhagavAn”, the natural result is
-  service to such bhagavAn.
-- *nin kaN peRuvadhu edhu kol enRu* – Wondering what I am going to get
-  from you. What is the reason for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who has full
-  understanding about his own nature, who knows that kainkaryam (service
-  to bhagavAn) is the best, who knows “ISvara will not give anything
-  else \[other than kainkaryam\] for ananyaprayOjana (one who does not
-  seek any other benefit)”, to say “what will I get from you?” ? AzhwAr
-  is really wondering “Will
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) let
-  me remain in this samsAram saying ‘I will liberate you when the time
-  is ripe’ or will he manifest himself quickly understanding my great
-  desire?”
-- *pEdhaiyEn nenjam maRugal seyyum* – My heart which does not have the
-  knowledge “I will get the result that was desired by me”, became
-  agitated.
+- *unakku Atpattu* – Engaging in service to you. If one knows “our true nature is to be subservient to bhagavAn”, the natural result is service to such bhagavAn.
+- *nin kaN peRuvadhu edhu kol enRu* – Wondering what I am going to get from you. What is the reason for AzhwAr who has full understanding about his own nature, who knows that kainkaryam (service to bhagavAn) is the best, who knows “ISvara will not give anything else \[other than kainkaryam\] for ananyaprayOjana (one who does not seek any other benefit)”, to say “what will I get from you?” ? AzhwAr is really wondering “Will emperumAn let me remain in this samsAram saying ‘I will liberate you when the time is ripe’ or will he manifest himself quickly understanding my great desire?”
+- *pEdhaiyEn nenjam maRugal seyyum* – My heart which does not have the knowledge “I will get the result that was desired by me”, became agitated.
 
-When asked “What is the reason for such agitation?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Heart’s lack of knowledge is the reason; and you ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) too are a reason”
+When asked “What is the reason for such agitation?” AzhwAr says “Heart’s lack of knowledge is the reason; and you (emperumAn) too are a reason”
 
-- *vAnavar …* – As said in jithanthE sthOthram “*dhEvAnAm dhAnavAnAm*”
-  (for the celestials and the demoniac people), being the lord for both
-  of them, he is difficult to be known by both dhEvas and asuras, but
-  still, in that same state, you revealed yourself to a small child
-  (prahlAdhAzhwAn); not knowing, which group am I part of? This is
-  similar to arjuna asking krishNa “Which group am I part of?” after
-  krishNa explained the difference between dhEvas and asuras in SrI
-  bhagavath gIthA. What was the remedy  given by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for
-  this? He manifested his saulabhyam (easy approachability). emperumAn
-  says – as you say that I am easily approachable for my devotees, and
-  if you are in that group of devotees, is it not clear that you can
-  easily attain me?
+- *vAnavar …* – As said in jithanthE sthOthram “*dhEvAnAm dhAnavAnAm*” (for the celestials and the demoniac people), being the lord for both of them, he is difficult to be known by both dhEvas and asuras, but still, in that same state, you revealed yourself to a small child (prahlAdhAzhwAn); not knowing, which group am I part of? This is similar to arjuna asking krishNa “Which group am I part of?” after krishNa explained the difference between dhEvas and asuras in SrI bhagavath gIthA. What was the remedy  given by emperumAn for this? He manifested his saulabhyam (easy approachability). emperumAn says – as you say that I am easily approachable for my devotees, and if you are in that group of devotees, is it not clear that you can easily attain me?
 </details>
 </details>
 </details>

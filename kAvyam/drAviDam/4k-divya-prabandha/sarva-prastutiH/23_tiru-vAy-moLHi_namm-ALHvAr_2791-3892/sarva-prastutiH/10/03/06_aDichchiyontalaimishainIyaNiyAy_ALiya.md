@@ -183,25 +183,24 @@ The Gopīs insist that Kṛṣṇa shall not go after the cattle but stay behind
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “You have many girls who are dear to you; you have no shortcoming; we cannot sustain in your separation; your leaving is undesirable for us”.
+In the sixth pAsuram, parAnguSa nAyaki says “You have many girls who are dear to you; you have no shortcoming; we cannot sustain in your separation; your leaving is undesirable for us”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,70 +256,45 @@ Oh krishNa, you who are like an attractive ocean! You should place your well dec
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *adichchiyOm thalai misai nI aNiyAy Azhi am kaNNA* – Should the winner
-  not be caring towards the loser?
-- *Azhi am kaNNA* – Attractive eyes which are like ocean which
-  rejuvenates. Since “*nI aNiyAy*” is followed by “*Azhi am kaNNA*” – it
-  implies he is saying – Am I not saying “You should mercifully glance
-  at me with your divine eyes, you should touch me with your hand”? Do I
-  have any other go? Even if I go, will I think of anything other than
-  you? She says – Yes! Let that be! \[But we want you to glance us with
-  your merciful eyes\]
-- *un kOlam …* – There are many who hold on to your divine feet; don’t
-  you have great festival wherever you go?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adichchiyOm thalai misai nI aNiyAy Azhi am kaNNA* – Should the winner not be caring towards the loser?
+- *Azhi am kaNNA* – Attractive eyes which are like ocean which rejuvenates. Since “*nI aNiyAy*” is followed by “*Azhi am kaNNA*” – it implies he is saying – Am I not saying “You should mercifully glance at me with your divine eyes, you should touch me with your hand”? Do I have any other go? Even if I go, will I think of anything other than you? She says – Yes! Let that be! \[But we want you to glance us with your merciful eyes\]
+- *un kOlam …* – There are many who hold on to your divine feet; don’t you have great festival wherever you go?
 - *naduvu* – In between your tasks which you are going to attend.
 - *arivaiyar* – Those who can engage you with their youth.
-- *palar* – Are they just one or two? SrIvishNu purANam 5.13.18
-  “*shOdaSa sthrI saharsrANi*” (sixteen thousand wives), periyAzhwAr
-  thirumozhi 4.9.4 “*padhinARAmAyiravar dhEvimAr*” (sixteen thousand
-  wives).
-- *adhu niRka* – That aside. Are we going to stop a herd of elephants
-  marching on us? \[We cannot stop your engagement with the girls\]
-- *em peNmai ARROm* – We are unable to suppress our sorrow with our
-  femininity. We cannot survive if you leave.
+- *palar* – Are they just one or two? SrIvishNu purANam 5.13.18 “*shOdaSa sthrI saharsrANi*” (sixteen thousand wives), periyAzhwAr thirumozhi 4.9.4 “*padhinARAmAyiravar dhEvimAr*” (sixteen thousand wives).
+- *adhu niRka* – That aside. Are we going to stop a herd of elephants marching on us? \[We cannot stop your engagement with the girls\]
+- *em peNmai ARROm* – We are unable to suppress our sorrow with our femininity. We cannot survive if you leave.
 
 When asked “If femininity is your nature, should you not sustain yourself till I come?” she says,
 
-- *vadith thadam kaNNiNai nIrum nillA* – Can you not see us? Do we have
-  any sign of an alive person in us? Sharp, vast eyes are not stopping
-  to shed tears. What a sharpness where the glance clearly shoots the
-  targeted person! See the torment faced by the eyes which you praised
-  “The enjoyability is beyond the capability of the enjoyers!”
-- *nIrum nillA* – Even if you stop \[leaving\], the tears are not
-  stopping. Even if I can stop you, I cannot stop the tears.
+- *vadith thadam kaNNiNai nIrum nillA* – Can you not see us? Do we have any sign of an alive person in us? Sharp, vast eyes are not stopping to shed tears. What a sharpness where the glance clearly shoots the targeted person! See the torment faced by the eyes which you praised “The enjoyability is beyond the capability of the enjoyers!”
+- *nIrum nillA* – Even if you stop \[leaving\], the tears are not stopping. Even if I can stop you, I cannot stop the tears.
 
 When asked “Why are you not stopping it forcefully?” she says “I have to stop at the source to stop the flow of the tears”. He asks “But, why can’t you force your heart?” she says,
 
-- *manamum nillA* – Can you not see how we are suffering due to losing
-  our courage?
+- *manamum nillA* – Can you not see how we are suffering due to losing our courage?
 
 When asked “you should try hard to control your heart and sustain” she says,
 
-- *namakku* – You can do it; to separate and to sustain during
-  separation, one has to be you as said in “*yAmudai Ayan than manam
-  kal*” (the cowherd, krishNa’s heart has become very hard).
+- *namakku* – You can do it; to separate and to sustain during separation, one has to be you as said in “*yAmudai Ayan than manam kal*” (the cowherd, krishNa’s heart has become very hard).
 - *adhu thannAlE* – Due this heart-broken situation.
-- *vedippu nin pasu nirai mEykkap pOkku* – Your going to tend the cows
-  is destruction for us.
+- *vedippu nin pasu nirai mEykkap pOkku* – Your going to tend the cows is destruction for us.
 
 When asked “Why is it destruction?” she says,
 
-- *vEm …* – Our prANa (life) is melting like wax in close proximity of
-  fire. Hence, your going to tend the cows is destruction for us.
+- *vEm …* – Our prANa (life) is melting like wax in close proximity of fire. Hence, your going to tend the cows is destruction for us.
 </details>
 </details>
 </details>

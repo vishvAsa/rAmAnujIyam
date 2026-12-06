@@ -189,25 +189,24 @@ The Nāyakī prays to the stork, near at hand, to carry her message to the Lord 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully says to a heron which is in front of her “Tell him that there is a girl who cannot sustain herself without you, like nithyasUris (eternal residents of paramapadham) and is suffering due to not having attained you”.
+In the eighth pAsuram, parAnguSa nAyaki mercifully says to a heron which is in front of her “Tell him that there is a girl who cannot sustain herself without you, like nithyasUris (eternal residents of paramapadham) and is suffering due to not having attained you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) prays to a heron “Tell him that there is a girl who does not look for anything other than you, the supreme lord who is served by nithyasUris and hence you should bestow your mercy upon her for a day”.
+Subsequently, parAnguSa nAyaki prays to a heron “Tell him that there is a girl who does not look for anything other than you, the supreme lord who is served by nithyasUris and hence you should bestow your mercy upon her for a day”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -246,72 +245,38 @@ aruL sey – give your mercy.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh heron which is having wings which have no shortcoming in flying and are white in colour reflecting the internal purity! I who am sinful in not seeing the end of this suffering in separation, will remain broken for many kalpa, losing my complexion in this manner; on seeing the supreme lord, who is having faultless hair with blue radiance and who is the leader of nithyasUris, you should give your mercy one day by saying to him “\[for [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)\] there is no option to see, other than you who are free from any blemish”.
+Oh heron which is having wings which have no shortcoming in flying and are white in colour reflecting the internal purity! I who am sinful in not seeing the end of this suffering in separation, will remain broken for many kalpa, losing my complexion in this manner; on seeing the supreme lord, who is having faultless hair with blue radiance and who is the leader of nithyasUris, you should give your mercy one day by saying to him “\[for parAnguSa nAyaki\] there is no option to see, other than you who are free from any blemish”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pAsaRavu* … – Am I in a state where it can be thought “let us wait
-  for some more time to inform him”?
-- *pAsaRavu eydhi* – pAsu means freshness; which implies nIrmai (good
-  complexion), losing that means, becoming pale.
-- *innE* – When asked “how did you acquire this pale complexion?”, she
-  says – I don’t need to explain to you who are already seeing me. Only
-  if an object is of limited nature, this \[suffering\] will be limited.
-  I cannot explain my suffering in words; I can only show my body. Being
-  unable to explain it through words, she is pointing to her body.
-- *vinaiyEn* – My viSlEsham (separation) from him is not the same as the
-  samSlEsham (union) with him; that (samSlEsham) is occasional; this
-  (viSlEsham) is perpetual.
-- *vinaiyEn* – I am sinful not to withdraw from him when there is no
-  opportunity to be with him.
-- *enai Uzhi naivEn* – How many kalpa can I spend in this broken state?
-  Those who separated previously only had to wait for fourteen years
-  \[bharathAzhwAn\], ten months \[sIthAp pirAtti\] etc.
-- *AsaRu thUvi veLLaik kurugE* – Having unblemished wings, and pure
-  mind/heart which will not let you bear others’ sufferings.
-- *veLLaik kurugE* – Just like he is dark inside and outside \[i.e.,
-  having cruel heart\] to separate from me, you are white inside and
-  outside to unite me with him.
-- *aruL seydhu oru nAL* – Shower your mercy once. There is no greater
-  mercy that showing your presence here; you did this purely out of your
-  mercy.
-- *mAsaRu* … –  Seeing him who is having blemishless, shining hair cared
-  for / enjoyed by nithyasUris \[she is saying this with grief\]. This
-  is similar to a cloud which is pouring rain on the ocean while there
-  is a \[dry\] lake \[which would feed many\].
-- *EsaRum* – She is suffering; also implies that she has gone beyond the
-  state of worrying for people’s accusations.  Also implies – show your
-  form. That is, you assume my pale complexion on your form and show it
-  to him.
-- *nummai allAl maRu nOkkilaL* – There is no other cooler eyes than
-  yours. Even to share my story, there is none other than you \[for
-  her\]; even the state explained in “*sakIbissukamAsva*” (be happy with
-  your friends) has been crossed.
-- *nummai allAl* – She cannot bear even if someone is sent in advance
-  saying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  coming as in the case of SrI bharathAzhwAn \[hanuman came ahead to
-  announce the arrival of SrI rAma\].
-- *nummai allAl* – She cannot sustain herself by meditating about the
-  qualities of your true nature \[She can only sustain herself when she
-  sees your divine form\].
-- *maRu nOkkilaL* – She has even crossed the state of being cared by the
-  relatives \[she has given up all of them\] and only you can do it.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAsaRavu* … – Am I in a state where it can be thought “let us wait for some more time to inform him”?
+- *pAsaRavu eydhi* – pAsu means freshness; which implies nIrmai (good complexion), losing that means, becoming pale.
+- *innE* – When asked “how did you acquire this pale complexion?”, she says – I don’t need to explain to you who are already seeing me. Only if an object is of limited nature, this \[suffering\] will be limited. I cannot explain my suffering in words; I can only show my body. Being unable to explain it through words, she is pointing to her body.
+- *vinaiyEn* – My viSlEsham (separation) from him is not the same as the samSlEsham (union) with him; that (samSlEsham) is occasional; this (viSlEsham) is perpetual.
+- *vinaiyEn* – I am sinful not to withdraw from him when there is no opportunity to be with him.
+- *enai Uzhi naivEn* – How many kalpa can I spend in this broken state? Those who separated previously only had to wait for fourteen years \[bharathAzhwAn\], ten months \[sIthAp pirAtti\] etc.
+- *AsaRu thUvi veLLaik kurugE* – Having unblemished wings, and pure mind/heart which will not let you bear others’ sufferings.
+- *veLLaik kurugE* – Just like he is dark inside and outside \[i.e., having cruel heart\] to separate from me, you are white inside and outside to unite me with him.
+- *aruL seydhu oru nAL* – Shower your mercy once. There is no greater mercy that showing your presence here; you did this purely out of your mercy.
+- *mAsaRu* … –  Seeing him who is having blemishless, shining hair cared for / enjoyed by nithyasUris \[she is saying this with grief\]. This is similar to a cloud which is pouring rain on the ocean while there is a \[dry\] lake \[which would feed many\].
+- *EsaRum* – She is suffering; also implies that she has gone beyond the state of worrying for people’s accusations.  Also implies – show your form. That is, you assume my pale complexion on your form and show it to him.
+- *nummai allAl maRu nOkkilaL* – There is no other cooler eyes than yours. Even to share my story, there is none other than you \[for her\]; even the state explained in “*sakIbissukamAsva*” (be happy with your friends) has been crossed.
+- *nummai allAl* – She cannot bear even if someone is sent in advance saying emperumAn is coming as in the case of SrI bharathAzhwAn \[hanuman came ahead to announce the arrival of SrI rAma\].
+- *nummai allAl* – She cannot sustain herself by meditating about the qualities of your true nature \[She can only sustain herself when she sees your divine form\].
+- *maRu nOkkilaL* – She has even crossed the state of being cared by the relatives \[she has given up all of them\] and only you can do it.
 
 There is no verb \[action word/phrase\] in this pAsuram \[for the heron\]. It should be assumed from previous pAsuram or next pAsuram. thamizh scholars explain this as “vinai echcham”. That is, “*maRu nOkkilaL pERththu maRRE*” should be suffixed with “enRu sollungOL” (you tell him).
 </details>

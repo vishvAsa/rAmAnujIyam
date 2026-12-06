@@ -167,25 +167,24 @@ The Koel-birds kept silent, in response to the Nāyakī’s appeal. Meanwhile, t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) prays to some female curlews saying “Don’t torment me with love-fights, being with your spouses”.
+In the second pAsuram, parAnguSa nAyaki prays to some female curlews saying “Don’t torment me with love-fights, being with your spouses”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,83 +217,32 @@ Oh female curlews! In how many ways, your spouses and you are melting inside due
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *iththanai vENduvadhu anRu* –  You should not be so enthusiastic to finish me off. While she \[AzhwAr in the mood of parAnguSa nAyaki\] was saying “Should you be so enthusiastic!” to the cuckoos, she was tormented by the sound of curlews; she was in a state to repeat the same words to the curlews too. When \[sugrIva\]  mahArAjar and vAli were fighting, perumAL (SrI rAma) shot the shining arrow; similarly, when she was arguing with the cuckoos saying “don’t make noise” and they were making loud noise and so on, the curlews came in between them and started making noise as if pouring fire through the ears; she understood their intent and said “are the cuckoos not enough! are you needed too!” They continued to make noise even while she was telling them to stop.
+- *andhO* – She is saying “Your attitude is similar to someone filling with arrows, the mouth of the one who surrenders saying ‘SaraNam’! Alas!”
+- *anRil pEdaigAL* – I am not seeing any difference between the female cuckoos and you.  I am not seeing any difference between your spouses and you as well. When it comes to tormenting me, you are worse than sajAthIya (your own kind – female cuckoos) and vijAthIya (others – males of your species).
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *iththanai vENduvadhu anRu* –  You should not be so enthusiastic to
-  finish me off. While she
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in the
-  mood of [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)\] was saying
-  “Should you be so enthusiastic!” to the cuckoos, she was tormented by
-  the sound of curlews; she was in a state to repeat the same words to
-  the curlews too. When \[sugrIva\]  mahArAjar and vAli were fighting,
-  perumAL (SrI rAma) shot the shining arrow; similarly, when she was
-  arguing with the cuckoos saying “don’t make noise” and they were
-  making loud noise and so on, the curlews came in between them and
-  started making noise as if pouring fire through the ears; she
-  understood their intent and said “are the cuckoos not enough! are you
-  needed too!” They continued to make noise even while she was telling
-  them to stop.
-- *andhO* – She is saying “Your attitude is similar to someone filling
-  with arrows, the mouth of the one who surrenders saying ‘SaraNam’!
-  Alas!”
-- *anRil pEdaigAL* – I am not seeing any difference between the female
-  cuckoos and you.  I am not seeing any difference between your spouses
-  and you as well. When it comes to tormenting me, you are worse than
-  sajAthIya (your own kind – female cuckoos) and vijAthIya (others –
-  males of your species).
-
-They ask “What did we do?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+They ask “What did we do?” parAnguSa nAyaki says,
 
 - eththanai – very much
-- *nIrum num sEvalum* – You who act according to the thoughts of your
-  spouses and your spouses which act according to your thoughts. As said
-  in SrI rAmAyaNam bAla kANdam 77.2 “*antharjAtham abhivyaktham*” (As
-  perumAL is in the heart of sIthAp pirAtti, she knows her thoughts
-  clearly), the male curlews which act according to the desire of the
-  female curlews.
-- *karaindhu Engudhir* – One cannot hurt oneself to torment others! They
-  are interacting with each other and manifesting how weakened they are
-  due to their love for each other. Is this the time for your union?
-  Even if you unite, should you express your inner emotions?
-- *viththagan …* – They ask “If he is delaying a little bit, should you
-  say that he is tormenting you through us?” She responds “Listen to me
-  about his qualities!”
-- *viththagan* – Amazing personality. Now, he is so amazing to be known
-  by the favourable ones.
-- *gOvindhan* – rakshaka (protector) of all. With this, \[it is said
-  that\] he pretends to be the protector of all but really hurts \[the
-  favourable ones\].  He can neither be surrendered to considering him
-  to be the protector nor be ignored considering him to be the offender.
-- *meyyan allan oruvarkkum* – Even you, who thought of him to be “very
-  loving, protector of all” and engaged in his cause, will end up with
-  disappointing results. You are thinking him to be SrI rAma who said in
-  SrI rAmAyaNam ayOdhyA kANdam 18.30 “*rAmO dhvirnAbhibhshathE*” (SrI
-  rAma is not double-tongued , i.e. does not change his stand), SrI
-  rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not abandon even
-  if he has faults) and SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath
-  vratham mama*” (This is my vow); but the acts of krishNa are such as
-  changing day into night, taking up arms after vowing not to do so etc.
-  The curlews said “His truth in rAmAvathAram and his lies in
-  krishNAvathAram are the refuge for his devotees; what if he is
-  truthful or a liar? We will accept him joyfully whichever way he is”
-  and were focussed on their acts.
-- *aththanaiyum ini …* – She is saying “Now, they should not be like
-  this! Due to their focus, I am ending up with his thoughts only!” As
-  my life is in his hands, why should I hold on to your feet for my
-  protection?
+- *nIrum num sEvalum* – You who act according to the thoughts of your spouses and your spouses which act according to your thoughts. As said in SrI rAmAyaNam bAla kANdam 77.2 “*antharjAtham abhivyaktham*” (As perumAL is in the heart of sIthAp pirAtti, she knows her thoughts clearly), the male curlews which act according to the desire of the female curlews.
+- *karaindhu Engudhir* – One cannot hurt oneself to torment others! They are interacting with each other and manifesting how weakened they are due to their love for each other. Is this the time for your union? Even if you unite, should you express your inner emotions?
+- *viththagan …* – They ask “If he is delaying a little bit, should you say that he is tormenting you through us?” She responds “Listen to me about his qualities!”
+- *viththagan* – Amazing personality. Now, he is so amazing to be known by the favourable ones.
+- *gOvindhan* – rakshaka (protector) of all. With this, \[it is said that\] he pretends to be the protector of all but really hurts \[the favourable ones\].  He can neither be surrendered to considering him to be the protector nor be ignored considering him to be the offender.
+- *meyyan allan oruvarkkum* – Even you, who thought of him to be “very loving, protector of all” and engaged in his cause, will end up with disappointing results. You are thinking him to be SrI rAma who said in SrI rAmAyaNam ayOdhyA kANdam 18.30 “*rAmO dhvirnAbhibhshathE*” (SrI rAma is not double-tongued , i.e. does not change his stand), SrI rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults) and SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath vratham mama*” (This is my vow); but the acts of krishNa are such as changing day into night, taking up arms after vowing not to do so etc. The curlews said “His truth in rAmAvathAram and his lies in krishNAvathAram are the refuge for his devotees; what if he is truthful or a liar? We will accept him joyfully whichever way he is” and were focussed on their acts.
+- *aththanaiyum ini …* – She is saying “Now, they should not be like this! Due to their focus, I am ending up with his thoughts only!” As my life is in his hands, why should I hold on to your feet for my protection?
 </details>
 </details>
 </details>

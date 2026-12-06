@@ -181,25 +181,24 @@ All the worlds over, who the bellowing ocean once churned.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Other than the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is mercifully standing in thiruchchengunRUr after eliminating the dangers of his devotees by defeating mahAbali and churning the ocean, there is no other protection for me”.
+In the fourth pAsuram, AzhwAr says “Other than the divine feet of emperumAn who is mercifully standing in thiruchchengunRUr after eliminating the dangers of his devotees by defeating mahAbali and churning the ocean, there is no other protection for me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -247,53 +246,28 @@ My lord as vAmana brahmachAri grew to have a big form to fill the three worlds h
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *piRidhillai enakku* – There is no protector other than emperumAn, for
-  me.
-- *periya mU ulagum niRaiyap pEr uruvamAy nimirndha* – grew up to fill
-  the space available in brahma lOka \[top most layer of an oval shaped
-  universe\]; he grew due to the joy of completing the task that was
-  begun.
-- *kuRiya mAN emmAn* – He enslaved me by manifesting the dwarf form
-  which facilitates growth, and his being an alms-seeker. This is how he
-  eradicated the fear in me, by manifesting the form which was assumed
-  by him to defeat mahAbali.
-- *kurai kadal kadaindha* – He churned the ocean to bring out great
-  noise from there.
-- *kOla mANikkam* – He churned the ocean with a form which resembles an
-  expensive gem.
-- *en ammAn* – One who enslaved me showing the skill of churning the
-  ocean and his beauty.
-- *seRi kulai vAzhai* – The town which is surrounded with banana trees
-  which are having dense branches, and similar areca and coconut trees.
-  The special feature and fort are not two separate aspects for this
-  town. Due to being well surrounded and having densely branched trees,
-  the enemies cannot enter this town.
-- *thiruchchiRRARu aRiya* – For the residents of the town to know that
-  he is sarvESvara. \[thichchiRRARu implies the residents of the town\]
-  As said in “*manjA: krOSannivath*” (the cot is making noise, implying
-  those who are on the cot, are making noise).
-- *meymmaiyE ninRa emperumAn* – My lord who stood there fully revealing
-  himself unlike in SrI rAmAvathAram or krishNAvathAram where he hid his
-  identity as seen in SrI rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam
-  mAnusham manyE*” (I consider myself as a human being) and in SrIvishNu
-  purANam 5.13.12 “*ahamvO bAndhavO jAtha:*” (I am your relative)
-  respectively.
-- *adi iNai alladhu Or araNE* – Nothing else other than his divine feet,
-  is our protection.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *piRidhillai enakku* – There is no protector other than emperumAn, for me.
+- *periya mU ulagum niRaiyap pEr uruvamAy nimirndha* – grew up to fill the space available in brahma lOka \[top most layer of an oval shaped universe\]; he grew due to the joy of completing the task that was begun.
+- *kuRiya mAN emmAn* – He enslaved me by manifesting the dwarf form which facilitates growth, and his being an alms-seeker. This is how he eradicated the fear in me, by manifesting the form which was assumed by him to defeat mahAbali.
+- *kurai kadal kadaindha* – He churned the ocean to bring out great noise from there.
+- *kOla mANikkam* – He churned the ocean with a form which resembles an expensive gem.
+- *en ammAn* – One who enslaved me showing the skill of churning the ocean and his beauty.
+- *seRi kulai vAzhai* – The town which is surrounded with banana trees which are having dense branches, and similar areca and coconut trees. The special feature and fort are not two separate aspects for this town. Due to being well surrounded and having densely branched trees, the enemies cannot enter this town.
+- *thiruchchiRRARu aRiya* – For the residents of the town to know that he is sarvESvara. \[thichchiRRARu implies the residents of the town\] As said in “*manjA: krOSannivath*” (the cot is making noise, implying those who are on the cot, are making noise).
+- *meymmaiyE ninRa emperumAn* – My lord who stood there fully revealing himself unlike in SrI rAmAvathAram or krishNAvathAram where he hid his identity as seen in SrI rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam mAnusham manyE*” (I consider myself as a human being) and in SrIvishNu purANam 5.13.12 “*ahamvO bAndhavO jAtha:*” (I am your relative) respectively.
+- *adi iNai alladhu Or araNE* – Nothing else other than his divine feet, is our protection.
 </details>
 </details>
 </details>

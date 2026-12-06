@@ -181,25 +181,24 @@ Of the Lord by Whom the monstrous elephant was slain.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “We got to reach the divine feet of emperumAn who is present in thiruvAttARu and who will not let go of me in any way”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. AzhwAr says “We got to reach the divine feet of emperumAn who is present in thiruvAttARu and who will not let go of me in any way”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -240,57 +239,26 @@ emperumAn’s divine feet are on my head; my swAmy who is having lotus like red
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thalai mEla thAL iNaigaL* – As I prayed in [thiruvAimozhi
-  2.9.1](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-1-emma-vittu/)
-  “*nin semmA pAdha paRputh thalai sErththu*” (placing your reddish
-  divine lotus feet on my head) and [thiruvAimozhi
-  9.2.2](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-2-kudik-kidandhu/)
-  “*pAdha pangayamE thalaikkaNiyAy*” (your lotus feet are the decoration
-  for my head), he decorated my head with his beautiful divine feet.
-- *thAmaraik kaN ennammAn* – He stood in front of me, gave a cool glance
-  and won over me as said in “*jitham*” (victory).
-- *nilai pErAn en nenjaththu* – He is doing all of these without leaving
-  my heart. As saubari assumed 50 forms, as AthmA would assume many
-  forms to enjoy him, emperumAn assumed many divine forms to enjoy
-  AzhwAr.
-- *eppozhudhum* – He pursued all the options which I pursued to enjoy
-  him as I did in [thiruvAimozhi
-  2.5.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-4-epporulum-thanay/)
-  “*eppozhudhum nAL thingaL ANdu Uzhi Uzhi*” (every moment, day, month,
-  year and yuga cycle). He manifested all of his omnipotence. He did
-  everything such as remaining in my heart, standing in front of me,
-  placing his divine feet on my head etc simultaneously.
-- *emperumAn* – The owner sustaining himself by acquiring his possession
-  is \[higher and\] not the same as the property sustaining itself by
-  acquiring the owner.
-- *malai …* – emperumAn who is mercifully resting on thiruvananthAzhwAn
-  (AdhiSEshan) in thiruvAttARu  which is having mansions which appear as
-  if they are carved out of mountains. With this, the attainable goal is
-  explained as highlighted in paryanka vidhyA \[scripture which narrates
-  how SrIman nArAyaNan is present on AdhiSEsha throne\].
-- *madham …* – All the hurdles for our enjoyment will see the same fate
-  that was faced by kuvalayApIdam. As emperumAn eliminates the AthmA’s
-  hurdles, the AthmA will get to enjoy him.
-- *kurai kazhalgaL kuRuginam* – The sound of the ornaments is heard. We
-  attained what we prayed in [thiruvAimozhi
-  6.9.9](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-9-avi-thigaikka/)
-  “*thadandhAmaraigatkE* *kUvik koLLum kAlam innam kuRugAdhO?*” (Will
-  the time to invite me to engage in those divine feet, not happen soon,
-  even at this stage?)
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thalai mEla thAL iNaigaL* – As I prayed in thiruvAimozhi 2.9.1 “*nin semmA pAdha paRputh thalai sErththu*” (placing your reddish divine lotus feet on my head) and thiruvAimozhi 9.2.2 “*pAdha pangayamE thalaikkaNiyAy*” (your lotus feet are the decoration for my head), he decorated my head with his beautiful divine feet.
+- *thAmaraik kaN ennammAn* – He stood in front of me, gave a cool glance and won over me as said in “*jitham*” (victory).
+- *nilai pErAn en nenjaththu* – He is doing all of these without leaving my heart. As saubari assumed 50 forms, as AthmA would assume many forms to enjoy him, emperumAn assumed many divine forms to enjoy AzhwAr.
+- *eppozhudhum* – He pursued all the options which I pursued to enjoy him as I did in thiruvAimozhi 2.5.4 “*eppozhudhum nAL thingaL ANdu Uzhi Uzhi*” (every moment, day, month, year and yuga cycle). He manifested all of his omnipotence. He did everything such as remaining in my heart, standing in front of me, placing his divine feet on my head etc simultaneously.
+- *emperumAn* – The owner sustaining himself by acquiring his possession is \[higher and\] not the same as the property sustaining itself by acquiring the owner.
+- *malai …* – emperumAn who is mercifully resting on thiruvananthAzhwAn (AdhiSEshan) in thiruvAttARu  which is having mansions which appear as if they are carved out of mountains. With this, the attainable goal is explained as highlighted in paryanka vidhyA \[scripture which narrates how SrIman nArAyaNan is present on AdhiSEsha throne\].
+- *madham …* – All the hurdles for our enjoyment will see the same fate that was faced by kuvalayApIdam. As emperumAn eliminates the AthmA’s hurdles, the AthmA will get to enjoy him.
+- *kurai kazhalgaL kuRuginam* – The sound of the ornaments is heard. We attained what we prayed in thiruvAimozhi 6.9.9 “*thadandhAmaraigatkE* *kUvik koLLum kAlam innam kuRugAdhO?*” (Will the time to invite me to engage in those divine feet, not happen soon, even at this stage?)
 </details>
 </details>
 </details>

@@ -183,25 +183,24 @@ In the middle of the famous ‘Rāsa Krīḍa’, when Kṛṣṇa danced with t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “In such state of mine, even krishNa is not coming, and due to being related to I who am a great sinner, oh heart! you too are not obedient towards me”.
+In the second pAsuram, parAnguSa nAyaki says “In such state of mine, even krishNa is not coming, and due to being related to I who am a great sinner, oh heart! you too are not obedient towards me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to her heart “krishNa who revealed his beautiful form and became obedient, is not coming; oh heart! you too are not obedient towards me, now who will save my life?”.
+Subsequently, parAnguSa nAyaki says to her heart “krishNa who revealed his beautiful form and became obedient, is not coming; oh heart! you too are not obedient towards me, now who will save my life?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -243,75 +242,29 @@ The lengthy night filled with darkness which is covering the deep ocean, the ear
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Avi kAppAr iniyAr* – One who is supposed to help, has not helped; the
-  heart too became unfavourable; now who is the protector/saviour?
-  krishNa has not come, and oh heart! you too are not favourable – who
-  will save my life?
-- *Azh kadal* … – The objects which are pervading (i.e., the five great
-  elements) are covered by one of those objects which is pervaded
-  (thamas – darkness). The immeasurable ocean, the earth which supports
-  all objects, the ether which gives space to earth – covering all of
-  these.
-- *mA vikAramAy* – (the darkness) Subsequently, not stopping with that,
-  having great growth, appeared to be aiming to cover even the nithya
-  vibhUthi (spiritual realm). It is attempting do what is done by the
-  omnipotent
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  while manifesting the viSvarUpam (universal form).
-- *Or val iravAy* – Since she is unable to have the intelligence to
-  distinguish between the night and darkness, she is highlighting
-  darkness as night.
-- *Or val iravAy* – It is so densely dark that, even emperumAn sends his
-  divine sudharSana chakra to cut the darkness, it cannot be broken.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Avi kAppAr iniyAr* – One who is supposed to help, has not helped; the heart too became unfavourable; now who is the protector/saviour? krishNa has not come, and oh heart! you too are not favourable – who will save my life?
+- *Azh kadal* … – The objects which are pervading (i.e., the five great elements) are covered by one of those objects which is pervaded (thamas – darkness). The immeasurable ocean, the earth which supports all objects, the ether which gives space to earth – covering all of these.
+- *mA vikAramAy* – (the darkness) Subsequently, not stopping with that, having great growth, appeared to be aiming to cover even the nithya vibhUthi (spiritual realm). It is attempting do what is done by the omnipotent emperumAn while manifesting the viSvarUpam (universal form).
+- *Or val iravAy* – Since she is unable to have the intelligence to distinguish between the night and darkness, she is highlighting darkness as night.
+- *Or val iravAy* – It is so densely dark that, even emperumAn sends his divine sudharSana chakra to cut the darkness, it cannot be broken.
 - *nINdadhAl* – unable to see the end.
-- *kAvi sEr vaNNan* – Having the complexion as explained in SrIvishNu
-  purANam 5.3.8 “*pullEndhIvarapathrApam*” (one who is having the
-  complexion of blossomed blue nelumbo flower). He is said to be having
-  a divine form with dark complexion as in periya thiruvanthAdhi 26
-  “*iruL anna mA mEni*“. He can come like those who wear dark clothes to
-  conceal their identity and comes.
-- *en kaNNan* – One who came in the dark and helped, where kamsa had his
-  evil assistants \[waiting for him\]. periya thirumozhi 7.5.1 “*naL
-  irutkaN vandha endhai perumAnAr*” (my father and great lord who
-  arrived in the midnight darkness).
-- *vArAnAl* – Would it not be good if
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  comes to destroy thAmasa prakruthi (demoniac persons), come and
-  destroy thamas (darkness) itself? If he arrives, that will lead to her
-  dawn at once. It is said in iraNdAm thiruvanthAdhi 81 “*pagal kaNdEn
-  nAraNanaik kaNdEn*” (I saw the day (brightness) which implies seeing
-  SrIman nArAyaNa).
-- *pAviyEn nenjamE* – You too are similar to him. He did not help me not
-  because of lacking the ability to help, but due to being related to me
-  and being embraced by me – you too have both the qualifications \[so
-  you are also not going to help me\].
-- *nIyum pAngallaiyE* – Though you both have some similarity, would it
-  not be nice if you there were some differences \[i.e., even if he did
-  not help, at least you could help\]? Should you who are naturally
-  dependent behave like
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is independent but assume dependency \[due to romantic mood\]? If he
-  gives up his romantic mood, he will be left with fully independent
-  attitude only, but that is not the case for you \[because you are
-  naturally dependent\]. When there are two obedient entities
-  \[emperumAn and the heart\], if one \[emperumAn\] becomes disobedient,
-  should the other entity \[my heart\] too become disobedient? Here,
-  emperumAn and her heart are mentioned \[and to be recited\] in the
-  same tone in “*en kaNNanum vArAnAl*” and “*en nenjamE*“.
+- *kAvi sEr vaNNan* – Having the complexion as explained in SrIvishNu purANam 5.3.8 “*pullEndhIvarapathrApam*” (one who is having the complexion of blossomed blue nelumbo flower). He is said to be having a divine form with dark complexion as in periya thiruvanthAdhi 26 “*iruL anna mA mEni*“. He can come like those who wear dark clothes to conceal their identity and comes.
+- *en kaNNan* – One who came in the dark and helped, where kamsa had his evil assistants \[waiting for him\]. periya thirumozhi 7.5.1 “*naL irutkaN vandha endhai perumAnAr*” (my father and great lord who arrived in the midnight darkness).
+- *vArAnAl* – Would it not be good if emperumAn who comes to destroy thAmasa prakruthi (demoniac persons), come and destroy thamas (darkness) itself? If he arrives, that will lead to her dawn at once. It is said in iraNdAm thiruvanthAdhi 81 “*pagal kaNdEn nAraNanaik kaNdEn*” (I saw the day (brightness) which implies seeing SrIman nArAyaNa).
+- *pAviyEn nenjamE* – You too are similar to him. He did not help me not because of lacking the ability to help, but due to being related to me and being embraced by me – you too have both the qualifications \[so you are also not going to help me\].
+- *nIyum pAngallaiyE* – Though you both have some similarity, would it not be nice if you there were some differences \[i.e., even if he did not help, at least you could help\]? Should you who are naturally dependent behave like emperumAn who is independent but assume dependency \[due to romantic mood\]? If he gives up his romantic mood, he will be left with fully independent attitude only, but that is not the case for you \[because you are naturally dependent\]. When there are two obedient entities \[emperumAn and the heart\], if one \[emperumAn\] becomes disobedient, should the other entity \[my heart\] too become disobedient? Here, emperumAn and her heart are mentioned \[and to be recited\] in the same tone in “*en kaNNanum vArAnAl*” and “*en nenjamE*“.
 </details>
 </details>
 </details>

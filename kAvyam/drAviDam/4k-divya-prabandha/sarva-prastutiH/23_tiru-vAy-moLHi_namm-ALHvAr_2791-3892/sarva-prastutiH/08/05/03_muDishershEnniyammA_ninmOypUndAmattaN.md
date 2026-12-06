@@ -179,25 +179,24 @@ The Āḻvār has been crying himself hoarse, pining for the external perception
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should come and appear in front of me like an invigorating, distinguished, pure rain cloud, to eliminate my sorrow”.
+In the third pAsuram, AzhwAr says “You should come and appear in front of me like an invigorating, distinguished, pure rain cloud, to eliminate my sorrow”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,52 +236,32 @@ thOnRAy – you should appear.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-As I am sobbing and crying, saying “Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greatest of all, being the lord with the divine crown which is well fitting your divine head, who is wearing distinguished, dense, attractive, radiant, cool, very fragrant thiruththuzhAy garland!” you should appear like a pure, unseen cloud with the form that has matching divine ear rings, coral like divine lips, four divine shoulders, waist which resembles a damaru/udukkai.
+As I am sobbing and crying, saying “Oh emperumAn who is greatest of all, being the lord with the divine crown which is well fitting your divine head, who is wearing distinguished, dense, attractive, radiant, cool, very fragrant thiruththuzhAy garland!” you should appear like a pure, unseen cloud with the form that has matching divine ear rings, coral like divine lips, four divine shoulders, waist which resembles a damaru/udukkai.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mudi sEr senni ammA* – Oh sarvESvara who is having divine head which
-  is with a divine crown which reveals your supremacy over everyone
-  else!
-- *nin moy pUm dhAmath thaN thuzhAy* – Oh sarvESvara who is wearing an
-  invigorating thuLasi garland, which is densely strung together, which
-  is heart-captivating, radiant, and having its fragrance increasing, as
-  days pass!
-- *enRu enRu* – Are you remaining inactive thinking that I will recite
-  this once and leave it?
-- *Engi azhudhakkAl* – As I sob and cry. As you hear my helplessness in
-  my cry, should you not come and immediately present yourself?
-- *padi sEr magarak kuzhaigaLum* – Fitting as part of the divine form,
-  or fitting well on the divine form; also explained as naturally
-  fitting, and fitting on the divine form. It is said in mudhal
-  thiruvandhAdhi 85 “*padi kaNdaRidhiyE*” (Have you not seen and enjoyed
-  his divine form?) \[this explains that padi refers to form\].
-- *pavaLa vAyum* – The divine lips which manifest the
-  relationship/attachment.
-- *nAl thOLum* – The four shoulders which resemble well-branched kalpa
-  tharu (celestial wish-fulfilling tree), which are available to embrace
-  us.
-- *thudi …* – His form appears like a cloud which is having damaru like
-  waist. Since these attributes are not present in a cloud, this is
-  called abhUthOpamA (a non-existing simile).
-- *thU nIr mugil* – Cloud which has absorbed pure water. You should
-  present yourself so that all your internal coolness and compassion are
-  visible in your form itself.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudi sEr senni ammA* – Oh sarvESvara who is having divine head which is with a divine crown which reveals your supremacy over everyone else!
+- *nin moy pUm dhAmath thaN thuzhAy* – Oh sarvESvara who is wearing an invigorating thuLasi garland, which is densely strung together, which is heart-captivating, radiant, and having its fragrance increasing, as days pass!
+- *enRu enRu* – Are you remaining inactive thinking that I will recite this once and leave it?
+- *Engi azhudhakkAl* – As I sob and cry. As you hear my helplessness in my cry, should you not come and immediately present yourself?
+- *padi sEr magarak kuzhaigaLum* – Fitting as part of the divine form, or fitting well on the divine form; also explained as naturally fitting, and fitting on the divine form. It is said in mudhal thiruvandhAdhi 85 “*padi kaNdaRidhiyE*” (Have you not seen and enjoyed his divine form?) \[this explains that padi refers to form\].
+- *pavaLa vAyum* – The divine lips which manifest the relationship/attachment.
+- *nAl thOLum* – The four shoulders which resemble well-branched kalpa tharu (celestial wish-fulfilling tree), which are available to embrace us.
+- *thudi …* – His form appears like a cloud which is having damaru like waist. Since these attributes are not present in a cloud, this is called abhUthOpamA (a non-existing simile).
+- *thU nIr mugil* – Cloud which has absorbed pure water. You should present yourself so that all your internal coolness and compassion are visible in your form itself.
 </details>
 </details>
 </details>

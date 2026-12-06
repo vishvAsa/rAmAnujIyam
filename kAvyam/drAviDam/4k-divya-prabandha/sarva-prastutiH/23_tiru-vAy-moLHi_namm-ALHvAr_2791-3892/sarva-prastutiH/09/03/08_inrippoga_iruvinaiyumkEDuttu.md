@@ -164,25 +164,24 @@ That unto the holy Mount repair and worship the Lord Supreme
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of presenting himself in thirumalA which is at close proximity, so that one who desires to see him need not go all the way up to thirunAdu (paramapadham), praises those who have the ability to walk up to thirumalA and reveals his lack of ability to do so.
+In the eighth pAsuram, AzhwAr meditates upon emperumAn‘s act of presenting himself in thirumalA which is at close proximity, so that one who desires to see him need not go all the way up to thirunAdu (paramapadham), praises those who have the ability to walk up to thirumalA and reveals his lack of ability to do so.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -205,50 +204,31 @@ dhEvargaL – (they are not humans;) aren’t they dhEvas?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will destroy and eliminate karma in the form of puNya (virtues) and pApa (vices) to lose its existence, and will make the AthmAs not enter bodies of dhEva (celestial) etc which are attached with achith, to be not seen separately; such emperumAn who enslaves and uplifts everyone, is standing to act \[as necessary\] in thirumalA, in this praiseworthy earth; aren’t those who reach and worship him there, dhEvas?
+emperumAn will destroy and eliminate karma in the form of puNya (virtues) and pApa (vices) to lose its existence, and will make the AthmAs not enter bodies of dhEva (celestial) etc which are attached with achith, to be not seen separately; such emperumAn who enslaves and uplifts everyone, is standing to act \[as necessary\] in thirumalA, in this praiseworthy earth; aren’t those who reach and worship him there, dhEvas?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *inRip pOga iru vinaiyum keduththu* – To fully destroy and eliminate karma which is in the form of puNya and pApa, along with the trace. Only when one tries with his own efforts to eliminate karma will there be residue.
+- *onRi …* – Even after that, if the ruchi (taste) and vAsanA (impressions) remain, AthmA will go and mix with achith (matter), enter a body and will have to undergo the troubles which arise from that; not having to go through that.
+- *uyyak koLvAn* … – As said in thiruviruththam 1 “*uyir aLippAn*” (give life), thirumalA where he is standing with the vow to protect everyone.
+- *nIL nilaththuLLadhu* – Since the earth has thirumalA on it, it is praiseworthy; being on such earth.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “what is the benefit?” AzhwAr says,
 
-- *inRip pOga iru vinaiyum keduththu* – To fully destroy and eliminate
-  karma which is in the form of puNya and pApa, along with the trace.
-  Only when one tries with his own efforts to eliminate karma will there
-  be residue.
-- *onRi …* – Even after that, if the ruchi (taste) and vAsanA
-  (impressions) remain, AthmA will go and mix with achith (matter),
-  enter a body and will have to undergo the troubles which arise from
-  that; not having to go through that.
-- *uyyak koLvAn* … – As said in thiruviruththam 1 “*uyir aLippAn*” (give
-  life), thirumalA where he is standing with the vow to protect
-  everyone.
-- *nIL nilaththuLLadhu* – Since the earth has thirumalA on it, it is
-  praiseworthy; being on such earth.
-
-When asked “what is the benefit?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *senRu …* – Those who can walk up to thirumalA are greatly fortunate;
-  as said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathE manushyA
-  dhEvAsthE …*” (Those who will see SrI rAma’s beautiful form after
-  fifteen years, are not manushyas, but dhEvas), AzhwAr is meditating
-  upon
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  Seela guNam (quality of simplicity) and saying. For those who are
-  blinded by love, being unable to reach is the same irrespective of the
-  destination being paramapadham or thirumalA.
+- *senRu …* – Those who can walk up to thirumalA are greatly fortunate; as said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathE manushyA dhEvAsthE …*” (Those who will see SrI rAma’s beautiful form after fifteen years, are not manushyas, but dhEvas), AzhwAr is meditating upon emperumAn‘s Seela guNam (quality of simplicity) and saying. For those who are blinded by love, being unable to reach is the same irrespective of the destination being paramapadham or thirumalA.
 </details>
 </details>
 </details>

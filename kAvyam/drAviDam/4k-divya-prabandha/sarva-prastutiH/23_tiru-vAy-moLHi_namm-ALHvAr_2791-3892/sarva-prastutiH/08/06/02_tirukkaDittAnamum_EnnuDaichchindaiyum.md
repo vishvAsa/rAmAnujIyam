@@ -163,25 +163,24 @@ The Āḻvār acknowledges the Lord’s great gesture in quelling the Asuras, sy
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn himself eliminated the hurdles which were stopping his arrival towards me and showed same love towards thirukkadiththAnam and my heart, and resided in me”.
+In the second pAsuram, AzhwAr says “emperumAn himself eliminated the hurdles which were stopping his arrival towards me and showed same love towards thirukkadiththAnam and my heart, and resided in me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,37 +213,28 @@ The lone warrior who poured a rain of arrows to break the bodies and destroy the
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *orukkaduththu* – To treat equally. Desiring for thirukkadiththAnam
-  and my heart equally.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *orukkaduththu* – To treat equally. Desiring for thirukkadiththAnam and my heart equally.
 - *uLLE uRaiyum* – He is eternally residing in my heart.
 
 When asked “What happened to the hurdles?” AzhwAr says “they met with the same fate of the rAkshasas”.
 
 - *serukkaduththu* – Having the urge for the war.
-- *anRu* – The day when rAvaNa said in SrI rAmAyaNam yudhdha kANdam
-  36-11 “*na namEyam*” (I will not worship him).
-- *thigaiththa arakkarai* – The foolish rAkshasas who thought they could
-  win against chakravarthith thirumagan (SrI rAma, the son of emperor
-  dhaSaratha).
-- *uruk keda* – as said in in SrI rAmAyaNam yudhdha kANdam 94.22
-  ‘*chinnam binnam Sarair dhagdham’* (cut, blown away, burnt and
-  destroyed by the arrows of SrI rAma).
-- *vALi pozhindha* – as said in SrI rAmAyaNam yudhdha kANdam 94.18
-  “*Saravarsham vavarshaha*” (did he not pour down a rain of arrows?)
+- *anRu* – The day when rAvaNa said in SrI rAmAyaNam yudhdha kANdam 36-11 “*na namEyam*” (I will not worship him).
+- *thigaiththa arakkarai* – The foolish rAkshasas who thought they could win against chakravarthith thirumagan (SrI rAma, the son of emperor dhaSaratha).
+- *uruk keda* – as said in in SrI rAmAyaNam yudhdha kANdam 94.22 ‘*chinnam binnam Sarair dhagdham’* (cut, blown away, burnt and destroyed by the arrows of SrI rAma).
+- *vALi pozhindha* – as said in SrI rAmAyaNam yudhdha kANdam 94.18 “*Saravarsham vavarshaha*” (did he not pour down a rain of arrows?)
 - *oruvan* – emperumAn who remained as the lone warrior.
 </details>
 </details>

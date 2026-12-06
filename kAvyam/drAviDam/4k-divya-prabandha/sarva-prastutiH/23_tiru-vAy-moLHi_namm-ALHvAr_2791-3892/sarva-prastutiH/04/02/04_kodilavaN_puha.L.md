@@ -202,25 +202,24 @@ By the votaries over there with great fascination.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 In fourth pAsuram – Mother says “Her daughter is desiring for the thiruththuzhAy from the divine feet of sarvESvaran who is greater than all and residing in thirunAdu (paramapadham)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. When asked “Where will I search for the thuLasi from avathArams which helped everyone long ago and disappeared like a river in floods which dried up?”, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Leave that aside. What is the hurdle in getting the thuLasi from the divine feet of paramapadhanAthan (emperumAn in SrIvaikuNtam) who remains unchanged forever?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. When asked “Where will I search for the thuLasi from avathArams which helped everyone long ago and disappeared like a river in floods which dried up?”, parAnkuSa nAyaki replies “Leave that aside. What is the hurdle in getting the thuLasi from the divine feet of paramapadhanAthan (emperumAn in SrIvaikuNtam) who remains unchanged forever?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,70 +248,32 @@ thOLi – having shoulders.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (in paramapadham) is without any defect having distinguished qualities; he gives experience to make the nithyasUris speak in a (very relishable) disorderly manner, \[each one is\] focussed on the differences of groups of qualities such as Seelam (simplicity) etc , Sauryam (valour) etc, Anandham (bliss) etc; such great benefactor who is greater than all, has his divine feet decorated with greenish \[fresh\] attractive thiruththuzhAy (thuLasi); I who have great sins which are existing with me since time immemorial; my daughter who has well rounded shoulders, always recites such thuLasi \[desiring it\].
+emperumAn (in paramapadham) is without any defect having distinguished qualities; he gives experience to make the nithyasUris speak in a (very relishable) disorderly manner, \[each one is\] focussed on the differences of groups of qualities such as Seelam (simplicity) etc , Sauryam (valour) etc, Anandham (bliss) etc; such great benefactor who is greater than all, has his divine feet decorated with greenish \[fresh\] attractive thiruththuzhAy (thuLasi); I who have great sins which are existing with me since time immemorial; my daughter who has well rounded shoulders, always recites such thuLasi \[desiring it\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kOdhu ila* – faultless; opposite to all faults. Qualities of
-  emperumAn being faultless implies, when one meditates upon a
-  particular quality, it will bind the person who meditates into that
-  quality and would not let him/her move on to the next quality. If that
-  is not the case, there is no difference between this (emperumAn’s
-  qualities) and other worldly pleasures \[where one will be constantly
-  seeking new things\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOdhu ila* – faultless; opposite to all faults. Qualities of emperumAn being faultless implies, when one meditates upon a particular quality, it will bind the person who meditates into that quality and would not let him/her move on to the next quality. If that is not the case, there is no difference between this (emperumAn’s qualities) and other worldly pleasures \[where one will be constantly seeking new things\].
 - *vaN pugazh* – auspicious qualities. Meditating upon them.
-- *samayigaL* – Those \[nithyasUris (eternally free souls) and mukthas
-  (liberated souls)\] who engage in one quality and will not move on to
-  the next one. Those who are focussed on different qualities saying
-  “emperumAn’s sauSeelyam \[simplicity\] is very attractive; his valour
-  is more attractive than that; the qualities of his form such as beauty
-  etc are even more attractive”. Further, it can also indicate different
-  types of upAsakas who are engaged in different types of practices such
-  as sadhvidhyA (focussing on bhagavAn’s nature along with his qualities
-  such as omniscience etc), dhahara vidhyA (focussing on both his
-  qualities and his nature), upakOSala vidhyA (focussing on bhagavAn who
-  resides in everyone’s eyes), SANdilya vidhyA (focussing on bhagavAn in
-  his viSwarUpam) etc.
-- *bEdhangaL solli* – Glorifying the qualities they enjoy. For example –
-  one who enjoys his sauSeelyam will say “There is no comparison of this
-  quality. Can his valour match his simplicity?” and so on.
-- *pidhaRRum* – Being immersed in such qualities, they would call him
-  out speaking incoherently like a person affected with high fever would
-  do.
-- *pirAn paran* – SrIvaikuNtanAthan who blessed them this situation.
-  Being a benefactor for them means – as said in thiruviruththam 98
-  “*imaiyOr thamakkum sevvE nenjAl ninaipparidhAl veNNey UNennum Inach
-  chol*” (this amazing incident of krishNa accepting butter as his food,
-  is difficult to comprehend even for nithyasUris), he presented such
-  qualities within their reach for them to enjoy – so AzhwAr calls him
-  “*pirAn*“.
-- *paran pAdhangaL mEl aNi paim pon thuzhAy enRE OdhumAl* – She always
-  speaks about the fresh and attractive thiruththuzhAy (thuLasi) which
-  was offered at his divine feet by nithyasUris who are great servitors
-  as said in thiruviruththam 21 “*sUttu nan mAlaigaL thUyana Endhi*”
-  (carrying beautiful pure garlands which are ready to be worn).
-- *Uzh vinaiyEn* – I who have sins which have properly reached me. Uzh –
-  in proper sequence.
-- *thadam thOLiyE* – My daughter who is extremely beautiful is desiring
-  for the thiruththuzhAy from the divine feet of emperumAn, which is the
-  abode of auspicious qualities. Who will babble in such incoherent
-  manner – the one who is the target of these beautiful shoulders
-  (emperumAn) or she herself? \[He should be longing for her instead\].
+- *samayigaL* – Those \[nithyasUris (eternally free souls) and mukthas (liberated souls)\] who engage in one quality and will not move on to the next one. Those who are focussed on different qualities saying “emperumAn’s sauSeelyam \[simplicity\] is very attractive; his valour is more attractive than that; the qualities of his form such as beauty etc are even more attractive”. Further, it can also indicate different types of upAsakas who are engaged in different types of practices such as sadhvidhyA (focussing on bhagavAn’s nature along with his qualities such as omniscience etc), dhahara vidhyA (focussing on both his qualities and his nature), upakOSala vidhyA (focussing on bhagavAn who resides in everyone’s eyes), SANdilya vidhyA (focussing on bhagavAn in his viSwarUpam) etc.
+- *bEdhangaL solli* – Glorifying the qualities they enjoy. For example – one who enjoys his sauSeelyam will say “There is no comparison of this quality. Can his valour match his simplicity?” and so on.
+- *pidhaRRum* – Being immersed in such qualities, they would call him out speaking incoherently like a person affected with high fever would do.
+- *pirAn paran* – SrIvaikuNtanAthan who blessed them this situation. Being a benefactor for them means – as said in thiruviruththam 98 “*imaiyOr thamakkum sevvE nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (this amazing incident of krishNa accepting butter as his food, is difficult to comprehend even for nithyasUris), he presented such qualities within their reach for them to enjoy – so AzhwAr calls him “*pirAn*“.
+- *paran pAdhangaL mEl aNi paim pon thuzhAy enRE OdhumAl* – She always speaks about the fresh and attractive thiruththuzhAy (thuLasi) which was offered at his divine feet by nithyasUris who are great servitors as said in thiruviruththam 21 “*sUttu nan mAlaigaL thUyana Endhi*” (carrying beautiful pure garlands which are ready to be worn).
+- *Uzh vinaiyEn* – I who have sins which have properly reached me. Uzh – in proper sequence.
+- *thadam thOLiyE* – My daughter who is extremely beautiful is desiring for the thiruththuzhAy from the divine feet of emperumAn, which is the abode of auspicious qualities. Who will babble in such incoherent manner – the one who is the target of these beautiful shoulders (emperumAn) or she herself? \[He should be longing for her instead\].
 </details>
 </details>
 </details>

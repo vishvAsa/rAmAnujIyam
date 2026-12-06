@@ -174,25 +174,24 @@ Are, however, in my thoughts for ever.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sees the gathering of clouds which have the same complexion as he has and being unable to bear it, says “don’t show your form to me and finish me off”.
+In the seventh pAsuram, parAnguSa nAyaki sees the gathering of clouds which have the same complexion as he has and being unable to bear it, says “don’t show your form to me and finish me off”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -227,49 +226,29 @@ Oh shining groups of clouds which have bent rainbows/lightning which resemble kr
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUttuNdu …* – After uniting to be said as a single entity, and
-  separated, this is how his limbs are shining; alternative explanation
-  – this is the shine he acquired after uniting with her.
-- *kOlath thAmaraik kaN sevvAy* – One who has beautiful lotus like
-  divine eyes and reddish lips.
-- *vAttam …* – The freshness \[in him\] which was there during the
-  union, will not disappear even in separation; it only doubled after
-  flattening me.
-- *en karu mANikkam* – Having the complexion of a blue carbuncle which
-  cannot be forgotten even after getting separated from it. While he
-  remains as said in SrI rAmAyaNam sundhara kANdam 36.42 “*naivadhamSAn
-  na maSakAn*” (He will not drive away the flies and mosquitoes), she is
-  saying this word just for his momentary delay!
-- *kaNNan mAyan pOl* – Like the amazing krishNa; while uniting, he was
-  obedient in massaging the hands and feet.
-- *kOttiya vil* – Oh groups of clouds which are shining with
-  rainbow/lightning! Just  as kausthuba jewel adds lustre to his divine
-  form, the rainbow/lightning is adding luster to the groups of clouds.
-- *kAttEnmin num uru* – Don’t show your form which resembles death!
-  There is no difference between emperumAn who tries to abandon me with
-  such form and you!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUttuNdu …* – After uniting to be said as a single entity, and separated, this is how his limbs are shining; alternative explanation – this is the shine he acquired after uniting with her.
+- *kOlath thAmaraik kaN sevvAy* – One who has beautiful lotus like divine eyes and reddish lips.
+- *vAttam …* – The freshness \[in him\] which was there during the union, will not disappear even in separation; it only doubled after flattening me.
+- *en karu mANikkam* – Having the complexion of a blue carbuncle which cannot be forgotten even after getting separated from it. While he remains as said in SrI rAmAyaNam sundhara kANdam 36.42 “*naivadhamSAn na maSakAn*” (He will not drive away the flies and mosquitoes), she is saying this word just for his momentary delay!
+- *kaNNan mAyan pOl* – Like the amazing krishNa; while uniting, he was obedient in massaging the hands and feet.
+- *kOttiya vil* – Oh groups of clouds which are shining with rainbow/lightning! Just  as kausthuba jewel adds lustre to his divine form, the rainbow/lightning is adding luster to the groups of clouds.
+- *kAttEnmin num uru* – Don’t show your form which resembles death! There is no difference between emperumAn who tries to abandon me with such form and you!
 
 When asked “How is that?” She says,
 
-- *en uyirkku adhu kAlanE* – It is like death for my prANa which is
-  consumed by separation and has become weak. After saying
-  “*kuzhAngaLgAL kAttEnmin num uru*” (in first person), she is saying
-  “*adhu*” (in third person), since she has turned her face away not
-  desiring to see them.
+- *en uyirkku adhu kAlanE* – It is like death for my prANa which is consumed by separation and has become weak. After saying “*kuzhAngaLgAL kAttEnmin num uru*” (in first person), she is saying “*adhu*” (in third person), since she has turned her face away not desiring to see them.
 </details>
 </details>
 </details>

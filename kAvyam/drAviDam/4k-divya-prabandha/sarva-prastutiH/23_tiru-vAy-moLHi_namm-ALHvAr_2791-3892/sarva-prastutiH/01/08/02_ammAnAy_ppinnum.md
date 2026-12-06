@@ -230,25 +230,24 @@ ammAnAip pinnum em mANbum AnAn vem mA vAi kINDa SemmA kaNNanE.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s bonding with  his devotees in this samsAram (material realm).
+In second pAsuram, AzhwAr mercifully explains emperumAn‘s bonding with  his devotees in this samsAram (material realm).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the speciality of avathArams \[incarnations\] which are aimed at bonding with his devotees in this leelA vibhUthi (material realm).
+Subsequently, AzhwAr mercifully explains the speciality of avathArams \[incarnations\] which are aimed at bonding with his devotees in this leelA vibhUthi (material realm).
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram – this pAsuram explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) descends from nithya vibhUthi (spiritual realm) into this leelA vibhUthi (material realm), eliminates the enemies of the residents and bonds with them sincerely.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – this pAsuram explains how emperumAn descends from nithya vibhUthi (spiritual realm) into this leelA vibhUthi (material realm), eliminates the enemies of the residents and bonds with them sincerely.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -272,45 +271,24 @@ Being the supreme master, krishNa who has reddish big eyes, tore the mouth of th
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+- *mANbu* – beauty in avathArams is multifold compared to parathvam (in paramapadham) – In yajur vEdham it is seen “…*sa u srEyAn bhavathi jAyamAna:*” (…that bhagavAn takes birth. After taking birth, he acquires great radiance).
 
-- *mANbu* – beauty in avathArams is multifold compared to parathvam (in
-  paramapadham) – In yajur vEdham it is seen “…*sa u srEyAn bhavathi
-  jAyamAna:*” (…that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  takes birth. After taking birth, he acquires great radiance).
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *ammAnAy* – thus being the supreme person
-- *vemmA vAy kINda semmA kaNNan pinnum emmANbum AnAn* – there was a
-  fierce animal – kEsi the horse; the one who tore its mouth. When kEsi
-  appeared with an open mouth in front of kaNNan
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  srI nAradha bhagavAn seaw that, became frightened and fell unconscious
-  screaming  “*jagadhasthamitham*” (the world is coming to an end). The
-  fear nAradha bhagavAn went through at that time,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) goes through
-  the same just by remembering that incident.
-- *semmA kaNNanE* – krishNa who is having the eyes which have blossomed
-  big and habe become reddish on the joy of destroying the enemy.
-- *pinnum emmANbum AnAn* – Not just stopping with that avathAram, he
-  assumed many other avathArms as explained in [srI bhagavath
-  gIthA](http://githa.koyil.org/) 4.5  “*bahUni mE vyathIthAni…*” (Oh
-  destroyer of enemies (arjuna)! I have also taken many births and you
-  have too. I remember all my births but you do not). *mANbu* means
-  beauty; the beauty of manifesting supremacy in human form is glorified
-  here.
+- *vemmA vAy kINda semmA kaNNan pinnum emmANbum AnAn* – there was a fierce animal – kEsi the horse; the one who tore its mouth. When kEsi appeared with an open mouth in front of kaNNan emperumAn, srI nAradha bhagavAn seaw that, became frightened and fell unconscious screaming  “*jagadhasthamitham*” (the world is coming to an end). The fear nAradha bhagavAn went through at that time, AzhwAr goes through the same just by remembering that incident.
+- *semmA kaNNanE* – krishNa who is having the eyes which have blossomed big and habe become reddish on the joy of destroying the enemy.
+- *pinnum emmANbum AnAn* – Not just stopping with that avathAram, he assumed many other avathArms as explained in srI bhagavath gIthA 4.5  “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken many births and you have too. I remember all my births but you do not). *mANbu* means beauty; the beauty of manifesting supremacy in human form is glorified here.
 </details>
 </details>
 </details>

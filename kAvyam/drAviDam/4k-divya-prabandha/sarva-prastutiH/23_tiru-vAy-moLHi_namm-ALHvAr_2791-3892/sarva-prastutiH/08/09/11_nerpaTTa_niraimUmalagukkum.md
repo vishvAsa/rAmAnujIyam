@@ -198,25 +198,24 @@ Will for His loving service become truly eligible.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learnt this decad will get to perform bhagavath kainkaryam which is the perfect goal for this AthmA”.
+In the end, AzhwAr says “Those who learnt this decad will get to perform bhagavath kainkaryam which is the perfect goal for this AthmA”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -230,7 +229,7 @@ nErpatta – apt
 thoNdar – great devotees, their  
 thoNdar thoNdar – related in any manner  
 thoNdan – servitor  
-satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+satakOpan – AzhwAr‘s  
 sol nErpatta – having good words  
 thamizh – in dhrAvida (thamizh) language  
 mAlai – made as a garland  
@@ -244,49 +243,27 @@ nErpattAr – will get
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is a servitor of those who are related in any manner to the apt, great devotees engaged in service of sarvESvaran, the apt lord of the three types of chEthanas (sentient beings) and achEthanas (insentient entities) which are fully complete; those who practiced and attained this decad among the thousand pAsurams which are having the garland of words of AzhwAr, in thamizh language, will get to serve sarvESvara who is greatly attached to his devotees.
+AzhwAr is a servitor of those who are related in any manner to the apt, great devotees engaged in service of sarvESvaran, the apt lord of the three types of chEthanas (sentient beings) and achEthanas (insentient entities) which are fully complete; those who practiced and attained this decad among the thousand pAsurams which are having the garland of words of AzhwAr, in thamizh language, will get to serve sarvESvara who is greatly attached to his devotees.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nErpatta niRai mU ulagukkum nAyagan than adimai* – The apt lord for
-  the three worlds which have no shortcoming. SrI rAmAyaNam ayOdhyA
-  kANdam 2.13 “*thrailOkyamapi nAthEna yEna syAnnAthavaththaram*” (In
-  SrI rAma, all the three worlds have an apt leader) – even if the three
-  worlds are taken together, that which is to be protected will be small
-  and his desire to protect them will be great. With this, the nature of
-  the lord is explained as said in “*anurUpassavainAtha:*” (that SrI
-  rAma is the apt leader).
-- *adimai nErpatta thoNdar thoNdar thoNdar thoNdan satakOpan* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
-  about his own nature. Just as emperumAn is the ultimate entity for
-  lordship, AzhwAr is the ultimate entity for servitude.
-- *sol nErpatta thamizh mAlai* – Matching such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  this thamizh garland of thousand pAsurams. Among those thousand
-  pAsurams, those who are well versed in this decad.
-- *nedumARku adimai seyya nErpattAr* – This means “those who recite
-  these pAsurams, will get to engage in
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s activities
-  \[of singing emperumAn\]”. nErpadugai – to be spoken about; implies,
-  they are spoken about. Thus, with this pAsuram, AzhwAr explained the
-  true nature of sarvESvara, the true nature of self, the greatness of
-  this prabandham which reveals about these aspects and the greatness of
-  the result which is attained by those who recite this decad.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nErpatta niRai mU ulagukkum nAyagan than adimai* – The apt lord for the three worlds which have no shortcoming. SrI rAmAyaNam ayOdhyA kANdam 2.13 “*thrailOkyamapi nAthEna yEna syAnnAthavaththaram*” (In SrI rAma, all the three worlds have an apt leader) – even if the three worlds are taken together, that which is to be protected will be small and his desire to protect them will be great. With this, the nature of the lord is explained as said in “*anurUpassavainAtha:*” (that SrI rAma is the apt leader).
+- *adimai nErpatta thoNdar thoNdar thoNdar thoNdan satakOpan* – AzhwAr is talking about his own nature. Just as emperumAn is the ultimate entity for lordship, AzhwAr is the ultimate entity for servitude.
+- *sol nErpatta thamizh mAlai* – Matching such emperumAn, this thamizh garland of thousand pAsurams. Among those thousand pAsurams, those who are well versed in this decad.
+- *nedumARku adimai seyya nErpattAr* – This means “those who recite these pAsurams, will get to engage in AzhwAr‘s activities \[of singing emperumAn\]”. nErpadugai – to be spoken about; implies, they are spoken about. Thus, with this pAsuram, AzhwAr explained the true nature of sarvESvara, the true nature of self, the greatness of this prabandham which reveals about these aspects and the greatness of the result which is attained by those who recite this decad.
 </details>
 </details>
 </details>

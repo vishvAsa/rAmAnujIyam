@@ -263,25 +263,24 @@ In the above noted context, some devotee asked the Āḻvār, ‘since you are n
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-When asked “Why no qualification is expected by him?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) naturally does not have the attitude to reject those who have the desire to serve him in spite of their inferior birth, qualities and actions.
+When asked “Why no qualification is expected by him?” AzhwAr says that emperumAn naturally does not have the attitude to reject those who have the desire to serve him in spite of their inferior birth, qualities and actions.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplates the qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which are explained in the previous two pAsurams and mercifully explains how his mind, speech and body are happily engaged in the service of sarvEsvaran.
+In third pAsuram – AzhwAr contemplates the qualities of emperumAn which are explained in the previous two pAsurams and mercifully explains how his mind, speech and body are happily engaged in the service of sarvEsvaran.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram – meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities (as explained previously), forgetting his purpose (of parOpadhEsam – advising others), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how his mind, speech and body are happily engaged in emperumAn’s service.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – meditating upon emperumAn‘s qualities (as explained previously), forgetting his purpose (of parOpadhEsam – advising others), AzhwAr mercifully explains how his mind, speech and body are happily engaged in emperumAn’s service.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -305,46 +304,33 @@ Adum – will dance
 
 Meditating upon bhagavAn’s quality of not rejecting anyone due to his/her defects and not accepting any one due his/her qualities (i.e., being neutral towards everyone), my mind will not leave his proximity; my tongue will sing this thiruvAimozhi; my body will dance like being possessed by a divine force.
 
-Repetition of “*en*” (mine) exhibits [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s great pleasure in engagement of his three faculties (of mind, speech and action). “EkAram” (exclusiveness) which is identified in “*mananE*” is applied for all three activities (*vidAdhu, pAdum, Adum*).
+Repetition of “*en*” (mine) exhibits AzhwAr‘s great pleasure in engagement of his three faculties (of mind, speech and action). “EkAram” (exclusiveness) which is identified in “*mananE*” is applied for all three activities (*vidAdhu, pAdum, Adum*).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Idum eduppumil Isan* – sarvESvaran who does not accept some people and reject some others, Since his relationship with everyone is the same, he cannot reject some. jithanthE 1.2 “*dhEvAnAm dhAnvAnAm cha sAmAnyamadhidhaivatham*” (Oh the one who is the common lord for dhEvas and asuras!) – he has the same relationship with the ones whom he accepts and the ones he rejects.
+- *Isan mAdu vidAdhu en mananE* – My mind will not give up his proximity. Only when he is approached for attaining ulterior goals, could be forgotten after the goals are accomplished. I cannot even engage in the activity I started (advising others about his easily worshippable nature) – my mind is fully focussed on him.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+It is explained by AzhwAr himself in thiruvAimozhi 4.5.4 “*nAviyalAl isai mAlaigaLEththi*” (making garlands of poems and singing them with the tongue). Why don’t you just explain that to us with your words? No need for your mind’s involvement (let it be engaged in enjoying emperumAn).
 
-- *Idum eduppumil Isan* – sarvESvaran who does not accept some people
-  and reject some others, Since his relationship with everyone is the
-  same, he cannot reject some. jithanthE 1.2 “*dhEvAnAm dhAnvAnAm cha
-  sAmAnyamadhidhaivatham*” (Oh the one who is the common lord for dhEvas
-  and asuras!) – he has the same relationship with the ones whom he
-  accepts and the ones he rejects.
-- *Isan mAdu vidAdhu en mananE* – My mind will not give up his
-  proximity. Only when he is approached for attaining ulterior goals,
-  could be forgotten after the goals are accomplished. I cannot even
-  engage in the activity I started (advising others about his easily
-  worshippable nature) – my mind is fully focussed on him.
-
-It is explained by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself in thiruvAimozhi 4.5.4 “*nAviyalAl isai mAlaigaLEththi*” (making garlands of poems and singing them with the tongue). Why don’t you just explain that to us with your words? No need for your mind’s involvement (let it be engaged in enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-
-- *pAdum en nA avan pAdal* – My tongue too started following the mind’s
-  way \[So, I am not even able to talk to you\].
+- *pAdum en nA avan pAdal* – My tongue too started following the mind’s way \[So, I am not even able to talk to you\].
 
 At the least, show your hand in upadhEsa mudhrA (instructing posture) – that will make us understand the meanings.
 
-- *Adum en angam aNangE* – My body too started dancing out of bliss
-  \[So, I can’t even show you the hastha mudhrA\].
+- *Adum en angam aNangE* – My body too started dancing out of bliss \[So, I can’t even show you the hastha mudhrA\].
 </details>
 </details>
 </details>

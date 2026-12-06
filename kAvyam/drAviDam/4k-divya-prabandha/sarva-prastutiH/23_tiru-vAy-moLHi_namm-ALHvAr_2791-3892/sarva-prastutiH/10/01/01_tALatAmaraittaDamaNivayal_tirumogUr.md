@@ -189,25 +189,24 @@ In Tirumōkūr with strong-petalled lotus ponds and rich paddy fields.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “We do not have any refuge other than kALamEgam emperumAn who has the nature of destroying the hurdles”.
+In the first pAsuram, AzhwAr says “We do not have any refuge other than kALamEgam emperumAn who has the nature of destroying the hurdles”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,67 +244,32 @@ To torment the demoniac persons who are the enemies, kALamEgam emperumAn is eter
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thALa thAmarai* – Lotus where the stem is carrying the greatness of
-  the flower with great difficulty as if carrying a mountain. It is said
-  in periyAzhwAr thirumozhi 4.9.8 “*uram peRRa malark kamalam
-  ulagaLandha sEvadipOl uyarndhu kAtta*” (the strongly stemmed lotus
-  appearing tall like emperumAn’s divine feet which measured the world).
-  Lotus which is having strong stem due to the nature of the mud.
-- *thadam aNi* – The pond appears to be decorated with such flowers;
-  when recited as “*uram peRRa malark kamalam ulagaLandha sEvadipOl
-  uyarndhu kAtta*“, it implies that the strongly stemmed lotus, due to
-  the nature of the mud, grew tall and blossomed, appearing like the
-  divine feet which mercifully measured the world. \[For the fields\]
-  When it is recited as “*varambuRRa …*“, it implies that the well
-  stretched paddy crops resemble dhEvas stretching their feet, bowing
-  their head and offering obeisances to emperumAn’s divine feet as said
-  in SrIvishNu dharmam “*sankaissurANAm*” (When thrivikrama measured the
-  world with his foot, he was worshipped by dhEvas, humans and other
-  celestial beings). thirumOgUr which is having such rich ponds and
-  fields. The enjoyability of the town is seen in the fields.
-- *nALum mEvi* – Having great desire everyday. Every dawn in that town,
-  he feels as said in SrIvishNu purANam 5.17.3 “*suprabAthA mE niSA*”
-  (Today is a good day for me).
-- *nangamarndhu ninRu* – He is standing there without considering any
-  other goal than residing in this dhivya dhESam.
-- *asurar …* – One who is having four divine shoulders which show that
-  he can conduct himself well by winning over the demoniac persons and
-  eliminate the hurdles. nampiLLai asked \[nanjIyar\] “How would AzhwAr
-  know this \[that emperumAn can eliminate the enemies\]?” and nanjIyar
-  mercifully answered “Though one may not have earring now, it can be
-  seen that he was wearing them before, based on the scars”.
-- *suri kuzhal* – emperumAn’s hair will eliminate the long-term
-  suffering one went through in this samsAram. As emperumAn who is
-  walking ahead,  gently sways his divine hair and as the one who
-  follows looks at it, he will feel “*kESava: klESa nASana:*” (the one
-  with beautiful hair, will eliminate our sorrows).
-- *kamalam* … – AzhwAr is talking about the relief one gets after seeing
-  the true glance and true smile, after having been tormented by the
-  glance and smile of inferior entities \[since time immemorial\].
-- *kALa mEgaththai* – Just as water is sprinkled on the path which is
-  taken by the kings, as kALamEgam emperumAn walks ahead sprinkling the
-  nectar of his beauty, one can follow him, enjoying such coolness.
-- *anRi maRRu onRu ilam gadhiyE* – There is no companion other than
-  kALamEgam for our journey.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thALa thAmarai* – Lotus where the stem is carrying the greatness of the flower with great difficulty as if carrying a mountain. It is said in periyAzhwAr thirumozhi 4.9.8 “*uram peRRa malark kamalam ulagaLandha sEvadipOl uyarndhu kAtta*” (the strongly stemmed lotus appearing tall like emperumAn’s divine feet which measured the world). Lotus which is having strong stem due to the nature of the mud.
+- *thadam aNi* – The pond appears to be decorated with such flowers; when recited as “*uram peRRa malark kamalam ulagaLandha sEvadipOl uyarndhu kAtta*“, it implies that the strongly stemmed lotus, due to the nature of the mud, grew tall and blossomed, appearing like the divine feet which mercifully measured the world. \[For the fields\] When it is recited as “*varambuRRa …*“, it implies that the well stretched paddy crops resemble dhEvas stretching their feet, bowing their head and offering obeisances to emperumAn’s divine feet as said in SrIvishNu dharmam “*sankaissurANAm*” (When thrivikrama measured the world with his foot, he was worshipped by dhEvas, humans and other celestial beings). thirumOgUr which is having such rich ponds and fields. The enjoyability of the town is seen in the fields.
+- *nALum mEvi* – Having great desire everyday. Every dawn in that town, he feels as said in SrIvishNu purANam 5.17.3 “*suprabAthA mE niSA*” (Today is a good day for me).
+- *nangamarndhu ninRu* – He is standing there without considering any other goal than residing in this dhivya dhESam.
+- *asurar …* – One who is having four divine shoulders which show that he can conduct himself well by winning over the demoniac persons and eliminate the hurdles. nampiLLai asked \[nanjIyar\] “How would AzhwAr know this \[that emperumAn can eliminate the enemies\]?” and nanjIyar mercifully answered “Though one may not have earring now, it can be seen that he was wearing them before, based on the scars”.
+- *suri kuzhal* – emperumAn’s hair will eliminate the long-term suffering one went through in this samsAram. As emperumAn who is walking ahead,  gently sways his divine hair and as the one who follows looks at it, he will feel “*kESava: klESa nASana:*” (the one with beautiful hair, will eliminate our sorrows).
+- *kamalam* … – AzhwAr is talking about the relief one gets after seeing the true glance and true smile, after having been tormented by the glance and smile of inferior entities \[since time immemorial\].
+- *kALa mEgaththai* – Just as water is sprinkled on the path which is taken by the kings, as kALamEgam emperumAn walks ahead sprinkling the nectar of his beauty, one can follow him, enjoying such coolness.
+- *anRi maRRu onRu ilam gadhiyE* – There is no companion other than kALamEgam for our journey.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “We do not have any refuge other than kALamEgam emperumAn who has the nature of destroying the hurdles”.
+First pAsuram. AzhwAr says “We do not have any refuge other than kALamEgam emperumAn who has the nature of destroying the hurdles”.
 
 *thALa thAmaraith thada maNi vayal thirumOgUr*  
 *nALum mEvi nangamarndhu ninRu asuraraith thagarkkum*  

@@ -179,25 +179,24 @@ Seeing the female Koel-birds, in the company of their male counterparts, is enou
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to some female cuckoos “should you be so enthusiastic in finishing me off?”
+In the first pAsuram, AzhwAr says to some female cuckoos “should you be so enthusiastic in finishing me off?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -234,77 +233,30 @@ Oh female cuckoos! Don’t make incoherent sounds in front of me greatly hurting
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *in uyirch chEvalum* – The male cuckoo which is as dear as the good
-  life itself. It is moving around in front of the female cuckoo as if
-  it is the embodiment of prANa. Unlike the male
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  who separated from parAnguSa nAyaki and torments her, this male cuckoo
-  sustains the female cuckoo! There is a male who is enjoyable and who
-  sustains!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *in uyirch chEvalum* – The male cuckoo which is as dear as the good life itself. It is moving around in front of the female cuckoo as if it is the embodiment of prANa. Unlike the male (emperumAn) who separated from parAnguSa nAyaki and torments her, this male cuckoo sustains the female cuckoo! There is a male who is enjoyable and who sustains!
 - *nIrum* – You who are like the dear life of the male cuckoo.
-- *kUvik koNdu* – On top of showing your togetherness and tormenting me
-  \[who is separated from emperumAn\], should you also torment me with
-  your talks? Having special names for each other for the sake of your
-  union.
-- *ingu eththanai* – Is there any scope for so many activities? Here I
-  am in separation. What is there to enthuse you? As said in SrI
-  rAmAyaNam kishkindhA kANdam “*adhikam SObathE*” (This beautiful pampA
-  river is increasing my love), it is tormenting me; alternatively,
-- *eththanai en uyir nOva mizhaRRElmin* – Don’t carry out your sweet
-  talks to increase my sorrow in separation, when I am already weak. By
-  saying “*uyir nOva*” (tormenting my life), she indicates that her body
-  is already gone. Your sound resembles the arrows of SrI rAma which can
-  pierce the life. By saying “*en uyir*“, she is differentiating it from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  would enjoy the sweet talks of the cuckoos. mizhaRRugai – nirambA
-  mensol – sweet talks which are left incomplete during union.
-- *nOva mizhaRREl min* – Should you not remain quiet if you know that
-  when she hears these talks, she will be finished? Should one not
-  retract, if the action \[speech\] leads to hurting women?
-- *kuyil pEdaigAL* – Should you also do what is done by those belonging
-  to the other species \[male\]? Even while thinking to achieve a task
-  with the help of male cuckoo, one has to bow at the feet of the female
-  cuckoo and get the desired task accomplished.
-- *en uyirk kaNNa pirAnai* – She assumes the birds asking her “Why are
-  you talking about us as if we are murderers?” she says “You are not
-  inviting krishNa who sustains me”; that which sustains is different
-  for each entity; grass sutains \[some\] animals, food sustains humans,
-  nectar sustains dhEvas and krishNa sustains parAnguSa nAyaki; did she
-  not say in [thiruvAimozhi
-  6.7.1](https://divyaprabandham.koyil.org/index.php/2018/03/thiruvaimozhi-6-7-1-unnum-soru/)
-  “*ellAm kaNNan*” (everything is krishNa for me).
+- *kUvik koNdu* – On top of showing your togetherness and tormenting me \[who is separated from emperumAn\], should you also torment me with your talks? Having special names for each other for the sake of your union.
+- *ingu eththanai* – Is there any scope for so many activities? Here I am in separation. What is there to enthuse you? As said in SrI rAmAyaNam kishkindhA kANdam “*adhikam SObathE*” (This beautiful pampA river is increasing my love), it is tormenting me; alternatively,
+- *eththanai en uyir nOva mizhaRRElmin* – Don’t carry out your sweet talks to increase my sorrow in separation, when I am already weak. By saying “*uyir nOva*” (tormenting my life), she indicates that her body is already gone. Your sound resembles the arrows of SrI rAma which can pierce the life. By saying “*en uyir*“, she is differentiating it from emperumAn who would enjoy the sweet talks of the cuckoos. mizhaRRugai – nirambA mensol – sweet talks which are left incomplete during union.
+- *nOva mizhaRREl min* – Should you not remain quiet if you know that when she hears these talks, she will be finished? Should one not retract, if the action \[speech\] leads to hurting women?
+- *kuyil pEdaigAL* – Should you also do what is done by those belonging to the other species \[male\]? Even while thinking to achieve a task with the help of male cuckoo, one has to bow at the feet of the female cuckoo and get the desired task accomplished.
+- *en uyirk kaNNa pirAnai* – She assumes the birds asking her “Why are you talking about us as if we are murderers?” she says “You are not inviting krishNa who sustains me”; that which sustains is different for each entity; grass sutains \[some\] animals, food sustains humans, nectar sustains dhEvas and krishNa sustains parAnguSa nAyaki; did she not say in thiruvAimozhi 6.7.1 “*ellAm kaNNan*” (everything is krishNa for me).
 - *kaNNa pirAnai* – One who places himself for the sake of others.
-- *nIr* – Should you, who understand the taste in union, not understand
-  the pain in separation?
-- *varak kUvugileer* – If you go in front of him and make noise, would
-  he not understand my pain and arrive? You are not doing that. You are
-  engaging in actions which torment me but not the actions which will
-  unite me with him. She thinks that the birds which can finish her off
-  can also rejuvenate her by uniting her with him. She is thinking that
-  their mouths are the only hope for her survival.
-- *en uyirk kUvik koduppArkkum iththanai vENdumO* – When you are not
-  ready to unite us, your aim is to finish off me only; should you be so
-  enthusiastic for that? As your aim is to take away my life which is
-  already gone, and hand it over to him, should you be so enthusiastic
-  for that? Do you need to do all of these such as being together,
-  having union, calling each other lovingly, making sweet talks etc?
-  Isn’t enlivening those who are down, more difficult to achieve\[should
-  you not do that, to bring me to life\]? Is there anything great in
-  finishing them \[in this case, me\] off?
+- *nIr* – Should you, who understand the taste in union, not understand the pain in separation?
+- *varak kUvugileer* – If you go in front of him and make noise, would he not understand my pain and arrive? You are not doing that. You are engaging in actions which torment me but not the actions which will unite me with him. She thinks that the birds which can finish her off can also rejuvenate her by uniting her with him. She is thinking that their mouths are the only hope for her survival.
+- *en uyirk kUvik koduppArkkum iththanai vENdumO* – When you are not ready to unite us, your aim is to finish off me only; should you be so enthusiastic for that? As your aim is to take away my life which is already gone, and hand it over to him, should you be so enthusiastic for that? Do you need to do all of these such as being together, having union, calling each other lovingly, making sweet talks etc? Isn’t enlivening those who are down, more difficult to achieve\[should you not do that, to bring me to life\]? Is there anything great in finishing them \[in this case, me\] off?
 </details>
 </details>
 </details>

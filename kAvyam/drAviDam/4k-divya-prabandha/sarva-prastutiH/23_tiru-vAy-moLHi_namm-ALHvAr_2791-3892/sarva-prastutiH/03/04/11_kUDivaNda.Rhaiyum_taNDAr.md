@@ -265,25 +265,24 @@ And eternal service enjoy, becoming the Celestials’ favourites.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who learn this decad, will attain eternal service and be liked by nithyasUris (eternally free souls of paramapadham)”.
+In the end – AzhwAr says “those who learn this decad, will attain eternal service and be liked by nithyasUris (eternally free souls of paramapadham)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains uninterrupted experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the result of this decad.
+Subsequently, AzhwAr mercifully explains uninterrupted experience of bhagavAn as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -298,14 +297,14 @@ vaNNan thannai – being the one with such complexion
 mAdu – on all sides  
 alar – blossomed  
 pozhil – having gardens  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
+kurugUr – leader of AzhwArthirunagari  
 vaN SatakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 pAdal – with music  
 Or – distinguished  
 AyiraththuL – in the thousand pAsurams  
 oru – distinguished  
-ivaiyum paththum – this decad also (which explained [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) having all worlds as his wealth like having distinguished form)  
+ivaiyum paththum – this decad also (which explained bhagavAn having all worlds as his wealth like having distinguished form)  
 vallAr – those who can practice  
 vIdila – uninterrupted  
 bOgam – experience of bhagavAn  
@@ -317,104 +316,52 @@ virumbuvar – be desired
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is having gardens that are filled on all sides with blossomed flowers, mercifully spoke with music in this distinguished decad (which explained [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) having all worlds as his wealth like having distinguished form) in the distinguished thousand pAsurams about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the one with black cloud like complexion and wearing cool divine garland that has groups of bumble bees buzzing (due to the joy of drinking honey); those who can practice this decad \[which has such greatness\] will attain uninterrupted experience of bhagavAn and will be surrounded and desired by nithyasUris.
+nammAzhwAr, the leader of AzhwArthirunagari which is having gardens that are filled on all sides with blossomed flowers, mercifully spoke with music in this distinguished decad (which explained bhagavAn having all worlds as his wealth like having distinguished form) in the distinguished thousand pAsurams about emperumAn who is the one with black cloud like complexion and wearing cool divine garland that has groups of bumble bees buzzing (due to the joy of drinking honey); those who can practice this decad \[which has such greatness\] will attain uninterrupted experience of bhagavAn and will be surrounded and desired by nithyasUris.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUdi vaNdaRaiyum* … – Here
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  explaining the matching beauty of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  shoulders and the garland which decorates them, similar to his wealth
-  which was explained in detail previously. AzhwAr praised
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is having a pleasant cloud like form and a pleasant garland which
-  is entered by bumble bees as a group like it is done while stepping
-  into a flowing river \[when entering a flowing river, usually people
-  would enter as a group to secure each other\] and which are buzzing
-  after drinking the honey.
-- *mAdalar* … – Mercifully sung by the most magnanimous nammAzhwAr who
-  is the leader of
-  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which has
-  well blossomed \[flower bearing\] gardens.
-- *pAdal Or Ayiram* … – Those who can practice this thousand pAsurams
-  with music which resembles a flower which blossoms with fragrance.
-- *vIdila bOgam eydhi* – attaining the blissful liberation where there
-  is no question of break.
-- *virumbuvar amarar moyththE* – Will be greatly desired by nithyasUris.
-  \[Why would nithyasUris desire for those who practice these
-  pAsurams?\] Since nithyasUris consider the material realm as owned by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and since they lovingly and greatly admire
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinking
-  “whatever we enjoy being in this spiritual realm \[which is favourable
-  for bhagavath vishayam\], AzhwAr being in material realm \[which is
-  unfavourable for bhagavath vishayam\], having acquired this pristine
-  knowledge and enjoying the same experience”, they would approach and
-  greatly enjoy those who recite such AzhwAr’s prabandhams even at the
-  expense of not enjoying
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  \[This is in context of nithyasUris desiring those who practice these
-  pAsurams even in this material realm\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdi vaNdaRaiyum* … – Here AzhwAr is explaining the matching beauty of emperumAn‘s shoulders and the garland which decorates them, similar to his wealth which was explained in detail previously. AzhwAr praised sarvESvaran who is having a pleasant cloud like form and a pleasant garland which is entered by bumble bees as a group like it is done while stepping into a flowing river \[when entering a flowing river, usually people would enter as a group to secure each other\] and which are buzzing after drinking the honey.
+- *mAdalar* … – Mercifully sung by the most magnanimous nammAzhwAr who is the leader of AzhwArthirunagari which has well blossomed \[flower bearing\] gardens.
+- *pAdal Or Ayiram* … – Those who can practice this thousand pAsurams with music which resembles a flower which blossoms with fragrance.
+- *vIdila bOgam eydhi* – attaining the blissful liberation where there is no question of break.
+- *virumbuvar amarar moyththE* – Will be greatly desired by nithyasUris. \[Why would nithyasUris desire for those who practice these pAsurams?\] Since nithyasUris consider the material realm as owned by bhagavAn and since they lovingly and greatly admire AzhwAr thinking “whatever we enjoy being in this spiritual realm \[which is favourable for bhagavath vishayam\], AzhwAr being in material realm \[which is unfavourable for bhagavath vishayam\], having acquired this pristine knowledge and enjoying the same experience”, they would approach and greatly enjoy those who recite such AzhwAr’s prabandhams even at the expense of not enjoying sarvESvaran \[This is in context of nithyasUris desiring those who practice these pAsurams even in this material realm\].
 
 Finally, nampiLLai summarizes the contents of this decad briefly.
 
-- In the first pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained
-  briefly in this pAsuram, the principle that was explained in detail in
-  this decad.
-- In the second pAsuram,  he spoke about the effect/result of \[pancha\]
-  bhUthams (5 great elements) in order.
-- In the third pAsuram, he enjoyed
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  being the sustainer of entire universe and his distinguished form
-  together.
-- In the fourth pAsuram, he said “emperumAn is the owner of radiant
-  precious gems such as ruby etc”.
-- In the fifth pAsuram,  he mercifully spoke about emperumAn having
-  tasteful objects as wealth.
-- In the sixth pAsuram, he said “emperumAn is the owner of varieties of
-  sounds in the form of prose and music/tune such as vEdham”.
-- In the seventh pAsuram, he said “emperumAn is the owner of
-  purushArthams (goals) such as aiSwarya (worldly wealth) etc”.
-- In the eighth pAsuram, he said “emperumAn is the owner of primary
-  entities of the material realm such as brahmA, rudhra et al”.
-- In the ninth pAsuram, he briefly spoke about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  having
-  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  as wealth, since his vast wealth cannot be spoken about individually.
-- In the tenth pAsuram, he said “though he pervades all of these
-  \[chEthana and achEthana\], he is unaffected by their defects”.
-- In the end, he explains the result for those who learned this decad
-  and concludes the same.
+- In the first pAsuram, AzhwAr explained briefly in this pAsuram, the principle that was explained in detail in this decad.
+- In the second pAsuram,  he spoke about the effect/result of \[pancha\] bhUthams (5 great elements) in order.
+- In the third pAsuram, he enjoyed emperumAn being the sustainer of entire universe and his distinguished form together.
+- In the fourth pAsuram, he said “emperumAn is the owner of radiant precious gems such as ruby etc”.
+- In the fifth pAsuram,  he mercifully spoke about emperumAn having tasteful objects as wealth.
+- In the sixth pAsuram, he said “emperumAn is the owner of varieties of sounds in the form of prose and music/tune such as vEdham”.
+- In the seventh pAsuram, he said “emperumAn is the owner of purushArthams (goals) such as aiSwarya (worldly wealth) etc”.
+- In the eighth pAsuram, he said “emperumAn is the owner of primary entities of the material realm such as brahmA, rudhra et al”.
+- In the ninth pAsuram, he briefly spoke about emperumAn having chEthana and achEthana as wealth, since his vast wealth cannot be spoken about individually.
+- In the tenth pAsuram, he said “though he pervades all of these \[chEthana and achEthana\], he is unaffected by their defects”.
+- In the end, he explains the result for those who learned this decad and concludes the same.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

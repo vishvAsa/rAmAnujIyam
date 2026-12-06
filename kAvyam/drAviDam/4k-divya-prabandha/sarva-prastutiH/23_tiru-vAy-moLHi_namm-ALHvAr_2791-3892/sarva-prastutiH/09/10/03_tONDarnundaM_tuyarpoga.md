@@ -160,25 +160,24 @@ And thus all your ills and evils dispel.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh you who are desirous! Being ananyaprayOjana (without any expectation other than kainkaryam) surrender unto emperumAn who is the lord of spiritual and material realm and who is mercifully standing in thirukkaNNapuram,  to have your sorrows eliminated”.
+In the third pAsuram, AzhwAr says “Oh you who are desirous! Being ananyaprayOjana (without any expectation other than kainkaryam) surrender unto emperumAn who is the lord of spiritual and material realm and who is mercifully standing in thirukkaNNapuram,  to have your sorrows eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -208,57 +207,29 @@ emperumAn, the resident of paramapadham who remained there being enjoyed by nith
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thoNdar* – You who have a little bit of desire; you who are born for
-  service as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam
-  karishyAmi*” (I will serve you both (perumAL and pirAtti) in all the
-  ways).
-- *num tham thuyar pOga* – Even their sorrows can be different; it could
-  be sorrows due to not getting worldly desires fulfilled; or the sorrow
-  due to not praying to emperumAn.
-- *nIr EkamAy* – Being ananyaprayOyana; being like-minded. As “thoNdar”
-  (servitor) they could be having single voice/desire.
-- *viNdu vAdA malar* – The flowers which are starting to blossom and not
-  the flowers which are dried. Saying that  you should approach
-  emperumAn with fresh flowers.
-- *vaNdu pAdum …* – The abode which is surrounded by garden having
-  beetles being drunk with honey, and humming as said in thaiththirIya
-  upanishath “*Ethath sAma gAyannAsthE*” (The liberated soul is singing
-  sAma gAnam). Ultimately enjoyable abode.
-- *thirukkaNNapuraththu aNda vANan amarar perumAnaiyE* – The one who is
-  easily approachable in thirukkaNNapuram is the lord of spiritual and
-  material realms; saying – one who is resident of paramapadham, being
-  as said in thiruvAimozhi 1.1.1 “*ayarvaRum amarargaL adhipathi*” (the
-  lord of unblemished nithyasUris); also saying – one who is the leader
-  of leelA vibhUthi (aNda vAnan) and nithyasUris (amarar). One need not
-  surrender here and reach a special abode after having the hurdles
-  removed, to enjoy fully; he is manifesting qualities such as Seelam
-  (simplicity) etc here in thirukkaNNapuram so that even nithyasUris
-  come and enjoy him here. In a place meant for blind persons, there is
-  no use for people with good vision. That is not the case here.
-  “*prathimAsu aprabudhdhAnAm*” (emperumAn remains in deity form for the
-  sake of the less intelligent). For this, ALavandhAr mercifully
-  explains – If emperumAn can attract the less intelligent ones in his
-  deity form, what to speak of those who have clear knowledge about him?
-  \[They will obviously enjoy him lot more in deity form\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thoNdar* – You who have a little bit of desire; you who are born for service as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (I will serve you both (perumAL and pirAtti) in all the ways).
+- *num tham thuyar pOga* – Even their sorrows can be different; it could be sorrows due to not getting worldly desires fulfilled; or the sorrow due to not praying to emperumAn.
+- *nIr EkamAy* – Being ananyaprayOyana; being like-minded. As “thoNdar” (servitor) they could be having single voice/desire.
+- *viNdu vAdA malar* – The flowers which are starting to blossom and not the flowers which are dried. Saying that  you should approach emperumAn with fresh flowers.
+- *vaNdu pAdum …* – The abode which is surrounded by garden having beetles being drunk with honey, and humming as said in thaiththirIya upanishath “*Ethath sAma gAyannAsthE*” (The liberated soul is singing sAma gAnam). Ultimately enjoyable abode.
+- *thirukkaNNapuraththu aNda vANan amarar perumAnaiyE* – The one who is easily approachable in thirukkaNNapuram is the lord of spiritual and material realms; saying – one who is resident of paramapadham, being as said in thiruvAimozhi 1.1.1 “*ayarvaRum amarargaL adhipathi*” (the lord of unblemished nithyasUris); also saying – one who is the leader of leelA vibhUthi (aNda vAnan) and nithyasUris (amarar). One need not surrender here and reach a special abode after having the hurdles removed, to enjoy fully; he is manifesting qualities such as Seelam (simplicity) etc here in thirukkaNNapuram so that even nithyasUris come and enjoy him here. In a place meant for blind persons, there is no use for people with good vision. That is not the case here. “*prathimAsu aprabudhdhAnAm*” (emperumAn remains in deity form for the sake of the less intelligent). For this, ALavandhAr mercifully explains – If emperumAn can attract the less intelligent ones in his deity form, what to speak of those who have clear knowledge about him? \[They will obviously enjoy him lot more in deity form\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh you who are desirous! Being ananyaprayOjana (without any expectation other than kainkaryam) surrender unto emperumAn who is the lord of spiritual and material realms and who is mercifully standing in thirukkaNNapuram,  to have your sorrows eliminated”.
+Third pAsuram, AzhwAr says “Oh you who are desirous! Being ananyaprayOjana (without any expectation other than kainkaryam) surrender unto emperumAn who is the lord of spiritual and material realms and who is mercifully standing in thirukkaNNapuram,  to have your sorrows eliminated”.
 
 *thoNdar nundham thuyar pOga nIr EkamAy*  
 *viNdu vAdA malar ittu nIr iRainjumin*  

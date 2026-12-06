@@ -184,25 +184,24 @@ To enlist me as His vassal, shedding on me His love supreme.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Sriya:pathi (consort of SrI mahAlakshmi) is mercifully standing in thirumalai and is very interested in ruling over me”.
+In the sixth pAsuram, AzhwAr says “Sriya:pathi (consort of SrI mahAlakshmi) is mercifully standing in thirumalai and is very interested in ruling over me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -241,35 +240,24 @@ As rudhra and brahmA could not see emperumAn, they praised his divine feet with 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thirumAlirunjOlaiyAnE Agi – ennai ALumAl* – One who stands having
-  thirumAlirunjOlai as his abode, is having a form which is an
-  embodiment of the desire, to accept my service.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumAlirunjOlaiyAnE Agi – ennai ALumAl* – One who stands having thirumAlirunjOlai as his abode, is having a form which is an embodiment of the desire, to accept my service.
 - *sezhu mU ulagum* – Well organized three layered world.
-- *oru …* – Placing them in his unique small stomach, protects in every
-  kalpam. Just as the world cannot sustain itself without emperumAn,
-  during the danger of deluge, he cannot sustain without me now.
+- *oru …* – Placing them in his unique small stomach, protects in every kalpam. Just as the world cannot sustain itself without emperumAn, during the danger of deluge, he cannot sustain without me now.
 - *thirumAl* – Sriya:pathi.
-- *ennai ALum mAl* – One who has a form which is an embodiment of the
-  desire, to accept my service.
-- *sivanum piramanum …* – As brahmA, rudhra et al, being unable to see
-  sarvESvaran, incohesively praised emperumAn’s divine feet with great
-  devotion, without appearing in front of them, he blessed them; such
-  emperumAn arrived in thirumAlirunjOlai to be seen by me, and became
-  mad to accept my service.
+- *ennai ALum mAl* – One who has a form which is an embodiment of the desire, to accept my service.
+- *sivanum piramanum …* – As brahmA, rudhra et al, being unable to see sarvESvaran, incohesively praised emperumAn’s divine feet with great devotion, without appearing in front of them, he blessed them; such emperumAn arrived in thirumAlirunjOlai to be seen by me, and became mad to accept my service.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>

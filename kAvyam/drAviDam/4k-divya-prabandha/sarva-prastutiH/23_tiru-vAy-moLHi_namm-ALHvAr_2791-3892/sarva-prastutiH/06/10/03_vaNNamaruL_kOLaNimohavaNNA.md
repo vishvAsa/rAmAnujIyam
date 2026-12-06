@@ -185,25 +185,24 @@ The Lord at Tiruvēṅkaṭam is the very embodiment of grace; He, who imparted 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “While you have not put in any effort, how can I do whatever you ask for?”; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “While you already have many distinguished personalities who enjoy you, you pursued me; similarly, purely out of your mercy, you should fulfil my desires”.
+In the third pAsuram, emperumAn says “While you have not put in any effort, how can I do whatever you ask for?”; AzhwAr replies “While you already have many distinguished personalities who enjoy you, you pursued me; similarly, purely out of your mercy, you should fulfil my desires”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,72 +244,42 @@ ennAy – you should manifest your mercy
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, is having cloud like form with amazing qualities and a complexion which causes madness; he has entered the heart and is sweet nectar; he is letting nithyasUris enjoy \[such form\]; he is having supremacy and is present in thirumalA which has clear, attractive waterfalls which toss around gemstones, gold and pearls; Oh one who effortlessly manifests your lordship in such thirumalA! Taking pity on us, you should manifest your mercy for us to reach your divine feet which are apt for us!
+emperumAn who is greater than all, is having cloud like form with amazing qualities and a complexion which causes madness; he has entered the heart and is sweet nectar; he is letting nithyasUris enjoy \[such form\]; he is having supremacy and is present in thirumalA which has clear, attractive waterfalls which toss around gemstones, gold and pearls; Oh one who effortlessly manifests your lordship in such thirumalA! Taking pity on us, you should manifest your mercy for us to reach your divine feet which are apt for us!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaNNam …* – vaNNam means prakAra (attributes), Oh one who is having
-  mercy, and is having an attractive form which resembles a cloud!
-  Alternatively – vaNNam means form, Oh one who is having the form which
-  blinds the heart of those who see you! His form is explained in
-  thiruviruththam 94 “*maippadi mEni*” (dark coloured form). Another
-  explanation – His divine form is manifesting so much mercy that the
-  heart of a cloud is hard like a rock.
-- *mAya ammAnE* – Oh one who is great in your qualities and activities
-  too, apart from having a great form!
-- *eNNam pugundhu thiththikkum amudhE* – Unlike being born in a
-  distinguished birth, performing a particular sAdhana anushtAnam (means
-  such as bhakthi yOga), and finally attaining bliss through that and
-  enjoying it,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself descends into someone’s heart without checking the
-  individual’s nature and gives enjoyment. He is said as in 8.6.3
-  “*uLLum thORum thiththikkum amudhu*” (sweet like nectar everytime he
-  is thought about).
-- *imaiyOr adhipadhiyE* – Like beetles, these nithyasUris sustain
-  themselves with this enjoyment only.
-- *theNNal aruvi …* – Oh sarvESvara who is standing on thirumalA where
-  clear, beautiful waterfalls toss around gemstones, gold and pearls!
-- *aNNalE* – Oh one who descended in thirumalA and eliminated any doubt
-  in your supremacy!
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “Though you are the lord of the nithyasUris, you remain the one with
-  beautiful cloud-like form, amazing lord, and being thiruvEngadaththAn
-  who resides in thirumalA where waterfalls have gemstones, gold, pearls
-  etc, and being my lord”.
-- *un adi sEra adiyERku A A enRAyE* – As you came close to me and
-  revealed me the process, please make me attain the goal as well!
-  Taking pity on me and manifesting your mercy, ensure that I, who have
-  no other refuge, attain your divine feet! Aren’t those your divine
-  feet? Manifest your mercy such that I reach your divine feet which are
-  the means, goal and the enjoyable object!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaNNam …* – vaNNam means prakAra (attributes), Oh one who is having mercy, and is having an attractive form which resembles a cloud! Alternatively – vaNNam means form, Oh one who is having the form which blinds the heart of those who see you! His form is explained in thiruviruththam 94 “*maippadi mEni*” (dark coloured form). Another explanation – His divine form is manifesting so much mercy that the heart of a cloud is hard like a rock.
+- *mAya ammAnE* – Oh one who is great in your qualities and activities too, apart from having a great form!
+- *eNNam pugundhu thiththikkum amudhE* – Unlike being born in a distinguished birth, performing a particular sAdhana anushtAnam (means such as bhakthi yOga), and finally attaining bliss through that and enjoying it, emperumAn himself descends into someone’s heart without checking the individual’s nature and gives enjoyment. He is said as in 8.6.3 “*uLLum thORum thiththikkum amudhu*” (sweet like nectar everytime he is thought about).
+- *imaiyOr adhipadhiyE* – Like beetles, these nithyasUris sustain themselves with this enjoyment only.
+- *theNNal aruvi …* – Oh sarvESvara who is standing on thirumalA where clear, beautiful waterfalls toss around gemstones, gold and pearls!
+- *aNNalE* – Oh one who descended in thirumalA and eliminated any doubt in your supremacy! AzhwAr is saying “Though you are the lord of the nithyasUris, you remain the one with beautiful cloud-like form, amazing lord, and being thiruvEngadaththAn who resides in thirumalA where waterfalls have gemstones, gold, pearls etc, and being my lord”.
+- *un adi sEra adiyERku A A enRAyE* – As you came close to me and revealed me the process, please make me attain the goal as well! Taking pity on me and manifesting your mercy, ensure that I, who have no other refuge, attain your divine feet! Aren’t those your divine feet? Manifest your mercy such that I reach your divine feet which are the means, goal and the enjoyable object!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “While you have not put in any effort, how can I do whatever you ask for?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “While you already have many distinguished personalities who enjoy you, you pursued me; similarly, purely out of your mercy, you should fulfil my desires”.
+Third pAsuram. emperumAn says “While you have not put in any effort, how can I do whatever you ask for?” AzhwAr replies “While you already have many distinguished personalities who enjoy you, you pursued me; similarly, purely out of your mercy, you should fulfil my desires”.
 
 *vaNNam aruL koL aNi mEga vaNNA! mAyavammAnE!*  
 *eNNam pugundhu thiththikkum amudhE! imaiyOr adhipadhiyE!*  
 *theNNal aruvi maNi pon muththalaikkum thiruvEngadaththAnE!*  
 *aNNalE! un adi sEra adiyERku AvAvennAyE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, is having cloud like form with amazing qualities and a complexion which causes madness; he has entered the heart and is sweet nectar; he is letting nithyasUris enjoy \[such form\]; he is having supremacy and is present in thirumalA which has clear, attractive waterfalls which toss around gemstones, gold and pearls; Oh one who effortlessly manifests your lordship in such thirumalA! Taking pity on us, you should manifest your mercy for us to reach your divine feet which are apt for us!
+emperumAn who is greater than all, is having cloud like form with amazing qualities and a complexion which causes madness; he has entered the heart and is sweet nectar; he is letting nithyasUris enjoy \[such form\]; he is having supremacy and is present in thirumalA which has clear, attractive waterfalls which toss around gemstones, gold and pearls; Oh one who effortlessly manifests your lordship in such thirumalA! Taking pity on us, you should manifest your mercy for us to reach your divine feet which are apt for us!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

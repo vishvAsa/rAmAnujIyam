@@ -165,25 +165,24 @@ Even as the Āḻvār adores the seat of the Lord and the devout over there more
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the 3rd pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if the [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) from thiruvARanviLai mercifully arrives here on his garuda vAhanam, will I get to worship thiruvARanviLai forever, leaving him aside?”
+In the 3rd pAsuram, AzhwAr says “Even if the emperumAn from thiruvARanviLai mercifully arrives here on his garuda vAhanam, will I get to worship thiruvARanviLai forever, leaving him aside?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,61 +224,32 @@ I would like to see emperumAn who is crowned to protect the cows, who is the des
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUdum kol vailgalum* – This is emphasised by AzhwAr, yearning if this
-  will occur everyday.
-- *gOvindhan …* – When we see the emperumAn who is present there, we
-  will observe three important aspects – having motherly forbearance
-  towards his devotees, quality of eliminating the enemies of his
-  devotees and being unable to be overcome by the unfavourable ones.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdum kol vailgalum* – This is emphasised by AzhwAr, yearning if this will occur everyday.
+- *gOvindhan …* – When we see the emperumAn who is present there, we will observe three important aspects – having motherly forbearance towards his devotees, quality of eliminating the enemies of his devotees and being unable to be overcome by the unfavourable ones.
 - *kOLari* – As said in narasimha manthram “*jvalantham*” (splendorous).
-- *Adu paRavai misaik kaNdu* – Seeing him on top of the victorious bird.
-  Adu – victory. Alternatively, due to the bliss of being the
-  carrier/vehicle of sarvESvaran, periya thiruvadi who is blissfully
-  dancing like those who drink too much honey; seeing emperumAn on the
-  shoulder of such garuda. Just as we head to thiruvARanviLai
-  considering it to be the goal \[due to emperumAn’s presence there\],
-  he would come towards AzhwArthirunagari considering it to be the goal
-  \[due to AzhwAr’s presence there\].
+- *Adu paRavai misaik kaNdu* – Seeing him on top of the victorious bird. Adu – victory. Alternatively, due to the bliss of being the carrier/vehicle of sarvESvaran, periya thiruvadi who is blissfully dancing like those who drink too much honey; seeing emperumAn on the shoulder of such garuda. Just as we head to thiruvARanviLai considering it to be the goal \[due to emperumAn’s presence there\], he would come towards AzhwArthirunagari considering it to be the goal \[due to AzhwAr’s presence there\].
 - *kaNdu* – on seeing him on the way.
-- *kai thozhudhu* – Even if there is no use of him \[as we are more
-  attached to the dhivyadhESam\], we should worship him on approaching
-  him; hence, he should be worshipped properly \[This implies that, even
-  for charama parva nishtars who are focussed on the dhivyadhESam,
-  AchArya and bhAgavathas, emperumAn is worshippable\].
+- *kai thozhudhu* – Even if there is no use of him \[as we are more attached to the dhivyadhESam\], we should worship him on approaching him; hence, he should be worshipped properly \[This implies that, even for charama parva nishtars who are focussed on the dhivyadhESam, AchArya and bhAgavathas, emperumAn is worshippable\].
 - *anRi* – leaving him.
-- *avan uRaiyum* – let us go and enter the abode where he stays in the
-  night \[i.e. his permanent residence\]; \[Why should we go to his
-  abode leaving him? Is his abode the goal?\] while sarvESvaran is the
-  goal, there is a principle that one goes to the special abode \[of
-  paramapadham\] and enjoy \[him\] there.
-- *pAdum perum pugazh nAnmaRai* – The four vEdhams which praise his
-  auspicious qualities.
+- *avan uRaiyum* – let us go and enter the abode where he stays in the night \[i.e. his permanent residence\]; \[Why should we go to his abode leaving him? Is his abode the goal?\] while sarvESvaran is the goal, there is a principle that one goes to the special abode \[of paramapadham\] and enjoy \[him\] there.
+- *pAdum perum pugazh nAnmaRai* – The four vEdhams which praise his auspicious qualities.
 - *vELvi aindhu* – pancha mahA yagyas.
-- *ARu angam* – The six ancillary subjects. “panninar” means those who
-  are experts in these. We should go and unite with those who are
-  residing there as said in [SrI bhagavath gIthA
-  10.9](http://githa.koyil.org/index.php/10-9/) “*bOdhayantha:
-  parasparam*” (sharing with each other).
-- *vAzh* – Those who are living \[gloriously\] there, understanding and
-  enjoying emperumAn who is the essence of vEdham.
-- *nIdu pozhil thiruvARanviLai thozha* – To worship thiruvARanviLai
-  which is having huge garden.
-- *vAykkungol nichchalumE* – Will I get to eternally enjoy with the
-  SrIvaishNavas there?
+- *ARu angam* – The six ancillary subjects. “panninar” means those who are experts in these. We should go and unite with those who are residing there as said in SrI bhagavath gIthA 10.9 “*bOdhayantha: parasparam*” (sharing with each other).
+- *vAzh* – Those who are living \[gloriously\] there, understanding and enjoying emperumAn who is the essence of vEdham.
+- *nIdu pozhil thiruvARanviLai thozha* – To worship thiruvARanviLai which is having huge garden.
+- *vAykkungol nichchalumE* – Will I get to eternally enjoy with the SrIvaishNavas there?
 </details>
 </details>
 </details>

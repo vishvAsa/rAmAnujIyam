@@ -167,25 +167,24 @@ In Tirumōkūr, the abode of many a Vedic Scholar, sweet and sound.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Forever, we have no refuge other than the rejuvenating divine feet of emperumAn who has divine names which remove the fatigue of his devotees with his enjoyability and which uplift them”.
+In the second pAsuram, AzhwAr says “Forever, we have no refuge other than the rejuvenating divine feet of emperumAn who has divine names which remove the fatigue of his devotees with his enjoyability and which uplift them”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,64 +219,31 @@ kALamEgam emperumAn is decorated with beautiful, swaying thiruththuzhAy garland 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ilam gadhi maRRu onRu emmaikkum* – (emmaikkum – maRRu onRu – ilam
-  gadhi) This statement is not for just this birth, but for all my
-  births. Forever, we will have no refuge other than his divine feet.
-- *en …* – Beautiful garland which has the radiance of thuLasi which has
-  coolness and string of flowers.
-- *alangal* – radiance, swaying; as one follows him, one will observe
-  the swaying of the garland on his head, when he places his steps; the
-  radiance is due to being on his divine form.
-- *Ayiram pErudai* – As one sets out to glorify him seeing his shoulders
-  and the garland on the shoulders, he has countless divine names in his
-  every aspect, just like one sees steps wherever one enters a river
-  \[from the bank\] to have a bath .
-- *ammAn* – Instead of having to be involved in praising inapt entities
-  just seeing their physical beauty \[he is the apt lord for us too\].
-  As said in [periya thiruvandhAdhi
-  82](https://divyaprabandham.koyil.org/index.php/2019/02/periya-thiruvandhadhi-82/)
-  “*Azhiyangai* *ammAnai EththAdhu ayarththu* *– vALA irundhuozhindhEn*”
-  (I remained ignorant without praising
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  had in his beautiful hand, the signet ring, spending the time
-  purposelessly), he is of the nature, that one needs to worry for the
-  days spent without praising him.
-- *nalam koL …* – The eternal abode of those who have understood the
-  essence of vEdham as “*AnruSamysamE vEdhArtham*” (the main purport of
-  vEdham is compassion), who can take up the vyAsapadham (seat of vEdha
-  vyAsa). Mere residence in this town leads to enrichment in life. Due
-  to residing here, ISvara too becomes firm on the principle of
-  “protecting my devotees is my ultimate duty”. Those who say as in SrI
-  rAmAyaNam yudhdha kANdam 18.38 “*asmAbhis thulyO bhavathu*” (you are
-  equal to us) to those who come here to surrender unto emperumAn.
-- *nalam kazhal avan* – The divine feet which do not discriminate
-  between the noble qualities and faults of the devotees. Even if they
-  \[devotees\] say as in SrI rAmAyaNam yudhdha kANdam 17.27
-  “*vadhyathAm*” (he deserves to be killed), being blinded by love, he
-  will say as in SrI rAmAyaNam yudhdha kANdam 18.8 “*nathyajEyam*” (I
-  will never abandon).
-- *avan adi nizhal thadam anRi yAmE* – *avan* (he/his) is read in both
-  sections (previous as well as here). Other than the shade of his
-  divine feet, which is the pond, we have no other gathi (destination).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ilam gadhi maRRu onRu emmaikkum* – (emmaikkum – maRRu onRu – ilam gadhi) This statement is not for just this birth, but for all my births. Forever, we will have no refuge other than his divine feet.
+- *en …* – Beautiful garland which has the radiance of thuLasi which has coolness and string of flowers.
+- *alangal* – radiance, swaying; as one follows him, one will observe the swaying of the garland on his head, when he places his steps; the radiance is due to being on his divine form.
+- *Ayiram pErudai* – As one sets out to glorify him seeing his shoulders and the garland on the shoulders, he has countless divine names in his every aspect, just like one sees steps wherever one enters a river \[from the bank\] to have a bath .
+- *ammAn* – Instead of having to be involved in praising inapt entities just seeing their physical beauty \[he is the apt lord for us too\]. As said in periya thiruvandhAdhi 82 “*Azhiyangai* *ammAnai EththAdhu ayarththu* *– vALA irundhuozhindhEn*” (I remained ignorant without praising emperumAn who had in his beautiful hand, the signet ring, spending the time purposelessly), he is of the nature, that one needs to worry for the days spent without praising him.
+- *nalam koL …* – The eternal abode of those who have understood the essence of vEdham as “*AnruSamysamE vEdhArtham*” (the main purport of vEdham is compassion), who can take up the vyAsapadham (seat of vEdha vyAsa). Mere residence in this town leads to enrichment in life. Due to residing here, ISvara too becomes firm on the principle of “protecting my devotees is my ultimate duty”. Those who say as in SrI rAmAyaNam yudhdha kANdam 18.38 “*asmAbhis thulyO bhavathu*” (you are equal to us) to those who come here to surrender unto emperumAn.
+- *nalam kazhal avan* – The divine feet which do not discriminate between the noble qualities and faults of the devotees. Even if they \[devotees\] say as in SrI rAmAyaNam yudhdha kANdam 17.27 “*vadhyathAm*” (he deserves to be killed), being blinded by love, he will say as in SrI rAmAyaNam yudhdha kANdam 18.8 “*nathyajEyam*” (I will never abandon).
+- *avan adi nizhal thadam anRi yAmE* – *avan* (he/his) is read in both sections (previous as well as here). Other than the shade of his divine feet, which is the pond, we have no other gathi (destination).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Forever, we have no refuge other than the rejuvenating divine feet of emperumAn who has divine names which remove the fatigue of his devotees with his enjoyability and which uplift them”.
+Second pAsuram. AzhwAr says “Forever, we have no refuge other than the rejuvenating divine feet of emperumAn who has divine names which remove the fatigue of his devotees with his enjoyability and which uplift them”.
 
 *ilam gadhi maRRonRu emmaikkum In thaN thuzhAyin*  
 *alangalangaNNi Ayiram pErudai ammAn*  

@@ -180,25 +180,24 @@ Pining for communion with the Lord of such enchanting description, who spanned t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter lost her beautiful complexion being captivated by the beauty of divine five weapons and ornaments of the [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully measured the world”.
+In the second pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her beautiful complexion being captivated by the beauty of divine five weapons and ornaments of the emperumAn who mercifully measured the world”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,43 +224,27 @@ mAmai niRam – the beautiful complexion which is exclusive for her femininity.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was having the lofty divine five weapons, as part of the incarnation to measure the world, in his divine hands; his divine lips were reddish like a fruit; he was having reddish lotus like eyes; he was wearing a divine crown which is decorated with thiruththuzhAy which is invigorating, attractive and blossomed with fragrance; my daughter who is at the age which attracts him, lost her beautiful complexion which is exclusive for her femininity. kongu means both honey and fragrance.
+emperumAn was having the lofty divine five weapons, as part of the incarnation to measure the world, in his divine hands; his divine lips were reddish like a fruit; he was having reddish lotus like eyes; he was wearing a divine crown which is decorated with thiruththuzhAy which is invigorating, attractive and blossomed with fragrance; my daughter who is at the age which attracts him, lost her beautiful complexion which is exclusive for her femininity. kongu means both honey and fragrance.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sangu* … – She became immersed in the combined beauty of all his five
-  weapons. How many ornaments \[weapons\] did he wear and show her to
-  get just one of her ornaments \[her beautiful complexion\]? \[That
-  too\] He showed his five ornaments on his hand to get her one
-  ornament. \[Are these weapons or ornaments?\] These weapons behave
-  both like weapons \[for unfavourable ones\] and ornaments \[for
-  favourable ones\]!
-- *sem kani vAych cheyya thAmaraik kaNNaRku* – Did he have to place
-  something on his hand to attract her? Are his smile and glance not
-  sufficient to attract her?
-- *kongu alar …* – One who is having honey flowing thiruththuzhAy on the
-  divine crown which reveals his total supremacy. He captured her
-  beautiful complexion by showing the decorative garland. How much does
-  he have to do to get her complexion – beautiful ornaments, his
-  part-by-part beauty, other decorations etc!
-- *en mangai* – One who can defeat him with her age now lost her
-  complexion! mAmai niRam – beautiful complexion. mAmai – beautiful. She
-  lost her beautiful complexion.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sangu* … – She became immersed in the combined beauty of all his five weapons. How many ornaments \[weapons\] did he wear and show her to get just one of her ornaments \[her beautiful complexion\]? \[That too\] He showed his five ornaments on his hand to get her one ornament. \[Are these weapons or ornaments?\] These weapons behave both like weapons \[for unfavourable ones\] and ornaments \[for favourable ones\]!
+- *sem kani vAych cheyya thAmaraik kaNNaRku* – Did he have to place something on his hand to attract her? Are his smile and glance not sufficient to attract her?
+- *kongu alar …* – One who is having honey flowing thiruththuzhAy on the divine crown which reveals his total supremacy. He captured her beautiful complexion by showing the decorative garland. How much does he have to do to get her complexion – beautiful ornaments, his part-by-part beauty, other decorations etc!
+- *en mangai* – One who can defeat him with her age now lost her complexion! mAmai niRam – beautiful complexion. mAmai – beautiful. She lost her beautiful complexion.
 </details>
 </details>
 </details>

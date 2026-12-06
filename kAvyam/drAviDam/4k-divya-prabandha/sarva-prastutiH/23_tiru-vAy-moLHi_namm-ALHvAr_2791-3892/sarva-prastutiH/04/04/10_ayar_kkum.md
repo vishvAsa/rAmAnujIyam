@@ -216,25 +216,24 @@ Unable to get at the Lord in the manner the Nāyakī attempted, namely, running 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother speaking about the transformations in her daughter who is unable to meditate upon emperumAn and suffering due to that, says “What shall I do?”.
+In tenth pAsuram – parAnkuSa nAyaki‘s mother speaking about the transformations in her daughter who is unable to meditate upon emperumAn and suffering due to that, says “What shall I do?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, the mother sees her daughter meditating upon his qualities such as saulabhyam (simplicity) etc, becoming filled with grief of being unable to see objects that resemble or related to him and says “What shall I do for her?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -284,54 +283,28 @@ en seygEn – what shall I do? Implies – Shall I bring the lord who refuses to
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *ayarkkum* – Being unstable, she will faint losing all consciousness.
-- *suRRum paRRi nOkkum …* – After regaining consciousness, thinking that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will arrive seeing her distressed state, she looks around confidently
-  in the near-by locations. As she does not find his presence, thinking
-  that “By now, he would have started from his abode” and stretches her
-  eyes to see up to paramapadham. As she does not find him there too,
-  she becomes grieved and thinks “Why is he not coming yet?”,
+- *suRRum paRRi nOkkum …* – After regaining consciousness, thinking that emperumAn will arrive seeing her distressed state, she looks around confidently in the near-by locations. As she does not find his presence, thinking that “By now, he would have started from his abode” and stretches her eyes to see up to paramapadham. As she does not find him there too, she becomes grieved and thinks “Why is he not coming yet?”,
 - *viyarkkum* – Out of fatigue, she starts sweating.
-- *mazhai* … – Whatever did not come out as sweat, will come out as
-  tears. Whatever did not come out as tears, will come out as her
-  heavy-breathing. Tears which flow as rain, will come out from the
-  eyes, and revealing the fire of anger, she will breathe heavily.
-- *mey sOrum* – As she loses all her inner strength, she becomes very
-  tired. Would she be finished in this state? No, her attachment to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will keep her alive.
-- *peyarththum kaNNA enRu pEsum* – Again, she will call out “krishNa!”
-  and as a result of the bliss acquired by reciting that name, she will
-  consider that he is present in front,
-- *perumAnE vA enRu kUvum* – She will call out to him “come”, thinking
-  “How can the owner lose his property? He must be hiding somewhere
-  close by to accept me”.
-- *mayal* … – For my daughter who is having great love towards him which
-  bewilders her.
-- *en seygEn* – Shall I stop her from fainting? Shall I make him come?
-  Shall I tolerate this \[suffering of my daughter\]?
-- *val vinaiyEnE* – I have committed great sins to see her in this
-  state. Like
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
-  grieved after
-  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kUraththAzhwAn/)
-  lost his eyes, the divine mother is grieving on seeing the state of
-  her daughter.
+- *mazhai* … – Whatever did not come out as sweat, will come out as tears. Whatever did not come out as tears, will come out as her heavy-breathing. Tears which flow as rain, will come out from the eyes, and revealing the fire of anger, she will breathe heavily.
+- *mey sOrum* – As she loses all her inner strength, she becomes very tired. Would she be finished in this state? No, her attachment to emperumAn will keep her alive.
+- *peyarththum kaNNA enRu pEsum* – Again, she will call out “krishNa!” and as a result of the bliss acquired by reciting that name, she will consider that he is present in front,
+- *perumAnE vA enRu kUvum* – She will call out to him “come”, thinking “How can the owner lose his property? He must be hiding somewhere close by to accept me”.
+- *mayal* … – For my daughter who is having great love towards him which bewilders her.
+- *en seygEn* – Shall I stop her from fainting? Shall I make him come? Shall I tolerate this \[suffering of my daughter\]?
+- *val vinaiyEnE* – I have committed great sins to see her in this state. Like emperumAnAr grieved after kUraththAzhwAn lost his eyes, the divine mother is grieving on seeing the state of her daughter.
 </details>
 </details>
 </details>

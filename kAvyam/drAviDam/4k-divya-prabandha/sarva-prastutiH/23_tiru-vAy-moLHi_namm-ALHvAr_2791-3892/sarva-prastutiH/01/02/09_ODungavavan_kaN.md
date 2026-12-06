@@ -267,25 +267,24 @@ Again, all that is needed from us is the control of the three karaNa-s of though
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In this ninth pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that by approaching [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) the hurdles which stop us from reaching [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) will be destroyed. It is only delayed until the end of this body/life.
+In this ninth pAsuram, nammAzhwAr says that by approaching emperumAn the hurdles which stop us from reaching emperumAn will be destroyed. It is only delayed until the end of this body/life.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the removal of hurdles which is the result of worshiping [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+Subsequently, nammAzhwAr explains the removal of hurdles which is the result of worshiping emperumAn.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In this ninth pAsuram – Though worshiping [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is easy, aren’t the anAdhikAla sanchithamAna avidhyA etc (ignorance, vAsanA, ruchi, karmA etc which are accumulated since time immemorial) hurdles for worshiping [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)? For having the thought “let us worship him” we only need sukrutham (virtue). By engaging in worshiping emperumAn due to that sukrutham, the hurdles will be eradicated fully.
+In this ninth pAsuram – Though worshiping emperumAn is easy, aren’t the anAdhikAla sanchithamAna avidhyA etc (ignorance, vAsanA, ruchi, karmA etc which are accumulated since time immemorial) hurdles for worshiping emperumAn? For having the thought “let us worship him” we only need sukrutham (virtue). By engaging in worshiping emperumAn due to that sukrutham, the hurdles will be eradicated fully.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-ninth pAsuram – In the previous 2 pAsurams, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explained that one should not shy away from [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) since everyone is eternally related to [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) (pAsuram 7) and worshiping him is by engaging the senses given by him in his service (pAsuram 8). Are we not worshiping him due to lack of knowledge? We are actually not serving him due to our hurdles. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that by approaching emperumAn, the hurdles will go away.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+ninth pAsuram – In the previous 2 pAsurams, nammAzhwAr explained that one should not shy away from emperumAn since everyone is eternally related to emperumAn (pAsuram 7) and worshiping him is by engaging the senses given by him in his service (pAsuram 8). Are we not worshiping him due to lack of knowledge? We are actually not serving him due to our hurdles. nammAzhwAr says that by approaching emperumAn, the hurdles will go away.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -303,108 +302,39 @@ eN – look out for it
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-As one gives up everything unto the master ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), avidhyA (ignorance) etc and the contraction of AthmA’s knowledge will be eliminated. After that, one can surrender to emperumAn and seek out for his kainkaryam at the end of this life itself.
+As one gives up everything unto the master (bhagavAn), avidhyA (ignorance) etc and the contraction of AthmA’s knowledge will be eliminated. After that, one can surrender to emperumAn and seek out for his kainkaryam at the end of this life itself.
 
 It is explained as “*Akkai vidumpozhudhu eNNa vENumO*” (should we think about him at the end of our life?) Also, some explain this as a part of bhajanam (worshiping or more specifically bhakthi yOgam) saying “subsequently, think about him while giving up your life”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
 By engaging our senses in his kainkaryam always, all hurdles will be removed. After that, please wait until the current body dies – that is how long it takes to attain the ultimate result.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *odunga avan kaN* – By you
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  who are prakArabhUtha (attribute/mode) becoming part of (approaching)
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is prakAri (substratum for all such
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s).
-  Here becoming part of him is explained as giving up svAthanthriyam
-  (independence), accepting oneself as fully subservient to him.
-- *odungalum ellAm vidum* – When what is prAptham (apt/deserving) is
-  pursued, aprAptham (inapt/undeserving) will be eradicated. When what
-  is appropriate for the true nature is pursued, hurdles which are
-  inappropriate for the true nature of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will naturally leave. “*odungal*” indicates that this independence is
-  not natural for
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  It can also be considered that “*odukkal*” became “*odungal*” –
-  *odukkal *indicates binding
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
-  senses in worldly pleasures.
-- *ellAm vidum* – avidhyA (ignorance), karmA (action/reaction), vAsanA
-  (impressions), ruchi (taste) etc will all be removed. Remember periya
-  thiruvandhAdhi pAsurams 54 “*vAnO maRikadalO*” (where did my sins go
-  after pursuing kaNNan
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))
-  and 59 “*mAdE varappeRuvarAmenRE valvinaiyAr*” (Will great sins come
-  close to me anymore?) If all hurdles leave him, what does he do?
-- *pinnum Akkai vidum pozhudhu eNNE* – Instead of staying calm thinking
-  “being confident of the upAsanam(devotion), the result will come”, one
-  would anxiously be thinking “since all hurdles are removed,  when
-  would this body fall and achieve the ultimate result without any
-  further obstruction”. Just like a beloved would clean herself of sweat
-  etc and be prepared to engage with her beau,
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will wait for the removal of the material body to engage with
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  (in parampadham).
-  [ANdAL](https://acharyas.koyil.org/index.php/2012/12/16/andal/) too
-  decorated herself and said in nAchchiyAr thirumozhi 8.7 “*kongai mEl
-  kungumaththin kuzhambazhiyap pugundhu oru nAL thangumEl ennAvi
-  thangum*” (When
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  comes and embraces me such that the sandalwood paste applied on my
-  bosom is effectively useful, my life will be sustained) and waited for
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  As explained in thiruviruththam 1 “*azhukkudambu*” (dirty/material
-  body), when will this body be removed and the ultimate result be
-  achieved? As explained in  mahAbhAratham “*krutha kruthyA: … mruthyum
-  priyamivAthidhim*” (one who has performed what is to be done, waits
-  eagerly for mruthyu dhEvathA – the dhEvathA for death). *krutha
-  kruthyA:* means one who has accepted that emperumAn is the means to
-  achieve him (pursued the sidhdhA sAdhanam – established means). This
-  is explained in  mahAbhAratham also as “those who know krishNa truly,
-  are the ones who have performed all that is needed to be performed”.
-  Once on ayanam (varusha pravEsam – new year day), kunRaththu jIyar
-  approached
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  and worshiped his lotus feet. At that time emperumAnAr says
-  “singappirAn! today is an ayanam”. jIyar does not understand the
-  emotions of
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  and looks at him curiously.
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  says “Once it is sure that the ultimate result will be achieved at the
-  end of this life, a year of those days of waiting is gone! Isn’t this
-  a happy aspect to celebrate for you?” Another time,
-  [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/) gives
-  a different view point for this – “When the cause of this samsAram,
-  i.e. avidhyA etc is eradicated, wouldnt the effect, i.e. the body be
-  naturally eradicated? Wouldn’t the result be accomplished surely? So,
-  what is there to worry about the eradication of this body?”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *odunga avan kaN* – By you (jIvAthmA) who are prakArabhUtha (attribute/mode) becoming part of (approaching) bhagavAn who is prakAri (substratum for all such jIvAthmAs). Here becoming part of him is explained as giving up svAthanthriyam (independence), accepting oneself as fully subservient to him.
+- *odungalum ellAm vidum* – When what is prAptham (apt/deserving) is pursued, aprAptham (inapt/undeserving) will be eradicated. When what is appropriate for the true nature is pursued, hurdles which are inappropriate for the true nature of jIvAthmA will naturally leave. “*odungal*” indicates that this independence is not natural for jIvAthmA. It can also be considered that “*odukkal*” became “*odungal*” – *odukkal *indicates binding jIvAthmA‘s senses in worldly pleasures.
+- *ellAm vidum* – avidhyA (ignorance), karmA (action/reaction), vAsanA (impressions), ruchi (taste) etc will all be removed. Remember periya thiruvandhAdhi pAsurams 54 “*vAnO maRikadalO*” (where did my sins go after pursuing kaNNan emperumAn) and 59 “*mAdE varappeRuvarAmenRE valvinaiyAr*” (Will great sins come close to me anymore?) If all hurdles leave him, what does he do?
+- *pinnum Akkai vidum pozhudhu eNNE* – Instead of staying calm thinking “being confident of the upAsanam(devotion), the result will come”, one would anxiously be thinking “since all hurdles are removed,  when would this body fall and achieve the ultimate result without any further obstruction”. Just like a beloved would clean herself of sweat etc and be prepared to engage with her beau, jIvAthmA will wait for the removal of the material body to engage with emperumAn (in parampadham). ANdAL too decorated herself and said in nAchchiyAr thirumozhi 8.7 “*kongai mEl kungumaththin kuzhambazhiyap pugundhu oru nAL thangumEl ennAvi thangum*” (When emperumAn comes and embraces me such that the sandalwood paste applied on my bosom is effectively useful, my life will be sustained) and waited for emperumAn. As explained in thiruviruththam 1 “*azhukkudambu*” (dirty/material body), when will this body be removed and the ultimate result be achieved? As explained in  mahAbhAratham “*krutha kruthyA: … mruthyum priyamivAthidhim*” (one who has performed what is to be done, waits eagerly for mruthyu dhEvathA – the dhEvathA for death). *krutha kruthyA:* means one who has accepted that emperumAn is the means to achieve him (pursued the sidhdhA sAdhanam – established means). This is explained in  mahAbhAratham also as “those who know krishNa truly, are the ones who have performed all that is needed to be performed”. Once on ayanam (varusha pravEsam – new year day), kunRaththu jIyar approached emperumAnAr and worshiped his lotus feet. At that time emperumAnAr says “singappirAn! today is an ayanam”. jIyar does not understand the emotions of emperumAnAr and looks at him curiously. emperumAnAr says “Once it is sure that the ultimate result will be achieved at the end of this life, a year of those days of waiting is gone! Isn’t this a happy aspect to celebrate for you?” Another time, embAr gives a different view point for this – “When the cause of this samsAram, i.e. avidhyA etc is eradicated, wouldnt the effect, i.e. the body be naturally eradicated? Wouldn’t the result be accomplished surely? So, what is there to worry about the eradication of this body?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the removal of hurdles which is the result of worshiping [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+Ninth pAsuram. nammAzhwAr explains the removal of hurdles which is the result of worshiping emperumAn.
 
 *odunga avan kaN odungalum ellAm*  
 *vidum pinnum Akkai vidum pozhudhu eNNE*
 
-As one gives up everything unto the master ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), avidhyA (ignorance) etc and the contraction of AthmA’s knowledge will be eliminated. After that, one can surrender to emperumAn and seek out for his kainkaryam at the end of this life itself.
+As one gives up everything unto the master (bhagavAn), avidhyA (ignorance) etc and the contraction of AthmA’s knowledge will be eliminated. After that, one can surrender to emperumAn and seek out for his kainkaryam at the end of this life itself.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -440,8 +370,7 @@ As one gives up everything unto the master ([bhagavAn](https://granthams.koyil.o
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
 
-**तॊम्मिदव पाशुरमु-** भगवानुडिनि आराधिंचडं वल्ल तॊलगे अड्डंकुल निवारण गुरिंचि नम्माळ्वार् 
-विवरिस्तुन्नारु.
+**तॊम्मिदव पाशुरमु-** भगवानुडिनि आराधिंचडं वल्ल तॊलगे अड्डंकुल निवारण गुरिंचि नम्माळ्वार् विवरिस्तुन्नारु.
 
 ऒडुंग अवन् कण् ऒडुंगलुं ऎल्लां  
 विडुं पिन्नुं आक्कै विडुं पॊळुदु ऎन्ऱे

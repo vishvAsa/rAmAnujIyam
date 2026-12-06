@@ -203,25 +203,24 @@ The bright stars owe their structure, composition and luminosity to the element 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the (transformed) effects of five great elements in proper order and explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being owner of those.
+In second pAsuram – AzhwAr explains the (transformed) effects of five great elements in proper order and explains bhagavAn being owner of those.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the effects of the five great elements which were discussed in previous pAsuram.
+Subsequently, AzhwAr explains the effects of the five great elements which were discussed in previous pAsuram.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -252,86 +251,26 @@ I am not knowing the method of speaking about my lord who won over me by the be
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUvarmARu* – I don’t know how to compile a song on him to call him.
-  kUvudhal – calling. It is said in periyAzhwAr thiruvAimozhi 1.4.5
-  “*kUvak kUva nI pOdhiyEl*” (even as I am calling, you keep going).
-  Since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  acquired his fully expanded knowledge by the causeless grace of
-  [bhagvAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  \[instead of self-effort\] all aspects are known to him. It is due to
-  overwhelming devotion he is unable to speak; Or, he is unable to speak
-  since
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  wealth is boundless and cannot be easily spoken.
-- *kunRangaL* – Mountains are the effect of Earth (cause) that was
-  mentioned as “*poruvil sIr bhUmi*” \[in previous pAsuram\]. It looks
-  like all the hardness of earth came together to be as the mountain.
-  Should I call him as the mountains that support the earth?
-- *mEvu sIr mAri enkO* – This is the effect of water that was identified
-  in previous pAsuram as “*thaN paravai*“. Should I call him as the
-  cloud which has beauty and coolness that attract those who see it.
-  Clouds are desirable for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in two ways
-  – first, they are wealth of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and second, they are also comparable \[in some sense\] to physical
-  form and compassion.
-- *viLangu thAragaigaL enkO* – Should I call him as the shining stars
-  etc which are effect of fire that was explained in previous pAsuram as
-  “*thI enkO*“? Stars are a sample for all illuminous objects.
-- *nAviyal kalaigaL enkO* – This the effect of vAyu (air) as highlighted
-  in previous pAsuram as “*vAyu enkO*“. The 64 branches of knowledge
-  which were derived (spoken/taught) using the tongue. \[Isn’t sound an
-  effect of ether? Yes. But \] Manifestation of sound happens as an
-  effect of air \[different frequency of air manifests different
-  sounds\]. All efforts depend on air to succeed.
-- *gyAna nal Avi enkO* – Sabdham (SAsthram) is the quality of ether
-  which is said in previous pAsuram as “*AkAsam enkO*“. The quality in
-  the cause is the cause for the quality in the effect. Isn’t the
-  whiteness in the thread the cause for the whiteness in the cloth
-  \[produced from that thread\]? Also, since AkASam (ether) is the only
-  element remaining \[among the five great elements\], this should point
-  to ether only. When it says Avi (AthmA), it indicates body (sounds,
-  the effect) through lakshaNA (indication). Sabdham (word, SAsthram) is
-  laden with artham (meanings).
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
-  “*nallAvi*” (good sound), since there is no defect in Sabdham unlike
-  our senses.
-- *pAvu sIrk kaNNan* – krishNa who is filled with auspicious qualities
-  that are spread everywhere as said in rI rAmAyaNam sundhara kANdam
-  21.20 “*vidhitha:*” (SrI rAma is well known as one who is well
-  anchored in dharma).
-- *emmAn* … –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  keeps [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  attracted towards him by showing his beautiful eyes. For AzhwAr, there
-  is no distinction between “*pangayak kaNNan*” (*lotus eyed lord*) and
-  “*kunRangaL anaiththum*” (all mountains) \[he sees everything as
-  belonging to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\].
-  Here “*kunRangaL anaiththum*” is explained as a comparison of
-  bhagavAn’s form to the the form of mountains and “*mEvu sIr mAri*” is
-  explained as a comparison of bhagavAn’s complexion to the color of
-  clouds – this is similar to how it is explained in periya thirumozhi
-  7.10.1 “*perumpuRakkadal*” (bhaktha vathsalan emperumAn in
-  [thirukkaNNamangai](http://thirukkannamangai.koyil.org) dhivya dhESam
-  is explained in one point of view to be looking similar to a great
-  ocean instead of explaining him as the ocean itself by sAmAnAdhikaraNa
-  nyAyam\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUvarmARu* – I don’t know how to compile a song on him to call him. kUvudhal – calling. It is said in periyAzhwAr thiruvAimozhi 1.4.5 “*kUvak kUva nI pOdhiyEl*” (even as I am calling, you keep going). Since AzhwAr acquired his fully expanded knowledge by the causeless grace of bhagvAn \[instead of self-effort\] all aspects are known to him. It is due to overwhelming devotion he is unable to speak; Or, he is unable to speak since bhagavAn‘s wealth is boundless and cannot be easily spoken.
+- *kunRangaL* – Mountains are the effect of Earth (cause) that was mentioned as “*poruvil sIr bhUmi*” \[in previous pAsuram\]. It looks like all the hardness of earth came together to be as the mountain. Should I call him as the mountains that support the earth?
+- *mEvu sIr mAri enkO* – This is the effect of water that was identified in previous pAsuram as “*thaN paravai*“. Should I call him as the cloud which has beauty and coolness that attract those who see it. Clouds are desirable for AzhwAr in two ways – first, they are wealth of bhagavAn and second, they are also comparable \[in some sense\] to physical form and compassion.
+- *viLangu thAragaigaL enkO* – Should I call him as the shining stars etc which are effect of fire that was explained in previous pAsuram as “*thI enkO*“? Stars are a sample for all illuminous objects.
+- *nAviyal kalaigaL enkO* – This the effect of vAyu (air) as highlighted in previous pAsuram as “*vAyu enkO*“. The 64 branches of knowledge which were derived (spoken/taught) using the tongue. \[Isn’t sound an effect of ether? Yes. But \] Manifestation of sound happens as an effect of air \[different frequency of air manifests different sounds\]. All efforts depend on air to succeed.
+- *gyAna nal Avi enkO* – Sabdham (SAsthram) is the quality of ether which is said in previous pAsuram as “*AkAsam enkO*“. The quality in the cause is the cause for the quality in the effect. Isn’t the whiteness in the thread the cause for the whiteness in the cloth \[produced from that thread\]? Also, since AkASam (ether) is the only element remaining \[among the five great elements\], this should point to ether only. When it says Avi (AthmA), it indicates body (sounds, the effect) through lakshaNA (indication). Sabdham (word, SAsthram) is laden with artham (meanings). AzhwAr says “*nallAvi*” (good sound), since there is no defect in Sabdham unlike our senses.
+- *pAvu sIrk kaNNan* – krishNa who is filled with auspicious qualities that are spread everywhere as said in rI rAmAyaNam sundhara kANdam 21.20 “*vidhitha:*” (SrI rAma is well known as one who is well anchored in dharma).
+- *emmAn* … – emperumAn keeps AzhwAr attracted towards him by showing his beautiful eyes. For AzhwAr, there is no distinction between “*pangayak kaNNan*” (*lotus eyed lord*) and “*kunRangaL anaiththum*” (all mountains) \[he sees everything as belonging to bhagavAn\]. Here “*kunRangaL anaiththum*” is explained as a comparison of bhagavAn’s form to the the form of mountains and “*mEvu sIr mAri*” is explained as a comparison of bhagavAn’s complexion to the color of clouds – this is similar to how it is explained in periya thirumozhi 7.10.1 “*perumpuRakkadal*” (bhaktha vathsalan emperumAn in thirukkaNNamangai dhivya dhESam is explained in one point of view to be looking similar to a great ocean instead of explaining him as the ocean itself by sAmAnAdhikaraNa nyAyam\].
 </details>
 </details>
 </details>

@@ -183,25 +183,24 @@ Once having gained You, shall I now let you slip down?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You mercifully lifted me up from the ocean of samsAra and united with me since I am a servitor of periya pirAtti, just as you lifted up SrI bhUmip pirAtti who was drowned in the ocean of deluge and just as you churned the ocean and brought out periya pirAttiyAr and united with them; will I let you escape after having attained you who showed great love towards me?”
+In the seventh pAsuram, AzhwAr says “You mercifully lifted me up from the ocean of samsAra and united with me since I am a servitor of periya pirAtti, just as you lifted up SrI bhUmip pirAtti who was drowned in the ocean of deluge and just as you churned the ocean and brought out periya pirAttiyAr and united with them; will I let you escape after having attained you who showed great love towards me?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,66 +241,34 @@ You are having great love towards me as well due to your love for the beautiful 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kOla malarp pAvaikku anbAgiya en anbEyO* – The words mercifully
-  spoken by parASara bhattar \[to nanjIyar\] during his final moments –
-  Our followers should recite this pAsuram along with dhvayam. Because
-  he is friendly towards periya pirAttiyAr, he is dear towards us who
-  are her servitors. AzhwAr is identifying the root cause for his love
-  as said in “*thirumAl ennai ALumAl*” (one who is having
-  Sriya:pathithvam, is very infatuated). Am I not the confidential
-  servitor of the private quarters?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOla malarp pAvaikku anbAgiya en anbEyO* – The words mercifully spoken by parASara bhattar \[to nanjIyar\] during his final moments – Our followers should recite this pAsuram along with dhvayam. Because he is friendly towards periya pirAttiyAr, he is dear towards us who are her servitors. AzhwAr is identifying the root cause for his love as said in “*thirumAl ennai ALumAl*” (one who is having Sriya:pathithvam, is very infatuated). Am I not the confidential servitor of the private quarters?
 
 AzhwAr is asking “Isn’t there any cause for my love?”
 
-- *neela varai …* – Just as a dark mountain is rising up with two
-  crescent moons. The earth on the divine tusk resembles the mole in the
-  crescent moon.
-- *kOla varAgam* – emperumAn’s form as explained in nAchchiyAr
-  thirumozhi 11.8 “*mAsudambil nIr vArA*” (muddy water dripping from his
-  dirty body) is the cause for warding off evil eyes for AzhwAr; as the
-  beloved lady remained in dirt as said in “*pAsi thUrththuk kidandha
-  pAr magaL*” (SrI bhUmip pirAtti, who was covered with algae), had
-  emperumAn arrived in his original form, it would have been a farewell
-  for his love. The form which he assumed to reduce his glory, has made
-  AzhwAr ward off evil eye from him.
-- *onRAy* – AzhwAr is saying, emperumAn has only assumed the form of a
-  wild boar; but he is distinguished, due to having grown to cover the
-  three worlds.
-- *nilam kOttidaik koNda endhAy* – Oh one who lifted me who was consumed
-  by the ocean of samsAra just as you reached up to the wall of the
-  universe to lift the earth which was consumed by the deluge and placed
-  it on your tusk!
-- *neelak kadal kadaindhAy* – Oh one who churned the ocean to acquire
-  pirAtti!
-- *neelak kadal* – It \[milky ocean, which is usually white\] has become
-  dark due to the one who churns it; \[alternative explanation\] the
-  change in complexion due to dropping all the herbs; \[another
-  explanation\] by the blue colour, the blue precious gems are indicated
-  and hence saying rathnAkara (abode of gems) which has abundance of
-  such gems.
-- *unnaip peRRu inip pOkkuvanO* – Will I let you escape after you
-  engaged in activities similar to attaining SrI bhUmip pirAtti and
-  periya pirAtti, and attaining me? Am I going to abandon the wealth,
-  after being involved in the result acquired by your effort?
+- *neela varai …* – Just as a dark mountain is rising up with two crescent moons. The earth on the divine tusk resembles the mole in the crescent moon.
+- *kOla varAgam* – emperumAn’s form as explained in nAchchiyAr thirumozhi 11.8 “*mAsudambil nIr vArA*” (muddy water dripping from his dirty body) is the cause for warding off evil eyes for AzhwAr; as the beloved lady remained in dirt as said in “*pAsi thUrththuk kidandha pAr magaL*” (SrI bhUmip pirAtti, who was covered with algae), had emperumAn arrived in his original form, it would have been a farewell for his love. The form which he assumed to reduce his glory, has made AzhwAr ward off evil eye from him.
+- *onRAy* – AzhwAr is saying, emperumAn has only assumed the form of a wild boar; but he is distinguished, due to having grown to cover the three worlds.
+- *nilam kOttidaik koNda endhAy* – Oh one who lifted me who was consumed by the ocean of samsAra just as you reached up to the wall of the universe to lift the earth which was consumed by the deluge and placed it on your tusk!
+- *neelak kadal kadaindhAy* – Oh one who churned the ocean to acquire pirAtti!
+- *neelak kadal* – It \[milky ocean, which is usually white\] has become dark due to the one who churns it; \[alternative explanation\] the change in complexion due to dropping all the herbs; \[another explanation\] by the blue colour, the blue precious gems are indicated and hence saying rathnAkara (abode of gems) which has abundance of such gems.
+- *unnaip peRRu inip pOkkuvanO* – Will I let you escape after you engaged in activities similar to attaining SrI bhUmip pirAtti and periya pirAtti, and attaining me? Am I going to abandon the wealth, after being involved in the result acquired by your effort?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You mercifully lifted me up from the ocean of samsAra and united with me since I am a servitor of periya pirAtti, just as you lifted up SrI bhUmip pirAtti who was drowned in the ocean of deluge and just as you churned the ocean and brought out periya pirAttiyAr and united with them; will I let you escape after having attained you who showed great love towards me?”
+Seventh pAsuram. AzhwAr says “You mercifully lifted me up from the ocean of samsAra and united with me since I am a servitor of periya pirAtti, just as you lifted up SrI bhUmip pirAtti who was drowned in the ocean of deluge and just as you churned the ocean and brought out periya pirAttiyAr and united with them; will I let you escape after having attained you who showed great love towards me?”
 
 *kOla malarp pAvaikku anbAgiya en anbEyO*  
 *neela varai iraNdu piRai kavvi nimirndhadhoppa  

@@ -277,25 +277,24 @@ svAmi DeSikan describes the union of BhagavAn with AzhvAr described in this pASu
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the creator of all, arrived on my forehead”.
+In the ninth pAsuram – AzhwAr says “emperumAn who is the creator of all, arrived on my forehead”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even while shining in my eyes, he who is the creator of all, became seated in the middle of my forehead”.
+Subsequently, AzhwAr says “Even while shining in my eyes, he who is the creator of all, became seated in the middle of my forehead”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who created everything by a fraction (small portion) of his will, became seated in one of my body parts (forehead) and sustained himself”.
+In the ninth pAsuram – AzhwAr says “emperumAn who created everything by a fraction (small portion) of his will, became seated in one of my body parts (forehead) and sustained himself”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After feeling satisfied with being present in the eyes, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) arrived at my forehead”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – AzhwAr says “After feeling satisfied with being present in the eyes, emperumAn arrived at my forehead”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -303,7 +302,7 @@ Ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
 kamalak kaNNan – one who is lotus-eyed  
 en kaNNin uLLAn – becomes the object of my vision  
 kANban – (With that, after eliminating the state of “*na chakshushA pasyathi*” (cannot be seen by the eyes),) I saw him  
-avan – (that is because) that lotus-eyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+avan – (that is because) that lotus-eyed emperumAn  
 than kaNgaLAlE – with his eyes  
 amalangaLAga – eliminating the dirt such as ignorance etc  
 vizhikkum – glance at me  
@@ -324,29 +323,24 @@ neRRi uLAn – became placed in my forehead
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is lotus-eyed, became visible to me and I saw him because he glanced at me mercifully eliminating my ignorance, etc and thus my senses became subservient to him. This is the same [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the creator of the most complete brahmA who is born in the lotus flower (from the navel of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), the most capable rudhra who has the third eye, many other dhEvathAs who are filled with goodness and the universes. With all these qualities, he became seated in my forehead.
+emperumAn who is lotus-eyed, became visible to me and I saw him because he glanced at me mercifully eliminating my ignorance, etc and thus my senses became subservient to him. This is the same emperumAn who is the creator of the most complete brahmA who is born in the lotus flower (from the navel of bhagavAn), the most capable rudhra who has the third eye, many other dhEvathAs who are filled with goodness and the universes. With all these qualities, he became seated in my forehead.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kamalak kaNNan en kaNNin uLLAn* – puNdarikAkshan (lotus-eyed lord)
-  became visible to my eyes. This destroys the view point of
-  bruhadhAraNyaka upanishath 4.6.62 “*na chakshushA gruhyathE*” (not
-  graspable by eyes).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kamalak kaNNan en kaNNin uLLAn* – puNdarikAkshan (lotus-eyed lord) became visible to my eyes. This destroys the view point of bruhadhAraNyaka upanishath 4.6.62 “*na chakshushA gruhyathE*” (not graspable by eyes).
 
 When he manifested his form to your eyes, what did you do?
 
@@ -354,27 +348,13 @@ When he manifested his form to your eyes, what did you do?
 
 How were you able to see and enjoy his form?
 
-- *avan kaNgaLAlE amangaLAga vizhikkum* – He mercifully glanced over me
-  with his divine eyes and removed my blemishes (which are obstacles to
-  see him) and facilitated me to see him.
+- *avan kaNgaLAlE amangaLAga vizhikkum* – He mercifully glanced over me with his divine eyes and removed my blemishes (which are obstacles to see him) and facilitated me to see him.
 
 But don’t your senses stop you from seeing him (being attached to worldly pleasures)?
 
-- *aim pulanum avan mUrththi* – Even those senses became completely
-  subservient to him like a body to the soul.
-- *kamalaththu ayan* … – brahmA who was born directly from the navel of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  one who is having such distinct birth from all others (generally
-  everyone is born from a woman), one never goes back to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with any doubts etc., while creating other beings, created rudhra who
-  has the third eye in his forehead, other dhEvathAs with abundance of
-  goodness and other universes. “*Akki*” indicates that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the natural creator of all.
-- *en neRRi uLAnE* – He created the universe according to the karma and
-  let it take care of itself. But he arrived at my forehead, without any
-  expectation to stay here permanently.
+- *aim pulanum avan mUrththi* – Even those senses became completely subservient to him like a body to the soul.
+- *kamalaththu ayan* … – brahmA who was born directly from the navel of emperumAn, one who is having such distinct birth from all others (generally everyone is born from a woman), one never goes back to emperumAn with any doubts etc., while creating other beings, created rudhra who has the third eye in his forehead, other dhEvathAs with abundance of goodness and other universes. “*Akki*” indicates that emperumAn is the natural creator of all.
+- *en neRRi uLAnE* – He created the universe according to the karma and let it take care of itself. But he arrived at my forehead, without any expectation to stay here permanently.
 </details>
 </details>
 </details>

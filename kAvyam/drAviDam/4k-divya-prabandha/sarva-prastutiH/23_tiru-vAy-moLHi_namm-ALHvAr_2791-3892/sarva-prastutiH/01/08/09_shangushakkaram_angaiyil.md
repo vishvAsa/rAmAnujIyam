@@ -234,25 +234,24 @@ svAmi DeSikan describes the bhagavad guNam sung in this pASuram with the words '
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that when [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) descends at various places to engage with his devotees, he would do so manifesting his distinct symbols which show his wealth/control over everyone else.
+In ninth pAsuram – AzhwAr says that when bhagavAn descends at various places to engage with his devotees, he would do so manifesting his distinct symbols which show his wealth/control over everyone else.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -274,43 +273,21 @@ While manifesting himself (through his incarnations), our master has disc and co
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sangu chakkaram am kaiyil koNdAn* – Just like those who try to
-  attract someone carry some medicines/substances (which will mesmerise
-  or cast a spell”) in their hand,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  carries his divine weapons while incarnating. Does he carry his
-  ornaments in all incarnations? Yes. When kings go on disguise to check
-  on the state of their kingdom secretly, his confidantes too will
-  follow him from distance; similarly, the weapons too, sometimes will
-  be visible and other times be hidden – but they are always there. For
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/), these fierce
-  weapons appear as ornaments as said in thiruvAimozhi 6.9.1 “*kUrArAzhi
-  veN sangEndhi vArAy*” (Appear in front of me holding your sharp disc
-  and white conch).
-- *sangu chakkaram* – In those divine hands which looks most enchanting
-  on their own, he placed the weapons.
-- *engum thAnAya* – One who appeared in many species such as dhEva
-  (celestial), manushya (human) etc. It is also explained as
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  omnipresence – just like an army rounds up a whole town to capture a
-  thief/criminal,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  existing everywhere to capture
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sangu chakkaram am kaiyil koNdAn* – Just like those who try to attract someone carry some medicines/substances (which will mesmerise or cast a spell”) in their hand, emperumAn carries his divine weapons while incarnating. Does he carry his ornaments in all incarnations? Yes. When kings go on disguise to check on the state of their kingdom secretly, his confidantes too will follow him from distance; similarly, the weapons too, sometimes will be visible and other times be hidden – but they are always there. For AzhwArs, these fierce weapons appear as ornaments as said in thiruvAimozhi 6.9.1 “*kUrArAzhi veN sangEndhi vArAy*” (Appear in front of me holding your sharp disc and white conch).
+- *sangu chakkaram* – In those divine hands which looks most enchanting on their own, he placed the weapons.
+- *engum thAnAya* – One who appeared in many species such as dhEva (celestial), manushya (human) etc. It is also explained as emperumAn‘s omnipresence – just like an army rounds up a whole town to capture a thief/criminal, emperumAn is existing everywhere to capture AzhwAr.
 - *nangaL nAdhanE* – his whole aim is to accept us as his servitors.
 </details>
 </details>

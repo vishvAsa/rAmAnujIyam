@@ -164,25 +164,24 @@ The Āḻvār invites those that are inclined to listen to him to utter the name
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says \[to people at large\] “Oh you who are related to me! Have attachment towards thirumOgUr where sarvarakshakan (protector of all) is mercifully residing, think about it and praise it”.
+In the tenth pAsuram, AzhwAr says \[to people at large\] “Oh you who are related to me! Have attachment towards thirumOgUr where sarvarakshakan (protector of all) is mercifully residing, think about it and praise it”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -216,37 +215,28 @@ When dhEvas who know the noble aspects, become fearful of the very strong asuras
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAm adaindha …* – The dhEvas sing saying “Our good protection, which
-  we have taken shelter unto”.
-- *nal amarar* – AzhwAr is praising them as “nal amarar” (good dhEvas)
-  since they know that he is the means when they are faced with
-  dangerous situations. This is the distinguishing factor from the
-  asuras \[asuras won’t depend on bhagavAn ever\].
-- *thImai seyyum …* – When they fear for asuras who are always engaged
-  in harming others, and surrender unto emperumAn.
-- *kAmam …* – thirumOgUr, which is the abode of emperumAn who assumes a
-  form which is apt for the protection.
-- *nAmamE navinRu* – Oh those who are related to me! Recite the name of
-  the town, think about it and praise it, out of overwhelming love.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAm adaindha …* – The dhEvas sing saying “Our good protection, which we have taken shelter unto”.
+- *nal amarar* – AzhwAr is praising them as “nal amarar” (good dhEvas) since they know that he is the means when they are faced with dangerous situations. This is the distinguishing factor from the asuras \[asuras won’t depend on bhagavAn ever\].
+- *thImai seyyum …* – When they fear for asuras who are always engaged in harming others, and surrender unto emperumAn.
+- *kAmam …* – thirumOgUr, which is the abode of emperumAn who assumes a form which is apt for the protection.
+- *nAmamE navinRu* – Oh those who are related to me! Recite the name of the town, think about it and praise it, out of overwhelming love.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says \[to people at large\] “Oh you who are related to me! Have attachment towards thirumOgUr where sarvarakshakan (protector of all) is mercifully residing, think about it and praise it”.
+Tenth pAsuram. AzhwAr says \[to people at large\] “Oh you who are related to me! Have attachment towards thirumOgUr where sarvarakshakan (protector of all) is mercifully residing, think about it and praise it”.
 
 *nAm adaindha nal araN namakkenRu nallamarar*  
 *thImai seyyum vallasurarai anjich chenRadaindhAl*  

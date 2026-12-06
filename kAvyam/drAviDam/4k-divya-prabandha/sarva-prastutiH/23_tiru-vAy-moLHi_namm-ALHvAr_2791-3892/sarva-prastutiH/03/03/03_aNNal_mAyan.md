@@ -213,25 +213,24 @@ The radiant eyes, red like lotus flower, staṇd out foremost and what else is r
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram – When asked “Would he give us this abundant experience of him?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies – Isn’t [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) the most merciful in giving his perfect beauty and countless auspicious qualities for the enjoyment of countless exalted personalities? Hence, he would let us also enjoy him”.
+In third pAsuram – When asked “Would he give us this abundant experience of him?”, AzhwAr replies – Isn’t bhagavAn the most merciful in giving his perfect beauty and countless auspicious qualities for the enjoyment of countless exalted personalities? Hence, he would let us also enjoy him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinguished forms, qualities etc is served by nithyasUris (eternally free souls of paramapadham)”.
+Subsequently, AzhwAr says “Such emperumAn who has distinguished forms, qualities etc is served by nithyasUris (eternally free souls of paramapadham)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram. When asked “Would we only have the desire to serve him like this? Would he himself bestow us this abundance of joy in experiencing him?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “When he is giving himself to those who are desireless \[since nithyasUris’ desires are already fulfilled, they are not particularly desirous of anything specific\], why would he not give himself to us who are desirous \[to achieve him\]?” .
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. When asked “Would we only have the desire to serve him like this? Would he himself bestow us this abundance of joy in experiencing him?”, AzhwAr replies “When he is giving himself to those who are desireless \[since nithyasUris’ desires are already fulfilled, they are not particularly desirous of anything specific\], why would he not give himself to us who are desirous \[to achieve him\]?” .
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,81 +261,46 @@ Isan – is the lord (having greatness of giving them joy)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is manifesting his supremacy in his divine form, having amazing qualities (matching such supremacy) and the beauty (which reveals such wealth/control), being puNdarikAksha, having reddish fruit like lips (to comfort those who are won over by such sight), having a radiant form which shines like blackish blue gem stone (to bestow experience for those who are caught by these beautiful divine parts). Due to standing in thirumalai that is having water with pristine shine (like his own complexion) in the ponds, such emperumAn, is having countless naturally auspicious qualities and is the lord (having greatness of giving joy to nithyasUris) of the nithyasUris (who came there to enjoy such qualities), ,
+emperumAn is manifesting his supremacy in his divine form, having amazing qualities (matching such supremacy) and the beauty (which reveals such wealth/control), being puNdarikAksha, having reddish fruit like lips (to comfort those who are won over by such sight), having a radiant form which shines like blackish blue gem stone (to bestow experience for those who are caught by these beautiful divine parts). Due to standing in thirumalai that is having water with pristine shine (like his own complexion) in the ponds, such emperumAn, is having countless naturally auspicious qualities and is the lord (having greatness of giving joy to nithyasUris) of the nithyasUris (who came there to enjoy such qualities), ,
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aNNal* – aNNal means leader of kurinji (hill/mountains) region. It
-  also means sarvaswAmi – lord of all.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aNNal* – aNNal means leader of kurinji (hill/mountains) region. It also means sarvaswAmi – lord of all.
 - *mAyan* – Amazing person due to having beauty, simplicity etc.
 
-When asked “Identify an ammAnpodi (powder that will mesmerize others) in him”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “Identify an ammAnpodi (powder that will mesmerize others) in him”, AzhwAr says,
 
-- *aNi koL sem thAmaraik kaNNan* – His eyes are such that “For one who
-  has such beautiful eyes, no need for any other makeup or decoration”.
-  It is an ornament by itself, and can somehow (not perfectly) be
-  explained by a lotus with broadness/full blossom, freshness, coolness
-  and fragrance – having such beautiful eyes.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
-  about the eyes that establish the initial contact \[with those who are
-  liked by him\].
-- *sem kani vAy* – His smile will imprison even those who escape his
-  glance. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was
-  also won over by his gentle smile only.
-- *karu mANikkam* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
-  about his physical beauty that will deeply immerse those who are
-  caught by his smile, in him.
-- *theL niRaich chunai nIrth thiruvEnkatam* – In thirumalai which has
-  ponds that have abundance of pristine water. For
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), not just
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  form, even thirumalai itself is soothing. For him, “*aNikoL
-  sendhAmaraik kaNNan*” (one with beautiful reddish lotus like eyes),
-  “*senganivAy*” (beautiful reddish lips), “*karumANikkam*” (blackish
-  blue gem like physical form) and “*theNNiRaich chunainIr*” (ponds with
-  pristine, abundant water) are all the same. Because, all of these are
-  seen in thirumalai.
-- *eNNil thol pugazh* – One who is having countless and natural
-  qualities as said in mathsya purANam 20 “*yathA rathnAni jaladhE:
-  asankyEyAni puthraka! …*” (Oh child! like how the ocean contains
-  countless gems and precious stones,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  has countless auspicious qualities).
-- *vAnavar IsanE* – One who sustains the nithyasUris by giving his
-  joyful experience of his auspicious qualities.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains
-  that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  would give his joyful experience to those nithyasUris who are always
-  attached to him.
+- *aNi koL sem thAmaraik kaNNan* – His eyes are such that “For one who has such beautiful eyes, no need for any other makeup or decoration”. It is an ornament by itself, and can somehow (not perfectly) be explained by a lotus with broadness/full blossom, freshness, coolness and fragrance – having such beautiful eyes. AzhwAr is talking about the eyes that establish the initial contact \[with those who are liked by him\].
+- *sem kani vAy* – His smile will imprison even those who escape his glance. AzhwAr was also won over by his gentle smile only.
+- *karu mANikkam* – AzhwAr is talking about his physical beauty that will deeply immerse those who are caught by his smile, in him.
+- *theL niRaich chunai nIrth thiruvEnkatam* – In thirumalai which has ponds that have abundance of pristine water. For AzhwAr, not just emperumAn‘s form, even thirumalai itself is soothing. For him, “*aNikoL sendhAmaraik kaNNan*” (one with beautiful reddish lotus like eyes), “*senganivAy*” (beautiful reddish lips), “*karumANikkam*” (blackish blue gem like physical form) and “*theNNiRaich chunainIr*” (ponds with pristine, abundant water) are all the same. Because, all of these are seen in thirumalai.
+- *eNNil thol pugazh* – One who is having countless and natural qualities as said in mathsya purANam 20 “*yathA rathnAni jaladhE: asankyEyAni puthraka! …*” (Oh child! like how the ocean contains countless gems and precious stones, bhagavAn has countless auspicious qualities).
+- *vAnavar IsanE* – One who sustains the nithyasUris by giving his joyful experience of his auspicious qualities. AzhwAr explains that emperumAn would give his joyful experience to those nithyasUris who are always attached to him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinguished forms, qualities etc is served by nithyasUris (eternally free souls of paramapadham)”.
+Third pAsuram. AzhwAr says “Such emperumAn who has distinguished forms, qualities etc is served by nithyasUris (eternally free souls of paramapadham)”.
 
 *aNNal mAyan aNi koL sendhAmaraik   
 kaNNan sengani vAyk karumANikkam  
 theNNiRaich chunai nIrth thiruvEngadaththu  
 eNNil thol pugazh vAnavar IsanE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is manifesting his supremacy in his divine form, having amazing qualities (matching such supremacy) and the beauty (which reveals such wealth/control), being puNdarikAksha, having reddish fruit like lips (to comfort those who are won over by such sight), having a radiant form which shines like blackish blue gem stone (to bestow experience for those who are caught by these beautiful divine limbs). Due to standing in thirumalai that is having water with pristine shine (like his own complexion) in the ponds, such emperumAn is having countless naturally auspicious qualities and is the lord (having greatness of giving joy to nithyasUris) of the nithyasUris (who came there to enjoy such qualities).
+emperumAn is manifesting his supremacy in his divine form, having amazing qualities (matching such supremacy) and the beauty (which reveals such wealth/control), being puNdarikAksha, having reddish fruit like lips (to comfort those who are won over by such sight), having a radiant form which shines like blackish blue gem stone (to bestow experience for those who are caught by these beautiful divine limbs). Due to standing in thirumalai that is having water with pristine shine (like his own complexion) in the ponds, such emperumAn is having countless naturally auspicious qualities and is the lord (having greatness of giving joy to nithyasUris) of the nithyasUris (who came there to enjoy such qualities).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

@@ -74,19 +74,19 @@ In the last decad, the Āḻvār stressed the need for quick action on the part 
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/)
+Previous Decad
 
-**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
 
-kiLaroLi – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys thirumalai (divine hill of thirumAlirunjOlai, a beautiful dhivya dhESam located near madhurai) where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully united with him is mercifully standing.
+kiLaroLi – AzhwAr enjoys thirumalai (divine hill of thirumAlirunjOlai, a beautiful dhivya dhESam located near madhurai) where emperumAn who mercifully united with him is mercifully standing.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth decad – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully agrees to bestow the purushArtham (goal) that was prayed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in *emmA vIdu* (previous decad); AzhwAr prays to emperumAn that he bestow that result while he is in his current body itself. emperumAn seeing AzhwAr’s great desire, shows thirumalai (thirumAlirunjOlai) to accept his service there; seeing that, AzhwAr becomes greatly pleased and says “Do I even need to serve you? This divine abode of thirumalai is my ultimate goal”.
+In the tenth decad – emperumAn mercifully agrees to bestow the purushArtham (goal) that was prayed by AzhwAr in *emmA vIdu* (previous decad); AzhwAr prays to emperumAn that he bestow that result while he is in his current body itself. emperumAn seeing AzhwAr’s great desire, shows thirumalai (thirumAlirunjOlai) to accept his service there; seeing that, AzhwAr becomes greatly pleased and says “Do I even need to serve you? This divine abode of thirumalai is my ultimate goal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the tenth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) settled on the ultimate goal which is kainkaryam (service) in line with pArathanthriyam (total dependence) on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); emperumAn not desiring  to delay fulfilling his desire, revealed his presence in south thirumalai (thirumAlirunjOlai) \[thiruvEnkadam – thirumalA thiruppathi is called as north thirumalai\]; AzhwAr becomes very blissful and highlights the following aspects:
+In the tenth decad – AzhwAr settled on the ultimate goal which is kainkaryam (service) in line with pArathanthriyam (total dependence) on emperumAn; emperumAn not desiring  to delay fulfilling his desire, revealed his presence in south thirumalai (thirumAlirunjOlai) \[thiruvEnkadam – thirumalA thiruppathi is called as north thirumalai\]; AzhwAr becomes very blissful and highlights the following aspects:
 
 - azhagar’s radiance
 - his most matching form
@@ -99,45 +99,33 @@ In the tenth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
 - his ability to destroy the enemies/obstacles
 - his character of bestowing knowledge
 
-Explaining these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) establishes that thirumAlirunjOlai which is dear to such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the ultimate goal and instructs his enjoyable nature to his own heart in the first five pAsurams and to other worldly people in the next five pAsurams.
+Explaining these, AzhwAr establishes that thirumAlirunjOlai which is dear to such emperumAn is the ultimate goal and instructs his enjoyable nature to his own heart in the first five pAsurams and to other worldly people in the next five pAsurams.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-[thirumAlai ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan/) said that [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) mercifully explained this decad as 
-“[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) approaching thirumalai (thirumAlirunjOIai) to achieve the goal that was established in the previous decad of ‘*emmA vIdu*‘”.
+thirumAlai ANdAn said that ALavandhAr mercifully explained this decad as “AzhwAr approaching thirumalai (thirumAlirunjOIai) to achieve the goal that was established in the previous decad of ‘*emmA vIdu*‘”.
 
-But [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) says that it is not like that and explains it further. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) observed in the previous decad that AzhwAr highlighted in each pAsuram his urgency to attain the goal by saying “*ollai*” (immediately), “*kAlak kazhivu seyyEl*” (don’t delay) etc; he thinks “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) already informed his desire to me and I have also already agreed to fulfil his desire saying ‘it will be fulfilled at the end of this body for you’; looking at his urgency, he seems to want to have this goal fulfilled while being in this body itself; so, let me find a nice abode where he can serve me”  and went through different places and made his presence in thirumalai thinking “this looks like a nice and secluded place”; he then said to AzhwAr “I have arrived here and am standing here to be friendly with you; you can come here and enjoy with me to your full satisfaction” and manifested his presence in south thirumalai to AzhwAr. AzhwAr too, meditated upon that and thought “if bhagavAn is the goal, the abode he resides is also equally enjoyable” and thus enjoyed the thirumalai, its surroundings,  his own full desire to enjoy thirumalai – all as part of the goal and becomes blissful.
+But emperumAnAr says that it is not like that and explains it further. emperumAn observed in the previous decad that AzhwAr highlighted in each pAsuram his urgency to attain the goal by saying “*ollai*” (immediately), “*kAlak kazhivu seyyEl*” (don’t delay) etc; he thinks “AzhwAr already informed his desire to me and I have also already agreed to fulfil his desire saying ‘it will be fulfilled at the end of this body for you’; looking at his urgency, he seems to want to have this goal fulfilled while being in this body itself; so, let me find a nice abode where he can serve me”  and went through different places and made his presence in thirumalai thinking “this looks like a nice and secluded place”; he then said to AzhwAr “I have arrived here and am standing here to be friendly with you; you can come here and enjoy with me to your full satisfaction” and manifested his presence in south thirumalai to AzhwAr. AzhwAr too, meditated upon that and thought “if bhagavAn is the goal, the abode he resides is also equally enjoyable” and thus enjoyed the thirumalai, its surroundings,  his own full desire to enjoy thirumalai – all as part of the goal and becomes blissful.
 
-\[[ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s explanation is focussing on thirumalai being the prApakam (the means/process to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)); [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s explanation is focussing on thirumalai being the prApyam (the goal which is as good as emperumAn himself).\]
+\[ALavandhAr‘s explanation is focussing on thirumalai being the prApakam (the means/process to attain emperumAn); emperumAnAr‘s explanation is focussing on thirumalai being the prApyam (the goal which is as good as emperumAn himself).\]
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-1-kilaroli-ilamai/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-2-sadhirila-madavar/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-3-payanalla-seydhu/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-4-karumavan-pasam/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-5-thiramudai-valaththal/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-6-kiriyena-ninaimin/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-7-nalamena-ninaimin/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-8-valam-seydhu/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-9-vazhakkena-ninaimin/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-10-sudhenru-kalavum/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-11-porul-enru/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
@@ -157,7 +145,7 @@ AzhwAr desired for the kainkaryam which is pleasing to emperumAn. emperumAn thou
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
 
-\<\< [1.2 **वीडुमिन्**](https://divyaprabandham.koyil.org/index.php/2020/10/thiruvaimozhi-1-2-kannada-simple/)
+\<\< 1.2 **वीडुमिन्**
 
 आऴ्वार् ऎंपॆरुमानिगॆ इष्टवाद कैंकर्यवन्नु माडलु बयसिदरु. आग, ऎंपॆरुमान् ‘ तॆर्कु तिरुमलै'( दक्षिणदल्लिरुव पवित्र बॆट्ट) ऎन्नुव तिरुमालिरुन्जोलैय बग्गॆ योचिसि, अल्लि आऴ्वारिगॆ दर्शनवन्नु नीडि “निनगागि नानिल्लि बंदिरुवॆनु.इल्लि नीनु ऎल्ला रीतिय कैंकर्यगळन्नू माडु” ऎंदु हेळिदरु. अदन्नु केळि आऴ्वार् अत्यंत तृप्तिगॊंडरु हागु पवित्रवाद तिरुमालिरुन्जोलैयन्नु आनंदवागि अनुभविसिदरु!
 </details>

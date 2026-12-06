@@ -162,25 +162,25 @@ Surely, even persons, quite competent to sing the Lord’s praise, can never exh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from** [**thirukkurukaippirAn piLLAn**](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from** [**nanjIyar**](http://acharyas.koyil.org/index.php/nanjiyar/)**‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are being the refuge even for lowly dhEvas who don’t know about servitude; the simplicity of your divine feet cannot be praised enough even if I tried forever”.
+In the tenth pAsuram, AzhwAr says “You are being the refuge even for lowly dhEvas who don’t know about servitude; the simplicity of your divine feet cannot be praised enough even if I tried forever”.
 
-**Highlights from** [**vAdhi kEsari azhagiya maNavALa jIyar**](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)**‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from** [**periyavAchchAn piLLai**](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)**‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from** [**nampiLLai**](http://acharyas.koyil.org/index.php/nampillai/)**‘s introduction as documented by** [**vadakkuth thiruvIdhip piLLai**](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,38 +214,24 @@ brahmA, who was born in the lotus which has a stem, is having your navel as his 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from** [**thirukkurukaippirAn piLLAn**](http://acharyas.koyil.org/index.php/pillan/)**‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from** [**nanjIyar**](http://acharyas.koyil.org/index.php/nanjiyar/)**‘s vyAkyAnam**
+**Highlights from nanjIyar‘s vyAkyAnam**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+See nampiLLai‘s vyAkyAnam.
 
-**Highlights from** [**periyavAchchAn piLLai**](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)**‘s vyAkyAnam**
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+See nampiLLai‘s vyAkyAnam.
 
-**Highlights from** [**nampiLLai**](http://acharyas.koyil.org/index.php/nampillai/)**‘s vyAkyAnam as documented by** [**vadakkuth thiruvIdhip piLLai**](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 
-- *thALa thAmaraiyAn un undhiyAn* – brahmA who has lotus flower as his
-  birth place, resides on your navel. You gave your body to the one who
-  has the pride of being born in lotus flower.
-- *vAL …* – rudhra, who has the glowing axe which will complete any task
-  which is taken up, resides on one part of your divine body. He is not
-  exclusively surrendered to you with flowers as said in
-  [thiruppaLLiyezhuchchi
-  10](https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-10-kadimalar/)
-  “*thodai oththa thuLavamum kUdaiyum*” (properly prepared
-  thiruththuzhAy and flower basket).
-- *ALar Ayth thozhuvArum amarargaL* – dhEvathAs seek refuge unto you as
-  servitors. The service of nithyasUris is carried out by dhEvas due to
-  being comparable as “*amara*” (immortal) \[nithyasUris are eternally
-  immortal, but dhEvathAs are immortal for a certain limited period of
-  time\], though they consider themselves to be lords.
-- *nALum …* – Even if all the times to come are combined and presented
-  to me, to let me praise you, is your Seela guNam such that it could be
-  easily praised to the full extent?
+- *thALa thAmaraiyAn un undhiyAn* – brahmA who has lotus flower as his birth place, resides on your navel. You gave your body to the one who has the pride of being born in lotus flower.
+- *vAL …* – rudhra, who has the glowing axe which will complete any task which is taken up, resides on one part of your divine body. He is not exclusively surrendered to you with flowers as said in thiruppaLLiyezhuchchi 10 “*thodai oththa thuLavamum kUdaiyum*” (properly prepared thiruththuzhAy and flower basket).
+- *ALar Ayth thozhuvArum amarargaL* – dhEvathAs seek refuge unto you as servitors. The service of nithyasUris is carried out by dhEvas due to being comparable as “*amara*” (immortal) \[nithyasUris are eternally immortal, but dhEvathAs are immortal for a certain limited period of time\], though they consider themselves to be lords.
+- *nALum …* – Even if all the times to come are combined and presented to me, to let me praise you, is your Seela guNam such that it could be easily praised to the full extent?
 </details>
 </details>
 </details>

@@ -223,25 +223,24 @@ The Nāyakī’s address, as above, quoted by the Mother, when analysed, would r
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter is saying – you consider the nature of entities and give them joy and sorrow as much as they can handle; how can you torment me?” Alternative explanation – “Has your nature changed from protecting the followers and tormenting the unfavourable ones?”
+In the seventh pAsuram, parAnguSa nAyaki’s mother says “My daughter is saying – you consider the nature of entities and give them joy and sorrow as much as they can handle; how can you torment me?” Alternative explanation – “Has your nature changed from protecting the followers and tormenting the unfavourable ones?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter is in anguish speaking about emperumAn’s qualities, such as reclining on the ocean for the protection of his devotees”.
+Subsequently, parAnguSa nAyaki’s mother says “My daughter is in anguish speaking about emperumAn’s qualities, such as reclining on the ocean for the protection of his devotees”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction – those were piLLAn’s opinions. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother is thinking “Due to her relationship with me, this tender shoot like girl, has to go through this type of suffering in the presence of emperumAn who has the qualities to protect those helpless people who surrender unto him”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction – those were piLLAn’s opinions. parAnguSa nAyaki’s mother is thinking “Due to her relationship with me, this tender shoot like girl, has to go through this type of suffering in the presence of emperumAn who has the qualities to protect those helpless people who surrender unto him”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -303,106 +302,53 @@ This pAsuram is not directly spoken by the mother of parAnguSa nAyaki, but is pr
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pAla* … – Oh one who created joy and sorrow appropriate to the place!
-  pAl – place; as “*appAl*“, “*ippAl*” means that place, this place
-  respectively. pAla – at every place. If you give the suffering of all
-  those who are in separation from you, to my daughter, can she tolerate
-  that? Alternative explanation – Have you not made arrangements for
-  protection of the surrendered ones and the suffering of those who have
-  not surrendered? pAl – method. Are you not of the nature as mentioned
-  in [thiruvAimozhi
-  2.6.1](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-1-vaikundha-manivannane/)
-  “*seygundhA arum thImai un adiyArkkuth thIrththu asurarkkuth thImaigaL
-  seygundhA*” (oh one who has the weapon named kundha, who does not
-  hesitate bestowing results on your devotees by elminating cruel sins
-  and transferring them to those who are demoniac causing them
-  disaster!). Is the previously established methods not applicable for
-  her? pAl means part, nature, place and method. When that which cannot
-  be tolerated by himself was pursued by emperumAn himself, can we do
-  anything about it?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAla* … – Oh one who created joy and sorrow appropriate to the place! pAl – place; as “*appAl*“, “*ippAl*” means that place, this place respectively. pAla – at every place. If you give the suffering of all those who are in separation from you, to my daughter, can she tolerate that? Alternative explanation – Have you not made arrangements for protection of the surrendered ones and the suffering of those who have not surrendered? pAl – method. Are you not of the nature as mentioned in thiruvAimozhi 2.6.1 “*seygundhA arum thImai un adiyArkkuth thIrththu asurarkkuth thImaigaL seygundhA*” (oh one who has the weapon named kundha, who does not hesitate bestowing results on your devotees by elminating cruel sins and transferring them to those who are demoniac causing them disaster!). Is the previously established methods not applicable for her? pAl means part, nature, place and method. When that which cannot be tolerated by himself was pursued by emperumAn himself, can we do anything about it?
 
 Considering emperumAn is saying “There is no fault in me, you should also have something in you to attain the result”,
 
-- *paRRilAr paRRa ninRAnE* – Have you not descended here and mercifully
-  reclined to be the refuge for those who have nothing in them? Is this
-  reclining posture for nithyasUris? \[No\] Are you not the refuge for
-  persons like jayantha (indhra’s son) who disowned you! Aren’t you
-  explained as the refuge in SrI rAmAyaNam sundhara kANdam 38.34
-  “*thamEva SaraNam gatha:*” (He surrendered to SrIrAma only)?
+- *paRRilAr paRRa ninRAnE* – Have you not descended here and mercifully reclined to be the refuge for those who have nothing in them? Is this reclining posture for nithyasUris? \[No\] Are you not the refuge for persons like jayantha (indhra’s son) who disowned you! Aren’t you explained as the refuge in SrI rAmAyaNam sundhara kANdam 38.34 “*thamEva SaraNam gatha:*” (He surrendered to SrIrAma only)?
 
 emperumAn says “Alright! But there is a time for that”,
 
-- *kAla chakkaraththAy* – Isn’t the wheel of time under your disposal?
-  Did you not turn day into night for your devotee?
+- *kAla chakkaraththAy* – Isn’t the wheel of time under your disposal? Did you not turn day into night for your devotee?
 
 Alternative explanation – emperumAn is saying “But there are hurdles”,
 
-- *kAla chakkaraththAy* – You are having the divine chakra to eliminate
-  such enemies.
+- *kAla chakkaraththAy* – You are having the divine chakra to eliminate such enemies.
 
 Even if you have the weapon, you cannot say “I live too far away from you”!
 
-- *kadal idam koNda kadal vaNNA* – You have arrived closer to us and are
-  reclining in milk ocean to protect us. Did you not beautifully lie
-  down on the milk ocean, like one ocean lying on top of another?
+- *kadal idam koNda kadal vaNNA* – You have arrived closer to us and are reclining in milk ocean to protect us. Did you not beautifully lie down on the milk ocean, like one ocean lying on top of another?
 
 emperumAn asks “So, can you not come there?”
 
-- *kaNNanE* – Did you not come and help as krishNa to those cowherd men
-  and women who could not hear \[reach\] your presence there?
-- *kaNNanE ennum* – Did you not leave that reclining posture and accept
-  this abode as said in hari vamsam 113.62 “*nAgaparyankamuthsrujya
-  hyAgathO mathurAmpurIm*” (he descends from the serpent bed to the town
-  of mathurA)?
+- *kaNNanE* – Did you not come and help as krishNa to those cowherd men and women who could not hear \[reach\] your presence there?
+- *kaNNanE ennum* – Did you not leave that reclining posture and accept this abode as said in hari vamsam 113.62 “*nAgaparyankamuthsrujya hyAgathO mathurAmpurIm*” (he descends from the serpent bed to the town of mathurA)?
 
 emperumAn says “but you have missed it”, she says “did you not arrive in kOyil (SrIrangam) and mercifully recline here to make that krishNAvathAram look like parathvam (form in paramapadham)?”
 
-- *sEl koL …* – Isn’t said in SrI rAmAyaNam ayOdhyA kANdam 53.31
-  “*muhUrtham api jeevAva: jalAn mathsyA vivOdhruthau”* (if we separate
-  from you, we will die like a fish out of the water); only if the
-  creatures which live in water can live on land, she can survive
-  without you. Having taken up this town as your abode, does it fit your
-  nature to not manifest yourself to her?
-- *en thIrththanE ennum* – She is saying “oh one who made me fully exist
-  for you even when you disregard me!”; (Or she is talking about how
-  emperumAn’s purity which made it impossible for her to mingle with
-  others;) also her saying “the ghat where I immerse into”.
-- *kOlam …* – She stood in an attractive manner, with her eyes filled
-  with tears which eliminate her stress. This beautiful form of hers is
-  wasted like a moon shining in a forest! Instead of shedding tears like
-  this, she could have engaged in some sAdhanam \[such as bhakthi
-  yOgam\] and could have lost it at the time of getting the result!
-- *ennudaik kOmaLak kozhundhE* – Can my daughter who is too tender to
-  unite with him, tolerate this separation from him? nanjIyar would
-  mercifully say “Just as one would not see the eyes/face of the doctor
-  when the muscle tightens \[as part of the treatment\], the mother is
-  speaking to periya perumAL avoiding eye-contact”.
-- *kozhundhu* – When the creeper is looking for a support, it is being
-  laid on the ground. SrI rAmAyaNam ayOdhyA kANdam 118.34 “*pathi
-  samyOga sulabham vaya:*” (my apt age to be married to a man). vangi
-  puraththu nambi explains the reason for lack of specific conclusion
-  \[request to periya perumAL as in previous pAsurams\] is – the mother
-  is feeling the anguish thinking “She has crossed the boundary of
-  redemption, what can I tell him?”
+- *sEl koL …* – Isn’t said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*muhUrtham api jeevAva: jalAn mathsyA vivOdhruthau”* (if we separate from you, we will die like a fish out of the water); only if the creatures which live in water can live on land, she can survive without you. Having taken up this town as your abode, does it fit your nature to not manifest yourself to her?
+- *en thIrththanE ennum* – She is saying “oh one who made me fully exist for you even when you disregard me!”; (Or she is talking about how emperumAn’s purity which made it impossible for her to mingle with others;) also her saying “the ghat where I immerse into”.
+- *kOlam …* – She stood in an attractive manner, with her eyes filled with tears which eliminate her stress. This beautiful form of hers is wasted like a moon shining in a forest! Instead of shedding tears like this, she could have engaged in some sAdhanam \[such as bhakthi yOgam\] and could have lost it at the time of getting the result!
+- *ennudaik kOmaLak kozhundhE* – Can my daughter who is too tender to unite with him, tolerate this separation from him? nanjIyar would mercifully say “Just as one would not see the eyes/face of the doctor when the muscle tightens \[as part of the treatment\], the mother is speaking to periya perumAL avoiding eye-contact”.
+- *kozhundhu* – When the creeper is looking for a support, it is being laid on the ground. SrI rAmAyaNam ayOdhyA kANdam 118.34 “*pathi samyOga sulabham vaya:*” (my apt age to be married to a man). vangi puraththu nambi explains the reason for lack of specific conclusion \[request to periya perumAL as in previous pAsurams\] is – the mother is feeling the anguish thinking “She has crossed the boundary of redemption, what can I tell him?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter is in anguish speaking about emperumAn’s qualities, such as reclining on the ocean for the protection of his devotees”.
+Seventh pAsuram. parAnguSa nAyaki’s mother says “My daughter is in anguish speaking about emperumAn’s qualities, such as reclining on the ocean for the protection of his devotees”.
 
 *pAla thunbangaL inbangaL padaiththAy! paRRilAr paRRa ninRAnE!*  
 *kAla chakkaraththAy! kadal idam koNda kadalvaNNA! kaNNanE! ennum*  
@@ -444,8 +390,7 @@ My tender natured daughter who is like a slender creeper says “You created sor
 शेल्‌ कॊळ्‌ तण्‌ पुनल्‌ शूळ्‌ तिरुवरंगत्ताय्‌! ऎन्नुं ऎन्‌ तीर्तने! ऎन्नुं  
 कोल मा मळैक्कण्‌ पनि मल्ग इरुक्कुं ऎन्नुडै क्कोमळ क्कॊळुंदे
 
-सन्ननि तीगलांटि सुन्नित स्वभावं उन्न ना कूतुरु इला अंटुंदि- “नीवु प्रति चोट शरणागति चेसिनवारिकि सुखालु शरणागति चेयनिवारिकि दुःखालनु कलिगिंचावु; आश्रयिंचिन वारिकि आश्रितुडिविगा, नी पट्ल प्रपत्तुलु लेनि जयंत वंटि  वारिकि कूडा आश्रयं कलिपिंचिन वाडवु. काल चक्रान्नि नियंत्रिंचुवाडा! दिव्य क्षीर समुद्रंलो शयनिंचि उन्न नी विशाल दिव्य स्वरूपमु, ऒक महासागरमु मरॊक महासागरमुपैन शयनिंचि उन्नट्लुन्नदि;  भक्त रक्षणकै कृष्णुडिगा अवतरिंचिनवाडा! चेपलतो निंडि उन्न  चल्लनि कावेरि नीटितो चुट्टुमुट्टबडिन कोयिल् (श्रीरंगं) लो कॊलुवै उन्नवाडा! नीवु नाकु सुलुवुगा मुनक वेयडानिकि वीलैन 
-पवित्र नदी तीरमु वंटि वाडवु!” अनि कीर्तिस्तुंदि. आमॆ तन अंदमैन कळ्ळलो कन्नीळ्लनु निंपुकॊनि अला निच्चेष्ठुरालै निलिचि उंटुंदि.
+सन्ननि तीगलांटि सुन्नित स्वभावं उन्न ना कूतुरु इला अंटुंदि- “नीवु प्रति चोट शरणागति चेसिनवारिकि सुखालु शरणागति चेयनिवारिकि दुःखालनु कलिगिंचावु; आश्रयिंचिन वारिकि आश्रितुडिविगा, नी पट्ल प्रपत्तुलु लेनि जयंत वंटि  वारिकि कूडा आश्रयं कलिपिंचिन वाडवु. काल चक्रान्नि नियंत्रिंचुवाडा! दिव्य क्षीर समुद्रंलो शयनिंचि उन्न नी विशाल दिव्य स्वरूपमु, ऒक महासागरमु मरॊक महासागरमुपैन शयनिंचि उन्नट्लुन्नदि;  भक्त रक्षणकै कृष्णुडिगा अवतरिंचिनवाडा! चेपलतो निंडि उन्न  चल्लनि कावेरि नीटितो चुट्टुमुट्टबडिन कोयिल् (श्रीरंगं) लो कॊलुवै उन्नवाडा! नीवु नाकु सुलुवुगा मुनक वेयडानिकि वीलैन पवित्र नदी तीरमु वंटि वाडवु!” अनि कीर्तिस्तुंदि. आमॆ तन अंदमैन कळ्ळलो कन्नीळ्लनु निंपुकॊनि अला निच्चेष्ठुरालै निलिचि उंटुंदि.
 </details>
 </details>
 </details>

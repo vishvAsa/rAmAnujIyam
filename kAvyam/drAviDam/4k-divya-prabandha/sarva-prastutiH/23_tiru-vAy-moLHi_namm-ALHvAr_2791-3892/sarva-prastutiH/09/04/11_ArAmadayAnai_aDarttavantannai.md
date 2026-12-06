@@ -210,25 +210,24 @@ The chief of the Celestials, unto them very sweet.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad will cause pain in the hearts of nithyasUris, due to its enjoyability”.
+In the end, AzhwAr says “This decad will cause pain in the hearts of nithyasUris, due to its enjoyability”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -241,8 +240,8 @@ sERu – mud
 Ar – abundance  
 vayal – having fields  
 then – beautiful  
-kurugUr – controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – controller of AzhwArthirunagari  
+satakOpan – AzhwAr  
 nURE – in hundreds  
 sonna Or AyiraththuL ippaththum – this decad among the thousand pAsurams  
 vAnavar tham – for the nithyasUris  
@@ -253,40 +252,26 @@ ERE tharum – will climb.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-This decad which is one among the thousand pAsurams which are composed in \[collections of\] hundreds by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who is the controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having fields with abundant mud, on krishNa who annihilated the elephant, kuvalayApIdam which was uncontrollably intoxicated, will reach the dear heart of nithyasUris and climb there. Also explained as, this decad will grant sarvESvaran who is the lord of the dear heart of nithyasUris.
+This decad which is one among the thousand pAsurams which are composed in \[collections of\] hundreds by AzhwAr, who is the controller of AzhwArthirunagari which is having fields with abundant mud, on krishNa who annihilated the elephant, kuvalayApIdam which was uncontrollably intoxicated, will reach the dear heart of nithyasUris and climb there. Also explained as, this decad will grant sarvESvaran who is the lord of the dear heart of nithyasUris.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ARA madha yAnai adarththavan thannai …* – One who annihilated
-  kuvalayApIdam which was uncontrollably intoxicated forever. One who
-  eliminated my hurdles just as he annihilated it.
-- *sEr Ar vayal* – That kuvalayApIdam was working in the fields here
-  \[making it to remain muddy\]!
-- *nURE sonna Or Ayiram …* – Just as gifts are given in separate
-  packages, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  sang these pAsurams in hundreds. Just as we see kANdam, parvam etc in
-  mahAbhAratham, SrI rAmAyaNam etc, AzhwAr composed this prabandham in
-  hundreds to facilitate easy memorising/understanding for the readers.
-  This decad will cause pain in the hearts of nithyasUris \[This is to
-  say that their hearts will be captured by this decad – as being
-  captured is painful in worldly aspects, similar narration is done by
-  AzhwAr\]; alternative explanation – this will bestow the lord of
-  nithyasUris.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ARA madha yAnai adarththavan thannai …* – One who annihilated kuvalayApIdam which was uncontrollably intoxicated forever. One who eliminated my hurdles just as he annihilated it.
+- *sEr Ar vayal* – That kuvalayApIdam was working in the fields here \[making it to remain muddy\]!
+- *nURE sonna Or Ayiram …* – Just as gifts are given in separate packages, AzhwAr sang these pAsurams in hundreds. Just as we see kANdam, parvam etc in mahAbhAratham, SrI rAmAyaNam etc, AzhwAr composed this prabandham in hundreds to facilitate easy memorising/understanding for the readers. This decad will cause pain in the hearts of nithyasUris \[This is to say that their hearts will be captured by this decad – as being captured is painful in worldly aspects, similar narration is done by AzhwAr\]; alternative explanation – this will bestow the lord of nithyasUris.
 </details>
 </details>
 </details>

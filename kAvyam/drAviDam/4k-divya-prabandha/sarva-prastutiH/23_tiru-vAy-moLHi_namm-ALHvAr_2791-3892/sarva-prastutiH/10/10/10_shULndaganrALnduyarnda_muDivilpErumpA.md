@@ -183,25 +183,24 @@ The Āḻvār’s love, which was fast encompassing all the three Principles lik
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vowed on periya pirAttiyAr to not allow emperumAn to remain satisfied without fulfilling AzhwAr’s desire and cried out with great sorrow; emperumAn arrived as prayed by AzhwAr, being complete, and mercifully united with AzhwAr; seeing that AzhwAr says “you came and united with me to eliminate my craving which was greater than the immeasurable prakruthi (matter), AthmAs and your knowledge in the form of your sankalpam (vow); my desire has now been fulfilled”.
+In the tenth pAsuram, AzhwAr vowed on periya pirAttiyAr to not allow emperumAn to remain satisfied without fulfilling AzhwAr’s desire and cried out with great sorrow; emperumAn arrived as prayed by AzhwAr, being complete, and mercifully united with AzhwAr; seeing that AzhwAr says “you came and united with me to eliminate my craving which was greater than the immeasurable prakruthi (matter), AthmAs and your knowledge in the form of your sankalpam (vow); my desire has now been fulfilled”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 
 Also explained as – You caused so much craving in me for you but had more craving for me in you, and had your craving eliminated by uniting with me; as said in SrI rAmAyaNam 130.89 “*angE bharatham ArOpya mudhitha: parishasvajE*” (SrI rAma placed bharathAzhwAn on the lap and embraced him) \[Only after meeting bharathAzhwAn again, SrI rAma’s sorrow came to an end\].
 </details>
@@ -242,50 +241,27 @@ Oh you who are having prakruthi which is surrounding, vastly pervading, present 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sUzhndhu … pAzhEyO* – Now AzhwAr is speaking about prakruthi and
-  pursushas to highlight that his affection is greater than those big
-  entities. ISvara is also spoken about since prakruthi and purusha
-  cannot sustain separately from ISvara. Oh you who are the AthmA for
-  prakruthi which is vastly pervading mahath etc which are its effects,
-  present in all ten directions, eternal, immeasurable and is a level
-  playing field for bhOgam and mOksham for chEthanas!
-- *sUzhndhu … sOdhIyO* – Oh you who are the AthmA for AthmAs who are
-  pervading the matter, being bigger than it, being superior due to
-  being the controller, being distinguished due to not undergoing
-  transformation etc, being blossomed in a radiant form!
-- *sUzhndhu … inbamEyO* – Indicating the gyAnam in the form of sankalpam
-  (vow) – Oh you who are pervading both of them (matter and AthmAs),
-  being their controller and are having gyAnam which is in the form of
-  sankalpam and sukham (bliss)!  Alternative explanation – directly
-  saying emperumAn as one who  is in the form of radiance of bliss.
-- *sUzhndhu …* – You united with me to fulfil my deep affection which is
-  bigger than the three thathvams to make them appear very small in
-  front of my affection, by showing your even bigger affection towards
-  me! You finally brought an end to my crying out! As said in SrI
-  rAmAyaNam 130.89 “*angE bharatham ArOpya mudhitha: parishasvajE*” (SrI
-  rAma placed bharathAzhwAn on the lap and embraced him), just as SrI
-  rAma returned to SrI ayOdhyA, placed SrI bharathAzhwAn on his lap and
-  lovingly smelt the head and embraced him, emperumAn united with AzhwAr
-  to eliminate AzhwAr’s craving.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUzhndhu … pAzhEyO* – Now AzhwAr is speaking about prakruthi and pursushas to highlight that his affection is greater than those big entities. ISvara is also spoken about since prakruthi and purusha cannot sustain separately from ISvara. Oh you who are the AthmA for prakruthi which is vastly pervading mahath etc which are its effects, present in all ten directions, eternal, immeasurable and is a level playing field for bhOgam and mOksham for chEthanas!
+- *sUzhndhu … sOdhIyO* – Oh you who are the AthmA for AthmAs who are pervading the matter, being bigger than it, being superior due to being the controller, being distinguished due to not undergoing transformation etc, being blossomed in a radiant form!
+- *sUzhndhu … inbamEyO* – Indicating the gyAnam in the form of sankalpam (vow) – Oh you who are pervading both of them (matter and AthmAs), being their controller and are having gyAnam which is in the form of sankalpam and sukham (bliss)!  Alternative explanation – directly saying emperumAn as one who  is in the form of radiance of bliss.
+- *sUzhndhu …* – You united with me to fulfil my deep affection which is bigger than the three thathvams to make them appear very small in front of my affection, by showing your even bigger affection towards me! You finally brought an end to my crying out! As said in SrI rAmAyaNam 130.89 “*angE bharatham ArOpya mudhitha: parishasvajE*” (SrI rAma placed bharathAzhwAn on the lap and embraced him), just as SrI rAma returned to SrI ayOdhyA, placed SrI bharathAzhwAn on his lap and lovingly smelt the head and embraced him, emperumAn united with AzhwAr to eliminate AzhwAr’s craving.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vowed on periya pirAttiyAr to not allow emperumAn to remain satisfied without fulfilling AzhwAr’s desire and cried out with great sorrow; emperumAn arrived as prayed by AzhwAr, being complete, and mercifully united with AzhwAr; seeing that AzhwAr says “you came and united with me to eliminate my craving which was greater than the immeasurable prakruthi (matter), AthmAs and your knowledge in the form of your sankalpam (vow); my desire has now been fulfilled”.
+Tenth pAsuram. AzhwAr vowed on periya pirAttiyAr to not allow emperumAn to remain satisfied without fulfilling AzhwAr’s desire and cried out with great sorrow; emperumAn arrived as prayed by AzhwAr, being complete, and mercifully united with AzhwAr; seeing that AzhwAr says “you came and united with me to eliminate my craving which was greater than the immeasurable prakruthi (matter), AthmAs and your knowledge in the form of your sankalpam (vow); my desire has now been fulfilled”.
 
 *sUzhndhaganRAzhndhuyarndha mudivil perum pAzhEyO*  
 *sUzhndhadhanil periya para nanmalarch chOdhIyO  

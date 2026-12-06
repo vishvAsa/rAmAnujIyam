@@ -305,32 +305,31 @@ In the pASuram, there is reference to BhagavAn as 'KaNNan'. SrImad TirukkuDandai
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), thus desiring to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed interest in being together, again thinks about emperumAn’s great stature and his own lowly stature and leaves emperumAn again.
+In seventh pAsuram – AzhwAr, thus desiring to see emperumAn, when emperumAn showed interest in being together, again thinks about emperumAn’s great stature and his own lowly stature and leaves emperumAn again.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) having reminded about previous consideration of himself being lowly, thinks “I am so ignorant, how can I long to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is so simple, so enjoyable and great? What foolishness on my part?” and again tries to shy away.
+AzhwAr having reminded about previous consideration of himself being lowly, thinks “I am so ignorant, how can I long to see emperumAn who is so simple, so enjoyable and great? What foolishness on my part?” and again tries to shy away.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “*[naivan](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-6-vinaiyen-vinai/ "thiruvAimozhi – 1.5.6 – vinaiyEn vinai")*“; not letting him to suffer, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appeared to him; seeing him, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I need not add any more glories to him” and leaves him.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr said “*naivan*“; not letting him to suffer, emperumAn appeared to him; seeing him, AzhwAr says “I need not add any more glories to him” and leaves him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 siRiya gyAnaththan – having a little knowledge  
 adiyEn – me  
-Arkkum aRidhal ariyAnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is difficult to know even for the wisest  
+Arkkum aRidhal ariyAnai – emperumAn who is difficult to know even for the wisest  
 kadi – fragrance  
 sEr – abundant  
 thaN – cool  
@@ -340,7 +339,7 @@ sediyAr – filled with sins (in this samsAram which is like a dense forest)
 Akkai – relationship with the body  
 adiyArai – for his inseparable devotees  
 sErdhal thIrkkum – stopping them from engulfing and protecting  
-thirumAlai – srIya:pathi (divine consort of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))  
+thirumAlai – srIya:pathi (divine consort of SrI mahAlakshmi)  
 adiyEn – being his servitor  
 kANbAn – to see him  
 alaRRuvan – long for it (so it will cause disrepute for him)  
@@ -352,86 +351,39 @@ uNdE – is it there?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who appeared as krishNa, who is difficult to know for even the wisest, who is wearing cool/beautiful thuLasi garland which has abundant fragrance, who removes the abundant sins of his devotees and protects them. I, who have very little knowledge, long to see such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and call out for him – what is greater foolishness than this?
+emperumAn is the one who appeared as krishNa, who is difficult to know for even the wisest, who is wearing cool/beautiful thuLasi garland which has abundant fragrance, who removes the abundant sins of his devotees and protects them. I, who have very little knowledge, long to see such emperumAn and call out for him – what is greater foolishness than this?
 
-*adiyAr* – indicates great devotees – since in the first line [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “*adiyEn*“, this “*adiyAr*” group includes [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too. *sediyAr Akkai thIrkkum thirumAlai* – this is also explained as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) helping kaivalyArththis (those who are focussed on enjoying one’s own AthmA).
+*adiyAr* – indicates great devotees – since in the first line AzhwAr said “*adiyEn*“, this “*adiyAr*” group includes AzhwAr too. *sediyAr Akkai thIrkkum thirumAlai* – this is also explained as emperumAn helping kaivalyArththis (those who are focussed on enjoying one’s own AthmA).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *adiyEn siRiya gyAnaththan* –  Amongst samsAris (materialistic
-  persons), there are some ignorant persons. I am so ignorant that, in
-  comparison with me, they would look like all-knowing.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyEn siRiya gyAnaththan* –  Amongst samsAris (materialistic persons), there are some ignorant persons. I am so ignorant that, in comparison with me, they would look like all-knowing.
 - *adiyEn* – Two explanations given*:*
-  - Even while shying away from
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-    he calls himself “*adiyEn*” (servitor)
-  - [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
-    saying *adiyEn* desiring to perform service, but based on the
-    realisation that AthmA’s true nature is to be a servant as much as
-    to be knower and enjoyer.
+  - Even while shying away from emperumAn, he calls himself “*adiyEn*” (servitor)
+  - AzhwAr is not saying *adiyEn* desiring to perform service, but based on the realisation that AthmA’s true nature is to be a servant as much as to be knower and enjoyer.
 - *siRiya gyAnaththan* – having very little knowledge.
-- *aRidhalArkkum ariyAnai* – Even for the wisest person, he is difficult
-  to comprehend; even for himself \]emperumAn\] who is
-  “*svathassarvagya”* (naturally fully knowledegable), his glories are
-  not comprehensible as explained in thiruvAimozhi 8.4.6 “*thanakkum
-  than thanmai aRivariyAn*” (he himself does not know his full glories
-  \[this is not a limitation since his glories have no upper limit\]).
-  Combination of myself (*adiyEn siRiya gyAnaththan*) and
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (*aRidhalArkkum ariyAn*) is like thamas (darkness) and prakAsam
-  (brightness) mingling.
-- *kadi sEr thaNNandhuzhAyk kaNNi punaindhAn thannai* – rich in
-  fragrance – this thuLasi garland is a key identity for
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (who is difficult to be comprehended). “*sEr*” is explained in present
-  tense that “day after day the fragrance increases” and one who wears
-  such garland.
-- *kaNNanai* – though being incomprehensible, he made himself easily
-  approachable by cowherd boys and girls.
-- *sediyAr Akkai adiyArai sErdhal thIrkkum thirumAlai* – Body which is
-  filled with sins. It is explained in periya thirumozhi 9.7.7 “*nOyalAm
-  peydhathOr Akkai*” (body which is affected with all types of
-  diseases). As explained in bhagavath gIthA 7.14 “*jarAmaraNa mOkshAya
-  mAmAsrithya yathanthi yE…*” (Those who surrender unto me and try to be
-  free from birth, death etc., realise everything about the AthmA) –
-  kEvala (one who desire for kaivalya mOksham of enjoying oneself
-  eternally) is also protected/delivered by SrImAn (the divine consort
-  of [srI
-  mahAlakhsmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)). 
-  Are they adiyArs (devotees)? In
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s opinion,
-  they are the true adiyArs. How is that? SEsha bhUtha (servitor) means
-  one who brings glories to SEshi (master). Unlike me who
-  approaches [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  and brings disrepute to him, they get relieved from samsAram (by his
-  grace) and stay away from him (without causing disrepute to him) – so
-  they are true adiyArs.
+- *aRidhalArkkum ariyAnai* – Even for the wisest person, he is difficult to comprehend; even for himself \]emperumAn\] who is “*svathassarvagya”* (naturally fully knowledegable), his glories are not comprehensible as explained in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*” (he himself does not know his full glories \[this is not a limitation since his glories have no upper limit\]). Combination of myself (*adiyEn siRiya gyAnaththan*) and bhagavAn (*aRidhalArkkum ariyAn*) is like thamas (darkness) and prakAsam (brightness) mingling.
+- *kadi sEr thaNNandhuzhAyk kaNNi punaindhAn thannai* – rich in fragrance – this thuLasi garland is a key identity for bhagavAn (who is difficult to be comprehended). “*sEr*” is explained in present tense that “day after day the fragrance increases” and one who wears such garland.
+- *kaNNanai* – though being incomprehensible, he made himself easily approachable by cowherd boys and girls.
+- *sediyAr Akkai adiyArai sErdhal thIrkkum thirumAlai* – Body which is filled with sins. It is explained in periya thirumozhi 9.7.7 “*nOyalAm peydhathOr Akkai*” (body which is affected with all types of diseases). As explained in bhagavath gIthA 7.14 “*jarAmaraNa mOkshAya mAmAsrithya yathanthi yE…*” (Those who surrender unto me and try to be free from birth, death etc., realise everything about the AthmA) – kEvala (one who desire for kaivalya mOksham of enjoying oneself eternally) is also protected/delivered by SrImAn (the divine consort of srI mahAlakhsmi). Are they adiyArs (devotees)? In AzhwAr‘s opinion, they are the true adiyArs. How is that? SEsha bhUtha (servitor) means one who brings glories to SEshi (master). Unlike me who approaches emperumAn and brings disrepute to him, they get relieved from samsAram (by his grace) and stay away from him (without causing disrepute to him) – so they are true adiyArs.
 
 So, what happened to you now?
 
-- *adiyEn kANbAn alaRRuvan* – I am crying out “*adiyEn*” (I am a
-  servitor), “*kANbAn*” (want to see him).
-- *idhanin mikkOr ayarvuNdE* – When I was a samsAri (materialistic – in
-  previous births), being ignorant was blissful. How was that good? At
-  least, back then, I stayed away
-  from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  without causing disrepute to him. Now, I am trying to approach him and
-  causing disrepute to him. What is more foolish than this?
+- *adiyEn kANbAn alaRRuvan* – I am crying out “*adiyEn*” (I am a servitor), “*kANbAn*” (want to see him).
+- *idhanin mikkOr ayarvuNdE* – When I was a samsAri (materialistic – in previous births), being ignorant was blissful. How was that good? At least, back then, I stayed away from bhagavAn without causing disrepute to him. Now, I am trying to approach him and causing disrepute to him. What is more foolish than this?
 </details>
 </details>
 </details>

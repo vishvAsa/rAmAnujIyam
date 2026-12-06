@@ -180,25 +180,24 @@ In the preceding song, the Saint condemned those who hanker after the transient 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) condemns the seekers of kaivalyam (enjoying the self eternally).
+In the second pAsuram, AzhwAr condemns the seekers of kaivalyam (enjoying the self eternally).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considering the seekers of kaivalyam also to be subservient to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), condemns them as they simply try to eliminate their old age, death etc through emperumAn who is capable of destroying the enemies.
+Subsequently, AzhwAr considering the seekers of kaivalyam also to be subservient to emperumAn, condemns them as they simply try to eliminate their old age, death etc through emperumAn who is capable of destroying the enemies.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-The seekers of kaivalyam say “Unlike material wealth, this (kaivalyam) is not temporary; isn’t this permanent?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) condemns them here.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+The seekers of kaivalyam say “Unlike material wealth, this (kaivalyam) is not temporary; isn’t this permanent?” AzhwAr condemns them here.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -210,7 +209,7 @@ saraNamAgiya – refuge
 nAl – having four divisions  
 maRai – vEdhas  
 nUlgaLum – SAsthras  
-sArAdhE – instead of depending upon (in the superficial meanings as said in [SrI bhagavath gIthA 2.42](http://githa.koyil.org/index.php/2-42/) “*vEdha vAdha rathA: pArtha nAnyadhasthIthi vAdhina:*“)
+sArAdhE – instead of depending upon (in the superficial meanings as said in SrI bhagavath gIthA 2.42 “*vEdha vAdha rathA: pArtha nAnyadhasthIthi vAdhina:*“)
 
 (being mumukshus (seekers of liberation) and having overcome the three qualities)  
 karaNam – harmful tools  
@@ -241,62 +240,32 @@ mAyththOm – we have got rid of them.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Instead of depending upon the SAsthras i.e. vEdhas having four divisions, which are said to be the refuge, we have got rid of the six types of changes as said in death, birth, great disease, old age etc by being the servitor of sarvESvara who is holding the fiery, firm weapon SudharSana chakra which makes the enemy armies having many harmful tools to lose faith and flee. Implies “while the AthmA should exist fully for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), is it matching its nature to be selfish?”
+Instead of depending upon the SAsthras i.e. vEdhas having four divisions, which are said to be the refuge, we have got rid of the six types of changes as said in death, birth, great disease, old age etc by being the servitor of sarvESvara who is holding the fiery, firm weapon SudharSana chakra which makes the enemy armies having many harmful tools to lose faith and flee. Implies “while the AthmA should exist fully for emperumAn, is it matching its nature to be selfish?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *saraNam* … –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  condemning saying – instead of engaging in pUrvabAgam (karma kANdam)
-  which explains the means to attain wealth as said in [SrI bhagavath
-  gIthA 2.45](http://githa.koyil.org/index.php/2-45/) “*thraiguNya
-  vishayA vEdhA:*” (vEdhams which are focussed on the well-being of the
-  ones having the three qualities), pursuing vEdhAntha (gyAna kANda)
-  which focusses on  liberation, surrendering unto sarvESvaran, we have
-  eliminated our bodily connection!
-- *saraNamAgiya* – The knowledge which shows wealth and the means to
-  attain such wealth.
-- *nAnmaRai nUlgaL* – SAsthram in the form of four vEdhams. nUl –
-  SAsthram. It can also be considered as explaining Agamas etc
-  separately by the word “*nUl*“. It is usually said in this manner as
-  SAsthram in the form of vEdham. It is seen in Arsham “*vEdha SAsthrA
-  virOdhinA*“.
-- *maraNam thORRam* – All we have done is to have attained the state of
-  not having six types of changes such as birth, death,
-  strong/well-known diseases, old age etc. This praising is in the mood
-  of condemnation.
-- *karaNap pal padai …* – Explained as shining, fiery SudharSana chakra
-  which remains to make the enemy armies which have have many divisions
-  and harmful weapons flee without a trace; alternatively explained as
-  shining, fiery SudharSana chakra which remains to make the groups of
-  sense organs flee from the worldly pleasures without a trace.
-- *araNath thiN padai* – Being the protection for devotees, and being
-  invincible by the enemies.
-- *thiN padai* – Even if ISvara fails his devotees, SudharSana chakra
-  will not fail
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  devotees.
-- *Endhiya IsaRku* – Because of holding SudharSana chakra, he has become
-  sarvESvaran. For such emperumAn.
-- *ALAyE* – Why are they considered as servitors? Just as those who
-  desire to serve bhagavAn, they too had *bhagavath bhajanam*
-  (worshipping him) and they too had *anthima smruthi* (thoughts in the
-  final moments before death).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *saraNam* … – AzhwAr is condemning saying – instead of engaging in pUrvabAgam (karma kANdam) which explains the means to attain wealth as said in SrI bhagavath gIthA 2.45 “*thraiguNya vishayA vEdhA:*” (vEdhams which are focussed on the well-being of the ones having the three qualities), pursuing vEdhAntha (gyAna kANda) which focusses on  liberation, surrendering unto sarvESvaran, we have eliminated our bodily connection!
+- *saraNamAgiya* – The knowledge which shows wealth and the means to attain such wealth.
+- *nAnmaRai nUlgaL* – SAsthram in the form of four vEdhams. nUl – SAsthram. It can also be considered as explaining Agamas etc separately by the word “*nUl*“. It is usually said in this manner as SAsthram in the form of vEdham. It is seen in Arsham “*vEdha SAsthrA virOdhinA*“.
+- *maraNam thORRam* – All we have done is to have attained the state of not having six types of changes such as birth, death, strong/well-known diseases, old age etc. This praising is in the mood of condemnation.
+- *karaNap pal padai …* – Explained as shining, fiery SudharSana chakra which remains to make the enemy armies which have have many divisions and harmful weapons flee without a trace; alternatively explained as shining, fiery SudharSana chakra which remains to make the groups of sense organs flee from the worldly pleasures without a trace.
+- *araNath thiN padai* – Being the protection for devotees, and being invincible by the enemies.
+- *thiN padai* – Even if ISvara fails his devotees, SudharSana chakra will not fail emperumAn‘s devotees.
+- *Endhiya IsaRku* – Because of holding SudharSana chakra, he has become sarvESvaran. For such emperumAn.
+- *ALAyE* – Why are they considered as servitors? Just as those who desire to serve bhagavAn, they too had *bhagavath bhajanam* (worshipping him) and they too had *anthima smruthi* (thoughts in the final moments before death).
 </details>
 </details>
 </details>

@@ -203,25 +203,24 @@ The Lord is unto the Āḻvār, the sum total of all things delicious, and he pr
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the th pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since I having been captivated in your enjoyable nature and cannot exist with other worldly aspects, you have to eliminate the hurdles for me in attaining you, and find out the means to attain you and mercifully see to making it work for me even without my knowledge”.
+In the th pAsuram, AzhwAr says “Since I having been captivated in your enjoyable nature and cannot exist with other worldly aspects, you have to eliminate the hurdles for me in attaining you, and find out the means to attain you and mercifully see to making it work for me even without my knowledge”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -270,69 +269,33 @@ You are mercifully resting in thirukkudandhai which is of those who are having n
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sUzh kaNdAy en thollai vinaiyai aRuththu* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Please
-  sever my ancient sins with their traces and ensure that you mercifully
-  find out the means for me to reach your divine feet “. When
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  says “I will do it in proper sequence/order”, AzhwAr asks “what is the
-  reason for that?”.
-- *un adi sErum Uzh kaNdirundhE* – Unlike the people of this world who
-  don’t know about you, I know the means (Uzh – path) to reach your
-  divine feet.
-- *thUrAk kuzhi thUrththu* – Feeding the sense organs which can never be
-  satisfied.
-- *enai nAL aganRiruppan* – How long do I have to be here? Will you give
-  a set date only for those who are like SrI bharathAzhwAn?
-- *vAzh thol pugazhAr kudandhaik kidandhAy* – Those who don’t have the
-  necessity to ask “how many days do we need to remain separated from
-  you?”. Having the great glory of living in his vicinity. *thol
-  pugazhAr* is also explained as “ancient glory”. When asked “Though
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and they
-  \[the residents of thirukkudandhai\] have equal exposure to worldly
-  pleasures, why is AzhwAr celebrating them to be living gloriously?”.
-  he explains that they need not call out for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  he is readily available for them.
-- *vAnOr kOmAnE* – nithyasUris are the residents of paramapadham which
-  is not controlled by time.
-- *yAzhin isaiyE* – The tune of yAzh is unlike the throat, which gets
-  troubled with infection etc at times due to one’s own karma. He is
-  already explained in [thiruvAimozhi
-  2.3.7](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-7-munnal-yazh/)
-  “*yAzh payil nUl narambin mudhir suvaiyE*” (unlimitedly enjoyable like
-  matured music played from the string of the musical instrument yAzh,
-  as per gIthA SAsthram (the set of sacred texts relating to music)).
-- *amudhE* – While he is pleasing to the ears, he is also enjoyable to
-  the tongue, so that one need not search for something else for the
-  tongue.
-- *aRivin payanE* – The joy which is the result of \[true\] knowledge.
-  Being enjoyable for the mind.
-- *ariyERE* – One who is great due to being different from all species.
-  Also explained as one who is having great enjoyability which cannot be
-  held by our eyes. While you are greatly enjoyable having given
-  yourself to those who are here (in thirukkudandhai) and there
-  (paramapadham), how long do I have to remain separated, feeding my
-  sense organs?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUzh kaNdAy en thollai vinaiyai aRuththu* – AzhwAr says “Please sever my ancient sins with their traces and ensure that you mercifully find out the means for me to reach your divine feet “. When emperumAn says “I will do it in proper sequence/order”, AzhwAr asks “what is the reason for that?”.
+- *un adi sErum Uzh kaNdirundhE* – Unlike the people of this world who don’t know about you, I know the means (Uzh – path) to reach your divine feet.
+- *thUrAk kuzhi thUrththu* – Feeding the sense organs which can never be satisfied.
+- *enai nAL aganRiruppan* – How long do I have to be here? Will you give a set date only for those who are like SrI bharathAzhwAn?
+- *vAzh thol pugazhAr kudandhaik kidandhAy* – Those who don’t have the necessity to ask “how many days do we need to remain separated from you?”. Having the great glory of living in his vicinity. *thol pugazhAr* is also explained as “ancient glory”. When asked “Though AzhwAr and they \[the residents of thirukkudandhai\] have equal exposure to worldly pleasures, why is AzhwAr celebrating them to be living gloriously?”. he explains that they need not call out for emperumAn as he is readily available for them.
+- *vAnOr kOmAnE* – nithyasUris are the residents of paramapadham which is not controlled by time.
+- *yAzhin isaiyE* – The tune of yAzh is unlike the throat, which gets troubled with infection etc at times due to one’s own karma. He is already explained in thiruvAimozhi 2.3.7 “*yAzh payil nUl narambin mudhir suvaiyE*” (unlimitedly enjoyable like matured music played from the string of the musical instrument yAzh, as per gIthA SAsthram (the set of sacred texts relating to music)).
+- *amudhE* – While he is pleasing to the ears, he is also enjoyable to the tongue, so that one need not search for something else for the tongue.
+- *aRivin payanE* – The joy which is the result of \[true\] knowledge. Being enjoyable for the mind.
+- *ariyERE* – One who is great due to being different from all species. Also explained as one who is having great enjoyability which cannot be held by our eyes. While you are greatly enjoyable having given yourself to those who are here (in thirukkudandhai) and there (paramapadham), how long do I have to remain separated, feeding my sense organs?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since I having been captivated in your enjoyable nature and cannot exist with other worldly aspects, you have to eliminate the hurdles for me in attaining you, and find out the means to attaining you and mercifully seeing to make it work for me even without my knowledge”.
+Sixth pAsuram. AzhwAr says “Since I having been captivated in your enjoyable nature and cannot exist with other worldly aspects, you have to eliminate the hurdles for me in attaining you, and find out the means to attaining you and mercifully seeing to make it work for me even without my knowledge”.
 
 *sUzh kaNdAy en thollai vinaiyai aRuththu un adi sErum*  
 *Uzh kaNdirundhE thUrAk kuzhi thUrththu enai nAL aganRiruppan*  

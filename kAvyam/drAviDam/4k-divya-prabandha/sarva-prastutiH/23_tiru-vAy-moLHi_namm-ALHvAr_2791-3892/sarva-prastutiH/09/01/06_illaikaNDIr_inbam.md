@@ -167,25 +167,24 @@ The Saint, therefore, exhorts the men of the contemporary world not to follow in
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Many perished without knowing the principle of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the ultimate goal; without perishing like this, you surrender unto [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who incarnated in Sri mathurA for his devotees; there is nothing better than this for the AthmA; I have stated this briefly here”.
+In the sixth pAsuram, AzhwAr says “Many perished without knowing the principle of emperumAn being the ultimate goal; without perishing like this, you surrender unto sarvESvara who incarnated in Sri mathurA for his devotees; there is nothing better than this for the AthmA; I have stated this briefly here”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -202,7 +201,7 @@ thOnRik kazhindhu ozhindhAr – they were fully engaged in birth and death repea
 
 (hence)  
 mallai – with abundance of perfect wealth  
-mudhu – ancient (connected with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) since vAmanAvathAram)  
+mudhu – ancient (connected with emperumAn since vAmanAvathAram)  
 Ur – town  
 vadamadhurai – in northern mathurA  
 piRandhavan – one who incarnated  
@@ -222,44 +221,25 @@ There is no joy; alas! Many persons of ancient times were fully engaged in birth
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *illai kaNdIr inbam* – In this samsAram which is said as in “*sarvam
-  dhu:khamayam jagath*” (the whole world is filled with sorrow), there
-  is not even a trace of joy.
-- *andhO!* – I have to explain this to you who are enjoyers
-  \[experiencing the sorrow already\]! AzhwAr is instructing this since
-  their real time experience did not make them realise that.
-- *uLLadhu ninaiyAdhE* – Instead of thinking about the real goal.
-  Instead of thinking “bhagavath vishayam is eternal and blissful”. It
-  can also be read along with previous phrase and understood as “instead
-  of thinking about the obvious non-existence of joy”.
-- *thollai …* – For many persons from ancient times, as the birth led
-  them to death, they perished without using the time in-between for the
-  real goal. Just as some grass would perish where it sprouted from,
-  these people too died without knowing anything.
-- *mallai …* – Opulent, and being his eternal abode which was known as
-  sidhdhASramam when SrI vAmana was mercifully present, which was held
-  as the capital city by SrI SathrugnAzhwAn, and where krishNa
-  incarnated; in this manner, mathurA is constantly having bhagavath
-  sambandham.
-- *mUdhu Ur* – Very ancient town; instead of praising the great glories
-  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who incarnated there and be uplifted.
-- *maRRu onRu illai surukkE* – Being present and explaining it
-  elaborately, this cannot be stated briefly.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *illai kaNdIr inbam* – In this samsAram which is said as in “*sarvam dhu:khamayam jagath*” (the whole world is filled with sorrow), there is not even a trace of joy.
+- *andhO!* – I have to explain this to you who are enjoyers \[experiencing the sorrow already\]! AzhwAr is instructing this since their real time experience did not make them realise that.
+- *uLLadhu ninaiyAdhE* – Instead of thinking about the real goal. Instead of thinking “bhagavath vishayam is eternal and blissful”. It can also be read along with previous phrase and understood as “instead of thinking about the obvious non-existence of joy”.
+- *thollai …* – For many persons from ancient times, as the birth led them to death, they perished without using the time in-between for the real goal. Just as some grass would perish where it sprouted from, these people too died without knowing anything.
+- *mallai …* – Opulent, and being his eternal abode which was known as sidhdhASramam when SrI vAmana was mercifully present, which was held as the capital city by SrI SathrugnAzhwAn, and where krishNa incarnated; in this manner, mathurA is constantly having bhagavath sambandham.
+- *mUdhu Ur* – Very ancient town; instead of praising the great glories of emperumAn who incarnated there and be uplifted.
+- *maRRu onRu illai surukkE* – Being present and explaining it elaborately, this cannot be stated briefly.
 </details>
 </details>
 </details>

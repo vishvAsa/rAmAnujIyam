@@ -257,31 +257,30 @@ illadum uLLadum alladu avan uru ellai il annalam pulgu paRRaRRE.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the glories of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is being approached.
+nammAzhwAr explains the glories of emperumAn who is being approached.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the distinct nature of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is worshipped after giving up worldly attachments.
+Subsequently, nammAzhwAr explains the distinct nature of emperumAn who is worshipped after giving up worldly attachments.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Same as [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Same as nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the most enjoyable nature of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is approached which is contrary to the not-so enjoyable nature and defective nature of worldly pleasures which are given up.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr explains the most enjoyable nature of emperumAn who is approached which is contrary to the not-so enjoyable nature and defective nature of worldly pleasures which are given up.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-illadhum – non-existing, due to constant transformation of the entity itself, [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (matter) is indicated using the word “asath”  
-uLLadhum – existing, due to unchanging nature, [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul) is indicated using the word “sath”  
+illadhum – non-existing, due to constant transformation of the entity itself, achith (matter) is indicated using the word “asath”  
+uLLadhum – existing, due to unchanging nature, chith (soul) is indicated using the word “sath”  
 alladhu – not,  different from  
 avan – his  
 uru – svarUpam (nature)  
@@ -293,94 +292,42 @@ pullu (pulgu) – approach him with devotion
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is distinct from [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentients) which are unchanging by nature and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentients) which constantly change into different forms. So, after giving up attachment towards other aspects, approach with devotion, such [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is filled with bliss.
+bhagavAn is distinct from chith (sentients) which are unchanging by nature and achith (insentients) which constantly change into different forms. So, after giving up attachment towards other aspects, approach with devotion, such bhagavAn who is filled with bliss.
 
 As “pullu” indicates abundance of friendliness, it highlights the loving nature of this devotion.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-If someone says “We can pursue [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only if he is distinct from and more glorious than the worldly pleasures which are to be given up”, AzhwAr explains to them that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is devoid of any defects, filled with all auspicious qualities, being distinct from [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and because of all of these, he is most enjoyable. Thus, give up attachment to these faulty aspects and approach him.
+If someone says “We can pursue bhagavAn only if he is distinct from and more glorious than the worldly pleasures which are to be given up”, AzhwAr explains to them that bhagavAn is devoid of any defects, filled with all auspicious qualities, being distinct from chith and achith and because of all of these, he is most enjoyable. Thus, give up attachment to these faulty aspects and approach him.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *illadhum* – non-existing – It is not said as non-existing because of
-  lack of pramANam (authentic explanation) of
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  or because of
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  being an  illusory aspect (as explained by adhvaitha/mAyAvAdha
-  philosophers). It is due to the fact that
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  is perishable (has total transformation of itself) that it is said as
-  “*illadhu*“.
-- *uLLadhum* – existing – due to the distinction from “*illadhu*“, i.e.,
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  does not change itself ever, it is called “*uLLadhu*“.
-- *illadhum uLLadhum* –
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  are explained as sath and asath in srIvishNu purANam “*yadhasthi
-  yannAsthi*” (existing and non-existing)  and thaiththirIya upanishadh
-  “*sathyanchcha anruthancha*” (truth and false). It can also be
-  explained as
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  which is the abode of
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which resides in
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  – in this context “*il*” in thamizh is explained as house and “*uL*”
-  is explained as “that which is inside”.
-- *alladhu avanuru* – his nature is different from
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  which is perishable and
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which becomes bound in
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  (body) and considers “I am enjoying, I am suffering, etc”.
-- ellaiyil annalam – Many pramANams are highlighted to explain
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  blissful nature. He is explained as such in thaiththirIya upanishath
-  “*Anandhamaya:*” (filled with bliss), thiruvAimozhi 1.1.2 “*uNar muzhu
-  nalam*” (filled with gyAnam and Anandham), srIvishNu purANam 6.5.84
-  “*samasthakalyANaguNAthmakOsau*” (naturally having all auspicious
-  qualities) etc.
-- pulgu – For one who fully knows the auspicious qualities,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is filled with such auspicious qualities is most enjoyable,
-  similar to embracing a beautiful woman for some one who is desiring
-  worldly pleasure.
-- paRRu aRRE – One should give up other attachments and then pursue
-  emperumAn. One cannot be “*iru karaiyan*” – i.e., one who holds on to
-  both vishayAntharam (worldly pleasures) and bhagavath vishayam
-  (devotion towards bhagavAn). As explained in thiruvAimozhi 7.2.7,
-  “*paRRilAr paRRa ninRAnE*“,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is pursued by the ones who have given up all attachments to
-  vishayAntharam (worldly pleasures) and sAdhanAntharam (other means to
-  attain him).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *illadhum* – non-existing – It is not said as non-existing because of lack of pramANam (authentic explanation) of achith or because of achith being an  illusory aspect (as explained by adhvaitha/mAyAvAdha philosophers). It is due to the fact that achith is perishable (has total transformation of itself) that it is said as “*illadhu*“.
+- *uLLadhum* – existing – due to the distinction from “*illadhu*“, i.e., chith does not change itself ever, it is called “*uLLadhu*“.
+- *illadhum uLLadhum* – chith and achith are explained as sath and asath in srIvishNu purANam “*yadhasthi yannAsthi*” (existing and non-existing)  and thaiththirIya upanishadh “*sathyanchcha anruthancha*” (truth and false). It can also be explained as achith which is the abode of AthmA and AthmA which resides in achith – in this context “*il*” in thamizh is explained as house and “*uL*” is explained as “that which is inside”.
+- *alladhu avanuru* – his nature is different from achith which is perishable and AthmA which becomes bound in achith (body) and considers “I am enjoying, I am suffering, etc”.
+- ellaiyil annalam – Many pramANams are highlighted to explain bhagavAn‘s blissful nature. He is explained as such in thaiththirIya upanishath “*Anandhamaya:*” (filled with bliss), thiruvAimozhi 1.1.2 “*uNar muzhu nalam*” (filled with gyAnam and Anandham), srIvishNu purANam 6.5.84 “*samasthakalyANaguNAthmakOsau*” (naturally having all auspicious qualities) etc.
+- pulgu – For one who fully knows the auspicious qualities, bhagavAn who is filled with such auspicious qualities is most enjoyable, similar to embracing a beautiful woman for some one who is desiring worldly pleasure.
+- paRRu aRRE – One should give up other attachments and then pursue emperumAn. One cannot be “*iru karaiyan*” – i.e., one who holds on to both vishayAntharam (worldly pleasures) and bhagavath vishayam (devotion towards bhagavAn). As explained in thiruvAimozhi 7.2.7, “*paRRilAr paRRa ninRAnE*“, bhagavAn is pursued by the ones who have given up all attachments to vishayAntharam (worldly pleasures) and sAdhanAntharam (other means to attain him).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the distinct nature of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is worshipped after giving up worldly attachments.
+Fourth pAsuram. nammAzhwAr explains the distinct nature of emperumAn who is worshipped after giving up worldly attachments.
 
 *illadhum uLLadhum alladhu avan uru*  
 *ellaiyil annalam pulgu paRRu aRRE*
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is distinct from [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentients) which are unchanging by nature and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentients) which constantly change into different forms. So, after giving up attachment towards other aspects, approach with devotion, such [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is filled with bliss.
+bhagavAn is distinct from chith (sentients) which are unchanging by nature and achith (insentients) which constantly change into different forms. So, after giving up attachment towards other aspects, approach with devotion, such bhagavAn who is filled with bliss.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

@@ -199,25 +199,24 @@ Pray come down, my Lord, for me to behold.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You being the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who descended to and mercifully rested in thirukkudandhai to be surrendered to by everyone and made me accept your lordship and made me not to survive without servitude towards you, should also appear in front of me to be seen by me”.
+In the ninth pAsuram, AzhwAr says “You being the sarvESvaran, who descended to and mercifully rested in thirukkudandhai to be surrendered to by everyone and made me accept your lordship and made me not to survive without servitude towards you, should also appear in front of me to be seen by me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who bestowed me acceptance towards you and enjoyed me to consider your divine feet as the goal for me, should show me your beautiful walk just as you showed the beautiful reclining posture”.
+Subsequently, AzhwAr says “You who bestowed me acceptance towards you and enjoyed me to consider your divine feet as the goal for me, should show me your beautiful walk just as you showed the beautiful reclining posture”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -263,93 +262,45 @@ vArAy – should come.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You being the lord, made me to accept by placing me at your divine feet with the knowledge of them being the means and the goal; you are the leader of the leaders of nithysUris such as anantha, garuda, vishvaksEna et al who are free from disturbances; you are the cause for everything; you are having a form which is greater than all; oh one who is resting in thirukkudandhai which is reached by most expensive, attractive precious gems which are spreading their radiance in all directions to be praised by the world which is removed of the shakiness due to doubt of difficulty  \[in attaining him\]! You should come for me to see. asaivu il ulagam – asaivu – the world that is swaying in the ocean of sorrow gets captivated in his beauty and praises him. It can also indicate the paramapadham which is unshakeable. Or the world can said to be praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is moving his divine body from left to right, while reclining.
+You being the lord, made me to accept by placing me at your divine feet with the knowledge of them being the means and the goal; you are the leader of the leaders of nithysUris such as anantha, garuda, vishvaksEna et al who are free from disturbances; you are the cause for everything; you are having a form which is greater than all; oh one who is resting in thirukkudandhai which is reached by most expensive, attractive precious gems which are spreading their radiance in all directions to be praised by the world which is removed of the shakiness due to doubt of difficulty  \[in attaining him\]! You should come for me to see. asaivu il ulagam – asaivu – the world that is swaying in the ocean of sorrow gets captivated in his beauty and praises him. It can also indicate the paramapadham which is unshakeable. Or the world can said to be praising emperumAn who is moving his divine body from left to right, while reclining.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *isaiviththu ennai* – Making me accept. Making me who was turning away
-  from you since long, accept in your service. While you can convince
-  me, who was unconvinced, why is it difficult for you who are already
-  favourable towards me, to help me \[now\]?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *isaiviththu ennai* – Making me accept. Making me who was turning away from you since long, accept in your service. While you can convince me, who was unconvinced, why is it difficult for you who are already favourable towards me, to help me \[now\]?
 - *ennai* – I who am lower than nithya samsAri (eternally bound soul).
-- *un thAzhiNaik kIzh iruththum* – Oh one who placed me at the divine
-  feet which are served by nithyasUris.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  can place me at his divine feet to remain peaceful instead of craving
-  for them \[due to not being there\]. Making
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) as his
-  pAdhukA (sandals), that is, SrI SatakOpam (SrI SatAri) as said in
-  periya thiruvandhAdhi 31 “*nizhalum adithARum AnOm*” (we became your
-  shadow and footprints). Like a small particle in a storm, AzhwAr was
-  previously as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum
-  viradham*” (leaving emperumAn by holding on to anything else).
-- *ammAnE* – While the benefit is for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  making him accept, due to his eternal relationship with AzhwAr.
-- *asaivil amarar thalaivar thalaivA* – There are amaras (immortal
-  persons) who have no disturbances. They are the nithyasUris. The
-  activities of SrI sEnApathi AzhwAn (vishvaksEnar) who is the leader of
-  nithyasUris, are also at emperumAn’s full disposal. Not having asaivu
-  means – the immortality of nithyasUris is unlike that of brahmA et al
-  which are dependent on others. That is, they are only immortal until
-  the mahA praLayam \[total deluge\]. Not having asaivu also means –
-  their knowledge being always expanded unlike that of dhEvathAs whose
-  knowledge expands/contracts.
-- *Adhip peru mUrththi* – One who is the cause for sustenance of
-  everyone. The supreme lord who is the cause of the universe. mUrththi
-  – svAmi (lord).
-- *thisai vil* … – He protected everyone; and instead of leaving it for
-  them to take care of the subsequent aspects, he himself descended to
-  take care of the subsequent aspects too. In thirukkudandhai, which is
-  reached by most expensive attractive  precious gems, the radiance of
-  those, spreading in all directions. vil – thEjas (radiance).
-- *asaivil ulagam paravak kidandhAy* – You mercifully rested to let the
-  world surrender unto you without any difficulty. To stop the shakiness
-  of the world which was due to the doubt of the difficulty in attaining
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  Alternative explanation – there is an unshakeable world, i.e.,
-  paramapadham. emperumAn rested here to facilitate the residents of
-  paramapadham too to approach him. Another explanation – asaivu –
-  changing posture from left side to right side. Seeing that, the world
-  praised you and you remained accepting such praises.
-- *kidandhAy kANa vArAyE* – I enjoyed your beautiful reclining posture,
-  and now please walk towards me to let me see your beautiful walking
-  posture.
-- *sezhu mA maNigaL sErum thirukkudandhai* – This is also explained as
-  “thirukkudandhai which is approached by purusharathnams (gem among
-  men) such as ArAvamudhAzhwAr
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself), [thirumazhsaip
-  pirAn](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) et
-  al”.
+- *un thAzhiNaik kIzh iruththum* – Oh one who placed me at the divine feet which are served by nithyasUris. emperumAn who can place me at his divine feet to remain peaceful instead of craving for them \[due to not being there\]. Making AzhwAr as his pAdhukA (sandals), that is, SrI SatakOpam (SrI SatAri) as said in periya thiruvandhAdhi 31 “*nizhalum adithARum AnOm*” (we became your shadow and footprints). Like a small particle in a storm, AzhwAr was previously as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum viradham*” (leaving emperumAn by holding on to anything else).
+- *ammAnE* – While the benefit is for AzhwAr, emperumAn is making him accept, due to his eternal relationship with AzhwAr.
+- *asaivil amarar thalaivar thalaivA* – There are amaras (immortal persons) who have no disturbances. They are the nithyasUris. The activities of SrI sEnApathi AzhwAn (vishvaksEnar) who is the leader of nithyasUris, are also at emperumAn’s full disposal. Not having asaivu means – the immortality of nithyasUris is unlike that of brahmA et al which are dependent on others. That is, they are only immortal until the mahA praLayam \[total deluge\]. Not having asaivu also means – their knowledge being always expanded unlike that of dhEvathAs whose knowledge expands/contracts.
+- *Adhip peru mUrththi* – One who is the cause for sustenance of everyone. The supreme lord who is the cause of the universe. mUrththi – svAmi (lord).
+- *thisai vil* … – He protected everyone; and instead of leaving it for them to take care of the subsequent aspects, he himself descended to take care of the subsequent aspects too. In thirukkudandhai, which is reached by most expensive attractive  precious gems, the radiance of those, spreading in all directions. vil – thEjas (radiance).
+- *asaivil ulagam paravak kidandhAy* – You mercifully rested to let the world surrender unto you without any difficulty. To stop the shakiness of the world which was due to the doubt of the difficulty in attaining emperumAn. Alternative explanation – there is an unshakeable world, i.e., paramapadham. emperumAn rested here to facilitate the residents of paramapadham too to approach him. Another explanation – asaivu – changing posture from left side to right side. Seeing that, the world praised you and you remained accepting such praises.
+- *kidandhAy kANa vArAyE* – I enjoyed your beautiful reclining posture, and now please walk towards me to let me see your beautiful walking posture.
+- *sezhu mA maNigaL sErum thirukkudandhai* – This is also explained as “thirukkudandhai which is approached by purusharathnams (gem among men) such as ArAvamudhAzhwAr (emperumAn himself), thirumazhsaip pirAn et al”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who bestowed me acceptance towards you and enjoyed me to consider your divine feet as the goal for me, should show me your beautiful walk just as you showed the beautiful reclining posture”.
+Ninth pAsuram. AzhwAr says “You who bestowed me acceptance towards you and enjoyed me to consider your divine feet as the goal for me, should show me your beautiful walk just as you showed the beautiful reclining posture”.
 
 *isaiviththennai un thALiNaik kIzh iruththum ammAnE*  
 *asaivil amarar thalaivar thalaivA Adhip perumUrththi!*  
 *thisai vil vIsum sezhu mA maNigaL sErum thirukkudandhai*  
 *asaivil ulagam paravak kidandhAy kANa vArAyE*
 
-You being the lord, made me to accept by placing me at your divine feet with the knowledge of their being the means and the goal; you are the leader of the leaders of nithysUris such as anantha, garuda, vishvaksEna et al who are free from disturbances; you are the cause for everything; you are having a form which is greater than all; oh one who is resting in thirukkudandhai which is reached by most expensive, attractive precious gems which are spreading their radiance in all directions to be praised by the world which is removed of the shakiness due to doubt of difficulty  \[in attaining him\]! You should come for me to see. asaivu il ulagam – asaivu – the world that is swaying in the ocean of sorrow gets captivated in his beauty and praises him. It can also indicate the paramapadham which is unshakable. Or the world can said to be praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is moving his divine body from left to right, while reclining.
+You being the lord, made me to accept by placing me at your divine feet with the knowledge of their being the means and the goal; you are the leader of the leaders of nithysUris such as anantha, garuda, vishvaksEna et al who are free from disturbances; you are the cause for everything; you are having a form which is greater than all; oh one who is resting in thirukkudandhai which is reached by most expensive, attractive precious gems which are spreading their radiance in all directions to be praised by the world which is removed of the shakiness due to doubt of difficulty  \[in attaining him\]! You should come for me to see. asaivu il ulagam – asaivu – the world that is swaying in the ocean of sorrow gets captivated in his beauty and praises him. It can also indicate the paramapadham which is unshakable. Or the world can said to be praising emperumAn who is moving his divine body from left to right, while reclining.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

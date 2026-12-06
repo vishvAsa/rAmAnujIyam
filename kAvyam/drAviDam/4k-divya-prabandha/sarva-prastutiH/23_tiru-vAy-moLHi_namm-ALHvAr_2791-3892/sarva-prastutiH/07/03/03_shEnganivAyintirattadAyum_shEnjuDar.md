@@ -174,24 +174,23 @@ With its fanfare of festivals unbroken, lost its reserve and refinement.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends ask “Is your act in line with our shyness and honour?” and she replies “after being captivated by his beauty, my heart lost all of those”.
+In the third pAsuram, parAnguSa nAyaki‘s friends ask “Is your act in line with our shyness and honour?” and she replies “after being captivated by his beauty, my heart lost all of those”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 Third pAsuram. Everyone except one of her friends withdraw themselves saying “this is not possible for us”; that one friend said “this is not good for us; should you not control your heart and sustain yourself?”, parAnguSa nAyaki replies “What can that heart do now? It has lost everything it had by being captivated by his beautiful limbs etc”.
 </details>
 
@@ -238,71 +237,31 @@ Oh friend who helped our union previously! My heart is plunged into emperumAn’
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 parAnguSa nAyaki is saying “*sengani vAyin thiRaththadhAyum, senjudar nIL mudith thAzhndhadhAyum, sangodu chakkaram kaNdugandhum, thAmaraik kaNgaLukku aRRuth thIrndhum – nenju nANum niRaiyum izhandhadhu kAN!*“. A muni (sage) named Saubhari, with his special power, assumed fifty forms. The one with whom she united, could do a lot more than that. Just as emperumAn could fully pervade every entity, her heart too could be captivated individually in his every limb. \[Alternative explanation\] The multifarious forms acquired during experience with bhagavAn as said in chAndhOgya upanishath “*sa EkadhA bhavathi thridhA bhavathi*” (he assumes one form, three forms and so on), is happening to the heart in separation.
 
-- *sem kani vAyin thiRaththadhAyum* –  Being captivated in the divine
-  lips which are trying to say “Whether I am away from you in separation
-  or present in your vicinity, am I not your belonging?” That too she is
-  not even going into in-depth experience of the divine lips \[just
-  seeing the lips from outside is captivating her\].
-- *vAyin thiRaththadhAyum* – Is this experience not as big as
-  mahAbhAratham?
-- *sem sudar …* – When emperumAn spoke about the separation and stood a
-  few steps away from her, she saw the divine crown which is
-  highlighting his supremacy, revealing that he is the lord of both
-  nithya vibhUthi and leelA vibhUthi (spiritual and material realms),
-  and fell flat on the ground and held his divine feet.
-- *sangodu …* – She then saw the AzhwArs (Sanka and chakra) which are
-  the tools for him to eliminate the enemies when in separation, and
-  which are so beautiful not to take our eyes off them, and became
-  joyful.
-- *thAmaraik kaNgaLukkaRRuth thIrndhum* – If one escapes for his words
-  “*thavAsmi*” (I am yours), he/she will be captivated by his eyes; she
-  became totally existing for him for those eyes. While separating from
-  her, he glanced at her in such a manner that she was uplifted, to not
-  exist for anyone else. Just as emperumAn assumed eight forms \[being
-  the antharyAmi for dhEvas, asuras, vAsuki (the serpent) and manthara
-  (the mountain); kUrmam (tortoise), antharikshAvathAram (the form which
-  appeared on top), upEndhram and the form which held the mountain from
-  falling off), \] while churning the ocean, her heart took several
-  forms to experience emperumAn’s different features. All his abilities
-  can occur for her heart too.
-- *thingaLum nALum …* – While festivals are celebrated on a daily basis
-  in the desirable abode, would the heart remain with us in suffering!
-  \[the abode\] where monthly festivals and daily festivals never stop.
-- *vIRRirundha nangaL pirAnukku* – The benefactor who is manifesting
-  such benevolent presence to us. parathvam (his presence in
-  paramapadham) is for nithyasUris and mukthAthmAs; vyUham (his presence
-  in kshIrAbdhi) is for for those who are comparable to mukthAthmAs;
-  vibhavam (his incarnations such as SrI rAma, krishNa et al) is for the
-  virtuous ones; but this archAvathAram is for the samsAris who have
-  committed sins.
-- *en nenjam* – His favours, beauty etc are like diamond-melters \[which
-  can melt my heart which is hard like diamond\]. \[Oh friend!\] You
-  know the hard nature of my heart. Both the heart and he are perfectly
-  aligned \[he is attached to the devotees, it is attached to him\].
-- *nangaL pirAnukku en nenjam* – as said in SrI rAmAyaNam sundhara
-  kANdam 16.15 “*rAghavOrhathivaidhEhIm*” (SrI rAma who matches sIthA).
-- *thOzhI* – You can understand the hardness of my heart, and now you
-  too are siding with him.
-- *nANum niRaiyum izhandhadhuvE* – Is there anything which it has not
-  lost? See what happened by his separation for a fraction of a moment!
-  I lost myself; mothers and friends lost me; my heart lost its shyness
-  and obedience.
+- *sem kani vAyin thiRaththadhAyum* –  Being captivated in the divine lips which are trying to say “Whether I am away from you in separation or present in your vicinity, am I not your belonging?” That too she is not even going into in-depth experience of the divine lips \[just seeing the lips from outside is captivating her\].
+- *vAyin thiRaththadhAyum* – Is this experience not as big as mahAbhAratham?
+- *sem sudar …* – When emperumAn spoke about the separation and stood a few steps away from her, she saw the divine crown which is highlighting his supremacy, revealing that he is the lord of both nithya vibhUthi and leelA vibhUthi (spiritual and material realms), and fell flat on the ground and held his divine feet.
+- *sangodu …* – She then saw the AzhwArs (Sanka and chakra) which are the tools for him to eliminate the enemies when in separation, and which are so beautiful not to take our eyes off them, and became joyful.
+- *thAmaraik kaNgaLukkaRRuth thIrndhum* – If one escapes for his words “*thavAsmi*” (I am yours), he/she will be captivated by his eyes; she became totally existing for him for those eyes. While separating from her, he glanced at her in such a manner that she was uplifted, to not exist for anyone else. Just as emperumAn assumed eight forms \[being the antharyAmi for dhEvas, asuras, vAsuki (the serpent) and manthara (the mountain); kUrmam (tortoise), antharikshAvathAram (the form which appeared on top), upEndhram and the form which held the mountain from falling off), \] while churning the ocean, her heart took several forms to experience emperumAn’s different features. All his abilities can occur for her heart too.
+- *thingaLum nALum …* – While festivals are celebrated on a daily basis in the desirable abode, would the heart remain with us in suffering! \[the abode\] where monthly festivals and daily festivals never stop.
+- *vIRRirundha nangaL pirAnukku* – The benefactor who is manifesting such benevolent presence to us. parathvam (his presence in paramapadham) is for nithyasUris and mukthAthmAs; vyUham (his presence in kshIrAbdhi) is for for those who are comparable to mukthAthmAs; vibhavam (his incarnations such as SrI rAma, krishNa et al) is for the virtuous ones; but this archAvathAram is for the samsAris who have committed sins.
+- *en nenjam* – His favours, beauty etc are like diamond-melters \[which can melt my heart which is hard like diamond\]. \[Oh friend!\] You know the hard nature of my heart. Both the heart and he are perfectly aligned \[he is attached to the devotees, it is attached to him\].
+- *nangaL pirAnukku en nenjam* – as said in SrI rAmAyaNam sundhara kANdam 16.15 “*rAghavOrhathivaidhEhIm*” (SrI rAma who matches sIthA).
+- *thOzhI* – You can understand the hardness of my heart, and now you too are siding with him.
+- *nANum niRaiyum izhandhadhuvE* – Is there anything which it has not lost? See what happened by his separation for a fraction of a moment! I lost myself; mothers and friends lost me; my heart lost its shyness and obedience.
 </details>
 </details>
 </details>

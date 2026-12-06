@@ -174,25 +174,24 @@ The sins committed by the sense-buried affect generations, back and forth, c.f. 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Mercifully see that I am not tormented by the senses which lead me to sins which will destroy me along with others who are related to me”.
+In the ninth pAsuram, AzhwAr says “Mercifully see that I am not tormented by the senses which lead me to sins which will destroy me along with others who are related to me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -229,53 +228,30 @@ thandhu aruL kaNdAy – kindly bestow
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) created all worlds starting with the earth, and many immovable and movable objects in those world in the beginning; oh one who is manifesting simplicity of appearing as krishNa to me, who is enjoyable by me and who is having infinitely radiant form! The five senses are capable of pushing one into the deep pit of strong sensual pleasures which are having the cruelty of burning sins which will destroy one along with his whole clan starting with the primary ancestor; you should kindly bestow the strength to finish those senses along with the evil inclination which is the cause for one’s strength \[for such sins\]. Here valam indicates his mercy which is very strong.
+emperumAn created all worlds starting with the earth, and many immovable and movable objects in those world in the beginning; oh one who is manifesting simplicity of appearing as krishNa to me, who is enjoyable by me and who is having infinitely radiant form! The five senses are capable of pushing one into the deep pit of strong sensual pleasures which are having the cruelty of burning sins which will destroy one along with his whole clan starting with the primary ancestor; you should kindly bestow the strength to finish those senses along with the evil inclination which is the cause for one’s strength \[for such sins\]. Here valam indicates his mercy which is very strong.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kula mudhal* … – Nurturing sins which not only cause harm to self but also to the whole clan, being cruel where there is no end to the experience, being a very strong pit – the senses which are strong, and which will push us into the pit of worldly pleasures from which it is impossible to come out. mAlyavAn advised rAvaNa in SrI rAmAyaNam yudhdha kANdam “*nahi dharma virudhdhEShu bahvapAyEshu karmasu \| mUlakAdhishu sajjanthE budhdhimanthO bhavadhvidhA: \|\|*” – Wise men like you would not engage in acts which are forbidden, which are having danger which is beyond what is explained as the result, which will uproot the whole clan!
+- *valamudhal kedukkum varamE thandhu aruL kaNdAy* – You should bestow your mercy which will eliminate their strength in the early stages itself.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+emperumAn asks “Can I do all of that by myself?” and AzhwAr replies
 
-- *kula mudhal* … – Nurturing sins which not only cause harm to self but
-  also to the whole clan, being cruel where there is no end to the
-  experience, being a very strong pit – the senses which are strong, and
-  which will push us into the pit of worldly pleasures from which it is
-  impossible to come out. mAlyavAn advised rAvaNa in SrI rAmAyaNam
-  yudhdha kANdam “*nahi dharma virudhdhEShu bahvapAyEshu karmasu \|
-  mUlakAdhishu sajjanthE budhdhimanthO bhavadhvidhA: \|\|*” – Wise men
-  like you would not engage in acts which are forbidden, which are
-  having danger which is beyond what is explained as the result, which
-  will uproot the whole clan!
-- *valamudhal kedukkum varamE thandhu aruL kaNdAy* – You should bestow
-  your mercy which will eliminate their strength in the early stages
-  itself.
-
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Can I do all of that by myself?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
-
-- *nilamudhal …* – Who assisted you when you created the universe etc?
-  \[No one\]. Isn’t the liberation \[of souls\] the purpose of creation?
-  Would you not want to have that purpose accomplished? You created the
-  immovable and movable entities in the earth and other worlds in the
-  beginning.
-- *(ini maRRum) en kaNNA, en param sudarE!* – Not only being common
-  protector for all, you specifically incarnated as krishNa as an
-  obedient person towards me and oh one who manifested your beautiful
-  form to me! Oh one who let me enjoy the beautiful form which is
-  enjoyed by all the residents of paramapadham! For you who created what
-  was destroyed \[previously in deluge\], is it difficult to manifest
-  your auspicious qualities to me who is already existing?
+- *nilamudhal …* – Who assisted you when you created the universe etc? \[No one\]. Isn’t the liberation \[of souls\] the purpose of creation? Would you not want to have that purpose accomplished? You created the immovable and movable entities in the earth and other worlds in the beginning.
+- *(ini maRRum) en kaNNA, en param sudarE!* – Not only being common protector for all, you specifically incarnated as krishNa as an obedient person towards me and oh one who manifested your beautiful form to me! Oh one who let me enjoy the beautiful form which is enjoyed by all the residents of paramapadham! For you who created what was destroyed \[previously in deluge\], is it difficult to manifest your auspicious qualities to me who is already existing?
 </details>
 </details>
 </details>

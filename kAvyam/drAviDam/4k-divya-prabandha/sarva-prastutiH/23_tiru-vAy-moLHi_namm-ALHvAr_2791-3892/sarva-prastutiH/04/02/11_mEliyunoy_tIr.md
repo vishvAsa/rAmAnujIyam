@@ -281,25 +281,24 @@ This end-stanza spells out the benefit accruing to those who are conversant with
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who are well versed in this decad, among the thousand pAsurams, mercifully spoken by him on the divine feet of krishNa, who united with him to relieve him of his unbearable anguish, will be comparable to *ayarvaRum amarargaL* (nithyasUris – eternal residents of paramapadham).
+In the end – AzhwAr says that those who are well versed in this decad, among the thousand pAsurams, mercifully spoken by him on the divine feet of krishNa, who united with him to relieve him of his unbearable anguish, will be comparable to *ayarvaRum amarargaL* (nithyasUris – eternal residents of paramapadham).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, AzhwAr mercifully says “those who learn this decad will attain the result of uniting with nithyasUris”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eleventh pAsuram. In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who can recite this decad, will become comparable to nithyasUris”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eleventh pAsuram. In the end – AzhwAr says “Those who can recite this decad, will become comparable to nithyasUris”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -313,8 +312,8 @@ kazhalgaL mEl – on the divine feet
 mali – well developed (persevering even in separation)  
 pugazh – having fame  
 vaN – laudable  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 sol – mercifully spoke  
 oli – glorious  
 pugazh – completeness of all attributes  
@@ -335,66 +334,34 @@ nammAzhwAr, the leader of the laudable AzhwArthirunagari, mercifully spoke thous
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *meliyum nOy thIrkkum* – Mother withdraws her support thinking that it will “weaken” her daughter \[Mother’s words stop after “*meliyum*” – after that it is AzhwAr‘s words in his natural mood\], but the \[real\] owner (emperumAn) will not abandon \[his property\]. periya thirumozhi 8.9.7 “*peRRAr peRRozhindhAr*” (My parents gave birth to me and abandoned me subsequently) etc.
+- *nam kaNNan* – It is well established in sacred texts that emperumAn will come for help whenever there is danger as said in SrI bhAgavatham kANdam 10 “*thAsAmArAvirabhUch chauri:*” (krishNa arrived amidst the cowherd girls with a smiling beautiful lotus like face and yellow garment like a cupid for cupid himself). On the divine feet of krishNa who can cure the disease of separation which is the cause for her weakened state.
+- *mali pugazh …* – The glory acquired by AzhwAr due to longing for emperumAn as in “I want to experience his forms which are from distant place/time”. Mercifully spoken by such glorious AzhwAr.
+- *oli pugazh Ayiraththu ippaththum vallavar* – Those who can recite this decad which expressively explains the auspicious qualities of emperumAn who caused such longing in AzhwAr and who also drove away such longing without a trace by accepting AzhwAr.
+- *mali pugazh vAnarkku Avar naRkOvaiyE* – \[It is not that AzhwAr becomes comparable to nithyasUris, instead\] They will become comparable to AzhwAr. nithyasUris long for bhagavAn while eternally/fully enjoying him \[desiring for more such experience\]; AzhwAr longs for bhagavAn in the abode where people have no such longing in separation of bhagavAn; so, “longing for bhagavAn” is common for both nithyasUris and AzhwAr – thus they both are comparable.
+- *naR kOvai Avar* – He will be a good combination with *vAnavar* \[i.e., AzhwAr will fit in perfectly among nithyasUris\].
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *meliyum nOy thIrkkum* – Mother withdraws her support thinking that it
-  will “weaken” her daughter \[Mother’s words stop after “*meliyum*” –
-  after that it is
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s words in
-  his natural mood\], but the \[real\] owner
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  will not abandon \[his property\]. periya thirumozhi 8.9.7 “*peRRAr
-  peRRozhindhAr*” (My parents gave birth to me and abandoned me
-  subsequently) etc.
-- *nam kaNNan* – It is well established in sacred texts that emperumAn
-  will come for help whenever there is danger as said in SrI bhAgavatham
-  kANdam 10 “*thAsAmArAvirabhUch chauri:*” (krishNa arrived amidst the
-  cowherd girls with a smiling beautiful lotus like face and yellow
-  garment like a cupid for cupid himself). On the divine feet of krishNa
-  who can cure the disease of separation which is the cause for her
-  weakened state.
-- *mali pugazh …* – The glory acquired by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) due to
-  longing for emperumAn as in “I want to experience his forms which are
-  from distant place/time”. Mercifully spoken by such glorious AzhwAr.
-- *oli pugazh Ayiraththu ippaththum vallavar* – Those who can recite
-  this decad which expressively explains the auspicious qualities of
-  emperumAn who caused such longing in
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and who also
-  drove away such longing without a trace by accepting AzhwAr.
-- *mali pugazh vAnarkku Avar naRkOvaiyE* – \[It is not that AzhwAr
-  becomes comparable to nithyasUris, instead\] They will become
-  comparable to AzhwAr. nithyasUris long for
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  while eternally/fully enjoying him \[desiring for more such
-  experience\]; AzhwAr longs for bhagavAn in the abode where people have
-  no such longing in separation of bhagavAn; so, “longing for bhagavAn”
-  is common for both nithyasUris and AzhwAr – thus they both are
-  comparable.
-- *naR kOvai Avar* – He will be a good combination with *vAnavar*
-  \[i.e., AzhwAr will fit in perfectly among nithyasUris\].
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

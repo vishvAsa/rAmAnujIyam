@@ -165,25 +165,24 @@ Bound by stately walls which lovely banners decorate.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the nithyasUris come forward and welcome the SrIvaishNavas beyond the material realm and outside the boundary of paramapadham.
+In the eighth pAsuram, AzhwAr explains how the nithyasUris come forward and welcome the SrIvaishNavas beyond the material realm and outside the boundary of paramapadham.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,57 +213,28 @@ nithyasUris having similar form, with crown etc, to ISvara, came forward and wel
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kudi adiyAr …* – nithyasUris revere these SrIvaishNavas as they have
-  submitted themselves along with their clan to emperumAn having been
-  captivated by his simplicity. Previously, AzhwAr said “*kudandhai
-  engOvalan kudiyadiyAr*” (the devotees for generations, for krishNa who
-  is in thirukkudandhai); here he says “*kudiyadiyAr ivar gOvindhan
-  thanakku*“. They praise them saying “They are surrendered to
-  emperumAn’s vibhavAvathArams (incarnations); they are surrendered to
-  emperumAn’s archAvathArams (deity forms)”.
-- *mudi udai vAnavar* – nithyasUris, who are as respectable as emperumAn
-  himself, are showing their reverence towards these SrIvaishNavas. If
-  the crowns of emperumAn and nithyasUris appear the same, what is the
-  difference then? He is crowned for protecting others; nithyasUris are
-  crowned for their servitude.
-- *muRai muRai edhir koLLa* – Welcoming in a fitting manner. As said in
-  purusha sUktham “*yathra pUrvE sAdhyA:*” (where the elders and
-  desirable ones are present) and in [thiruvAimozhi
-  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
-  “*adiyAr kuzhAngaLai*” (the groups of nithyasUris), they are desirable
-  to those who desire for them.
-- *kodi …* – They reached the divine tower at the entrance of the tall
-  fort which is a boundary for the paramapadham and which is decorated
-  with flags, looking forward to the arrival of the SrIvaishNavas.
-- *vadivu udai mAdhavan* – As said in the case of SrI vasudhEva and
-  dhEvakip pirAtti after krishNa killed krishNa as said in SrIvishNu
-  purANam 5.20.52 “*yuvEva vasudhEvObhUth*” (vasudhEva lost his old-age
-  and became a youth again) and in the case of chakravarthi (emperor,
-  dhaSaratha) who saw perumAL (SrI rAma) as said in SrI rAmAyaNam
-  ayOdhyA kANdam 12.105 “*punaryuvEva*” (dhaSaratha regained his youth
-  again) – Sriya:pathi (lord of SrI mahAlakshmi) acquired a more
-  youthful form due to the joy of their (SrIvaishNavas) arrival; to
-  enter into such emperumAn’s paramapadham. As he heard about their
-  arrival, his form and pirAtti’s form acquired freshness.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kudi adiyAr …* – nithyasUris revere these SrIvaishNavas as they have submitted themselves along with their clan to emperumAn having been captivated by his simplicity. Previously, AzhwAr said “*kudandhai engOvalan kudiyadiyAr*” (the devotees for generations, for krishNa who is in thirukkudandhai); here he says “*kudiyadiyAr ivar gOvindhan thanakku*“. They praise them saying “They are surrendered to emperumAn’s vibhavAvathArams (incarnations); they are surrendered to emperumAn’s archAvathArams (deity forms)”.
+- *mudi udai vAnavar* – nithyasUris, who are as respectable as emperumAn himself, are showing their reverence towards these SrIvaishNavas. If the crowns of emperumAn and nithyasUris appear the same, what is the difference then? He is crowned for protecting others; nithyasUris are crowned for their servitude.
+- *muRai muRai edhir koLLa* – Welcoming in a fitting manner. As said in purusha sUktham “*yathra pUrvE sAdhyA:*” (where the elders and desirable ones are present) and in thiruvAimozhi 2.3.10 “*adiyAr kuzhAngaLai*” (the groups of nithyasUris), they are desirable to those who desire for them.
+- *kodi …* – They reached the divine tower at the entrance of the tall fort which is a boundary for the paramapadham and which is decorated with flags, looking forward to the arrival of the SrIvaishNavas.
+- *vadivu udai mAdhavan* – As said in the case of SrI vasudhEva and dhEvakip pirAtti after krishNa killed krishNa as said in SrIvishNu purANam 5.20.52 “*yuvEva vasudhEvObhUth*” (vasudhEva lost his old-age and became a youth again) and in the case of chakravarthi (emperor, dhaSaratha) who saw perumAL (SrI rAma) as said in SrI rAmAyaNam ayOdhyA kANdam 12.105 “*punaryuvEva*” (dhaSaratha regained his youth again) – Sriya:pathi (lord of SrI mahAlakshmi) acquired a more youthful form due to the joy of their (SrIvaishNavas) arrival; to enter into such emperumAn’s paramapadham. As he heard about their arrival, his form and pirAtti’s form acquired freshness.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the nithyasUris come forward and welcome the SrIvaishNavas beyond the material realm and outside the boundary of paramapadham.
+Eighth pAsuram. AzhwAr explains how the nithyasUris come forward and welcome the SrIvaishNavas beyond the material realm and outside the boundary of paramapadham.
 
 *kudiyadiyAr ivar gOvindhan thanakkenRu*  
 *mudiyudai vAnavar muRai muRai edhirkoLLak  

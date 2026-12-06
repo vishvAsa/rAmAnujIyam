@@ -230,25 +230,24 @@ As a matter of fact, Śiva who was immensely pleased with Mārkaṇḍeya’s de
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In eighth pAsuram, when asked “Did mArkaNdEya rishi not pray to rudhra and achieved his desire?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There, rudhra was only doing purushakAram (recommendation). It was [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully bestowed his desired goal”.
+In eighth pAsuram, when asked “Did mArkaNdEya rishi not pray to rudhra and achieved his desire?”, AzhwAr says “There, rudhra was only doing purushakAram (recommendation). It was emperumAn who mercifully bestowed his desired goal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “even for other dhEvathAs, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who gives them the ability to fulfll the desires of those who pray to them”, through the example of rudhra fulfilling the desires of mArkaNdEya, through the mercy of ISvara ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+Subsequently, AzhwAr explains “even for other dhEvathAs, emperumAn is the one who gives them the ability to fulfll the desires of those who pray to them”, through the example of rudhra fulfilling the desires of mArkaNdEya, through the mercy of ISvara (bhagavAn).
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram. When said “Though these principles are understood, mArkaNdEya et al got their desires fulfilled by approaching other dhEvathAs”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Would you like to hear, how that happened?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. When said “Though these principles are understood, mArkaNdEya et al got their desires fulfilled by approaching other dhEvathAs”, AzhwAr says “Would you like to hear, how that happened?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,7 +261,7 @@ avanai – famous through purANams
 nakkan – known as nagna (naked) due to being dhigambara (having the directions as garments)  
 pirAnum – benefactor (for helping his devotee defeat death and become immortal)  
 anRu – during praLaya (deluge)  
-uyyak koNdadhu – rescued and made him a devotee of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his upliftment  
+uyyak koNdadhu – rescued and made him a devotee of bhagavAn for his upliftment  
 nArAyaNan – nArAyaNa (who is the antharAthmA)  
 aruLE – by the mercy (of making rudhra to be the benefactor for mArkaNdEya);
 
@@ -272,7 +271,7 @@ alar – blossoming flower
 thadam – vast  
 thAzhai – leaves  
 vEli – having a protective layer  
-thirukkurugUr adhanul – standing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+thirukkurugUr adhanul – standing in AzhwArthirunagari  
 mikka – being greater than all  
 Adhi – natural cause  
 pirAn – great benefactor  
@@ -283,83 +282,47 @@ viLambudhir – speaking?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-rudhra, the benefactor, who is known as nagna, due to being dhigambara, during praLaya, rescued mArkaNdEya who is famously known through purANams and entered by servitude and seen him in front, and made mArkaNdEya a devotee of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his upliftment by the mercy of nArAyaNa; thus, while [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, the natural cause and the great benefactor is standing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which has a protective layer of blossoming flowers with the complexion of a crane \[white colour\] and vast leaves, which other dhEvathA who is with expectation, are you speaking about?
+rudhra, the benefactor, who is known as nagna, due to being dhigambara, during praLaya, rescued mArkaNdEya who is famously known through purANams and entered by servitude and seen him in front, and made mArkaNdEya a devotee of bhagavAn for his upliftment by the mercy of nArAyaNa; thus, while emperumAn who is greater than all, the natural cause and the great benefactor is standing in AzhwArthirunagari which has a protective layer of blossoming flowers with the complexion of a crane \[white colour\] and vast leaves, which other dhEvathA who is with expectation, are you speaking about?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pukku adimaiyinAl* – Entering with servitude. He did not enter as
-  “the servitor of
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“;
-  but entered as “the servitor of rudhra”.
-- *thannaik kaNda* – He did not lose anything by not seeing rudhra as
-  such.
-- *pukku* … – Neither there is loss due to the target of surrender
-  \[rudhra\]; nor there is any loss due to not seeing.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pukku adimaiyinAl* – Entering with servitude. He did not enter as “the servitor of sarvESvara“; but entered as “the servitor of rudhra”.
+- *thannaik kaNda* – He did not lose anything by not seeing rudhra as such.
+- *pukku* … – Neither there is loss due to the target of surrender \[rudhra\]; nor there is any loss due to not seeing.
 - *mArkaNdEyan avanai* – one who is known as mArkaNdEya.
-- *nakka pirAn* – nakkan means nagna. He is known as pirAn (benefactor)
-  since he helps his followers and since he bestows knowledge. Since
-  “nArAyaNa” is highlighted subsequently, it is said that rudhra pointed
-  mArkaNdEya towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine feet saying “when it comes to being a servitor, there is no
-  distinction between you and me”.
+- *nakka pirAn* – nakkan means nagna. He is known as pirAn (benefactor) since he helps his followers and since he bestows knowledge. Since “nArAyaNa” is highlighted subsequently, it is said that rudhra pointed mArkaNdEya towards emperumAn‘s divine feet saying “when it comes to being a servitor, there is no distinction between you and me”.
 - *uyyak koNdadhu* – rescued when in danger.
-- *nArAyaNan aruLE* – rudhra said to mArkaNdEya “You served me for many
-  days; that should not become useless. I also got this position by
-  surrendering unto emperumAn. Now, feeding you means giving you advice
-  on from where you can get food \[i.e., desires fulfilled\] \[when a
-  hungry person knocks on someone’s door and if he does not have food
-  but is caring/courteous, he will direct the hungry person to the house
-  where food is given\]” and lead him to sarvESvaran. “*aruL*” (mercy)
-  should be read as “*aruLAlE*” (by the mercy); also explained as –
-  rudhra protected him by making him receive the mercy of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *kokkalar* … – [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
-  which is having flowers which are having the white complexion of crane
-  and the vast leaves as a protective layer. This is the nature of the
-  land \[very pure and vast\].
-- *mikka Adhip pirAn niRka* – While emperumAn who is greater than all
-  and the cause of the universe is standing.
-- *mikka* – Glorified greatly but having shortcomings while approached –
-  unlike this. \[Explained further\] After accepting service for a long
-  time, when it is time to bestow the goal, not having to lead to some
-  one else \[like rudhra had to do\].
-- *maRRaith theyvam viLambudhirE* – You are highlighting one among the
-  many prakArams (forms) as ISvara
-  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\];
-  oh losers! while nothing which is not his prakAra can even exist, you
-  are highlighting such prakAra as prakAri (substratum – bhagavAn) and
-  are looking nonsensical.
-- *viLAmbudhirE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels that
-  these dhEvathAs are not even qualified to be discussed about.
+- *nArAyaNan aruLE* – rudhra said to mArkaNdEya “You served me for many days; that should not become useless. I also got this position by surrendering unto emperumAn. Now, feeding you means giving you advice on from where you can get food \[i.e., desires fulfilled\] \[when a hungry person knocks on someone’s door and if he does not have food but is caring/courteous, he will direct the hungry person to the house where food is given\]” and lead him to sarvESvaran. “*aruL*” (mercy) should be read as “*aruLAlE*” (by the mercy); also explained as – rudhra protected him by making him receive the mercy of emperumAn.
+- *kokkalar* … – AzhwArthirunagari which is having flowers which are having the white complexion of crane and the vast leaves as a protective layer. This is the nature of the land \[very pure and vast\].
+- *mikka Adhip pirAn niRka* – While emperumAn who is greater than all and the cause of the universe is standing.
+- *mikka* – Glorified greatly but having shortcomings while approached – unlike this. \[Explained further\] After accepting service for a long time, when it is time to bestow the goal, not having to lead to some one else \[like rudhra had to do\].
+- *maRRaith theyvam viLambudhirE* – You are highlighting one among the many prakArams (forms) as ISvara \[bhagavAn\]; oh losers! while nothing which is not his prakAra can even exist, you are highlighting such prakAra as prakAri (substratum – bhagavAn) and are looking nonsensical.
+- *viLAmbudhirE* – AzhwAr feels that these dhEvathAs are not even qualified to be discussed about.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “even for other dhEvathAs, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who gives the ability to fulfll the desires of those who pray to them”, through the example of rudhra fulfilling the desires of mArkaNdEya, through the mercy of ISvara ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+Eighth pAsuram. AzhwAr explains “even for other dhEvathAs, emperumAn is the one who gives the ability to fulfll the desires of those who pray to them”, through the example of rudhra fulfilling the desires of mArkaNdEya, through the mercy of ISvara (bhagavAn).
 
 *pukkadimaiyinAl thannaik kaNda mArkaNdEyan avanai*  
 *nakka pirAnum anRuyyak koNdadhu nArAyaNan aruLE*  
 *kokkalar thadam thAzhai vElith thirukkurugUr adhanuL*  
 *mikka AdhippirAn niRka maRRaith theyvam viLambudhirE*
 
-rudhra, the benefactor, who is known as nagna, due to being dhigambara, during praLaya, rescued mArkaNdEya who is famously known through purANams, who  entered by servitude to rudhra and saw him directly, and made that mArkaNdEya as a  devotee of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his uplift by the mercy of nArAyaNa; thus, while [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, the natural cause and the great benefactor is standing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which has a protective layer of blossoming flowers with the complexion of a crane \[white colour\] and vast leaves, which other dhEvathA who is with expectation, are you speaking about?
+rudhra, the benefactor, who is known as nagna, due to being dhigambara, during praLaya, rescued mArkaNdEya who is famously known through purANams, who  entered by servitude to rudhra and saw him directly, and made that mArkaNdEya as a  devotee of bhagavAn for his uplift by the mercy of nArAyaNa; thus, while emperumAn who is greater than all, the natural cause and the great benefactor is standing in AzhwArthirunagari which has a protective layer of blossoming flowers with the complexion of a crane \[white colour\] and vast leaves, which other dhEvathA who is with expectation, are you speaking about?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

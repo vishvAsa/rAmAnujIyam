@@ -58,59 +58,45 @@ The Lord did not present Himself before the Āḻvār in spite of the errands ru
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the ninth decad – Seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s great urge to unite with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) through a messenger, emperumAn tries to pacify AzhwAr with his sarvAthma bhAvam (omnipresence); but since that is not visible to AzhwAr, desiring to see emperumAn with his distinguished form like arjuna who desired to see the viSvarUpam (universal form), he highlights the following aspects:
+In the ninth decad – Seeing AzhwAr‘s great urge to unite with emperumAn through a messenger, emperumAn tries to pacify AzhwAr with his sarvAthma bhAvam (omnipresence); but since that is not visible to AzhwAr, desiring to see emperumAn with his distinguished form like arjuna who desired to see the viSvarUpam (universal form), he highlights the following aspects:
 
-1.  his being with enjoyable symbols, which is the cause for AzhwAr’s
-    desire to see him  
-2.  his great ability to manifest his beauty and make one exist totally
-    for him 3.  his absolute protectiveness 4.  his ability to eliminate even the strongest enemies 5.  his five different states starting with param (supreme form in
-    paramapadham) 6.  his union with all entities 7.  his all pervading nature 8.  his having divine form 9.  his ability to control the enemies 10. his greatly distinguished nature
+1.  his being with enjoyable symbols, which is the cause for AzhwAr’s desire to see him  
+2.  his great ability to manifest his beauty and make one exist totally for him 3.  his absolute protectiveness 4.  his ability to eliminate even the strongest enemies 5.  his five different states starting with param (supreme form in paramapadham) 6.  his union with all entities 7.  his all pervading nature 8.  his having divine form 9.  his ability to control the enemies 10. his greatly distinguished nature
 
-Meditating upon these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), due to great desire, calls out with great urge “You who have such qualities, should mercifully manifest your form so that I can see it”. For one who is set out to surrender \[to emperumAn\], this urge triggered by the desire in the goal, is the qualification.
+Meditating upon these aspects, AzhwAr, due to great desire, calls out with great urge “You who have such qualities, should mercifully manifest your form so that I can see it”. For one who is set out to surrender \[to emperumAn\], this urge triggered by the desire in the goal, is the qualification.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-AzhwAr requested the birds to go as his messenger in “*enguch chenRAgilum kaNdu*” (wherever you see him) and in “*vAnavar kOnaik kaNdu*” (seeing the leader of residents of paramapadham); he made them melt and not go (as messenger) by his sorrowful cry; when it is said that the achEthanas (insentient entities) will feel sorry as in [thiruvAimozhi 6.5.9](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-9-irangi-nalthorum/) “*marangaLum irangum*“, there is no question of birds who have a little bit of consciousness, not melting; when AzhwAr said in [thiruvAimozhi 6.8.11](https://divyaprabandham.koyil.org/index.php/2018/05/thiruvaimozhi-6-8-11-marrangal/) “*URRinkaN nuN maNal pOl urugA niRpar nIrAyE*“, that did not exclude the birds who were ready to go as messengers. Now, there is no one to carry his message in his close proximity. Seeing “as the achEthanas are also melting, would paramachEthanan (supreme lord) not melt?’, AzhwAr tries to bring emperumAn by crying out loud. While he has the sorrowful cry, does he need anyone else to go as messenger? He is crying out so loud that emperumAn cannot sustain himself in paramapadham which is said as “*kalangAp perunagaram*” (the great town where there is disturbance) and will rush towards him. For the messengers, there are limitations in their feet or wings; but there is no limitation for his throat! Just as sIthAp pirAtti’s prison time \[in lankA\] cannot be cited a reason, AzhwAr’s suffering also cannot be cited with a reason. Just as sIthAp pirAtti’s stay in lankA is for the benefit of others, his suffering is also for the benefit of others. As SrI vAlmIkI bhagavAn documented sIthAp pirAtti’s prison time in lankA for the uplifting of the world today, though AzhwAr suffered, his prabandhams are like a water-booth in summer time for the world. Just as krishNa tormented the gOpikAs of gOkulam  with music from his divine flute, AzhwAr torments emperumAn with his voice.
+AzhwAr requested the birds to go as his messenger in “*enguch chenRAgilum kaNdu*” (wherever you see him) and in “*vAnavar kOnaik kaNdu*” (seeing the leader of residents of paramapadham); he made them melt and not go (as messenger) by his sorrowful cry; when it is said that the achEthanas (insentient entities) will feel sorry as in thiruvAimozhi 6.5.9 “*marangaLum irangum*“, there is no question of birds who have a little bit of consciousness, not melting; when AzhwAr said in thiruvAimozhi 6.8.11 “*URRinkaN nuN maNal pOl urugA niRpar nIrAyE*“, that did not exclude the birds who were ready to go as messengers. Now, there is no one to carry his message in his close proximity. Seeing “as the achEthanas are also melting, would paramachEthanan (supreme lord) not melt?’, AzhwAr tries to bring emperumAn by crying out loud. While he has the sorrowful cry, does he need anyone else to go as messenger? He is crying out so loud that emperumAn cannot sustain himself in paramapadham which is said as “*kalangAp perunagaram*” (the great town where there is disturbance) and will rush towards him. For the messengers, there are limitations in their feet or wings; but there is no limitation for his throat! Just as sIthAp pirAtti’s prison time \[in lankA\] cannot be cited a reason, AzhwAr’s suffering also cannot be cited with a reason. Just as sIthAp pirAtti’s stay in lankA is for the benefit of others, his suffering is also for the benefit of others. As SrI vAlmIkI bhagavAn documented sIthAp pirAtti’s prison time in lankA for the uplifting of the world today, though AzhwAr suffered, his prabandhams are like a water-booth in summer time for the world. Just as krishNa tormented the gOpikAs of gOkulam  with music from his divine flute, AzhwAr torments emperumAn with his voice.
 
-emperumAn feels in his divine heart “Come on! Why are you troubling me such that I cannot remain peacefully here! Did I move away from you? I have manifested my jagathAkarathai (having universe as my body) which means that whatever you hold on implies that you are holding on to me”; AzhwAr says “What is surprising about that? Do I not have the knowledge that you have the universe as your body? It is only this knowledge which makes me desire to see your distinguished form”; AzhwAr says when there is one which is apt for me, if you show me something else, it is useless. Since that (universe, universal form) is also not outside the purview of your wealth, I will accept that; by that, my bewilderment of considering your wealth as mine, is eliminated. arjuna too, after seeing the viSvarUpam, requested krishNa to manifest his distinguished form as in [SrI bhagavath gIthA 11.46](http://githa.koyil.org/index.php/11-46/) “*thEnaiva rUpENa chathurbhujEna*” (please assume your four shouldered form as before). AzhwAr says “even if you don’t come taking pity on hearing my sorrowful cry, you should come here so that your wealth does not melt away”. AzhwAr’s sorrowful cry makes it difficult for emperumAn to remain peacefully in both spiritual and material realms.
+emperumAn feels in his divine heart “Come on! Why are you troubling me such that I cannot remain peacefully here! Did I move away from you? I have manifested my jagathAkarathai (having universe as my body) which means that whatever you hold on implies that you are holding on to me”; AzhwAr says “What is surprising about that? Do I not have the knowledge that you have the universe as your body? It is only this knowledge which makes me desire to see your distinguished form”; AzhwAr says when there is one which is apt for me, if you show me something else, it is useless. Since that (universe, universal form) is also not outside the purview of your wealth, I will accept that; by that, my bewilderment of considering your wealth as mine, is eliminated. arjuna too, after seeing the viSvarUpam, requested krishNa to manifest his distinguished form as in SrI bhagavath gIthA 11.46 “*thEnaiva rUpENa chathurbhujEna*” (please assume your four shouldered form as before). AzhwAr says “even if you don’t come taking pity on hearing my sorrowful cry, you should come here so that your wealth does not melt away”. AzhwAr’s sorrowful cry makes it difficult for emperumAn to remain peacefully in both spiritual and material realms.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2018/05/thiruvaimozhi-6-9-1-niray-nilanay/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2018/05/thiruvaimozhi-6-9-2-mannum-vinnum/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-3-gyalaththude/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-4-thalarndhum-murindhum/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-5-vin-midhiruppay/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-6-payoradi/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-7-ulagil-thiriyum/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-8-arivilenukku-arulay/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-9-avi-thigaikka/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-10-kuruga-nila/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-11-theridhal-ninaidhal/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

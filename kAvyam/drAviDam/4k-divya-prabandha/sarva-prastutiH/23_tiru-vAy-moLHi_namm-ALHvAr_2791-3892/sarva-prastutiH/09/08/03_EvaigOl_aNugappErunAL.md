@@ -172,25 +172,24 @@ When I shall that gathering enter, I know not.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes anguished saying “I don’t know when I will enter the divine assembly of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thiruvAy?”
+In the third pAsuram, AzhwAr becomes anguished saying “I don’t know when I will enter the divine assembly of emperumAn in thiruvAy?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,36 +217,23 @@ Thinking at all times “when will I reach”, without having the heart to focus
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *evaikol …* – Thinking “When will I reach there?”
-- *eppOdhum* – Am I saying this once and doing other things at other
-  times?
-- *kavaiyil manm inRi* – Even in that, am I engaged in this and worldly
-  matters simultaneously? Without having double-minded heart.
+- *eppOdhum* – Am I saying this once and doing other things at other times?
+- *kavaiyil manm inRi* – Even in that, am I engaged in this and worldly matters simultaneously? Without having double-minded heart.
 - *kaNNIrgaL kaluzhvan* – I will shed a flood of tears.
-- *navai il thirunAraNan* – nArAyaNa who is SrImAn and who has no
-  defects such as being difficult to attain etc. One who has arrived and
-  is easily approachable in thirunAvAy along with pirAtti who is the
-  cause for his easy approachability. While
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  present in the great assembly in thirunAvAy, I don’t know, when I, who
-  desired in [thiruvAimozhi –
-  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
-  “*adiyArgaL kuzhAngaLai udan kUduvadhu enRu kolO*” (When will I be
-  amidst the nithyasUris?), will reach in that divine assembly?
+- *navai il thirunAraNan* – nArAyaNa who is SrImAn and who has no defects such as being difficult to attain etc. One who has arrived and is easily approachable in thirunAvAy along with pirAtti who is the cause for his easy approachability. While emperumAn is present in the great assembly in thirunAvAy, I don’t know, when I, who desired in thiruvAimozhi – 2.3.10 “*adiyArgaL kuzhAngaLai udan kUduvadhu enRu kolO*” (When will I be amidst the nithyasUris?), will reach in that divine assembly?
 </details>
 </details>
 </details>

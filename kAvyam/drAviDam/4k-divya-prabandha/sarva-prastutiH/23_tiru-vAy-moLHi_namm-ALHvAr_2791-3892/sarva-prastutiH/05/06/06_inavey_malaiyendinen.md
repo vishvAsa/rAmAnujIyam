@@ -193,25 +193,24 @@ The Supreme Lord, Chief of the ‘Nitya Sūrīs’ in Heaven, having taken posse
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “She said that she is the one who performed krishNa leelAs such as lifting up the gOvardhana hill”.
+In the sixth pAsuram, parAnguSa nAyaki‘s mother says “She said that she is the one who performed krishNa leelAs such as lifting up the gOvardhana hill”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,56 +267,30 @@ My daughter said “I lifted the gOvardhana hill which is having abundance of ba
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ina vEy malai* … – She said “I effortlessly held the gOvardhana hill
-  which has abundance of bamboos, like an umbrella was held upside
-  down”.
-- *inam* *ERugaL* … – She said “Not just one or two, but seven deadly
-  bulls were killed at once by me by strangling their necks”.
-- *ina An kanRu* … – She said “I shepherded the calves which were of the
-  same age as me as said in SrIvishNu purANam 5.17.19  ‘*vathsa
-  madhyagatham bAlam’ (*child amidst calves)”.
-- *ina Anirai* … – She said “as those who practice brahmacharyam
-  (bachelorhood) followed by gArhasthya dharmam (householder life), I
-  first tended the calves in my childhood and later tended cows”.
-- *ina Ayar …* – She said “While I engage in mischievous activities
-  along with the cowherd boys of my age as said in periyAzhwAr
-  thirumozhi 3.1.1 “*thannErAyira piLLaigaLOdu*” (krishNa along with
-  boys who match his age, qualities etc), there is none who can match my
-  mischiefs”.
-- *inath thEvar* … – Did the leader of nithyasUris who are comparable to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  not having any expectations from anyone, enter my daughter? \[Here,
-  *inam* is explained as “same species”\]
-- *inath thEvar* … -Alternate explanation – Since the nithyasUris do not
-  enjoy
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  individually and enjoy as a group only, inam indicates many groups of
-  nithyasUris. It is already said in thiruvAimozhi 2.3.10 “*adiyArgaL
-  kuzhAngaL*” (groups of nithyasUris).
-- *ina vEl …* – What shall I say to you all who are sharply observing
-  her thinking “what will she end up with?”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ina vEy malai* … – She said “I effortlessly held the gOvardhana hill which has abundance of bamboos, like an umbrella was held upside down”.
+- *inam* *ERugaL* … – She said “Not just one or two, but seven deadly bulls were killed at once by me by strangling their necks”.
+- *ina An kanRu* … – She said “I shepherded the calves which were of the same age as me as said in SrIvishNu purANam 5.17.19  ‘*vathsa madhyagatham bAlam’ (*child amidst calves)”.
+- *ina Anirai* … – She said “as those who practice brahmacharyam (bachelorhood) followed by gArhasthya dharmam (householder life), I first tended the calves in my childhood and later tended cows”.
+- *ina Ayar …* – She said “While I engage in mischievous activities along with the cowherd boys of my age as said in periyAzhwAr thirumozhi 3.1.1 “*thannErAyira piLLaigaLOdu*” (krishNa along with boys who match his age, qualities etc), there is none who can match my mischiefs”.
+- *inath thEvar* … – Did the leader of nithyasUris who are comparable to emperumAn in not having any expectations from anyone, enter my daughter? \[Here, *inam* is explained as “same species”\]
+- *inath thEvar* … -Alternate explanation – Since the nithyasUris do not enjoy bhagavAn individually and enjoy as a group only, inam indicates many groups of nithyasUris. It is already said in thiruvAimozhi 2.3.10 “*adiyArgaL kuzhAngaL*” (groups of nithyasUris).
+- *ina vEl …* – What shall I say to you all who are sharply observing her thinking “what will she end up with?”.
 
 When asked “What is the difficulty in explaining?”, she says
 
-- *ina vEl kaNNi* … – Shall I explain the torment she is going through
-  which would normally be experienced by those who are caught in her
-  eyes? Those who are caught in her eyes go through what is explained in
-  thiruviruththam 6 “*uyir kAmingaL gyAlaththuLLE”* (Oh those who are in
-  this world! Save yourself).
+- *ina vEl kaNNi* … – Shall I explain the torment she is going through which would normally be experienced by those who are caught in her eyes? Those who are caught in her eyes go through what is explained in thiruviruththam 6 “*uyir kAmingaL gyAlaththuLLE”* (Oh those who are in this world! Save yourself).
 </details>
 </details>
 </details>

@@ -184,25 +184,24 @@ To those gifted with the vision of the Lord’s Universal Form (Viśvarūpa), li
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since every entity is subservient to you, though there is no difference being with this knowledge in this samsAram (material realm) or thirunAdu (paramapadham – spiritual realm), I am scared to remain in samsAram which is a hurdle for this knowledge of subservience (towards you); hence, you should take me to thirunAdu, which is favourable for such knowledge”.
+In the ninth pAsuram, AzhwAr says “Since every entity is subservient to you, though there is no difference being with this knowledge in this samsAram (material realm) or thirunAdu (paramapadham – spiritual realm), I am scared to remain in samsAram which is a hurdle for this knowledge of subservience (towards you); hence, you should take me to thirunAdu, which is favourable for such knowledge”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,7 +236,7 @@ naragam – this hellish samsAram
 nAn – I  
 adaidhal – reaching \[remaining\]
 
-(like placing the SrI kausthuba jewel (which is seen on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s chest and is the principle which relates to jIvAthmA) in mud)  
+(like placing the SrI kausthuba jewel (which is seen on emperumAn‘s chest and is the principle which relates to jIvAthmA) in mud)  
 nanRum – very  
 anjuvan – scared;  
 vAn – in paramapadham (which is indicated by the word “*paramavyOma*” (supreme sky))  
@@ -263,55 +262,31 @@ This principle “I too remain as you” is the ultimate truth; the entities in 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *yAnum nIdhAnE AvadhO meyyE* – I am your attribute to be considered as
-  implied by the word “You”, this meaning of I being indicated by the
-  word “brahma” is truth. mukthAthmAs always recite as said in
-  bruhadhAraNyaka upanishath “*AthmathyEvathu gruhNIyAth*” (one should
-  meditate on paramAthmA considering him as self).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAnum nIdhAnE AvadhO meyyE* – I am your attribute to be considered as implied by the word “You”, this meaning of I being indicated by the word “brahma” is truth. mukthAthmAs always recite as said in bruhadhAraNyaka upanishath “*AthmathyEvathu gruhNIyAth*” (one should meditate on paramAthmA considering him as self).
 - *meyyE* – There is no doubt in it.
-- *aru naragu avaiyum nI* – This samsAram which is unbearable for me and
-  cannot resist leaving it, is also at your disposal. AzhwAr is saying
-  this now to indicate “You cannot eliminate this samsAram for me when
-  you please \[you have to do it now\]”. Hence, this samsAram, which is
-  a hurdle for me, and I are your attributes.
+- *aru naragu avaiyum nI* – This samsAram which is unbearable for me and cannot resist leaving it, is also at your disposal. AzhwAr is saying this now to indicate “You cannot eliminate this samsAram for me when you please \[you have to do it now\]”. Hence, this samsAram, which is a hurdle for me, and I are your attributes.
 - *AnAl* – as this is the general principle.
-- *vAn uyar inbam eydhil en* – So what if we attain perfect bliss after
-  reaching paramapadham with knowledge of servitude?
-- *maRRai naragamE eydhil en* – So what if we remain in samsAram which
-  is contrary to bliss and knowledge of servitude? There is a principle
-  that one should remain where the owner places him/her.
+- *vAn uyar inbam eydhil en* – So what if we attain perfect bliss after reaching paramapadham with knowledge of servitude?
+- *maRRai naragamE eydhil en* – So what if we remain in samsAram which is contrary to bliss and knowledge of servitude? There is a principle that one should remain where the owner places him/her.
 - *eninum* – Though this principle is there.
-- *nAnum nIdhAnAyth theLidhoRum* – Instead of thinking that this
-  samsAram is outside your desire, as I get the clarity of “I am your
-  confidential servitor”.
-- *nanRum anjuvan naragam nAn adaidhal* – Your highness thinks “As you
-  have acquired knowledge of servitude, should the servitor not see what
-  the master desires and remain as per his limits? Can the servitor
-  force me?” Though you are thinking like this, I am very scared about
-  existence is this samsAram since this samsAram is contrary to one’s
-  faith in servitude.
+- *nAnum nIdhAnAyth theLidhoRum* – Instead of thinking that this samsAram is outside your desire, as I get the clarity of “I am your confidential servitor”.
+- *nanRum anjuvan naragam nAn adaidhal* – Your highness thinks “As you have acquired knowledge of servitude, should the servitor not see what the master desires and remain as per his limits? Can the servitor force me?” Though you are thinking like this, I am very scared about existence is this samsAram since this samsAram is contrary to one’s faith in servitude.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Can I do anything just because you are scared?” AzhwAr says
+emperumAn asks “Can I do anything just because you are scared?” AzhwAr says
 
-- *vAn uyar inbam manni vIRRirundhAy …* – Instead of being here \[in
-  this samsAram\], you have a particular presence in nithyavibhUthi
-  (paramapadham) where you remain perfectly blissful, manifesting your
-  supremacy; you should invite me there and grant me distinguished
-  interactions with you.
+- *vAn uyar inbam manni vIRRirundhAy …* – Instead of being here \[in this samsAram\], you have a particular presence in nithyavibhUthi (paramapadham) where you remain perfectly blissful, manifesting your supremacy; you should invite me there and grant me distinguished interactions with you.
 </details>
 </details>
 </details>

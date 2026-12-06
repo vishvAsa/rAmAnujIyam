@@ -230,25 +230,24 @@ Will for unreserved admiration by the Celestials become fit
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad, will become enjoyable for *ayarvaRum amarargaL* (nithyasUris who do not have any ignorance)”.
+In the end, AzhwAr says “Those who are well versed in this decad, will become enjoyable for *ayarvaRum amarargaL* (nithyasUris who do not have any ignorance)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the benefit as “those who can practice this decad will become eternally admired by nithyasUris”.
+Subsequently, AzhwAr explains the benefit as “those who can practice this decad will become eternally admired by nithyasUris”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -259,8 +258,8 @@ enRu – saying that
 kaN mugappE – in front of those who are contrary to each other  
 nimirndha – grew  
 thALiNaiyin thannai – sarvESvaran who permeated into contrary entities in many ways, as he did during the incarnation as thrivikrama, who has the divine feet  
-kurugUr – the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – the leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 ANai – in the form of bhagavath AgyA (bhagavAn’s commandments)  
 Ayiraththu – among the thousand pAsurams  
@@ -282,48 +281,22 @@ sarvESvaran, permeated into contrary entities in many ways as he did during the 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kANmingaL ulagIr enRu kaN mugappE nimirndha thALiNaiyan thannai* –
-  thrivikraman
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is having the divine feet which grew in front of them \[people of the
-  world\] after having tricked them as a magician since they won’t agree
-  if he said “I am going to place my feet on your head! Come closer!”.
-- *kANmingaL* – Since they will pull back if he places his divine feet
-  on their heads, he tricked them with the amazing act \[of growing tall
-  suddenly\].
-- *kurugUrch chatakOpan sonna* – This is considered trustworthy since it
-  is spoken by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  who enjoyed
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  saulabhyam \[easily approachable\].
-- *ANai Ayiraththu* – Those who are experts in this decad which explains
-  emperumAn’s orderly conduct of this world. *viNNOr* – nithyasUris,
-  will admire them forever. There is no kONai – difficulty/shortcoming
-  in it. How is this possible? How come a nithyasamsAri who learns this
-  \[and masters it\] becomes admirable for nithyasUris who are untouched
-  by the defects of samsAram? Even while being in paramapadham,
-  mukthAthmAs (liberated persons) can meditate on the material realm
-  considering it to be
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  wealth and become blissful. This person who is in this material realm,
-  can experience the same feeling while being in this material realm
-  itself. nithyasUris will eternally glorify such persons thinking
-  “While being in material realm, how can someone have such
-  experience!”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANmingaL ulagIr enRu kaN mugappE nimirndha thALiNaiyan thannai* – thrivikraman emperumAn who is having the divine feet which grew in front of them \[people of the world\] after having tricked them as a magician since they won’t agree if he said “I am going to place my feet on your head! Come closer!”.
+- *kANmingaL* – Since they will pull back if he places his divine feet on their heads, he tricked them with the amazing act \[of growing tall suddenly\].
+- *kurugUrch chatakOpan sonna* – This is considered trustworthy since it is spoken by AzhwAr who enjoyed emperumAn‘s saulabhyam \[easily approachable\].
+- *ANai Ayiraththu* – Those who are experts in this decad which explains emperumAn’s orderly conduct of this world. *viNNOr* – nithyasUris, will admire them forever. There is no kONai – difficulty/shortcoming in it. How is this possible? How come a nithyasamsAri who learns this \[and masters it\] becomes admirable for nithyasUris who are untouched by the defects of samsAram? Even while being in paramapadham, mukthAthmAs (liberated persons) can meditate on the material realm considering it to be bhagavAn‘s wealth and become blissful. This person who is in this material realm, can experience the same feeling while being in this material realm itself. nithyasUris will eternally glorify such persons thinking “While being in material realm, how can someone have such experience!”.
 </details>
 </details>
 </details>

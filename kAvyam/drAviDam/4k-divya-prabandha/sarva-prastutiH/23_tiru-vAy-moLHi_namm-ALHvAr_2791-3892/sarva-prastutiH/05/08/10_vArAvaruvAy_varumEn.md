@@ -184,25 +184,24 @@ Even as Your vassal, suffer still should I?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) reached thirukkudandhai thinking that all the sorrows will be removed and all his desires will be fulfilled; but that did not happen. So, he says “where else do I have to go and knock the doors?”.
+In the tenth pAsuram, AzhwAr reached thirukkudandhai thinking that all the sorrows will be removed and all his desires will be fulfilled; but that did not happen. So, he says “where else do I have to go and knock the doors?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are present inside me and are greatly tasteful, but I am unable to see you physically; though you are present as the easily approachable archAvathAram and I have surrendered to you, how long do I have to suffer in grief like this?”.
+Subsequently, AzhwAr says “You are present inside me and are greatly tasteful, but I am unable to see you physically; though you are present as the easily approachable archAvathAram and I have surrendered to you, how long do I have to suffer in grief like this?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -246,75 +245,33 @@ Instead of walking towards us with your  beautiful form to be seen by the eyes 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vArA aruvAy* – The formless lord \[that is, in the form that can not
-  be perceived by our eyes\] who is not coming.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is appearing in a form that is not perceivable by our eyes, but is not
-  appearing for external/physical experience.
-- *varum en mAyA –* “*aruvAy”* should be recited with *“varum en mAyA”*
-  \[to indicate that he has come and made himself present internally as
-  antharAthmA which is not perceivable by our eyes\]. Oh amazing lord
-  who is shining brightly in my heart to not let me forget and survive
-  \[remembering
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) but
-  not seeing is unsustainable for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\].
-- *mAyA mUrththiyAy* – One who is having eternal divine auspicious form.
-  Every other entity’s (AthmA’s) body goes through different stages such
-  as birth, death etc \[but emperumAn’s forms do not go through such
-  transformations\].
-- *ArA amudhAy* – Being infinitely enjoyable and hence cannot be
-  forgotten by me.
-- *adiyEn Avi agamE thiththippAy* – You who have me as your belonging
-  always and who manifested your enjoyable nature in my heart and let me
-  enjoy that.
-- *thIrA vinaigaL thIra ennai ANdAy* – Oh one who eliminated those sins
-  which are impediments to enjoy you and which can only be exhausted
-  either by experiencing their effects or by your mercy, and made me say
-  “*adiyEn Avi agamE thtiththippAy*“. Another explanation – You who
-  eliminated my hurdles which are explained in [thiruvAimozhi
-  4.6](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-6-thirpparai/)
-  “*thIrppAraiyAmini*” etc as said in [thiruvAimozhi
-  4.6.6](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-6-6-thaniyum-pozhudhillai/)
-  “*piNiyum ozhiginRadhillaip perugum idhuvallAl*” (her disease is only
-  worsening and she is not getting cured), and engaged me in your
-  service.
-- *thirukkudandhai UrAy* – You who descended to thirukkudandhai to
-  engage me in your service. Here it is highlighting the greatness of
-  [archAvathAram](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)
-  in comparison to parathvam (his form in paramapadham), vyUham (his
-  form in kshIrAbdhi) etc. While I have not come to you, you have come
-  here and are resting for me. Have I surrendered to someone who does
-  not even have a naththam (a town, as his belonging)? \[No –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  thirukkudandhai\].
-- *unakku AL pattum* – Even after being captured by you who have
-  descended to make the worldly people enjoy you.
-- *adiyEn* – Whose belonging is suffering like this? \[I am your
-  servant/belonging\].
-- *innam uzhalvEnO* – I who have placed all my responsibilities at your
-  divine feet and am considering that you would take care of those; how
-  many dhivyadhESams should I go and knock at the door \[for your
-  mercy\]?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vArA aruvAy* – The formless lord \[that is, in the form that can not be perceived by our eyes\] who is not coming. emperumAn who is appearing in a form that is not perceivable by our eyes, but is not appearing for external/physical experience.
+- *varum en mAyA –* “*aruvAy”* should be recited with *“varum en mAyA”* \[to indicate that he has come and made himself present internally as antharAthmA which is not perceivable by our eyes\]. Oh amazing lord who is shining brightly in my heart to not let me forget and survive \[remembering emperumAn but not seeing is unsustainable for AzhwAr\].
+- *mAyA mUrththiyAy* – One who is having eternal divine auspicious form. Every other entity’s (AthmA’s) body goes through different stages such as birth, death etc \[but emperumAn’s forms do not go through such transformations\].
+- *ArA amudhAy* – Being infinitely enjoyable and hence cannot be forgotten by me.
+- *adiyEn Avi agamE thiththippAy* – You who have me as your belonging always and who manifested your enjoyable nature in my heart and let me enjoy that.
+- *thIrA vinaigaL thIra ennai ANdAy* – Oh one who eliminated those sins which are impediments to enjoy you and which can only be exhausted either by experiencing their effects or by your mercy, and made me say “*adiyEn Avi agamE thtiththippAy*“. Another explanation – You who eliminated my hurdles which are explained in thiruvAimozhi 4.6 “*thIrppAraiyAmini*” etc as said in thiruvAimozhi 4.6.6 “*piNiyum ozhiginRadhillaip perugum idhuvallAl*” (her disease is only worsening and she is not getting cured), and engaged me in your service.
+- *thirukkudandhai UrAy* – You who descended to thirukkudandhai to engage me in your service. Here it is highlighting the greatness of [archAvathAram](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) in comparison to parathvam (his form in paramapadham), vyUham (his form in kshIrAbdhi) etc. While I have not come to you, you have come here and are resting for me. Have I surrendered to someone who does not even have a naththam (a town, as his belonging)? \[No – emperumAn has thirukkudandhai\].
+- *unakku AL pattum* – Even after being captured by you who have descended to make the worldly people enjoy you.
+- *adiyEn* – Whose belonging is suffering like this? \[I am your servant/belonging\].
+- *innam uzhalvEnO* – I who have placed all my responsibilities at your divine feet and am considering that you would take care of those; how many dhivyadhESams should I go and knock at the door \[for your mercy\]?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are present inside me and are greatly tasteful, but I am unable to see you physically; though you are present as the easily approachable archAvathAram and I have surrendered to you, how long do I have to suffer in grief like this?”
+Tenth pAsuram. AzhwAr says “You are present inside me and are greatly tasteful, but I am unable to see you physically; though you are present as the easily approachable archAvathAram and I have surrendered to you, how long do I have to suffer in grief like this?”
 
 *vArA aruvAy varumen mAyA mAyA mUrththiyAy*  
 *ArA amudhAy adiyEn Avi agamE thiththippAy*  

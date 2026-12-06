@@ -171,25 +171,24 @@ The Āḻvār extols those that have the good fortune to worship the Lord at Tir
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, to trigger the taste in those who surrender, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “What noble deeds would those, who serve emperumAn in thiruvananthapuram without any expectation, have done previously?” Alternatively, AzhwAr is saying “Speak about the fortune of those who serve emperumAn in thiruvananthapuram without any expectation”
+In the fourth pAsuram, to trigger the taste in those who surrender, AzhwAr says “What noble deeds would those, who serve emperumAn in thiruvananthapuram without any expectation, have done previously?” Alternatively, AzhwAr is saying “Speak about the fortune of those who serve emperumAn in thiruvananthapuram without any expectation”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -222,67 +221,24 @@ emperumAn is showing ultimate vAthsalyam and eternally residing in thiruvanantha
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pEsumin kUsam inRi* – Speak without feeling shy, seeing your
-  disqualification. Though AzhwAr was mercifully blessed by emperumAn
-  with divine knowledge and devotion, having been in samsAram since time
-  immemorial, due to that impression, he felt shy speaking about
-  emperumAn saying “*aruvinaiyEn*” (sinful me); AzhwAr thinks the same
-  is applicable for even those who are coming now to speak about
-  emperumAn. While speaking about bhagavath vishayam one need not feel
-  shy; one was not speaking since there was no faith; as one understands
-  the aptness of it, then one can speak without any shyness.
-- *periya nIr …* – Being surrounded by ocean which is having abundance
-  of water, and having garden which has fragrance. The ocean is
-  surrounding the garden like a fort to not let out the fragrance.
-- *vAsamE kamazhum* – The fragrance of the garden suppresses the bad
-  smell emitted by the ocean; thiruvananthapuram which is decorated with
-  fields which have such garden. It can also be recited along with
-  previous phrase as in “*nEsam seydhu uRaiginRAnai – pEsumin
-  kUsaminRi*“. In that case, it will highlight AzhwAr’s amazement as in
-  “*nEsam seydhuRaiginRAnai – pUsanai seyginRArgaL puNNiyam
-  seydhavARE*“. Alternatively, it can also be recited starting with
-  “*periya nIr*” and ending with “*pUsanai seyginRArgaL puNNiyam
-  seydhavARRai – pEsumin kUsaminRi*“, implying “praise without feeling
-  shy, as to how fortunate are those who are worshipping such
-  emperumAn”; in that case, “*kUsaminRip pEsugai*” means – bhAgavathas
-  cannot be praised casually unlike the case of bhagavAn \[hence, they
-  have to be praised with great care/love\].
-- *nEsam seydhu uRaiginRAnai* – He remains in paramapadham since it is
-  unavoidable for him. He resides here showing the defects in
-  paramapadham; as seen in “if there is a place where there is no scope
-  for protecting the suffering ones, what is the point in residing
-  there!”, he desirously resides here considering this abode to be the
-  apt place for protecting the suffering ones; SrI rAmAyaNam ayOdhyA
-  kANdam 95.12 “*adhikam puravAsAchcha*” (residing in this chithrakUtam
-  is greater than residing in ayOdhyA).
-- *neRimaiyAl malargaL thUvi* – Offering flowers etc at his divine feet
-  with the understanding of “sarvESvaran is the lord; this AthmA is his
-  servitor”; alternative explanation – as he desirously resides in this
-  abode, we too, desirously offer these flowers; another explanation –
-  as he arrived here considering this place to be dear to him, due to
-  their presence here, they also surrender unto him without expecting
-  anything else from him \[other than kainkaryam\].
-- *puNNiyam seydha ARE* – Is the service of nithyasUris who served as
-  said in thiruviruththam 21 “*sUttu nanmAlaigaL thUyana Endhi*”
-  (carrying the best garlands), a service! They \[residents of
-  paramapadham\] are like SrI bharathAzhwAn; these \[residents of
-  thiruvananthapuram\] are like iLaiya perumAL (lakshmaNa). Even after
-  emperumAn leaves them \[in paramapadham\], they remain there due to
-  their pArathanthriyam (total dependence).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pEsumin kUsam inRi* – Speak without feeling shy, seeing your disqualification. Though AzhwAr was mercifully blessed by emperumAn with divine knowledge and devotion, having been in samsAram since time immemorial, due to that impression, he felt shy speaking about emperumAn saying “*aruvinaiyEn*” (sinful me); AzhwAr thinks the same is applicable for even those who are coming now to speak about emperumAn. While speaking about bhagavath vishayam one need not feel shy; one was not speaking since there was no faith; as one understands the aptness of it, then one can speak without any shyness.
+- *periya nIr …* – Being surrounded by ocean which is having abundance of water, and having garden which has fragrance. The ocean is surrounding the garden like a fort to not let out the fragrance.
+- *vAsamE kamazhum* – The fragrance of the garden suppresses the bad smell emitted by the ocean; thiruvananthapuram which is decorated with fields which have such garden. It can also be recited along with previous phrase as in “*nEsam seydhu uRaiginRAnai – pEsumin kUsaminRi*“. In that case, it will highlight AzhwAr’s amazement as in “*nEsam seydhuRaiginRAnai – pUsanai seyginRArgaL puNNiyam seydhavARE*“. Alternatively, it can also be recited starting with “*periya nIr*” and ending with “*pUsanai seyginRArgaL puNNiyam seydhavARRai – pEsumin kUsaminRi*“, implying “praise without feeling shy, as to how fortunate are those who are worshipping such emperumAn”; in that case, “*kUsaminRip pEsugai*” means – bhAgavathas cannot be praised casually unlike the case of bhagavAn \[hence, they have to be praised with great care/love\].
+- *nEsam seydhu uRaiginRAnai* – He remains in paramapadham since it is unavoidable for him. He resides here showing the defects in paramapadham; as seen in “if there is a place where there is no scope for protecting the suffering ones, what is the point in residing there!”, he desirously resides here considering this abode to be the apt place for protecting the suffering ones; SrI rAmAyaNam ayOdhyA kANdam 95.12 “*adhikam puravAsAchcha*” (residing in this chithrakUtam is greater than residing in ayOdhyA).
+- *neRimaiyAl malargaL thUvi* – Offering flowers etc at his divine feet with the understanding of “sarvESvaran is the lord; this AthmA is his servitor”; alternative explanation – as he desirously resides in this abode, we too, desirously offer these flowers; another explanation – as he arrived here considering this place to be dear to him, due to their presence here, they also surrender unto him without expecting anything else from him \[other than kainkaryam\].
+- *puNNiyam seydha ARE* – Is the service of nithyasUris who served as said in thiruviruththam 21 “*sUttu nanmAlaigaL thUyana Endhi*” (carrying the best garlands), a service! They \[residents of paramapadham\] are like SrI bharathAzhwAn; these \[residents of thiruvananthapuram\] are like iLaiya perumAL (lakshmaNa). Even after emperumAn leaves them \[in paramapadham\], they remain there due to their pArathanthriyam (total dependence).
 </details>
 </details>
 </details>

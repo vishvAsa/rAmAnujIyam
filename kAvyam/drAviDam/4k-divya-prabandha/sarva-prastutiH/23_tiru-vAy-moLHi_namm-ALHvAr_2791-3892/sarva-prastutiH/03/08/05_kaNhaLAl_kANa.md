@@ -206,23 +206,23 @@ Of the tuneful wings of that bird.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The ear, sensory organ for hearing says ‘I want to see and hear'”.
+In fifth pAsuram – AzhwAr says “The ear, sensory organ for hearing says ‘I want to see and hear'”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, AzhwAr says “My ears desire to see him and when he arrives to bless me with his audience, they also desire to hear the flapping sound of the wings of periya thiruvadi (garudAzhwAr)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -254,60 +254,28 @@ SrI vAmanan who accepted the earth, climbs on garudAzhwAr who is pleased \[due t
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNgaLAl …* – Due to the desire of his eyes which longed to see
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  would he come to be seen by those eyes? emperumAn’s distinguished
-  greatness such that everyone will patiently wait to see him. “Will the
-  apt object for the sight arrive to be seen?” as said in
-  subAlOpanishath “*chakshuScha dhrashtavyancha nArAyaNa:*” (the eyes
-  which are seeing and that which is seen are nArAyaNa).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNgaLAl …* – Due to the desire of his eyes which longed to see emperumAn, would he come to be seen by those eyes? emperumAn’s distinguished greatness such that everyone will patiently wait to see him. “Will the apt object for the sight arrive to be seen?” as said in subAlOpanishath “*chakshuScha dhrashtavyancha nArAyaNa:*” (the eyes which are seeing and that which is seen are nArAyaNa).
 
 Will he come as said in SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiSSOkAbhikarSithai:*” (sIthA pirAtti said “you bless me so that I who is greatly attached to SrI rAma, can touch the tiger among men SrI rAma, with my body parts which are very weak) \[Will the insentient sensory organs crave for his arrival?\]. No.
 
-- *AsaiyAl* – It is due to my desire. Alternatively, it is explained as
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being
-  confident that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will arrive seeing AzhwAr’s desire. \[Is the desire sufficient to make
-  him come?\] In bhagavath vishayam, whatever is done, that is
-  sufficient; this is explained in [SrI bhagavath gIthA
-  2.40](http://githa.koyil.org/index.php/2-40/) “*nEhAbhikramanASOsthi*”
-  (no loss for the efforts that are begun).
-- *maN koNda vAmanan* – AzhwAr is saying “vAmana” even after accepting
-  the earth \[while he became thrivikrama at that time\]; like
-  confidential associates would call a crowned king with his pet names
-  which were there before being crowned,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says vAmana
-  even after his transformation into thrivikrama, due to his great
-  attachment in that form.
-- *ERa magizhndhu sel* – garudAzhwAr moving around blissfully to express
-  his joy after
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  climbing on him.
-- *paN koNda puL* – paN indicates “decoration for the vAhanam
-  (vehicle)”; also, since he is vEdhAthmA (embodiment of vEdham), paN
-  also indicates the musical portions of sAma vEdham such as
-  bruhadhranthara etc.
+- *AsaiyAl* – It is due to my desire. Alternatively, it is explained as AzhwAr being confident that emperumAn will arrive seeing AzhwAr’s desire. \[Is the desire sufficient to make him come?\] In bhagavath vishayam, whatever is done, that is sufficient; this is explained in SrI bhagavath gIthA 2.40 “*nEhAbhikramanASOsthi*” (no loss for the efforts that are begun).
+- *maN koNda vAmanan* – AzhwAr is saying “vAmana” even after accepting the earth \[while he became thrivikrama at that time\]; like confidential associates would call a crowned king with his pet names which were there before being crowned, AzhwAr says vAmana even after his transformation into thrivikrama, due to his great attachment in that form.
+- *ERa magizhndhu sel* – garudAzhwAr moving around blissfully to express his joy after emperumAn climbing on him.
+- *paN koNda puL* – paN indicates “decoration for the vAhanam (vehicle)”; also, since he is vEdhAthmA (embodiment of vEdham), paN also indicates the musical portions of sAma vEdham such as bruhadhranthara etc.
 - *siRagoli bAviththu* – meditating upon the flapping sound of the wings
-- *thiN koLLa Orkkum* – Even if some one staying in front of him and say
-  something, his ears do not hear them; they only hear the flapping
-  sound of the wings. pakhsapAtham towards that is the reason \[double
-  meaning – pakshapAtham means partiality; paksha also indicates wings,
-  so attachment towards wings\].
+- *thiN koLLa Orkkum* – Even if some one staying in front of him and say something, his ears do not hear them; they only hear the flapping sound of the wings. pakhsapAtham towards that is the reason \[double meaning – pakshapAtham means partiality; paksha also indicates wings, so attachment towards wings\].
 </details>
 </details>
 </details>

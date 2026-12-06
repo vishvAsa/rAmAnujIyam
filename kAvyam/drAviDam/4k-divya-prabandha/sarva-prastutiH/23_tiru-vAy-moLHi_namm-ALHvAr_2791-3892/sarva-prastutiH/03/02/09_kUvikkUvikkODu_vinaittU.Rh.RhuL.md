@@ -223,25 +223,24 @@ Where and how shall I get Him indeed?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I missed out on your great favours as bestowed in the form of krishNa and SrI vAmana; is there anything like me attaining you any more?” and becomes hopeless.
+In ninth pAsuram – AzhwAr says “I missed out on your great favours as bestowed in the form of krishNa and SrI vAmana; is there anything like me attaining you any more?” and becomes hopeless.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After missing out on your favours for both the wise and the ignorant without discrimination, how will I attain the goal?”.
+Subsequently, AzhwAr says “After missing out on your favours for both the wise and the ignorant without discrimination, how will I attain the goal?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Is there anything like me attaining you any more after having missed the opportunity when you descended in incarnations that were helping everyone without discrimination?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr asks “Is there anything like me attaining you any more after having missed the opportunity when you descended in incarnations that were helping everyone without discrimination?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -275,77 +274,29 @@ Being very sinful, I am being confused about the way (to escape), toiling and st
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUvi* – Having understood the true nature of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  \[being fully dependent on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  will\], [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  would cry out for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  from this material realm instead of calmly waiting for him to come and
-  help him.
-- *kUvi* – Instead of stopping and atoning after crying out once \[for
-  not being calm knowing one’s dependence on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘\],
-  he will cry out again and again.
-- *kodu vinaith thURRuL ninRu* – Staying in the material realm, where
-  even if
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  extends his hand to help on hearing
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s cry, the
-  place is so deep that emperumAn needs to keep extending his hand, and
-  crying out from such place.
-- *pAviyEn* – Did I cry out being in the proximity of vAlmeeki \[I am so
-  sinful that I don’t have the shelter of any saintly person\]?
-- *pala kAlam vazhi thigaiththu alamaruginREn* – I who have been
-  suffering all along, due to ignorance.
-- *mEvi* … – Am I suffering due to not having someone who would not help
-  those who are suffering? As said in  SrIvishNu purANam 4.11.13
-  “*gOgOpIjanasangulam athIvArtham*” (for the suffering cows, cowherd
-  boys and girls) the lord looked at the suffering of cows and cowherds
-  and ensured that not a single drop of rain fell on them by lifting up
-  the hill that was in front of him.
-- *mEvi* – When bhagavAn who is the lord of nithyasUris (eternally free
-  souls of paramapadham) was given a stick and asked to tend cows,
-  instead of thinking it was something ordained, he would think that it
-  is a great fortune to be tending cows and would engage in it with
-  great love.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUvi* – Having understood the true nature of jIvAthmA \[being fully dependent on bhagavAn‘s will\], AzhwAr would cry out for emperumAn from this material realm instead of calmly waiting for him to come and help him.
+- *kUvi* – Instead of stopping and atoning after crying out once \[for not being calm knowing one’s dependence on bhagavAn‘\], he will cry out again and again.
+- *kodu vinaith thURRuL ninRu* – Staying in the material realm, where even if emperumAn extends his hand to help on hearing AzhwAr‘s cry, the place is so deep that emperumAn needs to keep extending his hand, and crying out from such place.
+- *pAviyEn* – Did I cry out being in the proximity of vAlmeeki \[I am so sinful that I don’t have the shelter of any saintly person\]?
+- *pala kAlam vazhi thigaiththu alamaruginREn* – I who have been suffering all along, due to ignorance.
+- *mEvi* … – Am I suffering due to not having someone who would not help those who are suffering? As said in  SrIvishNu purANam 4.11.13 “*gOgOpIjanasangulam athIvArtham*” (for the suffering cows, cowherd boys and girls) the lord looked at the suffering of cows and cowherds and ensured that not a single drop of rain fell on them by lifting up the hill that was in front of him.
+- *mEvi* – When bhagavAn who is the lord of nithyasUris (eternally free souls of paramapadham) was given a stick and asked to tend cows, instead of thinking it was something ordained, he would think that it is a great fortune to be tending cows and would engage in it with great love.
 - *anRu* – what a time it was!
-- *vazhi thigaiththu alamaruginREn – mEvi anRu Anirai kAththavan* – Like
-  the one who showed the directions for those cowherds who were lost in
-  the forest. He is the one who showed the path in [SrI bhagavath
-  gIthA](http://githa.koyil.org/) 18.66 “*mAmEkam SaraNam vraja*”
-  (accept me as the only refuge). He will not show any other path.
-  Standing on the chariot, he showed the path for uplifting all
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s.
-- *ulagam …* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  declared himself as the lord of all by keeping his divine feet on
-  everyone/everything instead of just helping one town \[unlike in
-  krishNAvathAram, where emperumAn only helped AyarpAdi (gOkulam), in
-  SrI vAmanAvathAram, he helped everyone\].
-- *engu inith thalaip peyvanE* – How am I going to reach him? After
-  having missed such “*dhULi dhAnam*” (favour in the form of the dust of
-  his lotus feet – which is an easy way to reach him), will I be able to
-  reach him by undergoing any test?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asking
-  “After having missed out on the opportunity when he himself came and
-  helped, how am I going to engage in any sAdhanam (karma yOgam, gyAna
-  yOgam, bhakthi yOgam etc) and reach him?” and becoming hopeless.
+- *vazhi thigaiththu alamaruginREn – mEvi anRu Anirai kAththavan* – Like the one who showed the directions for those cowherds who were lost in the forest. He is the one who showed the path in SrI bhagavath gIthA 18.66 “*mAmEkam SaraNam vraja*” (accept me as the only refuge). He will not show any other path. Standing on the chariot, he showed the path for uplifting all jIvAthmAs.
+- *ulagam …* – emperumAn who declared himself as the lord of all by keeping his divine feet on everyone/everything instead of just helping one town \[unlike in krishNAvathAram, where emperumAn only helped AyarpAdi (gOkulam), in SrI vAmanAvathAram, he helped everyone\].
+- *engu inith thalaip peyvanE* – How am I going to reach him? After having missed such “*dhULi dhAnam*” (favour in the form of the dust of his lotus feet – which is an easy way to reach him), will I be able to reach him by undergoing any test? AzhwAr is asking “After having missed out on the opportunity when he himself came and helped, how am I going to engage in any sAdhanam (karma yOgam, gyAna yOgam, bhakthi yOgam etc) and reach him?” and becoming hopeless.
 </details>
 </details>
 </details>

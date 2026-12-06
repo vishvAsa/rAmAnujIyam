@@ -179,25 +179,24 @@ The Āḻvār prays unto the Lord who has blest him with perpetual light inside,
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Instead of becoming weak by only having internal experience and not seeing you physically, kindly bless me to see you to sustain myself and enjoy you”.
+In the seventh pAsuram, AzhwAr says “Instead of becoming weak by only having internal experience and not seeing you physically, kindly bless me to see you to sustain myself and enjoy you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,68 +244,28 @@ Your ways of being present with the form which is shining in my heart and being 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uNmaiyOdinmaiyAy vandhu – oNsudarOdu iruLumAy ninRa ARum* – Being
-  truthful towards me, he would remain in my heart in a radiant manner;
-  in my desire to see him externally, he remains non-existing and dark.
-  Alternative explanation – he manifests all his aspects fully for his
-  devotees and remains radiant and measurable by them; for others, he
-  hides all his aspects and make them believe that he does not exist and
-  remains dark to them. For the devotees he remains present with shining
-  radiance and for the others he remains non-existing and dark.
-- *vandhu en kaN koLA vagai nI karandhu ennaich cheyginRana* –
-  Furthermore, the distinguished interactions of yours towards me. I am
-  neither enjoying your radiance nor seeing the dark, but suffering in
-  the middle. He \[AzhwAr\] is neither in the group of mukthars
-  (liberated souls in paramapadham) nor in the group of samsAris (bound
-  souls in this material realm), he is standing outside both the groups.
-  Your tormenting of me by entering my heart and yet hiding from my
-  eyes.
-- *eN koL sindhaiyuL naiginREn* – I am not satisfied with what I have
-  attained \[the internal experience\]. And I am unable to see the means
-  to attain the remaining aspects \[physical vision\] with what I
-  already have. I become weak as soon as I start thinking about you.
-- *en kariya mANikkamE* – You revealed your beautiful form so that I
-  don’t waste my time using my eyes in worldly matters.
-- *en kariya mANikkamE* – Did you think that those who separated from
-  this form of yours can survive?
-- *en kaNgatku* – You know the thirst of my eyes; my eyes won’t remain
-  happy, even if I experienced you – they have to see for themselves.
-  They cannot be given something else to keep them happy.
-- *thiN koLLa* – If you are saying “I have given you internal experience
-  which is as good as physical experience”, I will not accept it.
-- *thiN koLLa* – I have to firmly see you, and cannot just accept
-  dream-like internal experience. When
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  asked “is that possible?”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “you
-  remained always physically visible to some \[for nithyasUris
-  (eternally free souls in paramapadham) and mukthAthmAs (liberated
-  souls), as said in vishNu sUktham ‘*sadhA paSyanthi sUraya:’*\]”.
-- *oru nAL aruLAy* – He is not saying that it is sufficient to see
-  emperumAn once, but just saying how great his thirst to see
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is;
-  just as a very thirsty person would say “let me wet my tongue with a
-  little bit of
-  water”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  saying “once I attain you, I will let you go subsequently”.
-- *un thiru uruvE* – Are these \[forms, qualities etc\] for your sake to
-  carefully hide them! As said in jithanthE sthOthram “*na thE rUpam …
-  bhakthAnAm*” (your form, qualities etc are not for your sake but for
-  your devotees only).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNmaiyOdinmaiyAy vandhu – oNsudarOdu iruLumAy ninRa ARum* – Being truthful towards me, he would remain in my heart in a radiant manner; in my desire to see him externally, he remains non-existing and dark. Alternative explanation – he manifests all his aspects fully for his devotees and remains radiant and measurable by them; for others, he hides all his aspects and make them believe that he does not exist and remains dark to them. For the devotees he remains present with shining radiance and for the others he remains non-existing and dark.
+- *vandhu en kaN koLA vagai nI karandhu ennaich cheyginRana* – Furthermore, the distinguished interactions of yours towards me. I am neither enjoying your radiance nor seeing the dark, but suffering in the middle. He \[AzhwAr\] is neither in the group of mukthars (liberated souls in paramapadham) nor in the group of samsAris (bound souls in this material realm), he is standing outside both the groups. Your tormenting of me by entering my heart and yet hiding from my eyes.
+- *eN koL sindhaiyuL naiginREn* – I am not satisfied with what I have attained \[the internal experience\]. And I am unable to see the means to attain the remaining aspects \[physical vision\] with what I already have. I become weak as soon as I start thinking about you.
+- *en kariya mANikkamE* – You revealed your beautiful form so that I don’t waste my time using my eyes in worldly matters.
+- *en kariya mANikkamE* – Did you think that those who separated from this form of yours can survive?
+- *en kaNgatku* – You know the thirst of my eyes; my eyes won’t remain happy, even if I experienced you – they have to see for themselves. They cannot be given something else to keep them happy.
+- *thiN koLLa* – If you are saying “I have given you internal experience which is as good as physical experience”, I will not accept it.
+- *thiN koLLa* – I have to firmly see you, and cannot just accept dream-like internal experience. When emperumAn asked “is that possible?”, AzhwAr says “you remained always physically visible to some \[for nithyasUris (eternally free souls in paramapadham) and mukthAthmAs (liberated souls), as said in vishNu sUktham ‘*sadhA paSyanthi sUraya:’*\]”.
+- *oru nAL aruLAy* – He is not saying that it is sufficient to see emperumAn once, but just saying how great his thirst to see emperumAn is; just as a very thirsty person would say “let me wet my tongue with a little bit of water”. AzhwAr is saying “once I attain you, I will let you go subsequently”.
+- *un thiru uruvE* – Are these \[forms, qualities etc\] for your sake to carefully hide them! As said in jithanthE sthOthram “*na thE rUpam … bhakthAnAm*” (your form, qualities etc are not for your sake but for your devotees only).
 </details>
 </details>
 </details>

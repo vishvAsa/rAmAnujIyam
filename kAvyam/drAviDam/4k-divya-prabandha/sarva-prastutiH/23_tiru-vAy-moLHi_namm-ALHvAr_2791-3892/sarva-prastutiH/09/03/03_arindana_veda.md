@@ -156,25 +156,24 @@ The Vedas proclaimed, “Vedāha metaṃ Puruṣaṃ Mahāntaṃ....”, that is
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is beyond the knowledge of vEdhams and rishis, revealed himself completely to me”.
+In the third pAsuram, AzhwAr becomes pleased saying “emperumAn who is beyond the knowledge of vEdhams and rishis, revealed himself completely to me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -206,42 +205,23 @@ SAsthrams such as brahmasUthram, ithihAsam, purANam etc help in knowing the natu
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aRindhana …* – vEdhams, the SAsthrams, which have knowledge about the
-  subjects which are most difficult to know; alternate explanation –
-  SAsthrams such as brahmasUthram, ithihAsams, purANams etc determine
-  the meanings of entities which are difficult to understand in vEdhams.
-- *aRindhana koLga* – One can only know that “he is difficult to be
-  known” as said in thaiththirIya upanishath “*yathO vAchO
-  nivarthanthE*” (the speech returned), kaushIdhakI upanishath “*yasyA
-  matham thasya matham”* (one who thinks he does not know, knows) and
-  kaushIdhakI upanishath “*avigyAtham vijAnathAm*” (one who thinks he
-  knows, does not know).
-- *aRindhanar ellAm* – The greatly knowledgeable sages such as parASara,
-  vyAsa, vAlmIki.
-- *ariyai vaNangi* – vaNangi – ASrayaNa (surrender). Surrendering unto
-  the one who removes all sorrows.
-- *aRindhanar, nOygaL aRukkum marundhE* – They only knew that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  “*samsAra dhuritha bhEshajam*” (the quick medicine to eliminate
-  samsAra); “*samsAra sarpa sandhashta  nashta chEshtaika bhEshajam*”
-  (Those who are bitten by the snake of samsAra and remain unconscious,
-  will be freed as soon as they hear the name of krishNa). They did not
-  immerse in his enjoyability; another explanation – they did not
-  immerse in his being the unconditional means.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRindhana …* – vEdhams, the SAsthrams, which have knowledge about the subjects which are most difficult to know; alternate explanation – SAsthrams such as brahmasUthram, ithihAsams, purANams etc determine the meanings of entities which are difficult to understand in vEdhams.
+- *aRindhana koLga* – One can only know that “he is difficult to be known” as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned), kaushIdhakI upanishath “*yasyA matham thasya matham”* (one who thinks he does not know, knows) and kaushIdhakI upanishath “*avigyAtham vijAnathAm*” (one who thinks he knows, does not know).
+- *aRindhanar ellAm* – The greatly knowledgeable sages such as parASara, vyAsa, vAlmIki.
+- *ariyai vaNangi* – vaNangi – ASrayaNa (surrender). Surrendering unto the one who removes all sorrows.
+- *aRindhanar, nOygaL aRukkum marundhE* – They only knew that emperumAn is “*samsAra dhuritha bhEshajam*” (the quick medicine to eliminate samsAra); “*samsAra sarpa sandhashta  nashta chEshtaika bhEshajam*” (Those who are bitten by the snake of samsAra and remain unconscious, will be freed as soon as they hear the name of krishNa). They did not immerse in his enjoyability; another explanation – they did not immerse in his being the unconditional means.
 </details>
 </details>
 </details>

@@ -92,86 +92,64 @@ Towards the end of this decad, as can be seen from stanza ten, the Āḻvār, ho
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-kesavan-thamar/)
+Previous Decad
 
-**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
 
-aNaivadhu – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) with love, establishes the supremacy of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which was highlighted in [thiruvAimozhi 2.7.12](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-12-dhamodharanai/) “*dhAmOdharanai*” pAsuram and mercifully instructs others to take shelter of such [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+aNaivadhu – AzhwAr with love, establishes the supremacy of emperumAn which was highlighted in thiruvAimozhi 2.7.12 “*dhAmOdharanai*” pAsuram and mercifully instructs others to take shelter of such sarvESvaran.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) transformed those who are related to him (AzhwAr) like himself (AzhwAr), mercifully thinks that “this is not sufficient \[even others should be blessed by emperumAn\]” and thinks that everyone should be transformed to enjoy emperumAn exclusively. AzhwAr became very pleased that emperumAn bestowed his great wealth which is exclusive to him, which includes periya pirAttiyAr (SrI mahAlakshmi), nithyasUris who are all his servitors starting with Adhi SEsha who is his bed, the boundless wealth that cannot be imagined/achieved by even greatly knowledgeable brahmA et al, but that which can be achieved easily by holding on to his divine feet. This wealth that is attained by mukthas (liberated souls) has no trace of sorrow, fully joyful, having unsurpassed auspiciousness, well manifested for those who enjoy it, without any break and top-most. Because [SrIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), he has the right to bestow it to anyone who desires it, he bestows the same to AzhwAr and those who are related to him. Being pleased with this situation, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to help everyone to get the same benefit, explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s “*mOksha pradhathvam*” (ability to liberate others) and his wealth/ability that makes him liberate others, instructs the same to others. But at the end he completes \[the decad\] saying “I  became exclusively enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) unlike these others \[who did not become devoted to emperumAn even after hearing these instructions\]”.
+In the eighth decad – AzhwAr seeing that emperumAn transformed those who are related to him (AzhwAr) like himself (AzhwAr), mercifully thinks that “this is not sufficient \[even others should be blessed by emperumAn\]” and thinks that everyone should be transformed to enjoy emperumAn exclusively. AzhwAr became very pleased that emperumAn bestowed his great wealth which is exclusive to him, which includes periya pirAttiyAr (SrI mahAlakshmi), nithyasUris who are all his servitors starting with Adhi SEsha who is his bed, the boundless wealth that cannot be imagined/achieved by even greatly knowledgeable brahmA et al, but that which can be achieved easily by holding on to his divine feet. This wealth that is attained by mukthas (liberated souls) has no trace of sorrow, fully joyful, having unsurpassed auspiciousness, well manifested for those who enjoy it, without any break and top-most. Because SrIman nArAyaNan is sarvESvaran, he has the right to bestow it to anyone who desires it, he bestows the same to AzhwAr and those who are related to him. Being pleased with this situation, AzhwAr desiring to help everyone to get the same benefit, explains bhagavAn‘s “*mOksha pradhathvam*” (ability to liberate others) and his wealth/ability that makes him liberate others, instructs the same to others. But at the end he completes \[the decad\] saying “I  became exclusively enjoying emperumAn unlike these others \[who did not become devoted to emperumAn even after hearing these instructions\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the eighth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) liberating all those who are related to him and the supremacy of emperumAn which lets him do that, and thinks “the materialistic people cannot miss this opportunity” and instructs them the following aspects:
+In the eighth decad – AzhwAr meditates upon emperumAn liberating all those who are related to him and the supremacy of emperumAn which lets him do that, and thinks “the materialistic people cannot miss this opportunity” and instructs them the following aspects:
 
-- [emperumAn’](http://acharyas.koyil.org/index.php/sriman-narayanan/)s
-  ability to control everyone/everything
-- his ability to eliminate the toiling in this material realm and to
-  bestow liberation
-- his activities which facilitate such removal of hurdles and bestowing
-  of liberation
-- the qualities such as saulabhyam (simplicity) etc which are revealed
-  through such activities are to be eternally enjoyed \[by us\]
+- emperumAn’s ability to control everyone/everything
+- his ability to eliminate the toiling in this material realm and to bestow liberation
+- his activities which facilitate such removal of hurdles and bestowing of liberation
+- the qualities such as saulabhyam (simplicity) etc which are revealed through such activities are to be eternally enjoyed \[by us\]
 - the many incarnations which reveal such qualities
 - even in his incarnations his supremacy is well observed
-- while incarnating, due to great love in protecting \[his devotees\],
-  he performs many activities
-- there are not many who comprehend the aspects which reveal his
-  supremacy while he incarnates
+- while incarnating, due to great love in protecting \[his devotees\], he performs many activities
+- there are not many who comprehend the aspects which reveal his supremacy while he incarnates
 - his simplicity towards his devotees is unlimited
-- how [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed
-  such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- how AzhwAr enjoyed such emperumAn
 
-After explaining these, he becomes self-satisfied and stops his instructions to others. The parathvam (supremacy) explained here is with respect to mOksha pradhathvam (ability to liberate others) unlike the supremacy explained in [thiruvAimozhi 1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/) “*uyaravaRa*” which is focused on explaining his svarUpam (true nature) and [thiruvAimozhi 2.2](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-thinnan/) “*thiNNann vIdu*” which is focused on his being supreme even in humanly incarnations.
+After explaining these, he becomes self-satisfied and stops his instructions to others. The parathvam (supremacy) explained here is with respect to mOksha pradhathvam (ability to liberate others) unlike the supremacy explained in thiruvAimozhi 1.1 “*uyaravaRa*” which is focused on explaining his svarUpam (true nature) and thiruvAimozhi 2.2 “*thiNNann vIdu*” which is focused on his being supreme even in humanly incarnations.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In “*kESavan thamar*” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  explained how [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s attachment towards him extended to his relatives. In this decad, he thinks “since he accepts everyone just due to their relationship to me, let me also establish a connection to the worldly people and make them the target of his mercy” and starts instructing them.
+In “*kESavan thamar*” AzhwAr  explained how sarvESvaran‘s attachment towards him extended to his relatives. In this decad, he thinks “since he accepts everyone just due to their relationship to me, let me also establish a connection to the worldly people and make them the target of his mercy” and starts instructing them.
 
-There are some AchAryas who explain this decad as revealing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s supremacy. But [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) explains this as revealing *mOksha pradhathvam* (bhagavAn’s ability to liberate others). Both are related to each other; [Isvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) can only be *mOksha pradhan* (one who can bestow mOksham); similarly if one can liberate others, he must be [Isvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme lord). What did [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explain in this decad? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s many favours such as
+There are some AchAryas who explain this decad as revealing bhagavAn‘s supremacy. But bhattar explains this as revealing *mOksha pradhathvam* (bhagavAn’s ability to liberate others). Both are related to each other; Isvaran can only be *mOksha pradhan* (one who can bestow mOksham); similarly if one can liberate others, he must be Isvaran (supreme lord). What did AzhwAr explain in this decad? AzhwAr meditates upon emperumAn‘s many favours such as
 
-- [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  first creating adhvEsham (non-hatred) in
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+- sarvESvaran first creating adhvEsham (non-hatred) in AzhwAr
 - making AzhwAr turn towards him and creating liking for him
 - continuously pursuing AzhwAr even if AzhwAr turns away from him, and
-- not stopping such favours just with AzhwAr but extending the same to
-  all those who are related to AzhwAr
+- not stopping such favours just with AzhwAr but extending the same to all those who are related to AzhwAr
 
-AzhwAr thinks about these aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and decides “after this being the nature of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), let me help everyone achieve the same result which I got” and looks at the worldly people and explains them that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the one who liberates everyone from the bondage in this material realm.
+AzhwAr thinks about these aspects of emperumAn and decides “after this being the nature of sarvESvaran, let me help everyone achieve the same result which I got” and looks at the worldly people and explains them that bhagavAn is the one who liberates everyone from the bondage in this material realm.
 
-The great wealth which he got, that he explains to others is – \[as explained in nanjIyar’s introduction\]  that which includes [periya pirAttiyAr (SrI mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), nithyasUris who are all his servitors starting with Adhi SEsha who is his bed, the boundless wealth that cannot be imagined/achieved by even greatly knowledgeable brahmA et al, but that which can be achieved easily by holding on to his divine feet. This wealth that is attained by mukthas (liberated souls) has no trace of sorrow, is fully joyful, has unsurpassed auspiciousness, well manifested for those who enjoy it, without any break and is top-most. Seeing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is greatly interested in helping him and his relatives, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to transform materialistic people also  to be fully focused on emperumAn, instructs them with good advice. But even after hearing that, they don’t change their mind like rAvaNa ignored the good advice of mAlvayAn et al. Seeing this AzhwAr thinks “What is the use of giving up my personal joyful experience and wasting my time with these people who ignore this good advice?” and like the ones who fled and escaped with their wealth while being attacked by robbers will feel joyful, AzhwAr meditates upon his own fortune and becomes blissful thinking “I am glad that I did not become like these materialistic people to start with”.
+The great wealth which he got, that he explains to others is – \[as explained in nanjIyar’s introduction\]  that which includes periya pirAttiyAr (SrI mahAlakshmi), nithyasUris who are all his servitors starting with Adhi SEsha who is his bed, the boundless wealth that cannot be imagined/achieved by even greatly knowledgeable brahmA et al, but that which can be achieved easily by holding on to his divine feet. This wealth that is attained by mukthas (liberated souls) has no trace of sorrow, is fully joyful, has unsurpassed auspiciousness, well manifested for those who enjoy it, without any break and is top-most. Seeing that emperumAn is greatly interested in helping him and his relatives, AzhwAr desiring to transform materialistic people also  to be fully focused on emperumAn, instructs them with good advice. But even after hearing that, they don’t change their mind like rAvaNa ignored the good advice of mAlvayAn et al. Seeing this AzhwAr thinks “What is the use of giving up my personal joyful experience and wasting my time with these people who ignore this good advice?” and like the ones who fled and escaped with their wealth while being attacked by robbers will feel joyful, AzhwAr meditates upon his own fortune and becomes blissful thinking “I am glad that I did not become like these materialistic people to start with”.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-1-anaivadhu-aravanaimel/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-2-nindhum-thuyar/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-3-punarkkum-ayanam/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-4-pulan-aindhum/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-5-ovath-thuyar/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-6-thirththan/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-7-kidhandhirundhu/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-8-kanbar-ar/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-9-engumulan-kannan/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-10-sirmai-kol/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-8-11-kan-thalangal/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

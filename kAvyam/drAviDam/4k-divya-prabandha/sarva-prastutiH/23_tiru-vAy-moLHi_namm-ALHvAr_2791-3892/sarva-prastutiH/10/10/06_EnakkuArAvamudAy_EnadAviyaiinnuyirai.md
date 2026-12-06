@@ -186,25 +186,24 @@ You have perforce to consume what remains of me still.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You, who are very determined towards me just as you are towards periya pirAttiyAr, who showed great attachment even towards my body/nature, and consumed me, should mercifully accept me quickly, without neglecting me”.
+In the sixth pAsuram, AzhwAr says “You, who are very determined towards me just as you are towards periya pirAttiyAr, who showed great attachment even towards my body/nature, and consumed me, should mercifully accept me quickly, without neglecting me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -239,68 +238,37 @@ You are the beloved for lakshmi who has internal qualities matching her feminini
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enakku ArA amudhAy* – You are unlike the worldly nectar, which is
-  like saltwater enjoyed by the dhEvathAs. You, who are enjoyed even by
-  all the nithyasUris, granted yourself to me who is a samsAri.
-- *enadhu Aviyai* – Having my claim of ownership as the only reason, you
-  desired by body just as the sweat and dirt of the beloved woman will
-  be desired by a kAmuka (man who is in love).
-- *in uyirai* – In bhagavAn’s opinion, AthmA is very fragrant.
-  Alternatively, just as Tuesday is said as mangaLavAram (auspicious
-  day), AzhwAr is sarcastically saying that the AthmA is inferior due to
-  the connection with matter.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enakku ArA amudhAy* – You are unlike the worldly nectar, which is like saltwater enjoyed by the dhEvathAs. You, who are enjoyed even by all the nithyasUris, granted yourself to me who is a samsAri.
+- *enadhu Aviyai* – Having my claim of ownership as the only reason, you desired by body just as the sweat and dirt of the beloved woman will be desired by a kAmuka (man who is in love).
+- *in uyirai* – In bhagavAn’s opinion, AthmA is very fragrant. Alternatively, just as Tuesday is said as mangaLavAram (auspicious day), AzhwAr is sarcastically saying that the AthmA is inferior due to the connection with matter.
 - *manakku ArAmai …* – For manas (mind/heart).
 - *ArAmai* – Without getting satisfied.
 - *manni uNdittAy* – You eternally enjoyed.
-- *ini uNdozhiyAy* – Don’t stop what you started, fully enjoy me. Did I
-  assist you in any way for what you have done to me to bring me up to
-  this stage? Should I pray to you to have you fulfil your own duty? It
-  appears that AzhwAr’s nectar is having the ability to be the enjoyer!
-- *punak kAyA …* – Will it match your stature to like this AthmA
-  (AzhwAr) and its SarIram (body)? Will it match the stature of those
-  \[pirAtti et al\] who are dear to you?
-- *punak kAyA niRaththa* – Your form resembles a well blossomed kAyAmpU
-  in its natural habitat.
-- *puNdarIgak kaN* – The eyes are showering the nectar of vAthsalyam
-  (motherly forbearance).
-- *sem kani vAy* – Your smile resembles reddish fruit. These are your
-  aspects which are dear to pirAtti.
-- *punak kAyA …* – It appears as if a kAyAm tree is flowering as lotus
-  and ripening into a reddish fruit. This is how his divine form, divine
-  eyes and divine lips are.
-- *unakkERkum* – She is so tender that she cannot even be explained
-  through words as done in emperumAn’s case. Oh you who are dear to
-  pirAtti who is having a comparable, beautiful form to you and who
-  appears to be made of the buds of a flower! AzhwAr is speaking about
-  the beauty in saying “*unakkERkum kOlam*“. AzhwAr is doing
-  nyAyAthidhESam (comparing a quality, that is beauty \[svarUpAthidhESam
-  – comparing the entity itself\]).
-- *kOla malarp pAvaikku anbA! en anbEyO!* – Towards her, you are having
-  love, but towards us, I cannot distinguish between love and you who
-  are having such love; just as gyAthA (knowledgeable person – AthmA) is
-  said as gyAnam (knowledge). SArIraka mImAmsA 2.3.30 “*thath guNa
-  sArathvAth thathvyapadhESa:”* (for AthmA, since gyAnam as a
-  characteristic is the essence, it is referred to as gyAnam itself,
-  just as a person is called gyAnavAn (one with knowledge))
+- *ini uNdozhiyAy* – Don’t stop what you started, fully enjoy me. Did I assist you in any way for what you have done to me to bring me up to this stage? Should I pray to you to have you fulfil your own duty? It appears that AzhwAr’s nectar is having the ability to be the enjoyer!
+- *punak kAyA …* – Will it match your stature to like this AthmA (AzhwAr) and its SarIram (body)? Will it match the stature of those \[pirAtti et al\] who are dear to you?
+- *punak kAyA niRaththa* – Your form resembles a well blossomed kAyAmpU in its natural habitat.
+- *puNdarIgak kaN* – The eyes are showering the nectar of vAthsalyam (motherly forbearance).
+- *sem kani vAy* – Your smile resembles reddish fruit. These are your aspects which are dear to pirAtti.
+- *punak kAyA …* – It appears as if a kAyAm tree is flowering as lotus and ripening into a reddish fruit. This is how his divine form, divine eyes and divine lips are.
+- *unakkERkum* – She is so tender that she cannot even be explained through words as done in emperumAn’s case. Oh you who are dear to pirAtti who is having a comparable, beautiful form to you and who appears to be made of the buds of a flower! AzhwAr is speaking about the beauty in saying “*unakkERkum kOlam*“. AzhwAr is doing nyAyAthidhESam (comparing a quality, that is beauty \[svarUpAthidhESam – comparing the entity itself\]).
+- *kOla malarp pAvaikku anbA! en anbEyO!* – Towards her, you are having love, but towards us, I cannot distinguish between love and you who are having such love; just as gyAthA (knowledgeable person – AthmA) is said as gyAnam (knowledge). SArIraka mImAmsA 2.3.30 “*thath guNa sArathvAth thathvyapadhESa:”* (for AthmA, since gyAnam as a characteristic is the essence, it is referred to as gyAnam itself, just as a person is called gyAnavAn (one with knowledge))
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You, who are very determined towards me just as you are towards periya pirAttiyAr, who showed great attachment even towards my body/nature, and consumed me, should mercifully accept me quickly, without neglecting me”.
+Sixth pAsuram. AzhwAr says “You, who are very determined towards me just as you are towards periya pirAttiyAr, who showed great attachment even towards my body/nature, and consumed me, should mercifully accept me quickly, without neglecting me”.
 
 *enakku ArAvamudhAy enadhAviyai innuyirai*  
 *manakkArAmai manni uNdittAy ini uNdozhiyAy  

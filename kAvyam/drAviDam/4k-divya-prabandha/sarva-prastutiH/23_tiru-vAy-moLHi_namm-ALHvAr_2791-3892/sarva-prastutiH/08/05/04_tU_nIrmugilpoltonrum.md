@@ -177,25 +177,24 @@ And eyes lovely, akin to lotus which sweet water holds.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) presents to emperumAn saying “I am unable to completely express how your beauty enters in my heart, fills it and torments me”.
+In the fourth pAsuram, AzhwAr presents to emperumAn saying “I am unable to completely express how your beauty enters in my heart, fills it and torments me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,56 +241,28 @@ Oh my lord who is mercifully resting in kshIrArNava having whitish fluid, like a
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thU nIr mugil pOl thOnRum* – emperumAn appears like a rain cloud
-  which will remove the fatigue as soon as it is seen.
-- *nin sudar koL vadivum* – Since emperumAn’s divine form is made of
-  pure goodness having perfect radiance, a cloud which is made of
-  worldly matter cannot be cited as example. He is as said in
-  [thiruvAimozhi
-  1.7.4](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-4-mayarvu-ara/)
-  “*oN sudark kaRRaiyE*” (a radiant beam of rays).
-- *kani vAyum* – His mouth appears like a well ripened fruit which will
-  tempt one to consume it immediately upon seeing it.
-- *thE nIrk kamalak kaNgaLum* – Eyes which resemble lotus which has
-  honey as its water. With this, the freshness is thought about. Also
-  said as the eyes which are having the nature of honey. That is, his
-  eyes are available to be drunk by our eyes.
-- *vandhu en sindhai niRaindhavA* – AzhwAr is saying “I cannot express
-  how emperumAn entered and filled my heart”. Worldly matters can be
-  enjoyed but will be forgotten; matters relating to emperumAn will
-  remain etched in the heart.
-- *mA nIr veLLi malai than mEl* – In the vast water body, on top of a
-  silver mountain.
-- *vaN kAr neela mugil pOla* – Like a magnanimous, darkish, loaded cloud
-  floating \[on that mountain\]. Or like a magnanimous, rainy season
-  cloud floating \[on that mountain\].
-- *thU nIrk kadal pOl thuyilvAnE* – Oh one who is mercifully resting on
-  thiruvananthAzhwAn (AdhiSEsha) in the pure water! As *veLLi malai*
-  (silver mountain) is highlighted in the example, it can be inferred in
-  the actual object as well.
-- *endhAy* – The apt relationship which makes us not to leave him even
-  if he does not have any of the distinguished aspects explained
-  previously.
-- *endhAy – vandhu en sindhai niRandhavA – solla mAttEn* – His shining
-  form in my heart is causing sorrow and I cannot express it. In
-  separation, thinking about his qualities will lead to sorrow only. His
-  reclining on the pure ocean indicates that emperumAn arrived and
-  reclined there ahead of time, for those \[dhEvas\] who don’t even have
-  the desire to see him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thU nIr mugil pOl thOnRum* – emperumAn appears like a rain cloud which will remove the fatigue as soon as it is seen.
+- *nin sudar koL vadivum* – Since emperumAn’s divine form is made of pure goodness having perfect radiance, a cloud which is made of worldly matter cannot be cited as example. He is as said in thiruvAimozhi 1.7.4 “*oN sudark kaRRaiyE*” (a radiant beam of rays).
+- *kani vAyum* – His mouth appears like a well ripened fruit which will tempt one to consume it immediately upon seeing it.
+- *thE nIrk kamalak kaNgaLum* – Eyes which resemble lotus which has honey as its water. With this, the freshness is thought about. Also said as the eyes which are having the nature of honey. That is, his eyes are available to be drunk by our eyes.
+- *vandhu en sindhai niRaindhavA* – AzhwAr is saying “I cannot express how emperumAn entered and filled my heart”. Worldly matters can be enjoyed but will be forgotten; matters relating to emperumAn will remain etched in the heart.
+- *mA nIr veLLi malai than mEl* – In the vast water body, on top of a silver mountain.
+- *vaN kAr neela mugil pOla* – Like a magnanimous, darkish, loaded cloud floating \[on that mountain\]. Or like a magnanimous, rainy season cloud floating \[on that mountain\].
+- *thU nIrk kadal pOl thuyilvAnE* – Oh one who is mercifully resting on thiruvananthAzhwAn (AdhiSEsha) in the pure water! As *veLLi malai* (silver mountain) is highlighted in the example, it can be inferred in the actual object as well.
+- *endhAy* – The apt relationship which makes us not to leave him even if he does not have any of the distinguished aspects explained previously.
+- *endhAy – vandhu en sindhai niRandhavA – solla mAttEn* – His shining form in my heart is causing sorrow and I cannot express it. In separation, thinking about his qualities will lead to sorrow only. His reclining on the pure ocean indicates that emperumAn arrived and reclined there ahead of time, for those \[dhEvas\] who don’t even have the desire to see him.
 </details>
 </details>
 </details>

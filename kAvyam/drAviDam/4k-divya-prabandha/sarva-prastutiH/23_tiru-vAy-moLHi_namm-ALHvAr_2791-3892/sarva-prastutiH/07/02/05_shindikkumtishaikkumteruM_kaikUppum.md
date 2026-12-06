@@ -198,25 +198,24 @@ She calls out, “Oh, Lord in Tiruvaraṅkam”, and tears from her eyes do rain
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother informs the transformations her daughter is going through every moment and says “Would it befit your qualities such as ASritha vAthsalya (motherly affection towards devotees) etc to torment her in this manner?”
+In the fifth pAsuram, parAnguSa nAyaki’s mother informs the transformations her daughter is going through every moment and says “Would it befit your qualities such as ASritha vAthsalya (motherly affection towards devotees) etc to torment her in this manner?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -264,101 +263,54 @@ mayangum – becomes unconscious (since her desire is not fulfilled).
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) tore apart the body of hiraNya, the asura in the particular time of sandhyA and being infinitely enjoyable, churned the ocean having waves; oh one who bewildered this girl who has a perfectly fit form and is desiring to unite with you to have external experience of enjoying your divine feet only! She thinks about how you united with her previously, becomes bewildered, regains composure and performs anjali; she calls you saying “Oh one who is residing in kOyil!” and bows her head; remaining there itself, with eyes filled with cool tears, repeatedly saying “come and accept me” she becomes unconscious. Implies that she goes through all kinds of transformations with respect to romantic interactions with emperumAn.
+You (emperumAn) tore apart the body of hiraNya, the asura in the particular time of sandhyA and being infinitely enjoyable, churned the ocean having waves; oh one who bewildered this girl who has a perfectly fit form and is desiring to unite with you to have external experience of enjoying your divine feet only! She thinks about how you united with her previously, becomes bewildered, regains composure and performs anjali; she calls you saying “Oh one who is residing in kOyil!” and bows her head; remaining there itself, with eyes filled with cool tears, repeatedly saying “come and accept me” she becomes unconscious. Implies that she goes through all kinds of transformations with respect to romantic interactions with emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sindhikkum* – She thinks about your qualities such as saundharyam
-  (beauty) and your previous unions with her. Previously she was not
-  even able to think about these; this is also a transformation like
-  being unconscious.
-- *thisaikkum* – becomes bewildered since she does not see you
-  immediately.
-- *thERum* – without any reason, suddenly she acquired clarity in mind.
-  This is frightening me; while she is unconscious, the sudden awakening
-  as if her desire was fulfilled, is frightening. \[Usually\] one
-  acquires clarity in his/her final moments – so her sudden awakening
-  should be feared. Whenever uyndha piLLai araiyar recited this pAsuram,
-  nanjIyar would mercifully say “My bad! she is now saying ‘thERum’ “.
-- *kai kUppum* – This is her nature. Previously it was said “*mayangum
-  kai kUppum*” (she will become unconscious and perform anjali) and here
-  it is saying “*thERum kai kUppum*” (she realises and performs anjali);
-  while rest of the aspects are changing, this \[worshipping him\] is a
-  constant factor since it is part of her nature. It is said in
-  mahAbhAratham mOksha dharmam “*nithyAnjali putA hrushtA:*” (they are
-  always performing anjali). The existence is present in both
-  unconscious and awakened states; the true nature is as explained in
-  thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdu nAm*” (we should
-  serve continuously). That which is constantly performed is the goal.
-- *thiruvarangaththu uLLAy ennum* – nanjIyar would mercifully say
-  “*perumALE ennum*“.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  desired only due to his presence in this dhivya dhESam.
-- *vandhikkum* – Having “*thiruvarangaththuLLAy*” fixated in her heart,
-  she praises “What a face! What a smile! What a garland he is
-  wearing!”; alternative explanation – devoid of any pride, she would
-  remain at his divine feet.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sindhikkum* – She thinks about your qualities such as saundharyam (beauty) and your previous unions with her. Previously she was not even able to think about these; this is also a transformation like being unconscious.
+- *thisaikkum* – becomes bewildered since she does not see you immediately.
+- *thERum* – without any reason, suddenly she acquired clarity in mind. This is frightening me; while she is unconscious, the sudden awakening as if her desire was fulfilled, is frightening. \[Usually\] one acquires clarity in his/her final moments – so her sudden awakening should be feared. Whenever uyndha piLLai araiyar recited this pAsuram, nanjIyar would mercifully say “My bad! she is now saying ‘thERum’ “.
+- *kai kUppum* – This is her nature. Previously it was said “*mayangum kai kUppum*” (she will become unconscious and perform anjali) and here it is saying “*thERum kai kUppum*” (she realises and performs anjali); while rest of the aspects are changing, this \[worshipping him\] is a constant factor since it is part of her nature. It is said in mahAbhAratham mOksha dharmam “*nithyAnjali putA hrushtA:*” (they are always performing anjali). The existence is present in both unconscious and awakened states; the true nature is as explained in thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdu nAm*” (we should serve continuously). That which is constantly performed is the goal.
+- *thiruvarangaththu uLLAy ennum* – nanjIyar would mercifully say “*perumALE ennum*“. emperumAn is desired only due to his presence in this dhivya dhESam.
+- *vandhikkum* – Having “*thiruvarangaththuLLAy*” fixated in her heart, she praises “What a face! What a smile! What a garland he is wearing!”; alternative explanation – devoid of any pride, she would remain at his divine feet.
 - *AngE* – in that state.
-- *mazhaik kaNNIr …* – With cool tears, she would say “have you come”
-  and will lose her mind.
+- *mazhaik kaNNIr …* – With cool tears, she would say “have you come” and will lose her mind.
 
 Will he come as soon as one thinks about him?
 
-- *andhip pOdhu* – Would you only help those who have clarity as said in
-  SrIvishNu purANam 1.19.85 “*maththas sarvam aham sarvam mayi sarvam
-  sanAthanE*” (prahlAdha said “Everything originated from me and
-  everything subdued into me, who is eternal”)? Can you not help those
-  who are bewildered? Did you not tear the demoniac hiraNya’s body
-  arriving at the time which was contrary to the boon he acquired? Would
-  you only help if the father becomes an enemy? Can you not help when
-  you are the enemy? There is no greater enmity than not helping even at
-  this stage.
+- *andhip pOdhu* – Would you only help those who have clarity as said in SrIvishNu purANam 1.19.85 “*maththas sarvam aham sarvam mayi sarvam sanAthanE*” (prahlAdha said “Everything originated from me and everything subdued into me, who is eternal”)? Can you not help those who are bewildered? Did you not tear the demoniac hiraNya’s body arriving at the time which was contrary to the boon he acquired? Would you only help if the father becomes an enemy? Can you not help when you are the enemy? There is no greater enmity than not helping even at this stage.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “I helped the child once. Is there any other incident?” and the mother responds “Did you not help subsequently?”
+emperumAn says “I helped the child once. Is there any other incident?” and the mother responds “Did you not help subsequently?”
 
-- *alai kadal kadaindha* – Did you not churn the ocean even for the
-  prayOjanAntharaparars (those who are looking for other benefits from
-  you)? Would you only help those who would use you to fulfil their own
-  desires? Can you not help those who consider you as the only benefit?
-- *AramudhE* –  They churned the ocean with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nectar
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
-- *sandhiththu …* – You are playing with the mind of this girl who
-  desires to reach you and be at your divine feet! Alternative
-  explanation – the girl who is holding on to her life to reach you and
-  finish herself in your presence. valiththa – having firm faith. She
-  remains as said in SrI rAmAyaNam sundhara kANdam 36.30 “*thAvadhyaham
-  dhUtha jijIvishEyam*” (Oh hanuman! I wish to be alive until I hear
-  about my beloved lord’s activity to save me).
-- *maiyal seydhAnE* – Even for my daughter who desired for you, the
-  result is bewilderment.
+- *alai kadal kadaindha* – Did you not churn the ocean even for the prayOjanAntharaparars (those who are looking for other benefits from you)? Would you only help those who would use you to fulfil their own desires? Can you not help those who consider you as the only benefit?
+- *AramudhE* –  They churned the ocean with AzhwAr‘s nectar \[emperumAn\].
+- *sandhiththu …* – You are playing with the mind of this girl who desires to reach you and be at your divine feet! Alternative explanation – the girl who is holding on to her life to reach you and finish herself in your presence. valiththa – having firm faith. She remains as said in SrI rAmAyaNam sundhara kANdam 36.30 “*thAvadhyaham dhUtha jijIvishEyam*” (Oh hanuman! I wish to be alive until I hear about my beloved lord’s activity to save me).
+- *maiyal seydhAnE* – Even for my daughter who desired for you, the result is bewilderment.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother informs the transformations her daughter is going through every moment and says “Would it befit your qualities such as ASritha vAthsalya (motherly affection towards devotees) etc to torment her in this manner?”
+Fifth pAsuram. parAnguSa nAyaki’s mother informs the transformations her daughter is going through every moment and says “Would it befit your qualities such as ASritha vAthsalya (motherly affection towards devotees) etc to torment her in this manner?”
 
 *sindhikkum thisaikkum thERum kai kUppum thiruvarangaththuLLAy ennum*  
 *vandhikkum AngE mazhaik kaN nIr malga vandhidAy enRenRE mayangum*  
 *andhip pOdhavuNan udal idandhAnE! alai kadal kadaindha AramudhE!*  
 *sandhiththun charaNam sArvadhE valiththa thaiyalai maiyal seydhAnE*
 
-You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) tore apart the body of hiraNya, the asura in the particular time of sandhyA and being infinitely enjoyable, churned the ocean having waves; oh one who bewildered this girl who has a perfectly fit form and is desiring to unite with you to have external experience of enjoying your divine feet only! She thinks about how you united with her previously, becomes bewildered, regains composure and performs anjali; she calls you saying “Oh one who is residing in kOyil!” and bows her head; remaining there itself, with eyes filled with cool tears, repeatedly saying “come and accept me” she becomes unconscious. Implies that she goes through all kinds of transformations with respect to romantic interactions with emperumAn.
+You (emperumAn) tore apart the body of hiraNya, the asura in the particular time of sandhyA and being infinitely enjoyable, churned the ocean having waves; oh one who bewildered this girl who has a perfectly fit form and is desiring to unite with you to have external experience of enjoying your divine feet only! She thinks about how you united with her previously, becomes bewildered, regains composure and performs anjali; she calls you saying “Oh one who is residing in kOyil!” and bows her head; remaining there itself, with eyes filled with cool tears, repeatedly saying “come and accept me” she becomes unconscious. Implies that she goes through all kinds of transformations with respect to romantic interactions with emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

@@ -216,25 +216,24 @@ The cool crescent Moon on matted locks and stands revered
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having primary personalities such as brahmA, rudhra etc, as his wealth.
+In eighth pAsuram – AzhwAr speaks about emperumAn having primary personalities such as brahmA, rudhra etc, as his wealth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -278,42 +277,23 @@ What should I call krishNa who completely won over me by his beauty of wearing b
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *oLi maNi vaNNan enkO* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  recollecting the beauty of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  which he described in previous pAsuram.
-- *oruvan* … – Should I call him as rudhra who is considered as the
-  primordial lord by ignorant people, who is having cool crescent moon
-  \[on his head\] and matted hair?
-- *naLir madhich chadaiyan enkO …* – Should I call him as the one who is
-  having the best knowledge? \[Double meaning – Here, madhi is explained
-  as knowledge (thalaiyAna madhi – best knowledge); thalaiyAna madhi
-  also means crescent moon on his head\]. If ignorance of his followers
-  were removed, he would have nothing great.  Should I call him as
-  brahmA who is the father of such rudhra?
-- *aLi magizhndhu* – He created the worlds only to protect them and in
-  turn they praise him. He stood satisfied after the purpose of his
-  creation got fulfilled.
-- *kaLi malar* … – kaLi – honey; malar – flower.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is wearing a thuLasi garland which has both honey and flowers, and
-  capturing me fully by manifesting that beautiful garland, being easily
-  approachable by me and having amazing qualities and activities.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oLi maNi vaNNan enkO* – AzhwAr is recollecting the beauty of emperumAn which he described in previous pAsuram.
+- *oruvan* … – Should I call him as rudhra who is considered as the primordial lord by ignorant people, who is having cool crescent moon \[on his head\] and matted hair?
+- *naLir madhich chadaiyan enkO …* – Should I call him as the one who is having the best knowledge? \[Double meaning – Here, madhi is explained as knowledge (thalaiyAna madhi – best knowledge); thalaiyAna madhi also means crescent moon on his head\]. If ignorance of his followers were removed, he would have nothing great.  Should I call him as brahmA who is the father of such rudhra?
+- *aLi magizhndhu* – He created the worlds only to protect them and in turn they praise him. He stood satisfied after the purpose of his creation got fulfilled.
+- *kaLi malar* … – kaLi – honey; malar – flower. emperumAn who is wearing a thuLasi garland which has both honey and flowers, and capturing me fully by manifesting that beautiful garland, being easily approachable by me and having amazing qualities and activities.
 </details>
 </details>
 </details>

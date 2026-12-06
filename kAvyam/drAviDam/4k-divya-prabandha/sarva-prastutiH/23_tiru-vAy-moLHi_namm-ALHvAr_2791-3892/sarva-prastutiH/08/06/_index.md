@@ -66,56 +66,42 @@ The Āḻvār’s yearning, in the last decad, was indeed too deep for words. At
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the sixth decad, in this manner, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) with great eagerness to enjoy [emperumAn,](http://acharyas.koyil.org/index.php/sriman-narayanan/) being inflicted with sorrow and urge, called out for emperumAn; [ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) decided to manifest his presence in close proximity in thirukkadiththAnam dhivya dhESam to eliminate AzhwAr’s sorrow thinking “let us eliminate all his hurdles and unite with AzhwAr”; AzhwAr enjoyed the same and highlighted the following aspects:
+In the sixth decad, in this manner, AzhwAr with great eagerness to enjoy emperumAn, being inflicted with sorrow and urge, called out for emperumAn; ISvara decided to manifest his presence in close proximity in thirukkadiththAnam dhivya dhESam to eliminate AzhwAr’s sorrow thinking “let us eliminate all his hurdles and unite with AzhwAr”; AzhwAr enjoyed the same and highlighted the following aspects:
 
-1.  his lordship which is the reason for his fondness \[towards
-    devotees\] 2.  his ability to eliminate all hurdles 3.  his having vIraSrI (wealth of valour) due to his opulent bravery 4.  his being the antharyAmi (in-dweller) to eliminate internal hurdles 5.  his presence in paramapadham which is the reason for his fondness
-    \[towards devotees\] 6.  his abode is more capable than he to eliminate the hurdles 7.  just thinking about his abode itself will eliminate the sorrow 8.  the greatness of the nearby dhivya dhESam (thirukkadiththAnam) 9.  he is present in many other dhivya dhESams 10. the purpose of his presence in thirukkadiththAnam is to enter into
-    AzhwAr’s heart
+1.  his lordship which is the reason for his fondness \[towards devotees\] 2.  his ability to eliminate all hurdles 3.  his having vIraSrI (wealth of valour) due to his opulent bravery 4.  his being the antharyAmi (in-dweller) to eliminate internal hurdles 5.  his presence in paramapadham which is the reason for his fondness \[towards devotees\] 6.  his abode is more capable than he to eliminate the hurdles 7.  just thinking about his abode itself will eliminate the sorrow 8.  the greatness of the nearby dhivya dhESam (thirukkadiththAnam) 9.  he is present in many other dhivya dhESams 10. the purpose of his presence in thirukkadiththAnam is to enter into AzhwAr’s heart
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, and highlights the bliss he acquired in seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s close presence with great eagerness which is meant to enter his heart and to eliminate his hurdles and enjoy him.
+AzhwAr meditated upon these aspects, and highlights the bliss he acquired in seeing emperumAn‘s close presence with great eagerness which is meant to enter his heart and to eliminate his hurdles and enjoy him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad “*mAyakkUththA*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) expressed his suffering which is within the boundary of speech; but he did not speak about [ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s suffering since it is beyond words. AzhwAr’s suffering is as said in SrI rAmAyaNam sundhara kANdam 40.10 “*mAsAdhUrdhvam na jIvishyE*” (I will not be able to survive for more than a month if I don’t see SrI rAma); but [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s suffering is as said in SrI rAmAyaNam sundhara kANdam 66.10 “*najIvEyam kshaNamapi*” (I will not survive even for a moment if I don’t see sIthA). Suffering and worried thinking “I have not helped him for the suffering AzhwAr went through in mAyakkUththA”, and feeling ashamed as said in SrI rAmAyaNam AraNya kANdam 10.10 “*hrIrEshA hi mamAthulA*” (this is a great shame for me), emperumAn thought “if we don’t quickly manifest ourselves in front of him, he will become broken out of great love; hence I should go and pacify him, make him survive and interact with him”; SrI bharathAzhwAn was suffering in separation from SrI rAma; to pacify him and sustain him, SrI rAma sent thiruvadi (hanuman) first while he remained in SrI bharathwAja bhagavAn’s ASramam; while going as a messenger for pANdavas, to increase the love of his dear devotees such as vidhura et al and present himself in front of them, as said in mahAbhAratham udhyOga parvam “… *kuSasthalE nivasathi sa cha prAtharihEshyathi*” (Oh vidhura! krishNa who came from upaplAvya, is now staying in kuSasthalam. In the morning, he will arrive here) he first remained in kuSasthala and arrived in hasthinApuram the next day; similarly, sarvESvaran who was intent on uniting with AzhwAr, to pacify AzhwAr’s love and unite with AzhwAr, mercifully descended to thirukkadiththAnam; AzhwAr became pleased thinking about how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is so attached to him and is enjoying by speaking about it. emperumAn turned the same thought which caused suffering for AzhwAr in previous decad, to sustain him now. AzhwAr himself says in thiruviruththam 27 “*sengOn aruLE seRuvArum natpAguvar*” (emperumAn’s grace is our protection; even enemies would become friends).
+In the previous decad “*mAyakkUththA*“, AzhwAr expressed his suffering which is within the boundary of speech; but he did not speak about ISvara‘s suffering since it is beyond words. AzhwAr’s suffering is as said in SrI rAmAyaNam sundhara kANdam 40.10 “*mAsAdhUrdhvam na jIvishyE*” (I will not be able to survive for more than a month if I don’t see SrI rAma); but emperumAn‘s suffering is as said in SrI rAmAyaNam sundhara kANdam 66.10 “*najIvEyam kshaNamapi*” (I will not survive even for a moment if I don’t see sIthA). Suffering and worried thinking “I have not helped him for the suffering AzhwAr went through in mAyakkUththA”, and feeling ashamed as said in SrI rAmAyaNam AraNya kANdam 10.10 “*hrIrEshA hi mamAthulA*” (this is a great shame for me), emperumAn thought “if we don’t quickly manifest ourselves in front of him, he will become broken out of great love; hence I should go and pacify him, make him survive and interact with him”; SrI bharathAzhwAn was suffering in separation from SrI rAma; to pacify him and sustain him, SrI rAma sent thiruvadi (hanuman) first while he remained in SrI bharathwAja bhagavAn’s ASramam; while going as a messenger for pANdavas, to increase the love of his dear devotees such as vidhura et al and present himself in front of them, as said in mahAbhAratham udhyOga parvam “… *kuSasthalE nivasathi sa cha prAtharihEshyathi*” (Oh vidhura! krishNa who came from upaplAvya, is now staying in kuSasthalam. In the morning, he will arrive here) he first remained in kuSasthala and arrived in hasthinApuram the next day; similarly, sarvESvaran who was intent on uniting with AzhwAr, to pacify AzhwAr’s love and unite with AzhwAr, mercifully descended to thirukkadiththAnam; AzhwAr became pleased thinking about how emperumAn is so attached to him and is enjoying by speaking about it. emperumAn turned the same thought which caused suffering for AzhwAr in previous decad, to sustain him now. AzhwAr himself says in thiruviruththam 27 “*sengOn aruLE seRuvArum natpAguvar*” (emperumAn’s grace is our protection; even enemies would become friends).
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-6-1-elliyum-kalaiyum/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-2-thirukkadiththanamum/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-3-oruvar-iruvar/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-4-mayap-piran/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-5-koyil-kondan/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-6-kuththa-amman/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-7-konmin-idar-keda/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-8-thana-nagargal/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-9-thayap-padhigal/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-10-arpudhan-narayanan/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-11-solaith-thirukkadiththanaththu/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -182,25 +182,24 @@ Remain seated so as to be adored by the three worlds spacious!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Instead of resting in the same posture straining yourself, open your divine eyes for your servitors like us, get up and be present along with your divine consort who is seated on lotus flower, to enliven the whole world”.
+In the third pAsuram, AzhwAr says “Instead of resting in the same posture straining yourself, open your divine eyes for your servitors like us, get up and be present along with your divine consort who is seated on lotus flower, to enliven the whole world”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,73 +248,31 @@ Oh one who is mercifully resting in thiruppuLingudi for the sake of your devotee
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kidandha nAL kidandhAy* – You are mercifully resting since the day
-  when one person \[thoNdaradippodi AzhwAr\] desired to see your resting
-  posture as said in [thirumAlai
-  23](https://divyaprabandham.koyil.org/index.php/2016/10/thirumalai-23/)
-  “*kidandhadhOr kidakkai*” (the beautiful resting posture).
-- *eththanai kAlam kidaththi* – \[It seems\] You will remain in this
-  posture without getting up, until another person \[like thirumazhisai
-  AzhwAr\] comes and tells as said in thiruchchandha virtuththam 61
-  “*kidandhavARu ezhundhirundhu pEsu*” (wake up and speak to me). You
-  cannot avoid having all your activities for the sake of your devotees
-  as said in jithanthE sthOthram “*bhakthAnAm*” (for the devotees).
-- *un thiru udambu asaiya* – To strain your tender divine form. Would
-  you just see \[the desire of\] those seekers \[AzhwArs\] and not \[the
-  desire of\] yourself?
-- *thodarndhu kuRREval seydhu* – Performing confidential services saying
-  “this has to be done at this stage, this has to be done at this stage
-  and so on”. Just as when perumAL (SrI rAma) was not expressing his
-  desires iLaiya perumAL (lakshmaNa) forced him saying “please accept
-  this service, please accept this other service” as said in SrI
-  rAmAyaNam AraNya kANdam 15.7 “*mAm vadha*” (please order me), engaging
-  in confidential services in this manner.
-- *thol adimai* – Since this is natural service for the AthmA, it is
-  considered as ancient service. It is said in ashta SlOki 3
-  “*avasthAsvAvisyu: mama sahaja kainkaryavidhaya:*” (In all states, all
-  times and places, my natural servitude should occur).
-- *vazhi varum thoNdarOrkku aruLi* – Showering your mercy upon us who
-  are helpless and are coming in proper servitude. It appears that,
-  AzhwAr is speaking about his own qualification \[deserving nature\] in
-  these three pAsurams. It is not so. He is talking about his lack of
-  refuge as in “if a person exists for one master only, no one else will
-  look at him”.
-- *thadam koL thAmaraik kaN vizhiththu* – Like a pond which becomes
-  filled with a lotus flower, mercifully glancing with his vast divine
-  eyes.
-- *nI ezhundhu* – Getting up. As said in [thiruppAvai
-  23](https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-23-mari-malai-muzhainjil/)
-  “*sIriya singam aRivuRRu*” (the great lion waking up), I wish to see
-  the beauty of your waking up.
-- *un thAmarai mangaiyum nIyum* – As said in “those who start pursuing
-  bhagavAn, will have to go through pirAtti’s recommendation”,
-  previously he said in first pAsuram “*pangayaththAL thiruvaruL*“; now
-  AzhwAr is speaking about serving pirAtti and emperumAn together.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kidandha nAL kidandhAy* – You are mercifully resting since the day when one person \[thoNdaradippodi AzhwAr\] desired to see your resting posture as said in thirumAlai 23 “*kidandhadhOr kidakkai*” (the beautiful resting posture).
+- *eththanai kAlam kidaththi* – \[It seems\] You will remain in this posture without getting up, until another person \[like thirumazhisai AzhwAr\] comes and tells as said in thiruchchandha virtuththam 61 “*kidandhavARu ezhundhirundhu pEsu*” (wake up and speak to me). You cannot avoid having all your activities for the sake of your devotees as said in jithanthE sthOthram “*bhakthAnAm*” (for the devotees).
+- *un thiru udambu asaiya* – To strain your tender divine form. Would you just see \[the desire of\] those seekers \[AzhwArs\] and not \[the desire of\] yourself?
+- *thodarndhu kuRREval seydhu* – Performing confidential services saying “this has to be done at this stage, this has to be done at this stage and so on”. Just as when perumAL (SrI rAma) was not expressing his desires iLaiya perumAL (lakshmaNa) forced him saying “please accept this service, please accept this other service” as said in SrI rAmAyaNam AraNya kANdam 15.7 “*mAm vadha*” (please order me), engaging in confidential services in this manner.
+- *thol adimai* – Since this is natural service for the AthmA, it is considered as ancient service. It is said in ashta SlOki 3 “*avasthAsvAvisyu: mama sahaja kainkaryavidhaya:*” (In all states, all times and places, my natural servitude should occur).
+- *vazhi varum thoNdarOrkku aruLi* – Showering your mercy upon us who are helpless and are coming in proper servitude. It appears that, AzhwAr is speaking about his own qualification \[deserving nature\] in these three pAsurams. It is not so. He is talking about his lack of refuge as in “if a person exists for one master only, no one else will look at him”.
+- *thadam koL thAmaraik kaN vizhiththu* – Like a pond which becomes filled with a lotus flower, mercifully glancing with his vast divine eyes.
+- *nI ezhundhu* – Getting up. As said in thiruppAvai 23 “*sIriya singam aRivuRRu*” (the great lion waking up), I wish to see the beauty of your waking up.
+- *un thAmarai mangaiyum nIyum* – As said in “those who start pursuing bhagavAn, will have to go through pirAtti’s recommendation”, previously he said in first pAsuram “*pangayaththAL thiruvaruL*“; now AzhwAr is speaking about serving pirAtti and emperumAn together.
 - *idam koL mU ulagum* – Residents of all the vast worlds.
-- *thozh irundhu aruLAy* – To worship you properly as done by
-  ananyaprayOjana (those who have no expectation) and to see and enjoy
-  that.
-- *thiruppuLingudik kidandhAnE* – Since you are easily approachable, you
-  should mercifully do all of these. If you have mercifully decided to
-  fulfil my desires, after doing some, should you not do the remaining
-  as well?
-- *thiruppuLingudik kidandhAnE* – *irundharuLAy* – You mercifully showed
-  your beautiful reclining posture; you should also show your beautiful
-  seated posture!
+- *thozh irundhu aruLAy* – To worship you properly as done by ananyaprayOjana (those who have no expectation) and to see and enjoy that.
+- *thiruppuLingudik kidandhAnE* – Since you are easily approachable, you should mercifully do all of these. If you have mercifully decided to fulfil my desires, after doing some, should you not do the remaining as well?
+- *thiruppuLingudik kidandhAnE* – *irundharuLAy* – You mercifully showed your beautiful reclining posture; you should also show your beautiful seated posture!
 </details>
 </details>
 </details>

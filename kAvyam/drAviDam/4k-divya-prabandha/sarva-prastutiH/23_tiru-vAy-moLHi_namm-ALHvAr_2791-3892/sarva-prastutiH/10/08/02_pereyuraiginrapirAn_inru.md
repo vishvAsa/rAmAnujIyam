@@ -169,25 +169,24 @@ But now He feels full, spreading Himself out inside me.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though he was sarvESvaran previously too, due to not having united with me, he was having shortcomings, and after entering my heart without any reason, he became complete”.
+In the second pAsuram, AzhwAr says “Though he was sarvESvaran previously too, due to not having united with me, he was having shortcomings, and after entering my heart without any reason, he became complete”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,54 +219,30 @@ sarvESvaran who is eternally residing in thiruppEr came today saying “I will n
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pErE uRaiginRa pirAn* – sarvESvaran who has arrived in thiruppEr and
-  eternally residing there.
-- *inRu vandhu* – AzhwAr would have known previously that this will
-  happen, had he performed any sAdhanAnushtAnam (pursuit of means).
-- *pErEn enRu* – He kept repeating “I won’t leave”, though there was no
-  one to ask him “Will you leave or stay?” He is saying the words which
-  are said by pirAtti about him, towards me \[pirAtti’s words as in
-  thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I won’t leave even for
-  a moment from his chest)\] Though there is no one to raise unnecessary
-  doubts about his leaving, he keeps vowing saying “I won’t leave”; SrI
-  rAmAyaNam yudhdha kANdam 19.21 “*thribhisthai: bhrAthrubhi: SapE*” (I
-  take oath on my three brothers).
-- *en nenju* – My heart which remains “It does not matter whether he
-  leaves or stays”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pErE uRaiginRa pirAn* – sarvESvaran who has arrived in thiruppEr and eternally residing there.
+- *inRu vandhu* – AzhwAr would have known previously that this will happen, had he performed any sAdhanAnushtAnam (pursuit of means).
+- *pErEn enRu* – He kept repeating “I won’t leave”, though there was no one to ask him “Will you leave or stay?” He is saying the words which are said by pirAtti about him, towards me \[pirAtti’s words as in thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I won’t leave even for a moment from his chest)\] Though there is no one to raise unnecessary doubts about his leaving, he keeps vowing saying “I won’t leave”; SrI rAmAyaNam yudhdha kANdam 19.21 “*thribhisthai: bhrAthrubhi: SapE*” (I take oath on my three brothers).
+- *en nenju* – My heart which remains “It does not matter whether he leaves or stays”.
 - *niRaiyap pugundhAn* – Entered to become complete.
-- *kAr …* – Placing all the worlds containing seven types of clouds such
-  as pushkalAvarthakam etc, seven oceans, seven mountains, in his divine
-  stomach and still remained “What \[good\] have I done?” just as one
-  who stole from a person who faithfully resided with him. One who
-  remains “I have not done anything \[good for you\]” even after
-  performing all types of protection starting from srushti (creation) to
-  mOksham (liberation) for the protected ones.
-- *adangap pidiththEnE* – I held him well to make him feel satisfied
-  that “We have done everything good for him”. Rescuing the worlds from
-  the deluge implies again engaging in samsAram deeply; he was feeling
-  incomplete since he did not carry the AthmAs to paramapadham; as I
-  have become ready to be carried by him all the way to paramapadham,
-  his desire has become fulfilled. I have become the target of his very
-  complete acceptance.
+- *kAr …* – Placing all the worlds containing seven types of clouds such as pushkalAvarthakam etc, seven oceans, seven mountains, in his divine stomach and still remained “What \[good\] have I done?” just as one who stole from a person who faithfully resided with him. One who remains “I have not done anything \[good for you\]” even after performing all types of protection starting from srushti (creation) to mOksham (liberation) for the protected ones.
+- *adangap pidiththEnE* – I held him well to make him feel satisfied that “We have done everything good for him”. Rescuing the worlds from the deluge implies again engaging in samsAram deeply; he was feeling incomplete since he did not carry the AthmAs to paramapadham; as I have become ready to be carried by him all the way to paramapadham, his desire has become fulfilled. I have become the target of his very complete acceptance.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though he was sarvESvaran previously too, due to not having united with me, he was having shortcoming, and after entering my heart without any reason, he became complete”.
+Second pAsuram. AzhwAr says “Though he was sarvESvaran previously too, due to not having united with me, he was having shortcoming, and after entering my heart without any reason, he became complete”.
 
 *pErE uRaiginRa pirAn inRu vandhu*  
 *pEREn enRu en nenju niRaiyap pugundhAn  

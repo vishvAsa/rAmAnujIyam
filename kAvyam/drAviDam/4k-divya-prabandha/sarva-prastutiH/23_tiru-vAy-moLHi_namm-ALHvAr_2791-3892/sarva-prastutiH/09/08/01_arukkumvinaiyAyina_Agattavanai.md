@@ -178,25 +178,24 @@ In their minds, with devotion unique?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is there any means for me to reach thirunAvAy?”
+In the first pAsuram, AzhwAr says “Is there any means for me to reach thirunAvAy?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,62 +224,26 @@ Is there any means for me, who is having cruelty, to reach thirunAvAy which is h
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRukkum vinaiyAyina* – everything which falls under the category of vinai (sin) will be eradicated; hurdles in taste, hurdles in means, hurdles in attaining the goal and those hurdles which do not stop at the current body but will delay the attainment of goal due to the presence of remainder of such sins. Hence, hurdles occur in every stage. Just as the dirt in new garment is removed step by step, when one tries to eradicate the hurdles, it will be done step by step; when the sins are removed by bhagavAn’s mercy, they will be eradicated at once; it is as said in vishNu dharmam 78th SlOkam *“mEru mantharamAthrOpi*” (the sins which are as heavy as mEru mountain and manthara mountain placed on top of each other), chAndhOgya upanishath 5.24 “*sarva pApmAna: pradhUyanthE*” (All sins are destroyed) and SrI bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free you from all sorrows). When one performs atonement for brahma hathyA (killing a brAhmaNa), he also needs to perform atonement  separately for gO hathyA (killing a cow) ; this is not required when getting the sins removed with the help of bhagavAn’s mercy \[they will all go at the same time\].
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “To whom, does he show mercy in this manner?” AzhwAr says,
 
-- *aRukkum vinaiyAyina* – everything which falls under the category of
-  vinai (sin) will be eradicated; hurdles in taste, hurdles in means,
-  hurdles in attaining the goal and those hurdles which do not stop at
-  the current body but will delay the attainment of goal due to the
-  presence of remainder of such sins. Hence, hurdles occur in every
-  stage. Just as the dirt in new garment is removed step by step, when
-  one tries to eradicate the hurdles, it will be done step by step; when
-  the sins are removed by bhagavAn’s mercy, they will be eradicated at
-  once; it is as said in vishNu dharmam 78th SlOkam *“mEru
-  mantharamAthrOpi*” (the sins which are as heavy as mEru mountain and
-  manthara mountain placed on top of each other), chAndhOgya upanishath
-  5.24 “*sarva pApmAna: pradhUyanthE*” (All sins are destroyed) and SrI
-  bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free
-  you from all sorrows). When one performs atonement for brahma hathyA
-  (killing a brAhmaNa), he also needs to perform atonement  separately
-  for gO hathyA (killing a cow) ; this is not required when getting the
-  sins removed with the help of bhagavAn’s mercy \[they will all go at
-  the same time\].
-
-When asked “To whom, does he show mercy in this manner?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *Agaththu …* – Those who have the singular desire to place him in
-  their hearts, due to the firm believe in that.
-- *veRi …* – The abode is such that, it cannot be abandoned even if he
-  increased our sins instead of eradicating them. thirunAvAy which is
-  surrounded with fragrant, invigorating gardens which give the feel of
-  eternal spring.
-- *kuRukkum vagai uNdukolO* – \[Three meanings are explained\] a) What
-  is the means which will make me attain it? b) what is the means to
-  reach it? c) kuRukkum – local language (something being in close
-  proximity). \[Third meaning is explained with an example\]
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) was
-  mercifully going towards thirunAvAy and mercifully asked those who
-  were coming towards him “How far is thirunAvAy?” and they replied
-  “*kuRukkum*” (it is in close proximity); hearing that emperumAnAr
-  became blissful and mercifully said
-  “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  mercifully using the local language \[since his mother is from
-  thiruvaNparisAram which is a malayALa dhivyadhESam\]!”
-- *kodiyERku* – For the cruel me. While this town remains reachable even
-  for those who have a little bit of desire, I have committed sin to
-  suffer in not reaching there even after having overwhelming desire.
+- *Agaththu …* – Those who have the singular desire to place him in their hearts, due to the firm believe in that.
+- *veRi …* – The abode is such that, it cannot be abandoned even if he increased our sins instead of eradicating them. thirunAvAy which is surrounded with fragrant, invigorating gardens which give the feel of eternal spring.
+- *kuRukkum vagai uNdukolO* – \[Three meanings are explained\] a) What is the means which will make me attain it? b) what is the means to reach it? c) kuRukkum – local language (something being in close proximity). \[Third meaning is explained with an example\] emperumAnAr was mercifully going towards thirunAvAy and mercifully asked those who were coming towards him “How far is thirunAvAy?” and they replied “*kuRukkum*” (it is in close proximity); hearing that emperumAnAr became blissful and mercifully said “AzhwAr is mercifully using the local language \[since his mother is from thiruvaNparisAram which is a malayALa dhivyadhESam\]!”
+- *kodiyERku* – For the cruel me. While this town remains reachable even for those who have a little bit of desire, I have committed sin to suffer in not reaching there even after having overwhelming desire.
 </details>
 </details>
 </details>

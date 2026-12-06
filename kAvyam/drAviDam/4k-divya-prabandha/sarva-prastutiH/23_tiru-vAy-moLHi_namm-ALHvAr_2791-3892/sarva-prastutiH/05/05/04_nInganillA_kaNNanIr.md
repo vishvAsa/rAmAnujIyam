@@ -182,25 +182,24 @@ All these beside this sinner do always shine.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “The divine garland on his divine shoulders, his garments etc are staying close to me and tormenting me”.
+In the fourth pAsuram, parAnguSa nAyaki says “The divine garland on his divine shoulders, his garments etc are staying close to me and tormenting me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine and distinguished attire which reveals his supremacy, stays close to me”.
+Subsequently, parAnguSa nAyaki says “nambi‘s divine and distinguished attire which reveals his supremacy, stays close to me”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “The crown which he adorns for the protection \[of others\], his garland, the way he is wearing his garments etc are staying close to me and tormenting me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. parAnguSa nAyaki says “The crown which he adorns for the protection \[of others\], his garland, the way he is wearing his garments etc are staying close to me and tormenting me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -209,12 +208,12 @@ kaNNA nIrgaL – (her) tears
 nInga – flow  
 nillA – not stopping  
 enRu – saying that  
-annaiyarum – you who engaged me in [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) to start with  
+annaiyarum – you who engaged me in nambi to start with  
 munidhir – are scolding;  
 thEn – honey  
 koL – containing  
 sOlai – having gardens  
-thirukkuRungudi nambiyai – [thirukkuRungudi](http://thirukkurungudi.koyil.org) [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
 nAn – I (who rejoice his supremacy)  
 kaNda pin – after enjoying  
 pU – enjoyable  
@@ -234,72 +233,50 @@ pakkaththa – came in close proximity.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You who engaged me in nambi to start with, are scolding me saying “her flowing tears are not stopping”; after enjoying [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) of [thirukkuRungudi](http://thirukkurungudi.koyil.org) which is having gardens containing honey, his fresh thuLasi which is in the form of an enjoyable invigorating garland, his attractive crown which is highlighting his supremacy, his silk garment which is appearing to be fitting well for his form, his waist string etc came in close proximity to me,who is a sinner.
+You who engaged me in nambi to start with, are scolding me saying “her flowing tears are not stopping”; after enjoying nambi of thirukkuRungudi which is having gardens containing honey, his fresh thuLasi which is in the form of an enjoyable invigorating garland, his attractive crown which is highlighting his supremacy, his silk garment which is appearing to be fitting well for his form, his waist string etc came in close proximity to me,who is a sinner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nInga nillA  kaNNa nIrgaL* – While he left, the tears are not
-  leaving. Alternative explanation – Not stopping. Another explanation –
-  “*nIkka nillA*” (to be wiped off by the mothers) has become “*nInga
-  nillA*” – i.e., as they wipe the tears off, it keeps flowing.
-- *annaiyarum munidhir* – Have your eyes not shed happy tears? \[Why are
-  you scolding me for shedding happy tears?\]
-- *thEn koL* … – Only if you can stop the flow of honey in those
-  gardens, I can stop my tears. It appears that the cause for these
-  tears is the enjoyability of this divine abode of thirukkuRungudi.
-- *nAn kaNda pin* – After I who know his natural supremacy, have seen
-  it.
-- *pUn thaN* … – Highlighting that he is the lord of both spiritual and
-  material realms, attractive cool fresh thuLasi garland, the divine
-  crown which is worn to highlight that he conducts both the realms, and
-  the form which matches that garland and crown; it is easy to determine
-  that “he is the deserving person for this garland and crown”. nanjIyar
-  with great emotions would mercifully say “*vadivum enbadhE*” (she is
-  counting his form amidst enjoying the ornaments).
-- *pAngu thOnRum pattum* – The divine pIthAmbaram (yellow garment) which
-  appears to have naturally grown out of the waist in the most fitting
-  manner.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nInga nillA  kaNNa nIrgaL* – While he left, the tears are not leaving. Alternative explanation – Not stopping. Another explanation – “*nIkka nillA*” (to be wiped off by the mothers) has become “*nInga nillA*” – i.e., as they wipe the tears off, it keeps flowing.
+- *annaiyarum munidhir* – Have your eyes not shed happy tears? \[Why are you scolding me for shedding happy tears?\]
+- *thEn koL* … – Only if you can stop the flow of honey in those gardens, I can stop my tears. It appears that the cause for these tears is the enjoyability of this divine abode of thirukkuRungudi.
+- *nAn kaNda pin* – After I who know his natural supremacy, have seen it.
+- *pUn thaN* … – Highlighting that he is the lord of both spiritual and material realms, attractive cool fresh thuLasi garland, the divine crown which is worn to highlight that he conducts both the realms, and the form which matches that garland and crown; it is easy to determine that “he is the deserving person for this garland and crown”. nanjIyar with great emotions would mercifully say “*vadivum enbadhE*” (she is counting his form amidst enjoying the ornaments).
+- *pAngu thOnRum pattum* – The divine pIthAmbaram (yellow garment) which appears to have naturally grown out of the waist in the most fitting manner.
 - *nANum* – waist string.
-- *pAviyEn pakkathavE* – I have committed a great sin that he is neither
-  presenting me himself to enjoy nor hiding himself in such realistic
-  visualization. While he is appearing in close proximity, I am unable
-  to enjoy him. He is neither letting me embrace him nor moving away
-  from me.
+- *pAviyEn pakkathavE* – I have committed a great sin that he is neither presenting me himself to enjoy nor hiding himself in such realistic visualization. While he is appearing in close proximity, I am unable to enjoy him. He is neither letting me embrace him nor moving away from me.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine and distinguished attire which reveals his supremacy, stays close to me”.
+Fourth pAsuram. parAnguSa nAyaki says “nambi‘s divine and distinguished attire which reveals his supremacy, stays close to me”.
 
 *nInga nillA kaNNa nIrgaL enRu annaiyarum munidhir*  
 *thEn koL sOlaith thirukkuRungudi nambiyai nAn kaNda pin*  
 *pUndhaN mAlaith thaNduzhAyum pon mudiyum vadivum*  
 *pAngu thOnRum pattum nANum pAviyEn pakkaththavE*
 
-You who engaged me in nambi to start with, are scolding me saying “her flowing tears are not stopping”; after enjoying [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) of [thirukkuRungudi](http://thirukkurungudi.koyil.org/) which is having gardens containing honey, his fresh thuLasi which is in the form of an enjoyable invigorating garland, his attractive crown which is highlighting his supremacy, his silk garment which is appearing to be fitting well for his form, his waist string etc came in close proximity to me,who is a sinner.
+You who engaged me in nambi to start with, are scolding me saying “her flowing tears are not stopping”; after enjoying nambi of thirukkuRungudi which is having gardens containing honey, his fresh thuLasi which is in the form of an enjoyable invigorating garland, his attractive crown which is highlighting his supremacy, his silk garment which is appearing to be fitting well for his form, his waist string etc came in close proximity to me,who is a sinner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
 
 चतुर्थ पासुरम में, पराङ्कुश नायिका (भगवद-रंग में आकंठ डूबे हुए श्री नम्माऴवार) कहती हैं—’हमारे परम आराध्य प्रभु ‘नम्बि’ के वे दिव्य और विशिष्ट परिधान (पीतांबर आदि दिव्य वस्त्र), अब निरंतर मेरे अत्यंत सन्निकट बने रहते हैं और मुझे अपनी पावन छाया में समेटे रखते हैं।’
 
-**चतुर्थ पासुरम – **
-
+**चतुर्थ पासुरम –**
 *नीङ्ग निल्ला कण्ण नीर्गळ् ऎन्ऱु अन्नैयरुम् मुनिदिर्  
 तेन् कॊळ् सोलैत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
 पून्दण् मालैत् तण्डुऴायुम् पॊन् मुडियुम् वडिवुम्  
@@ -342,8 +319,7 @@ You who engaged me in nambi to start with, are scolding me saying “her flowing
 पून्दण्‌ मालै त्तण्दुळायुं पॊन् मुडियुं वडिवुं  
 पांगु तोन्ऱुं पट्टुं नाणुं पावियेन् पक्कत्तवे (4)
 
-मुंदु नुंडि नंबिवैपु नन्नु तोसिंदि नुव्वु, इप्पुडु नन्नु “आमॆ कन्नीळ्लु आगडं लेदु” अनि 
-माटलंटुन्नावु; तेनॆलु कारे तोटलु कलिगि उन्न तिरुक्कुरुंगुडिलो  ताजा तुळसि माललनु धरिंचि आकट्टुकुने स्वरूपमुतो उन्न नंबिनि अनुभविंचिन तरुवात, अतनि आधिपत्यान्नि ऎत्तिचूपे आकर्षणीयमैन अतडि किरीटमु, अतडि स्वरुपानिकि चक्कगा हत्तुकॊनि उन्न पट्टु पीतांबरमु, अतडि तीग लांटि सन्निनि नडुमु मॊदलैनवि नन्नु आकर्षिंचि नाकु दग्गरैनायि. इप्पुडु इक्कड तप्पॆवरिदि?
+मुंदु नुंडि नंबिवैपु नन्नु तोसिंदि नुव्वु, इप्पुडु नन्नु “आमॆ कन्नीळ्लु आगडं लेदु” अनि माटलंटुन्नावु; तेनॆलु कारे तोटलु कलिगि उन्न तिरुक्कुरुंगुडिलो  ताजा तुळसि माललनु धरिंचि आकट्टुकुने स्वरूपमुतो उन्न नंबिनि अनुभविंचिन तरुवात, अतनि आधिपत्यान्नि ऎत्तिचूपे आकर्षणीयमैन अतडि किरीटमु, अतडि स्वरुपानिकि चक्कगा हत्तुकॊनि उन्न पट्टु पीतांबरमु, अतडि तीग लांटि सन्निनि नडुमु मॊदलैनवि नन्नु आकर्षिंचि नाकु दग्गरैनायि. इप्पुडु इक्कड तप्पॆवरिदि?
 </details>
 </details>
 </details>

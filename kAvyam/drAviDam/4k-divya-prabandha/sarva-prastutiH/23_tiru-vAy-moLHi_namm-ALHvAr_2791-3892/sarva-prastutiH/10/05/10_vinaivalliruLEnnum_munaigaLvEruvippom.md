@@ -161,25 +161,24 @@ e
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Not just that \[elimination of sins which lead to other benefits\], the hurdles for kainkaryam will also be eliminated; hence, you surrender unto him”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the tenth pAsuram, AzhwAr says “Not just that \[elimination of sins which lead to other benefits\], the hurdles for kainkaryam will also be eliminated; hence, you surrender unto him”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -205,40 +204,25 @@ Those which are counted as karmas in the form of past and future sins, very stro
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *vinai …* – vinai – karma.
-- *val iruL* – very strong agyAnam (ignorance); bodily relationship
-  which is the cause for such agyAnam; group of ruchi, vAsanA etc which
-  result from such relationship.
+- *val iruL* – very strong agyAnam (ignorance); bodily relationship which is the cause for such agyAnam; group of ruchi, vAsanA etc which result from such relationship.
 - *munai* – group.
-- *veruvip pOm* – They will go away out of fear thinking “this is not
-  the place for us”. Alternatively, munai – face. They will lose face
-  and go away.
+- *veruvip pOm* – They will go away out of fear thinking “this is not the place for us”. Alternatively, munai – face. They will lose face and go away.
 - *sunai nal malar ittu* – No need to seek for divine materials.
-- *ninaimin* – [thiruvAimozhi
-  9.1.7](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-7-marronrillai/)
-  “*sindhippE amaiyum*” (mere thoughts are sufficient). When it is
-  convenient to you, think about him once as said in SrI varAha
-  charamaSlOkam “*smarthA*” (for one who thinks when he is stable).
-- *nediyAnE* – Even If you think about him once \[and forget
-  subsequently\], he will himself constantly think about you saying as
-  in SrI varAha charamaSlOkam “*aham smarAmi*” (I think about him);
-  emperumAn need not worry after thinking once unlike the jIvAthmA.
-  Being with all auspicious qualities, and being untouched by karma, he
-  will constantly think about the jIvAthmA.
+- *ninaimin* – thiruvAimozhi 9.1.7 “*sindhippE amaiyum*” (mere thoughts are sufficient). When it is convenient to you, think about him once as said in SrI varAha charamaSlOkam “*smarthA*” (for one who thinks when he is stable).
+- *nediyAnE* – Even If you think about him once \[and forget subsequently\], he will himself constantly think about you saying as in SrI varAha charamaSlOkam “*aham smarAmi*” (I think about him); emperumAn need not worry after thinking once unlike the jIvAthmA. Being with all auspicious qualities, and being untouched by karma, he will constantly think about the jIvAthmA.
 </details>
 </details>
 </details>

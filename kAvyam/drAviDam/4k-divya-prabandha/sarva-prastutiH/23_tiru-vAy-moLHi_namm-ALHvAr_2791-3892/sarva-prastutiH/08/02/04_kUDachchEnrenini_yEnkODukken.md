@@ -191,25 +191,24 @@ Generally, the Lord who binds us to this body, like unto a bird’s nest and wat
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends say “While you are bold, you will lose everything” and as she could not have her desire to unite with him fulfilled, she says “What is there to lose? I have lost everything already”.
+In the fourth pAsuram, parAnguSa nAyaki‘s friends say “While you are bold, you will lose everything” and as she could not have her desire to unite with him fulfilled, she says “What is there to lose? I have lost everything already”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Desiring to reach [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the completeness in weapons for the elimination of hurdles of his devotees, I have lost everything; now what can I give him!”
+Subsequently, parAnguSa nAyaki says “Desiring to reach emperumAn who has the completeness in weapons for the elimination of hurdles of his devotees, I have lost everything; now what can I give him!”
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,7 +217,7 @@ mAdam – mansions
 kodi – having flags  
 madhiL – having fort  
 then – beautiful  
-kuLandhai – in [thirukkuLandhai](http://thirukkulanthai.koyil.org)  
+kuLandhai – in thirukkuLandhai  
 vaN – beautiful  
 kudapAl – in the western side  
 ninRa – standing  
@@ -257,52 +256,32 @@ kodukkEn – shall I give?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having amazing activities is standing in the beautiful [thirukkuLandhai](http://thirukkulanthai.koyil.org) in the beautiful western side having mansions and forts with flags; he is atop periya thruvadi who is having beautiful movements; in his right hand, he is having the divine chakra which has been victorious in battles; with the desire to unite with him, I lost my ancient nature in front of the girls with bangles as my beautiful bangles, heart left me without being subservient; what shall I give now? *Azhi valavan* is also said as *Azhi vallavan* (one who is an expert in using the chakra); nenjath thodakkam is also recited as nenjath thuLakkam indicating the loss of relationship with the heart.
+emperumAn who is having amazing activities is standing in the beautiful thirukkuLandhai in the beautiful western side having mansions and forts with flags; he is atop periya thruvadi who is having beautiful movements; in his right hand, he is having the divine chakra which has been victorious in battles; with the desire to unite with him, I lost my ancient nature in front of the girls with bangles as my beautiful bangles, heart left me without being subservient; what shall I give now? *Azhi valavan* is also said as *Azhi vallavan* (one who is an expert in using the chakra); nenjath thodakkam is also recited as nenjath thuLakkam indicating the loss of relationship with the heart.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUdach chenREn* – [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “I
-  have given up my body here and reached him in paramapadham and only he
-  exists now” or saying “I have reached there desiring for union with
-  him”.
-- *ini en kodukkEn* – After losing everything already, what is there to
-  lose now?
-- *kOl vaLai …* – Beautiful bangles, heart etc left me without a trace
-  and  I have lost them all; Just as his wealth, her belongings are also
-  quite vast.
-- *vaigal pal vaLaiyAr mun parisazhindhEn* – In front of those who have
-  not lost the separable ornaments, I lost my inseparable ornament which
-  is my shyness.
-- *mAdak kodi madhiL then kuLandhai* – In the beautiful
-  [thirukkuLandhai](http://thirukkulanthai.koyil.org) which has mansions
-  and forts with flags.
-- *vaN kudapAl ninRa* – Standing in the beautiful western side. It
-  appears that standing in the western side also is a reason for his
-  supremacy \[arumpadham – Just as riding garuda, having divine chakra
-  are indications of his supremacy, being in thirukkuLandhai itself is
-  another indication of his supremacy\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdach chenREn* – parAnguSa nAyaki is saying “I have given up my body here and reached him in paramapadham and only he exists now” or saying “I have reached there desiring for union with him”.
+- *ini en kodukkEn* – After losing everything already, what is there to lose now?
+- *kOl vaLai …* – Beautiful bangles, heart etc left me without a trace and  I have lost them all; Just as his wealth, her belongings are also quite vast.
+- *vaigal pal vaLaiyAr mun parisazhindhEn* – In front of those who have not lost the separable ornaments, I lost my inseparable ornament which is my shyness.
+- *mAdak kodi madhiL then kuLandhai* – In the beautiful thirukkuLandhai which has mansions and forts with flags.
+- *vaN kudapAl ninRa* – Standing in the beautiful western side. It appears that standing in the western side also is a reason for his supremacy \[arumpadham – Just as riding garuda, having divine chakra are indications of his supremacy, being in thirukkuLandhai itself is another indication of his supremacy\].
 - *mAyak kUththan* – One who has amazing activities.
-- *Adal paRavai uyarththa* – Being seated on periya thiruvadi who is
-  dancing joyfully due to being the vehicle of sarvESvara.
-- *vel pOr Azhi valavanai* – Desiring for sarvESvaran who is having in
-  his right hand, the divine sudharSana chakra which wins every battle
-  it enters.
+- *Adal paRavai uyarththa* – Being seated on periya thiruvadi who is dancing joyfully due to being the vehicle of sarvESvara.
+- *vel pOr Azhi valavanai* – Desiring for sarvESvaran who is having in his right hand, the divine sudharSana chakra which wins every battle it enters.
 </details>
 </details>
 </details>

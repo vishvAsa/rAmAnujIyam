@@ -188,25 +188,24 @@ The elderly ladies around derive comfort from the very things which oppress the 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “All the previously explained entities are coming together and tormenting me”.
+In the seventh pAsuram, parAnguSa nAyaki says “All the previously explained entities are coming together and tormenting me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -251,60 +250,31 @@ krishNa, who gave himself to make us have everything, through his mischievous ac
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Arukku en sollugEn …* – Shall I tell this to you who have my heart
-  and who consider the harmful entities as enjoyable and are seeking
-  them?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Arukku en sollugEn …* – Shall I tell this to you who have my heart and who consider the harmful entities as enjoyable and are seeking them?
 
 As the mothers hear this, they will naturally say “What! As the heart belongs to the individual, should one not search for favourable entities for the self?” For such mothers “I am telling now”
 
-- *Ar uyir aLavanRik kUr thaN vAdai* – The cool northerly breeze which
-  is coming in abundance, is beyond the capacity of our AthmA. If the
-  heart is with us, even if the harmful entities hurt us, we can
-  tolerate that and survive; but the heart has left for a place of no
-  return as said in thiruvAimozhi 7.3.4 “*en nenjinArum angE ozhindhAr*”
-  (my heart reached him).
-- *kAr …* – krishNa who has an invigorating form like a cloud; he is
-  obedient towards us and he made us exist exclusively for him by
-  manifesting his such form; his kaLvam (mischief) is his humble sweet
-  talks and acts during the union; nAchchiyAr thirumozhi 2.4 “*pEchchum
-  seygaiyum*” (his talks and acts); my distinguished heart which was
-  stolen by such talks and acts, has become his now.
-- *sIr …* – They don’t know that only the body is remaining here. The
-  northerly breeze, on top of coming as the chief tormentor, is also
-  bring along the other entities and all of them are falling atop me
-  competing with each other as said in SrI rAmAyaNam yudhdha kANdam
-  30.30 “*EshaivASam sathE lankAm*” (this neela \[a vAnara chieftain\]
-  alone is capable of destroying lankA).
-- *sIr uRRa …* – Having *sIr* means being abundantly beautiful. That is
-  – while the fragrant smoke is tormenting, the smoke is not blocking
-  the vision. Well made yAzh. Tune named panchamam.
-- *thaN pasum sAndhu* – Cool sandalwood paste which remains fresh on the
-  objects applied.
+- *Ar uyir aLavanRik kUr thaN vAdai* – The cool northerly breeze which is coming in abundance, is beyond the capacity of our AthmA. If the heart is with us, even if the harmful entities hurt us, we can tolerate that and survive; but the heart has left for a place of no return as said in thiruvAimozhi 7.3.4 “*en nenjinArum angE ozhindhAr*” (my heart reached him).
+- *kAr …* – krishNa who has an invigorating form like a cloud; he is obedient towards us and he made us exist exclusively for him by manifesting his such form; his kaLvam (mischief) is his humble sweet talks and acts during the union; nAchchiyAr thirumozhi 2.4 “*pEchchum seygaiyum*” (his talks and acts); my distinguished heart which was stolen by such talks and acts, has become his now.
+- *sIr …* – They don’t know that only the body is remaining here. The northerly breeze, on top of coming as the chief tormentor, is also bring along the other entities and all of them are falling atop me competing with each other as said in SrI rAmAyaNam yudhdha kANdam 30.30 “*EshaivASam sathE lankAm*” (this neela \[a vAnara chieftain\] alone is capable of destroying lankA).
+- *sIr uRRa …* – Having *sIr* means being abundantly beautiful. That is – while the fragrant smoke is tormenting, the smoke is not blocking the vision. Well made yAzh. Tune named panchamam.
+- *thaN pasum sAndhu* – Cool sandalwood paste which remains fresh on the objects applied.
 - *aNaindhu* – Carrying them along.
-- *pOr uRRa vAdai* – The northerly breeze is so valorous that it makes
-  other entities look like \[useless\] chaff. The northerly breeze which
-  is set to fight the battle.
-- *thaN malligaip pU* – Fetching the fresh fragrance of invigorating
-  jasmine flower. The limitation is only in those who can smell it;
-  there is no shortage in fragrance.
-- *eRiyumAlO* – it \[the northerly breeze\] blew on her staying far away
-  from her, so that it is not affected by her virahAgni (fire of
-  separation); just as those who would heat the arrow and shoot from a
-  distance.
+- *pOr uRRa vAdai* – The northerly breeze is so valorous that it makes other entities look like \[useless\] chaff. The northerly breeze which is set to fight the battle.
+- *thaN malligaip pU* – Fetching the fresh fragrance of invigorating jasmine flower. The limitation is only in those who can smell it; there is no shortage in fragrance.
+- *eRiyumAlO* – it \[the northerly breeze\] blew on her staying far away from her, so that it is not affected by her virahAgni (fire of separation); just as those who would heat the arrow and shoot from a distance.
 </details>
 </details>
 </details>

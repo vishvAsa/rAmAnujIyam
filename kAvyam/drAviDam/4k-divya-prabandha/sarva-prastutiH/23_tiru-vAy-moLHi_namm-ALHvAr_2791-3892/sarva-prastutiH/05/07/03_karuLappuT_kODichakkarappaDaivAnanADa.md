@@ -199,25 +199,24 @@ In between the preceding stanza and this one, there would appear to have ensued 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “What is the gain for me to accept you?”, and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “I cannot see any gain for you who are complete in all manner, in accepting me who am very inferior; you did only out of your mercy. In the same manner, please fulfil my desires too”.
+In the third pAsuram, emperumAn asks “What is the gain for me to accept you?”, and AzhwAr replies “I cannot see any gain for you who are complete in all manner, in accepting me who am very inferior; you did only out of your mercy. In the same manner, please fulfil my desires too”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have not done any favour in return for the your favour of accepting me and engaging me in service of you who have distinguished symbols which manifest your supremacy”.
+Subsequently, AzhwAr says “I have not done any favour in return for the your favour of accepting me and engaging me in service of you who have distinguished symbols which manifest your supremacy”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsruam. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “You said ‘show me mercy’; Alright, we will do; nothing to worry there; but as said in pUrva mImAmsA “*SAsthrapalam prayOkthari*” (When [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) becomes karthA (doer), SAsthram is of use) and in brahma sUthram “*karthA SAsthrArthavathvAth*” (If SAsthram is of use, AthmA should be the doer), those who receive the mercy should also have something in them”, and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “is this a rule only for what is to come? did I have anything previously \[when you blessed me originally\]? hence, give up the expectation of even a little bit from me and just do it out of your mercy”. AzhwAr says “Just as you have acknowledged me out of your causeless mercy to get me thus far, you have to mercifully do the rest as well”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsruam. emperumAn says “You said ‘show me mercy’; Alright, we will do; nothing to worry there; but as said in pUrva mImAmsA “*SAsthrapalam prayOkthari*” (When AthmA becomes karthA (doer), SAsthram is of use) and in brahma sUthram “*karthA SAsthrArthavathvAth*” (If SAsthram is of use, AthmA should be the doer), those who receive the mercy should also have something in them”, and AzhwAr replies “is this a rule only for what is to come? did I have anything previously \[when you blessed me originally\]? hence, give up the expectation of even a little bit from me and just do it out of your mercy”. AzhwAr says “Just as you have acknowledged me out of your causeless mercy to get me thus far, you have to mercifully do the rest as well”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,130 +267,53 @@ aRiyEn – do not know that I have done.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having garuda bird as his flag, divine chakra as his weapon and paramapadham as his kingdom; he is having a dark cloud like form which he bestowed to me; with that form, he transformed me who cannot be considered as an entity as said in “*asannEva*” (like achith) to realize my nature; he acknowledged and accepted my vAchika kainkaryam; Oh you, who are residing in SrIvaramangala nagar where many who have mastered the four vEdhams, having great knowledge, are living and showed your mercy there; I do not know of any gratitude, return of your favour, which I have done.
+emperumAn is having garuda bird as his flag, divine chakra as his weapon and paramapadham as his kingdom; he is having a dark cloud like form which he bestowed to me; with that form, he transformed me who cannot be considered as an entity as said in “*asannEva*” (like achith) to realize my nature; he acknowledged and accepted my vAchika kainkaryam; Oh you, who are residing in SrIvaramangala nagar where many who have mastered the four vEdhams, having great knowledge, are living and showed your mercy there; I do not know of any gratitude, return of your favour, which I have done.
 
 The remainder of the sentence \[which is to be assumed\] is – this being the case, please show your mercy to fulfil the rest of the aspects too and to be recited along with previous pAsuram’s ending “*thamiyEnukku aruLAy*” (bless me who is lonely). “*karuLap puL*” also means dark-nosed garuda. “*theruL koL nAnmaRai*” – “*theruL koL*” (having clarity) can be seen as an adjective to vEdham itself.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karuLap putkodi* – did you bestow your mercy earlier upon me knowing you \[your greatness\] or me \[my lowliness\]!
+- *karuLap putkodi* – Is your supremacy such that, it needs anything more? Your supremacy is such that you have periya thiruvadi (garudAzhwAr) as your flag. garudAzhwAr is known as said in thiruvAimozhi 1.4.6 “*aruL Azhip puL*” (garudAzhwAr who is an ocean of mercy).
+- *chakkarap padai* – Is the chakra present such that, there is need for garudAzhwAr to appear \[No, chakra itself is sufficient to prove his supremacy\]? sudharSana chakra is said as in thiruviruththam 33 “*aruLAr thiruchchakkaraththAl*” (the chakra which is filled with mercy).
+- *vAna nAda* – Should he be carried by something (garudAzhwAr) or hold something (chakra)? Is his residence itself not sufficient? He is having periya thiruvadi as flag, divine chakra as weapon and paramapadham as residence. Riding on periya thiruvadi, holding chakra without getting tired and having paramapadham as his residence – these are the identification marks of the supreme lord; though just one of these is sufficient for him, it is explained here that he is complete in all aspects here.
+- *karuLap puL* – puL indicates bird species, and it is specifically highlighted as garuda bird. As “IdE” is written as “ILE” in thamizh, garuda is written as karuLa. Alternative explanation – karuL indicates black, which means anger and hence saying “garuda who is angry on the enemies”. It is said in periyAzhwAr thirumozhi 4.9.3 “*karuLudaiya pozhil marudhu*” (the two angry marudha trees appearing like a garden).
+- *em kAr mugil vaNNA* – Did you see your supremacy or the entity \[me\] on which you are showering your mercy! Oh one who manifested your magnanimity all the way down to me! You did this without any expectation, without seeing my \[lowly\] nature.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “What is the favour done by emperumAn?”, AzhwAr says,
 
-- *karuLap putkodi* – did you bestow your mercy earlier upon me knowing
-  you \[your greatness\] or me \[my lowliness\]!
-- *karuLap putkodi* – Is your supremacy such that, it needs anything
-  more? Your supremacy is such that you have periya thiruvadi
-  (garudAzhwAr) as your flag. garudAzhwAr is known as said in
-  [thiruvAimozhi
-  1.4.6](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-6-arulatha-nir/)
-  “*aruL Azhip puL*” (garudAzhwAr who is an ocean of mercy).
-- *chakkarap padai* – Is the chakra present such that, there is need for
-  garudAzhwAr to appear \[No, chakra itself is sufficient to prove his
-  supremacy\]? sudharSana chakra is said as in thiruviruththam 33
-  “*aruLAr thiruchchakkaraththAl*” (the chakra which is filled with
-  mercy).
-- *vAna nAda* – Should he be carried by something (garudAzhwAr) or hold
-  something (chakra)? Is his residence itself not sufficient? He is
-  having periya thiruvadi as flag, divine chakra as weapon and
-  paramapadham as residence. Riding on periya thiruvadi, holding chakra
-  without getting tired and having paramapadham as his residence – these
-  are the identification marks of the supreme lord; though just one of
-  these is sufficient for him, it is explained here that he is complete
-  in all aspects here.
-- *karuLap puL* – puL indicates bird species, and it is specifically
-  highlighted as garuda bird. As “IdE” is written as “ILE” in thamizh,
-  garuda is written as karuLa. Alternative explanation – karuL indicates
-  black, which means anger and hence saying “garuda who is angry on the
-  enemies”. It is said in periyAzhwAr thirumozhi 4.9.3 “*karuLudaiya
-  pozhil marudhu*” (the two angry marudha trees appearing like a
-  garden).
-- *em kAr mugil vaNNA* – Did you see your supremacy or the entity \[me\]
-  on which you are showering your mercy! Oh one who manifested your
-  magnanimity all the way down to me! You did this without any
-  expectation, without seeing my \[lowly\] nature.
-
-When asked “What is the favour done by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *poruL allAdha …* – Did you elevate a pre-existing entity? Prior to
-  your acceptance, I was as said in thaiththirIya upanishath “*asannEva
-  sa bhavathi*” (one who is ignorant of God, is considered to be
-  non-existent) and you uplifted such me as said in the same passage
-  “*santhamEnam*” (the learned people accept him to exist).
-- *adimai koNdAy* – You engaged me in service which is performed by
-  nithyasidhdhars (eternally free souls) as said in [thiruvAimozhi
-  3.7.5](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-7-5-peru-makkal/)
-  “*peru makkaL uLLavar*” (for the nithyasUris who have greatness of
-  having parama sAmyApaththi (having similar qualities to those
-  of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s)).
-  Not only you created me, you also helped me live. This is how \[by
-  accepting my service\] what he said in “*kArmugil*” (dark cloud),
-  materialized \[like a cloud will give life to the crops etc\].
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) indicates
-  what is said in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*adi thozhudhezhu*” (worship his divine feet and rise) by the term
-  “*adimai koNdAy*“. As AzhwAr who was divinely blessed by emperumAn
-  with knowledge and devotion speaks in this manner \[i.e., very lowly
-  of himself\], it is to be understood that the result of true knowledge
-  will make one highlight his/her own faults; being egotistic as said in
-  “*ISvarOham*” (I am God) is the result of ignorance.
-- *theruL koL nAnmaRai vallavar* – Those who have understood the essence
-  of vEdham clearly. Those who are having great wisdom, and are able to
-  excel in vEdham which is divided into four categories (namely rig,
-  yajur, sAma, atharvaNa).
-- *palar –* Not just one or two, but many groups as seen in SrIvaikuNtam
-  (the spiritual realm).
-- *vAzh* – Those who visualise and enjoy
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is the essence of vEdham. Though many creatures live in holy rivers,
-  their sins do not get washed up since they lack knowledge \[about
-  [self](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  the sacred nature of the river they live etc\]; unlike these
-  creatures, the residents of this dhivyadhESam have both knowledge and
-  adequate practice.
-- *sirIvaramangala nagarkku aruL seydhu angu irundhAy* – He is residing
-  there giving himself to the residents there and considering such act
-  of his as his own gain. It was not that the residents of
-  sirIvaramangala nagar requested
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  come and stay there, but out of his own natural compassion, he
-  descended there.  Also explained as – you descended there to accept my
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s\]
-  service. You thought “We have brought AzhwAr up to kainkaryam, and
-  hence there should not be any break” and descended there.
-- *aRiyEn oru kaimmARE* – For all that you have done, I do not know if I
-  have done anything \[in return\]. If you say that I have done
-  something to trigger your mercy \[since I do not know what I have
-  done\], still you have to fulfil the subsequent aspects. You cannot
-  say “I helped you since you existed”, since I have already mentioned
-  “*poruL allAdha ennaip poruLAkki adimai koNdAy*” (You made me exist as
-  an entity, when I remained like a non-existent entity, and then
-  accepted my service).
+- *poruL allAdha …* – Did you elevate a pre-existing entity? Prior to your acceptance, I was as said in thaiththirIya upanishath “*asannEva sa bhavathi*” (one who is ignorant of God, is considered to be non-existent) and you uplifted such me as said in the same passage “*santhamEnam*” (the learned people accept him to exist).
+- *adimai koNdAy* – You engaged me in service which is performed by nithyasidhdhars (eternally free souls) as said in thiruvAimozhi 3.7.5 “*peru makkaL uLLavar*” (for the nithyasUris who have greatness of having parama sAmyApaththi (having similar qualities to those of bhagavAn‘s)). Not only you created me, you also helped me live. This is how \[by accepting my service\] what he said in “*kArmugil*” (dark cloud), materialized \[like a cloud will give life to the crops etc\]. AzhwAr indicates what is said in thiruvAimozhi 1.1.1 “*adi thozhudhezhu*” (worship his divine feet and rise) by the term “*adimai koNdAy*“. As AzhwAr who was divinely blessed by emperumAn with knowledge and devotion speaks in this manner \[i.e., very lowly of himself\], it is to be understood that the result of true knowledge will make one highlight his/her own faults; being egotistic as said in “*ISvarOham*” (I am God) is the result of ignorance.
+- *theruL koL nAnmaRai vallavar* – Those who have understood the essence of vEdham clearly. Those who are having great wisdom, and are able to excel in vEdham which is divided into four categories (namely rig, yajur, sAma, atharvaNa).
+- *palar –* Not just one or two, but many groups as seen in SrIvaikuNtam (the spiritual realm).
+- *vAzh* – Those who visualise and enjoy emperumAn who is the essence of vEdham. Though many creatures live in holy rivers, their sins do not get washed up since they lack knowledge \[about self, bhagavAn, the sacred nature of the river they live etc\]; unlike these creatures, the residents of this dhivyadhESam have both knowledge and adequate practice.
+- *sirIvaramangala nagarkku aruL seydhu angu irundhAy* – He is residing there giving himself to the residents there and considering such act of his as his own gain. It was not that the residents of sirIvaramangala nagar requested emperumAn to come and stay there, but out of his own natural compassion, he descended there.  Also explained as – you descended there to accept my \[AzhwAr‘s\] service. You thought “We have brought AzhwAr up to kainkaryam, and hence there should not be any break” and descended there.
+- *aRiyEn oru kaimmARE* – For all that you have done, I do not know if I have done anything \[in return\]. If you say that I have done something to trigger your mercy \[since I do not know what I have done\], still you have to fulfil the subsequent aspects. You cannot say “I helped you since you existed”, since I have already mentioned “*poruL allAdha ennaip poruLAkki adimai koNdAy*” (You made me exist as an entity, when I remained like a non-existent entity, and then accepted my service).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have not done any favour in return for your favour of accepting me and engaging me in service of you who have distinguished symbols which manifest your supremacy”.
+Third pAsuram. AzhwAr says “I have not done any favour in return for your favour of accepting me and engaging me in service of you who have distinguished symbols which manifest your supremacy”.
 
 *karuLap putkodi chakkarappadai vAna nAda em kAr mugil vaNNA*  
 *poruL allAdha ennaip poruL Akki adimai koNdAy*  
 *theruL koL nAn maRai vallavar palar vAzh sirIvaramangala nagarkku*  
 *aruL seydhangirundhAy! aRiyEn oru kaimmARE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having garuda bird as his flag, divine chakra as his weapon and paramapadham as his kingdom; he is having a dark cloud like form which he bestowed to me; with that form, he transformed me who cannot be considered as an entity as said in “*asannEva*” (like achith) to realise my nature; he acknowledged and accepted my vAchika kainkaryam. Oh you, who are residing in SrIvaramangala nagar where many who have mastered the four vEdhams, having great knowledge, are living and showed your mercy there; I do not know of any gratitude, return of your favour, which I have done.
+emperumAn is having garuda bird as his flag, divine chakra as his weapon and paramapadham as his kingdom; he is having a dark cloud like form which he bestowed to me; with that form, he transformed me who cannot be considered as an entity as said in “*asannEva*” (like achith) to realise my nature; he acknowledged and accepted my vAchika kainkaryam. Oh you, who are residing in SrIvaramangala nagar where many who have mastered the four vEdhams, having great knowledge, are living and showed your mercy there; I do not know of any gratitude, return of your favour, which I have done.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -428,8 +350,7 @@ Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says �
 तॆरुळ्‌ कॊळ्‌ नान्मऱै वल्लवर्‌ पलर्‌ वाळ् शिरीवर मंगलनगर्‌क्कु  
 अरुळ्‌ शॆय्दंगिरुंदाय्‌ ! अऱियेन् ऒरु कैम्माऱे (3)
 
-‌गरुड पक्षिनि तन ध्वजंगा, दिव्य सुदर्शन चक्रमु तन आयुधंगा, परमपदमु तन साम्राज्यंगा कलिगि उन्नवाडु ऎंबॆरुमान्; नन्नु अनुग्रहिंचिन नल्लनि मेघ वर्णमु कलिगि उन्नवाडु अतडु; आ रूपंतो, 
-“असन्नेव” (अचित्) लो चॆप्पिनट्लुगा ऒक अचित् गा कूडा परिगणिंचबडनि नन्नु मार्चि ना स्वरूपान्नि नेनु ग्रहिंचेला चेसि, ना वाचिक कैंकर्यमुनु स्वीकरिंचाडु. नालुगु वेदाललो प्रावीण्यं उन्न गॊप्प ज्ञानुलु निवसिंचे श्रीवरमंगळ नगर्लो नित्य निवासुडवै उन्न नीकु प्रतिफलंगा कृतज्ञततो नेनु एमी चेयलेनु.
+‌गरुड पक्षिनि तन ध्वजंगा, दिव्य सुदर्शन चक्रमु तन आयुधंगा, परमपदमु तन साम्राज्यंगा कलिगि उन्नवाडु ऎंबॆरुमान्; नन्नु अनुग्रहिंचिन नल्लनि मेघ वर्णमु कलिगि उन्नवाडु अतडु; आ रूपंतो, “असन्नेव” (अचित्) लो चॆप्पिनट्लुगा ऒक अचित् गा कूडा परिगणिंचबडनि नन्नु मार्चि ना स्वरूपान्नि नेनु ग्रहिंचेला चेसि, ना वाचिक कैंकर्यमुनु स्वीकरिंचाडु. नालुगु वेदाललो प्रावीण्यं उन्न गॊप्प ज्ञानुलु निवसिंचे श्रीवरमंगळ नगर्लो नित्य निवासुडवै उन्न नीकु प्रतिफलंगा कृतज्ञततो नेनु एमी चेयलेनु.
 </details>
 </details>
 </details>

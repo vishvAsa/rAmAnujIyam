@@ -194,25 +194,24 @@ The Āḻvār does not seek out the Lord in Heaven or in the Milky-ocean but the
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am suffering having not been able to see you who have descended in thirukkudandhai and resting here even after your being [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme lord) and I am having the desire to see you”.
+In the fourth pAsuram, AzhwAr says “I am suffering having not been able to see you who have descended in thirukkudandhai and resting here even after your being sarvESvara (supreme lord) and I am having the desire to see you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,120 +244,47 @@ thozhuvan – worshipping you (like those who have surrendered to you).
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having endless qualities, wealth etc and greatness of going beyond the reach of those who have the ability to see further \[and further\], as much as they can see; he is having all of the world at his service; he is having a distinguished form which is the goal; oh such emperumAn who is resting in thirukkudandhai which is \[made up\] of those who have great love towards you! To see you and enjoy as desired, I am grieving and looking at the sky, crying out like those who have great devotion and those who worship you. Also explained as crying like a child and worshipping like a matured person.
+emperumAn is having endless qualities, wealth etc and greatness of going beyond the reach of those who have the ability to see further \[and further\], as much as they can see; he is having all of the world at his service; he is having a distinguished form which is the goal; oh such emperumAn who is resting in thirukkudandhai which is \[made up\] of those who have great love towards you! To see you and enjoy as desired, I am grieving and looking at the sky, crying out like those who have great devotion and those who worship you. Also explained as crying like a child and worshipping like a matured person.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sela* … – All your glories which were acquired through your
-  auspicious qualities are going to be destroyed.
-- *selak kANgiRpAr kANum aLavum sellum kIrththiyAy* – Even if greatly
-  knowledgeable persons acquire more knowledge and try to reach you, you
-  will prove to be beyond their reach. As said in mUnRAm thiruvanthAdhi
-  21 “*pEsuvAr evvaLavu pEsuvar avvaLavE … vakkaranaik konRAn vadivu*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  the one who is wearing fragrant flower and thuLasi garland, who is
-  having radiant divine disc, divine conch, divine bow and the one who
-  killed dhanthavkthra; the nature and qualities of such emperumAn match
-  the ability of those who praise him) – his greatness keeps rising up
-  to that level to which people speak of the greatness of his divine
-  auspicious forms
-- *ulappilAnE* – While his true nature, form, qualities are beyond the
-  reach of an individual’s intelligence, will he himself be limited in
-  any sense? \[No\] “*ulappilAnE*” (endless) – even he himself cannot
-  see the boundary of his qualities \[This is an important point to
-  understand clearly – if he does not know his boundary, it will be
-  construed as a shortcoming of “his not knowing something”. But since
-  there is no boundary for his greatness, he does not know of something
-  which does not exist. So it is not a shortcoming, it only adds to his
-  greatness of having endless glories\].
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself
-  explains in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  does not know his own greatness\].
-- *ellA ulagum udaiya oru mUrththi* – One who manifests his beautiful
-  form, captures all creatures and places them at his divine feet. When
-  people see his form, they will know that he is the controller of
-  everything. The term “mUrththi” indicates both vigraham (form) and
-  aiSvaryam (control, wealth); in that case, this is understood as –
-  distinguished
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is the controller of all the worlds. What is the purpose of
-  explaining these?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “you are setting out to destroy your own glories”; emperumAn cannot
-  say “the place wherein you are suffering is not within my reign”
-  \[since everything is his\].
-- *nalaththAl mikkArk kudandhaik kidandhAy* – Had you remained put in
-  your distinct nature, form etc in paramapadham, I would have remained
-  relaxed. But you are holding on firmly to the divine abode \[of
-  thirukkudandhai\] which is dear to those who cannot exist without you.
-- *nalaththAl mikkAr* – Those who are affectionate towards you without
-  being able to follow the rules \[due to overwhelming devotion towards
-  you\]. nalam – snEham – affection.
-- *unnaik kANbAn nAn* – I am suffering with desire to see you who has
-  SrIvaikuNtam as your divine assembly yet resting in thirukkudandhai
-  without leaving your devotees, in the manner in which you desire to
-  see me. I who am greatly determined.
-- *unnaik kANbAn nAn* – It is I who am seeing you; and you who are seen;
-  in this case, how can I remain relaxed.
-- *unnai* – Also explained as, you who are enjoyable as previously
-  explained.
-- *alappAy* – Being grieved. This
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  is unlike casual sports/games like gambling, chess etc., which can be
-  enjoyed sometimes and disregarded in other times. It is the unbearable
-  suffering due to not seeing emperumAn.
-- *AkAsaththai nOkki* – Three explanations – 1) Though thiruvadi’s
-  (hanuman’s) voice was heard in one direction, sIthAp pirAtti looked
-  around everywhere out of anxiety as said in SrI rAmAyaNam sundhara
-  kANdam 31.19 “*sA thiryak Urdhvam cha*” (while the voice of hanuman
-  came from up). While saying “*unnai”* (you, who are in front), why is
-  he saying “*AkAsaththai nOkki*“? This is the reaction of being
-  bewildered as said in “*alappAy*” (being grieved). While emperumAn is
-  right in front of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), AzhwAr is
-  looking up in the sky since his desire was not fulfilled. He is
-  looking up thinking
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will come for my rescue seeking my state, as he came for SrI
-  gajEndhrAzhwAn”. 2) ANdAn explains this as “seeing my helpless state”
-  \[here AkASam is cited to say that AzhwAr is having no other
-  support/refuge\]. 3) As said in SrI rAmAyaNam ayOdhyA kANdam 13.16
-  “*gaganAsaktha lOchana:*” (dhaSaratha’s state after hearing kaikEyi’s
-  words – having eyes pointing towards the sky), he is in such a sorrow
-  state that his eyes cannot focus on emperumAn who is in front of him.
-- *azhuvan thozhuvanE* – I am doing what is done by both upAsakas
-  (bhakthi yOga practitioners – crying out) and prapannas (those who
-  have nothing in them and are fully surrendered – worshipping); I am
-  doing what is done by those who are having unfulfilled desires
-  \[crying\] and also those who are having detachment \[worshipping\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sela* … – All your glories which were acquired through your auspicious qualities are going to be destroyed.
+- *selak kANgiRpAr kANum aLavum sellum kIrththiyAy* – Even if greatly knowledgeable persons acquire more knowledge and try to reach you, you will prove to be beyond their reach. As said in mUnRAm thiruvanthAdhi 21 “*pEsuvAr evvaLavu pEsuvar avvaLavE … vakkaranaik konRAn vadivu*” (emperumAn the one who is wearing fragrant flower and thuLasi garland, who is having radiant divine disc, divine conch, divine bow and the one who killed dhanthavkthra; the nature and qualities of such emperumAn match the ability of those who praise him) – his greatness keeps rising up to that level to which people speak of the greatness of his divine auspicious forms
+- *ulappilAnE* – While his true nature, form, qualities are beyond the reach of an individual’s intelligence, will he himself be limited in any sense? \[No\] “*ulappilAnE*” (endless) – even he himself cannot see the boundary of his qualities \[This is an important point to understand clearly – if he does not know his boundary, it will be construed as a shortcoming of “his not knowing something”. But since there is no boundary for his greatness, he does not know of something which does not exist. So it is not a shortcoming, it only adds to his greatness of having endless glories\]. AzhwAr himself explains in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*” (emperumAn does not know his own greatness\].
+- *ellA ulagum udaiya oru mUrththi* – One who manifests his beautiful form, captures all creatures and places them at his divine feet. When people see his form, they will know that he is the controller of everything. The term “mUrththi” indicates both vigraham (form) and aiSvaryam (control, wealth); in that case, this is understood as – distinguished sarvESvaran who is the controller of all the worlds. What is the purpose of explaining these? AzhwAr is saying “you are setting out to destroy your own glories”; emperumAn cannot say “the place wherein you are suffering is not within my reign” \[since everything is his\].
+- *nalaththAl mikkArk kudandhaik kidandhAy* – Had you remained put in your distinct nature, form etc in paramapadham, I would have remained relaxed. But you are holding on firmly to the divine abode \[of thirukkudandhai\] which is dear to those who cannot exist without you.
+- *nalaththAl mikkAr* – Those who are affectionate towards you without being able to follow the rules \[due to overwhelming devotion towards you\]. nalam – snEham – affection.
+- *unnaik kANbAn nAn* – I am suffering with desire to see you who has SrIvaikuNtam as your divine assembly yet resting in thirukkudandhai without leaving your devotees, in the manner in which you desire to see me. I who am greatly determined.
+- *unnaik kANbAn nAn* – It is I who am seeing you; and you who are seen; in this case, how can I remain relaxed.
+- *unnai* – Also explained as, you who are enjoyable as previously explained.
+- *alappAy* – Being grieved. This (emperumAn) is unlike casual sports/games like gambling, chess etc., which can be enjoyed sometimes and disregarded in other times. It is the unbearable suffering due to not seeing emperumAn.
+- *AkAsaththai nOkki* – Three explanations – 1) Though thiruvadi’s (hanuman’s) voice was heard in one direction, sIthAp pirAtti looked around everywhere out of anxiety as said in SrI rAmAyaNam sundhara kANdam 31.19 “*sA thiryak Urdhvam cha*” (while the voice of hanuman came from up). While saying “*unnai”* (you, who are in front), why is he saying “*AkAsaththai nOkki*“? This is the reaction of being bewildered as said in “*alappAy*” (being grieved). While emperumAn is right in front of AzhwAr, AzhwAr is looking up in the sky since his desire was not fulfilled. He is looking up thinking “emperumAn will come for my rescue seeking my state, as he came for SrI gajEndhrAzhwAn”. 2) ANdAn explains this as “seeing my helpless state” \[here AkASam is cited to say that AzhwAr is having no other support/refuge\]. 3) As said in SrI rAmAyaNam ayOdhyA kANdam 13.16 “*gaganAsaktha lOchana:*” (dhaSaratha’s state after hearing kaikEyi’s words – having eyes pointing towards the sky), he is in such a sorrow state that his eyes cannot focus on emperumAn who is in front of him.
+- *azhuvan thozhuvanE* – I am doing what is done by both upAsakas (bhakthi yOga practitioners – crying out) and prapannas (those who have nothing in them and are fully surrendered – worshipping); I am doing what is done by those who are having unfulfilled desires \[crying\] and also those who are having detachment \[worshipping\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am suffering having not been able to see you who have descended in thirukkudandhai and resting here even after your being [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme lord) and I am having the desire to see you”.
+Fourth pAsuram. AzhwAr says “I am suffering having not been able to see you who have descended in thirukkudandhai and resting here even after your being sarvESvara (supreme lord) and I am having the desire to see you”.
 
 *selak kANgiRpAr kANum aLavum sellum kIrththiyAy!*  
 *ulappilAnE! ellA ulagum udaiya oru mUrththi!*  
 *nalaththAl mikkAr kudandhaik kidandhAy unnaik kANbAn nAn*  
 *alappAy AgAsaththai nOkki azhuvan thozhuvanE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having endless qualities, wealth etc and greatness of going beyond the reach of those who have the ability to see further \[and further\], as much as they can see; he is having all of the world at his service; he is having a distinguished form which is the goal; oh such emperumAn who is resting in thirukkudandhai which is \[made up\] of those who have great love towards you! To see you and enjoy as desired, I am grieving and looking at the sky, crying out like those who have great devotion and those who worship you. Also explained as crying like a child and worshipping like a matured person.
+emperumAn is having endless qualities, wealth etc and greatness of going beyond the reach of those who have the ability to see further \[and further\], as much as they can see; he is having all of the world at his service; he is having a distinguished form which is the goal; oh such emperumAn who is resting in thirukkudandhai which is \[made up\] of those who have great love towards you! To see you and enjoy as desired, I am grieving and looking at the sky, crying out like those who have great devotion and those who worship you. Also explained as crying like a child and worshipping like a matured person.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

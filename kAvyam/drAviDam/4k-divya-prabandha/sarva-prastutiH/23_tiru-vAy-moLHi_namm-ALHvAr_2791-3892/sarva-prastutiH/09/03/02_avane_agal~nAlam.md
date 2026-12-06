@@ -164,25 +164,24 @@ The Supreme Lord, as the great Ordainer of the Universe, combines in Himself all
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the meaning of the word [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+In the second pAsuram, AzhwAr mercifully explains the meaning of the word nArAyaNa.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -213,53 +212,25 @@ He is the one who created the expansive universe; he who does not expect any hel
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avanE agal gyAlam padaiththu idandhAn* – He is the one who created the expansive earth and as mahAvarAha (the great boar) rescued the earth which was consumed by deluge. By the avadhAraNam (exclusivity in *avan**E***), his sahakAri nairapEkshyam (not seeking any help) in activities such as creation etc, is explained.
+- *avanE …* – Picking up the earth and placing it in his stomach to save it from the deluge, spitting it out to let it see outside, and when it was stolen by mahAbali, walking over the boundary and reclaiming it – all of this done by emperumAn himself. By the avadhAraNam (exclusivity in *avan**E***), his sahakAri nairapEkshyam  in qualities such as Apathsakathvam (helping in dangerous times), rakshakathvam (protection) etc, is explained.
+- *avanE …* – The svarUpa (nature), sthithi (existence) and pravruththi (actions) of brahmA, rudhra, indhra et al are all at his disposal. AzhwAr is saying as per the well known phrase in nArAyaNa sUktham “*sa brahmA sa Sivas sEndhra*” (he is brahmA, he is rudhra, he is indhra). AzhwAr is saying “sa: sa: sa:” \[*avanum avanum avanum*\].
+- *avanE maRRu ellAmum* – As said in nArAyaNa sUktham “*sOkshara: parama svarAt*” (he is the great, immutable liberated soul), irrespective of the predominant ones or the others, all chEthana and achEthana entities are at his disposal.
+- *aRindhanamE* – When asked “While brahmA et al consider themselves as lords as said in SrI bhagavath gIthA 16-14 ‘*ISvarOham’* (I am the controller) and their followers too consider them to be lords, why are you saying ‘*avanE*‘ (bhagavAn only)?” AzhwAr says “Since I was divinely blessed with knowledge and devotion by bhagavAn himself, I am able to say this”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *avanE agal gyAlam padaiththu idandhAn* – He is the one who created
-  the expansive earth and as mahAvarAha (the great boar) rescued the
-  earth which was consumed by deluge. By the avadhAraNam (exclusivity in
-  *avan**E***), his sahakAri nairapEkshyam (not seeking any help) in
-  activities such as creation etc, is explained.
-- *avanE …* – Picking up the earth and placing it in his stomach to save
-  it from the deluge, spitting it out to let it see outside, and when it
-  was stolen by mahAbali, walking over the boundary and reclaiming it –
-  all of this done by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself. By the avadhAraNam (exclusivity in *avan**E***), his sahakAri
-  nairapEkshyam  in qualities such as Apathsakathvam (helping in
-  dangerous times), rakshakathvam (protection) etc, is explained.
-- *avanE …* – The svarUpa (nature), sthithi (existence) and pravruththi
-  (actions) of brahmA, rudhra, indhra et al are all at his disposal.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying as
-  per the well known phrase in nArAyaNa sUktham “*sa brahmA sa Sivas
-  sEndhra*” (he is brahmA, he is rudhra, he is indhra). AzhwAr is saying
-  “sa: sa: sa:” \[*avanum avanum avanum*\].
-- *avanE maRRu ellAmum* – As said in nArAyaNa sUktham “*sOkshara: parama
-  svarAt*” (he is the great, immutable liberated soul), irrespective of
-  the predominant ones or the others, all chEthana and achEthana
-  entities are at his disposal.
-- *aRindhanamE* – When asked “While brahmA et al consider themselves as
-  lords as said in [SrI bhagavath gIthA
-  16-14](http://githa.koyil.org/index.php/16-14/) ‘*ISvarOham’* (I am
-  the controller) and their followers too consider them to be lords, why
-  are you saying ‘*avanE*‘ (bhagavAn only)?”
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since
-  I was divinely blessed with knowledge and devotion by bhagavAn
-  himself, I am able to say this”.
-
-Thus, with these two pAsurams, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considered \[and explained\] the thirumanthram and its meanings.
+Thus, with these two pAsurams, AzhwAr considered \[and explained\] the thirumanthram and its meanings.
 </details>
 </details>
 </details>

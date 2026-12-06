@@ -293,25 +293,24 @@ neDu mAl SArnda val iru vinaigaLum Sarittu mAyap paRRu aRuttu tIrndu tam pAl man
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about emperumAn’s great attachment towards himself (AzhwAr) in triggering the desire to serve him and emperumAn being ready to carry AzhwAr to thirunAdu (paramapadham – spiritual realm).
+In the tenth pAsuram – AzhwAr speaks about emperumAn’s great attachment towards himself (AzhwAr) in triggering the desire to serve him and emperumAn being ready to carry AzhwAr to thirunAdu (paramapadham – spiritual realm).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently – seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being convinced, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becomes pleased. Seeing that, AzhwAr shows great gratitude towards emperumAn for his favours and becomes delighted.
+Subsequently – seeing AzhwAr being convinced, emperumAn becomes pleased. Seeing that, AzhwAr shows great gratitude towards emperumAn for his favours and becomes delighted.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says – When he said “*mAyOm*” (we won’t die) [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becomes pleased and starts decorating paramapadham (where everyone will be interested to do kainkaryam and no one would call himself disqualified to do kainkaryam) to welcome AzhwAr there.
+Tenth pAsuram – AzhwAr says – When he said “*mAyOm*” (we won’t die) emperumAn becomes pleased and starts decorating paramapadham (where everyone will be interested to do kainkaryam and no one would call himself disqualified to do kainkaryam) to welcome AzhwAr there.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram – Having convinced [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) started decorating parampadham which already does not need any more beautification.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – Having convinced AzhwAr, emperumAn started decorating parampadham which already does not need any more beautification.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -325,7 +324,7 @@ aLavu iRandhu – being naturally unlimited
 nErndha – very subtle  
 uruvAy aruvAgum – chith and achith  
 ivaRRin – for these  
-uyirAm – being the [antharAthmA (in-dwelling super soul)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+uyirAm – being the antharAthmA (in-dwelling super soul)  
 nedumAl – one who has boundless vAthsalyam (motherly affection) towards me  
 sArndha – being together (with me)  
 iru – two types (virtues and vices)  
@@ -346,77 +345,34 @@ thiruththuvAn – will freshen it up
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is complete with naturally shining knowledge, having permeated in all directions, being the [in-dwelling super-soul](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for all [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) which are very subtle and has great attachment towards me. Such emperumAn removes my two types of karma (puNyam and pApam), cuts off the attachment towards worldly pleasures, reforms me to be totally existing for his pleasure and freshens up the parampadham (to welcome me).
+emperumAn is complete with naturally shining knowledge, having permeated in all directions, being the in-dwelling super-soul for all chith and achith which are very subtle and has great attachment towards me. Such emperumAn removes my two types of karma (puNyam and pApam), cuts off the attachment towards worldly pleasures, reforms me to be totally existing for his pleasure and freshens up the parampadham (to welcome me).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sArndha iru valvinaigaLum sariththu* – As explained in srIranga
-  gadhyam “*thilathailavadhdhAruvahnivath…*” (Like oil inside sesame
-  seeds, fire inside wood), karmas are so attached to
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  – these karmas have grown like dense branches which are most difficult
-  to remove even for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is sarvaSakthimayan (omnipotent).
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  removes them like a very knowledegable builder who easily pulls down a
-  huge wall – nampiLLai uses a beautiful sentence “*viragar nedunjuvar
-  thaLLumApOlE pOkki*“.
-- *mAyap paRRu aRuththu* – Cutting off mAyam – ruchi (taste) and paRRu –
-  vAsanA (impressions).
-- *thIrnthu* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  said to be kruthakruthyan – one who has performed the necessary
-  duties. It is also explained as
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying he
-  has become fully available at the disposal of emperumAn from
-  previously saying “I will leave you”.
-- *vIdu thiruththuvAn* – spiritual realm is explained in mUnRAm
-  thiruvandhAdhi 51 as “*kalangAp perunagaram*” (huge town which never
-  gets disturbed for anything) – even that becomes excited to welcome
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sArndha iru valvinaigaLum sariththu* – As explained in srIranga gadhyam “*thilathailavadhdhAruvahnivath…*” (Like oil inside sesame seeds, fire inside wood), karmas are so attached to jIvAthmA – these karmas have grown like dense branches which are most difficult to remove even for emperumAn who is sarvaSakthimayan (omnipotent). emperumAn removes them like a very knowledegable builder who easily pulls down a huge wall – nampiLLai uses a beautiful sentence “*viragar nedunjuvar thaLLumApOlE pOkki*“.
+- *mAyap paRRu aRuththu* – Cutting off mAyam – ruchi (taste) and paRRu – vAsanA (impressions).
+- *thIrnthu* – emperumAn is said to be kruthakruthyan – one who has performed the necessary duties. It is also explained as AzhwAr saying he has become fully available at the disposal of emperumAn from previously saying “I will leave you”.
+- *vIdu thiruththuvAn* – spiritual realm is explained in mUnRAm thiruvandhAdhi 51 as “*kalangAp perunagaram*” (huge town which never gets disturbed for anything) – even that becomes excited to welcome AzhwAr.
 - *Arndha gyAnach chudarAgi* – being complete with shining knowledge
 - *agalam kIzh mEl aLaviRandhu* – spread in all 10 directions.
-- *nErndha uruvAy aruvAgum ivaRRinuyirAm* – nErndhu is explained as
-  “subtle” and “nearby”.
-  - Being the soul of the most subtle
-    [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-    and
-    [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/).
-  - Being the soul of those which can be easily perceived – prakruthi
-    ([achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/))
-    and
-    [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-- *nedumAl* – Such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  (who is nedu \[great\] mAl) engages in decorating the paramapadham.
-  Two explanations for nedumAl – His greatness acquired more beauty
-  after accepting
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). He became
-  great (and spread everywhere) to acquire AzhwAr like a king who
-  surrounds the town with his army to catch a single thief.
-- *nedumAlE* – Starting from here until “*muniyE nAnmuganE*”
-  (thiruvAimozhi’s last
-  decad), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  speaking about the great favours done by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  him. He is calling out for emperumAn constantly until the last decad
-  when emperumAn finally takes him to paramapadham.
+- *nErndha uruvAy aruvAgum ivaRRinuyirAm* – nErndhu is explained as “subtle” and “nearby”.
+  - Being the soul of the most subtle chith and achith.
+  - Being the soul of those which can be easily perceived – prakruthi (achith) and chith.
+- *nedumAl* – Such emperumAn (who is nedu \[great\] mAl) engages in decorating the paramapadham. Two explanations for nedumAl – His greatness acquired more beauty after accepting AzhwAr. He became great (and spread everywhere) to acquire AzhwAr like a king who surrounds the town with his army to catch a single thief.
+- *nedumAlE* – Starting from here until “*muniyE nAnmuganE*” (thiruvAimozhi’s last decad), AzhwAr is speaking about the great favours done by emperumAn to him. He is calling out for emperumAn constantly until the last decad when emperumAn finally takes him to paramapadham.
 </details>
 </details>
 </details>

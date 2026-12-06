@@ -261,25 +261,24 @@ svAmi DeSikan captures the gist of this pASuram through the words - vyakta pUrvo
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplates [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s relationship with [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) which is the cause of his easy approachable nature towards his devotees and instructs his mind “Oh humble heart! worship him”.
+In the third pAsuram, AzhwAr contemplates emperumAn‘s relationship with srI mahAlakshmi which is the cause of his easy approachable nature towards his devotees and instructs his mind “Oh humble heart! worship him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) instructs his heart to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has most enjoyable qualities such as being the master of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) etc.
+Subsequently, AzhwAr instructs his heart to enjoy emperumAn who has most enjoyable qualities such as being the master of srI mahAlakshmi etc.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his heart “You have seen his nature \[of being equal towards all in helping them\]; you too should behave according to your nature \[of servitude towards him\]”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr tells his heart “You have seen his nature \[of being equal towards all in helping them\]; you too should behave according to your nature \[of servitude towards him\]”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -296,7 +295,7 @@ kombu – a type of wind instrument (like a horn)
 arAvu – snake  
 nuN – leaner than  
 nEr – honest/straight  
-idai – [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is having such waist  
+idai – srI mahAlakshmi who is having such waist  
 mArbanai – having in the chest  
 em pirAnai – master  
 thozhAy – worship him
@@ -304,67 +303,40 @@ thozhAy – worship him
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh humble/obedient heart! Please attempt to worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who favours us with adhvEsham, Abhimukyam etc., towards him, who is the master of our entire clan, one who is having lotus-like eyes which shed coolness towards all, who has in his chest srI mahAlakhmi who has very thin straight waist (which is leaner than a kombu and snake).
+Oh humble/obedient heart! Please attempt to worship emperumAn who favours us with adhvEsham, Abhimukyam etc., towards him, who is the master of our entire clan, one who is having lotus-like eyes which shed coolness towards all, who has in his chest srI mahAlakhmi who has very thin straight waist (which is leaner than a kombu and snake).
 
-sriya:pathithvam (being master of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) is the reason for all his auspicious qualities indicated here. arAvu – aravu (in expanded form). arAvu also means reducing, i.e., even if the kombu is reduced to be very thin, still her waist is thinner in comparison.
+sriya:pathithvam (being master of srI mahAlakshmi) is the reason for all his auspicious qualities indicated here. arAvu – aravu (in expanded form). arAvu also means reducing, i.e., even if the kombu is reduced to be very thin, still her waist is thinner in comparison.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *em pirAnai* – contemplating on the simplicity of emperumAn which was highlighted in the previous pAsuram, AzhwAr says “my master”.
+- *endhai thandhai thandhaikkum tham pirAnai* – AzhwAr says “Not only emperumAn helped me with causeless grace, but he is the master for my entire clan”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+On hearing AzhwAr‘s praises, emperumAn who knows the distinction of the praising of prayOjanAntharapara (one who desires for ulterior goals) and ananyaprayOjana (one who is fully situated in servitude only), blessed him with his merciful glance.
 
-- *em pirAnai* – contemplating on the simplicity of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  which was highlighted in the previous pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “my
-  master”.
-- *endhai thandhai thandhaikkum tham pirAnai* – AzhwAr says “Not only
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  helped me with causeless grace, but he is the master for my entire
-  clan”.
+- *thaN thAmaraik kaNNanai* – cool lotus-eyed bhagavAn.
 
-On hearing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s praises, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who knows the distinction of the praising of prayOjanAntharapara (one who desires for ulterior goals) and ananyaprayOjana (one who is fully situated in servitude only), blessed him with his merciful glance.
+AzhwAr wondered, why is emperumAn blessing him (since he considers himself as not having done anything favourable towards emperumAn), when emperumAn himself said in srI bhagavath gIthA 16.19 “*thAnaham dhvishatha: krUrAn samsArEshu narAdhamAn \| kshipAmi …* ” (Those who offend me, who hate me, who are cruel in nature, who are dirty, who are lowest among mankind, I place such persons repeatedly in this ocean of birth and in demoniac births which are unfavourable to attain me) and realised the one who triggers such blessing is seated in close proximity of emperumAn.
 
-- *thaN thAmaraik kaNNanai* – cool lotus-eyed
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wondered, why is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) blessing him (since he considers himself as not having done anything favourable towards emperumAn), when emperumAn himself said in [srI bhagavath gIthA](http://githa.koyil.org/) 16.19 “*thAnaham dhvishatha: krUrAn samsArEshu narAdhamAn \| kshipAmi …* ” (Those who offend me, who hate me, who are cruel in nature, who are dirty, who are lowest among mankind, I place such persons repeatedly in this ocean of birth and in demoniac births which are unfavourable to attain me) and realised the one who triggers such blessing is seated in close proximity of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-
-- *kombarAvu nuN nEridai mArbanai* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  having [srI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) in
-  his chest. two explanations for
-  [thAyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
-  waist:
-  - [thAyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
-    waist looking like kombu and aravu, yet leaner than those.  aravu is
-    expanded as arAvu.
-  - arAvu also means reducing/sharpening. Here it means, her waist
-    appears to be even reduced in size in comparison to kombu.
-- *em pirAnai* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “*em
-  pirAnai*” once specifically to glorify the togetherness of perumAL and
-  thAyAr.
-- *thozhAy* – The worshippable object is a [divine
-  couple](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  \[so, you worship\].
-- *mada nenjamE* – My heart is so obedient/qualified to receive the
-  instruction “[*thozhudhu
-  ezhu*](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)”
-  (worship and arise)
+- *kombarAvu nuN nEridai mArbanai* – emperumAn having srI mahAlakshmi in his chest. two explanations for thAyAr‘s waist:
+  - thAyAr‘s waist looking like kombu and aravu, yet leaner than those.  aravu is expanded as arAvu.
+  - arAvu also means reducing/sharpening. Here it means, her waist appears to be even reduced in size in comparison to kombu.
+- *em pirAnai* – AzhwAr saying “*em pirAnai*” once specifically to glorify the togetherness of perumAL and thAyAr.
+- *thozhAy* – The worshippable object is a divine couple \[so, you worship\].
+- *mada nenjamE* – My heart is so obedient/qualified to receive the instruction “*thozhudhu ezhu*” (worship and arise)
 </details>
 </details>
 </details>

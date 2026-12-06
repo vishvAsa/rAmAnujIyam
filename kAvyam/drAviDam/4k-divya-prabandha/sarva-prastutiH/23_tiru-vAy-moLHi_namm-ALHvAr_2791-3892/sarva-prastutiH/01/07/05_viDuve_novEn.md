@@ -275,25 +275,24 @@ svAmi DeSikan conveys the message of this pASuram through the words 'pravahad up
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “How can I leave [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who attracted me through his causeless mercy by showing his beautiful divine eyes just like he did with the cow-herd girls even though I was ignorant about him and was attached to matters other than him?”.
+In fifth pAsuram – AzhwAr asks “How can I leave emperumAn who attracted me through his causeless mercy by showing his beautiful divine eyes just like he did with the cow-herd girls even though I was ignorant about him and was attached to matters other than him?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that after knowing about the favours done by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to him, he cannot leave him.
+Subsequently, AzhwAr says that after knowing about the favours done by emperumAn to him, he cannot leave him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that he will leave [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) when the gOpis of AyarpAdi (gOkulam) will give up krishNa and desire for paramapadham \[which does not happen – they are so attached to krishNa only\].
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – AzhwAr says that he will leave emperumAn when the gOpis of AyarpAdi (gOkulam) will give up krishNa and desire for paramapadham \[which does not happen – they are so attached to krishNa only\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -317,87 +316,40 @@ viduvEnO – can I leave him?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-How can I leave [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the one who lights my true knowledge, who entered my soul at the opportune time to uplift me, who is the one performing favours such as the mischievous pastimes with the youthful cow-herd girls by exchanging subtle glances, etc, with them \[and there by attracting them to be totally dependent on him\]?
+How can I leave emperumAn who is the one who lights my true knowledge, who entered my soul at the opportune time to uplift me, who is the one performing favours such as the mischievous pastimes with the youthful cow-herd girls by exchanging subtle glances, etc, with them \[and there by attracting them to be totally dependent on him\]?
 
-pirAn here indicates the favours done by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in manifesting these divine activities to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+pirAn here indicates the favours done by emperumAn in manifesting these divine activities to AzhwAr.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viduvEnO en viLakkai* – bhagavAn, due to his causeless mercy, who revealed his true nature, forms, qualities and wealth to remove my ignorance about my own self. Why is he saying “*en viLakkai*” (my lamp)? Would he not shine for others and remove their ignorance? No one has attachment towards emperumAn like AzhwAr has. Only when there is attachment, bhagavAn will shine. *viLakku* (lamp) is that which shows itself as well as other things – bhagavAn too showed him para svarUpam (nature of bhagavAn), svasvarUpam (nature of AzhwAr – jIvAthmA who is subservient to bhagavAn) and virOdhi svarUpam (nature of the obstacles) \[In arumpadham, it is explained that this highlights artha panchakam – by explaining para svarUpam – upAya svarUpam (he, being the means) is also explained and by explaining svasvarUpam – kainkaryam (service as the goal) is also explained\].
+- *ennAviyai …* – my soul (me) which neither realised the existence of the self nor has attachment towards bhagavAn.
+- *naduvE vandhu* – arriving without any reason (causeless mercy). Though I was running behind worldly pleasures, he came to my rescue.
+- *uyyakkoLginRa* – he does not give up after accepting me, he nurtures me. As explained in thaiththiriya upanishath, Anandhavalli, previously I was in the state of “*asannEva sa bhavathi*” \[as good as non-existing\] and transformed as in “*santhamEnam thathO vidhu:*” (due to knowing brahmam, others know him to be existing).
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+emperumAn asks AzhwAr, “You told ‘*en Avi*‘ (my AthmA), why should I uplift your AthmA?”.
 
-- *viduvEnO en viLakkai* –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  due to his causeless mercy, who revealed his true nature, forms,
-  qualities and wealth to remove my ignorance about my own self. Why is
-  he saying “*en viLakkai*” (my lamp)? Would he not shine for others and
-  remove their ignorance? No one has attachment towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  like [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has.
-  Only when there is attachment,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  will shine. *viLakku* (lamp) is that which shows itself as well as
-  other things – bhagavAn too showed him para svarUpam (nature of
-  bhagavAn), svasvarUpam (nature of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) –
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who is subservient to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  and virOdhi svarUpam (nature of the obstacles) \[In arumpadham, it is
-  explained that this highlights artha panchakam – by explaining para
-  svarUpam – upAya svarUpam (he, being the means) is also explained and
-  by explaining svasvarUpam – kainkaryam (service as the goal) is also
-  explained\].
-- *ennAviyai …* – my soul (me) which neither realised the existence of
-  the self nor has attachment towards
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *naduvE vandhu* – arriving without any reason (causeless mercy).
-  Though I was running behind worldly pleasures, he came to my rescue.
-- *uyyakkoLginRa* – he does not give up after accepting me, he nurtures
-  me. As explained in thaiththiriya upanishath, Anandhavalli, previously
-  I was in the state of “*asannEva sa bhavathi*” \[as good as
-  non-existing\] and transformed as in “*santhamEnam thathO vidhu:*”
-  (due to knowing brahmam, others know him to be existing).
+- *nAdhanai* – Whose property is being destroyed here? Is there anything like “me”? Because you are the owner, you uplifted me.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), “You told ‘*en Avi*‘ (my AthmA), why should I uplift your AthmA?”.
+When asked “Why should anyone try for the benefit of someone else?”, AzhwAr says “who tried for the uplifting of the cow-herd girls in AyarpAdi?”.
 
-- *nAdhanai* – Whose property is being destroyed here? Is there anything
-  like “me”? Because you are the owner, you uplifted me.
-
-When asked “Why should anyone try for the benefit of someone else?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “who tried for the uplifting of the cow-herd girls in AyarpAdi?”.
-
-- *thoduvE seydhu* – Steals etc., and gets caught intentionally so that
-  many girls (who got affected by him) will come and see him get caught.
-- *iLa Aychchiyar* – By saying *Aychchiyar* (cow-herd girls),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  differentiates them from men; By saying *iLavAychchiyar* (young
-  cow-herd girls),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  differentiates them from older-women. Men can protect themselves and
-  older-women are protected by their children \[young girls are helpless
-  and thus protected by krishNa himself\]. Also men and older-women have
-  less attachment towards krishNa in comparison to the young cow-herd
-  girls of AyarpAdi.
-- *kaNNinuL vidavE seydhu vizhikkum* – glancing at the girls which can
-  only be understood by them.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself says
-  in thiruvAimozhi 9.10.9 “*thUdhu sey kaNgaL*” (eyes which can transmit
-  messages).
-- *pirAnaiyE* – just like he mesmerized those girls and made them to be
-  totally surrendered to him, he did the same to me. How can I leave
-  him?
+- *thoduvE seydhu* – Steals etc., and gets caught intentionally so that many girls (who got affected by him) will come and see him get caught.
+- *iLa Aychchiyar* – By saying *Aychchiyar* (cow-herd girls), AzhwAr differentiates them from men; By saying *iLavAychchiyar* (young cow-herd girls), AzhwAr differentiates them from older-women. Men can protect themselves and older-women are protected by their children \[young girls are helpless and thus protected by krishNa himself\]. Also men and older-women have less attachment towards krishNa in comparison to the young cow-herd girls of AyarpAdi.
+- *kaNNinuL vidavE seydhu vizhikkum* – glancing at the girls which can only be understood by them. AzhwAr himself says in thiruvAimozhi 9.10.9 “*thUdhu sey kaNgaL*” (eyes which can transmit messages).
+- *pirAnaiyE* – just like he mesmerized those girls and made them to be totally surrendered to him, he did the same to me. How can I leave him?
 </details>
 </details>
 </details>

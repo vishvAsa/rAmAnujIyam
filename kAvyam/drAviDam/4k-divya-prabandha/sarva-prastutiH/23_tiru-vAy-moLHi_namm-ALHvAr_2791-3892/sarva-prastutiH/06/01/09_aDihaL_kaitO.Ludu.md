@@ -193,25 +193,24 @@ Getting hold of the Lord’s feet is the surest way of evoking
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some swans “When you reach thiruvaNvaNdUr and see him, instead of informing my state to him in public, do it in private”.
+In the ninth pAsuram, parAnguSa nAyaki tells some swans “When you reach thiruvaNvaNdUr and see him, instead of informing my state to him in public, do it in private”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sends some distinguished swans towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is very attached to his devotees.
+Subsequently, parAnguSa nAyaki sends some distinguished swans towards emperumAn who is very attached to his devotees.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some swans “You inform him my state in private with the presence of the one \[SrI mahAlakshmi\] who says ‘*na kaSchinnAparAdhyathi*‘ (who does not commit mistakes?)”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnguSa nAyaki tells some swans “You inform him my state in private with the presence of the one \[SrI mahAlakshmi\] who says ‘*na kaSchinnAparAdhyathi*‘ (who does not commit mistakes?)”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,96 +241,39 @@ kURumin – inform him
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh swans who are swaying on the flower due to the blowing wind, as those who sleep on a mattress! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is firm on his interests overcoming the opponent \[devotees\], having amazing activities which capture the opponent and having great attachment which is the cause for his such actions, is in thiruvaNvaNdUr where the sunrise is highlighted by the blowing conch; on seeing him, humbly engage in devotional activities towards his divine feet instead of manifesting your supremacy, in a private location, inform him about me who am having very pitiable and strong sin in the form of this love. By this, the greatness of the birth of gatakas (AchAryas) and their pride due to the distinguished union with emperumAn are implied.
+Oh swans who are swaying on the flower due to the blowing wind, as those who sleep on a mattress! emperumAn who is firm on his interests overcoming the opponent \[devotees\], having amazing activities which capture the opponent and having great attachment which is the cause for his such actions, is in thiruvaNvaNdUr where the sunrise is highlighted by the blowing conch; on seeing him, humbly engage in devotional activities towards his divine feet instead of manifesting your supremacy, in a private location, inform him about me who am having very pitiable and strong sin in the form of this love. By this, the greatness of the birth of gatakas (AchAryas) and their pride due to the distinguished union with emperumAn are implied.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *adigaL kai thozhudhu* – Worshipping his lotus feet with the hands.
-  Performing service which he cannot refuse.
-- *adigaL kai thozhudhu – kURumin* – Inform him so that both you and him
-  are focussed on the subject instead of looking elsewhere. So what if
-  he delayed his arrival, he will not become someone else. He may be
-  little bit careless due to the romantic quarrel, but there is no
-  lacking in his natural compassion. That will remain in him forever.
-- *alar mEl asaiyum annangAL* – While I am longing for the flower \[from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
-  does it fit for you to enjoy staying on the flower? While I am
-  suffering staying on the ground, will you derive pleasure on the
-  flower? Only if you unite me with emperumAn on his flower like soft
-  mattress, you will have real joy.
-- *alar mEl asaiyum annangAL* – By your deed, he cannot avoid arriving
-  here. You will not be your true self, if you don’t unite us together.
-  This being the case, is it apt for me to suffer like this? Oh swans
-  who are swaying due to being together on the flower!
-- *vidivai …* – As you set out to go there, you will hear the sound of
-  the blowing conch. There in thiruvaNvaNdUr, it is unlike here \[here
-  the night is stretching too long and hence there is no sound of
-  conch\], and if it is similar there to here, wouldn’t he have come?
-  vidivai – during every sunrise.
-- *vidivai sangolikkum thiruvaNvaNdUr* – In thiruvaNvaNdUr, both day and
-  night are seen. As said in SrI rAmAyaNam bAla kANdam 77.26 “*ruthUn
-  bahUn*” (different seasons),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  enjoying different aspects matching the different seasons with
-  different tools fitting the grand assembly there; sage vAlmeeki could
-  have said “vathsarAn” (years) but he said “ruthUn” to indicate the
-  variegated enjoyment for different seasons.
-- *vidivai sangolikkum* – The abode of [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is having
-  dawn-less night.
-- *thiruvaNvaNdUr uRaiyum* – He placed me in the place where there is no
-  dawn; and he remains in a place where there is dawn. Where he is,
-  there will be dawn. It is said in iraNdAm thiruvandhAdhi 81 “*pagal
-  kaNdEn nAraNanaik kaNdEn*” (I saw the dawn, and I saw nArAyaNan).
-- *kadiya mAyan thannai* – One who has amazing skills in destroying the
-  enemies of his devotees.
-- *kaNNanai* – one who gives himself to his devotees by being their
-  servitor.
-- *nedumAlai* – one who has so much love thinking “I have done nothing
-  for my devotees” even after doing so much. Alternative explanation
-  \[bhattar’s view\] – kadiya mAyan implies the one who is cruel not to
-  know about the suffering of those who are in separation from him.
-- *kaNNanai nedumAlai* – Humility/obedience is present at times, but
-  supremacy is present at all times. Now, even his assuming of humble
-  form is not done naturally, but only done to hurt me.
-- *kodiya val vinaiyEn* – I have committed sins which no one else have
-  committed in this world. The sin of others will be removed by getting
-  close to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  but I have committed such a great sin that close proximity to bhagavAn
-  ended up tormenting me \[in separation\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adigaL kai thozhudhu* – Worshipping his lotus feet with the hands. Performing service which he cannot refuse.
+- *adigaL kai thozhudhu – kURumin* – Inform him so that both you and him are focussed on the subject instead of looking elsewhere. So what if he delayed his arrival, he will not become someone else. He may be little bit careless due to the romantic quarrel, but there is no lacking in his natural compassion. That will remain in him forever.
+- *alar mEl asaiyum annangAL* – While I am longing for the flower \[from emperumAn\], does it fit for you to enjoy staying on the flower? While I am suffering staying on the ground, will you derive pleasure on the flower? Only if you unite me with emperumAn on his flower like soft mattress, you will have real joy.
+- *alar mEl asaiyum annangAL* – By your deed, he cannot avoid arriving here. You will not be your true self, if you don’t unite us together. This being the case, is it apt for me to suffer like this? Oh swans who are swaying due to being together on the flower!
+- *vidivai …* – As you set out to go there, you will hear the sound of the blowing conch. There in thiruvaNvaNdUr, it is unlike here \[here the night is stretching too long and hence there is no sound of conch\], and if it is similar there to here, wouldn’t he have come? vidivai – during every sunrise.
+- *vidivai sangolikkum thiruvaNvaNdUr* – In thiruvaNvaNdUr, both day and night are seen. As said in SrI rAmAyaNam bAla kANdam 77.26 “*ruthUn bahUn*” (different seasons), emperumAn is enjoying different aspects matching the different seasons with different tools fitting the grand assembly there; sage vAlmeeki could have said “vathsarAn” (years) but he said “ruthUn” to indicate the variegated enjoyment for different seasons.
+- *vidivai sangolikkum* – The abode of parAnguSa nAyaki is having dawn-less night.
+- *thiruvaNvaNdUr uRaiyum* – He placed me in the place where there is no dawn; and he remains in a place where there is dawn. Where he is, there will be dawn. It is said in iraNdAm thiruvandhAdhi 81 “*pagal kaNdEn nAraNanaik kaNdEn*” (I saw the dawn, and I saw nArAyaNan).
+- *kadiya mAyan thannai* – One who has amazing skills in destroying the enemies of his devotees.
+- *kaNNanai* – one who gives himself to his devotees by being their servitor.
+- *nedumAlai* – one who has so much love thinking “I have done nothing for my devotees” even after doing so much. Alternative explanation \[bhattar’s view\] – kadiya mAyan implies the one who is cruel not to know about the suffering of those who are in separation from him.
+- *kaNNanai nedumAlai* – Humility/obedience is present at times, but supremacy is present at all times. Now, even his assuming of humble form is not done naturally, but only done to hurt me.
+- *kodiya val vinaiyEn* – I have committed sins which no one else have committed in this world. The sin of others will be removed by getting close to bhagavAn, but I have committed such a great sin that close proximity to bhagavAn ended up tormenting me \[in separation\].
 - *thiRam* – my situation is like mahAbhAratham \[so big to explain\].
-- *kURumin vERu koNdE* – Don’t tell him in the assembly where he may not
-  hear it, but tell him privately. That is, inform him where he and SrI
-  mahAlakshmi, both are present. That is – AzhwAr always addresses
-  perumAL and pirAtti together as seen in thiruvAimozhi 6.8.10 “*en
-  thirumArvaRkkennai*” (me who is for my lord who has SrI mahAlakshmi in
-  his chest), thiruvAimozhi 1.4.7 “*en thirumAlArkku en pizhaiththAL*”
-  (What wrong she did towards my lord who is the lord of SrI
-  mahAlakshmi) and in thiruvAimozhi 9.7.6 “*mAdharaith tham mArvagaththE
-  vaiththArkku*” (for the one who has [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) in
-  his chest).
-- *vERu koNdE – kURumin* – As said in SrI rAmAyaNam AraNya kANdam 15.6
-  “*sIthA samaksham kAkuthstham*” (lakhmaNa spoke to SrI rAma, in the
-  presence of sIthA), please inform this message in the presence of the
-  one who will make it happen. Inform him where he is along with the one
-  \[SrI mahAlakshmi\] who will give him good advice.
+- *kURumin vERu koNdE* – Don’t tell him in the assembly where he may not hear it, but tell him privately. That is, inform him where he and SrI mahAlakshmi, both are present. That is – AzhwAr always addresses perumAL and pirAtti together as seen in thiruvAimozhi 6.8.10 “*en thirumArvaRkkennai*” (me who is for my lord who has SrI mahAlakshmi in his chest), thiruvAimozhi 1.4.7 “*en thirumAlArkku en pizhaiththAL*” (What wrong she did towards my lord who is the lord of SrI mahAlakshmi) and in thiruvAimozhi 9.7.6 “*mAdharaith tham mArvagaththE vaiththArkku*” (for the one who has SrI mahAlakshmi in his chest).
+- *vERu koNdE – kURumin* – As said in SrI rAmAyaNam AraNya kANdam 15.6 “*sIthA samaksham kAkuthstham*” (lakhmaNa spoke to SrI rAma, in the presence of sIthA), please inform this message in the presence of the one who will make it happen. Inform him where he is along with the one \[SrI mahAlakshmi\] who will give him good advice.
 </details>
 </details>
 </details>

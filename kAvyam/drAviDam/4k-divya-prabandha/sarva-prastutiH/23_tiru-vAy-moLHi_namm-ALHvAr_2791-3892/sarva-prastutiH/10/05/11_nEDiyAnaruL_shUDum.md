@@ -186,25 +186,24 @@ Will put the chanters on a par with him.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who practice this decad will become the target of emperumAn’s pursuit, as I was”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “Those who practice this decad will become the target of emperumAn’s pursuit, as I was”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,35 +227,20 @@ AzhwAr has the nature of enjoying in all ways, the mercy of sarVESvara who is gr
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nediyAn …* – AzhwAr is exclusively having the nature of being the
-  target of the mercy of sarvESvaran. That is, previously AzhwAr became
-  blissful thinking about how emperumAn gave AzhwAr the experience of
-  his qualities and activities in a step by step manner as said in
-  [thiruvAimozhi
-  4.5.5](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-5-arra-nalla/)
-  “*ARRa nalla vagai kAttum ammAn*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  being the natural lord, reveals his distinct attributes as much as
-  acceptable); now, AzhwAr has become expert in enjoying his repeated
-  mercy. *nodidhal* – speaking.
-- *ippaththu adiyArrku aruL pERE* – This decad, for those who
-  practiced/recited it, will lead to sarvESvaran’s mercy as said in
-  “*nediyAn aruL sUdum padiyAn*“. If ISvaran can give sAdharmyam
-  (equivalence in some aspects), why can’t AzhwAr do the same?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nediyAn …* – AzhwAr is exclusively having the nature of being the target of the mercy of sarvESvaran. That is, previously AzhwAr became blissful thinking about how emperumAn gave AzhwAr the experience of his qualities and activities in a step by step manner as said in thiruvAimozhi 4.5.5 “*ARRa nalla vagai kAttum ammAn*” (emperumAn, being the natural lord, reveals his distinct attributes as much as acceptable); now, AzhwAr has become expert in enjoying his repeated mercy. *nodidhal* – speaking.
+- *ippaththu adiyArrku aruL pERE* – This decad, for those who practiced/recited it, will lead to sarvESvaran’s mercy as said in “*nediyAn aruL sUdum padiyAn*“. If ISvaran can give sAdharmyam (equivalence in some aspects), why can’t AzhwAr do the same?
 </details>
 </details>
 </details>

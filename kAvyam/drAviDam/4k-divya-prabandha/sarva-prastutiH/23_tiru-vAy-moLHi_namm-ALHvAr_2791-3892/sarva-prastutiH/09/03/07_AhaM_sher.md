@@ -169,25 +169,24 @@ With nails sharp, yet another form (of Iraṇiyaṉ)
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart desires to go to paramapadham which is unreachable for anyone, and where such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with many qualities, is residing. What shall I do for its desire?”
+In the seventh pAsuram, AzhwAr says “My heart desires to go to paramapadham which is unreachable for anyone, and where such emperumAn with many qualities, is residing. What shall I do for its desire?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,53 +213,29 @@ eNNum – desired.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having placed both human’s aspects and lion’s aspects in a form, tore apart hiraNya’s unparalleled chest with his bent nail; my heart without any difference between night and day desired in a singular manner to see SrIvaikuNtam which is the residence of such emperumAn.
+emperumAn having placed both human’s aspects and lion’s aspects in a form, tore apart hiraNya’s unparalleled chest with his bent nail; my heart without any difference between night and day desired in a singular manner to see SrIvaikuNtam which is the residence of such emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Agam sEr …* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  most aptly joined narasimha form with human’s aspects and lion’s
-  aspects just as an appropriate mixture of milk and sugar; also
-  explained as, AzhwAr saying, how narasimha’s form has been placed in
-  his heart; as said in SrI rAmAyaNam yudhdha kANdam 60.1 “*smaran
-  rAghava bANAnAm*” (thinking about rAghava’s arrows), how
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
-  placed in his heart without any scope for forgetting him; or AzhwAr
-  saying when emperumAn appeared with a combined human form and lion
-  form, how pleasing that was for his heart.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Agam sEr …* – AzhwAr is saying most aptly joined narasimha form with human’s aspects and lion’s aspects just as an appropriate mixture of milk and sugar; also explained as, AzhwAr saying, how narasimha’s form has been placed in his heart; as said in SrI rAmAyaNam yudhdha kANdam 60.1 “*smaran rAghava bANAnAm*” (thinking about rAghava’s arrows), how emperumAn was placed in his heart without any scope for forgetting him; or AzhwAr saying when emperumAn appeared with a combined human form and lion form, how pleasing that was for his heart.
 - *Or Agam* – Unparalleled strong body.
 - *vaL ugirAl* – Sharp nail; or bent nail.
-- *piLandhAn uRai* – The eternal abode of the one who effortlessly tore
-  apart hiraNya.
-- *mAga vaigundham* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart
-  desired to see the cave where such narasimham is residing. It is said
-  as “*paramAkASam*” (supreme sky) \[mA kam – great sky\]. My heart,
-  without any break, is constantly desiring for this.
-- *irAp pagal inRiyE* – For worldly people, there are different tasks
-  for night and day; for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), this is the
-  only activity at all times; as sIthAp pirAtti thought about SrI
-  ayOdhyA as her own residence as said in SrI rAmAyaNam sundhara kANdam
-  33.17 “*samA dhvAdhaSa thathrAham rAghavasya nivESanE*” (I enjoyed all
-  pleasures in SrI rAma’s residence for twelve years), AzhwAr’s heart
-  considers paramapadham to be its own residence.
+- *piLandhAn uRai* – The eternal abode of the one who effortlessly tore apart hiraNya.
+- *mAga vaigundham* – AzhwAr‘s heart desired to see the cave where such narasimham is residing. It is said as “*paramAkASam*” (supreme sky) \[mA kam – great sky\]. My heart, without any break, is constantly desiring for this.
+- *irAp pagal inRiyE* – For worldly people, there are different tasks for night and day; for AzhwAr, this is the only activity at all times; as sIthAp pirAtti thought about SrI ayOdhyA as her own residence as said in SrI rAmAyaNam sundhara kANdam 33.17 “*samA dhvAdhaSa thathrAham rAghavasya nivESanE*” (I enjoyed all pleasures in SrI rAma’s residence for twelve years), AzhwAr’s heart considers paramapadham to be its own residence.
 </details>
 </details>
 </details>

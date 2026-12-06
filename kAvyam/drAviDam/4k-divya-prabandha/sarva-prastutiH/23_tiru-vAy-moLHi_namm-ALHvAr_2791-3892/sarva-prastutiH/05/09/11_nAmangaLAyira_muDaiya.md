@@ -213,25 +213,24 @@ Those that recite this decad will indeed gain fame and distinction, not attainab
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are experts of this decad, are best among everyone even while being in samsAram (material realm)”.
+In the end, AzhwAr says “Those who are experts of this decad, are best among everyone even while being in samsAram (material realm)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the result of this decad as those who can recite this decad are born with qualification to enjoy [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In the end, AzhwAr explains the result of this decad as those who can recite this decad are born with qualification to enjoy bhagavAn.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -240,12 +239,12 @@ nAmangaL Ayiram udaiya – having thousand names (which are amSam (representatio
 nam perumAn – sarvESvaran who can be surrendered by everyone claiming “our lord”, his  
 adi mEl – on divine feet
 
-(while [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) could not enjoy him as desired)  
+(while AzhwAr could not enjoy him as desired)  
 sEmam – the firm faith in the form of intelligence of being the bestower of tranquillity  
 koL – having  
 then – orderly  
-kurugUr – the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – the leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 therindhu – analysed and determined (that “these divine feet are the refuge”)  
 uraiththa – mercifully spoke  
 nAmangaL – like divine names which describe him  
@@ -258,76 +257,42 @@ then – beautiful
 nagar mEl – on this town  
 seppuvAr – those who can recite  
 piRandhu – being connected with the material body  
-siRandhAr – having the greatness of being able to enjoy [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+siRandhAr – having the greatness of being able to enjoy bhagavAn
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-sarvESvaran who is having thousand names, can be surrendered to by everyone claiming “our lord”. [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of the orderly [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), having firm faith in the form of intelligence of such sarvESvaran’s divine feet being the bestower of tranquillity, analyzed, determined and mercifully spoke the thousand pAsurams which resemble the \[thousand\] divine names which describe him. Those who can recite these ten pAsurams which are on the protective and beautiful town thiruvallavAzh, will have the greatness of being able to enjoy [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) even while being connected with the material body.
+sarvESvaran who is having thousand names, can be surrendered to by everyone claiming “our lord”. nammAzhwAr, the leader of the orderly AzhwArthirunagari, having firm faith in the form of intelligence of such sarvESvaran’s divine feet being the bestower of tranquillity, analyzed, determined and mercifully spoke the thousand pAsurams which resemble the \[thousand\] divine names which describe him. Those who can recite these ten pAsurams which are on the protective and beautiful town thiruvallavAzh, will have the greatness of being able to enjoy bhagavAn even while being connected with the material body.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAmangaL …* – As said in mahAbhAratham “*dhEvO nAma sahasravAn*” (The shining emperumAn who has thousand names), as he is having many divine names which describe his qualities and activities, he is well known as sarvESvaran. nam – familiarity. perumAn – sarvESvaran.
+- *adi mEl sEmam koL* – AzhwAr who gave up all other bondage and held emperumAn’s divine feet as his refuge.
+- *therindhuraiththa nAmangaL AyiraththuL ivai paththum* – Analysed and spoken from the thousand pAsurams which reveal his qualities and activities as revealed by his divine names. Just as one will experience the divine qualities when reciting the thousand names, these pAsurams will also give the same experience. For those who recite this decad which is on the noble town of thiruvallavAzh. thennagar – beautiful town.
+- *siRandhAr piRandhE* – For an AthmA, accepting birth is the lowest point \[since he is forced into it by his karma (deeds)\], but for emperumAn, his birth leads to increasing his radiance; similarly since these devotees are engaged in enjoying bhagavAn right here, they too are the best. Is it not said in thiruviruththam 79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*” (those who worship the cool emperumAn, are greater than the nithyasUris)? Those who can practice this decad, will enter the dhivya dhESams and enjoy emperumAn unlike me who set out to go to his dhivya dhESam and suffered enroute due to lack of strength. Though their birth is due to their karma, since they are meant for him, their bodies are greater than that of mukthAthmAs (liberated souls). They are as great as bhagavAn’s incarnations which are meant for his devotees.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAmangaL …* – As said in mahAbhAratham “*dhEvO nAma sahasravAn*” (The
-  shining
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  has thousand names), as he is having many divine names which describe
-  his qualities and activities, he is well known as sarvESvaran. nam –
-  familiarity. perumAn – sarvESvaran.
-- *adi mEl sEmam koL* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who gave up
-  all other bondage and held emperumAn’s divine feet as his refuge.
-- *therindhuraiththa nAmangaL AyiraththuL ivai paththum* – Analysed and
-  spoken from the thousand pAsurams which reveal his qualities and
-  activities as revealed by his divine names. Just as one will
-  experience the divine qualities when reciting the thousand names,
-  these pAsurams will also give the same experience. For those who
-  recite this decad which is on the noble town of thiruvallavAzh.
-  thennagar – beautiful town.
-- *siRandhAr piRandhE* – For an
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  accepting birth is the lowest point \[since he is forced into it by
-  his karma (deeds)\], but for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  his birth leads to increasing his radiance; similarly since these
-  devotees are engaged in enjoying
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  right here, they too are the best. Is it not said in thiruviruththam
-  79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*” (those who worship
-  the cool emperumAn, are greater than the
-  [nithyasUris](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))?
-  Those who can practice this decad, will enter the dhivya dhESams and
-  enjoy emperumAn unlike me who set out to go to his dhivya dhESam and
-  suffered enroute due to lack of strength. Though their birth is due to
-  their karma, since they are meant for him, their bodies are greater
-  than that of [mukthAthmAs (liberated
-  souls)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  They are as great as bhagavAn’s incarnations which are meant for his
-  devotees.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

@@ -172,25 +172,24 @@ On seeing Lord Kṛṣṇa, the Divine Charioteer, ranged on the side of the Pā
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying the mahAbhAratha war which was conducted to eliminate the burden of earth.
+In the fifth pAsuram, AzhwAr is enjoying the mahAbhAratha war which was conducted to eliminate the burden of earth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -233,59 +232,29 @@ When krishNa who is partial towards his followers, joined his hands and clapped 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *UN udai mallar thadharndha oli* – The banging sound of dhuryOdhana’s
-  prideful soldiers who were specifically paid extra allowances to
-  purchase and consume food to strengthen themselves.  mal – pride.
-  Saying “prideful army”. dhuryOdhana fed them alcohol and meat to give
-  them strength and sent them in to the battle field only to have them
-  killed; knowing that pANdava army soldiers were destroying those evil
-  persons by driving their chariots over them – the sound of that. After
-  hailing their strength, AzhwAr is putting them down by saying “they
-  were broken into pieces”, to highlight that they were destroyed
-  effortlessly like freshly made pots.
-- *mannar …* – The army which is having greatly valorous kings. The
-  fearful sound of those kings who became frightened thinking “we are
-  finished” on hearing “krishNa has taken the position of charioteer
-  \[for arjuna\]”. bhIshma, dhrONa et al are experts in warfare \[and
-  these are the kings who became frightened\].
-- *viN uL EN udaith thEvar veLippatta oli* – The dhEvas who are counted
-  along with sarvESvara and consider themselves to be the lords, having
-  their own abodes. The sound of their visible hailing of emperumAn.
-  Those who are recited together as said in nArAyaNa sUktham “*sabrahmA
-  sa Sivas sEndhra:*” (He is \[the antharyAmi of\] brahmA, he is \[the
-  antharyAmi of\] Siva, he is \[the antharyAmi of\] indhra). Due to his
-  saulabhyam (simplicity), he will let these lowly dhEvathAs \[who are
-  dwellers of sky\] along with him!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *UN udai mallar thadharndha oli* – The banging sound of dhuryOdhana’s prideful soldiers who were specifically paid extra allowances to purchase and consume food to strengthen themselves.  mal – pride. Saying “prideful army”. dhuryOdhana fed them alcohol and meat to give them strength and sent them in to the battle field only to have them killed; knowing that pANdava army soldiers were destroying those evil persons by driving their chariots over them – the sound of that. After hailing their strength, AzhwAr is putting them down by saying “they were broken into pieces”, to highlight that they were destroyed effortlessly like freshly made pots.
+- *mannar …* – The army which is having greatly valorous kings. The fearful sound of those kings who became frightened thinking “we are finished” on hearing “krishNa has taken the position of charioteer \[for arjuna\]”. bhIshma, dhrONa et al are experts in warfare \[and these are the kings who became frightened\].
+- *viN uL EN udaith thEvar veLippatta oli* – The dhEvas who are counted along with sarvESvara and consider themselves to be the lords, having their own abodes. The sound of their visible hailing of emperumAn. Those who are recited together as said in nArAyaNa sUktham “*sabrahmA sa Sivas sEndhra:*” (He is \[the antharyAmi of\] brahmA, he is \[the antharyAmi of\] Siva, he is \[the antharyAmi of\] indhra). Due to his saulabhyam (simplicity), he will let these lowly dhEvathAs \[who are dwellers of sky\] along with him!
 - appan – The benefactor, who eliminated the burden of earth,
-- *kAN udai …* – The purpose of his bestowing us senses such as eyes etc
-  is only to see his such form. The form where he is with the dust of
-  the army, having the stick and rope in his hands \[to conduct the
-  horses of the chariot\] and with the firmly placed divine foot. This
-  is the form indicated by him in [SrI bhagavath gIthA
-  18.66](http://githa.koyil.org/index.php/18-66/) “*mAm*” (me). The
-  attractive mahAbhAratha war.
-- *kai aRai pOzhdhu* – These sounds were heard when he walked around the
-  army waving and clapping his hands and instructing them “You have to
-  do this! We will do this!” and so on.
+- *kAN udai …* – The purpose of his bestowing us senses such as eyes etc is only to see his such form. The form where he is with the dust of the army, having the stick and rope in his hands \[to conduct the horses of the chariot\] and with the firmly placed divine foot. This is the form indicated by him in SrI bhagavath gIthA 18.66 “*mAm*” (me). The attractive mahAbhAratha war.
+- *kai aRai pOzhdhu* – These sounds were heard when he walked around the army waving and clapping his hands and instructing them “You have to do this! We will do this!” and so on.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying the mahAbhAratha war which was conducted to eliminate the burden of earth.
+Fifth pAsuram. AzhwAr is enjoying the mahAbhAratha war which was conducted to eliminate the burden of earth.
 
 *UNudai mallar thadharndha oli mannar *  
 *ANudaich chEnai nadungum oli viNNuL*  

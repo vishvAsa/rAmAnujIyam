@@ -343,25 +343,24 @@ The Saint Maṇavāḷamāmuni, by realizing the indepth meaning of this decade 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) identifies the result for the ones who learned this decad.
+In the end – AzhwAr identifies the result for the ones who learned this decad.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully says that the result of this decad is that for those who are engaged in this padhigam, there is no sorrow in contemplating their own lowly nature.
+Subsequently, AzhwAr mercifully says that the result of this decad is that for those who are engaged in this padhigam, there is no sorrow in contemplating their own lowly nature.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that for those who learned this decad, there is no sorrow of saying “I am unqualified” and leaving [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+In the end – AzhwAr says that for those who learned this decad, there is no sorrow of saying “I am unqualified” and leaving emperumAn.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that for those who can recite and meditate on this decad, they need not go through the suffering of not having [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), considering oneself unqualified and leaving him like [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had to go through.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end – AzhwAr says that for those who can recite and meditate on this decad, they need not go through the suffering of not having emperumAn, considering oneself unqualified and leaving him like AzhwAr had to go through.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -374,7 +373,7 @@ mAlE ERi – being bewildered (that we will leave meditating upon one’s own lo
 mAl – of the sarvEsvaran who has unsurpassed motherly affection  
 aruLAl – out of infinite mercy  
 mannu – approaching after being convinced  
-kurukUrch chatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+kurukUrch chatakOpan – nammAzhwAr‘s  
 pAlEy – sweet like milk  
 thamizhar – ones who are learned in thamizh prose  
 isaikArar – ones who are learned in music and can sing  
@@ -382,7 +381,7 @@ paththar – ones who are devotees who understand and relish the meanings
 paravum – celebrating  
 Ayiraththin pAlE – in these 1000 pAsurams of thiruvAimozhi  
 patta – in (like “kadalilE muththup pattadhu” \[pearls are in the ocean\])  
-ivai paththum – this decad which explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s auspicious qualities  
+ivai paththum – this decad which explains emperumAn‘s auspicious qualities  
 vallArkku – those can recite it with the appropriate mood  
 parivathu – sorrow (out of separation due to considering oneself as lowly and shying away from perumAL)  
 illai – not there
@@ -390,128 +389,61 @@ illai – not there
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), being bewildered (out of his own humility), calls out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) – Oh the one who has natural greatness due to being superior to everyone! Oh the one who has unlimited amazing qualities! Oh the one who has unlimited wealth, forms and activities! – and meditates upon his auspicious qualities. After being bewildered and desiring to leave emperumAn, he was convinced by the infinite mercy of emperumAn (to be together) in this decad which is part of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s thiruvAimozhi (1000 pAsurams) which are celebrated by those who are well-versed in thamizh, those who are well-versed in music and can sing this and those devotees who understand the meaning. For such persons who can recite this decad with the proper attitude/mood, they do not need to go through the sufferings in separation like [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had to go through.
+AzhwAr, being bewildered (out of his own humility), calls out to emperumAn – Oh the one who has natural greatness due to being superior to everyone! Oh the one who has unlimited amazing qualities! Oh the one who has unlimited wealth, forms and activities! – and meditates upon his auspicious qualities. After being bewildered and desiring to leave emperumAn, he was convinced by the infinite mercy of emperumAn (to be together) in this decad which is part of AzhwAr‘s thiruvAimozhi (1000 pAsurams) which are celebrated by those who are well-versed in thamizh, those who are well-versed in music and can sing this and those devotees who understand the meaning. For such persons who can recite this decad with the proper attitude/mood, they do not need to go through the sufferings in separation like AzhwAr had to go through.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *mAlE* – natural omnipresence (greatness).
 - *mAyap perumAnE* – greatness due to auspicious qualities.
 - *mAmAyanE* – greatness due to his divine activities.
-- *enRu enRu mAlEyERi* – Becoming bewildered, saying “I am unqualified”
-  and leaving him after contemplating on such greatness of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *mAl aruLAl mannu kurukUrch chatakOpan* – Just like someonewho is 
-  trying to hang himself is saved by cutting off the rope,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who tried to
-  leave emperumAn, was saved by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  unlimited mercy. Just like princely persons cannot eat every handful
-  of food without ghee, AzhwAr cannot proceed at every stage without
-  emperumAn’s mercy.
-- *pAlEy thamizhar* – Ones who are well-versed in thamizh that is like
-  sweet milk.
-- isaikArar – Ones who can add music to poems – like [srI
-  madhurakavigaL](http://acharyas.koyil.org/index.php/madhurakavi-azhwar/)
-  and [nAthamunigaL](http://acharyas.koyil.org/index.php/nathamunigal/)
-  \[who were experts in music\].
-- *paththar* – those bhakthas (devotees) who are similar to
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself who
-  is always engaged in enjoying bhagavA’s auspicious qualities. Those
-  who are like “*kAlAzhum nenjazhiym kaNsuzhalum*” (legs are becoming
-  weak, heart is melting, eyes are feeling heavy – periya
-  thiruvanthAdhi 34) – bodily changes due to great devotion.
-- *pAlEy thamizhar isaikArar paththar* –
-  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/)
-  once explained that [periya
-  nambi](http://acharyas.koyil.org/index.php/periya-nambi/) is “*pAlEy
-  thamizhar*“, [AzhwAr thiruvarangap perumAL
-  araiyar](http://acharyas.koyil.org/index.php/thiruvarangapperumal-araiyar/)
-  is “*isaikArar*” and [piLLai uRangA villi
-  dhAsar](http://acharyas.koyil.org/index.php/pillai-urangavilli-dhasar/)
-  is “*paththar*“;
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
-  explained that mudhalAzhwArgaL ([poigai
-  AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/),
-  [bhUthaththAzhwAr](http://acharyas.koyil.org/index.php/bhuthaththazhwar/),
-  [pEyAzhwAr](http://acharyas.koyil.org/index.php/peyazhwar/)) are
-  “*pAlEy thamizhar*“,
-  [thiruppANAzhwAr](http://acharyas.koyil.org/index.php/thiruppanazhwar/)
-  is “*isaikArar*” and
-  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) is
-  “*paththar*“. These three terms are explained as “*pAlEy thamizhar*”
-  (those who know the pAsurams), “*isaikArar*” (those who know the tunes
-  for the pAsurams) and “*paththar*” (those who are engrossed in
-  enjoying bhagavAn’s auspicious qualities in those pAsurams).
-- *paravum* – The whole world appreciates these pAsurams after
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  removed the thought of leaving from
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *Ayiraththin pAlE patta* – Just like a pearl is present in beautiful
-  ocean, this decad is present in the beautiful thiruvAimozhi
-  prabandham.
-- *illai parivadhu* – no sorrow. AzhwAr, after sending messenger in
-  “*[anjiRaiya mada
-  nArAy](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/ "thiruvAimozhi – 1.4 – anjiRaiya")*“and [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  arrives, said “I am unqualified” and suffered in separation – such
-  sorrows will not affect those who recite these pAsurams.
+- *enRu enRu mAlEyERi* – Becoming bewildered, saying “I am unqualified” and leaving him after contemplating on such greatness of emperumAn.
+- *mAl aruLAl mannu kurukUrch chatakOpan* – Just like someonewho is trying to hang himself is saved by cutting off the rope, AzhwAr who tried to leave emperumAn, was saved by emperumAn‘s unlimited mercy. Just like princely persons cannot eat every handful of food without ghee, AzhwAr cannot proceed at every stage without emperumAn’s mercy.
+- *pAlEy thamizhar* – Ones who are well-versed in thamizh that is like sweet milk.
+- isaikArar – Ones who can add music to poems – like srI madhurakavigaL and nAthamunigaL \[who were experts in music\].
+- *paththar* – those bhakthas (devotees) who are similar to AzhwAr himself who is always engaged in enjoying bhagavA’s auspicious qualities. Those who are like “*kAlAzhum nenjazhiym kaNsuzhalum*” (legs are becoming weak, heart is melting, eyes are feeling heavy – periya thiruvanthAdhi 34) – bodily changes due to great devotion.
+- *pAlEy thamizhar isaikArar paththar* – kUraththAzhwAn once explained that periya nambi is “*pAlEy thamizhar*“, AzhwAr thiruvarangap perumAL araiyar is “*isaikArar*” and piLLai uRangA villi dhAsar is “*paththar*“; ALavandhAr explained that mudhalAzhwArgaL (poigai AzhwAr, bhUthaththAzhwAr, pEyAzhwAr) are “*pAlEy thamizhar*“, thiruppANAzhwAr is “*isaikArar*” and periyAzhwAr is “*paththar*“. These three terms are explained as “*pAlEy thamizhar*” (those who know the pAsurams), “*isaikArar*” (those who know the tunes for the pAsurams) and “*paththar*” (those who are engrossed in enjoying bhagavAn’s auspicious qualities in those pAsurams).
+- *paravum* – The whole world appreciates these pAsurams after emperumAn removed the thought of leaving from AzhwAr.
+- *Ayiraththin pAlE patta* – Just like a pearl is present in beautiful ocean, this decad is present in the beautiful thiruvAimozhi prabandham.
+- *illai parivadhu* – no sorrow. AzhwAr, after sending messenger in “*anjiRaiya mada nArAy*“and emperumAn arrives, said “I am unqualified” and suffered in separation – such sorrows will not affect those who recite these pAsurams.
 
 Final summary from nampiLLai:
 
-- In the first pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “I am
-  unqualified” and left
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- In the second pAsuram, AzhwAr said that he is not qualified to leave
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- In the third
-  pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  showed his simplicity and AzhwAr became mesmerised.
-- In the fourth pAsuram, AzhwAr said that the owner of the property will
-  not let the property from slipping.
-- In the fifth pAsuram, AzhwAr prays emperumAn to ensure that AzhwAr is
-  surrendered at his lotus feet.
-- In the sixth pAsuram, on seeing emperumAn delaying a little bit,
-  AzhwAr says he is finished.
-- In the seventh pAsuram, emperumAn rushes to AzhwAr and AzhwAr again
-  says that he is unqualified.
-- In the eighth pAsuram, emperumAn says that being together with AzhwAr
-  is like eating butter in gOkulam.
-- In the ninth pAsuram, AzhwAr says that his association with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will be poisonous for emperumAn and emperumAn says he would sustain
-  with that poison.
-- In the tenth pAsuram, AzhwAr says
-  that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  convinced him (to remain with him) and started decorating paramapadham
-  to welcome him.
+- In the first pAsuram, AzhwAr said “I am unqualified” and left emperumAn.
+- In the second pAsuram, AzhwAr said that he is not qualified to leave emperumAn.
+- In the third pAsuram, emperumAn showed his simplicity and AzhwAr became mesmerised.
+- In the fourth pAsuram, AzhwAr said that the owner of the property will not let the property from slipping.
+- In the fifth pAsuram, AzhwAr prays emperumAn to ensure that AzhwAr is surrendered at his lotus feet.
+- In the sixth pAsuram, on seeing emperumAn delaying a little bit, AzhwAr says he is finished.
+- In the seventh pAsuram, emperumAn rushes to AzhwAr and AzhwAr again says that he is unqualified.
+- In the eighth pAsuram, emperumAn says that being together with AzhwAr is like eating butter in gOkulam.
+- In the ninth pAsuram, AzhwAr says that his association with emperumAn will be poisonous for emperumAn and emperumAn says he would sustain with that poison.
+- In the tenth pAsuram, AzhwAr says that emperumAn convinced him (to remain with him) and started decorating paramapadham to welcome him.
 - Finally, AzhwAr explains the result for those who learned this decade.
 
 Thus ends the English translation for thiruvAimozhi 1st centum 5th decad.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
 </details>
 </details>
 </details>

@@ -187,25 +187,24 @@ The young and the old, old and new, black and white.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The benefactor of thiruviNNagar is the protector for all irrespective of whether they are great or small”.
+In the fifth pAsuram, AzhwAr says “The benefactor of thiruviNNagar is the protector for all irrespective of whether they are great or small”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For sarvESvaran who is having superior and inferior entities as his forms, the whole world is a garden for his sport”.
+Subsequently, AzhwAr says “For sarvESvaran who is having superior and inferior entities as his forms, the whole world is a garden for his sport”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -234,46 +233,31 @@ mUvalugu – the three layered world
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-sarvESvaran being dishonesty and honesty, black and white colours, the truth which is superior and lie which is inferior, youth and old-age, new and old, descended in thiruviNNagar which is surrounded by well crafted, firm fort; such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) placed this three layered world which is inhabited by dhEvathAs starting with the great brahmA as the garden where he enjoys his sport – see it.
+sarvESvaran being dishonesty and honesty, black and white colours, the truth which is superior and lie which is inferior, youth and old-age, new and old, descended in thiruviNNagar which is surrounded by well crafted, firm fort; such emperumAn placed this three layered world which is inhabited by dhEvathAs starting with the great brahmA as the garden where he enjoys his sport – see it.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyA35kyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyA35kyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *kaithavam semmai* – dishonesty and honesty.
 - *karumai veLumai* – black and white.
 - *mey poy* – truth and lie.
 - *iLamai mudhumai* – youth and old-age.
 - pudhmai pazhamai – modern and ancient.
-- *seydha …* –  highlights the craftsmanship in facilitating a fresh
-  look in it \[fort\], even after passing ages.
-- *peydha kAvu kaNdIr* – Look! This is the garden placed by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *perum dhEvudai mU ulagE* – The three layered world which has
-  dhEvathAs who considered themselves to be lords. mU ulagu – the world
-  which has higher, middle and lower layers. The principle explained by
-  this – the garden will not know to ask for protection; having the
-  nature of withering after a while, and the one who created it himself
-  taking care of it subsequently; similarly irrespective of one being a
-  lord \[dhEvathA\] or controlled \[humans etc\], everything is working
-  per his directive.
-  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is implying
-  that even his romantic fight with emperumAn was not done by AzhwAr’s
-  sanction \[but occurred per the will of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].)
+- *seydha …* –  highlights the craftsmanship in facilitating a fresh look in it \[fort\], even after passing ages.
+- *peydha kAvu kaNdIr* – Look! This is the garden placed by emperumAn.
+- *perum dhEvudai mU ulagE* – The three layered world which has dhEvathAs who considered themselves to be lords. mU ulagu – the world which has higher, middle and lower layers. The principle explained by this – the garden will not know to ask for protection; having the nature of withering after a while, and the one who created it himself taking care of it subsequently; similarly irrespective of one being a lord \[dhEvathA\] or controlled \[humans etc\], everything is working per his directive. (AzhwAr is implying that even his romantic fight with emperumAn was not done by AzhwAr’s sanction \[but occurred per the will of emperumAn\].)
 </details>
 </details>
 </details>

@@ -274,25 +274,24 @@ With ease, the worlds seven, drawbacks there will be none.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who learn this pAsuram with meanings clearly, will not have the misunderstandings such as “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not supreme”, “other dhEvathAs are supreme” etc.
+In the end, AzhwAr says that those who learn this pAsuram with meanings clearly, will not have the misunderstandings such as “emperumAn is not supreme”, “other dhEvathAs are supreme” etc.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains elimination of all doubts as the result of (learning) this decad.
+Subsequently, AzhwAr mercifully explains elimination of all doubts as the result of (learning) this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)says that for those who know/recite this decad, they do not have the defect of considering other dhEvathAs as supreme.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwArsays that for those who know/recite this decad, they do not have the defect of considering other dhEvathAs as supreme.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -302,88 +301,57 @@ Ezhulagum – all worlds
 koNda – measured and accepted  
 kOlam – bodily beauty  
 kUththanai – measuring as a talented dancer will dance effortlessly  
-kurukUrch chatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurukUrch chatakOpan – nammAzhwAr  
 sol – mercifully spoken  
 vAyththa – rare/unexpected gain (for the universe)  
 ivai paththu – these 10 pAsurams  
 udan – accepting (the meanings)  
 Eththa – speaking in the form of praise  
 vallavarkku – those who are capable  
-Or Unam – defects (considering other dhEvathAs as great, considering them as equal to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) or considering [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to be lower than they)  
+Or Unam – defects (considering other dhEvathAs as great, considering them as equal to emperumAn or considering emperumAn to be lower than they)  
 illai – not present
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-These 10 pAsurams are mercifully blessed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) as most rare/unexpected gain (for the universe) in glorification of the most beautiful [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who measured all worlds effortlessly like a talented dancer dances. For those who are well versed in this decad (accepting the principles) there is no defect of considering other dhEvathAs as great, considering them as equal to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) or considering [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to be lower than they.
+These 10 pAsurams are mercifully blessed by AzhwAr as most rare/unexpected gain (for the universe) in glorification of the most beautiful emperumAn who measured all worlds effortlessly like a talented dancer dances. For those who are well versed in this decad (accepting the principles) there is no defect of considering other dhEvathAs as great, considering them as equal to emperumAn or considering emperumAn to be lower than they.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Eththa Ezhulagum koNda* – Glorified as in vishNu dharmam “*sangaissurANAm …*” (groups of dhEvas from the heavenly planets, groups of humans from earth, dwellers from celstial vehicles in the sky glorified thrivikrama. Let such thrivikrama who measured the world be there for my auspiciousness), bhagavAn placed all the worlds under his feet out of happiness of being glorified like that.
+- *kOlak kUththanai* – When he measured the world, it looked so gracious like a well-talented dancer’s dance. AzhwAr does not desire for getting his kingdom back like indhra – instead, he is simply enjoying the beauty of emperumAn.
+- *kurukUrch chatakOpan sol* – for trustworthiness, it is said “spoken by so and so”.
+- *satakOpan* – In comparison to vEdhAntham (which is apaurushEyam – not created by anyone), the greatness of thiruvAimozhi in coming out of AzhwAr‘s mouth.
+- *vAyththa Ayiram* – Just like the greatness of emperumAn, this prabandham is also great; also explained as, thiruvAimozhi is greater than emperumAn. That is, this thiruvAimozhi explains emperumAn as he is – hence the greatness.
+- *ivai paththudan Eththa vallavarkku* – For those who can sing this decad, accepting its meanings fully.
+- *illai Or UnamE* – Defect for the AthmA is considering other dhEvathAs as supreme and not considering the supreme lord to be supreme. Such defects are not present for those who learn this decad.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+nampiLLai, gives a brief summary of the whole decad at the end.
 
-- *Eththa Ezhulagum koNda* – Glorified as in vishNu dharmam
-  “*sangaissurANAm …*” (groups of dhEvas from the heavenly planets,
-  groups of humans from earth, dwellers from celstial vehicles in the
-  sky glorified thrivikrama. Let such thrivikrama who measured the world
-  be there for my auspiciousness),
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  placed all the worlds under his feet out of happiness of being
-  glorified like that.
-- *kOlak kUththanai* – When he measured the world, it looked so gracious
-  like a well-talented dancer’s dance.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) does not
-  desire for getting his kingdom back like indhra – instead, he is
-  simply enjoying the beauty of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *kurukUrch chatakOpan sol* – for trustworthiness, it is said “spoken
-  by so and so”.
-- *satakOpan* – In comparison to vEdhAntham (which is apaurushEyam – not
-  created by anyone), the greatness of thiruvAimozhi in coming out of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mouth.
-- *vAyththa Ayiram* – Just like the greatness of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  this prabandham is also great; also explained as, thiruvAimozhi is
-  greater than
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  That is, this thiruvAimozhi explains
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  he is – hence the greatness.
-- *ivai paththudan Eththa vallavarkku* – For those who can sing this
-  decad, accepting its meanings fully.
-- *illai Or UnamE* – Defect for the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is considering other dhEvathAs as supreme and not considering the
-  [supreme
-  lord](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  to be supreme. Such defects are not present for those who learn this
-  decad.
+In the first pAsuram, the principle explained in this decad is briefly highlighted. From the second pAsuram, emperumAn‘s many qualities such as he being the remover of sorrows, being the one with auspicious qualities, being most tender, being lotus eyed, being the helper in danger, having great abilities to accomplish the unimaginable tasks, being the creator and sustainer, being the annihilator, being the object of praising of those who consider themselves to be supreme – thus establishing his supremacy through various examples and finally declares the result of those who learn this decad and completes the decad.
 
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/), gives a brief summary of the whole decad at the end.
-
-In the first pAsuram, the principle explained in this decad is briefly highlighted. From the second pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s many qualities such as he being the remover of sorrows, being the one with auspicious qualities, being most tender, being lotus eyed, being the helper in danger, having great abilities to accomplish the unimaginable tasks, being the creator and sustainer, being the annihilator, being the object of praising of those who consider themselves to be supreme – thus establishing his supremacy through various examples and finally declares the result of those who learn this decad and completes the decad.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

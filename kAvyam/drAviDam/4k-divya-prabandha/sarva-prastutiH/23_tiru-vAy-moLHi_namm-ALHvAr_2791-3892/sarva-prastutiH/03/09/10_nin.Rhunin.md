@@ -210,32 +210,31 @@ Sang the glory of any one else, any more?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For me who is [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) kavi (poet who exclusively glorifies the supreme lord), it does not fit to praise others”.
+In tenth pAsuram – AzhwAr says “For me who is sarvESvaran kavi (poet who exclusively glorifies the supreme lord), it does not fit to praise others”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 pala nAL – forever  
 ninRu ninRu – remaining steadfast without any break  
-uykkum – will make (the [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentient being) exist for)  
+uykkum – will make (the chEthana (sentient being) exist for)  
 iv udal – this body  
 nIngip pOy – leaving  
 senRu senRu Agilum – even if a long period of time had elapsed  
@@ -244,7 +243,7 @@ sanmam kazhippAn – to eliminate worldly birth
 eNNi – having his divine will  
 onRi onRi – in every srushti (creation), carefully with his full heart  
 ulagam padaiththAn – of the one who created the world  
-kavi AyinERku – for me ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) who is the poet  
+kavi AyinERku – for me (AzhwAr) who is the poet  
 ini – further  
 enRum enRum – ever  
 maRRu oruvar kavi – praising any one else  
@@ -253,94 +252,35 @@ ERkumO? – would it be suitable?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who carefully created the world in every srushti (creation), with his full heart, having his divine will to eliminate worldly birth, seeing this (this chEthana) in front, even if a long period of time had elapsed after leaving the body which will remain steadfast without any break in making the [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) exist for the body forever. Would it suitable for me ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) who is the poet of such emperumAn, to praise any one else ever?
+emperumAn is the one who carefully created the world in every srushti (creation), with his full heart, having his divine will to eliminate worldly birth, seeing this (this chEthana) in front, even if a long period of time had elapsed after leaving the body which will remain steadfast without any break in making the chEthana exist for the body forever. Would it suitable for me (AzhwAr) who is the poet of such emperumAn, to praise any one else ever?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *ninRu ninRu* … – since time eternal without any break.
-- *uykkum* – will conduct. \[The body\] will cause hindrance for the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  \[in it’s spiritual progress\].
-- *iv vudal* – \[this body\]
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels great
-  fear in seeing the body like seeing death. This body and the previous
-  bodies which are all same in category \[that they are all made of
-  worldly matter\]. For AzhwAr, even the previous bodies \[births\] feel
-  connected with the current body \[like a train which has many
-  compartments which are all connected\] and appear like present.
+- *uykkum* – will conduct. \[The body\] will cause hindrance for the AthmA \[in it’s spiritual progress\].
+- *iv vudal* – \[this body\] AzhwAr feels great fear in seeing the body like seeing death. This body and the previous bodies which are all same in category \[that they are all made of worldly matter\]. For AzhwAr, even the previous bodies \[births\] feel connected with the current body \[like a train which has many compartments which are all connected\] and appear like present.
 - *nIngip pOy* – leaving/shedding it
-- *senRu senRu Agilum* – if not in one birth at least in some future
-  birth
-- *kaNdu* – this chEthana will see me
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  \[as thought by bhagavAn “this
-  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will realize me some day”\]
-- *sanmam kazhippAn eNNi* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  desiring “let him be relieved from the bondage in this world \[by
-  realizing me\]”. Alternative explanation – considering “*senRu
-  senRAgilum kaNdu*” as a single connected phrase – he contemplates
-  “even if it takes a very long time, I should make sure that these
-  souls do not take birth again”.
-- *onRi onRi ulagam padaiththAn* – As said in periya thiruvanthAdhi 18
-  “*sOmbAdhu ippal uruvai ellAm padarviththa viththA*” (Oh the
-  primordial lord who expanded the variegated manifestation without any
-  lethargy repeatedly), instead of giving up if there is no result in
-  one creation, emperumAn who is putting his full heart engages in
-  creation; as a farmer would plant the seeds and if it does not give a
-  proper yield, do it over and over again until he gets the result,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too
-  creates with the thought that “if not today, some one will reach me
-  some day”; this material realm is as said in nAnmugan thiruvanthAdhi
-  23 “*paththi uzhavan perum punam*” (the great field of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is the farmer who plants the seed of devotion in the heart of
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)).
-  \[summarizing, \] emperumAn carefully creates the world (again and
-  again) to free the AthmAs from the bodies which keep hindering the
-  AthmAs by making them realize about bhagavAn.
-- *ulagam padaiththAn kavi AyinERku* – For me who became a poet of him
-  by his efforts as said in [thiruvAimozhi
-  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
-  “*edhir sUzhal pukku*” (comes across from the opposite side and
-  catches).
-- *enRum enRum* … – Can I praise anyone else ever (until eternity)? It
-  is his sauhArdham (kind heart) which made this happen \[for me\]. If
-  that is the case, should it not happen for everyone? His sankalpam
-  (divine will) will take effect over a period of time and it will not
-  happen \[for everyone\] at once; thus, he will keep seeing (blessing)
-  as
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  are uplifted.
-- *enRum enRum* … – From now on, this \[praising of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-  is my routine forever in this body. Subsequently, for me who is going
-  to praise him \[in paramapadham\] as said in thaiththiriya upanishath
-  “*Ethath sAma gAyan nAsthE*” (they are singing the sAma gAnam) and in
-  same upanishath “*aham annam aham annam aham annam*” (I am the food
-  enjoyed by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (repeated three times for emphasis)).
-- *maRRu oruvar kavi ERkumE* – After being like this, can I praise
-  anyone other than bhagavAn? Also explained as – Am I fit to being the
-  poet who praise others? Another explanation – Will I engage in hearing
-  the praises of other poets?
+- *senRu senRu Agilum* – if not in one birth at least in some future birth
+- *kaNdu* – this chEthana will see me (bhagavAn) \[as thought by bhagavAn “this chEthana will realize me some day”\]
+- *sanmam kazhippAn eNNi* – emperumAn desiring “let him be relieved from the bondage in this world \[by realizing me\]”. Alternative explanation – considering “*senRu senRAgilum kaNdu*” as a single connected phrase – he contemplates “even if it takes a very long time, I should make sure that these souls do not take birth again”.
+- *onRi onRi ulagam padaiththAn* – As said in periya thiruvanthAdhi 18 “*sOmbAdhu ippal uruvai ellAm padarviththa viththA*” (Oh the primordial lord who expanded the variegated manifestation without any lethargy repeatedly), instead of giving up if there is no result in one creation, emperumAn who is putting his full heart engages in creation; as a farmer would plant the seeds and if it does not give a proper yield, do it over and over again until he gets the result, emperumAn too creates with the thought that “if not today, some one will reach me some day”; this material realm is as said in nAnmugan thiruvanthAdhi 23 “*paththi uzhavan perum punam*” (the great field of bhagavAn who is the farmer who plants the seed of devotion in the heart of jIvAthmAs). \[summarizing, \] emperumAn carefully creates the world (again and again) to free the AthmAs from the bodies which keep hindering the AthmAs by making them realize about bhagavAn.
+- *ulagam padaiththAn kavi AyinERku* – For me who became a poet of him by his efforts as said in thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches).
+- *enRum enRum* … – Can I praise anyone else ever (until eternity)? It is his sauhArdham (kind heart) which made this happen \[for me\]. If that is the case, should it not happen for everyone? His sankalpam (divine will) will take effect over a period of time and it will not happen \[for everyone\] at once; thus, he will keep seeing (blessing) as jIvAthmAs are uplifted.
+- *enRum enRum* … – From now on, this \[praising of emperumAn\] is my routine forever in this body. Subsequently, for me who is going to praise him \[in paramapadham\] as said in thaiththiriya upanishath “*Ethath sAma gAyan nAsthE*” (they are singing the sAma gAnam) and in same upanishath “*aham annam aham annam aham annam*” (I am the food enjoyed by bhagavAn (repeated three times for emphasis)).
+- *maRRu oruvar kavi ERkumE* – After being like this, can I praise anyone other than bhagavAn? Also explained as – Am I fit to being the poet who praise others? Another explanation – Will I engage in hearing the praises of other poets?
 </details>
 </details>
 </details>

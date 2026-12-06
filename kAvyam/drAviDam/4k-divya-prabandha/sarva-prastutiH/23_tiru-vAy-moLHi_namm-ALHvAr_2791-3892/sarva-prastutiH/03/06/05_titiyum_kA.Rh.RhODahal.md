@@ -235,25 +235,24 @@ The Āḻvār speaks here of both the universal (lines 3 and 4) and the exclusiv
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) cannot survive even without one of his wealth, I am seeing emperumAn with all his wealth always”. Also explained as, emperumAn appearing with his wealth etc in his incarnations as said in [SrI bhagavath gIthA](http://githa.koyil.org) 4.6 “*bhUthAnAm ISwarO’pi san*” (I am the lord of all beings).
+In fifth pAsuram – AzhwAr says “Since emperumAn cannot survive even without one of his wealth, I am seeing emperumAn with all his wealth always”. Also explained as, emperumAn appearing with his wealth etc in his incarnations as said in SrI bhagavath gIthA 4.6 “*bhUthAnAm ISwarO’pi san*” (I am the lord of all beings).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram. Explained as “due to his vAthsalyam (motherly affection) he is always present with all his wealth and appears \[in manifested form\] like a peacock with spread out feathers. Also explained as, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appearing with his wealth etc in his incarnations as said in [SrI bhagavath gIthA](http://githa.koyil.org) 4.6 “*bhUthAnAm ISwarO’pi san*” (I am the lord of all beings).
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. Explained as “due to his vAthsalyam (motherly affection) he is always present with all his wealth and appears \[in manifested form\] like a peacock with spread out feathers. Also explained as, emperumAn appearing with his wealth etc in his incarnations as said in SrI bhagavath gIthA 4.6 “*bhUthAnAm ISwarO’pi san*” (I am the lord of all beings).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -301,57 +300,37 @@ maRRum – and thiryak (animals) muRRumAy – and will be with sthAvara (plants)
 
 krishNa is the one with blackish form and with reddish lotus like eyes; is having the supremacy to be eternally enjoyable for nithyasUris; is having curly, many wavy blackish hairs; who is having divine radiant crown which makes him accept our service. Such krishNa’s appearance is together with the five great elements (which are part of samashti Srushti) viz vAyu (air) which is constantly moving, vast AkASam (ether/space), hard bhUmi (earth), ocean which is staying without breaching the shore and agni (fire) with rising flames, and (which are part of vyashti Srushti) groups of dhEvathAs (celestial beings) starting with chandhra (moon) and Adhithya (sun), manushyas (human beings), thiryak (animals)  and sthAvara (plants).
 
-To know more about samashti Srushti and vyashti Srushti, please visit <https://granthams.koyil.org/readers-guide-english/> .
+To know more about samashti Srushti and vyashti Srushti, please visit .
 
-The sAmAnAdhikaraNyam (Visit <https://granthams.koyil.org/readers-guide-english/> to know more), is based on SarIra (body) – AthmA (Soul) relationship indicating dhArya (that which is borne) – dhAraka (bearer) aspect as explained in [SrI bhagavath gIthA](http://githa.koyil.org) viSvarUpa adhyAyam (chapter 11).
+The sAmAnAdhikaraNyam (Visit to know more), is based on SarIra (body) – AthmA (Soul) relationship indicating dhArya (that which is borne) – dhAraka (bearer) aspect as explained in SrI bhagavath gIthA viSvarUpa adhyAyam (chapter 11).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thiriryum* … – air which is constantly on the move, ether which
-  provides space for all other entities, earth which is hard by nature,
-  ocean which is not breaching the shores due to bhagavAn’s order, fire
-  which rises up in flames by nature, radiant moon and sun.
-- *dheyvam* … – Celestial beings who are present to give refuge to those
-  who are other than themselves and fulfil their desires. Humans who
-  take shelter of such celestial beings. Animals. Plants.
-- *muRRum Ay* – His appearance is explained to be with all of these. Ay
-  – being the AthmA of all of these. From this, bhagavAn’s sustenance of
-  the universe is explained.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiriryum* … – air which is constantly on the move, ether which provides space for all other entities, earth which is hard by nature, ocean which is not breaching the shores due to bhagavAn’s order, fire which rises up in flames by nature, radiant moon and sun.
+- *dheyvam* … – Celestial beings who are present to give refuge to those who are other than themselves and fulfil their desires. Humans who take shelter of such celestial beings. Animals. Plants.
+- *muRRum Ay* – His appearance is explained to be with all of these. Ay – being the AthmA of all of these. From this, bhagavAn’s sustenance of the universe is explained.
 
 Subsequently, his presence with distinguished form is explained.
 
-- *kariya mEniyan* – One who is having divine invigorating form which
-  eliminates the thApa thrayam (three types of distresses) of those who
-  see him.
-- *seyya thAmaraik kaNNan* – One who is having beautiful eyes which
-  reveals his vAthsalyam (motherly affection).
+- *kariya mEniyan* – One who is having divine invigorating form which eliminates the thApa thrayam (three types of distresses) of those who see him.
+- *seyya thAmaraik kaNNan* – One who is having beautiful eyes which reveals his vAthsalyam (motherly affection).
 - *kaNNan* – one who is subservient towards his devotees.
-- *viNNOr iRai* – even in such form as krishNa, he is having supremacy
-  in human form, which makes the nithyasUris come and glorify him.
-- *suriyum* … – One who is having hairs which are curly, wavy, blackish
-  which makes the one who sees him feel the coolness.
-- *engaL sudar mudi aNNal thORRamE* – thORRam – prakASam (glow),
-  avathAram (appearance).
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  appearance having divine radiant crown which reveals his supremacy and
-  is enjoyable by ananyaprayOjanar (those who are exclusively devoted to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  without any expectation in return).
+- *viNNOr iRai* – even in such form as krishNa, he is having supremacy in human form, which makes the nithyasUris come and glorify him.
+- *suriyum* … – One who is having hairs which are curly, wavy, blackish which makes the one who sees him feel the coolness.
+- *engaL sudar mudi aNNal thORRamE* – thORRam – prakASam (glow), avathAram (appearance). sarvESvaran‘s appearance having divine radiant crown which reveals his supremacy and is enjoyable by ananyaprayOjanar (those who are exclusively devoted to emperumAn without any expectation in return).
 </details>
 </details>
 </details>

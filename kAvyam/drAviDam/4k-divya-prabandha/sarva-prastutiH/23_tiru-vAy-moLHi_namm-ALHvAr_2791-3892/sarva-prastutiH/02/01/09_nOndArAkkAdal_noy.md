@@ -232,25 +232,24 @@ svAmi desikan describes the message of this pAsuram through the words 'upa saMsh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) returns to her palace and sees the oil-lamp which is burning there. She assumes that the lamp is burning out of separation from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and tells it “you too are suffering like me”.
+In the ninth pAsuram, parAnkusa nAyaki returns to her palace and sees the oil-lamp which is burning there. She assumes that the lamp is burning out of separation from bhagavAn and tells it “you too are suffering like me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to an oil-lamp “Are you burning out of desire to enjoy [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has a form which attracts others?”
+Subsequently, parAnkusa nAyaki says to an oil-lamp “Are you burning out of desire to enjoy bhagavAn who has a form which attracts others?”
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram – Since the salt-pan does not unite with the sea (like herself who is not united with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), she returns to her home and falls on her bed. She sees the oil-lamp which is burning there. Assuming that the oil-lamp too is burning out of *virahajvaram* (anguish of separation), she asks it “are you also suffering?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – Since the salt-pan does not unite with the sea (like herself who is not united with emperumAn), she returns to her home and falls on her bed. She sees the oil-lamp which is burning there. Assuming that the oil-lamp too is burning out of *virahajvaram* (anguish of separation), she asks it “are you also suffering?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -282,72 +281,33 @@ vEvAyE – are you suffering in anguish?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh distinct lamp that is constantly burning! Your love-sickness (that is not removed even after being already engaged in [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) is drying up the life. Are you suffering in anguish of separation from my master who has reddish lotus like big eyes and reddish fruit like mouth?
+Oh distinct lamp that is constantly burning! Your love-sickness (that is not removed even after being already engaged in bhagavAn) is drying up the life. Are you suffering in anguish of separation from my master who has reddish lotus like big eyes and reddish fruit like mouth?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nondhu ArAk kAdhal nOy* – the suffering never ends in love-sickness
-  which desiccates (dehydrates) the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which is very tender.
-- *mellAvi* –
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which is very meek due to being immersed in
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  qualities;
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which cannot even bear the touch of air.
-- *nandhA viLakkamE* – the lamp which never turns off. Though the flame
-  is changing every moment by continuous burning, [parAnkusa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/), who is in
-  disturbed state of mind \[due to separation from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
-  does not see the subtle change in the flame and says the \[same\]
-  flame is alive for ever \[arumpadham – the main meaning is –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that
-  even if the flame dies, the suffering would end immediately – instead
-  it keeps on burning and seeking union with
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  like [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who
-  himself is seeking the same\].
-- *nIyum aLiyaththAy* – You who are the one who helps others by
-  providing light, are suffering yourself.
-- *aLiyaththAy* – you who are to be shown compassion by all. You, who
-  exist purely for others, are yourself suffering from disease!
-- *sendhAmarai …* – Did you desire to have the thuLasi garland from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  just like [sIthA
-  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) (as
-  seen in srI rAmAyaNam ayOdhyA kANdam 16.21) “*pathisammAnithA sIthA
-  bharththAram asithEkshaNA …*” (one who was honoured \[with a garland\]
-  by srI rAma and one who has beautiful black eyes followed [srI
-  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) up to the
-  gate praying for his well-being)?
-- *sem thAmaraith thadam kaN* – highlighting the freshness of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  eyes when he glanced lovingly
-- *sem kani vAy* – highlighting the reddish nature of his divine lips
-  when he speaks sweet words
-- *emperumAn …* – with the desire to acquire the thuLasi garland of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  captured me fully through his glances and sweet words.
-- *vEvAyE* – the flame which will go off easily even for the air from
-  fan – you are burning fiercely now!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nondhu ArAk kAdhal nOy* – the suffering never ends in love-sickness which desiccates (dehydrates) the AthmA which is very tender.
+- *mellAvi* – AthmA which is very meek due to being immersed in bhagavAn‘s qualities; AthmA which cannot even bear the touch of air.
+- *nandhA viLakkamE* – the lamp which never turns off. Though the flame is changing every moment by continuous burning, parAnkusa nAyaki, who is in disturbed state of mind \[due to separation from emperumAn\], does not see the subtle change in the flame and says the \[same\] flame is alive for ever \[arumpadham – the main meaning is – AzhwAr says that even if the flame dies, the suffering would end immediately – instead it keeps on burning and seeking union with bhagavAn‘s like AzhwAr who himself is seeking the same\].
+- *nIyum aLiyaththAy* – You who are the one who helps others by providing light, are suffering yourself.
+- *aLiyaththAy* – you who are to be shown compassion by all. You, who exist purely for others, are yourself suffering from disease!
+- *sendhAmarai …* – Did you desire to have the thuLasi garland from emperumAn, just like sIthA pirAtti (as seen in srI rAmAyaNam ayOdhyA kANdam 16.21) “*pathisammAnithA sIthA bharththAram asithEkshaNA …*” (one who was honoured \[with a garland\] by srI rAma and one who has beautiful black eyes followed srI rAma up to the gate praying for his well-being)?
+- *sem thAmaraith thadam kaN* – highlighting the freshness of emperumAn‘s eyes when he glanced lovingly
+- *sem kani vAy* – highlighting the reddish nature of his divine lips when he speaks sweet words
+- *emperumAn …* – with the desire to acquire the thuLasi garland of emperumAn who captured me fully through his glances and sweet words.
+- *vEvAyE* – the flame which will go off easily even for the air from fan – you are burning fiercely now!
 
 In the ne xt article we will enjoy the next pAsuram.
 </details>

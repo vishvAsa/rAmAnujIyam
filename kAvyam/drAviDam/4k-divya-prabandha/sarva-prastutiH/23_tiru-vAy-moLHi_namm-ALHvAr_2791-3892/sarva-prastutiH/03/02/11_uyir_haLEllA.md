@@ -278,25 +278,24 @@ Will rid (the chanters) of their fleshy shackles.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who learn this decad would not suffer like him and would be freed from bondage.
+In the end, AzhwAr says that those who learn this decad would not suffer like him and would be freed from bondage.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the elimination of bodily connection that he desired for, as the result of this decad.
+Subsequently, AzhwAr mercifully explains the elimination of bodily connection that he desired for, as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that this decad will cut off the bodily connection for those who practice it.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says that this decad will cut off the bodily connection for those who practice it.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -327,116 +326,51 @@ AzhwArthirunagari is the place that has gardens that have cuckoos in them; nammA
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+AzhwAr said “*nilaip peRRu en nenjam peRRadhu nIduyir*” (My broken heart became stable and my AthmA became permanent) when emperumAn appeared in front of him to relieve him from all his sorrows; But looking at emperumAn’s face, it looked like, it was his AthmA that became permanent \[after satisfying nammAzhwAr\].
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-AzhwAr said “[*nilaip peRRu en nenjam peRRadhu nIduyir*](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-10-thalaippey-kalam/)” (My broken heart became stable and my AthmA became permanent) when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appeared in front of him to relieve him from all his sorrows; But looking at emperumAn’s face, it looked like, it was his AthmA that became permanent \[after satisfying nammAzhwAr\].
-
-- *uyirgaL* … – Only after
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sustaining
-  himself,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  became the owner of all worlds and living beings; emperumAn would have
-  only lost AzhwAr; but AzhwAr would have lost emperumAn who is the
-  owner of both spiritual and material realms. Even if one part is lost,
-  he becomes incomplete. Thus, only after having AzhwAr, his
-  lordship/supremacy acquired completeness.
-- *kuyil* … – After the prakAri (bhagavAn – object) survives, nammAzhwAr
-  who is the prakArabhUthar (AthmA – a form, mode, attribute) survives,
-  Azhwarthirunagari too survives, the gardens that are present there
-  also survive,  the joyful sounds of the birds that live in those
-  gardens are heard. It happened as said in SrI rAmAyaNam yudhdha kANdam
-  127.17 and 127.18 “*akAlapaliNO vrukshA:…*” (SrI rAma requests
-  bharadhwAja rishi – Oh bharadhwAja bhagavAn! When we reach ayOdhya, on
-  our way, let the trees blossom even during non-season and give us
-  fruits and honey-giving-flowers).
-- *seyir il sol* … – A literary garland made of words and tunes without
-  any defect. These words are not focussed on suggesting us to tactfully
-  work with the bodily connection or continue to lead the life
-  conveniently even when don’t achieve bhagavAn. If the actions don’t
-  match “[*engu inith thalaip
-  peyvan*](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-9-kuvik-kuvi/)“,
-  that will be a defect.
+- *uyirgaL* … – Only after AzhwAr sustaining himself, emperumAn became the owner of all worlds and living beings; emperumAn would have only lost AzhwAr; but AzhwAr would have lost emperumAn who is the owner of both spiritual and material realms. Even if one part is lost, he becomes incomplete. Thus, only after having AzhwAr, his lordship/supremacy acquired completeness.
+- *kuyil* … – After the prakAri (bhagavAn – object) survives, nammAzhwAr who is the prakArabhUthar (AthmA – a form, mode, attribute) survives, Azhwarthirunagari too survives, the gardens that are present there also survive,  the joyful sounds of the birds that live in those gardens are heard. It happened as said in SrI rAmAyaNam yudhdha kANdam 127.17 and 127.18 “*akAlapaliNO vrukshA:…*” (SrI rAma requests bharadhwAja rishi – Oh bharadhwAja bhagavAn! When we reach ayOdhya, on our way, let the trees blossom even during non-season and give us fruits and honey-giving-flowers).
+- *seyir il sol* … – A literary garland made of words and tunes without any defect. These words are not focussed on suggesting us to tactfully work with the bodily connection or continue to lead the life conveniently even when don’t achieve bhagavAn. If the actions don’t match “*engu inith thalaip peyvan*“, that will be a defect.
 
 When asked “What does this decad do?”,
 
-- *uyirin mE Unidai Akkai ozhivikkumE* – Like a prince and hunter were
-  placed together \[when a prince gets lost in the forest and a hunter
-  picks him up and raises him, they develop a bondage, though it is
-  unnatural and when the king finds out about the prince, he will
-  someday reinstate him as the prince, breaking the bondage between the
-  hunter and prince\],
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which is eternal, having gyAnam (knowledge) and Anandham (bliss) as
-  its identity and being subservient to
-  [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  which constantly changes are together bonded by avidhyA (ignorance)
-  etc; Such ignorance will be eradicated along with its traces. It is
-  not that, AzhwAr still has igorance and it will be removed now. When
-  he says “[*pollA Akkaiyin puNarvinai
-  aRukkalaRA*](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-3-kolla-makkol/)“,
-  it is due to the repeated remembrance of the dangers of this material
-  realm; when AzhwAr said in thiruviruththam 1 “*inninRa nIrmai ini yAm
-  uRAmai*“,
-  [Iswaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  decided to remove all his hurdles. Still, there should be some result
-  for his crying out; for that, it is explained that the hurdles of
-  those who are related to AzhwAr will be removed.
+- *uyirin mE Unidai Akkai ozhivikkumE* – Like a prince and hunter were placed together \[when a prince gets lost in the forest and a hunter picks him up and raises him, they develop a bondage, though it is unnatural and when the king finds out about the prince, he will someday reinstate him as the prince, breaking the bondage between the hunter and prince\], AthmA which is eternal, having gyAnam (knowledge) and Anandham (bliss) as its identity and being subservient to Iswara and achith which constantly changes are together bonded by avidhyA (ignorance) etc; Such ignorance will be eradicated along with its traces. It is not that, AzhwAr still has igorance and it will be removed now. When he says “*pollA Akkaiyin puNarvinai aRukkalaRA*“, it is due to the repeated remembrance of the dangers of this material realm; when AzhwAr said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*“, Iswaran decided to remove all his hurdles. Still, there should be some result for his crying out; for that, it is explained that the hurdles of those who are related to AzhwAr will be removed.
 
 Finally, nampiLLai summarizes the contents of this decad briefly.
 
-- In the first pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “How
-  will I reach you after using the senses you gave me in causing
-  disaster to myself?”.
-- In the second pAsuram, he said “When will I reach your highness after
-  eliminating these sins that have surrounded me?”.
-- In the third pAsuram, he said “It is not possible to eliminate the
-  sins myself after myself surrounding me with those sins with the
-  senses you have given me. So, you have to find a means that I dont’t
-  know, but you know and tell me that”.
-- In the fourth pAsuram, he said “You have to eliminate my attachment
-  towards lowly aspects which are different from you and you have to
-  bring me glories by being attached to your divine feet”.
-- In the fifth pAsuram,  he said “if you were not going to do that
-  \[uplift me\], why did you reveal your greatness to me?”.
-- In the sixth pAsuram, he said “what is so great about creating the
-  AthmA \[i.e., giving it body and senses\]? now, you have to bestow the
-  qualities \[that are required to reach you\]”.
-- In the seventh pAsuram, he said “What is the use of blaming him
-  without knowing our own position?”.
-- In the eighth pAsuram, he said “Have I engaged in any great means to
-  cry out for you like this?”.
-- In the ninth pAsuram,  AzhwAr said “How am I going to achieve him
-  after missing him during thraivikrama incident \[where he touched
-  everyone’s head with his divine feet\]?”.
-- In the tenth pAsuram, at that stage,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  manifests himself in front of AzhwAr and sustains him.
+- In the first pAsuram, AzhwAr said “How will I reach you after using the senses you gave me in causing disaster to myself?”.
+- In the second pAsuram, he said “When will I reach your highness after eliminating these sins that have surrounded me?”.
+- In the third pAsuram, he said “It is not possible to eliminate the sins myself after myself surrounding me with those sins with the senses you have given me. So, you have to find a means that I dont’t know, but you know and tell me that”.
+- In the fourth pAsuram, he said “You have to eliminate my attachment towards lowly aspects which are different from you and you have to bring me glories by being attached to your divine feet”.
+- In the fifth pAsuram,  he said “if you were not going to do that \[uplift me\], why did you reveal your greatness to me?”.
+- In the sixth pAsuram, he said “what is so great about creating the AthmA \[i.e., giving it body and senses\]? now, you have to bestow the qualities \[that are required to reach you\]”.
+- In the seventh pAsuram, he said “What is the use of blaming him without knowing our own position?”.
+- In the eighth pAsuram, he said “Have I engaged in any great means to cry out for you like this?”.
+- In the ninth pAsuram,  AzhwAr said “How am I going to achieve him after missing him during thraivikrama incident \[where he touched everyone’s head with his divine feet\]?”.
+- In the tenth pAsuram, at that stage, emperumAn manifests himself in front of AzhwAr and sustains him.
 - In the end, he explains the result and concludes the decad.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

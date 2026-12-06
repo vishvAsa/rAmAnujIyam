@@ -163,25 +163,24 @@ Although the Lord’s limbs vie with each other in casting their fascinating spe
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes very pleased on enjoying the beautiful smile of emperumAn which occurred after [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s union with AzhwAr.
+In the seventh pAsuram, AzhwAr becomes very pleased on enjoying the beautiful smile of emperumAn which occurred after emperumAn‘s union with AzhwAr.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -216,48 +215,28 @@ yAn aRiyEn – I don’t think
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-The radiance of every limb of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s such as reddish mouth, reddish divine navel, whitish divine teeth, radiant divine ear rings, competing with each other, surrounded me; I cannot think of any form other than the manner in which such emperumAn is present with the smile in his reddish divine lips.
+The radiance of every limb of emperumAn‘s such as reddish mouth, reddish divine navel, whitish divine teeth, radiant divine ear rings, competing with each other, surrounded me; I cannot think of any form other than the manner in which such emperumAn is present with the smile in his reddish divine lips.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sevvAy …* – Along with the reddish divine lips, divine navel, whitish
-  divine teeth, radiant divine ear rings.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sevvAy …* – Along with the reddish divine lips, divine navel, whitish divine teeth, radiant divine ear rings.
 - *evvAych chudarum* – The radiance of every other limb. vAy – place.
-- *thammil mun vaLAyk koLLa* – Each one of them highlighting itself,
-  competing with each other, surrounded me saying “I, I”. Implies each
-  one of them highlighting itself and surrounding me. Alternative
-  explanation – each one of them competes with me and is surrounding me.
-- *sevvAy muRuvalOdu enadhu uLLaththirundha* – The entity who is
-  explained in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not
-  speak, ignores \[in paramapadham\]), is similing here highlighting
-  that attaining
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is for his
-  benefit. As a flower blossoms, freshness will be seen all over the
-  flower; similarly he smiled to have an impact in all of his limbs \[to
-  become reddish\].
-- *avvAy anRi* – Other than this place. Other than this smiling form. In
-  SrI rAmAyaNam AraNya kANdam 63.12, first the nature of sIthAp pirAtti
-  is said as “*kAnthasmithA*” (one who has a gentle smile) and was then
-  said as “*jAthahAsA*” (smiling) to differentiate the change in her
-  state after becoming joyful at that time.  I don’t know about any
-  other mercy of his. Implies,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is satisfied
-  with this and does not need anything else.
+- *thammil mun vaLAyk koLLa* – Each one of them highlighting itself, competing with each other, surrounded me saying “I, I”. Implies each one of them highlighting itself and surrounding me. Alternative explanation – each one of them competes with me and is surrounding me.
+- *sevvAy muRuvalOdu enadhu uLLaththirundha* – The entity who is explained in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\]), is similing here highlighting that attaining AzhwAr is for his benefit. As a flower blossoms, freshness will be seen all over the flower; similarly he smiled to have an impact in all of his limbs \[to become reddish\].
+- *avvAy anRi* – Other than this place. Other than this smiling form. In SrI rAmAyaNam AraNya kANdam 63.12, first the nature of sIthAp pirAtti is said as “*kAnthasmithA*” (one who has a gentle smile) and was then said as “*jAthahAsA*” (smiling) to differentiate the change in her state after becoming joyful at that time.  I don’t know about any other mercy of his. Implies, AzhwAr is satisfied with this and does not need anything else.
 </details>
 </details>
 </details>

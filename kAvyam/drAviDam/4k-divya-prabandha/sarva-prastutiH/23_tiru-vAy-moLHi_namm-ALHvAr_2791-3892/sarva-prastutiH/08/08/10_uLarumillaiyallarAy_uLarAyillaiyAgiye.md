@@ -172,25 +172,24 @@ The Āḻvār rejoices that the Lord, who enthralled him by exhibiting His auspi
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is my lord, saved me from entering in to kudhrushti mathams (philosophies which misinterpret vEdham) such as sAnkhya etc, and eternally united with me, all my sorrows were eliminated”.
+In the tenth pAsuram, AzhwAr says “As emperumAn who is my lord, saved me from entering in to kudhrushti mathams (philosophies which misinterpret vEdham) such as sAnkhya etc, and eternally united with me, all my sorrows were eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,52 +222,28 @@ mAyththOm – we destroyed.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) revealed his distinguished nature of being always present for his devotees and not being applicable for the word “No” for them, and being always absent for others; he arrived in my heart and is eternally residing there; (due to that) I destroyed the creation which is like a waxing moon and annihilation which is like a waning moon, and gyAnam which is like a sun with growing radiance and ignorance which is like darkness. Implies that the incidental growth and decay, knowledge and ignorance were eliminated, and saw the AthmA which is in a singular nature.
+emperumAn revealed his distinguished nature of being always present for his devotees and not being applicable for the word “No” for them, and being always absent for others; he arrived in my heart and is eternally residing there; (due to that) I destroyed the creation which is like a waxing moon and annihilation which is like a waning moon, and gyAnam which is like a sun with growing radiance and ignorance which is like darkness. Implies that the incidental growth and decay, knowledge and ignorance were eliminated, and saw the AthmA which is in a singular nature.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uLarum illai allarAy* – sESvara sAnkhya matham \[the sAnkhya matham
-  which accepts the existence of god) explains “ISvara is present. He
-  simply exists so that he cannot be nullified”; it says – just as a
-  bharthA (husband) who lacks the ability to order/refrain \[the members
-  of family\], ISvara merely exists without the ability to control the
-  universe.
-- *uLarAy illai AgiyE* – nirISvara sAnkhya matham \[the sAnkhya matham
-  which rejects the existence of god) says “The truth of ISvara is that
-  he does not exist”;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is rejecting
-  these view points. Alternative explanation in the context of devotees
-  and others – for devotees, he will be present, and will not remain as
-  non-existent; and for others he will be present but remain
-  non-existent.
-- *uLar em oruvar* – Being the distinguished, complete one with
-  qualities, wealth etc, who pursued me showing them.
-- *avar vandhu en uLLaththuLLE uRaiginRAr* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is great in qualities, arrived at me and eternally resided in my heart
-  which was reformed by him as said in thiruvAimozhi 1.1.1 “*mayarvaRa
-  madhinalam aruLinan*” (one who bestowed faultless knowledge and
-  devotion).
-- *vaLarum …* – Just as darkness will not remain in the presence of
-  light, as he eternally resides in my heart, the growth and decay which
-  are similar to the waxing and waning of the moon, and the worldly
-  knowledge and ignorance which are similar to the repeated occurrence
-  of sun and darkness, were destroyed for me.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uLarum illai allarAy* – sESvara sAnkhya matham \[the sAnkhya matham which accepts the existence of god) explains “ISvara is present. He simply exists so that he cannot be nullified”; it says – just as a bharthA (husband) who lacks the ability to order/refrain \[the members of family\], ISvara merely exists without the ability to control the universe.
+- *uLarAy illai AgiyE* – nirISvara sAnkhya matham \[the sAnkhya matham which rejects the existence of god) says “The truth of ISvara is that he does not exist”; AzhwAr is rejecting these view points. Alternative explanation in the context of devotees and others – for devotees, he will be present, and will not remain as non-existent; and for others he will be present but remain non-existent.
+- *uLar em oruvar* – Being the distinguished, complete one with qualities, wealth etc, who pursued me showing them.
+- *avar vandhu en uLLaththuLLE uRaiginRAr* – emperumAn who is great in qualities, arrived at me and eternally resided in my heart which was reformed by him as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (one who bestowed faultless knowledge and devotion).
+- *vaLarum …* – Just as darkness will not remain in the presence of light, as he eternally resides in my heart, the growth and decay which are similar to the waxing and waning of the moon, and the worldly knowledge and ignorance which are similar to the repeated occurrence of sun and darkness, were destroyed for me.
 </details>
 </details>
 </details>

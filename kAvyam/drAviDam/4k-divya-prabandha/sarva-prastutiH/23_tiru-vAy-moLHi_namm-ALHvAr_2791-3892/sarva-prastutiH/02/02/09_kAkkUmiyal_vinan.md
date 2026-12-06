@@ -218,31 +218,30 @@ In the previous pAsuram, AzhvAr pointed out that BhagavAn in not only the Creato
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has creation, sustenance and annihilation under his full control, he is supreme”.
+In the ninth pAsuram – AzhwAr says “Since emperumAn has creation, sustenance and annihilation under his full control, he is supreme”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “In addition to sustenance, creation and annihilation are also under his control”.
+Subsequently, AzhwAr says “In addition to sustenance, creation and annihilation are also under his control”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 kAkkum iyalvinan – has “protecting (others)” as a natural quality  
-kaNNan – who is [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+kaNNan – who is krishNa  
 perumAn – sarvESvaran (supreme lord)  
 sErkkai seydhu – (during annihilation, the unmanifest matter as said in “*thama EkIbhavathi*“) to merge  
 than undhi uLLE – inside his divine navel  
@@ -256,44 +255,29 @@ AkkinAn – created them
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has “protecting others” as a natural quality, lets the matter which is in unmanifest state without names/forms during annihilation to submerge in him; he subsequently creates brahmA, indhra, other dhEvathAs, the celestial worlds which are their habitats, inside his divine navel.
+sarvESvaran krishNa who has “protecting others” as a natural quality, lets the matter which is in unmanifest state without names/forms during annihilation to submerge in him; he subsequently creates brahmA, indhra, other dhEvathAs, the celestial worlds which are their habitats, inside his divine navel.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+- *sErkkai seydhu* – “*thama EkI bhavathi*” (everything becomes unmanifest matter) is quoted.
 
-- *sErkkai seydhu* – “*thama EkI bhavathi*” (everything becomes
-  unmanifest matter) is quoted.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kAkkum iyalvinan* – As said in “*na sampadhAm samAhArE*”  (no one
-  other than
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  the talent to save/protect wealth), emperumAn is the one who has the
-  action of protecting others as a natural aspect.
-- *kaNNa perumAn* – it is for this specific purpose of protecting (his
-  devotees and earth), supreme lord  descended as
-  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-- *sErkkai seydhu* – During annihilation, he submerges the visible
-  material realm which is an effect (from the cause – [primordial
-  matter)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  into his body.
-- *than … ulagugaLE* – In the lotus flower in his divine navel, he
-  creates brahmA and explains him the process of creation; brahmA who is
-  most intelligent (and blessed) then creates indhra, the other
-  dhEvathAs, their residences etc., in proper order/structure.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAkkum iyalvinan* – As said in “*na sampadhAm samAhArE*”  (no one other than emperumAn has the talent to save/protect wealth), emperumAn is the one who has the action of protecting others as a natural aspect.
+- *kaNNa perumAn* – it is for this specific purpose of protecting (his devotees and earth), supreme lord  descended as krishNa
+- *sErkkai seydhu* – During annihilation, he submerges the visible material realm which is an effect (from the cause – primordial matter) into his body.
+- *than … ulagugaLE* – In the lotus flower in his divine navel, he creates brahmA and explains him the process of creation; brahmA who is most intelligent (and blessed) then creates indhra, the other dhEvathAs, their residences etc., in proper order/structure.
 </details>
 </details>
 </details>

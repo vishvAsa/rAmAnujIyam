@@ -227,25 +227,24 @@ And then, so completely rapt and engrossed with the Āḻvār is the Lord that H
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about the completeness [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) acquired after uniting with him.
+In the second pAsuram – AzhwAr speaks about the completeness emperumAn acquired after uniting with him.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that after uniting with him, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) became radiant and did not focus on anything else.
+Subsequently, AzhwAr says that after uniting with him, emperumAn became radiant and did not focus on anything else.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about how emperumAn enjoyed him and the splendour [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) acquired through such experience.
+In the second pAsuram – AzhwAr speaks about how emperumAn enjoyed him and the splendour emperumAn acquired through such experience.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram. In the previous pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s doubt of “what can I do if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) leaves me?; the completeness acquired by emperumAn, after hearing AzhwAr say “I won’t leave you”, is explained in this pAsuram.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. In the previous pAsuram, emperumAn‘s doubt of “what can I do if AzhwAr leaves me?; the completeness acquired by emperumAn, after hearing AzhwAr say “I won’t leave you”, is explained in this pAsuram.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -279,122 +278,32 @@ aRiyAn – does not know
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who consumed (subdued) all worlds within his divine will, in a single manner not leaving even very negligible space outside the scope, entered into me; after entering me, being the source of light (that is his true nature) which has abundant splendour of knowledge, having removed his doubts (about separation from me), being unsurpassed sweetness, he is having beautiful lotus like eyes which are constantly looking at me; such emperumAn can not see anywhere else now other than me.
+emperumAn who consumed (subdued) all worlds within his divine will, in a single manner not leaving even very negligible space outside the scope, entered into me; after entering me, being the source of light (that is his true nature) which has abundant splendour of knowledge, having removed his doubts (about separation from me), being unsurpassed sweetness, he is having beautiful lotus like eyes which are constantly looking at me; such emperumAn can not see anywhere else now other than me.
 
-Underlying principle is – the love he has towards AzhwAr is not seen in him even towards his consorts et al. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that the radiance in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s true nature is also due to uniting with him.
+Underlying principle is – the love he has towards AzhwAr is not seen in him even towards his consorts et al. AzhwAr thinks that the radiance in emperumAn‘s true nature is also due to uniting with him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *siridhOridamum puRappadAth than uLLE ulagugaL okkavE vizhungich
-  chikkenap pugundhAn* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  thought “while enjoying
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) I should not
-  be like someone who left his sandals/shoes outside the temple and
-  thinking about that while worshiping inside the temple” \[nampiLLai
-  uses a beautiful phrase “*seruppu vaiththuth thiruvadi
-  thozhappukkARpOlE*” – in arumpadham, this is explained nicely. Once a
-  SrIvaishNava entered SrIrangam temple, leaving his sandals outside the
-  temple. It is customary not to wear sandals/shoes inside the
-  sapthaprAkAram (seven layers around SrIrangam temple). But when
-  someone has health issues in the feet, he would wear sandals. The
-  SrIvaishNava left the sandals outside and went inside. Since he kept
-  thinking about the sandals due to fear of losing them, when he went
-  inside the sannidhi, instead of saying “please give thIrtham”, he
-  asked “please give sandals”. The message here is – there should be
-  single focus of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  instead of thinking about petty things. emperumAn is manifesting this
-  in the matter of AzhwAr – he is having single focus on AzhwAr only,
-  arranged for protecting the universe and fully enjoyed AzhwAr without
-  leaving him; the kings will enter the private quarters of their
-  consorts after completing their duties for the kingdom (so there is no
-  disturbance). He ensured that even the smallest particle is protected
-  without being separated from him by placing them in his divine will
-  and then entered AzhwAr.
-- *sikkenap pugundhAn* – Also explained as “entering into
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) simply to
-  enjoy AzhwAr without any other expectation”.
-- *pugundhadhan pin* … – Only after uniting with him and having
-  eliminated his own doubts about
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) leaving him
-  again,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  knowledge fully blossomed and his shivering stopped. For
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who has knowledge as an eternal quality, being bound in this world due
-  to its karma, accepts a body, depends on the senses to acquire
-  knowledge; on a fine day, out of bhagavAn’s blessings, the AthmA’s
-  knowledge’s contraction gets eliminated; for bhagavAn there is no such
-  restriction; still, only after uniting with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), bhagavAn’s
-  knowledge became fully blossomed and abundant; his bodily splendour
-  too became great now only.
-- *thuLakku aRRu* – having already witnessed
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s suffering
-  in separation in
-  “[*AdiyAdi*](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/)“,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
-  shivering (thinking about AzhwAr going through the same again if he
-  separates) – but his shivering got eliminated as AzhwAr ensured that
-  he would not leave him. He is explained in samkshEpa rAmAyaNam 85 “…
-  *vijvara: …*” (having his fever removed) \[After crowning vibhIshaNa
-  as the king of lankA, SrI rAma felt that he has completed his task,
-  having his fever (of fear of vibhIshaNa rejecting the throne)
-  eliminated and felt happy – saying this vAlmIkI rishi too feels
-  joyful\]. His fear of “what if AzhwAr leaves me?” is eliminated now.
-- *amudhamAy* – As explained in samkshEpa rAmAyaNam 85 ” … *pramumOdha
-  ha*” (rishi joyfully saying “SrI rAma is happy”). AzhwAr feels joyful
-  that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  accepts him with great affection and joy.
-- *engum pakkam nOkkaRiyAn* – Even if his divine consorts embrace him
-  tightly thinking “we should reduce his great attachment towards
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)“, he would
-  not look at them. Here, an incident from the lives of
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) and
-  [kurugaik
-  kAvalappan](https://guruparamparai.wordpress.com/2013/02/03/kurugai-kavalappan/)
-  is cited. [maNakkAl
-  nambi](http://acharyas.koyil.org/index.php/manakkal-nambi/) tells
-  ALavandhAr that kurugaik kAvalappan has a secret. ALavandhAr goes to
-  appan to learn that from him at a place called “gangai koNda
-  chOLapuram” where appan was meditating sitting on a raised platform.
-  ALavandhAr, not wanting to disturb his meditation, hid behind a wall;
-  appan opened his eyes while in the middle of meditation and asked “is
-  there any one from sottaik kulam (SrEshta kulam – the clan of
-  [nAthamunigaL](http://acharyas.koyil.org/index.php/nathamunigal/))?”.
-  ALavandhAr comes out of the hiding saying “*adiyEn*” (dhAsan) and
-  asked “while we hid behind the wall, how did you find out about our
-  arrival?”. appan mercifully replies “when I blissfully enjoy with
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  during my meditation, even if [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
-  embraces him, he would not care for her, but now he pressed upon my
-  shoulders and looked over my back to see who is present; I understood
-  that there must be someone who is from the sottaik kulam which is very
-  dear to him” \[Similarly, when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  enjoys with AzhwAr, he would not even look anywhere else\].
-- *en paim thAmaraik kaNNanE* – His divine eyes became cool, after the
-  heat they acquired looking at the suffering of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in
-  “[*AdiyAdi*](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/)“.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *siridhOridamum puRappadAth than uLLE ulagugaL okkavE vizhungich chikkenap pugundhAn* – emperumAn thought “while enjoying AzhwAr I should not be like someone who left his sandals/shoes outside the temple and thinking about that while worshiping inside the temple” \[nampiLLai uses a beautiful phrase “*seruppu vaiththuth thiruvadi thozhappukkARpOlE*” – in arumpadham, this is explained nicely. Once a SrIvaishNava entered SrIrangam temple, leaving his sandals outside the temple. It is customary not to wear sandals/shoes inside the sapthaprAkAram (seven layers around SrIrangam temple). But when someone has health issues in the feet, he would wear sandals. The SrIvaishNava left the sandals outside and went inside. Since he kept thinking about the sandals due to fear of losing them, when he went inside the sannidhi, instead of saying “please give thIrtham”, he asked “please give sandals”. The message here is – there should be single focus of emperumAn instead of thinking about petty things. emperumAn is manifesting this in the matter of AzhwAr – he is having single focus on AzhwAr only, arranged for protecting the universe and fully enjoyed AzhwAr without leaving him; the kings will enter the private quarters of their consorts after completing their duties for the kingdom (so there is no disturbance). He ensured that even the smallest particle is protected without being separated from him by placing them in his divine will and then entered AzhwAr.
+- *sikkenap pugundhAn* – Also explained as “entering into AzhwAr simply to enjoy AzhwAr without any other expectation”.
+- *pugundhadhan pin* … – Only after uniting with him and having eliminated his own doubts about AzhwAr leaving him again, bhagavAn‘s knowledge fully blossomed and his shivering stopped. For jIvAthmA who has knowledge as an eternal quality, being bound in this world due to its karma, accepts a body, depends on the senses to acquire knowledge; on a fine day, out of bhagavAn’s blessings, the AthmA’s knowledge’s contraction gets eliminated; for bhagavAn there is no such restriction; still, only after uniting with AzhwAr, bhagavAn’s knowledge became fully blossomed and abundant; his bodily splendour too became great now only.
+- *thuLakku aRRu* – having already witnessed AzhwAr‘s suffering in separation in “*AdiyAdi*“, emperumAn was shivering (thinking about AzhwAr going through the same again if he separates) – but his shivering got eliminated as AzhwAr ensured that he would not leave him. He is explained in samkshEpa rAmAyaNam 85 “… *vijvara: …*” (having his fever removed) \[After crowning vibhIshaNa as the king of lankA, SrI rAma felt that he has completed his task, having his fever (of fear of vibhIshaNa rejecting the throne) eliminated and felt happy – saying this vAlmIkI rishi too feels joyful\]. His fear of “what if AzhwAr leaves me?” is eliminated now.
+- *amudhamAy* – As explained in samkshEpa rAmAyaNam 85 ” … *pramumOdha ha*” (rishi joyfully saying “SrI rAma is happy”). AzhwAr feels joyful that emperumAn accepts him with great affection and joy.
+- *engum pakkam nOkkaRiyAn* – Even if his divine consorts embrace him tightly thinking “we should reduce his great attachment towards AzhwAr“, he would not look at them. Here, an incident from the lives of ALavandhAr and [kurugaik kAvalappan](https://guruparamparai.wordpress.com/2013/02/03/kurugai-kavalappan/) is cited. maNakkAl nambi tells ALavandhAr that kurugaik kAvalappan has a secret. ALavandhAr goes to appan to learn that from him at a place called “gangai koNda chOLapuram” where appan was meditating sitting on a raised platform. ALavandhAr, not wanting to disturb his meditation, hid behind a wall; appan opened his eyes while in the middle of meditation and asked “is there any one from sottaik kulam (SrEshta kulam – the clan of nAthamunigaL)?”. ALavandhAr comes out of the hiding saying “*adiyEn*” (dhAsan) and asked “while we hid behind the wall, how did you find out about our arrival?”. appan mercifully replies “when I blissfully enjoy with bhagavAn during my meditation, even if SrI mahAlakshmi embraces him, he would not care for her, but now he pressed upon my shoulders and looked over my back to see who is present; I understood that there must be someone who is from the sottaik kulam which is very dear to him” \[Similarly, when emperumAn enjoys with AzhwAr, he would not even look anywhere else\].
+- *en paim thAmaraik kaNNanE* – His divine eyes became cool, after the heat they acquired looking at the suffering of AzhwAr in “*AdiyAdi*“.
 </details>
 </details>
 </details>

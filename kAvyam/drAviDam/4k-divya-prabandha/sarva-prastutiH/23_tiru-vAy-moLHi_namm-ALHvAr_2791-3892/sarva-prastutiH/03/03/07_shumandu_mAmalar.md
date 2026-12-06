@@ -215,25 +215,24 @@ On one occasion, some princes had a desire to offer Lord Jagannātha at Pūri (i
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To engage in all services we desire, we need not surrender unto thiruvEnkatamudaiyAn; thirumalai itself will bestow that”.
+In seventh pAsuram – AzhwAr says “To engage in all services we desire, we need not surrender unto thiruvEnkatamudaiyAn; thirumalai itself will bestow that”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the thirumalai where he resides will itself bestow the ultimate sAmyApaththi \[equivalence to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself in eight qualities\], as the result of surrender since it came up \[in previous pAsuram\]”.
+Subsequently, AzhwAr says “the thirumalai where he resides will itself bestow the ultimate sAmyApaththi \[equivalence to bhagavAn himself in eight qualities\], as the result of surrender since it came up \[in previous pAsuram\]”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “thirumalai itself will bestow the kainkaryam which was prayed for in the first pAsuram”. kainkaryam \[carrying flowers, water, lamp, incense etc\] is the result of prApthi \[reaching parampadham\].
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. AzhwAr says “thirumalai itself will bestow the kainkaryam which was prayed for in the first pAsuram”. kainkaryam \[carrying flowers, water, lamp, incense etc\] is the result of prApthi \[reaching parampadham\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -246,7 +245,7 @@ mA – distinguished
 sudar – lamp  
 mA dhUpam – incense  
 sumandh koNdu – carrying them with attachment  
-amarndhu – being seated as ananyaprayOjana (one who is focussed exclusively in serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) without any interest in worldly favours)  
+amarndhu – being seated as ananyaprayOjana (one who is focussed exclusively in serving bhagavAn without any interest in worldly favours)  
 vAnavar – nithyasUris (eternally free souls of parampadham)  
 vAnavar kOnodum – with sEnai mudhaliyAr (vishwaksEna – who is their leader)  
 namanRu – bowing (which highlights their total dependence)  
@@ -255,7 +254,7 @@ thiruvEnkatam – having the name thiruvEnkatam
 thadam – very vast (the hill that will cause emotional changes in sarvESvara who is with SrI mahAlakshmi)  
 kunRam – thirumalai – divine hill  
 nangatku – for us (who have taste in attaining the goal)  
-saman – parama sAmyApaththi (equivalence to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in eight qualities)  
+saman – parama sAmyApaththi (equivalence to bhagavAn in eight qualities)  
 koL – having  
 vIdu – bliss of liberation  
 tharum – will bestow
@@ -263,119 +262,51 @@ tharum – will bestow
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying the best flowers, good water, distinguished lamp and incense, being seated as ananyaprayOjana (one who is focussed exclusively in serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) without any interest in worldly favours) bowed (which highlights their total dependence) towards very vast (the hill that causes emotional changes in sarvESvaran who is with SrI mahAlakshmi) thirumalai (divine hill) which is named thiruvEnkatam and felt accomplished (having realized their true nature). Such thirumalai would bestow us  (who have taste in attaining the goal) the bliss of liberation which leads to parama sAmyApaththi (equivalence to bhagavAn in eight qualities).
+nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying the best flowers, good water, distinguished lamp and incense, being seated as ananyaprayOjana (one who is focussed exclusively in serving bhagavAn without any interest in worldly favours) bowed (which highlights their total dependence) towards very vast (the hill that causes emotional changes in sarvESvaran who is with SrI mahAlakshmi) thirumalai (divine hill) which is named thiruvEnkatam and felt accomplished (having realized their true nature). Such thirumalai would bestow us  (who have taste in attaining the goal) the bliss of liberation which leads to parama sAmyApaththi (equivalence to bhagavAn in eight qualities).
 
 “*vAnavar vAnavar kOnodum*” is also explained as dhEvas along with brahmA \[their leader\] et al.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sumandhu* … – It can be explained as “*mAmalar, nIr, sudar, dhUpam
-  ivaRRaich chumandhu koNdu”* (holding best flower, water, lamp and
-  incense). Alternatively, it is explained as “*mAmalar sumandhu, nIr
-  sudar dhUpam koNdu*” (holding best flower and having water, lamp and
-  incense). Even if it is a karumugai (sampangi) flower \[which is very
-  light weight\], due to desire/attachment of the devotees thinking
-  “Hope he accepts it, hope he wears it, hope he blesses us specially”,
-  it will feel very heavy \[to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
-  Alternatively, it feels heavy for sarvEsvaran because it was offered
-  by one who is favourable towards him. Remember the incident of a
-  prince offering sheNbaga (champak) flower to SrI
-  purushOththamamudaiyAn (puri jagannAtha). purushOththama usually
-  accepts champak flower with great satisfaction. Once, a few princes
-  visited puri kshEthram. At that time, all the flowers except one were
-  sold out. The princes out of pride, bid against each other and one
-  prince won the flower for great expense \[he traded his own kingdom
-  for the flower with the flower vendor\] and offered that flower to
-  jagannAthan
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). In
-  the night, jagannAthan emperumAn appeared in the dream of that prince
-  and mercifully told him “the flower you offered is very heavy and I
-  cannot carry it”.
-- *amarndhu …* – Explained in context of nithyasUris and sEnai
-  mudhaliyAr. Also explained in context of dhEvas and brahmA.
-- *amarndhu* – well seated. Though brahmA et al (dhEvas) are
-  prayOjanAntharaparars (desirous of worldly pleasures), the nature of
-  this divine hill is such that, it will even transform them to
-  ananyaprayOjanar (those who exclusively desire for kainkaryam). Having
-  such raw materials for their worship, they would bow in front of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  rise. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  considers them to have his own attitude which he highlighted
-  in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*thuyaraRu sudaradi thozhudhu ezhu*” (worship his divine feet that
-  will remove the sorrows and rise).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sumandhu* … – It can be explained as “*mAmalar, nIr, sudar, dhUpam ivaRRaich chumandhu koNdu”* (holding best flower, water, lamp and incense). Alternatively, it is explained as “*mAmalar sumandhu, nIr sudar dhUpam koNdu*” (holding best flower and having water, lamp and incense). Even if it is a karumugai (sampangi) flower \[which is very light weight\], due to desire/attachment of the devotees thinking “Hope he accepts it, hope he wears it, hope he blesses us specially”, it will feel very heavy \[to emperumAn\]. Alternatively, it feels heavy for sarvEsvaran because it was offered by one who is favourable towards him. Remember the incident of a prince offering sheNbaga (champak) flower to SrI purushOththamamudaiyAn (puri jagannAtha). purushOththama usually accepts champak flower with great satisfaction. Once, a few princes visited puri kshEthram. At that time, all the flowers except one were sold out. The princes out of pride, bid against each other and one prince won the flower for great expense \[he traded his own kingdom for the flower with the flower vendor\] and offered that flower to jagannAthan emperumAn. In the night, jagannAthan emperumAn appeared in the dream of that prince and mercifully told him “the flower you offered is very heavy and I cannot carry it”.
+- *amarndhu …* – Explained in context of nithyasUris and sEnai mudhaliyAr. Also explained in context of dhEvas and brahmA.
+- *amarndhu* – well seated. Though brahmA et al (dhEvas) are prayOjanAntharaparars (desirous of worldly pleasures), the nature of this divine hill is such that, it will even transform them to ananyaprayOjanar (those who exclusively desire for kainkaryam). Having such raw materials for their worship, they would bow in front of emperumAn and rise. AzhwAr considers them to have his own attitude which he highlighted in thiruvAimozhi 1.1.1 “*thuyaraRu sudaradi thozhudhu ezhu*” (worship his divine feet that will remove the sorrows and rise).
 - *nangatku* – for us who are interested in kainkarayam.
 - *saman koL vIdu tharum* – Three explanations:
-  - Explained as bestowing mOksham in the form of sAmyApaththi as
-    explained in muNdaka upanishath 3.2 “*brahma vEdha brahmaiva
-    bhavathi*” (one who know brahmam becomes like brahmam), muNdaka
-    upanishath 3.1.3 “*niranjana: paramam sAmyam upaithi*” (having all
-    blemishes eliminated through bramha vidhyA becomes fully equivalent
-    (in eight qualities) to brahmam), [SrI bhagavath
-    gIthA](http://githa.koyil.org/) 14.2 “*mama sAdharmyamAgathA:*”
-    (those who have this knowledge, will acquire form etc that equals
-    mine), periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*”
-    ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    will bless the devotee to become exactly like himself).
-  - Alternatively explained as bestowing the liberation that matches the
-    true nature of the AthmA as said in chAndhOgya upanishath
-    “*svEnarUpENAbhinishpadhyathE*” (the AthmA acquires a distinguished
-    form matching his true nature and shines).
-  - Another explanation – thirumalai itself will bestow the result
-    matching its own status. thirumalai AzhwAr (this divine hill) is
-    fortunate in having thiruvEnkatamudaiyAn himself on its head. In the
-    same manner, thirumalai AzhwAr himself will bestow such result as
-    prayed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-    himself in [thiruvAimozhi
-    2.9.1](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-1-emma-vittu/)
-    “*nin semmA pAdha paRputh thalai sErththu*” (you place your fresh
-    divine lotus feet on my head) as said in “*thadam kunRamE tharum*”
-    (the hill itself will bestow).
-- *thadam kunRam* – Having vast space so that thiruvEnkatamudaiyAn can
-  roam around as much as he desires. nampiLLai explains SrI rAmAyaNam
-  ayOdhyA kANdam 98.12 SlOkam to explain the vastness of thiruvEnkatam.
+  - Explained as bestowing mOksham in the form of sAmyApaththi as explained in muNdaka upanishath 3.2 “*brahma vEdha brahmaiva bhavathi*” (one who know brahmam becomes like brahmam), muNdaka upanishath 3.1.3 “*niranjana: paramam sAmyam upaithi*” (having all blemishes eliminated through bramha vidhyA becomes fully equivalent (in eight qualities) to brahmam), SrI bhagavath gIthA 14.2 “*mama sAdharmyamAgathA:*” (those who have this knowledge, will acquire form etc that equals mine), periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*” (emperumAn will bless the devotee to become exactly like himself).
+  - Alternatively explained as bestowing the liberation that matches the true nature of the AthmA as said in chAndhOgya upanishath “*svEnarUpENAbhinishpadhyathE*” (the AthmA acquires a distinguished form matching his true nature and shines).
+  - Another explanation – thirumalai itself will bestow the result matching its own status. thirumalai AzhwAr (this divine hill) is fortunate in having thiruvEnkatamudaiyAn himself on its head. In the same manner, thirumalai AzhwAr himself will bestow such result as prayed by AzhwAr himself in thiruvAimozhi 2.9.1 “*nin semmA pAdha paRputh thalai sErththu*” (you place your fresh divine lotus feet on my head) as said in “*thadam kunRamE tharum*” (the hill itself will bestow).
+- *thadam kunRam* – Having vast space so that thiruvEnkatamudaiyAn can roam around as much as he desires. nampiLLai explains SrI rAmAyaNam ayOdhyA kANdam 98.12 SlOkam to explain the vastness of thiruvEnkatam.
   - *subhaga: –* gracious
-  - *girirAjOpama:* – comparable to thirumalai (girirAja – king of
-    hills)
-  - *yasmin vasathi* – explaining the reason for the aforementioned
-    aspects
-  - *kAkuthstha:* – the reason is, SrI rAma who was born in the lineage
-    of kakuthstha, the lineage that always seeks out secluded places for
-    enjoyment, resided here happily (so it is gracious and comparable to
-    thirumalai).
-  - *kubEra iva nandhanE* – Like kubEra would leave his palace and
-    wander around pridefully in his gardens in the forests which are
-    inhabited by dangerous beasts, SrI rAma was wandering around in
-    chithrakUta forests leaving his palace in ayOdhyA.
+  - *girirAjOpama:* – comparable to thirumalai (girirAja – king of hills)
+  - *yasmin vasathi* – explaining the reason for the aforementioned aspects
+  - *kAkuthstha:* – the reason is, SrI rAma who was born in the lineage of kakuthstha, the lineage that always seeks out secluded places for enjoyment, resided here happily (so it is gracious and comparable to thirumalai).
+  - *kubEra iva nandhanE* – Like kubEra would leave his palace and wander around pridefully in his gardens in the forests which are inhabited by dangerous beasts, SrI rAma was wandering around in chithrakUta forests leaving his palace in ayOdhyA.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the thirumalai where he resides will itself bestow the ultimate sAmyApaththi \[equivalence to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself in eight qualities\], as the result of surrender since it came up \[in previous pAsuram\]”.
+Seventh pAsuram. AzhwAr says “the thirumalai where he resides will itself bestow the ultimate sAmyApaththi \[equivalence to bhagavAn himself in eight qualities\], as the result of surrender since it came up \[in previous pAsuram\]”.
 
 *sumandhu mA malar nIr sudar dhUbam koNdu*  
 *amarndhu vAnavar vAnavar kOnodum*  
 *namanRezhum thiruvEngadam nangatkuch*  
 *chaman koL vIdu tharum thadam kunRamE*
 
-nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying the best flowers, good water, distinguished lamp and incense, being seated as ananyaprayOjana (one who is focussed exclusively in serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) without any interest in worldly favours) bowed (which highlights their total dependence) towards very vast (the hill that causes emotional changes in sarvESvaran who is with SrI mahAlakshmi) thirumalai (divine hill) which is named thiruvEngadam and felt accomplished (having realised their true nature). Such thirumalai would bestow us  (who have taste in attaining the goal) the bliss of liberation which leads to parama sAmyApaththi (equivalence to bhagavAn in eight qualities).
+nithyasUris along with their leader sEnai mudhaliyAr, with attachment, carrying the best flowers, good water, distinguished lamp and incense, being seated as ananyaprayOjana (one who is focussed exclusively in serving bhagavAn without any interest in worldly favours) bowed (which highlights their total dependence) towards very vast (the hill that causes emotional changes in sarvESvaran who is with SrI mahAlakshmi) thirumalai (divine hill) which is named thiruvEngadam and felt accomplished (having realised their true nature). Such thirumalai would bestow us  (who have taste in attaining the goal) the bliss of liberation which leads to parama sAmyApaththi (equivalence to bhagavAn in eight qualities).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

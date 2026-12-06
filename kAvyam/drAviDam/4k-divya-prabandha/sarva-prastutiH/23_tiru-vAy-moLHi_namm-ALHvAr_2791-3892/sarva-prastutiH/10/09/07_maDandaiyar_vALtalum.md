@@ -169,25 +169,24 @@ e
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Groups of maruthas and vasus even crossed their boundaries, went as far as they could and praised the SrIvaishNavas”.
+In the seventh pAsuram, AzhwAr says “Groups of maruthas and vasus even crossed their boundaries, went as far as they could and praised the SrIvaishNavas”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,69 +217,34 @@ emperumAn, mercifully resting in the deep ocean, being kESava who is the creator
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *madandhaiyar vAzhththalum …* – As the consorts of the dhEvathAs
-  praised the SrIvaishNavas, the groups of maruths and vasus.
-- *thodarndhu engum* – Going wherever they could, beyond their own
-  boundaries.
-- *thOththiram sollinar* – Praised. As they can travel from one world to
-  another within a moment, and as they were not satisfied with praising
-  them \[SrIvaishNavas\] within their boundaries, they followed them and
-  praised them. Why are the SrIvaishNavas travelling swiftly? This is
-  due to their remaining as said in thiruviruththam 47 “*kaNNan viNNUr
-  thozhavE sariginRana sangam*” (My bangles are slipping due to having
-  the desire to worship paramapadham which is the abode of krishNa),
-  [thiruvAimozhi
-  5.9.6](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-6-kanbadhu/)
-  “*kANbadhengyAnRukolO*” (When will the day of seeing him (arrive)?),
-  [thiruvAimozhi
-  9.3.7](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-7-agam-ser/)
-  “*mAga vaigundham kANbadhaRken manam EgameNNum*” (my heart without any
-  difference between night and day desired in a singular manner to see
-  SrIvaikuNtam which is the residence of such emperumAn) and
-  [thiruvAimozhi
-  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
-  “*udan kUduvadhu engyAnRukolO*” (When will I become part of the
-  assemblies of nithyasUris?), and since they understand the thought of
-  emperumAn who said in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam
-  kshaNamapi vinAthAm asithEkshaNAm*” (SrI rAma says – I will not
-  survive even for a moment without seeing sIthA who has dark eyes).
-- *thodu kadal kidandha* – emperumAn who has paramapadham as his royal
-  assembly, leaving that, arrived and mercifully rested in
-  thiruppARkadal (milky ocean) to show his presence to brahmA et al.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *madandhaiyar vAzhththalum …* – As the consorts of the dhEvathAs praised the SrIvaishNavas, the groups of maruths and vasus.
+- *thodarndhu engum* – Going wherever they could, beyond their own boundaries.
+- *thOththiram sollinar* – Praised. As they can travel from one world to another within a moment, and as they were not satisfied with praising them \[SrIvaishNavas\] within their boundaries, they followed them and praised them. Why are the SrIvaishNavas travelling swiftly? This is due to their remaining as said in thiruviruththam 47 “*kaNNan viNNUr thozhavE sariginRana sangam*” (My bangles are slipping due to having the desire to worship paramapadham which is the abode of krishNa), thiruvAimozhi 5.9.6 “*kANbadhengyAnRukolO*” (When will the day of seeing him (arrive)?), thiruvAimozhi 9.3.7 “*mAga vaigundham kANbadhaRken manam EgameNNum*” (my heart without any difference between night and day desired in a singular manner to see SrIvaikuNtam which is the residence of such emperumAn) and thiruvAimozhi 2.3.10 “*udan kUduvadhu engyAnRukolO*” (When will I become part of the assemblies of nithyasUris?), and since they understand the thought of emperumAn who said in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam kshaNamapi vinAthAm asithEkshaNAm*” (SrI rAma says – I will not survive even for a moment without seeing sIthA who has dark eyes).
+- *thodu kadal kidandha* – emperumAn who has paramapadham as his royal assembly, leaving that, arrived and mercifully rested in thiruppARkadal (milky ocean) to show his presence to brahmA et al.
 - *thodu kadal* – The ocean which was dug; deep ocean.
-- *em kEsavan …* – emperumAn who incarnated as krishNa for the sake of
-  his devotees and protected them.
+- *em kEsavan …* – emperumAn who incarnated as krishNa for the sake of his devotees and protected them.
 
 To ensure that those who are subsequent to his incarnation, do not miss out, one who is mercifully resting in thirukkudandhai,
 
-- *em kOvalan* – krishNa himself has come and is mercifully resting in
-  thirukkudandhai. maruths and vasus praise the SrIvaishNavas saying
-  that they are the results of emperumAn’s efforts.
-- *kiLar oLi maNi mudi* – The divine crown which is very radiant and
-  which reveals his supremacy over all. The dhEvathAs are showing
-  reverence towards the SrIvaishNavas considering that they have fully
-  submitted themselves along with their descendants, having been won
-  over by emperumAn’s simplicity in mercifully resting in
-  thirukkudandhai.
+- *em kOvalan* – krishNa himself has come and is mercifully resting in thirukkudandhai. maruths and vasus praise the SrIvaishNavas saying that they are the results of emperumAn’s efforts.
+- *kiLar oLi maNi mudi* – The divine crown which is very radiant and which reveals his supremacy over all. The dhEvathAs are showing reverence towards the SrIvaishNavas considering that they have fully submitted themselves along with their descendants, having been won over by emperumAn’s simplicity in mercifully resting in thirukkudandhai.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Groups of maruthas and vasus even crossed their boundaries, went as far as they could and praised the SrIvaishNavas”.
+Seventh pAsuram. AzhwAr says “Groups of maruthas and vasus even crossed their boundaries, went as far as they could and praised the SrIvaishNavas”.
 
 *madandhaiyar vAzhththalum marudharum vasukkaLum*  
 *thodarndhu engum thOththiram sollinar thodu kadal  

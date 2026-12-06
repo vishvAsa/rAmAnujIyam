@@ -158,25 +158,24 @@ The Āḻvār’s mind having responded to his appeal exceedingly well, he now d
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased thinking about how his mind meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s activities and becomes weak, as he prayed.
+In the sixth pAsuram, AzhwAr becomes pleased thinking about how his mind meditates upon emperumAn‘s activities and becomes weak, as he prayed.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -206,58 +205,28 @@ udaivadhum – is breaking
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) embraces the shoulders of lakshmi who has high family heritage of residing in lotus, who is youthful and whose shoulders are decorated with ornaments;  he engages in cruel battles which are difficult to face by asuras; he churned the ocean in the ocean; my heart is breaking in a singular manner for such emperumAn only.
+emperumAn embraces the shoulders of lakshmi who has high family heritage of residing in lotus, who is youthful and whose shoulders are decorated with ornaments;  he engages in cruel battles which are difficult to face by asuras; he churned the ocean in the ocean; my heart is breaking in a singular manner for such emperumAn only.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *adaivadhum aNiyAr malar mangai thOL* – To embrace the beautiful
-  divine shoulder of periya pirAttiyAr. Even if assumes viSvarUpam
-  (universal form), he cannot move beyond her shoulder \[in other words,
-  he is not superior to the beauty of pirAtti’s shoulders\].
-- *aNiyAr malar mangai* –  He would embrace the shoulder of periya
-  pirAttiyAr as said in thiruvAimozhi 10.10.2 “*mArvaththu mAlai*”
-  (garland on his chest); she will remain the ornament for his divine
-  chest, without any shortcoming in enjoyability.
-- *midaivadhum asurarkku vem pOrgaL* – This is the offering he gives to
-  make her embrace him. She embraces as said in SrI rAmAyaNam AraNya
-  kANdam 30.40 “*bharthAram parishasvajE”* (tightly embraced her
-  husband) \[after killing the rAkshasas\]. Also said as – he engages in
-  cruel battles with the enemies of his devotees; also said as – he is
-  constantly thinking about the ways to annihilate them.
-- *kadaivadhum kadaluL amudham* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  churning the ocean for the benefit of those who see worldly benefits”
-  or “he churned the ocean to get periya pirAttiyAr for himself”. AzhwAr
-  explained how emperumAn embraces pirAtti, the offering given for that
-  and the efforts he takes up to attain her. These are the reasons for
-  AzhwAr’s heart-break.
-- *en manam …* – My heart becomes broken in a singular manner for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  has such activities. As he churned the snow \[milk\] ocean, his heart
-  started breaking apart. A very skillful person, while trying to grab
-  the wealth of a cowardly person, would first grab the wealth of a
-  brave person by force, which will make the cowardly person  hand over
-  his wealth voluntarily; similarly, as emperumAn placed a pestle in the
-  middle of the ocean, which is a huge entity and grabbed its life
-  \[nectar\],
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s divine
-  heart started breaking.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adaivadhum aNiyAr malar mangai thOL* – To embrace the beautiful divine shoulder of periya pirAttiyAr. Even if assumes viSvarUpam (universal form), he cannot move beyond her shoulder \[in other words, he is not superior to the beauty of pirAtti’s shoulders\].
+- *aNiyAr malar mangai* –  He would embrace the shoulder of periya pirAttiyAr as said in thiruvAimozhi 10.10.2 “*mArvaththu mAlai*” (garland on his chest); she will remain the ornament for his divine chest, without any shortcoming in enjoyability.
+- *midaivadhum asurarkku vem pOrgaL* – This is the offering he gives to make her embrace him. She embraces as said in SrI rAmAyaNam AraNya kANdam 30.40 “*bharthAram parishasvajE”* (tightly embraced her husband) \[after killing the rAkshasas\]. Also said as – he engages in cruel battles with the enemies of his devotees; also said as – he is constantly thinking about the ways to annihilate them.
+- *kadaivadhum kadaluL amudham* – AzhwAr is saying “emperumAn is churning the ocean for the benefit of those who see worldly benefits” or “he churned the ocean to get periya pirAttiyAr for himself”. AzhwAr explained how emperumAn embraces pirAtti, the offering given for that and the efforts he takes up to attain her. These are the reasons for AzhwAr’s heart-break.
+- *en manam …* – My heart becomes broken in a singular manner for emperumAn who has such activities. As he churned the snow \[milk\] ocean, his heart started breaking apart. A very skillful person, while trying to grab the wealth of a cowardly person, would first grab the wealth of a brave person by force, which will make the cowardly person  hand over his wealth voluntarily; similarly, as emperumAn placed a pestle in the middle of the ocean, which is a huge entity and grabbed its life \[nectar\], AzhwAr‘s divine heart started breaking.
 </details>
 </details>
 </details>

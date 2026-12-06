@@ -178,25 +178,24 @@ The Lord, lovingly worshipped by vast multitudes in Heaven and the pious brahmin
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has many qualified persons to enjoy him, now he entered me; henceforth he is my all types of enjoyment”.
+In the eighth pAsuram, AzhwAr says “While emperumAn has many qualified persons to enjoy him, now he entered me; henceforth he is my all types of enjoyment”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the greatness of being the lord of both spiritual and material realms, entered my heart and allowed me to enjoy all types of relationships with him”.
+Subsequently, AzhwAr says “emperumAn who is having the greatness of being the lord of both spiritual and material realms, entered my heart and allowed me to enjoy all types of relationships with him”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the lord of spiritual and material realms pursued me with great intent and entered my heart; like nithyasUris, I too, giving up this material realm, am trying to hold on to him as all my relationships”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. AzhwAr says “emperumAn who is the lord of spiritual and material realms pursued me with great intent and entered my heart; like nithyasUris, I too, giving up this material realm, am trying to hold on to him as all my relationships”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,66 +230,40 @@ AvAr – becomes;
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, is enjoyed with full focus by being ananyaprayOjana by the nithyasUris of the spiritual realm, who are superior in all manners and the bhAgavathas radiantly natured due to their knowledge about bhagavAn, love towards bhagavAn etc., in this material realm; such emperumAn, now approaching me in a friendly manner and only considering my subordinate relationship with him, became well settled in my heart; subsequently, for me, he only becomes damsels with beautiful eyes, great wealth, sons with very good qualities, mother and father who are considered great due to their priyam and hitham. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) Implies, whatever joy one may get from these persons, AzhwAr will get the same joy from emperumAn.
+emperumAn who is greater than all, is enjoyed with full focus by being ananyaprayOjana by the nithyasUris of the spiritual realm, who are superior in all manners and the bhAgavathas radiantly natured due to their knowledge about bhagavAn, love towards bhagavAn etc., in this material realm; such emperumAn, now approaching me in a friendly manner and only considering my subordinate relationship with him, became well settled in my heart; subsequently, for me, he only becomes damsels with beautiful eyes, great wealth, sons with very good qualities, mother and father who are considered great due to their priyam and hitham. AzhwAr Implies, whatever joy one may get from these persons, AzhwAr will get the same joy from emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *mElAth thEvargaLum* – nithyasUris.
-- *nilath thEvarum* – SrIvaishNavas who are known as bhUsuras (the
-  celestial beings of this earth).
-- *mEvith thozhum mAlAr* – Just as iLaiya perumAL (lakshmaNa) and
-  monkeys which do not know to distinguish between left and right hands,
-  served
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  together, emperumAn, who is greater than all, is served by the
-  residents of both spiritual and material realms together.
-- *ina nAL* – Now. While I was unaware in the previous moment, now, I
-  see the dawn.
+- *nilath thEvarum* – SrIvaishNavas who are known as bhUsuras (the celestial beings of this earth).
+- *mEvith thozhum mAlAr* – Just as iLaiya perumAL (lakshmaNa) and monkeys which do not know to distinguish between left and right hands, served emperumAn together, emperumAn, who is greater than all, is served by the residents of both spiritual and material realms together.
+- *ina nAL* – Now. While I was unaware in the previous moment, now, I see the dawn.
 
-When asked “what is the reason for his arrival?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “what is the reason for his arrival?”, AzhwAr says,
 
-- *adiyEn* – He came due to the relationship which is not possible to be
-  severed.
+- *adiyEn* – He came due to the relationship which is not possible to be severed.
 
-When asked “what did he do after coming?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “what did he do after coming?”, AzhwAr says,
 
-- *manaththE manninAr* – As said in mUnRAm thiruvanthAdhi 3
-  “*manaththuLLAn mA kadal nIruLLAn malarAL thanaththuLLAn*“,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  resides in the heart of great yOgis, milky ocean and the divine bosom
-  of [periya
-  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
-  became well settled in my heart, me who am a nithyasamsAri (eternally
-  suffering soul).
+- *manaththE manninAr* – As said in mUnRAm thiruvanthAdhi 3 “*manaththuLLAn mA kadal nIruLLAn malarAL thanaththuLLAn*“, emperumAn who resides in the heart of great yOgis, milky ocean and the divine bosom of periya pirAttiyAr, became well settled in my heart, me who am a nithyasamsAri (eternally suffering soul).
 
 When asked “what are you going to do now?”, AzhwAr says “Is there anything other than emperumAn for me to engage in”,
 
-- *sElEy …* – Damsels who can captivate other by their glance, unlimited
-  wealth, well behaved sons, parents who take care of the children even
-  at the cost of their own sufferings – I tried holding on to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  all of these persons.
-- *avarE ini AvArE* – I don’t need to worry about such relationships
-  which cause suffering. subAla upanishath “*mAthA pithA …*” (SrIman
-  nArAyaNa is the mother, father, brother etc). SrI rAmAyaNam ayOdhyA
-  kANdam 58.31 “*aham thAvath …*” (lakshmaNa to sumanthra – I do not
-  consider dhaSaratha chakravarthi as my father. I consider SrI rAma to
-  be my brother, master, all relatives and father).
+- *sElEy …* – Damsels who can captivate other by their glance, unlimited wealth, well behaved sons, parents who take care of the children even at the cost of their own sufferings – I tried holding on to emperumAn as all of these persons.
+- *avarE ini AvArE* – I don’t need to worry about such relationships which cause suffering. subAla upanishath “*mAthA pithA …*” (SrIman nArAyaNa is the mother, father, brother etc). SrI rAmAyaNam ayOdhyA kANdam 58.31 “*aham thAvath …*” (lakshmaNa to sumanthra – I do not consider dhaSaratha chakravarthi as my father. I consider SrI rAma to be my brother, master, all relatives and father).
 </details>
 </details>
 </details>

@@ -183,25 +183,24 @@ His safety in this wicked world and Him I wish to follow.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) would descend in this material realm where people will oppose him without realising his nature and act based on the selfish prayer of some prayOjanAntharaparar (seeker of benefits other than kainkaryam); I am unable to help him during those times”.
+In the third pAsuram, AzhwAr says “emperumAn would descend in this material realm where people will oppose him without realising his nature and act based on the selfish prayer of some prayOjanAntharaparar (seeker of benefits other than kainkaryam); I am unable to help him during those times”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -240,75 +239,33 @@ nAduvan – searching
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not recognising any servitors in this world; there is no one else \[other than lakshmaNa\] to follow him carrying his divine chakra, divine conch, sword and bow; I am not seeing how I can fully worship and serve his divine feet and divine shoulders with my hands; I am searching \[for this opportunity to serve\] everyday.
+emperumAn is not recognising any servitors in this world; there is no one else \[other than lakshmaNa\] to follow him carrying his divine chakra, divine conch, sword and bow; I am not seeing how I can fully worship and serve his divine feet and divine shoulders with my hands; I am searching \[for this opportunity to serve\] everyday.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ALum ALAr* – There is none to care for him in both the realms
-  \[spiritual and material\] as he is focussed on ruling over only one
-  person \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\].
-  nithyasUris are focussed on enjoying bhagavAn and samsAris are
-  focussed on enjoying worldly pleasures.
-- *Azhiyum sangum sumappAr thAm* – The weapons which are like ornaments
-  for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  appear to be heavy mountain for AzhwAr. They appear as weapons for
-  enemies and ornaments for devotees.
-- *thAm* – Should he not care for himself? Aren’t these his specific
-  identities as said in [periya thiruvandhAdhi
-  87](https://divyaprabandham.koyil.org/index.php/2019/02/periya-thiruvandhadhi-87/)
-  “*eppOdhum kai kazhalA nEmiyAn*” (one who has the inseparable chakra
-  in his hand)? Are they heavy for him? They are heavy when he \[who is
-  most tender\] carries them.
-- *vALum villum koNdu* – Would it not be apt if someone like iLaiya
-  perumAL follows him carrying them?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “*ALum ALAr, sumappAr thAm, pin selvAr maRRillai*” so that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  says “Should you who cares for me do that?” and engages him in
-  service.
-- *thALum thOLum* – His divine feet which make beautiful steps will make
-  one become very attracted and sing praises hailing his beautiful walk.
-  It is said in SrI rAmAyaNam AraNya kANdam 11.1 “*agratha: prayayau
-  rAma:*” (SrI rAma walks first). And the shoulders which are swaying.
-- *kaigaLai Ara* – similar to those who say “*vayir**Ara** uNNa*” (to
-  eat to the full satisfaction of the stomach).
-- *thozhak kANEn* – It appears that worshipping and caring are synonyms
-  \[for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\]. I
-  am not getting to worship him. “*nama:*” indicates exclusive existence
-  for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  Saying “*nama:*” represents worshipping \[Hence worshipping is the
-  same as caring for him exclusively\] .
-- *nALum nALum nAduvan* – Meditating upon his loneliness, I will anaylse
-  “what will happen to him” everyday. As the relationship \[between
-  bhagavAn and AthmA\] is eternal, the resulting care toward bhagavAn is
-  also eternal.
-- *adiyEn* – I who am having knowledge about the true nature of the
-  self. I who understand that it is natural for the servitor to bring
-  about glories to the lord.
-- *gyAlaththE* – Am I unnecessarily fearing for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  while being in paramapadham? Why wouldn’t I fear when he is present in
-  this world which has those who shoot brahmAsthram at him, who bind him
-  with the nAgapASam (a type of weapon), who deceitfully invite him to
-  make wrestlers attack him and who offer him a false throne \[which
-  leads to a deep pit\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ALum ALAr* – There is none to care for him in both the realms \[spiritual and material\] as he is focussed on ruling over only one person \[AzhwAr\]. nithyasUris are focussed on enjoying bhagavAn and samsAris are focussed on enjoying worldly pleasures.
+- *Azhiyum sangum sumappAr thAm* – The weapons which are like ornaments for emperumAn, appear to be heavy mountain for AzhwAr. They appear as weapons for enemies and ornaments for devotees.
+- *thAm* – Should he not care for himself? Aren’t these his specific identities as said in periya thiruvandhAdhi 87 “*eppOdhum kai kazhalA nEmiyAn*” (one who has the inseparable chakra in his hand)? Are they heavy for him? They are heavy when he \[who is most tender\] carries them.
+- *vALum villum koNdu* – Would it not be apt if someone like iLaiya perumAL follows him carrying them? AzhwAr is saying “*ALum ALAr, sumappAr thAm, pin selvAr maRRillai*” so that emperumAn says “Should you who cares for me do that?” and engages him in service.
+- *thALum thOLum* – His divine feet which make beautiful steps will make one become very attracted and sing praises hailing his beautiful walk. It is said in SrI rAmAyaNam AraNya kANdam 11.1 “*agratha: prayayau rAma:*” (SrI rAma walks first). And the shoulders which are swaying.
+- *kaigaLai Ara* – similar to those who say “*vayir**Ara** uNNa*” (to eat to the full satisfaction of the stomach).
+- *thozhak kANEn* – It appears that worshipping and caring are synonyms \[for AzhwAr\]. I am not getting to worship him. “*nama:*” indicates exclusive existence for emperumAn. Saying “*nama:*” represents worshipping \[Hence worshipping is the same as caring for him exclusively\] .
+- *nALum nALum nAduvan* – Meditating upon his loneliness, I will anaylse “what will happen to him” everyday. As the relationship \[between bhagavAn and AthmA\] is eternal, the resulting care toward bhagavAn is also eternal.
+- *adiyEn* – I who am having knowledge about the true nature of the self. I who understand that it is natural for the servitor to bring about glories to the lord.
+- *gyAlaththE* – Am I unnecessarily fearing for emperumAn, while being in paramapadham? Why wouldn’t I fear when he is present in this world which has those who shoot brahmAsthram at him, who bind him with the nAgapASam (a type of weapon), who deceitfully invite him to make wrestlers attack him and who offer him a false throne \[which leads to a deep pit\].
 </details>
 </details>
 </details>

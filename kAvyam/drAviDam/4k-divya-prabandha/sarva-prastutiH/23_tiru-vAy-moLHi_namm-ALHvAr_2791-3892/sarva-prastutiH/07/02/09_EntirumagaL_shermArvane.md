@@ -211,25 +211,24 @@ This way of addressing God is indeed very fascinating. Tradition has it that the
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother sees the state of her daughter and says “I am not seeing an end to her suffering”.
+In the ninth pAsuram, parAnguSa nAyaki’s mother sees the state of her daughter and says “I am not seeing an end to her suffering”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently,  [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “I cannot fulfil the desire of my daughter who is captivated by the overwhelming love of you who are the divine consort of lakshmI, bhUdhEvi and nILA dhEvi”.
+Subsequently,  parAnguSa nAyaki’s mother says “I cannot fulfil the desire of my daughter who is captivated by the overwhelming love of you who are the divine consort of lakshmI, bhUdhEvi and nILA dhEvi”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -281,96 +280,32 @@ My daughter says “Oh one who is having the divine chest which is the desirable
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *en thirumagaL sEr mArbanE ennum* – She is asking “Am I losing my
-  result due to lack of purushakAram \[pirAtti as the one who recommends
-  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  for us\]?” Here, the “en” (my) is not meant for viSishta (entity) but
-  on viSEshaNa (attribute); that is, it is meant for thirumagaL
-  (pirAtti) and not for mArban (one who holds her on his chest).
-  [ananthAzhwAn](http://acharyas.koyil.org/index.php/ananthazhwan/)
-  named his daughter “*en thirumagaL*“. bhattar prayed to perumAL
-  “consider me in your divine heart as one who came along with pirAtti
-  as sthrI dhanam (a servant maid who is gifted along during marriage);
-  I too will think about you as ‘he (emperumAn) is dear to our
-  nAychchiyAr’ and hence we should think that you are ‘*azhagiya
-  maNavALap perumAL*‘ (the lord who is the most beautiful bride groom)”.
-- *sEr mArbanE* – In the rahasyam \[secret [dhvaya mahA
-  manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\],
-  this indicates the nithya yOgam \[“math” which indicates their eternal
-  togetherness\]; only if she separates for a moment, is there a  reason
-  for the delay in my result? It was mercifully said
-  “[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
-  called [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) to
-  hear from him some pAsurams which he could recite in front of perumAL
-  subsequently; he was eating when nanjIyar starts reciting this decad;
-  while reciting this pAsuram, nanjIyar mercifully recited ‘*en
-  thirumagaL sEr mArbanE ennum ennuadai AviyE ennum’* without any break
-  in between; hearing that, bhattar stopped eating, cried out
-  ‘SrIranganAtha’ and mercifully lay down on the mattress” \[When
-  recited together, it implies that [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s life
-  sustaining entity is SrIman nArAyaNan, instead of seeing the two
-  phrases independent of each other. bhattar becomes overwhelmed in
-  emotions thinking about how nanjIyar presented the subtle truth in his
-  recital\]. nanjIyar mercifully said “I became frightened seeing
-  bhattar’s state, wondering if he attained the divine feet of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
-- *ennudai AviyE ennum* – For AzhwAr, the vital air is not the
-  sustaining force but the divine couple. Oh one who remains my
-  sustaining life, being the one who is having SrI mahAlakshmi on your
-  chest!
-- *nin …* – Isn’t it natural for you to even transform your stature to
-  fulfil the desire of your beloved one? Can you gain acceptance of SrI
-  bhUmip pirAtti, only by caring for her wealth? “*thiru*” in “*thiru
-  eyiRu*” indicates the beauty of your tusk.
-- *idandhu nI koNda* – The one you dug out and accepted. Oh one who is
-  dear to SrI bhUmip pirAtti!
-- *anRu …* – Could you, who helped long ago, not help now? Here “*anRu*”
-  indicates the \[helpless and loving\] state of nappinnaip pirAtti. Not
-  one or two, but embracing all the seven bulls. Since it \[winning over
-  them\] is the means to attain her, he feels embracing the bulls to be
-  embracing her divine bosom. uru – thunder, implying that they roared
-  like thunder. uru – pride, implying that they appeared to be
-  embodiment of pride.
-- *Ay magaL anbanE ennum* – She is saying “How will you get the
-  acceptance of my lady lords if you abandon me?”
-- *then thiruvarangam kOyil koNdAnE* – Oh one who is having the SrIranga
-  kshEthram which is the best in southern direction, as your abode! Is
-  there the shortcoming of his not presenting himself during the
-  incident of killing the seven bulls? Unlike \[vibhava\] avathArams,
-  aren’t you residing eternally here to help those who are here after
-  the period of incarnations? He accepted this abode of SrIrangam not
-  have to say as in mahAbhAratham “*gathas svam sthAnam uththamam*” (He
-  reached his own ultimate abode).
-- *theLigilEn* … – When there is no shortcoming there \[i.e. eternally
-  residing in SrIrangam\], there should be clarity that “the result will
-  not be missed”, but I am unable to have that clarity. When you
-  practically demonstrate the statement in [SrI bhagavath gIthA
-  18.66](http://githa.koyil.org/index.php/18-66/) “*mA Sucha:*” (do not
-  worry) by reclining here, should I not remain as said in SrI bhagavath
-  gIthA 18.73 “*sthithO’smi gathasandhEha:*” (being freed from doubts, I
-  am standing firm, with realisation of truth)? But I am unable to do
-  so.  I am unable to give a solution for her. Shall we be satisfied
-  with the realisation, while her state is such?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en thirumagaL sEr mArbanE ennum* – She is asking “Am I losing my result due to lack of purushakAram \[pirAtti as the one who recommends to emperumAn for us\]?” Here, the “en” (my) is not meant for viSishta (entity) but on viSEshaNa (attribute); that is, it is meant for thirumagaL (pirAtti) and not for mArban (one who holds her on his chest). ananthAzhwAn named his daughter “*en thirumagaL*“. bhattar prayed to perumAL “consider me in your divine heart as one who came along with pirAtti as sthrI dhanam (a servant maid who is gifted along during marriage); I too will think about you as ‘he (emperumAn) is dear to our nAychchiyAr’ and hence we should think that you are ‘*azhagiya maNavALap perumAL*‘ (the lord who is the most beautiful bride groom)”.
+- *sEr mArbanE* – In the rahasyam \[secret [dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\], this indicates the nithya yOgam \[“math” which indicates their eternal togetherness\]; only if she separates for a moment, is there a  reason for the delay in my result? It was mercifully said “bhattar called nanjIyar to hear from him some pAsurams which he could recite in front of perumAL subsequently; he was eating when nanjIyar starts reciting this decad; while reciting this pAsuram, nanjIyar mercifully recited ‘*en thirumagaL sEr mArbanE ennum ennuadai AviyE ennum’* without any break in between; hearing that, bhattar stopped eating, cried out ‘SrIranganAtha’ and mercifully lay down on the mattress” \[When recited together, it implies that parAnguSa nAyaki‘s life sustaining entity is SrIman nArAyaNan, instead of seeing the two phrases independent of each other. bhattar becomes overwhelmed in emotions thinking about how nanjIyar presented the subtle truth in his recital\]. nanjIyar mercifully said “I became frightened seeing bhattar’s state, wondering if he attained the divine feet of bhagavAn“.
+- *ennudai AviyE ennum* – For AzhwAr, the vital air is not the sustaining force but the divine couple. Oh one who remains my sustaining life, being the one who is having SrI mahAlakshmi on your chest!
+- *nin …* – Isn’t it natural for you to even transform your stature to fulfil the desire of your beloved one? Can you gain acceptance of SrI bhUmip pirAtti, only by caring for her wealth? “*thiru*” in “*thiru eyiRu*” indicates the beauty of your tusk.
+- *idandhu nI koNda* – The one you dug out and accepted. Oh one who is dear to SrI bhUmip pirAtti!
+- *anRu …* – Could you, who helped long ago, not help now? Here “*anRu*” indicates the \[helpless and loving\] state of nappinnaip pirAtti. Not one or two, but embracing all the seven bulls. Since it \[winning over them\] is the means to attain her, he feels embracing the bulls to be embracing her divine bosom. uru – thunder, implying that they roared like thunder. uru – pride, implying that they appeared to be embodiment of pride.
+- *Ay magaL anbanE ennum* – She is saying “How will you get the acceptance of my lady lords if you abandon me?”
+- *then thiruvarangam kOyil koNdAnE* – Oh one who is having the SrIranga kshEthram which is the best in southern direction, as your abode! Is there the shortcoming of his not presenting himself during the incident of killing the seven bulls? Unlike \[vibhava\] avathArams, aren’t you residing eternally here to help those who are here after the period of incarnations? He accepted this abode of SrIrangam not have to say as in mahAbhAratham “*gathas svam sthAnam uththamam*” (He reached his own ultimate abode).
+- *theLigilEn* … – When there is no shortcoming there \[i.e. eternally residing in SrIrangam\], there should be clarity that “the result will not be missed”, but I am unable to have that clarity. When you practically demonstrate the statement in SrI bhagavath gIthA 18.66 “*mA Sucha:*” (do not worry) by reclining here, should I not remain as said in SrI bhagavath gIthA 18.73 “*sthithO’smi gathasandhEha:*” (being freed from doubts, I am standing firm, with realisation of truth)? But I am unable to do so.  I am unable to give a solution for her. Shall we be satisfied with the realisation, while her state is such?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “I cannot fulfil the desire of my daughter who is captivated by the overwhelming love of you who are the divine consort of lakshmI, bhUdhEvi and nILA dhEvi”.
+Ninth pAsuram. parAnguSa nAyaki’s mother says “I cannot fulfil the desire of my daughter who is captivated by the overwhelming love of you who are the divine consort of lakshmI, bhUdhEvi and nILA dhEvi”.
 
 *en thirumagaL sEr mArbanE! ennum ennudai AviyE! ennum*  
 *nin thiruveyiRRAl idandhu nI koNda nilamagaL kELvanE! ennum*  

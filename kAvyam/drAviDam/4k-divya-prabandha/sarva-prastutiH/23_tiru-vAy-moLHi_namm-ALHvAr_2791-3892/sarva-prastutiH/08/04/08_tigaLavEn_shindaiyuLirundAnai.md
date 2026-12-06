@@ -175,25 +175,24 @@ Him I hardly know how unto my heart’s fill I can laud.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “In this manner having immersed in the beauty and qualities of the young cowherd I enjoyed, I don’t know how to praise him”.
+In the eighth pAsuram, AzhwAr says “In this manner having immersed in the beauty and qualities of the young cowherd I enjoyed, I don’t know how to praise him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,50 +235,27 @@ emperumAn is residing in my heart to be radiant and is residing on the banks of 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thigazha en sindhai uL irundhAnai* – This is also a reason for
-  AzhwAr’s eradication of fear. The presence of emperumAn in his heart
-  is like being present in a well fortified area. Fear of emperumAn
-  being inside the heart of unfavourable ones is also eradicated;
-  AzhwArs are of the nature to say as in periya thirumozhi 7.2.7 “*inip
-  pOyp piRar oruvar vannenjam pukkirukka ottEn vaLaiththu vaiththEn*” (I
-  have completely surrounded you so that you cannot go to the hard heart
-  of anyone else now).
-- *sezhu nilath thEvar …* – Distinguished vaishNavas who are experts in
-  four vEdhams, and who are divine personalities in this material world.
-  emnperumAn is residing on the banks of thiruchchiRRARu in
-  thiruchchengunRUr, where such vaishNavas are standing in every
-  direction and praising him by joining their palms. Residing in the
-  fortified town which is not accessible for the unfavourable ones.
-- *pugar koL …* – Being the refuge for dhEvas such as brahmA et al, who
-  have the radiance of being the refuge for everyone else, when they are
-  in danger themselves.
-- *asurar vankaiyar vem kURRai* – For the demons who have strong arms,
-  he is like cruel death personified, as in *andhagan thaNNIr* (he is so
-  cruel that he makes a cruel destroyer feel like cool water).
-- *pugazhum ARu aRiyEn* – There is no shortcoming in him and I don’t
-  know the way in which I can praise him and feel fulfilled; at the same
-  time, I cannot desist from praising him as well;
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thigazha en sindhai uL irundhAnai* – This is also a reason for AzhwAr’s eradication of fear. The presence of emperumAn in his heart is like being present in a well fortified area. Fear of emperumAn being inside the heart of unfavourable ones is also eradicated; AzhwArs are of the nature to say as in periya thirumozhi 7.2.7 “*inip pOyp piRar oruvar vannenjam pukkirukka ottEn vaLaiththu vaiththEn*” (I have completely surrounded you so that you cannot go to the hard heart of anyone else now).
+- *sezhu nilath thEvar …* – Distinguished vaishNavas who are experts in four vEdhams, and who are divine personalities in this material world. emnperumAn is residing on the banks of thiruchchiRRARu in thiruchchengunRUr, where such vaishNavas are standing in every direction and praising him by joining their palms. Residing in the fortified town which is not accessible for the unfavourable ones.
+- *pugar koL …* – Being the refuge for dhEvas such as brahmA et al, who have the radiance of being the refuge for everyone else, when they are in danger themselves.
+- *asurar vankaiyar vem kURRai* – For the demons who have strong arms, he is like cruel death personified, as in *andhagan thaNNIr* (he is so cruel that he makes a cruel destroyer feel like cool water).
+- *pugazhum ARu aRiyEn* – There is no shortcoming in him and I don’t know the way in which I can praise him and feel fulfilled; at the same time, I cannot desist from praising him as well;
 
 When asked “so what can be done?” AzhwAr says
 
-- *porundhu …* – I can only say collectively that he is the one who
-  engages in creation etc of the universe which is subservient to him; I
-  cannot individually highlight each aspect completely. I can only
-  briefly explain about him.
+- *porundhu …* – I can only say collectively that he is the one who engages in creation etc of the universe which is subservient to him; I cannot individually highlight each aspect completely. I can only briefly explain about him.
 </details>
 </details>
 </details>

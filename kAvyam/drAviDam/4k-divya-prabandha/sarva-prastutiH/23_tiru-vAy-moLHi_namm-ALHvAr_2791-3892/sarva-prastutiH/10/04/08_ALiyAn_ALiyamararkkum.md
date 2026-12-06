@@ -176,25 +176,24 @@ Let me hail indeed this state of affairs.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Enjoy him” to his heart and seeing that the heart became pleased about it, he praises it and says “Oh heart! Enjoy him continuously”.
+In the eighth pAsuram, AzhwAr says “Enjoy him” to his heart and seeing that the heart became pleased about it, he praises it and says “Oh heart! Enjoy him continuously”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,88 +227,30 @@ emperumAn who is having divine chakra, whose greatness is beyond the deep-nature
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *AzhiyAn* – One who has the divine chakra which highlights that he is
-  sarvESvara (supreme lord).
-- *Azhi …* – One who remains the controller of the svarUpa (nature),
-  sthithi (existence) etc of deep natured nithyasUris as in the case of
-  that thiruvAzhi AzhwAn (chakkaraththAzhwAr).
-- *UzhiyAn* – One who remains in paramapadham along with the nithyasUris
-  in the great assembly. When all the effectual entities here \[in
-  samsAram\] become annihilated and when only time remains, he appears.
-- *Uzhi padaiththAn* – He created all entities starting with time by his
-  sankalpam as said in thaithtirIya upanishath “*bahu syAm*” (let me
-  become many).
-- *nirai mEyththAn* – In this manner, he created all entities, and then
-  incarnated as if someone else created him, would protect the cows. He
-  protected the cows which do not know how to protect themselves and
-  which do not reject his protection.
-- *pAzhi am thOLAl* – As he keeps protecting the cows, indhra rained
-  hail due to anger caused by hunger; he protected them by lifting the
-  gOvardhan mountain. pAzhi – strength, being spacious. AzhwAr is
-  talking about the strength of emperumAn’s shoulders wherein one can
-  take shelter and remain fearless as if being inside a fort while
-  everyone outside is suffering; alternatively, AzhwAr is talking about
-  emperumAn’s urge for protection where even after the five lakh
-  families taking shelter under his shoulders, there is more space not
-  just for thiruvAyppAdi (SrI gOkulam) but ten such gOkulams; As said in
-  SrI rAmAyaNam sundhara kANdam 34.31 “*bAhuchchAyAm avashtabdha: yasya
-  lOkO mahAthmana:”* (Under the divine shoulders of mahAthmA SrI rAma,
-  all the world has taken shelter), those who have taken shelter are
-  small in number in comparison to the shade available there.
-- *am thOL* – Beautiful shoulder. His shoulder’s beauty is such that one
-  will start performing mangaLASAsanam (wishing well) as said in
-  thiruppallANdu 1 “*thiNdOL maNivaNNA un sEvadich chevvi thirukkAppu*”
-  (Oh one who is having complexion of a gem and strong shoulders! Let
-  your reddish, fresh feet be protected”; *sundharath thOL* (beautiful
-  shoulder).
-- *pAdhangaL* – The divine feet of the one who lifted gOvardhana
-  mountain and protected.
-- *vAzhi* – In between, AzhwAr is performing mangaLASAsanam to his own
-  heart so that it understands the principle which will be explained
-  subsequently. Just as it is said in SrI rAmAyaNam AraNya kANdam 67-15
-  “*yAmOshadhimivAyushman anvEshasi mahAvanE*” (May you live long!
-  Whosoever you are searching for, just like looking for a rare medicine
-  in a huge forest, that (sIthA) dhEvi and my life have both been
-  usurped by rAvaNa), AzhwAr is saying “let this abundance always remain
-  with you”.
-- *en nenjE* – Everywhere else, the manas (heart) which is subservient
-  to AthmA is pulling the AthmA away, but you, my heart, are following
-  my ways! For everyone else, the heart which is one of the faculties
-  for the AthmA is leading to bondage. Unlike that, you who are
-  following my ways and are leading me to liberation!
-- *maRavAdhu* – As you have attained the benefit, do not do what is done
-  in other matters \[remembering first and forgetting later\].
-- *vAzh kaNdAy* – Why should I beg at your feet for your life? I am
-  begging at your feet to make you drink milk \[which is already nice\].
-  If we have to say “live your life without forgetting”, what is the
-  purpose of the attributes highlighted previously \[such as AzhiyAn,
-  amararkkum appAlAn etc\]? \[It is to emphasise that\] One should not
-  go elsewhere and try different means! We should hold on to the one who
-  can be the protector. \[AzhiyAn\] One who has the tool (divine chakra)
-  for protection can only be the protector \[others cannot be\]; \[Azhi
-  amararkkum appAlAn\] only the one who is controller, for the nature,
-  existence etc, of those who have no other expectation can be the
-  protector; \[UzhiyAn\] for the one who exists sometimes and does not
-  exist at other times, one who always exists can only be the protector;
-  \[Uzhi padaiththAn\] one who created all of these when they did not
-  exist can only be the protector; \[nirai mEyththAn\] after having
-  created, one who protects even those who have no ability in protecting
-  themselves, can only be the protector; knowing all of these, see if
-  you can forget him!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AzhiyAn* – One who has the divine chakra which highlights that he is sarvESvara (supreme lord).
+- *Azhi …* – One who remains the controller of the svarUpa (nature), sthithi (existence) etc of deep natured nithyasUris as in the case of that thiruvAzhi AzhwAn (chakkaraththAzhwAr).
+- *UzhiyAn* – One who remains in paramapadham along with the nithyasUris in the great assembly. When all the effectual entities here \[in samsAram\] become annihilated and when only time remains, he appears.
+- *Uzhi padaiththAn* – He created all entities starting with time by his sankalpam as said in thaithtirIya upanishath “*bahu syAm*” (let me become many).
+- *nirai mEyththAn* – In this manner, he created all entities, and then incarnated as if someone else created him, would protect the cows. He protected the cows which do not know how to protect themselves and which do not reject his protection.
+- *pAzhi am thOLAl* – As he keeps protecting the cows, indhra rained hail due to anger caused by hunger; he protected them by lifting the gOvardhan mountain. pAzhi – strength, being spacious. AzhwAr is talking about the strength of emperumAn’s shoulders wherein one can take shelter and remain fearless as if being inside a fort while everyone outside is suffering; alternatively, AzhwAr is talking about emperumAn’s urge for protection where even after the five lakh families taking shelter under his shoulders, there is more space not just for thiruvAyppAdi (SrI gOkulam) but ten such gOkulams; As said in SrI rAmAyaNam sundhara kANdam 34.31 “*bAhuchchAyAm avashtabdha: yasya lOkO mahAthmana:”* (Under the divine shoulders of mahAthmA SrI rAma, all the world has taken shelter), those who have taken shelter are small in number in comparison to the shade available there.
+- *am thOL* – Beautiful shoulder. His shoulder’s beauty is such that one will start performing mangaLASAsanam (wishing well) as said in thiruppallANdu 1 “*thiNdOL maNivaNNA un sEvadich chevvi thirukkAppu*” (Oh one who is having complexion of a gem and strong shoulders! Let your reddish, fresh feet be protected”; *sundharath thOL* (beautiful shoulder).
+- *pAdhangaL* – The divine feet of the one who lifted gOvardhana mountain and protected.
+- *vAzhi* – In between, AzhwAr is performing mangaLASAsanam to his own heart so that it understands the principle which will be explained subsequently. Just as it is said in SrI rAmAyaNam AraNya kANdam 67-15 “*yAmOshadhimivAyushman anvEshasi mahAvanE*” (May you live long! Whosoever you are searching for, just like looking for a rare medicine in a huge forest, that (sIthA) dhEvi and my life have both been usurped by rAvaNa), AzhwAr is saying “let this abundance always remain with you”.
+- *en nenjE* – Everywhere else, the manas (heart) which is subservient to AthmA is pulling the AthmA away, but you, my heart, are following my ways! For everyone else, the heart which is one of the faculties for the AthmA is leading to bondage. Unlike that, you who are following my ways and are leading me to liberation!
+- *maRavAdhu* – As you have attained the benefit, do not do what is done in other matters \[remembering first and forgetting later\].
+- *vAzh kaNdAy* – Why should I beg at your feet for your life? I am begging at your feet to make you drink milk \[which is already nice\]. If we have to say “live your life without forgetting”, what is the purpose of the attributes highlighted previously \[such as AzhiyAn, amararkkum appAlAn etc\]? \[It is to emphasise that\] One should not go elsewhere and try different means! We should hold on to the one who can be the protector. \[AzhiyAn\] One who has the tool (divine chakra) for protection can only be the protector \[others cannot be\]; \[Azhi amararkkum appAlAn\] only the one who is controller, for the nature, existence etc, of those who have no other expectation can be the protector; \[UzhiyAn\] for the one who exists sometimes and does not exist at other times, one who always exists can only be the protector; \[Uzhi padaiththAn\] one who created all of these when they did not exist can only be the protector; \[nirai mEyththAn\] after having created, one who protects even those who have no ability in protecting themselves, can only be the protector; knowing all of these, see if you can forget him!
 </details>
 </details>
 </details>

@@ -182,25 +182,24 @@ The Āḻvār is simply overwhelmed by the Lord’s transcendent glory and, in a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Everytime I hear your qualities and activities, I am becoming weakened; what shall I do?”.
+In the eighth pAsuram, AzhwAr says “Everytime I hear your qualities and activities, I am becoming weakened; what shall I do?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -243,53 +242,25 @@ The way you are reclining with a beautiful divine form, and how four headed brah
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thiru uruvu kidandha ARum* – How he is reclining and resting in the
-  causal ocean with a radiant/attractive form.
-- *koppUzh* … –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  rested in the causal ocean with the intent to engage in creation and
-  when the time was ripe, he created everything. He himself directly
-  created up to the aNdams (universes) and created brahmA in the lotus
-  in his divine navel, being the support for brahmA and subsequently he
-  had brahmA as his support \[that is, being the antharyAmi, in-dwelling
-  super soul of brahmA\], engaged in variegated creation \[creation of
-  various entities such as celestial beings, humans, animals and plants,
-  land masses, oceans etc\]. All these aspects overwhelm
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *thisai mugan karu uL vIRRu irundhu* – Assuming the form of
-  chathurmukha (four-headed) brahmA. As said in vishNu dharmam
-  “*srushtim thatha:karishyAmi thvAmAviSya*” (Oh brahmA! I will enter
-  you and perform creation), and as said in nArAyaNIyam nAmanirvachana
-  adhyAyam “*Ethau dhvau vibhuthaSrEshtau*” (these two namely brahmA and
-  rudhra are best among dhEvathAs), as said in “having this particular
-  throne”
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  assumed the form of brahmA to engage in creation\].
-- *vIRRu irundhu* – Being seated manifesting his greatness due to his
-  opulence. Like a precious gem in a golden box.
-- *padaiththitta karumangaLum* – The activities which were done by
-  emperumAn.
-- *poruvil …* – Every time I hear about the activities which reveal the
-  opulence of yours, who are matchless and distinguished, my heart
-  loosens like a mountain loosening and tears flow like waterfall from
-  my eyes.
-- *en seygEn adiyEnE* – Are you letting me, a parathanthran (one who is
-  totally existing for you) to fulfil my own desires? Or can I engage in
-  any other activity to sustain myself? What shall I do?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiru uruvu kidandha ARum* – How he is reclining and resting in the causal ocean with a radiant/attractive form.
+- *koppUzh* … – emperumAn rested in the causal ocean with the intent to engage in creation and when the time was ripe, he created everything. He himself directly created up to the aNdams (universes) and created brahmA in the lotus in his divine navel, being the support for brahmA and subsequently he had brahmA as his support \[that is, being the antharyAmi, in-dwelling super soul of brahmA\], engaged in variegated creation \[creation of various entities such as celestial beings, humans, animals and plants, land masses, oceans etc\]. All these aspects overwhelm AzhwAr.
+- *thisai mugan karu uL vIRRu irundhu* – Assuming the form of chathurmukha (four-headed) brahmA. As said in vishNu dharmam “*srushtim thatha:karishyAmi thvAmAviSya*” (Oh brahmA! I will enter you and perform creation), and as said in nArAyaNIyam nAmanirvachana adhyAyam “*Ethau dhvau vibhuthaSrEshtau*” (these two namely brahmA and rudhra are best among dhEvathAs), as said in “having this particular throne” \[emperumAn assumed the form of brahmA to engage in creation\].
+- *vIRRu irundhu* – Being seated manifesting his greatness due to his opulence. Like a precious gem in a golden box.
+- *padaiththitta karumangaLum* – The activities which were done by emperumAn.
+- *poruvil …* – Every time I hear about the activities which reveal the opulence of yours, who are matchless and distinguished, my heart loosens like a mountain loosening and tears flow like waterfall from my eyes.
+- *en seygEn adiyEnE* – Are you letting me, a parathanthran (one who is totally existing for you) to fulfil my own desires? Or can I engage in any other activity to sustain myself? What shall I do?
 </details>
 </details>
 </details>

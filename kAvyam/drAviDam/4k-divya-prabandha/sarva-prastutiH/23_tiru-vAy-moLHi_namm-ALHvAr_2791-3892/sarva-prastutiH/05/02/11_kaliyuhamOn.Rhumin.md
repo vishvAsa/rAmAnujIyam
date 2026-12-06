@@ -232,25 +232,24 @@ This Tiruvāymoḻi will cleanse the minds of its chanters thoroughly and fix th
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For those who learned this decad, the defect of considering dhEvathAntharams to be supreme and the defect in mind of seeking out ulterior motives from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), will be gone”.
+In the end, AzhwAr says “For those who learned this decad, the defect of considering dhEvathAntharams to be supreme and the defect in mind of seeking out ulterior motives from emperumAn, will be gone”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the result of this decad which is the removal of all impurities in the heart.
+Subsequently, AzhwAr explains the result of this decad which is the removal of all impurities in the heart.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -274,10 +273,10 @@ kali – abundant
 vayal – having fertile farm lands  
 then – for south direction  
 nan – worthy  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+kurugUr – leader of AzhwArthirunagari  
 kAri – distinguished birth  
 mARan – having distinguished family heritage  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+satakOpan – nammAzhwAr‘s  
 oli – very famous  
 pugazh – speaking about bhagavAn’s qualities  
 Ayiraththu – among the thousand pAsurams  
@@ -289,67 +288,37 @@ aRukkum – will eliminate.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Due to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s bestowing \[of his grace\] for his distinguished servitors, for them to be not affected by the defects of kali yugam, [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having fertile farm lands and is a worthy town for the south direction, \[such nammAzhwAr\] who is having distinguished birth and family heritage, compiled this very famous  decad among the thousand pAsurams which are speaking about bhagavAn’s qualities, and are on krishNa, who is having radiant splendorous form, amazing qualities and activities. For those who meditate upon such decad, the dirt in their heart will be eliminated.
+Due to emperumAn‘s bestowing \[of his grace\] for his distinguished servitors, for them to be not affected by the defects of kali yugam, nammAzhwAr, the leader of AzhwArthirunagari which is having fertile farm lands and is a worthy town for the south direction, \[such nammAzhwAr\] who is having distinguished birth and family heritage, compiled this very famous  decad among the thousand pAsurams which are speaking about bhagavAn’s qualities, and are on krishNa, who is having radiant splendorous form, amazing qualities and activities. For those who meditate upon such decad, the dirt in their heart will be eliminated.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kali yugam onRum inRikkE* – As said in “*kalau krutha yugam thasya*” (For the one who has gOvindha in his heart, kali yugam feels like krutha yugam), emperumAn will grace his servitors so that they are not affected by the defects of kali yugam. The wealth allocated for the kingdom will not be the same as what is allocated for the queen’s private quarters \[even if the kingdom is struggling, the king will ensure proper care for his queen; similarly even though worldly people may be suffering in kali yugam, devotees of emperumAn will not suffer\].
+- *maliyum sudar oLi mUrththi* – His bodily beauty is such that, even if does not show his mercy, we will not leave him \[just for his beauty\]. Since sudar and oLi are synonymous, the abundant nature of his radiance is highlighted by those two words. malidhal means abundance, indicating, emperumAn‘s form is filled with great radiance.
+- *mAyam* … – AzhwAr has sung the glories of krishNa who is having amazing qualities and activities.
+- *kali vayal* … – kali means midukku (pride) and AravAram (joyful noise). This implies a) pUchAram (growth); also implies the noise while planting seeds, cutting the crop, ploughing the field etc. This decad, among the thousand pAsurams which have well known fame, which is mercifully compiled by nammAzhwAr, who is residing in AzhwArthirunagari which has such fertile fields; such decad will eliminate the defects of heart/mind such as having doubt that dhEvathAntharams are supreme; considering other SrIvaishNavas to be equal to oneself, considering “relationship with abhAgavathas” is good and desiring for worldly pleasures.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kali yugam onRum inRikkE* – As said in “*kalau krutha yugam thasya*”
-  (For the one who has gOvindha in his heart, kali yugam feels like
-  krutha yugam),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will grace his servitors so that they are not affected by the defects
-  of kali yugam. The wealth allocated for the kingdom will not be the
-  same as what is allocated for the queen’s private quarters \[even if
-  the kingdom is struggling, the king will ensure proper care for his
-  queen; similarly even though worldly people may be suffering in kali
-  yugam, devotees of emperumAn will not suffer\].
-- *maliyum sudar oLi mUrththi* – His bodily beauty is such that, even if
-  does not show his mercy, we will not leave him \[just for his
-  beauty\]. Since sudar and oLi are synonymous, the abundant nature of
-  his radiance is highlighted by those two words. malidhal means
-  abundance, indicating,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  form is filled with great radiance.
-- *mAyam* … –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has sung the
-  glories of krishNa who is having amazing qualities and activities.
-- *kali vayal* … – kali means midukku (pride) and AravAram (joyful
-  noise). This implies a) pUchAram (growth); also implies the noise
-  while planting seeds, cutting the crop, ploughing the field etc. This
-  decad, among the thousand pAsurams which have well known fame, which
-  is mercifully compiled by
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who is
-  residing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
-  which has such fertile fields; such decad will eliminate the defects
-  of heart/mind such as having doubt that dhEvathAntharams are supreme;
-  considering other SrIvaishNavas to be equal to oneself, considering
-  “relationship with abhAgavathas” is good and desiring for worldly
-  pleasures.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

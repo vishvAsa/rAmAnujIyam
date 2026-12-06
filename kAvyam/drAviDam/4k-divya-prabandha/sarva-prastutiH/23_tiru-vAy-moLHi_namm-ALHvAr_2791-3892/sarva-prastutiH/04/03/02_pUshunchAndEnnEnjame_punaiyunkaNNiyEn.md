@@ -236,25 +236,24 @@ The Āḻvār keeps meditating on the Lord’s resplendent Form and His extraord
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased thinking “my remembrance etc are his angarAga (scented cosmetic) etc”.
+In second pAsuram – AzhwAr becomes pleased thinking “my remembrance etc are his angarAga (scented cosmetic) etc”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For the lord who is sarvaniyanthA (controller of all) and sarvarakshaka (protector of all), my karaNathrayam (three faculties – mind, speech, body) became enjoyable”.
+Subsequently, AzhwAr says “For the lord who is sarvaniyanthA (controller of all) and sarvarakshaka (protector of all), my karaNathrayam (three faculties – mind, speech, body) became enjoyable”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-My remembrance etc which are the effects of faculties became enjoyable tools for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is paripUrNa (complete).
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+My remembrance etc which are the effects of faculties became enjoyable tools for emperumAn who is paripUrNa (complete).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -287,64 +286,43 @@ kai kUppuch cheygaiyE – the anjali (salutation with joined palms)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-For the [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the natural controller, the protector of all since he consumes everything and spits  them out again, and hence my lord, and who has matchless form, my heart is the suitable sandalwood paste; the garland strung with the words which are the result of my speech is the divine garland; only those words make the best garment; my anjali is the ornaments worn by him adding radiance to him.
+For the emperumAn who is the natural controller, the protector of all since he consumes everything and spits  them out again, and hence my lord, and who has matchless form, my heart is the suitable sandalwood paste; the garland strung with the words which are the result of my speech is the divine garland; only those words make the best garment; my anjali is the ornaments worn by him adding radiance to him.
 
-My words becoming silk garment for him implies that they bring completeness to him. My anjali becoming ornaments for him implies that the anjali performed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) by placing his hands on top of his head, becomes radiance to emperumAn as done by the divine crown on his head.
+My words becoming silk garment for him implies that they bring completeness to him. My anjali becoming ornaments for him implies that the anjali performed by AzhwAr by placing his hands on top of his head, becomes radiance to emperumAn as done by the divine crown on his head.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pUsum sAndhu en nenjamE* – After meditating upon the distinguished
-  nature of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine form, and emperumAn’s attachment towards him,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) repeats this
-  sequence \[these were the last few words of previous pAsuram\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pUsum sAndhu en nenjamE* – After meditating upon the distinguished nature of emperumAn‘s divine form, and emperumAn’s attachment towards him, AzhwAr repeats this sequence \[these were the last few words of previous pAsuram\].
 - *punaiyum kaNNi* – Not some inferior garland, but the best garland.
-- *enadhudaiya vAsagam sey mAlaiyE* – He need not specifically say
-  “*vAsagam sey avar \[emperumAn’s\] mAlaiyE*“; whatever belongs to
-  AzhwAr naturally belongs to emperumAn.
-- *vAsagam sey mAlaiyE* – Seems that his words are more fragrant than
-  his heart. sandalwood paste’s fragrance is increased by the presence
-  of fragrant garlands.
-- *vAn pattAdaiyum ahdhE* – The same words are the garments which
-  manifest his supreme masculinity. Since his pA (poems) are of best nUl
-  (double meaning in thamizh – thread as well as SAsthram), they make
-  the best silk garment. He prayed in the beginning itself that his
-  poems should come out as best.
-- *thEsamAna aNikalanum* – the ornaments which bring about radiance to
-  him.
-- *en kai kUppuch cheygaiyE* – His anjali (joined palms) brought about
-  radiance as done by the ornament named chEra pANdiyan \[namperumAL’s
-  unique ornament\].
+- *enadhudaiya vAsagam sey mAlaiyE* – He need not specifically say “*vAsagam sey avar \[emperumAn’s\] mAlaiyE*“; whatever belongs to AzhwAr naturally belongs to emperumAn.
+- *vAsagam sey mAlaiyE* – Seems that his words are more fragrant than his heart. sandalwood paste’s fragrance is increased by the presence of fragrant garlands.
+- *vAn pattAdaiyum ahdhE* – The same words are the garments which manifest his supreme masculinity. Since his pA (poems) are of best nUl (double meaning in thamizh – thread as well as SAsthram), they make the best silk garment. He prayed in the beginning itself that his poems should come out as best.
+- *thEsamAna aNikalanum* – the ornaments which bring about radiance to him.
+- *en kai kUppuch cheygaiyE* – His anjali (joined palms) brought about radiance as done by the ornament named chEra pANdiyan \[namperumAL’s unique ornament\].
 
-Does [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has acquired great radiance through these, have any limitations?
+Does emperumAn who has acquired great radiance through these, have any limitations?
 
 - *Isan* – sarvEsvaran.
 
 Since he is the rakshaka (protector), would he let his belongings suffer?
 
-- *gyAlam uNdumizhndha* – he is the protector in all ways for the jagath
-  (worlds).
+- *gyAlam uNdumizhndha* – he is the protector in all ways for the jagath (worlds).
 - *endhai* – one who enslaved me by showing such protection.
 - *Eka mUrththikku* – for the one who has matchless divine form.
-- *Eka mUrththikku – pUsum sAndhu en nenjamE* – For his divine form
-  which is known as in chAndhOgya upanishath “*sarvagandha:*” (source of
-  all fragrances), would my heart be suitable?
+- *Eka mUrththikku – pUsum sAndhu en nenjamE* – For his divine form which is known as in chAndhOgya upanishath “*sarvagandha:*” (source of all fragrances), would my heart be suitable?
 </details>
 </details>
 </details>

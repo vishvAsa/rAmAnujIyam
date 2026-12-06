@@ -247,25 +247,24 @@ It may be recalled that in the very first pAsuram of this tiruvAimozhi, AzhvAr s
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) searches for good company to share the divine experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s qualities thinking “When will I have my worldly difficulties removed and enter the assembly of nithyaSuris (in paramapadham)?”.
+In the tenth pAsuram – AzhwAr searches for good company to share the divine experience of bhagavAn‘s qualities thinking “When will I have my worldly difficulties removed and enter the assembly of nithyaSuris (in paramapadham)?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram – After saying “*kaLiththEnE*” (enjoyed), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “instead of again being with samsAris (worldly people), when will I enter the assembly of nithyasUris who are leaders for such blissful experience?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram – After saying “*kaLiththEnE*” (enjoyed), AzhwAr says “instead of again being with samsAris (worldly people), when will I enter the assembly of nithyasUris who are leaders for such blissful experience?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -296,69 +295,34 @@ enRu kolO? – When
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-When will I have my worldly joy (on worldly gains) and craving (for such gains when in lack of such gains) and the root cause of those (joy/sorrow) viz. birth, disease, old age and death eliminated? When will I acquire an effulgent form which makes the flame of knowledge shine and become part of the assemblies of nithyasUris with full agreement (with their principles)? These nithyasUris are engaged with eternal servitude and are the devotees of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the great benefactor, who with his greatly radiant disc and conch, protects the sky which gives rain and the earth which sustains itself by that rain.
+When will I have my worldly joy (on worldly gains) and craving (for such gains when in lack of such gains) and the root cause of those (joy/sorrow) viz. birth, disease, old age and death eliminated? When will I acquire an effulgent form which makes the flame of knowledge shine and become part of the assemblies of nithyasUris with full agreement (with their principles)? These nithyasUris are engaged with eternal servitude and are the devotees of emperumAn who is the great benefactor, who with his greatly radiant disc and conch, protects the sky which gives rain and the earth which sustains itself by that rain.
 
-It is implied that for those who have all their hurdles removed and have realised their true nature, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s devotees (nithyasUris) are the goal.
+It is implied that for those who have all their hurdles removed and have realised their true nature, bhagavAn‘s devotees (nithyasUris) are the goal.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaLippum* – joy derived out of enjoying matters other than that which
-  is related to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-- *kavarvum* – the sorrow derived out of craving for such matters when
-  they are not attained
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaLippum* – joy derived out of enjoying matters other than that which is related to bhagavAn
+- *kavarvum* – the sorrow derived out of craving for such matters when they are not attained
 - *aRRu* – eliminating
-- *piRappup piNi mUppu iRappu aRRu* – birth which is the cause for such
-  joy/sorrow; disease which naturally follows birth at each stage of
-  life; old age which occurs when one is thinking “at least we can
-  survive with this disease” and finally the death; eliminating all of
-  these
-- *oLikkoNda sOdhiyamAy* – having infinitely radiant body/form which is
-  fully made of pure goodness unlike the body here which is mixed in
-  sathvam (goodness), rajas (passion) and thamas (ignorance)
-- *udan kUduvadhu enRu kolO* – When will I join (that assembly)? Even
-  after knowing that the assembly of bhAgavathas (devotees) is our goal,
-  here one may hesitate to join the assembly due to ahankAram,
-  mamakAram. But nithyasUris (who have pure forms) are not like that –
-  they always enjoy in groups. When will I jostle in the crowd of such
-  nithyasUris?
-- *thuLikkinRa …* – By nature, sky pours down rain; earth flourishes by
-  that; the spectacular
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  protects these with his divine weapons, just like he protected in the
-  seashore (During SrI rAmAyaNa battle, the monkey army went around the
-  camp of SrI rAma and protected him. When in the night they slept due
-  to fatigue, SrI rAma went around all of them with his bow and arrow
-  and protected them mercifully. So whether awake or sleeping, it is
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is protecting all).
-- *sudar Azhi sangu Endhi aLikkinRa mAyap pirAn* – In paramapadham, his
-  weapons look like ornaments (since there is no use for weapons there);
-  but here in this material realm, they act like weapons.
-- *adiyArgaL kuzhAngaLaiyE* – For such devotee who are won over by such
-  protector, those who are the goal like he himself is, those leaders in
-  (enjoying)
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  qualities, those who are company for *bhOdhayantha:parasparam*
-  ([bhagavath gIthA](http://githa.koyil.org/) 10.9). In the assembly of
-  such devotees. Like a very hungry person saying “When will I get
-  food?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  saying with great desire “When will I join those assemblies?”
+- *piRappup piNi mUppu iRappu aRRu* – birth which is the cause for such joy/sorrow; disease which naturally follows birth at each stage of life; old age which occurs when one is thinking “at least we can survive with this disease” and finally the death; eliminating all of these
+- *oLikkoNda sOdhiyamAy* – having infinitely radiant body/form which is fully made of pure goodness unlike the body here which is mixed in sathvam (goodness), rajas (passion) and thamas (ignorance)
+- *udan kUduvadhu enRu kolO* – When will I join (that assembly)? Even after knowing that the assembly of bhAgavathas (devotees) is our goal, here one may hesitate to join the assembly due to ahankAram, mamakAram. But nithyasUris (who have pure forms) are not like that – they always enjoy in groups. When will I jostle in the crowd of such nithyasUris?
+- *thuLikkinRa …* – By nature, sky pours down rain; earth flourishes by that; the spectacular emperumAn who protects these with his divine weapons, just like he protected in the seashore (During SrI rAmAyaNa battle, the monkey army went around the camp of SrI rAma and protected him. When in the night they slept due to fatigue, SrI rAma went around all of them with his bow and arrow and protected them mercifully. So whether awake or sleeping, it is emperumAn who is protecting all).
+- *sudar Azhi sangu Endhi aLikkinRa mAyap pirAn* – In paramapadham, his weapons look like ornaments (since there is no use for weapons there); but here in this material realm, they act like weapons.
+- *adiyArgaL kuzhAngaLaiyE* – For such devotee who are won over by such protector, those who are the goal like he himself is, those leaders in (enjoying) bhagavAn‘s qualities, those who are company for *bhOdhayantha:parasparam* (bhagavath gIthA 10.9). In the assembly of such devotees. Like a very hungry person saying “When will I get food?”, AzhwAr is saying with great desire “When will I join those assemblies?”
 </details>
 </details>
 </details>

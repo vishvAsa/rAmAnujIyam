@@ -184,25 +184,24 @@ M
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some beetles “While you inform my situation to emperumAn, you do it in the presence of pirAtti so that your words lead to the apt result”.
+In the sixth pAsuram, parAnguSa nAyaki tells some beetles “While you inform my situation to emperumAn, you do it in the presence of pirAtti so that your words lead to the apt result”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -233,46 +232,23 @@ Oh groups of beetles having faultless speech! thirumUzhikkaLam is having garden�
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thUdhu uraiththal seppumingaL* – You just need to inform my message
-  to him; you need not bring him.
-- *thU mozhi vAy vaNdinangAL* – Oh beetles with sweet speech! Even if he
-  disregards me, your voice is such that if he hears it, he will come.
-  When perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa) were coming
-  with their bows, sugrIva mahArAja thought “Are they coming at the
-  behest of vAli?” and became frightened and ran away to a distant
-  place; but he returned and became friends with SrI rAma to be said as
-  in SrI rAmAyaNam kishkindhA kaNdam 5.17 “*Ekam dhu:kham sukanchanau*”
-  (we share joy and sorrow) irrespective of being different from each
-  other, due to the sweet words of hanuman as said in SrI rAmAyaNam
-  yudhdha kANdam 17.48 “*atha samskAra sampanna:*” (being well trained
-  in SAsthram).
-- *pOdhu iraiththu madhu nugarum pozhil* – Saying that the garden where
-  the beetles are drinking honey spilling it over on the flowers \[pOdhu
-  – flower\]; another explanation – pOdhu – time. You need not bring him
-  here; there is no one to protect the garden like dhadhimuka (who was
-  protecting sugrIva’s garden); you can just drink honey along with
-  those who are already drinking.
-- *mAdharaith than mArbagaththE vaiththArkku* – All you need to do is to
-  just inform him. There is \[pirAtti’s\] purushakAram (recommendation)
-  to listen to your words and to praise your words.
-- *en vAy mARRam* – When you set out to convey my message, speak about
-  how my beautiful bangle and garment have become broken! If you are
-  speaking about me, that itself is my radiant bangle and garment. As
-  soon as he is informed, he will arrive.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thUdhu uraiththal seppumingaL* – You just need to inform my message to him; you need not bring him.
+- *thU mozhi vAy vaNdinangAL* – Oh beetles with sweet speech! Even if he disregards me, your voice is such that if he hears it, he will come. When perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa) were coming with their bows, sugrIva mahArAja thought “Are they coming at the behest of vAli?” and became frightened and ran away to a distant place; but he returned and became friends with SrI rAma to be said as in SrI rAmAyaNam kishkindhA kaNdam 5.17 “*Ekam dhu:kham sukanchanau*” (we share joy and sorrow) irrespective of being different from each other, due to the sweet words of hanuman as said in SrI rAmAyaNam yudhdha kANdam 17.48 “*atha samskAra sampanna:*” (being well trained in SAsthram).
+- *pOdhu iraiththu madhu nugarum pozhil* – Saying that the garden where the beetles are drinking honey spilling it over on the flowers \[pOdhu – flower\]; another explanation – pOdhu – time. You need not bring him here; there is no one to protect the garden like dhadhimuka (who was protecting sugrIva’s garden); you can just drink honey along with those who are already drinking.
+- *mAdharaith than mArbagaththE vaiththArkku* – All you need to do is to just inform him. There is \[pirAtti’s\] purushakAram (recommendation) to listen to your words and to praise your words.
+- *en vAy mARRam* – When you set out to convey my message, speak about how my beautiful bangle and garment have become broken! If you are speaking about me, that itself is my radiant bangle and garment. As soon as he is informed, he will arrive.
 </details>
 </details>
 </details>

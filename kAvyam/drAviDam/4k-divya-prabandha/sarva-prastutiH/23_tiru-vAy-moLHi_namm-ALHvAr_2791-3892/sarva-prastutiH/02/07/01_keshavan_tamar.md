@@ -240,25 +240,24 @@ Is the growth of our spiritual wealth indeed!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becoming attached to his relatives also due to great attachment towards AzhwAr himself.
+In first pAsuram – AzhwAr becomes delighted seeing emperumAn becoming attached to his relatives also due to great attachment towards AzhwAr himself.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how his clan members became the target of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s affection.
+In first pAsuram – AzhwAr mercifully explains how his clan members became the target of bhagavAn‘s affection.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -273,7 +272,7 @@ nArAyaNAlE – by SrIman nArAyaNan (who has unlimited vAthsalyam (motherly forbe
 kIzh mEl Ezh ezhu piRappum – seven generations of ancestors and descendants  
 kESavan thamar – devotees of kESava (who is greater than all)  
 emar – mine  
-idhu – this (unconditional acknowledgement of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+idhu – this (unconditional acknowledgement of bhagavAn)  
 mA – great  
 sadhir – glory  
 peRRu – having acquired  
@@ -284,103 +283,40 @@ vAykkinRavA – flourishing!
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-SrIman nArAyaNan (who has unlimited vAthsalyam (motherly forbearance) who is having lordship (towards everyone) and who is (instead of such common aspect towards everyone) showing his blue-emerald like form and (contrasting his bluish form) making me exist fully for him with his reddish beautiful divine eyes, acknowledged by the nithyasUris too, is giving his experience; By such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), due to being my lord, those devotees of kESava (who is greater than all) who are my seven generations of ancestors and descendants acquired this great glory which is our wealth of SrIvaishNavam and are flourishing.
+SrIman nArAyaNan (who has unlimited vAthsalyam (motherly forbearance) who is having lordship (towards everyone) and who is (instead of such common aspect towards everyone) showing his blue-emerald like form and (contrasting his bluish form) making me exist fully for him with his reddish beautiful divine eyes, acknowledged by the nithyasUris too, is giving his experience; By such emperumAn, due to being my lord, those devotees of kESava (who is greater than all) who are my seven generations of ancestors and descendants acquired this great glory which is our wealth of SrIvaishNavam and are flourishing.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kESavan thamar* – \[3 explanations\] those devotees who are attracted
-  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who has beautiful hair locks; those devotees who are attracted to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  being engaged in destroying enemies \[like killing the horse demon
-  kESi\]; those devotees who are attracted to emperumAn being the
-  controller of all as said in SrIvishNu purANam 5.3.14 “*ka ithi
-  brahmaNO nAma IsOham sarvadhEhinAm \| AvAm thavAngE sambhUthau
-  thasmAth kEsavanAmavAn \|\|*” (ka indicates brahmA; I am (rudhra) the
-  lord of all entities (in the material world); Both of us appeared from
-  your body as a part; Thus you have the name kESava which means ka and
-  ISa were born from you – as said by Siva towards [SrIman
-  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) likes them
-  because they are devotees of sarvESvaran. emperumAn likes them because
-  AzhwAr calls them “*emar*” (mine). From this we can understand that –
-  to be pursued by emperumAn, one needs to have the affection of a
-  SrIvaishNava.
-- *kESavan thamar* – SrIvaishNavas who are won over by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine bodily beauty.
-- *kIzh mEl* … – my ancestors, descendants of seven (many) generations
-  became his devotees. This is explained in following pramANams \[For
-  ordinary virtuous acts, great benefits are explained in SAsthram –
-  what to speak of being related to a SrIvaishNava\]:
-  - mahAbhAratham – bhIshma saying to dharmaputhra (yudhishtra) –
-    “*EkAhamapi kaunthEya bhUmistham udhagam kuru \| kulam thArayathE
-    thAtha! saptha sapthacha saptha cha*” (Oh yudhishtra, my dear child!
-    at least one day offer water to earth; that will help uplift your 21
-    generations of family members).
-  - bOdhAyana dharmam *– “dhaSapUrvAn dhaSAparAthmAnam cha”* (10
-    generations  before, self and 10 generations after) \[will be
-    purified\]
-- *mA sadhir idhu peRRu* – acquiring great glory – thiruvAimozhi 2.7.6
-  “*vidhi sUzhndhadhAl*” (due to being drenched in his unconditional
-  grace) or thiruvAimozhi 2.7.3 “*mAdhavan enRadhE koNdu*” (just for
-  saying mAdhava) or achieving such glory that whatever result he got,
-  the same result was bestowed to his relatives too.
-- *mA sadhir idhu peRRu* – achieving great glory. Having acquired
-  “*thadakkai chathuran*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who has highly capable (generous) wide hands); if something is
-  acquired by one’s own efforts, there would be an end to the result
-  \[hence, the result was bestowed by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself, there is no end to the joy/experience for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\].
-- *idhu peRRu* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  showing his great affection.
-- *nammudai vAzhvu vAykkinRavA* – this is my fortune that he is caring
-  for all those who are related to me.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kESavan thamar* – \[3 explanations\] those devotees who are attracted to emperumAn who has beautiful hair locks; those devotees who are attracted to emperumAn being engaged in destroying enemies \[like killing the horse demon kESi\]; those devotees who are attracted to emperumAn being the controller of all as said in SrIvishNu purANam 5.3.14 “*ka ithi brahmaNO nAma IsOham sarvadhEhinAm \| AvAm thavAngE sambhUthau thasmAth kEsavanAmavAn \|\|*” (ka indicates brahmA; I am (rudhra) the lord of all entities (in the material world); Both of us appeared from your body as a part; Thus you have the name kESava which means ka and ISa were born from you – as said by Siva towards SrIman nArAyaNan). AzhwAr likes them because they are devotees of sarvESvaran. emperumAn likes them because AzhwAr calls them “*emar*” (mine). From this we can understand that – to be pursued by emperumAn, one needs to have the affection of a SrIvaishNava.
+- *kESavan thamar* – SrIvaishNavas who are won over by emperumAn‘s divine bodily beauty.
+- *kIzh mEl* … – my ancestors, descendants of seven (many) generations became his devotees. This is explained in following pramANams \[For ordinary virtuous acts, great benefits are explained in SAsthram – what to speak of being related to a SrIvaishNava\]:
+  - mahAbhAratham – bhIshma saying to dharmaputhra (yudhishtra) – “*EkAhamapi kaunthEya bhUmistham udhagam kuru \| kulam thArayathE thAtha! saptha sapthacha saptha cha*” (Oh yudhishtra, my dear child! at least one day offer water to earth; that will help uplift your 21 generations of family members).
+  - bOdhAyana dharmam *– “dhaSapUrvAn dhaSAparAthmAnam cha”* (10 generations  before, self and 10 generations after) \[will be purified\]
+- *mA sadhir idhu peRRu* – acquiring great glory – thiruvAimozhi 2.7.6 “*vidhi sUzhndhadhAl*” (due to being drenched in his unconditional grace) or thiruvAimozhi 2.7.3 “*mAdhavan enRadhE koNdu*” (just for saying mAdhava) or achieving such glory that whatever result he got, the same result was bestowed to his relatives too.
+- *mA sadhir idhu peRRu* – achieving great glory. Having acquired “*thadakkai chathuran*” (emperumAn who has highly capable (generous) wide hands); if something is acquired by one’s own efforts, there would be an end to the result \[hence, the result was bestowed by bhagavAn himself, there is no end to the joy/experience for AzhwAr\].
+- *idhu peRRu* – emperumAn is showing his great affection.
+- *nammudai vAzhvu vAykkinRavA* – this is my fortune that he is caring for all those who are related to me.
 - *nammudai vAzhvu* – SrIvaishNava sampath – wealth of SrIvaishNavam.
-- *vAykkinRavA* – like a flood which continuously flows without losing
-  its strength. Before it was said “seven (twenty one) generations” – is
-  this not contradicting by saying “continuous without losing strength”?
-  No – that number is just a sample of the full mercy. \[nampiLLai
-  saying\] See, it has even reached us.
+- *vAykkinRavA* – like a flood which continuously flows without losing its strength. Before it was said “seven (twenty one) generations” – is this not contradicting by saying “continuous without losing strength”? No – that number is just a sample of the full mercy. \[nampiLLai saying\] See, it has even reached us.
 
-What is the reason for such mercy of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?
+What is the reason for such mercy of emperumAn?
 
 - *Isan* – he is the apt/natural lord (so he is caring).
-- *viNNOr nAyagan empirAn emmAn* – Just like winning over nithyasUris by
-  showing his beauty, he would do the same to me and let me experience
-  his beauty – such generous lord.
-- *nArAyaNanAlE* – Disregarding his own supremacy, not giving up even
-  those who don’t accept him – since he is the one with vAthsalyam
-  (motherly forbearance). Instead of saying “*samithai pAdhi sAvithri
-  pAdhi*” (Half samith (wooden blocks/sticks used in fire sacrifices)
-  and Half sAvithri (gAyathri manthram), it is purely out of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  nirhEthuka krupai (unconditional grace) \[brahmAchAris while
-  performing samithAdhAnam, need to recite gAyathri manthram 1008 times
-  and also place 1008 samith in the hOmam – it cannot be substituted by
-  half count of manthram and samith. Similarly, this can be accomplished
-  only by unconditional grace – not based on the combination of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  self effort and his mercy\].
+- *viNNOr nAyagan empirAn emmAn* – Just like winning over nithyasUris by showing his beauty, he would do the same to me and let me experience his beauty – such generous lord.
+- *nArAyaNanAlE* – Disregarding his own supremacy, not giving up even those who don’t accept him – since he is the one with vAthsalyam (motherly forbearance). Instead of saying “*samithai pAdhi sAvithri pAdhi*” (Half samith (wooden blocks/sticks used in fire sacrifices) and Half sAvithri (gAyathri manthram), it is purely out of bhagavAn‘s nirhEthuka krupai (unconditional grace) \[brahmAchAris while performing samithAdhAnam, need to recite gAyathri manthram 1008 times and also place 1008 samith in the hOmam – it cannot be substituted by half count of manthram and samith. Similarly, this can be accomplished only by unconditional grace – not based on the combination of jIvAthmA‘s self effort and his mercy\].
 </details>
 </details>
 </details>

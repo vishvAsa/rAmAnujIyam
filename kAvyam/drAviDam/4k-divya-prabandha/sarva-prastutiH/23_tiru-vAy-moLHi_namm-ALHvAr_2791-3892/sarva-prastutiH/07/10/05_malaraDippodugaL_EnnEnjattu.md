@@ -223,25 +223,24 @@ Even as Kūrattāḻvaṉ was spotted out by the master, out of so many, the Lor
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As we sing the abundant glories of thiruvARanviLai, all our sorrows will leave us”.
+In the fifth pAsuram, AzhwAr says “As we sing the abundant glories of thiruvARanviLai, all our sorrows will leave us”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -253,7 +252,7 @@ nenjaththu – in heart
 eppozhudhum – always  
 iruththi – place  
 vaNanga – to worship (due to that joy of having them in the heart)  
-palar – many different (such as nithyasUris (eternal associates of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), sages such as parASara et al, and his devotees)  
+palar – many different (such as nithyasUris (eternal associates of emperumAn), sages such as parASara et al, and his devotees)  
 adiyAr – servitors  
 munbu – in the presence of  
 aruLiya – granting his (unlimited) grace  
@@ -281,73 +280,30 @@ kedum – will leave for unknown destination.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-ananthaSAyi [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) granted his grace in the presence of his many different servitors to me to have his blossomed, divine, lotus feet in my heart always and to worship them; as we sing the abundant glories in the world for such thiruvARanviLai where he is residing without any distraction and which is having tall mansions which are decorated with flower garlands and gem stones, and having tall forts, our sins which are tormenting us, will leave without any trace for unknown destination.
+ananthaSAyi emperumAn granted his grace in the presence of his many different servitors to me to have his blossomed, divine, lotus feet in my heart always and to worship them; as we sing the abundant glories in the world for such thiruvARanviLai where he is residing without any distraction and which is having tall mansions which are decorated with flower garlands and gem stones, and having tall forts, our sins which are tormenting us, will leave without any trace for unknown destination.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *malaradip pOdhu …* – To make me place the fresh flowers which are his
-  blossomed, divine feet in my heart always, and due to the overwhelming
-  emotions, to fall at his divine feet without any pride.
-- *palaradiyAr munbaruLiya* – How amazing that he has showered his
-  special grace upon me while SrI vEdha vyAsa bhagavAn, SrI vAlmeeki
-  bhagavAn, SrI paraSAra bhagavAn and mudhalAzhwArgaL who are known as
-  in [thiruvAimozhi
-  7.9.6](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-9-6-in-kavi-padum/)
-  “*in kavi pAdum parama kavigaL*” (the great poets who sing sweet
-  pAsurams) are present! Just as how SrI rAma showered his grace upon
-  thiruvadi (hanuman) when all the devotees were there as said in SrI
-  rAmAyaNam sundhara kANdam 64.39 “*bahUmAnEna mahathA
-  hanUmanthamavaikshatha*” (Subsequently SrI rAma, being happy, looked
-  at hanuman with pride),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was bestowed
-  with special grace by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  \[A beautiful incident is narrated here\]
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) was
-  once worried and was mercifully thinking “As kings from the east are
-  trying to harm SrIrangam, what shall we do?”; he informed [periya
-  namb](http://acharyas.koyil.org/index.php/periya-nambi/)i “we are
-  caring for this dhivyadhESam continuously; but demoniac people are
-  trying to destroy this abode; what shall we do?”; periya nambi says
-  “Let me circumambulate the town fully and I need one of your disciples
-  to follow me”; emperumAnAr asked “who is fit for that?”; periya nambi
-  says “while following me, he should not think ‘I am following someone’
-  and follow me like my shadow”; when emperumAnAr again asked “who would
-  fit that description?” periya nambi said “can you not send [AzhwAn
-  \[kUrESa\]](http://acharyas.koyil.org/index.php/kuraththazhwan/)?”
-  \[such was kUraththAzhwAn’s greatness that he was honoured by periya
-  nambi himself in the presence of emperumAnAr and his Sishyas\]
-- *palar adiyAr munbu aruLiya* – Just as periya nambi requested
-  emperumAnAr to send AzhwAn while there were many great Acharyas in the
-  assembly.
-- *pAmbaNai appan amarndhu uRaiyum* – sarvESvaran who is having
-  thiruvananthAzhwAn (AdhiSEshan) as his mattress as said in paryanka
-  vidhyA, thiruvARanviLai became dearer to emperumAn than AdhiSEshan.
-- *malarin maNi nedu mAdangaL* – thiruvARanviLai which is having the
-  tall mansions which are covered with the flowers poured by the dhEvas
-  and are radiant due to the gem stones on the walls, and having a tall
-  fort.
-- *ulaga mali pugazh pAda* – As we sing his auspicious qualities being
-  triggered by the love towards him, which is overflowing out of the
-  world, like a flood in a small area \[which overflows\].
-- *nam mEl vinai onRum nillA kedumE* – We need not do anything separate
-  to eliminate the sins; just as a disease gets cured by drinking milk
-  \[which is sweet too\], the sins will themselves get destroyed.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *malaradip pOdhu …* – To make me place the fresh flowers which are his blossomed, divine feet in my heart always, and due to the overwhelming emotions, to fall at his divine feet without any pride.
+- *palaradiyAr munbaruLiya* – How amazing that he has showered his special grace upon me while SrI vEdha vyAsa bhagavAn, SrI vAlmeeki bhagavAn, SrI paraSAra bhagavAn and mudhalAzhwArgaL who are known as in thiruvAimozhi 7.9.6 “*in kavi pAdum parama kavigaL*” (the great poets who sing sweet pAsurams) are present! Just as how SrI rAma showered his grace upon thiruvadi (hanuman) when all the devotees were there as said in SrI rAmAyaNam sundhara kANdam 64.39 “*bahUmAnEna mahathA hanUmanthamavaikshatha*” (Subsequently SrI rAma, being happy, looked at hanuman with pride), AzhwAr was bestowed with special grace by emperumAn. \[A beautiful incident is narrated here\] emperumAnAr was once worried and was mercifully thinking “As kings from the east are trying to harm SrIrangam, what shall we do?”; he informed periya nambi “we are caring for this dhivyadhESam continuously; but demoniac people are trying to destroy this abode; what shall we do?”; periya nambi says “Let me circumambulate the town fully and I need one of your disciples to follow me”; emperumAnAr asked “who is fit for that?”; periya nambi says “while following me, he should not think ‘I am following someone’ and follow me like my shadow”; when emperumAnAr again asked “who would fit that description?” periya nambi said “can you not send [AzhwAn \[kUrESa\]]( \[such was kUraththAzhwAn’s greatness that he was honoured by periya nambi himself in the presence of emperumAnAr and his Sishyas\]
+- *palar adiyAr munbu aruLiya* – Just as periya nambi requested emperumAnAr to send AzhwAn while there were many great Acharyas in the assembly.
+- *pAmbaNai appan amarndhu uRaiyum* – sarvESvaran who is having thiruvananthAzhwAn (AdhiSEshan) as his mattress as said in paryanka vidhyA, thiruvARanviLai became dearer to emperumAn than AdhiSEshan.
+- *malarin maNi nedu mAdangaL* – thiruvARanviLai which is having the tall mansions which are covered with the flowers poured by the dhEvas and are radiant due to the gem stones on the walls, and having a tall fort.
+- *ulaga mali pugazh pAda* – As we sing his auspicious qualities being triggered by the love towards him, which is overflowing out of the world, like a flood in a small area \[which overflows\].
+- *nam mEl vinai onRum nillA kedumE* – We need not do anything separate to eliminate the sins; just as a disease gets cured by drinking milk \[which is sweet too\], the sins will themselves get destroyed.
 </details>
 </details>
 </details>

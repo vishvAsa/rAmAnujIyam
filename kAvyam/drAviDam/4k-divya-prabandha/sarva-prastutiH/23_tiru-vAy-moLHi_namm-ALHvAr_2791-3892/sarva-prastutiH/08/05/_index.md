@@ -57,54 +57,42 @@ In the third decad of this centum, the Āḻvār grew apprehensive of the safety
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the fifth decad, previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became blissful after having confidentially enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine physical beauty etc starting with [thiruvAimozhi 8.4.7](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-7-thiruchchengunruril/) “*thiruchcheyya kamalak kaNNum*” (divine reddish lotus like eyes), as if seeing physically, as emperumAn mercifully stood in thiruchchengunRUr; while he desired to enjoy emperumAn externally with that same beauty, he did not get to do that and hence became anguished, and highlighted the following aspects:
+In the fifth decad, previously AzhwAr became blissful after having confidentially enjoyed emperumAn‘s divine physical beauty etc starting with thiruvAimozhi 8.4.7 “*thiruchcheyya kamalak kaNNum*” (divine reddish lotus like eyes), as if seeing physically, as emperumAn mercifully stood in thiruchchengunRUr; while he desired to enjoy emperumAn externally with that same beauty, he did not get to do that and hence became anguished, and highlighted the following aspects:
 
-1.  his enjoyable, overwhelming beauty 2.  his beautiful hair, which eliminates ones sorrow 3.  his distinguished magnanimity 4.  his merciful resting on the ocean to help his devotees 5.  his being a companion during dangers 6.  his attractive nature 7.  his union with everyone 8.  his partiality towards his devotees 9.  his accepting all kinds of service from a single devotee 10. his being easily approachable by his devotees yet being difficult to
-    know
+1.  his enjoyable, overwhelming beauty 2.  his beautiful hair, which eliminates ones sorrow 3.  his distinguished magnanimity 4.  his merciful resting on the ocean to help his devotees 5.  his being a companion during dangers 6.  his attractive nature 7.  his union with everyone 8.  his partiality towards his devotees 9.  his accepting all kinds of service from a single devotee 10. his being easily approachable by his devotees yet being difficult to know
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditating upon these aspects, being unable to enjoy such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as he desired, being greatly anguished, explains his sorrow. Implies that ISvara manifested such desire in AzhwAr towards him, to eliminate the hurdles which are present to enjoy him.
+AzhwAr meditating upon these aspects, being unable to enjoy such emperumAn as he desired, being greatly anguished, explains his sorrow. Implies that ISvara manifested such desire in AzhwAr towards him, to eliminate the hurdles which are present to enjoy him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous two decads, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became anguished thinking [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is going to be harmed and destroyed by others \[subsequently he became pacified\]; here, AzhwAr is trying to destroy bhagavAn by his anguished, loud cry. In the previous decad, AzhwAr realised that there are devotees who care for bhagavAn, was relieved of his fear and enjoyed his beauty; that beauty, became well settled in his heart as said in [thiruvAimozhi 8.4.8](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-8-thigazha-en-sindhaiyul/) “*thigazha en sindhaiyuL irundhAn*“, desired to enjoy him externally and having not acquired such experience, he became greatly anguished thinking “my previous sorrows were nothing; those previous sorrows are only a small portion of the current sorrow”, suffering as if surrounded by forest fire, having senses which are even more anguished than himself, cried out loudly saying “your should appear with your divine limbs to eliminate all my fatigue, you should come with your divine crown, you should come like a cloud, you should come with a beautiful form, and you should come with the great radiance of a rising sun during dawn”. As [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not appear in front of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), he completes the decad with great anguish thinking that it is better to perish than living like this.
+In the previous two decads, AzhwAr became anguished thinking bhagavAn is going to be harmed and destroyed by others \[subsequently he became pacified\]; here, AzhwAr is trying to destroy bhagavAn by his anguished, loud cry. In the previous decad, AzhwAr realised that there are devotees who care for bhagavAn, was relieved of his fear and enjoyed his beauty; that beauty, became well settled in his heart as said in thiruvAimozhi 8.4.8 “*thigazha en sindhaiyuL irundhAn*“, desired to enjoy him externally and having not acquired such experience, he became greatly anguished thinking “my previous sorrows were nothing; those previous sorrows are only a small portion of the current sorrow”, suffering as if surrounded by forest fire, having senses which are even more anguished than himself, cried out loudly saying “your should appear with your divine limbs to eliminate all my fatigue, you should come with your divine crown, you should come like a cloud, you should come with a beautiful form, and you should come with the great radiance of a rising sun during dawn”. As emperumAn did not appear in front of AzhwAr, he completes the decad with great anguish thinking that it is better to perish than living like this.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-1-mayak-kuththa/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-2-kana-varay/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-3-mudi-ser-senni-amma/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-4-thu-nir-mugil/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-5-solla-matten/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-6-kondal-vanna/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-7-vandhu-thonray/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-8-okkum-amman/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-9-idhuvo-poruththam/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-10-pirandha-maya/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-11-enge-kangen/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

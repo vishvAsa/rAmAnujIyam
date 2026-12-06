@@ -171,25 +171,24 @@ The Nāyakī, in her present state of separation after the erstwhile union with 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to some groups of herons “You ask [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) ‘is it sufficient to bask in the glory of uniting with some and separating from them?’ ”
+In the eighth pAsuram, parAnguSa nAyaki says to some groups of herons “You ask emperumAn ‘is it sufficient to bask in the glory of uniting with some and separating from them?’ ”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,59 +222,36 @@ paNiyIrE – you should tell.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh groups of herons residing in the spread out garden! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) took the radiant bangles and garments from me who is having sins which are difficult to overcome and very lovingly embraced my shoulders, and abandoned them subsequently. He is eternally residing in thirumUzhikkaLam with such greatness which is spread in the world, having lotus like divine eyes and radiant coral like divine lips. You see him for me one day and tell him in distinguished, best words due to the clarity in them to remain crisp. She is requesting them humbly to highlight her reverence towards them.
+Oh groups of herons residing in the spread out garden! emperumAn took the radiant bangles and garments from me who is having sins which are difficult to overcome and very lovingly embraced my shoulders, and abandoned them subsequently. He is eternally residing in thirumUzhikkaLam with such greatness which is spread in the world, having lotus like divine eyes and radiant coral like divine lips. You see him for me one day and tell him in distinguished, best words due to the clarity in them to remain crisp. She is requesting them humbly to highlight her reverence towards them.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sudar vaLaiyum kalaiyum …* – He took what is useful for him and
-  abandoned me; he took what sustains him and abandoned the other
-  aspects; he took away what can be held in the hand and my waist
-  garment.
-- *aruvinaiyEn* – I have committed sin to be abandoned by one who showed
-  great love.
-- *thOL thuRandha* – He will show all such love towards my shoulders and
-  will not go beyond them.
-- *padar pugazhAn* – Having this aspect of “there is none who can
-  abandon in this manner those who cannot sustain without him” as his
-  fame, he is remaining glorious with flag and pomp.
-- *thirumUzhikkaLaththu uRaiyum* – One who is remaining in
-  thirumUzhikkaLam which is nearby and hence we cannot be relaxed
-  thinking he is staying too far away.
-- *pangayak kaN sudar pavaLa vAyanai* – One who is having beautiful
-  limbs which do not allow one to leave him alone, after having been
-  abandoned by him; also implies – one whose limbs appear fresh having
-  tormented me in this manner.
-- *kaNdu* – You have attained the result before me, having seen his
-  glance and smile.
-- *oru nAL* – Just \[informing him\] one day is enough and no need for
-  another day. She thinks it is an insult to inform him again
-  \[Surrender should be performed only once\].
-- *Or thUy mARRam* – A distinguished, good word. This is the word to
-  uplift a helpless lady who is perishing.
-- *padar pozhil vAyk kurugu inangAL* – Oh groups of herons who are
-  residing in the vast garden! While I am fasting \[without enjoyment\],
-  is it apt for you to remain alive and enjoy? If I die, who will
-  protect this vast garden for you?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sudar vaLaiyum kalaiyum …* – He took what is useful for him and abandoned me; he took what sustains him and abandoned the other aspects; he took away what can be held in the hand and my waist garment.
+- *aruvinaiyEn* – I have committed sin to be abandoned by one who showed great love.
+- *thOL thuRandha* – He will show all such love towards my shoulders and will not go beyond them.
+- *padar pugazhAn* – Having this aspect of “there is none who can abandon in this manner those who cannot sustain without him” as his fame, he is remaining glorious with flag and pomp.
+- *thirumUzhikkaLaththu uRaiyum* – One who is remaining in thirumUzhikkaLam which is nearby and hence we cannot be relaxed thinking he is staying too far away.
+- *pangayak kaN sudar pavaLa vAyanai* – One who is having beautiful limbs which do not allow one to leave him alone, after having been abandoned by him; also implies – one whose limbs appear fresh having tormented me in this manner.
+- *kaNdu* – You have attained the result before me, having seen his glance and smile.
+- *oru nAL* – Just \[informing him\] one day is enough and no need for another day. She thinks it is an insult to inform him again \[Surrender should be performed only once\].
+- *Or thUy mARRam* – A distinguished, good word. This is the word to uplift a helpless lady who is perishing.
+- *padar pozhil vAyk kurugu inangAL* – Oh groups of herons who are residing in the vast garden! While I am fasting \[without enjoyment\], is it apt for you to remain alive and enjoy? If I die, who will protect this vast garden for you?
 - *enakku* – You have seen my form.
 - *onRu paNiyIrE* – No need to speak another word.
-- *paNiyIrE* – Even if one is born in janaka’s clan and even if the
-  other entity is an animal, this is how gataka (messenger/AchArya) for
-  bhagavAn should be addressed.
+- *paNiyIrE* – Even if one is born in janaka’s clan and even if the other entity is an animal, this is how gataka (messenger/AchArya) for bhagavAn should be addressed.
 </details>
 </details>
 </details>

@@ -291,25 +291,24 @@ svAmi DeSikan captures the gist of this pASuram through the words "tyAge hetu uj
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that there is no termination of his communion with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in any manner.
+AzhwAr says that there is no termination of his communion with emperumAn in any manner.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that he does not have any reason to give up the association of mahOpakArakan (the one who has done great favours) who convinced AzhwAr by showing his divine form/nature and mingled with AzhwAr like he would mingle with nithyasUris.
+In fourth pAsuram – AzhwAr says that he does not have any reason to give up the association of mahOpakArakan (the one who has done great favours) who convinced AzhwAr by showing his divine form/nature and mingled with AzhwAr like he would mingle with nithyasUris.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says there is no reason to give up on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is enjoyable.
+Subsequently, AzhwAr says there is no reason to give up on emperumAn who is enjoyable.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Fourth pAsuram – See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)”s introduction. Because, previously he said “*ayOgyan*” (unqualified) and shied away from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), now he is saying “*ini vidEn*” (I won’t leave him any more).
+Fourth pAsuram – See nanjIyar”s introduction. Because, previously he said “*ayOgyan*” (unqualified) and shied away from emperumAn, now he is saying “*ini vidEn*” (I won’t leave him any more).
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram – Some ask [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) – First you said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot bear this samsAram \[material life\] any more) and your desire was fulfilled (in arumpadham, previous pAsuram “*mAyap piRavi mayarvaRuththEnE*” \[I eliminated any further births in this samsAram\] is highlighted). Should you not stay calm/relaxed (let him go free now and hold on to him later) now? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “How can I give up on him?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – Some ask AzhwAr – First you said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot bear this samsAram \[material life\] any more) and your desire was fulfilled (in arumpadham, previous pAsuram “*mAyap piRavi mayarvaRuththEnE*” \[I eliminated any further births in this samsAram\] is highlighted). Should you not stay calm/relaxed (let him go free now and hold on to him later) now? AzhwAr replies “How can I give up on him?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -334,106 +333,53 @@ viduvEn – give up
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-What reason can I say to leave [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is residing in my heart removing my ignorance, who bestowed me increase in my knowledge, devotion etc., who has a radiantly shining form, who is the leader of nithyasUris who do not have forgetfulness etc., and thus sustaining them and who controls my mind in accepting him also?
+What reason can I say to leave emperumAn who is residing in my heart removing my ignorance, who bestowed me increase in my knowledge, devotion etc., who has a radiantly shining form, who is the leader of nithyasUris who do not have forgetfulness etc., and thus sustaining them and who controls my mind in accepting him also?
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks – Would I give up on him saying:
+AzhwAr asks – Would I give up on him saying:
 
 - he did not remove my ignorance \[he did\]
 - he is too far from me \[he is within me\]
 - he is not great \[he is\]
 - he is not radiant \[he is\]
 - he is not enjoyable \[he is\]
-- I have full control over my actions \[he has full control over my
-  actions\]
+- I have full control over my actions \[he has full control over my actions\]
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mayarvu aRa* – eliminating agyAnam (ignorance) along with its vAsanA
-  (impressions)
-- *en manaththE manninAn thannai* – to prevent ignorance entering my
-  mind, he entered in my heart and positioned himself like an immovable
-  plant/tree. Just like an emperor will not leave his main centres of
-  the kingdom,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  stays in my heart as if there is no other place to stay for him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mayarvu aRa* – eliminating agyAnam (ignorance) along with its vAsanA (impressions)
+- *en manaththE manninAn thannai* – to prevent ignorance entering my mind, he entered in my heart and positioned himself like an immovable plant/tree. Just like an emperor will not leave his main centres of the kingdom, emperumAn stays in my heart as if there is no other place to stay for him.
 
 Being situated there, what does he do?
 
-- *uyarvinaiyE tharum* – he will bestow me gyAnam (knowledge), visramba
-  (confidence/conviction) and bhakthi (devotion). Also explained as – he
-  gives such greatness to even walk on the heads of yama dharmarAja et
-  al.
-- *tharum* – not satisfied with giving once, he will be giving
-  eternally. Many pAsurams are quoted to establish that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  gives great devotion to
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) –
-  thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya*” (so much love like an
-  ocean), thiruvAimozhi 7.3.6 “*kAdhal kadalin migap peridhAl*”
-  (AzhwAr’s love towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  bigger than ocean), thiruvAimozhi 7.3.8 “*nIL visumbum kazhiyap
-  peridhAl*” (my love for emperumAn is greater than the space which
-  accommodates all of material creation), thiruvAimozhi 10.10.10
-  “*sUzndhadhanil periya*” (greater than all 3 thathvams –
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  and
-  [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  \[This also shows the progressive development of AzhwAr’s
-  devotion/love towards
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\].
-- *oN sudark kaRRaiyai* – showing great radiance by doing this
-  (bestowing knowledge etc) and thinking that I
-  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) helped him
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  instead of his helping me. it can also be explained as AzhwAr
-  revealing the beauty of emperumAn which attracted him. This is similar
-  to srIvishNu purANam 1.9.63 “*thEjasAm rAsimUrjitham*” (one who shines
-  like collection of radiant rays and who has the valour to demolish his
-  enemies).
+- *uyarvinaiyE tharum* – he will bestow me gyAnam (knowledge), visramba (confidence/conviction) and bhakthi (devotion). Also explained as – he gives such greatness to even walk on the heads of yama dharmarAja et al.
+- *tharum* – not satisfied with giving once, he will be giving eternally. Many pAsurams are quoted to establish that bhagavAn gives great devotion to AzhwAr – thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya*” (so much love like an ocean), thiruvAimozhi 7.3.6 “*kAdhal kadalin migap peridhAl*” (AzhwAr’s love towards emperumAn is bigger than ocean), thiruvAimozhi 7.3.8 “*nIL visumbum kazhiyap peridhAl*” (my love for emperumAn is greater than the space which accommodates all of material creation), thiruvAimozhi 10.10.10 “*sUzndhadhanil periya*” (greater than all 3 thathvams – chith, achith and Iswara) \[This also shows the progressive development of AzhwAr’s devotion/love towards bhagavAn\].
+- *oN sudark kaRRaiyai* – showing great radiance by doing this (bestowing knowledge etc) and thinking that I (AzhwAr) helped him (emperumAn) instead of his helping me. it can also be explained as AzhwAr revealing the beauty of emperumAn which attracted him. This is similar to srIvishNu purANam 1.9.63 “*thEjasAm rAsimUrjitham*” (one who shines like collection of radiant rays and who has the valour to demolish his enemies).
 
-Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who helped me as if its a favour to himself – does he not have anyone who would enjoy him?
+Such emperumAn who helped me as if its a favour to himself – does he not have anyone who would enjoy him?
 
-- *ayarvil amarargaL Adhik kozhundhai* – there is abundant number of
-  persons (nithyasUris) who cannot sustain themselves, when
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  does not show his favours (mercy). bhagavAn is the one who sustains
-  nithyasUris who cannot ever forget him for even a moment and
-  undoubtedly enjoy him all the time.
-- *en isaivinai* – he himself entered my heart and ensured that I will
-  not leave him saying I am unqualified.
+- *ayarvil amarargaL Adhik kozhundhai* – there is abundant number of persons (nithyasUris) who cannot sustain themselves, when bhagavAn does not show his favours (mercy). bhagavAn is the one who sustains nithyasUris who cannot ever forget him for even a moment and undoubtedly enjoy him all the time.
+- *en isaivinai* – he himself entered my heart and ensured that I will not leave him saying I am unqualified.
 - *en solli yAn viduvEnO* – Why should I leave him?
-  - Should I leave him saying there is a little bit of ignorance left?
-    (*mayarvaRa*)
-  - Should I leave him since he eliminated my ignorance, yet stayed away
-    from me? (*en manaththE manninan*)
-  - Should I leave him since he did not continue to bestow good things?
-    (*uyarvinaiyE tharum*)
-  - Should I leave him since he expected some thing back from me for his
-    favours? (*oN sudark kaRRaiyai – explaining this as auspicious
-    quality*)
-  - Should I leave him since he does not have physical beauty? (*oN
-    sudark kaRRaiyai – explaining this as physical form*)
-  - Should I leave him since he does not have enough supremacy?
-    (*ayarvil amarargaL Adhik kozundhai*)
-  - Should I leave him since I attained him out of my own efforts? (*en
-    isaivinai*)
+  - Should I leave him saying there is a little bit of ignorance left? (*mayarvaRa*)
+  - Should I leave him since he eliminated my ignorance, yet stayed away from me? (*en manaththE manninan*)
+  - Should I leave him since he did not continue to bestow good things? (*uyarvinaiyE tharum*)
+  - Should I leave him since he expected some thing back from me for his favours? (*oN sudark kaRRaiyai – explaining this as auspicious quality*)
+  - Should I leave him since he does not have physical beauty? (*oN sudark kaRRaiyai – explaining this as physical form*)
+  - Should I leave him since he does not have enough supremacy? (*ayarvil amarargaL Adhik kozundhai*)
+  - Should I leave him since I attained him out of my own efforts? (*en isaivinai*)
 </details>
 </details>
 </details>

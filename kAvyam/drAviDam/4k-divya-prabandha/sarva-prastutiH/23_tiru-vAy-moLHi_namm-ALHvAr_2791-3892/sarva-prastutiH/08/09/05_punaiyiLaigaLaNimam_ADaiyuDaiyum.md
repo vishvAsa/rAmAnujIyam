@@ -173,25 +173,24 @@ The mate is gradually getting into the thick of the subject, by way of adducing 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, when asked “Are we not talking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities such as beauty etc? Shall we not consider that she is also speaking in this manner?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “For those who have seen her form, it is understandable that she became immersed in his qualities such as opulence and united with him”.
+In the fifth pAsuram, when asked “Are we not talking about emperumAn‘s qualities such as beauty etc? Shall we not consider that she is also speaking in this manner?” parAnguSa nAyaki‘s friend says “For those who have seen her form, it is understandable that she became immersed in his qualities such as opulence and united with him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -230,53 +229,30 @@ Even if we stay and try to enjoy her greatness in the way she is wearing the pre
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *punai izhagaL aNivum* – Do you think the ornaments appear to have been decked by us on her? \[They appear to be disturbed due to embracing by emperumAn\]
+- *Adai udaiyum* – Are these clothes worn according to emperumAn’s desire? \[Yes\]
+- *pudhukkaNippum* – Look at her freshness which resembles freshly watered field!
+- *ninaiyum nIrmai adhanRu ivatku idhu ninRu ninaikkap pukkAl* – Not just starting to think and leaving it subsequently, even if analysed forever, one cannot understand the beauties which she has acquired. Even if one can comprehend the greatness of emperumAn which is incomprehensible as declared by vEdha purusha in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned), her state cannot be comprehended.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “What did you comprehend from all of these?” parAnguSa nAyaki‘s friend says
 
-- *punai izhagaL aNivum* – Do you think the ornaments appear to have
-  been decked by us on her? \[They appear to be disturbed due to
-  embracing by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-- *Adai udaiyum* – Are these clothes worn according to emperumAn’s
-  desire? \[Yes\]
-- *pudhukkaNippum* – Look at her freshness which resembles freshly
-  watered field!
-- *ninaiyum nIrmai adhanRu ivatku idhu ninRu ninaikkap pukkAl* – Not
-  just starting to think and leaving it subsequently, even if analysed
-  forever, one cannot understand the beauties which she has acquired.
-  Even if one can comprehend the greatness of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  which is incomprehensible as declared by vEdha purusha in
-  thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech
-  returned), her state cannot be comprehended.
-
-When asked “What did you comprehend from all of these?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says
-
-- *appan thiruvaruL mUzhginaL sunaiyinuL thadam thAmarai malarum* – Each
-  flower will blossom to appear that it is spreading all over the pond.
-  She is saying that the residents of this town will not accommodate
-  others. There is no other go for her.
+- *appan thiruvaruL mUzhginaL sunaiyinuL thadam thAmarai malarum* – Each flower will blossom to appear that it is spreading all over the pond. She is saying that the residents of this town will not accommodate others. There is no other go for her.
 - *thiruppuliyUr munaivan* – The main leader of this town.
-- *mU ulagu ALi* – The controller of all worlds. One need not seek
-  anyone else for wealth.
-- *appan* – She is saying “appan” \[benefactor\] due to being satisfied
-  by having acquired all the necessary wealth \[from him\].
-- *thiruvaruL mUzhginaLE* – How can we retrieve something which is
-  drowned in the ocean? Is it possible for you to redeem her who has
-  drowned in the ocean of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  mercy?
+- *mU ulagu ALi* – The controller of all worlds. One need not seek anyone else for wealth.
+- *appan* – She is saying “appan” \[benefactor\] due to being satisfied by having acquired all the necessary wealth \[from him\].
+- *thiruvaruL mUzhginaLE* – How can we retrieve something which is drowned in the ocean? Is it possible for you to redeem her who has drowned in the ocean of emperumAn‘s mercy?
 </details>
 </details>
 </details>

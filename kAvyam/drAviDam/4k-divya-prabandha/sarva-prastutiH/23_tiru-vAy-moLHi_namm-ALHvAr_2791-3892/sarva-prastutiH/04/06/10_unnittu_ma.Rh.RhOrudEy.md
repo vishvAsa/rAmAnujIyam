@@ -199,32 +199,31 @@ And revive this lady, make her dance and go gay galore.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Considering [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s exclusive attachment to krishNa’s divine feet, you perform mangaLASAsanam to him; by doing so, she will be saved”.
+In tenth pAsuram, parAnkuSa nAyaki‘s friend says “Considering parAnkuSa nAyaki‘s exclusive attachment to krishNa’s divine feet, you perform mangaLASAsanam to him; by doing so, she will be saved”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 avanai allAl – other than him (krishNa)
 
-([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/))  
+(parAnkuSa nAyaki)  
 maRRu oru dheyvam – any other dhEvathA  
 unniththu – meditate upon  
 thozhAL – will not worship;
@@ -233,7 +232,7 @@ thozhAL – will not worship;
 annaimIr – Oh mothers you have given birth to her (being bewildered due to having attachment towards her)!  
 num ichchai – your desires  
 solli – explained  
-num thOL – your shoulders (which are to be engaged in service to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+num thOL – your shoulders (which are to be engaged in service to bhagavAn)  
 kulaikka – to be engaged in (worship of other dhEvathAs)  
 padum – occurred;
 
@@ -252,124 +251,38 @@ Adum – will dance with excitement.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) will not meditate upon and worship any dhEvathA other than krishNa. Oh mothers you have given birth to her! You have explained your desires and have your shoulders to be engaged in (worship of other dhEvathAs); you praise krishNa who is the emperor of SrImadh dhvArakA and who is exclusively explained in vEdham which eternally is thought about in the heart. Being awakened at the time of such praising, she will pray (unto him) and will dance with excitement.
+parAnkuSa nAyaki will not meditate upon and worship any dhEvathA other than krishNa. Oh mothers you have given birth to her! You have explained your desires and have your shoulders to be engaged in (worship of other dhEvathAs); you praise krishNa who is the emperor of SrImadh dhvArakA and who is exclusively explained in vEdham which eternally is thought about in the heart. Being awakened at the time of such praising, she will pray (unto him) and will dance with excitement.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *unniththu maRRoRu dheyvam thozhAL avanai allAl* – Is there not a remedy based on the type of the person? Should that not be known and applied accordingly? Your act is like, if one gets hurt in the knee, he is being treated in the nose for that. Shouldn’t you know that “She cannot handle coming in contact with other dhEvathAs”? She has never worshipped any other dhEvathA before. As said in SrI rAmAyaNam bAla kANdam 18.27 “*bAlyAth prabruthi susnigdha:*” (right from the cradle stage lakshmaNa was a dear friend of SrI rAma), even in the infant stage when children will see moon with reverence, she never revered the moon \[or any other dhEvathAs\] too. Even in that stage, her conduct was to your amazement as said in thiruviruththam 60 “*mulaiyO muzhu muRRum pOndhila … perumAn malaiyO thiruvEnkatam enRu kaRkinRa vAsagam – ivaL paramE*” (her nature is such that –  \[when she was so young that\] when her breasts were not developed, etc., she was always focussed on speaking about the divine hill abode of emperumAn, i.e., thiruvEnkatam); now, would she disregard the mountain \[of thiruvEnkatam\] and pursue a bundle of chaff? \[nampiLLai explains SrI rAmAyaNam sundhara kANdam 28.12 SlOkam here to establish that she does not look out for any other dhEvathA even in dire situations\]
+  - *ananya dhaivathvam* (there is no other god) – \[sIthA says\] I cannot even think “There is another dhEvathA who is the refuge. He will protect”. Even while accompanying SrI rAma to assist him as said in SrI rAmAyaNam “*saha pathnyA*” (chaste wife who is accompanying), while he worships periya perumAL, I would accompany him only to assist him and would not even look at periya perumAL \[periya perumAL was known as nArAyaNa before and was worshipped by the raghu dynasty kings in ayOdhyA, until the period of SrI rAma\].
+  - *iyamkshamAcha* – I tolerated the words of rAvaNa and the tortures of the rAkshasis (demoniac assistants of rAvaNa) thinking that “One day, I will hear his (SrI rAma’s) sweet words”.
+  - *bhUmau chaSayyA* – Even resting on ground here is due to longing to lay down in his lap one day as said in SrI rAmAyaNam sundhara kANdam 38.12 “*thavAngEsamupAviSam*” (I rested on your lap). “*niyamaScha dharmE*” – since I considered “my protection is his duty”, I remained steadfast in that faith. I said “*nathvA kurmidhaSagrIva bhasmabhasmArhathEjasA*” (Oh ten headed rAvaNa! Even though I have the power to burn you down to ashes with my chastity) seeing \[knowing\] SrI rAma. *pathivrathAthvam* (my chastity) is based on SrI rAma’s vow SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath vratham mama*” (This is my vow) and I have never thought of vowing myself and destroying these.
+  - *vipalam mamEtham* – Even his firm vow became shaken \[in my case, in not protecting me yet\]. As in the case of, “*mAnushANam kruthagnEshu kruthamiva”* – Even for SrI rAma who said in SrI rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam mAnusham manyE*” (I am also a human), there are human qualities; it happened in SrI rAma’s case as it would happen in others’ case. \[But\] his firm vow failed \[in my case\] – what is the reason for that? *mamEtham* – It is not his fault, but must be my fault only.
+- *num ichchai solli* – Telling what you desire. If you look at the underlying principle or if you see her \[nature\], you can understand that coming in contact with other dhEvathAs is unsuitable for her. This being the case, you have to be informed about your obstacles.
+- *num thOL kulaikka* – Are you so emotional to be engaged in the worship of other dhEvathAs? Would people of good conduct \[devotees\] engage in activities of people of bad conduct \[those who have no attachment towards bhagavAn\]? Don’t you usually say as in mudhal thiruvanthAdhi 63 “*thOL avanai allAl thozhA*” (my shoulders/hands will not pray anyone other than bhagavAn).
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When they ask “So, what is to be done?”, parAnkuSa nAyaki‘s friend,
 
-- *unniththu maRRoRu dheyvam thozhAL avanai allAl* – Is there not a
-  remedy based on the type of the person? Should that not be known and
-  applied accordingly? Your act is like, if one gets hurt in the knee,
-  he is being treated in the nose for that. Shouldn’t you know that “She
-  cannot handle coming in contact with other dhEvathAs”? She has never
-  worshipped any other dhEvathA before. As said in SrI rAmAyaNam bAla
-  kANdam 18.27 “*bAlyAth prabruthi susnigdha:*” (right from the cradle
-  stage lakshmaNa was a dear friend of SrI rAma), even in the infant
-  stage when children will see moon with reverence, she never revered
-  the moon \[or any other dhEvathAs\] too. Even in that stage, her
-  conduct was to your amazement as said in thiruviruththam 60 “*mulaiyO
-  muzhu muRRum pOndhila … perumAn malaiyO thiruvEnkatam enRu kaRkinRa
-  vAsagam – ivaL paramE*” (her nature is such that –  \[when she was so
-  young that\] when her breasts were not developed, etc., she was always
-  focussed on speaking about the divine hill abode of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  i.e., thiruvEnkatam); now, would she disregard the mountain \[of
-  thiruvEnkatam\] and pursue a bundle of chaff? \[nampiLLai explains SrI
-  rAmAyaNam sundhara kANdam 28.12 SlOkam here to establish that she does
-  not look out for any other dhEvathA even in dire situations\]
-  - *ananya dhaivathvam* (there is no other god) – \[sIthA says\] I
-    cannot even think “There is another dhEvathA who is the refuge. He
-    will protect”. Even while accompanying SrI rAma to assist him as
-    said in SrI rAmAyaNam “*saha pathnyA*” (chaste wife who is
-    accompanying), while he worships periya perumAL, I would accompany
-    him only to assist him and would not even look at periya perumAL
-    \[periya perumAL was known as nArAyaNa before and was worshipped by
-    the raghu dynasty kings in ayOdhyA, until the period of SrI rAma\].
-  - *iyamkshamAcha* – I tolerated the words of rAvaNa and the tortures
-    of the rAkshasis (demoniac assistants of rAvaNa) thinking that “One
-    day, I will hear his (SrI rAma’s) sweet words”.
-  - *bhUmau chaSayyA* – Even resting on ground here is due to longing to
-    lay down in his lap one day as said in SrI rAmAyaNam sundhara kANdam
-    38.12 “*thavAngEsamupAviSam*” (I rested on your lap). “*niyamaScha
-    dharmE*” – since I considered “my protection is his duty”, I
-    remained steadfast in that faith. I said “*nathvA kurmidhaSagrIva
-    bhasmabhasmArhathEjasA*” (Oh ten headed rAvaNa! Even though I have
-    the power to burn you down to ashes with my chastity) seeing
-    \[knowing\] SrI rAma. *pathivrathAthvam* (my chastity) is based on
-    SrI rAma’s vow SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath vratham
-    mama*” (This is my vow) and I have never thought of vowing myself
-    and destroying these.
-  - *vipalam mamEtham* – Even his firm vow became shaken \[in my case,
-    in not protecting me yet\]. As in the case of, “*mAnushANam
-    kruthagnEshu kruthamiva”* – Even for SrI rAma who said in SrI
-    rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam mAnusham manyE*” (I am
-    also a human), there are human qualities; it happened in SrI rAma’s
-    case as it would happen in others’ case. \[But\] his firm vow failed
-    \[in my case\] – what is the reason for that? *mamEtham* – It is not
-    his fault, but must be my fault only.
-- *num ichchai solli* – Telling what you desire. If you look at the
-  underlying principle or if you see her \[nature\], you can understand
-  that coming in contact with other dhEvathAs is unsuitable for her.
-  This being the case, you have to be informed about your obstacles.
-- *num thOL kulaikka* – Are you so emotional to be engaged in the
-  worship of other dhEvathAs? Would people of good conduct \[devotees\]
-  engage in activities of people of bad conduct \[those who have no
-  attachment towards
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]? 
-  Don’t you usually say as in mudhal thiruvanthAdhi 63 “*thOL avanai
-  allAl thozhA*” (my shoulders/hands will not pray anyone other than
-  bhagavAn).
-
-When they ask “So, what is to be done?”, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend,
-
-- *mannap padu maRai vANanai* – Try to surrender unto
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is explained fully in vEdham. Should you pursue the methods explained
-  in Agamas (religious texts for temple worship)? \[*mannap padu
-  maRai*\] *mannugai* – comes by abhyAsa (practice); learned from
-  teachers through proper training; alternatively – it also means,
-  \[vEdham\] being eternal \[with no beginning/end\], not having the
-  defects such as vipralambha (deceit) etc due to not having originated
-  from the minds of individuals, and coming by the ways of previous
-  recitals heard and recited by others \[and propagated thereof\].
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is having the greatness of being revealed by the eternal vEdham.
-- *vaN thuvarApathi mannanai* – Instead of just being hear-say, one who
-  incarnated to be physically perceived and enjoyed \[as the lord of
-  dhvArakA\]. Just as someone drowned in water is brought back to
-  conscious state by sprinkling water on that person’s face, you try to
-  awaken [parAnkuSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who fainted
-  thinking about the thErppAgan (kaNNan emperumAn as the charioteer for
-  arjuna), by reciting the divine names of vaN thuvarApathi mannan
-  \[lord of SrI dhvArAkA\].
-- *Eththumin* – To fulfil the purpose of being provided the mouth, you
-  praise him. Don’t you say as in periya thiruvanthAdhi 52 “*sIr
-  paravAdhu uNNa, vAy thAnuRumO onRu*” (Will my mouth desire for
-  consuming anything other than
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine qualities?).
-- *Eththudhalum* – Not only will you be satisfied, she will also be
-  awakened immediately after such praising of emperumAn as said in
-  thaiththirIya upanishath “*athasObhayngathO bhavathi*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  then becomes fearless).
-- *thozhudhAdumE* – Once she regains conscious, this is what she will
-  do. She will gain the strength to sustain herself and dance with joy.
+- *mannap padu maRai vANanai* – Try to surrender unto emperumAn who is explained fully in vEdham. Should you pursue the methods explained in Agamas (religious texts for temple worship)? \[*mannap padu maRai*\] *mannugai* – comes by abhyAsa (practice); learned from teachers through proper training; alternatively – it also means, \[vEdham\] being eternal \[with no beginning/end\], not having the defects such as vipralambha (deceit) etc due to not having originated from the minds of individuals, and coming by the ways of previous recitals heard and recited by others \[and propagated thereof\]. emperumAn who is having the greatness of being revealed by the eternal vEdham.
+- *vaN thuvarApathi mannanai* – Instead of just being hear-say, one who incarnated to be physically perceived and enjoyed \[as the lord of dhvArakA\]. Just as someone drowned in water is brought back to conscious state by sprinkling water on that person’s face, you try to awaken parAnkuSa nAyaki who fainted thinking about the thErppAgan (kaNNan emperumAn as the charioteer for arjuna), by reciting the divine names of vaN thuvarApathi mannan \[lord of SrI dhvArAkA\].
+- *Eththumin* – To fulfil the purpose of being provided the mouth, you praise him. Don’t you say as in periya thiruvanthAdhi 52 “*sIr paravAdhu uNNa, vAy thAnuRumO onRu*” (Will my mouth desire for consuming anything other than emperumAn‘s divine qualities?).
+- *Eththudhalum* – Not only will you be satisfied, she will also be awakened immediately after such praising of emperumAn as said in thaiththirIya upanishath “*athasObhayngathO bhavathi*” (AthmA then becomes fearless).
+- *thozhudhAdumE* – Once she regains conscious, this is what she will do. She will gain the strength to sustain herself and dance with joy.
 </details>
 </details>
 </details>

@@ -191,25 +191,24 @@ Surely, it is the Lord’s spontaneous grace that is now being shed on the Āḻ
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I wanted to ask emperumAn, who announced himself to me today and firmly united with me, ‘why did you ignore me all along?’ “.
+In the ninth pAsuram, AzhwAr says “I wanted to ask emperumAn, who announced himself to me today and firmly united with me, ‘why did you ignore me all along?’ “.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -241,111 +240,33 @@ Now, emperumAn made me to be an entity and placed himself in my heart; previousl
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 AzhwAr is saying I was focussed on asking emperumAn “Why did you mercifully accept me today and ignore me previously?” Alternatively – seing sarvESvaran’s urge in carrying AzhwAr to paramapadham, asks him “While your highness are urging much more than me, why did you remain relaxed in separation of me since time immemorial?” AzhwAr says “If your urge today is true, you should not have remained relaxed previously”; as said in SrI rAmAyaNam sundhara kANdam 36.33 “*nathvAm ihasthAm jAnIthE*” (emperumAn is not aware of your presence here), some one had to mediate in between; he remained relaxed only due to not knowing where you are mercifully present, had he known the location, would he have remained relaxed even for a moment? Do you have to know this from my words? *kamala lOchanE* – Is the beauty of your eyes not sufficient to prove this? *rAma:* – Do you have to be unaware of him? SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam kshaNamapi vinAthAm asithEkshaNAm*” (SrI rAma says – I will not survive even for a moment without seeing sIthA who has dark eyes). *rAma: kamala lOchanE* –  It is not that you are unaware of him; also it is not that you have not seen yourself in a mirror. *kamala lOchanE* – Alternatively, why is the redness in the eyes and anger?
 
-- *inRu ennaip poruL Akki* – I, who was like asath (matter), have been
-  transformed to be an entity today. He said in [thiruvAimozhi
-  5.7.3](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-3-karulap-putkodi/)
-  “*poruL allAdha ennai*” (I who was like matter).
+- *inRu ennaip poruL Akki* – I, who was like asath (matter), have been transformed to be an entity today. He said in thiruvAimozhi 5.7.3 “*poruL allAdha ennai*” (I who was like matter).
 - *thannai* – He who is desired by even the noblest persons.
-- *en uL vaiththAn* – He brought himself and placed inside me fully so
-  that he is inaccessible for others.
-- *anRu* – AzhwAr is speaking about all the earlier times, before
-  acquiring his special mercy. inRu (today) implies the time after
-  acquiring unblemished knowledge and devotion as said in thiruvAimozhi
-  1.1.1 “*mayarvaRa madhi nalam*“.
-- *ennaip puRam pOgap puNarththadhu en seyvAn* – AzhwAr remains “Both
-  separation from him previously, and union with him now, are due to his
-  desire”. Can AthmA which is parathanthram (subservient) move away or
-  come close, on its own?
-- *kunRu …* – Such praiseworthy person is the one who is residing in
-  thiruppEr which is surrounded by shining mansions which resemble an
-  array of hills.
-- *onRu enakku aruL seyya* – You can give the reason for abandoning me
-  previously or accepting me now.
-- *uNarththal uRREnE* – I stood to request him to impress upon his
-  divine heart to give a response for this. emperumAn said “Do we have
-  to explain this? Don’t you already know?” AzhwAr said “I don’t know;
-  your highness, who are omniscient should mercifully explain”.
-  emperumAn said “That is because, you accepted my entry in to your
-  heart and to reside there”; AzhwAr asked “Is there anything like my
-  acceptance? [thiruvAimozhi
-  1.7.7](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-7-yan-otti/)
-  ‘*yAn otti ennuL iruththuvam enRilan*‘ (I did not think about keeping
-  him inside my heart with acceptance)” emperumAn said “Even if you did
-  not invite me, you worshipped me after my entry”; AzhwAr said “as said
-  in [thiruvAimozhi
-  2.7.7](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-7-thirivikkiraman/)
-  ‘*maruvith thozhum manamE thandhAy’* (you bestowed the mind that made
-  me fit well at your enjoyable lotus feet and worship), even that was
-  done by your highness”; emperumAn said “Yes; even otherwise, at par
-  with me, you did not desire for worldly pleasures”; AzhwAr said “as
-  said in  [thiruvAimozhi
-  2.7.8](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-8-vamanan/)
-  ‘*ennaith thImanam keduththAy* (you reformed my evil mind), even that
-  was done by your highness”; emperumAn said “even if you did not do any
-  of these, you worked on increasing *‘madhinalam’* (thiruvAimozhi 1.1.1
-  – the knolwedge and devotion) which I bestowed on you”; AzhwAr said
-  “as said in thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya viLaiviththa*
-  *kAramar mEni*” (made abundant ocean like devotion to occur by your
-  cloud-like divine form), even that was done by your highness”; in this
-  manner, as AzhwAr kept following up with more questions, emperumAn
-  became speechless, as being consumed by an ocean. nanjIyar asked
-  bhattar “What was the ultimate answer given by ISvaran for this
-  question?” bhattar mecifully said – emperumAn became shy thinking “How
-  can I respond to AzhwAr having not acquired him all along, placing the
-  blame on him?” and stood drawing patterns with his toe on the ground –
-  is there any other response which can be given by him? That is –
-  emperumAn will neither say “You did not have the desire before to
-  reach me” nor say “You have not pursued any means previously”; but
-  will this not lead to vaishamya (partiality \[of selecting a
-  particular individual randomly\]), nairgruNya (cruelty \[letting
-  AthmAs suffer without any reason\]) for ISvara and sarvamukthi
-  prasangam (emperumAn should have liberated all, if there is no
-  specific aspect in the AthmA to attain the goal)? No. That does not
-  occur. Since emperumAn is working since time immemorial to create
-  adhvEsham (no hatred) and ichchA (desire) and is waiting for an
-  opportune time for that to mature in every AthmA. Since emperumAn did
-  not respond any further, AzhwAr thought “We have known the answer;
-  this must be the reason for his favours now: when we are not
-  considering his coming into contact with us as unfavourable, and he
-  was looking for an opportunity for such time when we don’t avoid him.
-  Or, when we give up the pursuit of all other means and pursue
-  emperumAn himself as the means, he will bestow the result”. Now, why
-  did emperumAn not mercifully explain this as the answer?  emperumAn
-  would not explain this natural attribute of a chEthana having
-  consciousness, as a sAdhanam (means) to attain him; he is the only
-  upAyam (means); he remained silent thinking “What can I, who blamed
-  AzhwAr (AthmA) all along, say?” He is the one who will feel shy for
-  what will occur in the future as said in SrI rAmAyaNam AraNya kANdam
-  10.9 “*hrIrEshA hi mamAthulA*” (this is immense shame for me, for not
-  reaching out to you and helping these brAhmaNas before they came to
-  me); emperumAn’s state is such that, he had to respond to AzhwAr’s
-  step-by-step questions. The desire which is a natural attribute of
-  consciousness is not contrary to the true nature of the self.
-  emperumAn asked “Would you not be satisfied, if you acquired your
-  desired goal?” AzhwAr responded “Yes that is sufficient for me”. Would
-  a thirsty person drink the tender coconut water only after analysing
-  and finding out how the water entered the coconut in first place?
+- *en uL vaiththAn* – He brought himself and placed inside me fully so that he is inaccessible for others.
+- *anRu* – AzhwAr is speaking about all the earlier times, before acquiring his special mercy. inRu (today) implies the time after acquiring unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*“.
+- *ennaip puRam pOgap puNarththadhu en seyvAn* – AzhwAr remains “Both separation from him previously, and union with him now, are due to his desire”. Can AthmA which is parathanthram (subservient) move away or come close, on its own?
+- *kunRu …* – Such praiseworthy person is the one who is residing in thiruppEr which is surrounded by shining mansions which resemble an array of hills.
+- *onRu enakku aruL seyya* – You can give the reason for abandoning me previously or accepting me now.
+- *uNarththal uRREnE* – I stood to request him to impress upon his divine heart to give a response for this. emperumAn said “Do we have to explain this? Don’t you already know?” AzhwAr said “I don’t know; your highness, who are omniscient should mercifully explain”. emperumAn said “That is because, you accepted my entry in to your heart and to reside there”; AzhwAr asked “Is there anything like my acceptance? thiruvAimozhi 1.7.7 ‘*yAn otti ennuL iruththuvam enRilan*‘ (I did not think about keeping him inside my heart with acceptance)” emperumAn said “Even if you did not invite me, you worshipped me after my entry”; AzhwAr said “as said in thiruvAimozhi 2.7.7 ‘*maruvith thozhum manamE thandhAy’* (you bestowed the mind that made me fit well at your enjoyable lotus feet and worship), even that was done by your highness”; emperumAn said “Yes; even otherwise, at par with me, you did not desire for worldly pleasures”; AzhwAr said “as said in  thiruvAimozhi 2.7.8 ‘*ennaith thImanam keduththAy* (you reformed my evil mind), even that was done by your highness”; emperumAn said “even if you did not do any of these, you worked on increasing *‘madhinalam’* (thiruvAimozhi 1.1.1 – the knolwedge and devotion) which I bestowed on you”; AzhwAr said “as said in thiruvAimozhi 5.3.4 “*kAdhal kadal puraiya viLaiviththa* *kAramar mEni*” (made abundant ocean like devotion to occur by your cloud-like divine form), even that was done by your highness”; in this manner, as AzhwAr kept following up with more questions, emperumAn became speechless, as being consumed by an ocean. nanjIyar asked bhattar “What was the ultimate answer given by ISvaran for this question?” bhattar mecifully said – emperumAn became shy thinking “How can I respond to AzhwAr having not acquired him all along, placing the blame on him?” and stood drawing patterns with his toe on the ground – is there any other response which can be given by him? That is – emperumAn will neither say “You did not have the desire before to reach me” nor say “You have not pursued any means previously”; but will this not lead to vaishamya (partiality \[of selecting a particular individual randomly\]), nairgruNya (cruelty \[letting AthmAs suffer without any reason\]) for ISvara and sarvamukthi prasangam (emperumAn should have liberated all, if there is no specific aspect in the AthmA to attain the goal)? No. That does not occur. Since emperumAn is working since time immemorial to create adhvEsham (no hatred) and ichchA (desire) and is waiting for an opportune time for that to mature in every AthmA. Since emperumAn did not respond any further, AzhwAr thought “We have known the answer; this must be the reason for his favours now: when we are not considering his coming into contact with us as unfavourable, and he was looking for an opportunity for such time when we don’t avoid him. Or, when we give up the pursuit of all other means and pursue emperumAn himself as the means, he will bestow the result”. Now, why did emperumAn not mercifully explain this as the answer?  emperumAn would not explain this natural attribute of a chEthana having consciousness, as a sAdhanam (means) to attain him; he is the only upAyam (means); he remained silent thinking “What can I, who blamed AzhwAr (AthmA) all along, say?” He is the one who will feel shy for what will occur in the future as said in SrI rAmAyaNam AraNya kANdam 10.9 “*hrIrEshA hi mamAthulA*” (this is immense shame for me, for not reaching out to you and helping these brAhmaNas before they came to me); emperumAn’s state is such that, he had to respond to AzhwAr’s step-by-step questions. The desire which is a natural attribute of consciousness is not contrary to the true nature of the self. emperumAn asked “Would you not be satisfied, if you acquired your desired goal?” AzhwAr responded “Yes that is sufficient for me”. Would a thirsty person drink the tender coconut water only after analysing and finding out how the water entered the coconut in first place?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I wanted to ask emperumAn, who announced himself to me today and firmly united with me, ‘why did you ignore me all along?’ “
+Ninth pAsuram. AzhwAr says “I wanted to ask emperumAn, who announced himself to me today and firmly united with me, ‘why did you ignore me all along?’ “
 
 *inRennaip poruL Akkith thannai ennuL vaiththAn*  
 *anRu ennaip puRam pOgap puNarththadhu en seyvAn  

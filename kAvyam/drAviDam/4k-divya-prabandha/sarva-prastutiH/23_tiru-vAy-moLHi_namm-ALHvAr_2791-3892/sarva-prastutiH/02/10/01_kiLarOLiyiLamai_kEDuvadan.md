@@ -213,25 +213,24 @@ Of (growing splendour and) mounting radiance.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To attain thirumalai (the divine hill of thirumAlirunjOlai) is the unsurpassed goal”.
+In the first pAsuram – AzhwAr says “To attain thirumalai (the divine hill of thirumAlirunjOlai) is the unsurpassed goal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The goal is thirumalai which is dear to [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has unsurpassed radiance”.
+In the first pAsuram – AzhwAr says “The goal is thirumalai which is dear to sarvESvaran who has unsurpassed radiance”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,7 +241,7 @@ iLamai – (beginning of) youth
 keduvadhan munnam – before going astray (in worldly matters)  
 vaLar – increasing (after descending here for his devotees)  
 oLi – radiance of auspicious qualities (such as simplicity etc)  
-mAyOn – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has amazing abilities  
+mAyOn – sarvESvaran who has amazing abilities  
 maruviya – staying firmly  
 kOyil – being the divine abode  
 vaLar – though growing  
@@ -258,92 +257,41 @@ sadhir – best
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-thirumalai which is known as thirumAlirunjOlai due to being surrounded by gardens which are growing yet youthful, is the divine abode of increasingly radiant [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has amazing abilities (his radiance increasing after descending here for his devotees) and who is staying here firmly; being in the (beginning of) one’s youth, which is qualified for rising knowledge and radiance and being free from sorrow, it is best to reach such thirumalai.
+thirumalai which is known as thirumAlirunjOlai due to being surrounded by gardens which are growing yet youthful, is the divine abode of increasingly radiant sarvESvaran who has amazing abilities (his radiance increasing after descending here for his devotees) and who is staying here firmly; being in the (beginning of) one’s youth, which is qualified for rising knowledge and radiance and being free from sorrow, it is best to reach such thirumalai.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kiLaroLi iLamai* … –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “take
-  shelter of thirumalai”; worldly people said “yes” and remained
-  indifferent; seeing that, AzhwAr asked “What makes you stay relaxed?
-  Have you not heard about SrI rAmAyaNam yudhdha kANdam 5.5 “*vayOsyA
-  hyathivarthathE*” (sIthA’s age is passing by without being enjoyed
-  \[by me (SrI rAma)\])? You are being relaxed only to waste the days
-  which pass by; can you regain the days which were lost?
-- *kiLaroLi iLamai* – when the mind becomes faithful \[in matters
-  related to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\],
-  before that faith disappears and becomes attached to worldly matters.
-  Second explanation – a person may become faithful in something at one
-  time; he may become unfaithful in the same thing after some time; so –
-  before that attachment fades away. Third explanation – Though people
-  may understand thirumalai as the goal, they may not have the physical
-  ability (in old age) to pursue; so – when their body and senses are in
-  tact and before they become old. This is explained by prahlAdhAzhwAn
-  in SrIvishNu purANam 17.74 and 17.75. *bAlyE krIdanakAsakthA: …* – in
-  their childhood, they are attached to playing sports etc and in their
-  youth they are attached to worldly pleasures. *thasmAdhbAlyE
-  vivEkAthmA yathEtha* – thus, one should pursue \[spiritual matters\]
-  in childhood with intelligence.
-- *vaLaroLi* – The divine abode of thirumalai is such that it will bring
-  in vikAra (changes) in
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who has no growth/decay naturally \[he is popularly glorified in
-  SrIvishNu saharsnAmam as “*avikArAya…*“\].
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who has amazing abilities, having growing radiance, resides eternally
-  in thirumAlirunjOlai unlike his vibhava incarnations, where he returns
-  to his divine abode of parampadham after some time in the material
-  realm.
-- *vaLar iLam pozhil sUzh mAlirunjOlai* – Those who serve are with
-  rising youthfulness; one who accepts the service is with rising
-  radiance and amazing abilities; the divine abode where they serve is
-  surrounded by well-grown and fresh gardens; thus, those who serve, one
-  who accepts the service and the divine abode are all matching in
-  qualities; though they grow, the youthfulness is still maintained.
-- *thaLarvilarAgil* – “*yanmuhUrtham kshaNam vApi vAsudhEvO na
-  chinthyathE …*” (even if one does not think about vAsudhEva for a
-  moment, that is great loss, great evil etc).
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels that
-  if one does not approach thirumalai – that is disaster in all
-  respects. Also explained as – after having acquired the knowledge of
-  “thirumalai being the goal”, being relieved from the sorrow of not
-  reaching thirumalai.
-- *sArvadhu sadhirE* – for the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  reaching thirumalai is the best option; everything else is
-  foolishness. Your thought of “instead of pursuing those \[worldly\]
-  pleasures which are perceivable by the senses, you \[spiritualists\]
-  are pursuing something that is not perceivable by the senses” is
-  foolishness; this \[attaining thirumalai\] is the most intelligent
-  goal.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kiLaroLi iLamai* … – AzhwAr said “take shelter of thirumalai”; worldly people said “yes” and remained indifferent; seeing that, AzhwAr asked “What makes you stay relaxed? Have you not heard about SrI rAmAyaNam yudhdha kANdam 5.5 “*vayOsyA hyathivarthathE*” (sIthA’s age is passing by without being enjoyed \[by me (SrI rAma)\])? You are being relaxed only to waste the days which pass by; can you regain the days which were lost?
+- *kiLaroLi iLamai* – when the mind becomes faithful \[in matters related to bhagavAn\], before that faith disappears and becomes attached to worldly matters. Second explanation – a person may become faithful in something at one time; he may become unfaithful in the same thing after some time; so – before that attachment fades away. Third explanation – Though people may understand thirumalai as the goal, they may not have the physical ability (in old age) to pursue; so – when their body and senses are in tact and before they become old. This is explained by prahlAdhAzhwAn in SrIvishNu purANam 17.74 and 17.75. *bAlyE krIdanakAsakthA: …* – in their childhood, they are attached to playing sports etc and in their youth they are attached to worldly pleasures. *thasmAdhbAlyE vivEkAthmA yathEtha* – thus, one should pursue \[spiritual matters\] in childhood with intelligence.
+- *vaLaroLi* – The divine abode of thirumalai is such that it will bring in vikAra (changes) in bhagavAn who has no growth/decay naturally \[he is popularly glorified in SrIvishNu saharsnAmam as “*avikArAya…*“\]. sarvESvaran who has amazing abilities, having growing radiance, resides eternally in thirumAlirunjOlai unlike his vibhava incarnations, where he returns to his divine abode of parampadham after some time in the material realm.
+- *vaLar iLam pozhil sUzh mAlirunjOlai* – Those who serve are with rising youthfulness; one who accepts the service is with rising radiance and amazing abilities; the divine abode where they serve is surrounded by well-grown and fresh gardens; thus, those who serve, one who accepts the service and the divine abode are all matching in qualities; though they grow, the youthfulness is still maintained.
+- *thaLarvilarAgil* – “*yanmuhUrtham kshaNam vApi vAsudhEvO na chinthyathE …*” (even if one does not think about vAsudhEva for a moment, that is great loss, great evil etc). AzhwAr feels that if one does not approach thirumalai – that is disaster in all respects. Also explained as – after having acquired the knowledge of “thirumalai being the goal”, being relieved from the sorrow of not reaching thirumalai.
+- *sArvadhu sadhirE* – for the AthmA, reaching thirumalai is the best option; everything else is foolishness. Your thought of “instead of pursuing those \[worldly\] pleasures which are perceivable by the senses, you \[spiritualists\] are pursuing something that is not perceivable by the senses” is foolishness; this \[attaining thirumalai\] is the most intelligent goal.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The goal is thirumalai which is dear to [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has unsurpassed radiance”.
+First pAsuram. AzhwAr says “The goal is thirumalai which is dear to sarvESvaran who has unsurpassed radiance”.
 
 *kiLaroLi iLamai keduvadhan munnam*  
 *vaLaroLi mAyOn maruviya kOyil*  
 *vaLariLam pozhil sUzh mAlirunjOlai*  
 *thaLarvilarAgil sArvadhu sadhirE*
 
-thirumalai which is known as thirumAlirunjOlai due to being surrounded by gardens which are growing yet youthful, is the divine abode of increasingly radiant [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has amazing abilities (his radiance increasing after descending here for his devotees) and who is staying here firmly; being in the (beginning of) one’s youth, which is qualified for rising knowledge and radiance and being free from sorrow, it is best to reach such thirumalai.
+thirumalai which is known as thirumAlirunjOlai due to being surrounded by gardens which are growing yet youthful, is the divine abode of increasingly radiant sarvESvaran who has amazing abilities (his radiance increasing after descending here for his devotees) and who is staying here firmly; being in the (beginning of) one’s youth, which is qualified for rising knowledge and radiance and being free from sorrow, it is best to reach such thirumalai.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -358,8 +306,7 @@ thirumalai which is known as thirumAlirunjOlai due to being surrounded by garden
 
 *तळर्वीलरागिल सार्वदु सदिरे *
 
-प्रचुर एवं पुष्ट वाटिकाओं से घेरे यह दिव्यदेश इसी कारण तिरुमालिरुन्चोलै कहलाया गया है। 
-यह अद्वितीय कांतिमान सर्वेश्वर का निवास है। सर्वेश्वर अद्भुत गुण संपन्न हैं ; भक्तजनों केलिए अपने नित्य-निवास श्रीवैकुण्ट से यहाँ उतरने से इन्कि कांति कम नहीं बल्कि अत्यधिक ही हुयी हैं।  ऐसे यह सर्वेश्वर इस तिरुमालिरुन्चोलै दिव्यदेश को अपना स्थिर निवास बनाए हैं। आळ्वार गाते हैं कि इस सर्वश्रेष्ठ दिव्यदेश जो उदीयमान ज्ञान एवं कांति के हेतु है तथा शोकनाशनी है, इस्को प्राप्त करना ही उचित है।
+प्रचुर एवं पुष्ट वाटिकाओं से घेरे यह दिव्यदेश इसी कारण तिरुमालिरुन्चोलै कहलाया गया है। यह अद्वितीय कांतिमान सर्वेश्वर का निवास है। सर्वेश्वर अद्भुत गुण संपन्न हैं ; भक्तजनों केलिए अपने नित्य-निवास श्रीवैकुण्ट से यहाँ उतरने से इन्कि कांति कम नहीं बल्कि अत्यधिक ही हुयी हैं।  ऐसे यह सर्वेश्वर इस तिरुमालिरुन्चोलै दिव्यदेश को अपना स्थिर निवास बनाए हैं। आळ्वार गाते हैं कि इस सर्वश्रेष्ठ दिव्यदेश जो उदीयमान ज्ञान एवं कांति के हेतु है तथा शोकनाशनी है, इस्को प्राप्त करना ही उचित है।
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

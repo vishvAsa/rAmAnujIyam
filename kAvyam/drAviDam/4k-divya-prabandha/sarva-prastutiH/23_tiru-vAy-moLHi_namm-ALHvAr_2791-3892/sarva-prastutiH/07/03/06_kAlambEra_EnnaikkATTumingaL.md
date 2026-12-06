@@ -179,25 +179,24 @@ Where vedic scholars zealously perform sacred rites.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am not at the stage where you can enquire ‘should we take her there or not’; my desire has crossed the limits; I cannot sustain myself here; take me to thenthiruppEreyil at once”.
+In the sixth pAsuram, parAnguSa nAyaki says “I am not at the stage where you can enquire ‘should we take her there or not’; my desire has crossed the limits; I cannot sustain myself here; take me to thenthiruppEreyil at once”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -230,7 +229,7 @@ irundha – abode
 
 (those who reside there)  
 nAn maRaiyALarum – distinguished persons who are experts in four vEdhams  
-vELvi – in vaidhika practices which are a form of worship of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+vELvi – in vaidhika practices which are a form of worship of emperumAn  
 OvA – occurring continuously  
 kOlam – beautiful  
 senneRkaL – paddy crops  
@@ -246,81 +245,42 @@ kAttumingaL – take me and show me
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-My lord who enslaved me by manifesting the dark cloud like beautiful form which is magnanimous by nature, arrived in front of me and stood as visualised \[by me\]; yet he was beyond the reach of my hand; my love became much larger than the ocean; take me at once to thiruppEreyil where he has arrived and is manifesting his generosity in this world, and where vaidhika practices which are a form of worship of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) are occurring continuously  in the presence of distinguished persons who are experts in four vEdhams, and which is having beautiful paddy crops which are swaying like fans and abundant water bodies.
+My lord who enslaved me by manifesting the dark cloud like beautiful form which is magnanimous by nature, arrived in front of me and stood as visualised \[by me\]; yet he was beyond the reach of my hand; my love became much larger than the ocean; take me at once to thiruppEreyil where he has arrived and is manifesting his generosity in this world, and where vaidhika practices which are a form of worship of emperumAn are occurring continuously  in the presence of distinguished persons who are experts in four vEdhams, and which is having beautiful paddy crops which are swaying like fans and abundant water bodies.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kAlampeRa ennaik kAttumingaL* – Though this is not the solution for
-  the family, there is no other solution for me. There is no fault in me
-  any more.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAlampeRa ennaik kAttumingaL* – Though this is not the solution for the family, there is no other solution for me. There is no fault in me any more.
 
 When asked “Why do you want to go immediately?”, she says,
 
-- *kAdhal kadalin migap peridhAl* – Is my love bounded? You see the word
-  which I used \[kadal – ocean\]. You are thinking “previously she said
-  in [thiruvAimozhi
-  5.3.4](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-4-uravar-kavvai/)
-  ‘kadal puraiya’ (ocean like)”. But, this love did not occur to fulfil
-  a particular purpose, it has occurred naturally in me \[so, there is
-  no boundary, it keeps growing\].
+- *kAdhal kadalin migap peridhAl* – Is my love bounded? You see the word which I used \[kadal – ocean\]. You are thinking “previously she said in thiruvAimozhi 5.3.4 ‘kadal puraiya’ (ocean like)”. But, this love did not occur to fulfil a particular purpose, it has occurred naturally in me \[so, there is no boundary, it keeps growing\].
 
 They said “still, should you not restrain your love, listen to us and follow us?” She says,
 
-- *neela mugil vaNNaththu emperumAn* – Should I follow you? Or should I
-  follow him? When he appears in front of me to accept me, how can I
-  withdraw myself from him? When he engages me with his divine form,
-  will I listen to your advice? He appeared in front of me with an
-  invigorating form and increased my love. It is his form, which
-  nurtures my love. As seen in [thiruvAimozhi
-  5.3.4](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-4-uravar-kavvai/),
-  my love grew to the size of an ocean due to his dark coloured form
-  only.
-- *niRkum munnE vandhu* – Had he not arrived near me, would I not have
-  withdrawn myself listening to your advice?
+- *neela mugil vaNNaththu emperumAn* – Should I follow you? Or should I follow him? When he appears in front of me to accept me, how can I withdraw myself from him? When he engages me with his divine form, will I listen to your advice? He appeared in front of me with an invigorating form and increased my love. It is his form, which nurtures my love. As seen in thiruvAimozhi 5.3.4, my love grew to the size of an ocean due to his dark coloured form only.
+- *niRkum munnE vandhu* – Had he not arrived near me, would I not have withdrawn myself listening to your advice?
 
 They asked “Is he reachable for you?”, she says,
 
-- *en kaikkum eydhAn* – Nice, it will be good if I get him. Not just he
-  is not talking and embracing, he is not even reachable to my hand;
-  they asked “what are you doing now?”, she says “instead of enjoying
-  him through visualisation, I desired to go to the abode where I can
-  physically enjoy him”.
-- *gyAlaththavan vandhu vIRRirundha* – Instead of having to travel far
-  and seeing him, he is manifesting all the opulence of paramapadham
-  here in thenthiruppEreyil.
-- *nAnmaRaiyALarum vELvi OvA* – Even the experts in the principles of
-  vEdham are engaged in worshipping him perpetually. Those who are
-  similar to me, will be engaged in kainkaryam (service) which fit them
-  \[instead of doing the worship for other benefits, they will do it as
-  kainkaryam\].
-- *kOlach chennel …* – The abode is such that they need not put in any
-  effort to get rain, food etc. They will get them consequentially; it
-  is said in perumAL thirumozhi 5.9. “*nIL selvam vENdAdhAn thannaiyE
-  thAn vENdum*” (Like the wealth that will desire to reach the one who
-  does not desire for the wealth and desiring for you only) and in
-  periyAzhwAr thirumozhi 5.1.4 “*angangE avai pOdharum*” (they will get
-  food, clothes etc naturally). Beautiful paddy crop will sway like a
-  fan for that abode.
-- *kUdu punal thiuppEyiRkE* – Having abundance of water due to the
-  confluence of river water, ground water and rain water.
-- *thiruppEreyiRkE* – Please take me to the invigorating abode and leave
-  me there to eliminate my fatigue. Just as the paddy crop is sustained
-  by water there, she will be sustained by the sight of that abode.
+- *en kaikkum eydhAn* – Nice, it will be good if I get him. Not just he is not talking and embracing, he is not even reachable to my hand; they asked “what are you doing now?”, she says “instead of enjoying him through visualisation, I desired to go to the abode where I can physically enjoy him”.
+- *gyAlaththavan vandhu vIRRirundha* – Instead of having to travel far and seeing him, he is manifesting all the opulence of paramapadham here in thenthiruppEreyil.
+- *nAnmaRaiyALarum vELvi OvA* – Even the experts in the principles of vEdham are engaged in worshipping him perpetually. Those who are similar to me, will be engaged in kainkaryam (service) which fit them \[instead of doing the worship for other benefits, they will do it as kainkaryam\].
+- *kOlach chennel …* – The abode is such that they need not put in any effort to get rain, food etc. They will get them consequentially; it is said in perumAL thirumozhi 5.9. “*nIL selvam vENdAdhAn thannaiyE thAn vENdum*” (Like the wealth that will desire to reach the one who does not desire for the wealth and desiring for you only) and in periyAzhwAr thirumozhi 5.1.4 “*angangE avai pOdharum*” (they will get food, clothes etc naturally). Beautiful paddy crop will sway like a fan for that abode.
+- *kUdu punal thiuppEyiRkE* – Having abundance of water due to the confluence of river water, ground water and rain water.
+- *thiruppEreyiRkE* – Please take me to the invigorating abode and leave me there to eliminate my fatigue. Just as the paddy crop is sustained by water there, she will be sustained by the sight of that abode.
 </details>
 </details>
 </details>

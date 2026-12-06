@@ -162,25 +162,24 @@ And our ills and evils cure.”
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is inviting SrIvaishNavas saying “Come, let us surrender unto emperumAn in thirumOgUr to have all our sorrows eliminated”.
+In the fourth pAsuram, AzhwAr is inviting SrIvaishNavas saying “Come, let us surrender unto emperumAn in thirumOgUr to have all our sorrows eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,66 +216,35 @@ emperumAn who is having greatly radiant luminous form, who is mercifully reclini
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *idar keda …* – The words of those who consider themselves as lords
-  (dhEvas) and sages who can both inflict their curse and bestow
-  blessing are as in “*emmai idar keda pOndhu aLiyAy*” (bless us to have
-  our sorrows eliminated). To have the sorrows mentioned in [sthOthra
-  rathnam
-  13](https://divyaprabandham.koyil.org/index.php/2016/12/sthothra-rathnam-13/)
-  “*vEdhApahAra …*” (stealing of vEdhas), to be eliminated.
-- *emmai* – Those who previously considered themselves to be, as said in
-  [SrI bhagavath gIthA 16-14](http://githa.koyil.org/index.php/16-14/)
-  ‘*ISvarOham’* (I am the controller), when afflicted with dangers, will
-  present their emptiness as said in SrI rAmAyaNam AraNya kANdam 6.16
-  “*Ehi paSya SarIrANi*” (Look at our bodies).
-- *pOndhu aLiyAy* – They (AzhwArs) will tell him that he should descend
-  and protect them. Those \[dhEvas\] who were previously ignoring, when
-  met with danger, will ask him “why are you resting, while we are
-  suffering here?” just as one would question the village chief.
-- *enRu enRu Eththi thodara* –  To continuously praise him and
-  forcefully surrender unto him due to their dangerous situation.
-- *sudar koL sOdhiyai* – emperumAn is appearing radiant thinking “at
-  least, they come to me when they are in danger”. Another explanation –
-  due to his distinguished beauty, he should be pursued for his beauty
-  alone, but he is only considered as the eliminator of hurdles.
-- *dhEvarum munivarum thodara* – dhEvas and rishis. Those who remain
-  “*ISvarOham*” and those who pursue wealth.
-- *padar koL pAmbaNaip paLLi koLvAn* – One who accepts the service of
-  ananyaprayOjanars (those who expect nothing but kainkaryam) is
-  mercifully resting in kshIrAbdhi (milky ocean) for the sake of
-  prayOjanAntharaparars (those who seek other benefits)!
-- *padar koL pAmbu* – thiruvananthAzhwAn (AdhiSEsha) who expands by the
-  touch of emperumAn.
-- *paLLi koLvAn* – thiruvananthAzhwAn is capable of making the sarvagya
-  (omniscient lord) becoming captivated by sleep due to coming in
-  contact with him.
-- *thirumOgUr* – He mercifully stood in thirumOgUr to be easily
-  approachable for us as well just as he remained easily approachable
-  for dhEvas (in kshIrAbdhi).
-- *idar keda adi paravudhum* – Let us surrender unto his divine feet to
-  have all our sorrows eliminated.
-- *thoNdIr vamminE* – All those who are sagOthris (sharing the same
-  gOthram of prapanna kulam (the clan of servitors)) should gather
-  around.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idar keda …* – The words of those who consider themselves as lords (dhEvas) and sages who can both inflict their curse and bestow blessing are as in “*emmai idar keda pOndhu aLiyAy*” (bless us to have our sorrows eliminated). To have the sorrows mentioned in sthOthra rathnam 13 “*vEdhApahAra …*” (stealing of vEdhas), to be eliminated.
+- *emmai* – Those who previously considered themselves to be, as said in SrI bhagavath gIthA 16-14 ‘*ISvarOham’* (I am the controller), when afflicted with dangers, will present their emptiness as said in SrI rAmAyaNam AraNya kANdam 6.16 “*Ehi paSya SarIrANi*” (Look at our bodies).
+- *pOndhu aLiyAy* – They (AzhwArs) will tell him that he should descend and protect them. Those \[dhEvas\] who were previously ignoring, when met with danger, will ask him “why are you resting, while we are suffering here?” just as one would question the village chief.
+- *enRu enRu Eththi thodara* –  To continuously praise him and forcefully surrender unto him due to their dangerous situation.
+- *sudar koL sOdhiyai* – emperumAn is appearing radiant thinking “at least, they come to me when they are in danger”. Another explanation – due to his distinguished beauty, he should be pursued for his beauty alone, but he is only considered as the eliminator of hurdles.
+- *dhEvarum munivarum thodara* – dhEvas and rishis. Those who remain “*ISvarOham*” and those who pursue wealth.
+- *padar koL pAmbaNaip paLLi koLvAn* – One who accepts the service of ananyaprayOjanars (those who expect nothing but kainkaryam) is mercifully resting in kshIrAbdhi (milky ocean) for the sake of prayOjanAntharaparars (those who seek other benefits)!
+- *padar koL pAmbu* – thiruvananthAzhwAn (AdhiSEsha) who expands by the touch of emperumAn.
+- *paLLi koLvAn* – thiruvananthAzhwAn is capable of making the sarvagya (omniscient lord) becoming captivated by sleep due to coming in contact with him.
+- *thirumOgUr* – He mercifully stood in thirumOgUr to be easily approachable for us as well just as he remained easily approachable for dhEvas (in kshIrAbdhi).
+- *idar keda adi paravudhum* – Let us surrender unto his divine feet to have all our sorrows eliminated.
+- *thoNdIr vamminE* – All those who are sagOthris (sharing the same gOthram of prapanna kulam (the clan of servitors)) should gather around.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is inviting SrIvaishNavas saying “Come, let us surrender unto emperumAn in thirumOgUr to have all our sorrows eliminated”.
+Fourth pAsuram. AzhwAr is inviting SrIvaishNavas saying “Come, let us surrender unto emperumAn in thirumOgUr to have all our sorrows eliminated”.
 
 *idar keda emmaip pOndhaLiyAy enRenREththich*  
 *chudar koL sOdhiyaith thEvarum munivarum thodarap*  

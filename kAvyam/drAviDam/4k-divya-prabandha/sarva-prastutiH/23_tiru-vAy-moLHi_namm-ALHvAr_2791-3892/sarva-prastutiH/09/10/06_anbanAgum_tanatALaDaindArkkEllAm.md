@@ -166,25 +166,24 @@ Truly loves those that bear true love unto Him.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
+In the sixth pAsuram, AzhwAr says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -216,43 +215,27 @@ emperumAn being with ultimate vAthsalyam for those who surrendered unto his divi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *anban …* – For those who hold his divine feet as the means, as said
-  in SrI rAmAyaNam sundhara kANdam 21.20 “*SaraNAgatha vathsala:*”
-  (sIthA says – SrI rAma shows motherly love towards those who surrender
-  unto him), he will have great love towards them where he will not see
-  their faults; SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi
-  thasya syAth’* (Even if faults are there in him, let them be). What
-  does he do to their hurdles? They will see the same fate as
-  prahlAdha’s hurdles. One who effortlessly tore apart the body of the
-  demon, hiraNya.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anban …* – For those who hold his divine feet as the means, as said in SrI rAmAyaNam sundhara kANdam 21.20 “*SaraNAgatha vathsala:*” (sIthA says – SrI rAma shows motherly love towards those who surrender unto him), he will have great love towards them where he will not see their faults; SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi thasya syAth’* (Even if faults are there in him, let them be). What does he do to their hurdles? They will see the same fate as prahlAdha’s hurdles. One who effortlessly tore apart the body of the demon, hiraNya.
 - *nan pon Eyndha madhiL* – Fort made of pure gold; attractive fort.
-- *thirukkaNNapuraththu anban* – The abode where he resides thinking
-  “this is the apt place to protect my devotees”.
-- *nALum thana meyyarkku meyyanE* – For those who are ananyaprayOjana
-  (not having any expectation other than kainkaryam) towards him, he too
-  remains ananyaprayOjana (not having any expecation other than being
-  with them). For those who have friendly attitude \[even if it is
-  superficial\], he will remain as said in SrI rAmAyaNam yudhdha kANdam
-  8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults).
+- *thirukkaNNapuraththu anban* – The abode where he resides thinking “this is the apt place to protect my devotees”.
+- *nALum thana meyyarkku meyyanE* – For those who are ananyaprayOjana (not having any expectation other than kainkaryam) towards him, he too remains ananyaprayOjana (not having any expecation other than being with them). For those who have friendly attitude \[even if it is superficial\], he will remain as said in SrI rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
+Sixth pAsuram. AzhwAr says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
 
 *anbanAgum thana thAL adaindhArkkellAm*  
 *sembon Agaththu avuNan udal kINdavan*  

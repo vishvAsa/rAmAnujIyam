@@ -193,30 +193,29 @@ What the Nāyakī brings out here is that the Supreme Lord is the Internal Contr
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter says that brahmA et al who are explained as primary deities of the universe in SAsthram, are at her disposal”.
+In the eighth pAsuram, parAnguSa nAyaki‘s mother says “My daughter says that brahmA et al who are explained as primary deities of the universe in SAsthram, are at her disposal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-uraikkinRa – explained (as a form of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in “*saSiva:*“)  
+uraikkinRa – explained (as a form of bhagavAn in “*saSiva:*“)  
 mukkaN – three-eyed  
 pirAn – rudhran who is famously known as ISvaran  
 yAnE – is my prakAram (form)  
@@ -262,63 +261,27 @@ My daughter said “the three-eyed rudhran, who is explained in SAsthram and is 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uraikkinRa mukkatpirAn* … – My daughter is saying – rudhran who is
-  explained in portions of vEdham where
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  wealth is elaborately explained, in portions where simple
-  glorifications are present as well as in thAmasa purANams (the
-  purANams in the mode of ignorance), and who helps his own group, is at
-  my disposal. Alternative explanation – He is explained as a prakAram
-  (form) for ISvara (bhagavAn) as said in [SrI bhagavath gIthA
-  10.23](http://githa.koyil.org/index.php/10-23/) “*rudhrANAm
-  SankaraSchAsmi*” (I am Sankara among the rudhras).
-- *uraikkinRa thisai mugan …* – She said – as said in sAma vEdham
-  “*virUpAkshAya brahmaNa: puthrAya jyEshtAya SrEshtAya*” (the first and
-  best son of brahmA, with deformed eyes), brahmA who is popularly known
-  through vEdham as the father of such rudhra is also at my disposal.
-- *amarar* – She said – the ten primary progenitors, who were created by
-  brahmA, and are explained in SAsthram as those who are responsible for
-  routine creation related activities are all at my disposal.
-- *uraikkinRa amarar* … – Also means that, as said in
-  “*brahmadhakshAdhaya:*” (brahmA, dhaksha et al), those progenitors who
-  are forms of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *uraikkinRa amarar kOn …* – Saying that she is indhra as said in rig
-  vEdham “*nakirindhravadhuththara:*” (Oh indhra! there is none superior
-  to you). Also said as the one who is explained as a form of bhagavAn
-  as said in [SrI bhagavath gIthA
-  10.22](http://githa.koyil.org/index.php/10-22/) “*dhEvAnAmasmi
-  vAsava:*” (I am indhra among dhEvas).
-- *munivarum …* – She said – those manu et al who meditate upon the
-  meanings of vEdham and instruct what is to be done by those residents
-  of the universe, are at my disposal.
-- *mugil vaNNan* … – As said in “*neela thOyatha madhyasthA*” (like a
-  lightning amidst a dark cloud). Did sarvESvara who appears like a
-  laden dark cloud which absorbed the water, making huge sound and
-  lights, and who is having a beautiful form, enter her?
-- *uraikkinRa ulagaththIrkku* – What shall I say to you worldly people
-  who do not discriminate between what can be expressed and cannot be,
-  and keep insisting to answer you?
-- *uraikkinRa ulagaththIrkku* – Had she mercifully not spoken I would
-  have explained about her. “*kOmaLam”* indicates her tender nature.
-  “*kodi*” indicates her \[tender\] age where she does not sustain
-  herself without a proper support just as a creeper does not stand on
-  its own as said in SrI rAmAyaNam ayOdhyA kANdam 118.34 “*pathi samyOga
-  sulabham vaya:*” (Seeing my age which is apt to get married to a man).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uraikkinRa mukkatpirAn* … – My daughter is saying – rudhran who is explained in portions of vEdham where bhagavAn‘s wealth is elaborately explained, in portions where simple glorifications are present as well as in thAmasa purANams (the purANams in the mode of ignorance), and who helps his own group, is at my disposal. Alternative explanation – He is explained as a prakAram (form) for ISvara (bhagavAn) as said in SrI bhagavath gIthA 10.23 “*rudhrANAm SankaraSchAsmi*” (I am Sankara among the rudhras).
+- *uraikkinRa thisai mugan …* – She said – as said in sAma vEdham “*virUpAkshAya brahmaNa: puthrAya jyEshtAya SrEshtAya*” (the first and best son of brahmA, with deformed eyes), brahmA who is popularly known through vEdham as the father of such rudhra is also at my disposal.
+- *amarar* – She said – the ten primary progenitors, who were created by brahmA, and are explained in SAsthram as those who are responsible for routine creation related activities are all at my disposal.
+- *uraikkinRa amarar* … – Also means that, as said in “*brahmadhakshAdhaya:*” (brahmA, dhaksha et al), those progenitors who are forms of bhagavAn.
+- *uraikkinRa amarar kOn …* – Saying that she is indhra as said in rig vEdham “*nakirindhravadhuththara:*” (Oh indhra! there is none superior to you). Also said as the one who is explained as a form of bhagavAn as said in SrI bhagavath gIthA 10.22 “*dhEvAnAmasmi vAsava:*” (I am indhra among dhEvas).
+- *munivarum …* – She said – those manu et al who meditate upon the meanings of vEdham and instruct what is to be done by those residents of the universe, are at my disposal.
+- *mugil vaNNan* … – As said in “*neela thOyatha madhyasthA*” (like a lightning amidst a dark cloud). Did sarvESvara who appears like a laden dark cloud which absorbed the water, making huge sound and lights, and who is having a beautiful form, enter her?
+- *uraikkinRa ulagaththIrkku* – What shall I say to you worldly people who do not discriminate between what can be expressed and cannot be, and keep insisting to answer you?
+- *uraikkinRa ulagaththIrkku* – Had she mercifully not spoken I would have explained about her. “*kOmaLam”* indicates her tender nature. “*kodi*” indicates her \[tender\] age where she does not sustain herself without a proper support just as a creeper does not stand on its own as said in SrI rAmAyaNam ayOdhyA kANdam 118.34 “*pathi samyOga sulabham vaya:*” (Seeing my age which is apt to get married to a man).
 </details>
 </details>
 </details>

@@ -171,25 +171,24 @@ Does His grace solely extend, out of His own accord.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to come and unite with me in this manner, there is no reason other than his mercy”.
+In the ninth pAsuram, AzhwAr says “For emperumAn to come and unite with me in this manner, there is no reason other than his mercy”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,53 +222,30 @@ I don’t think about anything as his favour; the great benefactor who enslaved 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *aRiyEn maRRu aruL* – I don’t know any other favour of his.
 - *ennai ALum pirAnAr* – The benefactor who accepts my service.
-- *veRidhE aruL seyvar* – Will shower his nirhEthuka krupai (causeless
-  mercy).
+- *veRidhE aruL seyvar* – Will shower his nirhEthuka krupai (causeless mercy).
 
-When asked “to whom?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “to whom?” AzhwAr says,
 
-- *seyvArgatku* – To those he considered to pursue as said in kata
-  upanishath 1.2.23 “*yamEvaisha vruNuthE*” (one who is desired by the
-  supreme lord). If he only helps those who put in some effort, then
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
-  have said “*veRidhE*” (causelessly). But should there not be some
-  reason for this mercy? (His) Happiness is the reason; it is said in
-  SrI bhAshyam “*priya thama Eva hi varaNIyO bhavathi*” (Isn’t the one
-  who is desired by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  pursued by emperumAn?) Even when a chEthana has ruchi (taste/intent)
-  towards bhagavAn, that is only considered as a distinguished nature of
-  the sentient being and not considered as means for the goal.
+- *seyvArgatku* – To those he considered to pursue as said in kata upanishath 1.2.23 “*yamEvaisha vruNuthE*” (one who is desired by the supreme lord). If he only helps those who put in some effort, then AzhwAr would not have said “*veRidhE*” (causelessly). But should there not be some reason for this mercy? (His) Happiness is the reason; it is said in SrI bhAshyam “*priya thama Eva hi varaNIyO bhavathi*” (Isn’t the one who is desired by emperumAn, pursued by emperumAn?) Even when a chEthana has ruchi (taste/intent) towards bhagavAn, that is only considered as a distinguished nature of the sentient being and not considered as means for the goal.
 
-When asked “Where did you find his causeless mercy?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “should I seek outside?”
+When asked “Where did you find his causeless mercy?” AzhwAr says “should I seek outside?”
 
-- *siRiyEnudaich chindhaiyuL* – I am so lowly; still I see him in my
-  heart.
-- *mU ulagum …* – An owner will care for his possessions due to the
-  relationship (owner – owned). One who properly cares for his
-  belongings, remained in my heart and interacted with me improperly.
-  Due to considering himself as lowly,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  interactions with him to be improper. emperumAn considers AzhwAr to be
-  greater than the three worlds; AzhwAr considers himself to be lower
-  than the three worlds.
+- *siRiyEnudaich chindhaiyuL* – I am so lowly; still I see him in my heart.
+- *mU ulagum …* – An owner will care for his possessions due to the relationship (owner – owned). One who properly cares for his belongings, remained in my heart and interacted with me improperly. Due to considering himself as lowly, AzhwAr considers emperumAn‘s interactions with him to be improper. emperumAn considers AzhwAr to be greater than the three worlds; AzhwAr considers himself to be lower than the three worlds.
 </details>
 </details>
 </details>

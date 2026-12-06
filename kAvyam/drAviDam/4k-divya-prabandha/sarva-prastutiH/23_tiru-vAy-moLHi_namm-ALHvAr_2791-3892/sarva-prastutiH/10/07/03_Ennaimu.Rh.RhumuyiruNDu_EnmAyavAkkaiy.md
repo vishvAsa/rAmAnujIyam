@@ -186,25 +186,24 @@ What indeed is the extent of His grace supreme?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains emperumAn’s endless affection which keeps increasing towards him.
+In the third pAsuram, AzhwAr mercifully explains emperumAn’s endless affection which keeps increasing towards him.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -247,90 +246,34 @@ Enjoying my AthmA in all ways, emperumAn entered my body which is the cause for 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ennai muRRum uyir uNdu* – The greatness acquired by fully enjoying
-  AzhwAr is even greater than the greatness acquired as said in SrI
-  rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi
-  thaththEja:*” (One cannot measure the greatness of the one who is
-  married to the daughter of SrI janaka).
-- *en mAya Akkai* – Did he stop with enjoying my AthmA (self)? AzhwAr
-  himself hated his body so much saying “this must be given up” as in
-  thiruviruththam 1 “*azhukkudambu*” (dirty body), [thiruvAimozhi
-  3.2.3](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-3-kolla-makkol/)
-  “*pollA Akkai*” (disastrous body) and [thiruvAimozhi
-  5.1.5](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-5-kanna-piranai/)
-  “*puNNai maRaiya varindhu*” (concealing the external faults,
-  surrounding me forever) and started walking away from it; while AzhwAr
-  was despising his body, emperumAn was pursuing it himself considering
-  it to be his goal.
-- *uL pukku* – AzhwAr hated it wholeheartedly and started walking away
-  from it. That is – AzhwAr is remaining there until emperumAn remains
-  there and nods in agreement with AzhwAr. emperumAn entered there since
-  he cannot leave from there until AzhwAr says in thiruvAimozhi 10.7.10
-  “*mangavottu*” (Agree to eliminate/destroy).
-- *idhan uL pukku* – AthmA is used to achith (matter) since time
-  immemorial; bhagavAn too remains in achith through chEthana; such
-  emperumAn eagerly pursued AzhwAr’s body. This body is a prakAra
-  (inseparable attribute) for the AthmA which is a prakAra for
-  emperumAn. It is said in chAndhOgya upanishath 6.3 “*anEna jIvEna
-  AthmanAnupraviSya nAma rUpE vyAkaravANi*” (all names and forms are
-  created by my entry into achith through AthmAs).
-- *ennai muRRum thAnE Ay* – Since emperumAn is pervaded everywhere both
-  in AthmAs and achith, there is nothing wrong in saying “*thAnE*” (only
-  him). emperumAn accepted what is claimed by AzhwAr as “*nAn*” (I,
-  AthmA) and his mamakAra vishayam (body which was considered by AzhwAr
-  as his belonging). AzhwAr became so great that even ISvara (lord)
-  cannot consume him fully and enjoy him.
-- *ninRa* – \[Being present with a divine form inside AzhwAr\] Unlike
-  the common state which is explained in nArAyaNa sUktham
-  “*antharbahiScha thath sarvam vyAypya nArAyaNa sthitha:*” (nArAyaNa is
-  all pervading, both inside and outside).
-- *mAyam …* – The divine abode where even the sarvESvaran, who has
-  amazing qualities and activities, reaches with great eagerness like a
-  thirsty person saying “water! water!” \[uncontrollable longing for
-  something\]
-- *thennan thirumAlirunjOlai* – thennan indicates the king, and the land
-  belongs to him; alternatively – the good abode in the southern
-  direction.
-- *thisai kaikUppich chErndha yAn* – AzhwAr desired the direction which
-  was desired by emperumAn. AzhwAr likes to reach a particular
-  direction. That is – desiring emperumAn, through that, desiring the
-  abode which he desired, and desiring the direction related to that
-  dhivyadhESam, and in this manner, I have reached the state of desiring
-  all that are related to him. This is similar to emperumAn desiring for
-  AzhwAr, and the body which is related to AzhwAr; AzhwAr himself said
-  previously in [thiruvAimozhi
-  1.8.7](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-7-kondan-ezhvidai/)
-  “*en eNthAn AnAn*” (he started desiring for what I desire for).
-- *innam pOvEnEkolO* – Is there any other destination for me beyond this
-  direction? Will I, who have reached this direction, go anywhere beyond
-  that, while he is restless for me in this manner? Now, going beyond
-  here means giving up the connection with thirumalai.
-- *enkol ammAn thiruvaruLE* – \[*ammAn thiruvaruL enkol*\] \[AzhwAr
-  thinks – How amazing is his love? He is not going to abandon us since
-  we are in our final days, yet we become bewildered thinking that he
-  may do so\] On sarvESvaran, would we not become bewildered without any
-  reason? Alternatively – Why is he restless for me as if he has not
-  done anything? Even after doing everything for AzhwAr, he is remaining
-  “what shall we do for him?” as if he has not done anything.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennai muRRum uyir uNdu* – The greatness acquired by fully enjoying AzhwAr is even greater than the greatness acquired as said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka).
+- *en mAya Akkai* – Did he stop with enjoying my AthmA (self)? AzhwAr himself hated his body so much saying “this must be given up” as in thiruviruththam 1 “*azhukkudambu*” (dirty body), thiruvAimozhi 3.2.3 “*pollA Akkai*” (disastrous body) and thiruvAimozhi 5.1.5 “*puNNai maRaiya varindhu*” (concealing the external faults, surrounding me forever) and started walking away from it; while AzhwAr was despising his body, emperumAn was pursuing it himself considering it to be his goal.
+- *uL pukku* – AzhwAr hated it wholeheartedly and started walking away from it. That is – AzhwAr is remaining there until emperumAn remains there and nods in agreement with AzhwAr. emperumAn entered there since he cannot leave from there until AzhwAr says in thiruvAimozhi 10.7.10 “*mangavottu*” (Agree to eliminate/destroy).
+- *idhan uL pukku* – AthmA is used to achith (matter) since time immemorial; bhagavAn too remains in achith through chEthana; such emperumAn eagerly pursued AzhwAr’s body. This body is a prakAra (inseparable attribute) for the AthmA which is a prakAra for emperumAn. It is said in chAndhOgya upanishath 6.3 “*anEna jIvEna AthmanAnupraviSya nAma rUpE vyAkaravANi*” (all names and forms are created by my entry into achith through AthmAs).
+- *ennai muRRum thAnE Ay* – Since emperumAn is pervaded everywhere both in AthmAs and achith, there is nothing wrong in saying “*thAnE*” (only him). emperumAn accepted what is claimed by AzhwAr as “*nAn*” (I, AthmA) and his mamakAra vishayam (body which was considered by AzhwAr as his belonging). AzhwAr became so great that even ISvara (lord) cannot consume him fully and enjoy him.
+- *ninRa* – \[Being present with a divine form inside AzhwAr\] Unlike the common state which is explained in nArAyaNa sUktham “*antharbahiScha thath sarvam vyAypya nArAyaNa sthitha:*” (nArAyaNa is all pervading, both inside and outside).
+- *mAyam …* – The divine abode where even the sarvESvaran, who has amazing qualities and activities, reaches with great eagerness like a thirsty person saying “water! water!” \[uncontrollable longing for something\]
+- *thennan thirumAlirunjOlai* – thennan indicates the king, and the land belongs to him; alternatively – the good abode in the southern direction.
+- *thisai kaikUppich chErndha yAn* – AzhwAr desired the direction which was desired by emperumAn. AzhwAr likes to reach a particular direction. That is – desiring emperumAn, through that, desiring the abode which he desired, and desiring the direction related to that dhivyadhESam, and in this manner, I have reached the state of desiring all that are related to him. This is similar to emperumAn desiring for AzhwAr, and the body which is related to AzhwAr; AzhwAr himself said previously in thiruvAimozhi 1.8.7 “*en eNthAn AnAn*” (he started desiring for what I desire for).
+- *innam pOvEnEkolO* – Is there any other destination for me beyond this direction? Will I, who have reached this direction, go anywhere beyond that, while he is restless for me in this manner? Now, going beyond here means giving up the connection with thirumalai.
+- *enkol ammAn thiruvaruLE* – \[*ammAn thiruvaruL enkol*\] \[AzhwAr thinks – How amazing is his love? He is not going to abandon us since we are in our final days, yet we become bewildered thinking that he may do so\] On sarvESvaran, would we not become bewildered without any reason? Alternatively – Why is he restless for me as if he has not done anything? Even after doing everything for AzhwAr, he is remaining “what shall we do for him?” as if he has not done anything.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains emperumAn’s endless affection which keeps increasing towards him.
+Third pAsuram. AzhwAr mercifully explains emperumAn’s endless affection which keeps increasing towards him.
 
 *ennai muRRum uyir uNdu en mAya Akkai idhanuL pukku*  
 *ennai muRRum thAnEyAy ninRa mAya ammAn sEr  

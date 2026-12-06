@@ -177,25 +177,24 @@ L
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) invites SrIvaishNavas saying “Please go to thiruvananthapuram to see the divine feet of sarvESvaran who is mercifully resting there”.
+In the eighth pAsuram, AzhwAr invites SrIvaishNavas saying “Please go to thiruvananthapuram to see the divine feet of sarvESvaran who is mercifully resting there”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,56 +235,27 @@ Cruel sins can be eliminated. It is said that krishNa who did not lose his youth
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kadu vinai kaLaiyal Agum* – We can get rid of the cruel sins which
-  cannot be eliminated by our own efforts.
-- *kAmanaip payandha kALai* – I have to instruct you only until you see
-  him! He is the one who created kAma who bewilders the whole world with
-  his beauty. When both (krishNa and kAma) are seen together, one will
-  think “kAma is mistakenly identified as beautiful”. Even what is said
-  in “*prasavAnthancha yauvanam*” (youth remains only until one becomes
-  pregnant), is not applicable here.
-- *ida vagai koNdadhu enbar* – All the learned ones say that he has
-  taken this place as his abode and will remain blissful; “*padhmanAbham
-  vidhurbudhA:*” (Learned ones know about padhmanAnAbha).
-- *ezhil aNi ananthapuram* – Nothing new can be done in paramapadham;
-  this is the unique greatness here over there \[here, the town can be
-  newly decorated\].
-- *padam udai aravil* – The blossoming which happens when sarvESvaran
-  reclines on him, is highlighted here in “*padam udai aravu*“.
-- *paLLi payinRavan* – The mattress is so cozy that even the naturally
-  omniscient lord will become unconscious while resting on it.
-- *pAdham …* – All of you who are my brethren in thinking to see his
-  divine feet as said in [thiruvAimozhi
-  9.4.5](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-5-ariyaya-ammanai/)
-  “*vari vAL aravinaNaip paLLi koLginRa kariyAn kazhalE kANak karudhum
-  karuththu*” (Dark-hued emperumAn is mercifully resting on the serpent
-  mattress which has stripes and radiance; my intellect is thinking to
-  see the divine feet of such emperumAn). During an adhyayana uthsavam,
-  when araiyar recited this pAsuram, ALavandhAr heard it and thought “We
-  should have a connection with AzhwAr \[by following his
-  instructions\]” and immediately gathered SrIvaishNavas who are his
-  disciples, and mercifully went to thiruvananthapuram.
-- *nAm* – We who know the nature of his merciful resting posture and say
-  as in [thiruvAimozhi
-  3.7.1](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-1-payilum-sudaroli/)
-  “*yavarElum avar – emmai ALum paramar*” (anyone who has the wealth of
-  worshipping emperumAn, is my lord).
-- *umakku aRiyach chonnOm* – We have told you, who are having the desire
-  to see such form of emperumAn, to know about it.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadu vinai kaLaiyal Agum* – We can get rid of the cruel sins which cannot be eliminated by our own efforts.
+- *kAmanaip payandha kALai* – I have to instruct you only until you see him! He is the one who created kAma who bewilders the whole world with his beauty. When both (krishNa and kAma) are seen together, one will think “kAma is mistakenly identified as beautiful”. Even what is said in “*prasavAnthancha yauvanam*” (youth remains only until one becomes pregnant), is not applicable here.
+- *ida vagai koNdadhu enbar* – All the learned ones say that he has taken this place as his abode and will remain blissful; “*padhmanAbham vidhurbudhA:*” (Learned ones know about padhmanAnAbha).
+- *ezhil aNi ananthapuram* – Nothing new can be done in paramapadham; this is the unique greatness here over there \[here, the town can be newly decorated\].
+- *padam udai aravil* – The blossoming which happens when sarvESvaran reclines on him, is highlighted here in “*padam udai aravu*“.
+- *paLLi payinRavan* – The mattress is so cozy that even the naturally omniscient lord will become unconscious while resting on it.
+- *pAdham …* – All of you who are my brethren in thinking to see his divine feet as said in thiruvAimozhi 9.4.5 “*vari vAL aravinaNaip paLLi koLginRa kariyAn kazhalE kANak karudhum karuththu*” (Dark-hued emperumAn is mercifully resting on the serpent mattress which has stripes and radiance; my intellect is thinking to see the divine feet of such emperumAn). During an adhyayana uthsavam, when araiyar recited this pAsuram, ALavandhAr heard it and thought “We should have a connection with AzhwAr \[by following his instructions\]” and immediately gathered SrIvaishNavas who are his disciples, and mercifully went to thiruvananthapuram.
+- *nAm* – We who know the nature of his merciful resting posture and say as in thiruvAimozhi 3.7.1 “*yavarElum avar – emmai ALum paramar*” (anyone who has the wealth of worshipping emperumAn, is my lord).
+- *umakku aRiyach chonnOm* – We have told you, who are having the desire to see such form of emperumAn, to know about it.
 </details>
 </details>
 </details>

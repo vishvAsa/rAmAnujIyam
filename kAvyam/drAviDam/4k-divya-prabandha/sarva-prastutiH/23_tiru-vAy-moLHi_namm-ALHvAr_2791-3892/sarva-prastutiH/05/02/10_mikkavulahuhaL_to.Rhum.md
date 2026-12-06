@@ -189,25 +189,24 @@ Here is the certain recipe for counteracting the trend of Kaliyuga, which detrac
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The dhEvathAs whom you worship, attained their positions by surrendering unto emperumAn; so you too surrender unto emperumAn and be saved”.
+In the tenth pAsuram, AzhwAr says “The dhEvathAs whom you worship, attained their positions by surrendering unto emperumAn; so you too surrender unto emperumAn and be saved”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, after explaining the greatness of bhAgavathas who are servitors of [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who is greater than all, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to those who take shelter of other dhEvathAs for worldly benefits “if you surrender unto emperumAn as done by the dhEvathAs to fulfil their desires, the defects of this \[kali\] yugam which cause bewilderment of your intelligence will be rid of”.
+Subsequently, after explaining the greatness of bhAgavathas who are servitors of sarvESvara, who is greater than all, AzhwAr says to those who take shelter of other dhEvathAs for worldly benefits “if you surrender unto emperumAn as done by the dhEvathAs to fulfil their desires, the defects of this \[kali\] yugam which cause bewilderment of your intelligence will be rid of”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you do what the dhEvathAs,you have surrendered to, do, your defects coming from many ages will be rid of”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “If you do what the dhEvathAs,you have surrendered to, do, your defects coming from many ages will be rid of”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,36 +236,26 @@ illai – not present.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Groups of dhEvathAs together with ISvara (rudhra) who is nagna (naked), brahmA, indhra et al, having taken shelter of the divine form of krishNa who is the shelter for all, became possessed with great wealth everywhere in all the worlds which are having abundance of tools for enjoyment; oh ones who are desirous of worldly goals! if you too are able to worship \[emperumAn\] like them \[those dhEvathAs\], none of the defects of kali yugam will be present. Implies that, in this kali yugam, the general public will be averse to worshipping [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and will mostly be following false doctrines.
+Groups of dhEvathAs together with ISvara (rudhra) who is nagna (naked), brahmA, indhra et al, having taken shelter of the divine form of krishNa who is the shelter for all, became possessed with great wealth everywhere in all the worlds which are having abundance of tools for enjoyment; oh ones who are desirous of worldly goals! if you too are able to worship \[emperumAn\] like them \[those dhEvathAs\], none of the defects of kali yugam will be present. Implies that, in this kali yugam, the general public will be averse to worshipping bhagavAn and will mostly be following false doctrines.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mikka* … – Having krishNa’s distinguished form as the auspicious
-  shelter in all the vast worlds.
-- *nakkan* … – Having taken shelter of such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  all the groups of dhEvathAs starting with rudhra, brahmA, indhra et al
-  became located everywhere with great wealth.
-- *thoNdIr* … – Oh you all who are serving unsuitable \[worldly\]
-  aspects! if you too take shelter of
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  like them, not only will your defects be gone but also the defects
-  which are induced by the \[kali\] yugam will be gone.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mikka* … – Having krishNa’s distinguished form as the auspicious shelter in all the vast worlds.
+- *nakkan* … – Having taken shelter of such emperumAn, all the groups of dhEvathAs starting with rudhra, brahmA, indhra et al became located everywhere with great wealth.
+- *thoNdIr* … – Oh you all who are serving unsuitable \[worldly\] aspects! if you too take shelter of sarvESvara like them, not only will your defects be gone but also the defects which are induced by the \[kali\] yugam will be gone.
 </details>
 </details>
 </details>

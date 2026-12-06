@@ -219,25 +219,24 @@ This is yet another stanza wherein the Āḻvār brings out, in sharp contrast, 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the temporary nature of food, drinks and similar pleasures.
+In seventh pAsuram – AzhwAr explains the temporary nature of food, drinks and similar pleasures.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Thus, meditate upon the qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the cause of all and who is greater than all.
+See nanjIyar‘s introduction. Thus, meditate upon the qualities of emperumAn who is the cause of all and who is greater than all.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram. When asked “Though wealth has the defects which you highlight, food, drinks etc have the quality of being dhAraka (that which sustains), bhOgya (that which gives pleasure)”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “even they are not permanent”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. When asked “Though wealth has the defects which you highlight, food, drinks etc have the quality of being dhAraka (that which sustains), bhOgya (that which gives pleasure)”, AzhwAr replies “even they are not permanent”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -282,63 +281,33 @@ kOmin – enjoy together
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *Amin suvai* – Apt and good taste.
 - *avai AROdu* – the well-known shat-rasam (six types of tastes)
-- *adisil uNdu* – the one who begged for food previously, once he got
-  some money, will appoint a maid-servant, call himself “mudhaliyAr”
-  (Honourable person, landlord) and will use the term “*adisil uNdAr*”
-  (ate food) \[Usually, food/rice is mentioned as sORu in thamizh in
-  colloquial language, but elegant way of saying is “adisil”\].
-- *Arndha pin …* – filling the stomach with whatever is available,
-  remained like a leech which can neither leave nor stay attached, after
-  sucking the blood; at that time some of his damsel friends would come
-  and tell him “you look very weak; how are you going to protect us if
-  you are like this?”; he will then wonder “have I not eaten before?”.
-  First when they tell, he will refuse; but then, they will take a
-  handful of food and feed him lovingly. He will not refuse at that
-  time; being captivated by their sweet-talks he will eat again.
-- *Imin* … – In the same manner, some one else will own these damsels.
-  They will feed such \[new\] person in the same way; at that time, he
-  will go there and ask them to give at least a handful of food.
-- *emakku* – The same person who would offer anything good to them
-  instead of eating/using himself, out of helpless situation, is saying
-  “for me”. But these damsels will not even look at him, to keep the new
-  person satisfied.
+- *adisil uNdu* – the one who begged for food previously, once he got some money, will appoint a maid-servant, call himself “mudhaliyAr” (Honourable person, landlord) and will use the term “*adisil uNdAr*” (ate food) \[Usually, food/rice is mentioned as sORu in thamizh in colloquial language, but elegant way of saying is “adisil”\].
+- *Arndha pin …* – filling the stomach with whatever is available, remained like a leech which can neither leave nor stay attached, after sucking the blood; at that time some of his damsel friends would come and tell him “you look very weak; how are you going to protect us if you are like this?”; he will then wonder “have I not eaten before?”. First when they tell, he will refuse; but then, they will take a handful of food and feed him lovingly. He will not refuse at that time; being captivated by their sweet-talks he will eat again.
+- *Imin* … – In the same manner, some one else will own these damsels. They will feed such \[new\] person in the same way; at that time, he will go there and ask them to give at least a handful of food.
+- *emakku* – The same person who would offer anything good to them instead of eating/using himself, out of helpless situation, is saying “for me”. But these damsels will not even look at him, to keep the new person satisfied.
 - *idaRuvar* – They will again go around, knocking.
 - *Adhalin* – Thus, this being the truth of life.
-- *kOmin* … – Enjoy the auspicious qualities of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who has thiruththuzhAy (thuLasi) garland which signifies him as the
-  owner of all wealth, who is the cause of entire creation, who is
-  having infinitely radiant form.
-- *Adhi am sOdhi guNangaLaik kOmin* – Enjoy the qualities of his
-  svarUpam (true nature) and vigraham (form) together. Enjoy them as
-  said in chAndhOgya upanishath “*aham annAdha:*” (bhagavAn is the food
-  and I am the enjoyer), thaiththirIya upanishath “*sOSnuthE …*”
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  enjoys all the auspicious qualities of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  along with him) and in periya thiruvanthAdhi 78 “*OvAdha UNAga uN*”
-  (enjoy as eternal bliss).
+- *kOmin* … – Enjoy the auspicious qualities of bhagavAn who has thiruththuzhAy (thuLasi) garland which signifies him as the owner of all wealth, who is the cause of entire creation, who is having infinitely radiant form.
+- *Adhi am sOdhi guNangaLaik kOmin* – Enjoy the qualities of his svarUpam (true nature) and vigraham (form) together. Enjoy them as said in chAndhOgya upanishath “*aham annAdha:*” (bhagavAn is the food and I am the enjoyer), thaiththirIya upanishath “*sOSnuthE …*” (jIvAthmA enjoys all the auspicious qualities of bhagavAn, along with him) and in periya thiruvanthAdhi 78 “*OvAdha UNAga uN*” (enjoy as eternal bliss).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the temporary nature of food, beverages and similar pleasures.
+Seventh pAsuram. AzhwAr explains the temporary nature of food, beverages and similar pleasures.
 
 *Amin suvai avai AROdu adisil uNdArndha pin*  
 *thU men mozhi madavAr irakkap pinnum thuRRuvAr*  
@@ -352,7 +321,7 @@ Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) expla
 
 सातवे पाशुरम में आऴ्वार् भोजन, पेय पदार्थों और इसी प्रकार के अन्य (सांसारिक) सुखों की क्षणभंगुर (अस्थायी) प्रकृति के बारे में बताते हैं।
 
-**सातवाँ पाशुरम** **–**
+**सातवाँ पाशुरम –**
 
 *आमिन् सुवै अवै आऱोडु अडिसिल् उण्डार्न्द पिन्  
 तू मॆन् मॊऴि मडवार् इरक्कप् पिन्नुम् तुट्रुवार्   

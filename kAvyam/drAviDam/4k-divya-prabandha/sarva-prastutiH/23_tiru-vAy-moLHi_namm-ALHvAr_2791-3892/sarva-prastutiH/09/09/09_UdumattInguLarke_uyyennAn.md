@@ -185,25 +185,24 @@ It is the enchanting melody of Kṛṣṇa’s flute, interspersed with signific
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “I cannot sustain myself” seeing how emperumAn stands amidst some cowherd girls and is playing flute, yet he is doing some strange acts highlighting his suffering in separation and singing some songs.
+In the ninth pAsuram, parAnguSa nAyaki says “I cannot sustain myself” seeing how emperumAn stands amidst some cowherd girls and is playing flute, yet he is doing some strange acts highlighting his suffering in separation and singing some songs.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,74 +248,28 @@ I am unable to sustain myself hearing the sweet flute sound which is revealing h
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Udhum aththIm kuzhaRkE uyyEn nAn* – The flute music itself is harming
-  so much that the others are superfluous.
-- *idai idai adhu mozhindhu* – He sings saying some lowly words in
-  between such as “I separated from you; I cannot tolerate the
-  separation”. Since she cannot say those lowly words and acts herself,
-  she is saying “adhu” (that). embAr when explaining this sequence,
-  mercifully said – As said in “*mOr uLLadhanaiyum sOREyO*” (As
-  explained in [thiruvAimozhi
-  4.6](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-6-thirpparai/)
-  – Can I feed you rice as long as you have curd? \[A lady agrees to
-  feed a man who comes to her residence. He says “I have curd and you
-  give me as much rice as needed to finish this curd” and she agrees. He
-  keeps diluting the curd (by repeatedly adding water) and tells the
-  lady “I still have some curd left” and for that the lady replies “Can
-  I feed you rice as long as you have curd?” – the principle explained
-  here is – Previously
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) experienced
-  samSlEsham (togetherness) and viSlEsham (separation) with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). We
-  could explain the connection all along. But how long can we do that?
-  AzhwAr’s emotions are beyond our understanding/expression here\]).
-  When the dhESika (expert) himself \[AzhwAr\] is saying “adhu” without
-  explaining it, how do we who are neutral \[who are not seeing the
-  inner emotions of AzhwAr\] explain this? Alternative explanation – it
-  is said as “*adhuvozhindhu*” – implying “leaving that” meaning
-  “leaving the songs which are sung in between”.
-- *than sey …* – The divine eyes which are ornaments for themselves, and
-  which can reveal their opinion to others. The eyes which will fall at
-  the feet of the girls who think “we won’t go to him” due to anger. It
-  will do everything which nambi mUththa pirAn (balarAma) can do \[on
-  behalf of krishNa\]. Being engaged in playing flute, since the mouth
-  cannot speak, the eyes will assume the activity of speaking. The
-  clarity given by speech is given through glance.
-- *thU mozhi isaigaL koNdu onRu nOkki* – Since the music is mixed with
-  beautiful speeches, engaging with the glance will be like engaging
-  with the music. Though being engaged with music, he knows prose as
-  well. This is how the activities of speech and sight have
-  interchanged.
-- *pEdhuRu mugam seydhu nondhu nondhu* – Since his ears are closer to
-  the music being played, he became distressed thinking “If we are
-  ourselves are so immersed in this music, how will the helpless girls
-  feel about it?” “If the music can torment a hard-hearted person like
-  me, what suffering will the helpless girls undergo?”
-- *pEdhai nenju aRavaRap pAdum pAttai* – The song which will make the
-  girls forget their love-fight and unite with him.
-- *Adhum onRu aRigilam* – I am not understanding the way it is harming
-  me.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Udhum aththIm kuzhaRkE uyyEn nAn* – The flute music itself is harming so much that the others are superfluous.
+- *idai idai adhu mozhindhu* – He sings saying some lowly words in between such as “I separated from you; I cannot tolerate the separation”. Since she cannot say those lowly words and acts herself, she is saying “adhu” (that). embAr when explaining this sequence, mercifully said – As said in “*mOr uLLadhanaiyum sOREyO*” (As explained in thiruvAimozhi 4.6 – Can I feed you rice as long as you have curd? \[A lady agrees to feed a man who comes to her residence. He says “I have curd and you give me as much rice as needed to finish this curd” and she agrees. He keeps diluting the curd (by repeatedly adding water) and tells the lady “I still have some curd left” and for that the lady replies “Can I feed you rice as long as you have curd?” – the principle explained here is – Previously AzhwAr experienced samSlEsham (togetherness) and viSlEsham (separation) with emperumAn. We could explain the connection all along. But how long can we do that? AzhwAr’s emotions are beyond our understanding/expression here\]). When the dhESika (expert) himself \[AzhwAr\] is saying “adhu” without explaining it, how do we who are neutral \[who are not seeing the inner emotions of AzhwAr\] explain this? Alternative explanation – it is said as “*adhuvozhindhu*” – implying “leaving that” meaning “leaving the songs which are sung in between”.
+- *than sey …* – The divine eyes which are ornaments for themselves, and which can reveal their opinion to others. The eyes which will fall at the feet of the girls who think “we won’t go to him” due to anger. It will do everything which nambi mUththa pirAn (balarAma) can do \[on behalf of krishNa\]. Being engaged in playing flute, since the mouth cannot speak, the eyes will assume the activity of speaking. The clarity given by speech is given through glance.
+- *thU mozhi isaigaL koNdu onRu nOkki* – Since the music is mixed with beautiful speeches, engaging with the glance will be like engaging with the music. Though being engaged with music, he knows prose as well. This is how the activities of speech and sight have interchanged.
+- *pEdhuRu mugam seydhu nondhu nondhu* – Since his ears are closer to the music being played, he became distressed thinking “If we are ourselves are so immersed in this music, how will the helpless girls feel about it?” “If the music can torment a hard-hearted person like me, what suffering will the helpless girls undergo?”
+- *pEdhai nenju aRavaRap pAdum pAttai* – The song which will make the girls forget their love-fight and unite with him.
+- *Adhum onRu aRigilam* – I am not understanding the way it is harming me.
 - *amma amma* – Torment! Torment!
-- *mAlaiyum vandhadhu* – The evening time has arrived to harm me
-  greatly. It feels that this evening time will finish me, without
-  having to survive and suffer further.
-- *mAyan vArAn* – The amazing emperumAn, who would come and hold the
-  feet of those who are separated from him to make them shy, is not
-  coming now.
+- *mAlaiyum vandhadhu* – The evening time has arrived to harm me greatly. It feels that this evening time will finish me, without having to survive and suffer further.
+- *mAyan vArAn* – The amazing emperumAn, who would come and hold the feet of those who are separated from him to make them shy, is not coming now.
 </details>
 </details>
 </details>

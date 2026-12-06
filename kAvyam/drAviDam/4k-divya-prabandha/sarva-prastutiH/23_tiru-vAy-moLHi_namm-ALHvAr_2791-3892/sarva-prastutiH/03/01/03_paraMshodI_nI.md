@@ -211,25 +211,23 @@ Oh, Kōvintā of rare brilliance, describe I can’t Your attributes.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction  **
+**Highlights from nanjIyar‘s introduction**
+In the third pAsuram – when emperumAn asked AzhwAr “if you say that my glories cannot be explained by certain others, can you do it?” AzhwAr says “It is not possible for me too”.
 
-In the third pAsuram – when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asked [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “if you say that my glories cannot be explained by certain others, can you do it?” AzhwAr says “It is not possible for me too”.
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+Subsequently, AzhwAr says “your nature which is radiant from all aspects cannot be explained by me too”.
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “your nature which is radiant from all aspects cannot be explained by me too”.
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+See nanjIyar‘s introduction.
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram. When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Leave those worldly people who have not started approaching me; but can you, who are different from them, speak about my glories?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even I cannot speak about your glories”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. When emperumAn says “Leave those worldly people who have not started approaching me; but can you, who are different from them, speak about my glories?” AzhwAr says “even I cannot speak about your glories”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -263,57 +261,27 @@ You are the supreme one who is having unlimited radiant form; you are glorified 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *paranjOdhi nI paramAy* – Being supreme – you are the supreme light.
-  \[The reason for paramAy – being supreme\] When someone has a little
-  bit of beauty and wealth, others will glorify saying “there is none
-  more beautiful than you; there is none wealthier than you”; but in
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  case it is so complete that there is no other entity which has such
-  beauty, wealth etc – thus you are the supreme light in the true sense
-  of supremacy as said in katOpanishath “*thasya bhAsA sarvamidham
-  vibhAthi*” (Due to the radiance of that
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  all other radiant objects are shining).
-- *nin …* – In this world, even though one may have beauty and wealth as
-  comparable or greater, still he may be glorified saying “is there any
-  one equal or greater than you?” Unlike that, since there is no supreme
-  radiance like you, you cannot be compared to any one else and none can
-  be cited as example for you. You are such a supremely radiant person
-  \[who cannot be explained by any other example\].
-- *nin uLLE …* – Though one may not even have full control over oneself,
-  he may be glorified saying “you are the controller of all” Unlike
-  that, it is your minute will that resulted in the creation of this
-  vast world – you are my radiant lord. As said in “*puthrasthE jAtha:*”
-  (you have given birth to a son), this radiance is acquired after
-  creating this world \[like the radiance acquired by a woman who gives
-  birth to a child\]. The initial “paranjOdhi” (supreme radiance) is the
-  natural radiance of bhagavAn. Here, it is the radiance acquired due to
-  being the cause.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paranjOdhi nI paramAy* – Being supreme – you are the supreme light. \[The reason for paramAy – being supreme\] When someone has a little bit of beauty and wealth, others will glorify saying “there is none more beautiful than you; there is none wealthier than you”; but in emperumAn‘s case it is so complete that there is no other entity which has such beauty, wealth etc – thus you are the supreme light in the true sense of supremacy as said in katOpanishath “*thasya bhAsA sarvamidham vibhAthi*” (Due to the radiance of that brahmam, all other radiant objects are shining).
+- *nin …* – In this world, even though one may have beauty and wealth as comparable or greater, still he may be glorified saying “is there any one equal or greater than you?” Unlike that, since there is no supreme radiance like you, you cannot be compared to any one else and none can be cited as example for you. You are such a supremely radiant person \[who cannot be explained by any other example\].
+- *nin uLLE …* – Though one may not even have full control over oneself, he may be glorified saying “you are the controller of all” Unlike that, it is your minute will that resulted in the creation of this vast world – you are my radiant lord. As said in “*puthrasthE jAtha:*” (you have given birth to a son), this radiance is acquired after creating this world \[like the radiance acquired by a woman who gives birth to a child\]. The initial “paranjOdhi” (supreme radiance) is the natural radiance of bhagavAn. Here, it is the radiance acquired due to being the cause.
 
 Even if the radiance of his supremacy can be understood/comprehended,
 
 - *gOvindhA* – the radiance of your simplicity is beyond comprehension.
-- *paNbu* – your attributes. While I can experience it, I cannot explain
-  it.
-- *gOVindhA paNburaikka mAttEnE* – As said in thiruviruththam 98
-  “*nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (That he was
-  insulted saying that he stole and ate butter, cannot be comprehended
-  in the heart), if it cannot be comprehended in the heart, how can it
-  be explained?
+- *paNbu* – your attributes. While I can experience it, I cannot explain it.
+- *gOVindhA paNburaikka mAttEnE* – As said in thiruviruththam 98 “*nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (That he was insulted saying that he stole and ate butter, cannot be comprehended in the heart), if it cannot be comprehended in the heart, how can it be explained?
 </details>
 </details>
 </details>

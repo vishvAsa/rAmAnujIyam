@@ -151,25 +151,24 @@ The mace and discus majestic, stands, inside this vassal, resplendent.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showing his fresh appearance with beauty etc after uniting with AzhwAr.
+In the first pAsuram, AzhwAr enjoys emperumAn showing his fresh appearance with beauty etc after uniting with AzhwAr.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. After enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine form, our [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) will not engage in his svarUpam (true nature) and guNam (qualities); SAsthram says that once a person holds on to emperumAn’s divine form as the auspicious abode, he/she will engage further \[in his true nature and qualities\] – but it does not instruct him/her to engage further, giving up the divine form of emperumAn; it is saying that to highlight that emperumAn’s true nature and qualities are also to be meditated upon. It does not matter whether it is for himself, his divine consorts or his servitors; his divine form is very dear to everyone.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. After enjoying emperumAn‘s divine form, our AzhwArs will not engage in his svarUpam (true nature) and guNam (qualities); SAsthram says that once a person holds on to emperumAn’s divine form as the auspicious abode, he/she will engage further \[in his true nature and qualities\] – but it does not instruct him/her to engage further, giving up the divine form of emperumAn; it is saying that to highlight that emperumAn’s true nature and qualities are also to be meditated upon. It does not matter whether it is for himself, his divine consorts or his servitors; his divine form is very dear to everyone.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -216,103 +215,39 @@ uLLAn – radiantly residing in me
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having expansive, divine eyes which are becoming reddish; his divine lips are becoming reddish and well ripened; his divine, whitish teeth line, inside the mouth, are shining radiantly; he is having swaying ear rings; he is having a beautiful form with the complexion of a dark cloud; he is having a greatly radiant divine crown; he is having four divine shoulders; he is holding the bent SrI SArngam, attractive SrI pAnchajanyam, kaumOdhaki, nandhakam and the divine weapon, thiruvAzhi; such emperumAn with a distinguished form is radiantly residing in me, who is a servitor.
+emperumAn is having expansive, divine eyes which are becoming reddish; his divine lips are becoming reddish and well ripened; his divine, whitish teeth line, inside the mouth, are shining radiantly; he is having swaying ear rings; he is having a beautiful form with the complexion of a dark cloud; he is having a greatly radiant divine crown; he is having four divine shoulders; he is holding the bent SrI SArngam, attractive SrI pAnchajanyam, kaumOdhaki, nandhakam and the divine weapon, thiruvAzhi; such emperumAn with a distinguished form is radiantly residing in me, who is a servitor.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNgaL sivandhu* – As said in chAndhOgya upanishath 1.6 “*thasya
-  yathA kapyAsam puNdarIkam Evam akshinI*” (The divine eyes of SrIman
-  nArAyaNa, the supreme lord, resemble the lotus flower which has been
-  freshly blossomed by the rays of the sun),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  eyes will be reddish; this being the case, due to the separation
-  experienced in “*mAyak kUththA*“, they became pale; and due to the
-  union experienced in “*iruththum* *viyandhu*“, they got back their
-  original reddish colour.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being
-  engrossed in emperumAn’s eyes and not moving away, can be seen in the
-  tone of this pAsuram.
-- *periya Ay* – They are having expansion and contraction. While it says
-  in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having
-  unchanging divine auspicious form), it implies – there is no change in
-  him due to karma (deeds, puNya/pApa (virtue/vice)), but there is no
-  negation of changes due to uniting with his devotees; if that happens
-  (he remains unchanging), that means he will cease to exist. Even he
-  will change according to his own greatness.
-- *vAyum sivandhu* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying –
-  not just the eyes, even the divine lips accquired their natural
-  complexion. AzhwAr is recollecting what he said in [thiruvAimozhi
-  8.6.7](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-7-konmin-idar-keda/)
-  “*sevvAy – veNpal sudarkkuzhai*” (reddish lips, whitish teeth, radiant
-  ears).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNgaL sivandhu* – As said in chAndhOgya upanishath 1.6 “*thasya yathA kapyAsam puNdarIkam Evam akshinI*” (The divine eyes of SrIman nArAyaNa, the supreme lord, resemble the lotus flower which has been freshly blossomed by the rays of the sun), emperumAn‘s eyes will be reddish; this being the case, due to the separation experienced in “*mAyak kUththA*“, they became pale; and due to the union experienced in “*iruththum* *viyandhu*“, they got back their original reddish colour. AzhwAr being engrossed in emperumAn’s eyes and not moving away, can be seen in the tone of this pAsuram.
+- *periya Ay* – They are having expansion and contraction. While it says in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form), it implies – there is no change in him due to karma (deeds, puNya/pApa (virtue/vice)), but there is no negation of changes due to uniting with his devotees; if that happens (he remains unchanging), that means he will cease to exist. Even he will change according to his own greatness.
+- *vAyum sivandhu* – AzhwAr is saying – not just the eyes, even the divine lips accquired their natural complexion. AzhwAr is recollecting what he said in thiruvAimozhi 8.6.7 “*sevvAy – veNpal sudarkkuzhai*” (reddish lips, whitish teeth, radiant ears).
 - *kanindhu* – This redness, being fully immersed, appears well ripened.
-- *uLLE* – The difficulty in leaving the reddish divine lips and
-  entering inside, is observed here.
-- *veN pal ilagu sudar* – The teeth line having white complexion which
-  is contrasting the reddish lips, and having well surrounded radiance.
-- *ilagu vilagu magara kuNdalaththan* – One who is having the swaying,
-  divine makara kuNdalam which has contrasting complexion to the
-  darkness in his divine hair. It appears that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  joyfully nodding his head thinking “we have acquired the union with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)” \[which
-  caused his earrings to sway\]. He became very joyful just as an ocean
-  broke its barriers.
-- *koNdal vaNNan* – His divine form became very dark like a rain cloud.
-  Previously his divine form was pale in complexion \[due to
-  separation\].
-- *sudar mudiyan* – One who is having a divine crown which will override
-  the beauty of everything else with its beauty. Only after eliminating
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s suffering
-  in “*mAyakkUththA*“,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
-  crowned. AzhwAr called him in [thiruvAimozhi
-  8.5.3](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-3-mudi-ser-senni-amma/)
-  “*mudi sEr senni ammA*” (oh lord with well fitting divine crown).
-- *nAngu thOLan* – After embracing
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  shoulders swelled \[due to the joy\].
-- *kuni sArngan* – Just as it is said in “*magara kuNdalaththan*“, even
-  these \[weapons\] appear like ornaments for him. In the hands of
-  valorous persons, the bow will be bent even when there is no battle.
-- *oN sangu* – The attractive conch which is praised in nAchchiyAr
-  thirumozhi 7.8 “*uNbadhu sollil … un selvam sAla azhagiyadhE*” (what
-  you eat is
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  nectarean saliva\] … you are so wealthy).
+- *uLLE* – The difficulty in leaving the reddish divine lips and entering inside, is observed here.
+- *veN pal ilagu sudar* – The teeth line having white complexion which is contrasting the reddish lips, and having well surrounded radiance.
+- *ilagu vilagu magara kuNdalaththan* – One who is having the swaying, divine makara kuNdalam which has contrasting complexion to the darkness in his divine hair. It appears that emperumAn is joyfully nodding his head thinking “we have acquired the union with AzhwAr” \[which caused his earrings to sway\]. He became very joyful just as an ocean broke its barriers.
+- *koNdal vaNNan* – His divine form became very dark like a rain cloud. Previously his divine form was pale in complexion \[due to separation\].
+- *sudar mudiyan* – One who is having a divine crown which will override the beauty of everything else with its beauty. Only after eliminating AzhwAr‘s suffering in “*mAyakkUththA*“, emperumAn was crowned. AzhwAr called him in thiruvAimozhi 8.5.3 “*mudi sEr senni ammA*” (oh lord with well fitting divine crown).
+- *nAngu thOLan* – After embracing AzhwAr, emperumAn‘s shoulders swelled \[due to the joy\].
+- *kuni sArngan* – Just as it is said in “*magara kuNdalaththan*“, even these \[weapons\] appear like ornaments for him. In the hands of valorous persons, the bow will be bent even when there is no battle.
+- *oN sangu* – The attractive conch which is praised in nAchchiyAr thirumozhi 7.8 “*uNbadhu sollil … un selvam sAla azhagiyadhE*” (what you eat is \[emperumAn‘s nectarean saliva\] … you are so wealthy).
 - *gadhai vAL AzhiyAn* – one who holds the mace, sword and chakra.
-- *oruvan* – The distinguished one due to being puNdarIkAksha
-  (lotus-eyed), kALa mEga SyAma (having dark cloud like complexion),
-  chathurbhuja (four handed) and one who has divine weapons such as
-  Sanka, chakra etc.
-- *adiyEn* – Just as his lordship is distinguished,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s servitude
-  is also distinguished. That is – AzhwAr is saying that he is a
-  servitor not due to having true knowledge about the self, but due to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  beauty.
-- *uLLAnE* – As the mind which was focussed outward is turned  inward
-  \[towards the self\], emperumAn whose beauty is generally heard in
-  “*yuvAkumAra:*” (youth and adolescent), is shiningly visible with his
-  beautiful limbs, beautiful ornaments and beautiful weapons as in a box
-  containing diamonds.
+- *oruvan* – The distinguished one due to being puNdarIkAksha (lotus-eyed), kALa mEga SyAma (having dark cloud like complexion), chathurbhuja (four handed) and one who has divine weapons such as Sanka, chakra etc.
+- *adiyEn* – Just as his lordship is distinguished, AzhwAr‘s servitude is also distinguished. That is – AzhwAr is saying that he is a servitor not due to having true knowledge about the self, but due to emperumAn‘s beauty.
+- *uLLAnE* – As the mind which was focussed outward is turned  inward \[towards the self\], emperumAn whose beauty is generally heard in “*yuvAkumAra:*” (youth and adolescent), is shiningly visible with his beautiful limbs, beautiful ornaments and beautiful weapons as in a box containing diamonds.
 </details>
 </details>
 </details>

@@ -227,25 +227,24 @@ The sense in which BhagavAn's guNam is to be understood here is that He is One w
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “after sustaining herself for a little while on hearing from me about SrI rAma, again unable to bear the sorrow, she started blabbering and praying”.
+In the fourth pAsuram – parAnkuSa nAyaki‘s mother says “after sustaining herself for a little while on hearing from me about SrI rAma, again unable to bear the sorrow, she started blabbering and praying”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, she felt distressed speaking about his favours to everyone.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the fourth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “She called out to him highlighting his favours to people in historical times and since such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not come to help her, she became pained”.
+In the fourth pAsuram – parAnkuSa nAyaki‘s mother says “She called out to him highlighting his favours to people in historical times and since such emperumAn did not come to help her, she became pained”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says”that he destroyed rAvaNa’s lankA” is not his natural quality; it only happens some times; unable to bear that [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) repeats the same incident.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – parAnkuSa nAyaki‘s mother says”that he destroyed rAvaNa’s lankA” is not his natural quality; it only happens some times; unable to bear that parAnkuSa nAyaki repeats the same incident.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -281,47 +280,25 @@ She again said with great distress “Oh one who destroyed lankA! Oh one who is 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *ilangai seRRavanE ennum* – two explanations:
-  - parAnkuSa nAyaki said “Oh one who helped me before!” (She is saying
-    this to her mother to emphasise that helping others is natural
-    quality for him). She is calling out to him as if he helped her
-    before and not helping now.
-  - parAnkuSa nAyaki said “Do you have to build a bridge, lift a
-    mountain (to bring herbs to bring back lakshmaNa’s consciousness) or
-    draw an arrow (to fight) on the bow? What hurdle is there to come to
-    me?” Whatever her mother said to get her to leave
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-    she is using the same for holding on to him further.
-- *pinnum …* – Further, she said “you are having the entourage (garuda)
-  to help like someone having a water jug at a higher level to feed
-  water for thirsty persons”. This indicates – having the able garuda in
-  his flag or having garuda as his vehicle. Even though garuda is
-  present (who can bring him to her), since he is not coming, as if her
-  heart is taken away from her, she is heaving very hot air as said in
-  SrI rAmAyaNam sundhara kANdam 17.29 “*dhahanthImiva
-  ni:SvAsairvrukshAth pallava dhAriNa: …* ” (hanuman saw sIthA pirAtti
-  who looked like burning down the trees, which are having fresh leaves
-  and are in neck deep water, with her hot breath …).
-- *kaNNIr miga* – Whatever started as heavy breathing, turned into
-  tears.
-- *kalangith thozhum* – beloved (while in separation) would usually not
-  be praying with pristine knowledge (she will be bewildered).
-- *ivaLE* – she, who is so great to be prayed by him, is now herself
-  praying for him.
+  - parAnkuSa nAyaki said “Oh one who helped me before!” (She is saying this to her mother to emphasise that helping others is natural quality for him). She is calling out to him as if he helped her before and not helping now.
+  - parAnkuSa nAyaki said “Do you have to build a bridge, lift a mountain (to bring herbs to bring back lakshmaNa’s consciousness) or draw an arrow (to fight) on the bow? What hurdle is there to come to me?” Whatever her mother said to get her to leave emperumAn, she is using the same for holding on to him further.
+- *pinnum …* – Further, she said “you are having the entourage (garuda) to help like someone having a water jug at a higher level to feed water for thirsty persons”. This indicates – having the able garuda in his flag or having garuda as his vehicle. Even though garuda is present (who can bring him to her), since he is not coming, as if her heart is taken away from her, she is heaving very hot air as said in SrI rAmAyaNam sundhara kANdam 17.29 “*dhahanthImiva ni:SvAsairvrukshAth pallava dhAriNa: …* ” (hanuman saw sIthA pirAtti who looked like burning down the trees, which are having fresh leaves and are in neck deep water, with her hot breath …).
+- *kaNNIr miga* – Whatever started as heavy breathing, turned into tears.
+- *kalangith thozhum* – beloved (while in separation) would usually not be praying with pristine knowledge (she will be bewildered).
+- *ivaLE* – she, who is so great to be prayed by him, is now herself praying for him.
 </details>
 </details>
 </details>

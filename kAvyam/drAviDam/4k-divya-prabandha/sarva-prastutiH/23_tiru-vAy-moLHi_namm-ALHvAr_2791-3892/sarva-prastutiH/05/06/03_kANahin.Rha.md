@@ -178,25 +178,24 @@ The mother tells the kinsmen that, unlike them all, with a narrow vision, confin
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the th pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter is saying that the unlimited pancha bhUthams (five elements) starting with earth are all at her disposal”.
+In the th pAsuram, parAnguSa nAyaki‘s mother says “My daughter is saying that the unlimited pancha bhUthams (five elements) starting with earth are all at her disposal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter is saying that the pancha bhUthams (five elements) which are the main cause for the universe which is known through pramANams (authentic scriptures), are all at her disposal”.
+Subsequently, parAnguSa nAyaki‘s mother says “My daughter is saying that the pancha bhUthams (five elements) which are the main cause for the universe which is known through pramANams (authentic scriptures), are all at her disposal”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,7 +227,7 @@ yAnE – I am
 ennum – she said;  
 kANginRa – attractive  
 kadal – (infinite) ocean like  
-vaNNan – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having such form  
+vaNNan – sarvESvaran who is having such form  
 ERak kolO – has entered?  
 kANginRa – seeing  
 ulagaththIrkku – you who don’t know anything beyond this world  
@@ -241,52 +240,29 @@ sollugEn – I can explain
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-My daughter, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) said “I am all the land which is seen”; she said “I am the ether which is seen”; she said “I am the hot fire, which is main among the luminous objects”; she said “I am all these vAyus, which arrive previous \[to fire, in creation sequence\], which are in close proximity, due to sustaining us”; she said “I am all the water, which is the next element \[to air in creation sequence\]”; Has [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having an ocean like attractive form, entered into her? Oh you who don’t know anything beyond this world which you are seeing! In what way can I explain the actions of my very beautiful daughter who can see what is not seen by any one?
+My daughter, parAnguSa nAyaki said “I am all the land which is seen”; she said “I am the ether which is seen”; she said “I am the hot fire, which is main among the luminous objects”; she said “I am all these vAyus, which arrive previous \[to fire, in creation sequence\], which are in close proximity, due to sustaining us”; she said “I am all the water, which is the next element \[to air in creation sequence\]”; Has sarvESvaran who is having an ocean like attractive form, entered into her? Oh you who don’t know anything beyond this world which you are seeing! In what way can I explain the actions of my very beautiful daughter who can see what is not seen by any one?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kANginRa* *nilam* … – She is saying that the whole land mass which
-  cannot be seen if one sets out to see them, is at my disposal. This is
-  the pruthvi (earth) which is in the form of effect and can be seen by
-  our eyes. If this itself is so vast, the nature of the pruthvi which
-  is in the causal form can only be known by SAsthram and is much
-  greater than the visible earth.
-- *kANginRa visumbu* … –  She said that the AkASam (ether/space) which
-  provides space for this vast earth, which cannot be fully seen, is
-  also at her disposal.
-- *kANginRa* *ikkARRu* … – In the same manner, she said that the fire
-  and the air which can be felt, are at her disposal.
-- *kANginRa kadal vaNNan …* – She said that the ocean which cannot be
-  fully seen by those who desire to see it, is also at her disposal. Did
-  the
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is having invigorating ocean like form, where the onlookers cannot
-  take their eyes off, come and enter her?
-- *kANginRa ulagaththIrkku …* – As you too are watching her like me,
-  what can I tell you now; is there any difference between you and me,
-  in being unable to explain her state?
-- *kANginRa* *en kArigai* … – What can I explain about my daughter who
-  is immersed in the infinite
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the
-  speech returned unable to measure
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  qualities) and is speaking about him?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANginRa* *nilam* … – She is saying that the whole land mass which cannot be seen if one sets out to see them, is at my disposal. This is the pruthvi (earth) which is in the form of effect and can be seen by our eyes. If this itself is so vast, the nature of the pruthvi which is in the causal form can only be known by SAsthram and is much greater than the visible earth.
+- *kANginRa visumbu* … –  She said that the AkASam (ether/space) which provides space for this vast earth, which cannot be fully seen, is also at her disposal.
+- *kANginRa* *ikkARRu* … – In the same manner, she said that the fire and the air which can be felt, are at her disposal.
+- *kANginRa kadal vaNNan …* – She said that the ocean which cannot be fully seen by those who desire to see it, is also at her disposal. Did the sarvESvaran who is having invigorating ocean like form, where the onlookers cannot take their eyes off, come and enter her?
+- *kANginRa ulagaththIrkku …* – As you too are watching her like me, what can I tell you now; is there any difference between you and me, in being unable to explain her state?
+- *kANginRa* *en kArigai* … – What can I explain about my daughter who is immersed in the infinite emperumAn as said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech returned unable to measure bhagavAn‘s qualities) and is speaking about him?
 </details>
 </details>
 </details>

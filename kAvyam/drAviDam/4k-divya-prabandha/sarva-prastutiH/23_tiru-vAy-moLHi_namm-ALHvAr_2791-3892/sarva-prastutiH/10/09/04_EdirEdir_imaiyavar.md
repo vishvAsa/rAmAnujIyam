@@ -187,25 +187,24 @@ So great was Miḷakāḻvāṉ’s love of his religion and his great preceptor
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the dhEvathAs of higher worlds arrange gardens everywhere for the SrIvaishNavas to rest and how they make joyful sounds with the help of musical instruments etc in praise of SrIvaishNavas.
+In the fourth pAsuram, AzhwAr explains how the dhEvathAs of higher worlds arrange gardens everywhere for the SrIvaishNavas to rest and how they make joyful sounds with the help of musical instruments etc in praise of SrIvaishNavas.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -235,73 +234,29 @@ dhEvathAs who don’t blink their eyes made palaces which are resting places for
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *edhir edhir …* – Everywhere, with the expectation “Will they stay
-  here? Will they stay here?” , dhEvathAs constructed rest houses. They
-  are not referred to as imaiyavar (those who don’t blink) for their
-  nature, but for their awakened state due to the urge in constructing
-  the rest houses; just as iLaiya perumAL (lakshmaNa) remained awake
-  \[in forest\] to serve perumAL (SrI rAma). They are constructing the
-  rest houses fully knowing that these SrIvaishNavas  will not rest
-  there, but are constructing to engage in kinchithkAram (a little
-  service) for sustaining their own true nature; just as those who will
-  construct welcome arches during festive season for the kings to notice
-  the same and utter a word of praise “well done”.
-- *kadhir …* – Adhithyas showed their hands \[rays\] as decorative rows
-  of lights saying “Please come in this way, please come in this way,
-  please see, please see”.This kadhiravar can also mean the groups of
-  AdhivAhikas who lead in the archirAdhi mArgam. kadhiravar – luminuous
-  persons.
-- *adhir …* – Thinking that they may rest in the palaces constructed by
-  the dhEvathAs, the residents of the \[even\] higher worlds, to stop
-  the SrIvaishNavas from hearing the welcoming words of the dhEvathAs,
-  played the drums which give out tumultuous sound, resembling the sound
-  of the ocean with tides; alternatively – they played loud music with
-  the musical instruments with the expectation of making the
-  SrIvaishNavas stay there.
-- *madhu viri …* – As the musical instruments are played and the
-  residents of various worlds along the path utter welcoming words, and
-  as the SrIvaishNavas are travelling in the path, emperumAn along with
-  pirAtti, decorates himself again and again, to present himself along
-  with pirAtti to them.
-- *mAdhavan thamarkkE* – emperumAn is decorating himself thinking “Those
-  who surrendered unto me with the purushakAram (recommendation) of
-  pirAtti, are coming to serve me in the presence of pirAtti”. Implies
-  that these SrIvaishNavas became fully devoted being captivated by the
-  beautiful decoration of Sriya:pathi.
-- *edhir edhir …* – How amazing that these SrIvaishNavas were
-  disrespected and not given rewards just because they were vaishNavas
-  in this world, are now being welcomed by the dhEvathAs and are offered
-  wonderful abodes! miLagAzhwAn once went to the capital city of a
-  kingdom hearing that the king is giving rewards to scholars. The king
-  saw him and said “You are AntharALigan (one who is in between samsAri
-  who is bound in this world and mukthAthmA who is liberated; i.e., he
-  is being identified as mumukshu, liberation seeker); you will not be
-  given any rewards”. miLagAzhwAn asked “Are you saying this due to any
-  doubt in my knowledge, scholarship etc?” The king replied “There is no
-  shortcoming in your qualities, but this is the only reason”. Hearing
-  that miLagAzhwAn said “Though I don’t have the qualities of a proper
-  vaishNava, I am glad that they abandoned me citing me to be a
-  vaishNava” and threw his upper cloth on the sky in jubiliation and
-  started dancing.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *edhir edhir …* – Everywhere, with the expectation “Will they stay here? Will they stay here?” , dhEvathAs constructed rest houses. They are not referred to as imaiyavar (those who don’t blink) for their nature, but for their awakened state due to the urge in constructing the rest houses; just as iLaiya perumAL (lakshmaNa) remained awake \[in forest\] to serve perumAL (SrI rAma). They are constructing the rest houses fully knowing that these SrIvaishNavas  will not rest there, but are constructing to engage in kinchithkAram (a little service) for sustaining their own true nature; just as those who will construct welcome arches during festive season for the kings to notice the same and utter a word of praise “well done”.
+- *kadhir …* – Adhithyas showed their hands \[rays\] as decorative rows of lights saying “Please come in this way, please come in this way, please see, please see”.This kadhiravar can also mean the groups of AdhivAhikas who lead in the archirAdhi mArgam. kadhiravar – luminuous persons.
+- *adhir …* – Thinking that they may rest in the palaces constructed by the dhEvathAs, the residents of the \[even\] higher worlds, to stop the SrIvaishNavas from hearing the welcoming words of the dhEvathAs, played the drums which give out tumultuous sound, resembling the sound of the ocean with tides; alternatively – they played loud music with the musical instruments with the expectation of making the SrIvaishNavas stay there.
+- *madhu viri …* – As the musical instruments are played and the residents of various worlds along the path utter welcoming words, and as the SrIvaishNavas are travelling in the path, emperumAn along with pirAtti, decorates himself again and again, to present himself along with pirAtti to them.
+- *mAdhavan thamarkkE* – emperumAn is decorating himself thinking “Those who surrendered unto me with the purushakAram (recommendation) of pirAtti, are coming to serve me in the presence of pirAtti”. Implies that these SrIvaishNavas became fully devoted being captivated by the beautiful decoration of Sriya:pathi.
+- *edhir edhir …* – How amazing that these SrIvaishNavas were disrespected and not given rewards just because they were vaishNavas in this world, are now being welcomed by the dhEvathAs and are offered wonderful abodes! miLagAzhwAn once went to the capital city of a kingdom hearing that the king is giving rewards to scholars. The king saw him and said “You are AntharALigan (one who is in between samsAri who is bound in this world and mukthAthmA who is liberated; i.e., he is being identified as mumukshu, liberation seeker); you will not be given any rewards”. miLagAzhwAn asked “Are you saying this due to any doubt in my knowledge, scholarship etc?” The king replied “There is no shortcoming in your qualities, but this is the only reason”. Hearing that miLagAzhwAn said “Though I don’t have the qualities of a proper vaishNava, I am glad that they abandoned me citing me to be a vaishNava” and threw his upper cloth on the sky in jubiliation and started dancing.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the dhEvathAs of higher worlds arrange gardens everywhere for the SrIvaishNavas to rest and how they make joyful sounds with the help of musical instruments etc in praise of SrIvaishNavas.  
+Fourth pAsuram. AzhwAr explains how the dhEvathAs of higher worlds arrange gardens everywhere for the SrIvaishNavas to rest and how they make joyful sounds with the help of musical instruments etc in praise of SrIvaishNavas.  
 *edhir edhir imaiyavar iruppidam vaguththanar*  
 *kadhiravar avar avar kainnirai kAttinar  
 adhir kural murasangaL alai kadal muzhakkoththa  

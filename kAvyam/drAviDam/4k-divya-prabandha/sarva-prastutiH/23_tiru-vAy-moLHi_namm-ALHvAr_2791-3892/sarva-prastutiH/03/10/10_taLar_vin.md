@@ -217,25 +217,24 @@ The Lord is everywhere, permeating effortlessly everyone and everything, at all 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no disaster for me who worshipped krishNa who is having the entire creation as his body, who has pervaded as the antharyAmi in every entity and still cannot be perceived by their senses”.
+In tenth pAsuram – AzhwAr says “There is no disaster for me who worshipped krishNa who is having the entire creation as his body, who has pervaded as the antharyAmi in every entity and still cannot be perceived by their senses”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no disaster for me who is surrendered to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the antharAthmA of entire creation, who sustains everyone and who protects those who are friendly towards him by incarnating with distinguished form”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “There is no disaster for me who is surrendered to emperumAn who is the antharAthmA of entire creation, who sustains everyone and who protects those who are friendly towards him by incarnating with distinguished form”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -270,82 +269,34 @@ kEdu ilan – am free from destruction/disaster.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is all pervading being complete without relaxing (from his ability to control) at all times in all places; he is identified exclusively by unparalleled knowledge which is the cause for everything; he is present \[as antharyAmi\] without any avayava (parts/limbs) being imperceptible for the five senses which are limited in capacity; he is the lord with well grown radiance and with distinguished form; he is pancha bhUthas, chandhra and Adhithya (since having them as SarIra (body), they can be said as him);krishNa who has greatly grown radiance due to incarnating, who is having amazing qualities; I am always free from destruction/disaster, having surrendered to the divine feet of such emperumAn.
+emperumAn is all pervading being complete without relaxing (from his ability to control) at all times in all places; he is identified exclusively by unparalleled knowledge which is the cause for everything; he is present \[as antharyAmi\] without any avayava (parts/limbs) being imperceptible for the five senses which are limited in capacity; he is the lord with well grown radiance and with distinguished form; he is pancha bhUthas, chandhra and Adhithya (since having them as SarIra (body), they can be said as him);krishNa who has greatly grown radiance due to incarnating, who is having amazing qualities; I am always free from destruction/disaster, having surrendered to the divine feet of such emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *thaLarvu inRiyE …* – Two explanations.
-  - Without any ***loss*** while being present everywhere at all times,
-    and while engaging in srushti (creation), having unparalleled
-    knowledge in the form of sankalpa (will).
-  - Pervading at all places without skipping any place at all times in a
-    singular form, being the thrividha kAraNa (three types of causes
-    upAdhAna kAraNa (material cause), sahAkArika kAraNa (ancillary
-    cause) and nimiththa kAraNa (instrumental cause)) while creating
-    everything, being an embodiment of distinguished knowledge.
-- *aLavudai* … – Just as it is not possible to measure an ocean with a
-  measuring can, sensory organs which only perceive matter (which is
-  perceivable), cannot perceive the imperceptible bhagavAn.
-- *aruvAgi niRkum* – bhagavAn will remain imperceptible by those sensory
-  organs.
-- *vaLar oLi Isanai* – When he remains the antharAthmA of [chEthana
-  (sentient](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  entity) and [achEthana (insentient
-  entity)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  in this manner, would their defects not contaminate him? No. As said
-  in rig vEdham “*dhvA suparNA sayujA sakhAyA samAnam vruksham
-  parishasvajAthE \| thayOranya: pippalam svAdhvaththi anaSnannanyO
-  abichAkasIthi \|\|*” (There are two related (servant and master) birds
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  residing in a tree (body). One bird
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  enjoys the fruits of its actions (karma) and the other one
-  (paramAthmA) being detached is radiantly witnessing that), being
-  untouched by their defects, he would have the radiance acquired by his
-  niyanthruthva (controlling ability).
-- *mUrththiyai* – While being jagath SarIri (having entire creation as
-  his body), he is also present with spiritual divine form in nithya
-  vibhUthi (paramapadham – spiritual realm).
-- *pUthangaL aindhai iru sudarai* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  both aspects – that is, being with divine form and being with the
-  entire creation as his body. To indicate that, AzhwAr said “*pUthangaL
-  aindhai iru sudarai*” – his being the controller of leelA vibhUthi
-  (material realm) is explained by highlighting pancha bhUtha (five
-  great elements) which are part of kAraNa (intermediary cause) and
-  chandhra/sUrya (moon/sun) which are part of the final effect.
-- *kiLar oLi mAyanaik kaNNanai* – emperumAn who descended as krishNa
-  into this material realm bringing along his spiritual divine
-  paraphernalia/form.
-- *kaNNanaith thAL paRRi* – Holding on to the divine feet of emperumAn
-  who said as in SrI bhagavath gIthA 18.66 “*mAm Ekam SaraNam vraja*”
-  (surrender unto me only).
-- *yAn enRum kEdilanE* – There is no disaster for me who properly held
-  on to the divine feet of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  sustains due to the eternal relationship with the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  even when the AthmA is shying away from him and when that AthmA
-  becomes friendly towards him, he appears in front and protects the
-  AthmA.
+  - Without any ***loss*** while being present everywhere at all times, and while engaging in srushti (creation), having unparalleled knowledge in the form of sankalpa (will).
+  - Pervading at all places without skipping any place at all times in a singular form, being the thrividha kAraNa (three types of causes upAdhAna kAraNa (material cause), sahAkArika kAraNa (ancillary cause) and nimiththa kAraNa (instrumental cause)) while creating everything, being an embodiment of distinguished knowledge.
+- *aLavudai* … – Just as it is not possible to measure an ocean with a measuring can, sensory organs which only perceive matter (which is perceivable), cannot perceive the imperceptible bhagavAn.
+- *aruvAgi niRkum* – bhagavAn will remain imperceptible by those sensory organs.
+- *vaLar oLi Isanai* – When he remains the antharAthmA of chEthana (sentient entity) and achEthana (insentient entity) in this manner, would their defects not contaminate him? No. As said in rig vEdham “*dhvA suparNA sayujA sakhAyA samAnam vruksham parishasvajAthE \| thayOranya: pippalam svAdhvaththi anaSnannanyO abichAkasIthi \|\|*” (There are two related (servant and master) birds (jIvAthmA and paramAthmA) residing in a tree (body). One bird (jIvAthmA) enjoys the fruits of its actions (karma) and the other one (paramAthmA) being detached is radiantly witnessing that), being untouched by their defects, he would have the radiance acquired by his niyanthruthva (controlling ability).
+- *mUrththiyai* – While being jagath SarIri (having entire creation as his body), he is also present with spiritual divine form in nithya vibhUthi (paramapadham – spiritual realm).
+- *pUthangaL aindhai iru sudarai* – AzhwAr enjoys emperumAn‘s both aspects – that is, being with divine form and being with the entire creation as his body. To indicate that, AzhwAr said “*pUthangaL aindhai iru sudarai*” – his being the controller of leelA vibhUthi (material realm) is explained by highlighting pancha bhUtha (five great elements) which are part of kAraNa (intermediary cause) and chandhra/sUrya (moon/sun) which are part of the final effect.
+- *kiLar oLi mAyanaik kaNNanai* – emperumAn who descended as krishNa into this material realm bringing along his spiritual divine paraphernalia/form.
+- *kaNNanaith thAL paRRi* – Holding on to the divine feet of emperumAn who said as in SrI bhagavath gIthA 18.66 “*mAm Ekam SaraNam vraja*” (surrender unto me only).
+- *yAn enRum kEdilanE* – There is no disaster for me who properly held on to the divine feet of emperumAn who sustains due to the eternal relationship with the AthmA, even when the AthmA is shying away from him and when that AthmA becomes friendly towards him, he appears in front and protects the AthmA.
 </details>
 </details>
 </details>

@@ -245,25 +245,24 @@ svAmi DeSikan describes the gist of this pASuram through the words – 'satcitta
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Whatever ambitions I had towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he manifested the same towards me”.
+In the seventh pAsuram – AzhwAr says “Whatever ambitions I had towards emperumAn, he manifested the same towards me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “He held my thoughts as his own”.
+Subsequently, AzhwAr says “He held my thoughts as his own”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Not only he established my subservience towards him, he manifested towards me the same attachment he has towards nithya vibhUthi (paramapadham – spiritual realm)”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr says “Not only he established my subservience towards him, he manifested towards me the same attachment he has towards nithya vibhUthi (paramapadham – spiritual realm)”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -283,58 +282,34 @@ AnAn – started desiring
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) killed the seven bulls (which were stopping him from marrying nappinnai) and protected all the worlds by consuming them. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed towards me the desire that he shows towards paramapadham, which is also what I desire for.
+emperumAn killed the seven bulls (which were stopping him from marrying nappinnai) and protected all the worlds by consuming them. Such emperumAn showed towards me the desire that he shows towards paramapadham, which is also what I desire for.
 
-Just like I like to enjoy him in paramapadham, he liked to enjoy me the same way in this samsAram itself. It is also explained that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) accomplished what [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired for.
+Just like I like to enjoy him in paramapadham, he liked to enjoy me the same way in this samsAram itself. It is also explained that emperumAn accomplished what AzhwAr desired for.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koNdAn Ezh vidai* – krishNa killed the seven bulls which were
-  stopping him from being united with nappinnaip pirAtti (sathyA, the
-  daughter of kumba who is the brother of yasOdhA).
-- *uNdAn Ezh vaiyam* – Just as he could not bear the worlds tormenting
-  during deluge and so consumed them to protect them, he united with me
-  as if he could not bear the separation from me .
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNdAn Ezh vidai* – krishNa killed the seven bulls which were stopping him from being united with nappinnaip pirAtti (sathyA, the daughter of kumba who is the brother of yasOdhA).
+- *uNdAn Ezh vaiyam* – Just as he could not bear the worlds tormenting during deluge and so consumed them to protect them, he united with me as if he could not bear the separation from me .
 
 Further more,
 
-- *thaN thAmam seydhu* – paramapadham is a place which has a pleasing
-  coolness. Whatever attachment he has towards paramapadham, he
-  manifested the same towards me. Also explained as,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying
-  “though I am in this samsAram (material realm), he treated me as a
-  resident of paramapadham”.
+- *thaN thAmam seydhu* – paramapadham is a place which has a pleasing coolness. Whatever attachment he has towards paramapadham, he manifested the same towards me. Also explained as, AzhwAr saying “though I am in this samsAram (material realm), he treated me as a resident of paramapadham”.
 - *en eN thAn AnAnE* – two explanations:
   - He fulfilled my goal as I desired.
-  - He assumed my desires as his own. In other words, just like AzhwAr
-    wants to enjoy
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    in paramapadham as he says in thiruvAimozhi 9.3.7 “*mAga vaikundham
-    kANbadhaRku en manam EkameNNum*” (my heart constantly desires to see
-    paramapadham), thiruviruththam 47 “*kaNNan viNNUr thozhavE
-    sariginRadhu sangam*” (due to my longing to see
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-    paramapadham, I am becoming weak and my bangles are falling off as I
-    become leaner),
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    too desires “Let us go to
-    [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) and enjoy
-    [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) there”.
+  - He assumed my desires as his own. In other words, just like AzhwAr wants to enjoy emperumAn in paramapadham as he says in thiruvAimozhi 9.3.7 “*mAga vaikundham kANbadhaRku en manam EkameNNum*” (my heart constantly desires to see paramapadham), thiruviruththam 47 “*kaNNan viNNUr thozhavE sariginRadhu sangam*” (due to my longing to see emperumAn‘s paramapadham, I am becoming weak and my bangles are falling off as I become leaner), emperumAn too desires “Let us go to AzhwArthirunagari and enjoy AzhwAr there”.
 </details>
 </details>
 </details>

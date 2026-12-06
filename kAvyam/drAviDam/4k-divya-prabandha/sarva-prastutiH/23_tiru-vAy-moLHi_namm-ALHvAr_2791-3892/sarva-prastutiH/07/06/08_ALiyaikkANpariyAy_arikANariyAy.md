@@ -182,25 +182,24 @@ The Āḻvār would want to know when he can enjoy the supreme bliss of beholdin
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am not able to see sarvESvaran who killed enemies such as mAli et al”.
+In the eighth pAsuram, AzhwAr says “I am not able to see sarvESvaran who killed enemies such as mAli et al”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Eighth pAsuram. In the first two pAsurams, AzhwAr explained that emperumAn is the goal; in the next five pAsurams, AzhwAr explained that emperumAn is the means to reach him; in this pAsuram and the next pAsuram, his quality of eliminating enemies is explained, and that he will himself remove all the hurdles, is explained.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Eighth pAsuram. In the first two pAsurams, AzhwAr explained that emperumAn is the goal; in the next five pAsurams, AzhwAr explained that emperumAn is the means to reach him; in this pAsuram and the next pAsuram, his quality of eliminating enemies is explained, and that he will himself remove all the hurdles, is explained.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -247,59 +246,29 @@ Implies “As he destroyed mAli, sumAli and others, would he also destroy our rA
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 \[This incident is narrated in SrI rAmAyaNam uththara kANdam, where vishNu kills many demons in lankA, long before the birth of rAvaNa\]
 
 - *Aliyaik kAN pariyAy* – Like a horse which saw a yALi.
-- *ari kAN nariyAy* – Like a jackal which saw a lion. In SrIrAmAyaNam,
-  how the rAkshasas feared is explained through various examples; AzhwAr
-  is highlighting a couple of them here.
-- *arakkar ULaiyittu* – As AzhwAr said “nari” (jackal) previously, he is
-  saying “*ULaiyittu*” (howling of a jackal) in that context.
-- *anRu …* – Being unable to fight the war directly in the battlefield,
-  they left lankA and hid in the pAthALam (netherworld). Just as an
-  anthill (where snakes live) will never be free from snakes, lankA is
-  always filled with rAkshasas, and hence the likes of mAli, sumAli,
-  mAlyavAn were residing there; it is explained that emperumAn arrived
-  there riding the garudAzhwAr and destroyed them. AzhwAr is speaking
-  about that here.
-- *pilam pukku oLippa* – It is not ethical to kill those who dropped
-  their weapons and those who fled the battlefield; hence, those who
-  fled from there and hid in the pAthALam, eventually perished there.
-- *mILiyam puLLaik kadAy* – *miLiyam* is considered as a single word,
-  where it means, powerful; saying “one who rides the powerful
-  garudAzhwAr”; it could be considered as “*mILi am puL*“, as said in
-  [thiruvAimozhi
-  3.10.2](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-2-kuraivil-thadam-kadal/)
-  “*kaRai aNi mUkkudaip puLLaik kadAvi*” (riding garudAzhwAr who is
-  having a stain as ornamental decoration on its divine beak), one who
-  rides garudAzhwAr who is having an attractive form for the favourable
-  ones and who remains as mruthyu (death) for the unfavourable ones, as
-  said in periya thirumozhi 6.8.3 “*thUvAya puL Urndhu*” (riding the
-  bird with wings). AzhwArs seek for the beautiful sight of emperumAn
-  riding on garudAzhwAr and appearing in front of them. mILi means vali
-  (strength), mruthyu (death) and the leader of a desert kingdom.
-- *viRal mAliyaik konRu* – Thus, one of the prominent ones is
-  highlighted here.
-- *pinnum …* – Further, killed many brave men and created a mountain of
-  dead bodies. Increasing the height of the mountains with the dead
-  bodies on top of them.
-- *adarththAnaiyum kANdungolO* – Just as he destroyed the demoniac
-  forces, would we see him after he eliminates our hurdles, and will we
-  end up seeing him?
+- *ari kAN nariyAy* – Like a jackal which saw a lion. In SrIrAmAyaNam, how the rAkshasas feared is explained through various examples; AzhwAr is highlighting a couple of them here.
+- *arakkar ULaiyittu* – As AzhwAr said “nari” (jackal) previously, he is saying “*ULaiyittu*” (howling of a jackal) in that context.
+- *anRu …* – Being unable to fight the war directly in the battlefield, they left lankA and hid in the pAthALam (netherworld). Just as an anthill (where snakes live) will never be free from snakes, lankA is always filled with rAkshasas, and hence the likes of mAli, sumAli, mAlyavAn were residing there; it is explained that emperumAn arrived there riding the garudAzhwAr and destroyed them. AzhwAr is speaking about that here.
+- *pilam pukku oLippa* – It is not ethical to kill those who dropped their weapons and those who fled the battlefield; hence, those who fled from there and hid in the pAthALam, eventually perished there.
+- *mILiyam puLLaik kadAy* – *miLiyam* is considered as a single word, where it means, powerful; saying “one who rides the powerful garudAzhwAr”; it could be considered as “*mILi am puL*“, as said in thiruvAimozhi 3.10.2 “*kaRai aNi mUkkudaip puLLaik kadAvi*” (riding garudAzhwAr who is having a stain as ornamental decoration on its divine beak), one who rides garudAzhwAr who is having an attractive form for the favourable ones and who remains as mruthyu (death) for the unfavourable ones, as said in periya thirumozhi 6.8.3 “*thUvAya puL Urndhu*” (riding the bird with wings). AzhwArs seek for the beautiful sight of emperumAn riding on garudAzhwAr and appearing in front of them. mILi means vali (strength), mruthyu (death) and the leader of a desert kingdom.
+- *viRal mAliyaik konRu* – Thus, one of the prominent ones is highlighted here.
+- *pinnum …* – Further, killed many brave men and created a mountain of dead bodies. Increasing the height of the mountains with the dead bodies on top of them.
+- *adarththAnaiyum kANdungolO* – Just as he destroyed the demoniac forces, would we see him after he eliminates our hurdles, and will we end up seeing him?
 </details>
 </details>
 </details>

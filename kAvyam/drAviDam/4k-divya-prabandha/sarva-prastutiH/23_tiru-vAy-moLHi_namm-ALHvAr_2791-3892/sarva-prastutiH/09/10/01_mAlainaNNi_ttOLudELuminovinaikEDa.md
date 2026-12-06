@@ -177,25 +177,24 @@ And salvation attain, purged of your sins, one and all.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the th pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is briefly highlighting the surrender explained in this decad by saying “Surrender unto emperumAn who is mercifully standing in thirukkaNNapuram to have all your sorrows eliminated”.
+In the th pAsuram, AzhwAr is briefly highlighting the surrender explained in this decad by saying “Surrender unto emperumAn who is mercifully standing in thirukkaNNapuram to have all your sorrows eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,58 +224,32 @@ emperumAn protecting the universe, being vatathaLaSAyi, with agadithagatanA sAma
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAlai naNNith thozhudhu ezhuminO* – Try to attain upliftment by
-  surrendering unto the divine feet of sarvESvaran. mAl indicates love
-  which is a result of friendship, implying  “acquire love”; that is,
-  being a devotee. Due to his familiarity with what is said in
-  thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise), here he is
-  saying “*thozhudhu ezhiminO*“. Since he was engaged in prapaththi
-  (surrender) based on emperumAn’s mercy as said in thiruvAimozhi 1.1.1
-  “*aruLinan*” (mercifully gave), he is speaking with that impression.
-- *ezhuminO* – AzhwAr is telling for many \[in plural\] since
-  sarvESvaran is the lord of all AthmAs, and their servitude toward him
-  is a common state for everyone.
-- *vinai keda* – The hurdles in attaining bhagavAn; alternate
-  explanation – to eliminate the suffering in separation which was
-  experienced in thiruvAimozhi 9.9 “*malligai kamazh thenRal*“.
-- *kAlai mAlai* – Saying that there is no restriction in approaching and
-  surrendering to emperumAn. As said in [iraNdAm thiruvandhadhi
-  73](https://divyaprabandham.koyil.org/index.php/2018/01/irandam-thiruvandhadhi-73/)
-  “*Adhi nadu andhi vAy*” (during all times in the morning, noon and
-  night).
-- *kamala malar ittu* – Lotus is a representative of all flowers.
-  Implies that the materialistic objects which you desire, are
-  sufficient to be offered to emperumAn.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAlai naNNith thozhudhu ezhuminO* – Try to attain upliftment by surrendering unto the divine feet of sarvESvaran. mAl indicates love which is a result of friendship, implying  “acquire love”; that is, being a devotee. Due to his familiarity with what is said in thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise), here he is saying “*thozhudhu ezhiminO*“. Since he was engaged in prapaththi (surrender) based on emperumAn’s mercy as said in thiruvAimozhi 1.1.1 “*aruLinan*” (mercifully gave), he is speaking with that impression.
+- *ezhuminO* – AzhwAr is telling for many \[in plural\] since sarvESvaran is the lord of all AthmAs, and their servitude toward him is a common state for everyone.
+- *vinai keda* – The hurdles in attaining bhagavAn; alternate explanation – to eliminate the suffering in separation which was experienced in thiruvAimozhi 9.9 “*malligai kamazh thenRal*“.
+- *kAlai mAlai* – Saying that there is no restriction in approaching and surrendering to emperumAn. As said in iraNdAm thiruvandhadhi 73 “*Adhi nadu andhi vAy*” (during all times in the morning, noon and night).
+- *kamala malar ittu* – Lotus is a representative of all flowers. Implies that the materialistic objects which you desire, are sufficient to be offered to emperumAn.
 - *nIr* – You are qualified enough.
-- *vElai …* – In thirukkaNNapuram which is surrounded by fort which is
-  hit by the rising tides since the ocean is nearby. Implying that it is
-  an invigorating abode.
-- *Alin mElAl amarndhAn* – One who rested on the pipal leaf, having all
-  the worlds in his stomach. Implies that even if your hurdles are very
-  difficult to be eliminated, he will eliminate them. Pray to his divine
-  feet.
-- *Alin mElAl amarndhAn* – Al – water, place. Also implies pipal leaf on
-  water; or on the space atop pipal; Al \[second one\] – word added to
-  have pleasing sound.
+- *vElai …* – In thirukkaNNapuram which is surrounded by fort which is hit by the rising tides since the ocean is nearby. Implying that it is an invigorating abode.
+- *Alin mElAl amarndhAn* – One who rested on the pipal leaf, having all the worlds in his stomach. Implies that even if your hurdles are very difficult to be eliminated, he will eliminate them. Pray to his divine feet.
+- *Alin mElAl amarndhAn* – Al – water, place. Also implies pipal leaf on water; or on the space atop pipal; Al \[second one\] – word added to have pleasing sound.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is briefly highlighting the surrender explained in this decad by saying “Surrender unto emperumAn who is mercifully standing in thirukkaNNapuram to have all your sorrows eliminated”.
+First pAsuram. AzhwAr is briefly highlighting the surrender explained in this decad by saying “Surrender unto emperumAn who is mercifully standing in thirukkaNNapuram to have all your sorrows eliminated”.
 
 *mAlai naNNith thozhudhezhuminO vinai keda*  
 *kAlai mAlai kamala malar ittu nIr*  

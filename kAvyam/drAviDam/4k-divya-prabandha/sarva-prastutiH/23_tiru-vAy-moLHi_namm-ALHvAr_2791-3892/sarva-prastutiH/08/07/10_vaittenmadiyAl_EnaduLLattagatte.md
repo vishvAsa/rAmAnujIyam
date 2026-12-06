@@ -167,25 +167,24 @@ Mere passive quiescence on the part of the Āḻvār has resulted in the Lord en
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has arrived in my heart along with his retinue; I will never separate from him and suffer”.
+In the tenth pAsuram, AzhwAr says “emperumAn has arrived in my heart along with his retinue; I will never separate from him and suffer”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -221,47 +220,27 @@ With my permission, I placed in my heart, our lord who is having the naturally r
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaiththEn madhiyAl enadhu uLLaththu agaththE* – I placed him in my heart with my permission; just for a simple permission, what a great benefit I attained!
+- *eyththE ozhivEn allEn* – From now onwards, I will never become weakened and suffer.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaiththEn madhiyAl enadhu uLLaththu agaththE* – I placed him in my
-  heart with my permission; just for a simple permission, what a great
-  benefit I attained!
-- *eyththE ozhivEn allEn* – From now onwards, I will never become
-  weakened and suffer.
-
-When asked “How long will this remain true?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “How long will this remain true?” AzhwAr says,
 
 - *enRum eppOdhum* – On all days and in all states.
-- *moyththu Ey thirai* – In the invigorating kshIrAbdhi, where the waves
-  gather together and flow in a matching manner. Even if a small drop
-  falls on
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  \[and AdhiSEshan\], his tenderness is such that it makes one say “huge
-  wave hit him”.
-- *paiththEy sudarp pAmbaNai* – AdhiSEsha who is having expanded hoods
-  which stop the waves from hitting
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine form, and is having matching radiance due to \[constant\]
-  enjoyment of bhagavAn; emperumAn having greatness due to resting on
-  such AdhiSEsha.
-- *nam paranai* – One who revealed such greatness to us;
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  entered [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  divine heart as said in periyAzhwAr thirumozhi 5.2.10
-  “*aravaththamaLiyinOdum azhagiya pARkadalOdum”* (emperumAn arrived
-  with his serpent mattress, SrI mahAlakshmi et al into my heart)
+- *moyththu Ey thirai* – In the invigorating kshIrAbdhi, where the waves gather together and flow in a matching manner. Even if a small drop falls on emperumAn \[and AdhiSEshan\], his tenderness is such that it makes one say “huge wave hit him”.
+- *paiththEy sudarp pAmbaNai* – AdhiSEsha who is having expanded hoods which stop the waves from hitting emperumAn‘s divine form, and is having matching radiance due to \[constant\] enjoyment of bhagavAn; emperumAn having greatness due to resting on such AdhiSEsha.
+- *nam paranai* – One who revealed such greatness to us; emperumAn entered AzhwAr‘s divine heart as said in periyAzhwAr thirumozhi 5.2.10 “*aravaththamaLiyinOdum azhagiya pARkadalOdum”* (emperumAn arrived with his serpent mattress, SrI mahAlakshmi et al into my heart)
 </details>
 </details>
 </details>

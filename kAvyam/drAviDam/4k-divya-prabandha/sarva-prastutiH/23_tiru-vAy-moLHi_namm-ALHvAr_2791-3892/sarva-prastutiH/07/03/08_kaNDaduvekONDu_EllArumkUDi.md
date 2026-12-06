@@ -189,25 +189,24 @@ The people around could hardly know the depth of the Godlove swelling up the Nā
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “my desire to see him is not just greater than ocean, but it has become extreme; hence, if you don’t give your consensus, I will myself go and enter thenthiruppEreyil which is having abundance of water and where he is mercifully seated manifesting his greatness”.
+In the eighth pAsuram, parAnguSa nAyaki says “my desire to see him is not just greater than ocean, but it has become extreme; hence, if you don’t give your consensus, I will myself go and enter thenthiruppEreyil which is having abundance of water and where he is mercifully seated manifesting his greatness”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -255,80 +254,38 @@ sErvan – will reach there
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh friend! If I try to speak about the love in me which is present due to the accusations thrown at me by everyone seeing my external changes only and my weakness due to desiring to be with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having invigorating ocean like form, it remains huge, beyond the earth which is abundant with land, seven oceans and ether, having consumed them all; I will go to thenthiruppEreyil where one who nurtured my great love is residing, and which is invigorating due to having clear water and waves, and reach there.
+Oh friend! If I try to speak about the love in me which is present due to the accusations thrown at me by everyone seeing my external changes only and my weakness due to desiring to be with emperumAn who is having invigorating ocean like form, it remains huge, beyond the earth which is abundant with land, seven oceans and ether, having consumed them all; I will go to thenthiruppEreyil where one who nurtured my great love is residing, and which is invigorating due to having clear water and waves, and reach there.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNdadhuvE koNdu* – she would recite his name, perform a praNAmam
-  (obeisance) as said in “*thalayil vaNangavumAngolO?*“; seeing that
-  only, if they become so worried for just these external aspects, what
-  would they feel if they come to know her internal emotions?
-- *ellArum kUdi* – Those \[friends\] who care for her, those \[mothers\]
-  who look for her well-being, and the others \[townspeople\] will all
-  unite together. \[Why would the townspeople come along?\] For blaming
-  someone, even those who don’t normally unite, will unite.
-- *kArk kadal vaNNanOdu en thiRaththuk koNdu* – As she has paled, should
-  she not have lost her complexion to him? Does his complexion not
-  appear as if the ocean flooded and drained subsequently? Uniting my
-  urge with him who is having an invigorating complexion.
-- *alar thURRiththadhu mudhalAk koNda en kAdhal uraikkil* – Would I not
-  remain happy had they not spoken? They are throwing accusations at me
-  to make me withdraw from him fearing their accusations.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdadhuvE koNdu* – she would recite his name, perform a praNAmam (obeisance) as said in “*thalayil vaNangavumAngolO?*“; seeing that only, if they become so worried for just these external aspects, what would they feel if they come to know her internal emotions?
+- *ellArum kUdi* – Those \[friends\] who care for her, those \[mothers\] who look for her well-being, and the others \[townspeople\] will all unite together. \[Why would the townspeople come along?\] For blaming someone, even those who don’t normally unite, will unite.
+- *kArk kadal vaNNanOdu en thiRaththuk koNdu* – As she has paled, should she not have lost her complexion to him? Does his complexion not appear as if the ocean flooded and drained subsequently? Uniting my urge with him who is having an invigorating complexion.
+- *alar thURRiththadhu mudhalAk koNda en kAdhal uraikkil* – Would I not remain happy had they not spoken? They are throwing accusations at me to make me withdraw from him fearing their accusations.
 - *alar thURRiRRu* – They threw accusations at me.
-- *adhu mudhal …* – Having that as the cause, my love expanded manifolds
-  like a tree with hundreds of branches.
-- *kAdhal uraikkil* – Even she can’t explain her love. Even if
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities which are said in thaiththirIya upanishath as “*yathO vAchO
-  nivarthanthE*” (The speech returned unable to understand and glorify
-  emperumAn), can be explained, her love cannot be explained through
-  words. Her love will consume even emperumAn who is the target of her
-  love. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  himself, in thiruvAimozhi 10.10.10, first explained emperumAn’s bliss
-  as “*sudar gyAna inbam*” (radiant knowledge and bliss) and then said
-  “*adhanil periya en avA*” (my love which is greater than that).
-- *thOzhI* – You know the efforts which went in to have this love
-  nurtured; now see the result of it.
-- *maN thiNi gyAlam …* – We said “*kAdhal kadalil migap peridhAl*”
-  without analysing; so, how can we explain that? We can only say that
-  it is larger than the largest aspects, but cannot explain it
-  precisely. Earth which has abundance of land. The seven oceans which
-  surround that and the ether which gives space for everything. Beyond
-  all of these.
+- *adhu mudhal …* – Having that as the cause, my love expanded manifolds like a tree with hundreds of branches.
+- *kAdhal uraikkil* – Even she can’t explain her love. Even if emperumAn‘s qualities which are said in thaiththirIya upanishath as “*yathO vAchO nivarthanthE*” (The speech returned unable to understand and glorify emperumAn), can be explained, her love cannot be explained through words. Her love will consume even emperumAn who is the target of her love. AzhwAr himself, in thiruvAimozhi 10.10.10, first explained emperumAn’s bliss as “*sudar gyAna inbam*” (radiant knowledge and bliss) and then said “*adhanil periya en avA*” (my love which is greater than that).
+- *thOzhI* – You know the efforts which went in to have this love nurtured; now see the result of it.
+- *maN thiNi gyAlam …* – We said “*kAdhal kadalil migap peridhAl*” without analysing; so, how can we explain that? We can only say that it is larger than the largest aspects, but cannot explain it precisely. Earth which has abundance of land. The seven oceans which surround that and the ether which gives space for everything. Beyond all of these.
 
 Her friend asked “If the love overflows like this, what are you going to do?” She says,
 
-- *theL thirai …* – She will reach the place where the
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  will enjoy this love is present. She will go to thenthiruppErai which
-  is surrounded by clear waves, and reach there. We will go to the abode
-  where there is scope for enjoyment as said in SrI rAmAyaNam sundhara
-  kANdam 38.14 “*thasyOpavana shaNdEshu nAnA pushpa sugandhishu \|
-  vihruthya salilaklinnA thavAngE samupAviSam \|\|*” (sIthAp pirAtti
-  says to SrI rAma – I will sweat on playing around the many gardens in
-  the chithrakUta hill which is filled with the fragrance of many
-  flowers, and then rest on your lap).
-- *sErvan senRE* – Now, just the words are not sufficient, I will really
-  go there. I will not send a messenger, and will not wait for his
-  arrival.
-- *senRE sErvan* – Even if I meet him on the way, I will not return. My
-  desire is not to be with him, but to reach the abode \[dhivyadhESam is
-  given greater importance than the emperumAn who resides there\].
+- *theL thirai …* – She will reach the place where the emperumAn who will enjoy this love is present. She will go to thenthiruppErai which is surrounded by clear waves, and reach there. We will go to the abode where there is scope for enjoyment as said in SrI rAmAyaNam sundhara kANdam 38.14 “*thasyOpavana shaNdEshu nAnA pushpa sugandhishu \| vihruthya salilaklinnA thavAngE samupAviSam \|\|*” (sIthAp pirAtti says to SrI rAma – I will sweat on playing around the many gardens in the chithrakUta hill which is filled with the fragrance of many flowers, and then rest on your lap).
+- *sErvan senRE* – Now, just the words are not sufficient, I will really go there. I will not send a messenger, and will not wait for his arrival.
+- *senRE sErvan* – Even if I meet him on the way, I will not return. My desire is not to be with him, but to reach the abode \[dhivyadhESam is given greater importance than the emperumAn who resides there\].
 </details>
 </details>
 </details>

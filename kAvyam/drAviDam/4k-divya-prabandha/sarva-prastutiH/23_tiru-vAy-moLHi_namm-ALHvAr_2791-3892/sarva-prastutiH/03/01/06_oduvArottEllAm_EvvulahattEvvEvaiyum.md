@@ -209,25 +209,24 @@ All the scriptures and sacred texts can only make an attempt to sing the Lord’
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) tells [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “Like the vEdhams which praise  me, you too can do it” and AzhwAr says “Even vEdhams tried to praise you, but after beginning to do so, they withdrew from doing the same. Is there any way for me, who is totally unworthy, to glorify you who are having such unlimited greatness?”.
+In the sixth pAsuram – emperumAn tells AzhwAr “Like the vEdhams which praise  me, you too can do it” and AzhwAr says “Even vEdhams tried to praise you, but after beginning to do so, they withdrew from doing the same. Is there any way for me, who is totally unworthy, to glorify you who are having such unlimited greatness?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “What will I sing in glorification of you, who cannot be glorified by all of vEdhams?”.
+Subsequently, AzhwAr says “What will I sing in glorification of you, who cannot be glorified by all of vEdhams?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -263,65 +262,26 @@ vEdhams are having classification such as rig, yajur, sAma etc to be pursued by 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *OdhuvAr Oththu ellAm* – By saying OdhuvAr, the diversity of qualified
-  individuals is highlighted.
-- *Oththu + ellAm* – rig, yajur, sAma and atharva vEdhams. Thus, all of
-  vEdhams which are classified into multiple branches based on the
-  diversity of students.
-- *evvulagaththu evvevaiyum* – All manifestations in all worlds. Even in
-  svarga lOkam (heaven – abode of indhra) and brahma lOkam (abode of
-  brahmA), vEdham would exist based on the intellect of the residents of
-  those places. For example, SrI rAmAyaNam in brahma lOkam contains
-  unlimited SlOkams, while in our earthly abode, it has 24000 SlOkams.
-- *sAdhuvAy* – being good. goodness for Sabdham (vEdham, word) means
-  revealing the meaning as it is. Alternatively, sAdhuvAy (goodness)
-  could be seen as adjective for pugazh (qualities of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-- *sAdhuvAy nin pugazhin thagai allAl piRidhu illai* – neither does it
-  go beyond your auspicious qualities nor can it experience
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  fully. \[Another explanation\] As said in SrIrangarAja sthavam 1.20
-  “*… varshabindhOrivAbdhau sabandhAth svAthmalAbha: …*” (when rain-drop
-  falls into the ocean, it becomes worthy), when a rain-drop falls into
-  the ocean, it does not pervade all of the ocean! It does not become
-  extinct either \[By reaching the ocean, the rain-drop’s goal is
-  reached; similarly by praising
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  one’s true nature is established\].
-- *pOdhu …* – Even while the vEdhams are trying and giving up, how can I
-  praise this togetherness \[of the divine couple\]? Oh the one who is
-  having flower and divine thuLasi, which is fresh as if it is staying
-  in its natural base \[when flowers are attached to the tree/plant,
-  they would remain fresh\], on your divine crown! The thuLasi flower is
-  living gloriously being crowned! Is this divinely decorated appearance
-  within the limits of my praise?
-- *pUvin mEl …* – Only when pirAtti (SrI mahAlakshmi) is separated, the
-  decorated flowers would be dried. Her togetherness with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  which is a decoration on top of the decoration (that was explained
-  previously) – is that within the limits of my praise? Oh one who has
-  the divine chest which is the abode of SrI mahAlakshmi who felt the
-  lotus flower to be too hot (in comparison to your divine chest)! If
-  only sIthA pirAtti had ever returned to mithilA after marrying SrI
-  rAma \[which never happened\], SrI mahAlakshmi would consider leaving
-  his divine chest and returning to the lotus flower which was her birth
-  place.
-- *en solli yAn vAzhththuvanE* – Is this decoration and togetherness
-  singable in praise by me?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *OdhuvAr Oththu ellAm* – By saying OdhuvAr, the diversity of qualified individuals is highlighted.
+- *Oththu + ellAm* – rig, yajur, sAma and atharva vEdhams. Thus, all of vEdhams which are classified into multiple branches based on the diversity of students.
+- *evvulagaththu evvevaiyum* – All manifestations in all worlds. Even in svarga lOkam (heaven – abode of indhra) and brahma lOkam (abode of brahmA), vEdham would exist based on the intellect of the residents of those places. For example, SrI rAmAyaNam in brahma lOkam contains unlimited SlOkams, while in our earthly abode, it has 24000 SlOkams.
+- *sAdhuvAy* – being good. goodness for Sabdham (vEdham, word) means revealing the meaning as it is. Alternatively, sAdhuvAy (goodness) could be seen as adjective for pugazh (qualities of emperumAn).
+- *sAdhuvAy nin pugazhin thagai allAl piRidhu illai* – neither does it go beyond your auspicious qualities nor can it experience emperumAn fully. \[Another explanation\] As said in SrIrangarAja sthavam 1.20 “*… varshabindhOrivAbdhau sabandhAth svAthmalAbha: …*” (when rain-drop falls into the ocean, it becomes worthy), when a rain-drop falls into the ocean, it does not pervade all of the ocean! It does not become extinct either \[By reaching the ocean, the rain-drop’s goal is reached; similarly by praising emperumAn, one’s true nature is established\].
+- *pOdhu …* – Even while the vEdhams are trying and giving up, how can I praise this togetherness \[of the divine couple\]? Oh the one who is having flower and divine thuLasi, which is fresh as if it is staying in its natural base \[when flowers are attached to the tree/plant, they would remain fresh\], on your divine crown! The thuLasi flower is living gloriously being crowned! Is this divinely decorated appearance within the limits of my praise?
+- *pUvin mEl …* – Only when pirAtti (SrI mahAlakshmi) is separated, the decorated flowers would be dried. Her togetherness with emperumAn which is a decoration on top of the decoration (that was explained previously) – is that within the limits of my praise? Oh one who has the divine chest which is the abode of SrI mahAlakshmi who felt the lotus flower to be too hot (in comparison to your divine chest)! If only sIthA pirAtti had ever returned to mithilA after marrying SrI rAma \[which never happened\], SrI mahAlakshmi would consider leaving his divine chest and returning to the lotus flower which was her birth place.
+- *en solli yAn vAzhththuvanE* – Is this decoration and togetherness singable in praise by me?
 </details>
 </details>
 </details>

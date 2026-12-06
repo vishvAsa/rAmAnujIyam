@@ -160,25 +160,24 @@ Thro’ me, taking care to see no blemish creeps in, at that?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is nothing amazing if he sings his glories himself; but he got me who is unqualified, to do it; I have no means to forget this favour”.
+In the fourth pAsuram, AzhwAr says “There is nothing amazing if he sings his glories himself; but he got me who is unqualified, to do it; I have no means to forget this favour”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -206,58 +205,35 @@ maRappan – will I forget?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) accepted me, the matchless cruel sinner; being within me, he sang praises on him, without missing \[anything\], and uplifted me. On seeing his quality of having honest actions and interactions, even if such benefactor becomes harmful, will I forget him?
+emperumAn accepted me, the matchless cruel sinner; being within me, he sang praises on him, without missing \[anything\], and uplifted me. On seeing his quality of having honest actions and interactions, even if such benefactor becomes harmful, will I forget him?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *appanai enRu maRappan* – When will I forget the benefactor? \[Never\]
 
-When asked “Now, will you be able to forget him even if he causes harm to you? And, what favour did he do which makes you never forget him?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “Now, will you be able to forget him even if he causes harm to you? And, what favour did he do which makes you never forget him?”, AzhwAr says,
 
-- *en AgiyE thappudhal inRith thanaik kavi thAn solli* – When having me
-  as a tool to sing, he sang in such a manner that he is unaffected by
-  my defects.
-- *en AgiyE* – Being with me;
-  [embAr](http://acharyas.koyil.org/index.php/embar/) mercifully gives
-  an explanation for this – if he himself sings, it will be excellent;
-  if I sang too, I will try hard and somehow complete it. But, even
-  while having me as a tool and singing, he completed it without getting
-  affected by my defects.
-- *thanaik kavi thAn solli* – he sang matching the object \[himself\] of
-  praise.
-- *oppu ilAth thI vinaiyEnai uyyak koNdu* – For having me as a tool and
-  making me sing this, how much did I change from my previous
-  \[materialistic\] state? Have I progressed even a little bit since
-  then?
-- *oppu ilAth thI vinaiyEnai uyyak koNdu* – AzhwAr is saying “I am
-  comparable to him”. Just as there is no match for his omniscience and
-  omnipotence, there is no match for my ignorance and incapability.
-- *uyyak koNdu* – Accepting me to uplift me as said in thaiththirIya
-  upanishath “*santhamEnam*” (the learned people accept him to exist).
-- *seppamE seydhu thiriginRa* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “with me who has a mischievous heart,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  interacted honestly just as he would interact with nithyasUris who are
-  unaffected by the defects of samsAram”; or he is saying “emperumAn who
-  protects me”.
-- *sIr kaNdE* – On meditating upon such qualities such as seelam
-  (simplicity) etc, when will I forget my benefactor?
+- *en AgiyE thappudhal inRith thanaik kavi thAn solli* – When having me as a tool to sing, he sang in such a manner that he is unaffected by my defects.
+- *en AgiyE* – Being with me; embAr mercifully gives an explanation for this – if he himself sings, it will be excellent; if I sang too, I will try hard and somehow complete it. But, even while having me as a tool and singing, he completed it without getting affected by my defects.
+- *thanaik kavi thAn solli* – he sang matching the object \[himself\] of praise.
+- *oppu ilAth thI vinaiyEnai uyyak koNdu* – For having me as a tool and making me sing this, how much did I change from my previous \[materialistic\] state? Have I progressed even a little bit since then?
+- *oppu ilAth thI vinaiyEnai uyyak koNdu* – AzhwAr is saying “I am comparable to him”. Just as there is no match for his omniscience and omnipotence, there is no match for my ignorance and incapability.
+- *uyyak koNdu* – Accepting me to uplift me as said in thaiththirIya upanishath “*santhamEnam*” (the learned people accept him to exist).
+- *seppamE seydhu thiriginRa* – AzhwAr is saying “with me who has a mischievous heart, emperumAn interacted honestly just as he would interact with nithyasUris who are unaffected by the defects of samsAram”; or he is saying “emperumAn who protects me”.
+- *sIr kaNdE* – On meditating upon such qualities such as seelam (simplicity) etc, when will I forget my benefactor?
 </details>
 </details>
 </details>

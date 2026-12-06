@@ -198,25 +198,24 @@ The favourite resort of the cloud-hued Lord.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “one should consider ayan malai (nearby hill) which is part of thirumalai as the goal”.
+In the third pAsuram – AzhwAr says “one should consider ayan malai (nearby hill) which is part of thirumalai as the goal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To desire for the hill nearby thirumalai where the most generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) resides, is the goal”.
+Subsequently, AzhwAr says “To desire for the hill nearby thirumalai where the most generous emperumAn resides, is the goal”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do we need all these goals? The hill nearby thirumalai itself can be considered as the goal”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. AzhwAr says “Do we need all these goals? The hill nearby thirumalai itself can be considered as the goal”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -244,78 +243,41 @@ karumam – it is natural activity – must be done.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh heart! There is no use in performing useless activities. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like a black cloud that  holds drizzles and droplets of water and showers rain without discriminating between land and water (sea); being friendly, he is residing eternally in the beautiful abode of mAlirunjOlai surrounded by garden that captivates; reaching a mountain near thirumalai is a natural activity \[for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\] and must be done.
+Oh heart! There is no use in performing useless activities. emperumAn is like a black cloud that  holds drizzles and droplets of water and showers rain without discriminating between land and water (sea); being friendly, he is residing eternally in the beautiful abode of mAlirunjOlai surrounded by garden that captivates; reaching a mountain near thirumalai is a natural activity \[for the AthmA\] and must be done.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *payanalla …* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  presence in paramapadham (spiritual realm) and incarnations as useless
-  \[since they are unreachable due to the place (too distant) and time
-  (past);  he considers azhagar
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  presence here and now as the most worthy aspect\]. Alternatively, this
-  is explained as engaging in activities which are of no use. In
-  AzhwAr’s case \[i.e., emperumAn’s presence here\], both the process
-  and the result are of real use; this is what is explained in
-  [bhagavath gIthA](http://githa.koyil.org) 9.2 “*susukam karthum*”
-  (joyful to perform);
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is really
-  thinking here about ascending to heaven (where there is joy that is
-  still mixed with sorrow) and the process for that is difficult too.
-- *nenjE* – Oh heart! You understand well, the difference between
-  vishayAntharam (worldly pleasures) and bhagavath vishayam
-  (transcendental pleasures). Alternative explanation – mind/heart is
-  the common aspect that leads one to bondage and liberation; knowing
-  well about this, you only tried to shy away from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *puyal mazhai vaNNar purindhuRai kOyil* – Now, describing the nature
-  of the result. Two explanations – 1) the temple that is the residence
-  of the one who is as beautiful as a laden cloud, who fully manifests
-  such beauty for the sake of others; 2) the temple that is the
-  residence of the one who is as merciful as a laden cloud which showers
-  the rain irrespective of land or water and who fully manifests such
-  mercy for the sake of others. From these two explanations, we can
-  understand that both the means \[his mercy\] and end \[his beauty\]
-  are bhagavAn only.
-- *mayal migu pozhil sUzh* – the dark place due to the coverings of the
-  gardens; alternatively – due to its abundantly beautiful/enjoyable
-  scenery, it will mesmerise those who see it.
-- *mAlirunjOlai ayan malai* – the hill that is glorified, only due to
-  its proximity to thirumalai. Just as it is said in samkshEpa rAmAyaNam
-  “*agasthya bhrAthA*” (brother of sage agasthya – is a
-  well-recognizable identity for his brother even over his own name),
-  this hill is known as the neighbouring hill of thirumalai.
-- *adaivadhu adhu karumamE* – this is the only action that is to be
-  done; all other actions are to be given up.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *payanalla …* – AzhwAr considers bhagavAn‘s presence in paramapadham (spiritual realm) and incarnations as useless \[since they are unreachable due to the place (too distant) and time (past);  he considers azhagar emperumAn‘s presence here and now as the most worthy aspect\]. Alternatively, this is explained as engaging in activities which are of no use. In AzhwAr’s case \[i.e., emperumAn’s presence here\], both the process and the result are of real use; this is what is explained in bhagavath gIthA 9.2 “*susukam karthum*” (joyful to perform); AzhwAr is really thinking here about ascending to heaven (where there is joy that is still mixed with sorrow) and the process for that is difficult too.
+- *nenjE* – Oh heart! You understand well, the difference between vishayAntharam (worldly pleasures) and bhagavath vishayam (transcendental pleasures). Alternative explanation – mind/heart is the common aspect that leads one to bondage and liberation; knowing well about this, you only tried to shy away from emperumAn.
+- *puyal mazhai vaNNar purindhuRai kOyil* – Now, describing the nature of the result. Two explanations – 1) the temple that is the residence of the one who is as beautiful as a laden cloud, who fully manifests such beauty for the sake of others; 2) the temple that is the residence of the one who is as merciful as a laden cloud which showers the rain irrespective of land or water and who fully manifests such mercy for the sake of others. From these two explanations, we can understand that both the means \[his mercy\] and end \[his beauty\] are bhagavAn only.
+- *mayal migu pozhil sUzh* – the dark place due to the coverings of the gardens; alternatively – due to its abundantly beautiful/enjoyable scenery, it will mesmerise those who see it.
+- *mAlirunjOlai ayan malai* – the hill that is glorified, only due to its proximity to thirumalai. Just as it is said in samkshEpa rAmAyaNam “*agasthya bhrAthA*” (brother of sage agasthya – is a well-recognizable identity for his brother even over his own name), this hill is known as the neighbouring hill of thirumalai.
+- *adaivadhu adhu karumamE* – this is the only action that is to be done; all other actions are to be given up.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To desire for the hill nearby thirumalai where the most generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) resides, is the goal”.
+Third pAsuram. AzhwAr says “To desire for the hill nearby thirumalai where the most generous emperumAn resides, is the goal”.
 
 *payan alla seydhu payanillai nenjE*  
 *puyal mazhai vaNNar purindhuRai kOyil*  
 *mayal migu pozhil sUzh mAlirunjOlai*  
 *ayan malai adaivadhu adhu karumamE*
 
-Oh heart! There is no use in performing useless activities. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like a black cloud that  holds drizzles and droplets of water and showers rain without discriminating between land and water (sea); being friendly, he is residing eternally in the beautiful abode of mAlirunjOlai surrounded by garden that captivates; reaching a mountain near thirumalai is a natural activity \[for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\] and must be done.
+Oh heart! There is no use in performing useless activities. emperumAn is like a black cloud that  holds drizzles and droplets of water and showers rain without discriminating between land and water (sea); being friendly, he is residing eternally in the beautiful abode of mAlirunjOlai surrounded by garden that captivates; reaching a mountain near thirumalai is a natural activity \[for the AthmA\] and must be done.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -361,8 +323,7 @@ Oh heart! There is no use in performing useless activities. [emperumAn](http://a
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
 
-**मूडव पाशुरमु-**  “चाला उदारमैन ऎंबॆरुमान् निवासमुन्न ई तिरुमल दग्गरलो उन्न कॊंडनि 
-कोरुकोवडमे लक्ष्यं” अनि आळ्वार् चॆप्पारु.
+**मूडव पाशुरमु-**  “चाला उदारमैन ऎंबॆरुमान् निवासमुन्न ई तिरुमल दग्गरलो उन्न कॊंडनि कोरुकोवडमे लक्ष्यं” अनि आळ्वार् चॆप्पारु.
 
 पयनल्ल शॆय् दु पयनिल्लै नॆंजे  
 पुयल् मळै वण्णर्‌  पुरिंदुऱै कोयिल्  

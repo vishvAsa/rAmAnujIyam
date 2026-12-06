@@ -165,25 +165,24 @@ Seeing that Tirumāliruñcōlai is the place from where all that felicity, curre
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praises thirumalai which is the cause for his \[AzhwAr’s\] benefits.
+In the seventh pAsuram, AzhwAr praises thirumalai which is the cause for his \[AzhwAr’s\] benefits.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,47 +216,30 @@ emperumAn is praised as “Oh my lord! Mercifully grant (your) mercy” by the t
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aruLai I enbargaL* – They will pray to emperumAn requesting to shower
-  his mercy.
-- *en ammAnE* – Is there any other refuge for us if you don’t shower
-  your mercy? They will say “You, who are apt for us, should shower your
-  mercy”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aruLai I enbargaL* – They will pray to emperumAn requesting to shower his mercy.
+- *en ammAnE* – Is there any other refuge for us if you don’t shower your mercy? They will say “You, who are apt for us, should shower your mercy”.
 
 When asked “Who are those who pray for such mercy?” AzhwAr says,
 
-- *mukkaN …* – rudhra, who is having an eye in the forehead and who
-  considers himself to be the lord. chathurmukha (brahmA) who is having
-  the greatness of being the knowledge-giver and creator of such rudhra,
-  indhra who checks the presence of dhEvas every Saturday and Wednesday,
-  dhEvas who bring glory to indhra by being his subjects. the meditating
-  sages who eliminate the ignorance in the form of darkness along with
-  the trace. This thirumAlirunjOlai is the divine abode of such
-  sarvESvaran, who is praised in one tone by all of these entities, who
-  comes and resides eagerly.
-- *maruLgaL kadiyum maNi malai* – The abode which will completely
-  eliminate the hurdles for the goal. That is – it will eliminate the
-  thought of considering something other than thirumalai as the goal.
-  When asked “Which entity does that?” AzhwAr says, “Is there anything
-  else? It is thirumAlirunjOlai malai only”.
+- *mukkaN …* – rudhra, who is having an eye in the forehead and who considers himself to be the lord. chathurmukha (brahmA) who is having the greatness of being the knowledge-giver and creator of such rudhra, indhra who checks the presence of dhEvas every Saturday and Wednesday, dhEvas who bring glory to indhra by being his subjects. the meditating sages who eliminate the ignorance in the form of darkness along with the trace. This thirumAlirunjOlai is the divine abode of such sarvESvaran, who is praised in one tone by all of these entities, who comes and resides eagerly.
+- *maruLgaL kadiyum maNi malai* – The abode which will completely eliminate the hurdles for the goal. That is – it will eliminate the thought of considering something other than thirumalai as the goal. When asked “Which entity does that?” AzhwAr says, “Is there anything else? It is thirumAlirunjOlai malai only”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praises thirumalai which is the cause for his \[AzhwAr’s\] benefits.
+Seventh pAsuram. AzhwAr praises thirumalai which is the cause for his \[AzhwAr’s\] benefits.
 
 *aruLai I ennammAnE! ennum mukkaN ammAnum*  
 *theruLkoL piraman ammAnum dhEvarkOnum dhEvarum  

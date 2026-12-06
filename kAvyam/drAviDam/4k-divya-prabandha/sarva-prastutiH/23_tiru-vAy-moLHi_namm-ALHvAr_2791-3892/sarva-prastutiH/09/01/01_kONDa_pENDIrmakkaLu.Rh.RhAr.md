@@ -191,25 +191,24 @@ A brahmin youth ran about here and there, begging for money with which he could 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since everyone’s relationship is incidental, one should pursue emperumAn, the natural relative, and be uplifted”.
+In the first pAsuram, AzhwAr says “Since everyone’s relationship is incidental, one should pursue emperumAn, the natural relative, and be uplifted”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -247,67 +246,35 @@ Those who consider us as relative in their heart such as wife, children et al, c
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koNda peNdir …* – Wife et al who are considered by the individual in
-  his heart as relatives.
-- *koNda peNdir* – Wife et al who were accepted due to wealth etc
-  instead of accepting naturally. \[koNda is explained as “having”\]
-  Alternative explanation – wife who is considered as everything having
-  offered all his wealth to her at the cost of making his parents
-  suffer, and having her as refuge in his heart. Also explained as –
-  having her as the AchArya, bhagavAn, aiSvaryam (wealth) etc.
-  Considering that her presence is the cause for everything. Another
-  explanation – koNda is applied to all entities \[wife, children et
-  al\], implying wife et al who are considered by him as relatives.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNda peNdir …* – Wife et al who are considered by the individual in his heart as relatives.
+- *koNda peNdir* – Wife et al who were accepted due to wealth etc instead of accepting naturally. \[koNda is explained as “having”\] Alternative explanation – wife who is considered as everything having offered all his wealth to her at the cost of making his parents suffer, and having her as refuge in his heart. Also explained as – having her as the AchArya, bhagavAn, aiSvaryam (wealth) etc. Considering that her presence is the cause for everything. Another explanation – koNda is applied to all entities \[wife, children et al\], implying wife et al who are considered by him as relatives.
 - *makkaL* – The children who were begotten by destroying her youth.
 - *uRRAr* – The in-laws who were appreciated as equals for self.
-- *suRRaththavar* – The blood relatives who are respected by such
-  in-laws.
-- *piRarum* – others; there is not much difference between these and the
-  previously explained ones.
+- *suRRaththavar* – The blood relatives who are respected by such in-laws.
+- *piRarum* – others; there is not much difference between these and the previously explained ones.
 - *piRarum* – Also explained as friends, servants et al.
-- *kaNdadhOdu pattadhu allAl* – They will be friendly during physical
-  presence; also explained as – will be friendly when they see our
-  wealth.
-- *kAdhal maRRu yAdhum illai* – They will be agreeable while they see
-  some benefit for them; otherwise they will have no friendship towards
-  us. Also explained as – when not present physically, they will not
-  have true friendship. \[maRRu – otherwise\] The opposite of presence
-  is absence.
-- *kAdhal maRRu* – Saying  that there is no friendship and no enmity,
-  which is the opposite for friendship or saying that there is no
-  friendship and no relationship \[which causes such friendship\].
-- *eN thisaiyum …* – One who protected all the chEthanas who are present
-  in all ten directions without missing any one of them; one who
-  protects them even when they have nothing to offer. To protect them
-  during deluge, they neither have the means to pursue nor the prayer to
-  be protected; for his protection, the looming danger which he is aware
-  of and his relationship are the requirements. They don’t have the
-  ability to reject his protection \[so he protects\].
+- *kaNdadhOdu pattadhu allAl* – They will be friendly during physical presence; also explained as – will be friendly when they see our wealth.
+- *kAdhal maRRu yAdhum illai* – They will be agreeable while they see some benefit for them; otherwise they will have no friendship towards us. Also explained as – when not present physically, they will not have true friendship. \[maRRu – otherwise\] The opposite of presence is absence.
+- *kAdhal maRRu* – Saying  that there is no friendship and no enmity, which is the opposite for friendship or saying that there is no friendship and no relationship \[which causes such friendship\].
+- *eN thisaiyum …* – One who protected all the chEthanas who are present in all ten directions without missing any one of them; one who protects them even when they have nothing to offer. To protect them during deluge, they neither have the means to pursue nor the prayer to be protected; for his protection, the looming danger which he is aware of and his relationship are the requirements. They don’t have the ability to reject his protection \[so he protects\].
 - *pirAn* – One who is the benefactor.
-- *thoNdarOmAy uyyal allAl* – We need not offer anything to him from our
-  side other than being his servitor and be uplifted. When SEshathvam
-  (servitude) is svarUpam (true nature, for the self) losing that is
-  vinASam (destruction).
+- *thoNdarOmAy uyyal allAl* – We need not offer anything to him from our side other than being his servitor and be uplifted. When SEshathvam (servitude) is svarUpam (true nature, for the self) losing that is vinASam (destruction).
 
 In addition to the affirmation, AzhwAr is showing the same meaning in negation as well.
 
-- *illai kaNdIr thuNaiyE* – AzhwAr is not instructing to hold on to
-  emperumAn when there is someone else to protect during danger; one can
-  sustain oneself by holding on to him or cease to exist.
+- *illai kaNdIr thuNaiyE* – AzhwAr is not instructing to hold on to emperumAn when there is someone else to protect during danger; one can sustain oneself by holding on to him or cease to exist.
 </details>
 </details>
 </details>

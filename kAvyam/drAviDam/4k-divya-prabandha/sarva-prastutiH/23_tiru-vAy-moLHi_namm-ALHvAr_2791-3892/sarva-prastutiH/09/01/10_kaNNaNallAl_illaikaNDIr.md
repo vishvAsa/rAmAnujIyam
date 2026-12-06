@@ -183,25 +183,24 @@ For there’s hardly a thing that unto Him doesn’t belong.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Surrender unto the divine feet of krishNa who mercifully incarnated to establish the principle of his being the refuge for all”.
+In the tenth pAsuram, AzhwAr says “Surrender unto the divine feet of krishNa who mercifully incarnated to establish the principle of his being the refuge for all”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,41 +241,22 @@ There is no prApya and prApaka other than krishNa; leaving the nAga paryanka, he
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNNan …* – To establish the principle that there is none other
-  krishNa who is refuge,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  divinely incarnated to eliminate the burden of the earth; hence, you
-  too, offer whatever you consider as yours, quickly at his divine feet
-  as his property!
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
-  saying “*undEl*” (if present) based on his own opinion, but based on
-  the misplaced knowledge of the individuals who consider themselves to
-  be the owner.
-- *eNNa vENdA* – No need to analyse “if this is his or ours”; you and
-  your belongings are all owned by him only.
-- *maRRu illaiyE* – There is nothing else. Alternatively – whatever
-  efforts you put in for which you are responsible, are not at your
-  disposal; everything is at his disposal.
-- *maRRu illai* – The means for the goal cannot be without him. You need
-  not put your share in the effort as said in “*samithai pAdhi sAvithri
-  pAdhi*” \[While doing gAyathri japam during AvaNi avittam (yajur
-  upAkarmA) for certain count like 1008, some brahmachAris would recite
-  the manthra 500 times and count 500 offerings of samith (wooden stick
-  offered in fire sacrifice)\]
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNan …* – To establish the principle that there is none other krishNa who is refuge, emperumAn divinely incarnated to eliminate the burden of the earth; hence, you too, offer whatever you consider as yours, quickly at his divine feet as his property! AzhwAr is not saying “*undEl*” (if present) based on his own opinion, but based on the misplaced knowledge of the individuals who consider themselves to be the owner.
+- *eNNa vENdA* – No need to analyse “if this is his or ours”; you and your belongings are all owned by him only.
+- *maRRu illaiyE* – There is nothing else. Alternatively – whatever efforts you put in for which you are responsible, are not at your disposal; everything is at his disposal.
+- *maRRu illai* – The means for the goal cannot be without him. You need not put your share in the effort as said in “*samithai pAdhi sAvithri pAdhi*” \[While doing gAyathri japam during AvaNi avittam (yajur upAkarmA) for certain count like 1008, some brahmachAris would recite the manthra 500 times and count 500 offerings of samith (wooden stick offered in fire sacrifice)\]
 </details>
 </details>
 </details>

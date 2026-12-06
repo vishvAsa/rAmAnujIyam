@@ -213,25 +213,24 @@ Will I from you ever try to get severed?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Having achieved eternal kainkaryam to you, is there any reason to leave you?”.
+In the fifth pAsuram – AzhwAr asks emperumAn “Having achieved eternal kainkaryam to you, is there any reason to leave you?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Having achieved eternal joyful kainkaryam to you after experiencing you, why would I leave you?”.
+Subsequently, AzhwAr asks emperumAn “Having achieved eternal joyful kainkaryam to you after experiencing you, why would I leave you?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,51 +267,30 @@ viduvEnO – there is no reason for me to leave it
 
 Oh my lord and master who is firmly resting in the milk ocean in the five-hooded AdhiSEshan (serpent bed), pretending to be sleeping but really thinking about protection of all entities of the universe! On constantly meditating upon you and having attained the goal, being different from samsAris (materialistic people), you have destroyed the countless cruel fire-like sins which I myself have accumulated; after acquiring boundless joyful servitude towards you, there is no reason to leave you.
 
-This implies \[every point identified in the pAsuram is highlighted here as a reason for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) not leaving [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] – Am I leaving you since you are a misfit with your devotees? Am I leaving you because you are not thinking about their protection? Am I leaving you because I don’t think about you continuously? Am I leaving you because I have not realised my true nature? Am I leaving you because I am fitting nicely amidst materialistic people? Am I leaving you because there are sins which stop me from being with you? Am I leaving you since I don’t understand the appropriate servitude towards you? I, who am desirous of this goal – will I leave you?
+This implies \[every point identified in the pAsuram is highlighted here as a reason for AzhwAr not leaving emperumAn\] – Am I leaving you since you are a misfit with your devotees? Am I leaving you because you are not thinking about their protection? Am I leaving you because I don’t think about you continuously? Am I leaving you because I have not realised my true nature? Am I leaving you because I am fitting nicely amidst materialistic people? Am I leaving you because there are sins which stop me from being with you? Am I leaving you since I don’t understand the appropriate servitude towards you? I, who am desirous of this goal – will I leave you?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *uyndhu pOndhu* – having come to exist, being different from samsAris.
-- *en ulappilAdha* … – (you) having eliminated my endless cruel sins
-  without a trace and I, engaging in selfless servitude at your lotus
-  feet, is there any reason for me to leave you?
-- *viduvEnO* – Would I leave you because I am interested in worldly
-  matters? Would I leave you because I don’t understand my true nature?
-  Would I leave you because I don’t relish the fragrance of servitude
-  towards you? Would I leave you because I am dissatisfied with serving
-  you?
-- *aindhu …* – Only if thiruvananthAzhwAn (AdhiSEshan) who is well-aware
-  of servitude towards you, leaves you, will I leave you. Just like a
-  great flood will seep out through many exits, AdhiSEshan has many
-  hoods to express his great joy of serving you; his head would rock
-  like being drunk with honey; oh my master, who is resting in the milk
-  ocean, on such AdhiSEshan, who is cool, tender and fragrant and
-  meditating on “how to uplift all living entities”!
-- *yOga niththirai* – deep trance – as said in SrIvishNu purANam 6.4.6
-  “…*AthmAnam vAsudhEvAkyam chinthayan…*”
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  started meditating upon vAsudhEva who is himself and attained divine
-  trance of yOga nidhrA), he is meditating on himself.
-- *endhAy* – you made me completely exist for you by manifesting your
-  simplicity.
-- *unnaich chindhai seydhu seydhu* – on meditating upon you, who worked
-  hard to make me think about you, is there any reason for me to leave
-  you?
+- *en ulappilAdha* … – (you) having eliminated my endless cruel sins without a trace and I, engaging in selfless servitude at your lotus feet, is there any reason for me to leave you?
+- *viduvEnO* – Would I leave you because I am interested in worldly matters? Would I leave you because I don’t understand my true nature? Would I leave you because I don’t relish the fragrance of servitude towards you? Would I leave you because I am dissatisfied with serving you?
+- *aindhu …* – Only if thiruvananthAzhwAn (AdhiSEshan) who is well-aware of servitude towards you, leaves you, will I leave you. Just like a great flood will seep out through many exits, AdhiSEshan has many hoods to express his great joy of serving you; his head would rock like being drunk with honey; oh my master, who is resting in the milk ocean, on such AdhiSEshan, who is cool, tender and fragrant and meditating on “how to uplift all living entities”!
+- *yOga niththirai* – deep trance – as said in SrIvishNu purANam 6.4.6 “…*AthmAnam vAsudhEvAkyam chinthayan…*” (bhagavAn started meditating upon vAsudhEva who is himself and attained divine trance of yOga nidhrA), he is meditating on himself.
+- *endhAy* – you made me completely exist for you by manifesting your simplicity.
+- *unnaich chindhai seydhu seydhu* – on meditating upon you, who worked hard to make me think about you, is there any reason for me to leave you?
 </details>
 </details>
 </details>

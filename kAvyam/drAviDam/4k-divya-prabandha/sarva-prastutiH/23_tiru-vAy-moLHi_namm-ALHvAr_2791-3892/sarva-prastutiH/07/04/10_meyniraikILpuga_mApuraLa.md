@@ -172,25 +172,24 @@ Here is a short and sweet picture, graphic enough, of Lord Kṛṣṇa’s mount
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of lifting up the gOvardhana hill and protecting \[the cowherds and cattle\].
+In the tenth pAsuram, AzhwAr is enjoying emperumAn‘s act of lifting up the gOvardhana hill and protecting \[the cowherds and cattle\].
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -229,51 +228,30 @@ krishNa, who eliminates danger, lifted up the gOvardhana hill, stopped the disas
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mEy nirai kIzh puga* – To have the grazing cows enter underneath the
-  hill, while continuing to chew the grass which they ate, without
-  spitting them out.
-- *mA puraLa* – Due to lifting up the hill and placing it upside down,
-  the animals which were residing there started rolling down.
-- *sunai vAy niRai nIr piLiRich choriya* – The water filled in the pond
-  started falling with a sound similar to that from a pot filled with
-  water turned upside down; while trying to save from a rain, he caused
-  many little rains to pour there.
-- *ina Anirai pAdi angE odunga* – To have the herds of cows and \[the
-  residents of\] thiruvAyppAdi take shelter there.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEy nirai kIzh puga* – To have the grazing cows enter underneath the hill, while continuing to chew the grass which they ate, without spitting them out.
+- *mA puraLa* – Due to lifting up the hill and placing it upside down, the animals which were residing there started rolling down.
+- *sunai vAy niRai nIr piLiRich choriya* – The water filled in the pond started falling with a sound similar to that from a pot filled with water turned upside down; while trying to save from a rain, he caused many little rains to pour there.
+- *ina Anirai pAdi angE odunga* – To have the herds of cows and \[the residents of\] thiruvAyppAdi take shelter there.
 - *appan* – the benefactor, who helps during disaster.
-- *thI mazhai kAththu* – As the rain was sent down to bring upon the
-  end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  saying “*thImazhai*” (fire rain). AzhwAr is considering himself to be
-  suffering then, beyond the cowherds and cows.
-- *kunRam eduththAnE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “the great benefactor who lifted the hill and saved everyone”.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  held the hill for seven days thinking “only until indhra’s anger out
-  of hunger subdues, he will pour the rain” and protected everyone. Only
-  if it were rAvaNa et al, could they have been killed? Since it is an
-  unfavourable act by a favourable person (indhra, a devotee), emperumAn
-  could only do this. With this, it is explained that even if a devotee
-  commits a mistake, emperumAn will tolerate that and protect him.
+- *thI mazhai kAththu* – As the rain was sent down to bring upon the end, AzhwAr is saying “*thImazhai*” (fire rain). AzhwAr is considering himself to be suffering then, beyond the cowherds and cows.
+- *kunRam eduththAnE* – AzhwAr is saying “the great benefactor who lifted the hill and saved everyone”. emperumAn held the hill for seven days thinking “only until indhra’s anger out of hunger subdues, he will pour the rain” and protected everyone. Only if it were rAvaNa et al, could they have been killed? Since it is an unfavourable act by a favourable person (indhra, a devotee), emperumAn could only do this. With this, it is explained that even if a devotee commits a mistake, emperumAn will tolerate that and protect him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of lifting up the gOvardhana hill and protecting \[the cowherds and cattle\].
+Tenth pAsuram. AzhwAr is enjoying emperumAn‘s act of lifting up the gOvardhana hill and protecting \[the cowherds and cattle\].
 
 *mEy nirai kIzh puga mA puraLach chunai*  
 *vAy niRai nIr piLiRich choRiya ina*  

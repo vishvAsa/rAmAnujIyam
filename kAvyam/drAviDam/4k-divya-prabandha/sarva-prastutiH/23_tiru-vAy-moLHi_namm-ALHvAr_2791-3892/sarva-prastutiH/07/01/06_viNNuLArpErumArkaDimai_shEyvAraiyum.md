@@ -189,25 +189,24 @@ The Supreme Lord, who holds sway all over and who can’t but hear the Āḻvār
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you abandon me who is very weak, would the senses which can torture even the most knowledgeable, not lead me to total disaster?”.
+In the sixth pAsuram, AzhwAr says “If you abandon me who is very weak, would the senses which can torture even the most knowledgeable, not lead me to total disaster?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -256,98 +255,42 @@ sollAy – mercifully speak.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-These five senses will overcome and torment in this world, which is a natural habitat \[for the senses\], even the residents of paramapadham like vainadhEya et al \[when they descend here\] who serve you who are greater than all; what will they not do when they find me who lacks strength to overcome them and if you abandon me too? Oh one who is inside the tune of my wailing, the poem which is the placeholder for the tune and is the object of my desire! Being inside my eyes, heart and speech, you arrive here \[physically\] and mercifully speak a word. “*sollAyE*” implies “why are you not speaking?” highlighting how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) abandoned [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). “*en seyyA*” indicates “they will do anything, just as a leaderless country will be tormented by evil people”.
+These five senses will overcome and torment in this world, which is a natural habitat \[for the senses\], even the residents of paramapadham like vainadhEya et al \[when they descend here\] who serve you who are greater than all; what will they not do when they find me who lacks strength to overcome them and if you abandon me too? Oh one who is inside the tune of my wailing, the poem which is the placeholder for the tune and is the object of my desire! Being inside my eyes, heart and speech, you arrive here \[physically\] and mercifully speak a word. “*sollAyE*” implies “why are you not speaking?” highlighting how emperumAn abandoned AzhwAr. “*en seyyA*” indicates “they will do anything, just as a leaderless country will be tormented by evil people”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viN uLAr perumARku …* – These senses will even torment those who serve the lord of nithyasUris.
+- *perumARku adimai seyvAraiyum seRum* – There are those who are born along with emperumAn and serve him continuously like iLaiya perumAL (lakshmaNa). These senses made even thiruvadi (garuda) think “For me” \[with ego\]. When a snake named sumuka took refuge of emperumAn’s divine feet, periya thiruvadi (garuda) ran to emperumAn and said “Why are you protecting this snake which is my prey?” Feeling upset he further said “I carried your highness and your consorts for a long time and travelled around; what have I received in return?” This is the nature of this samsAram (material realm). Just as emperumAn incarnates and feels anguished, bewildered etc \[i.e. pretending to be so\], they \[nithyasUris\] too feel anguished, bewildered etc. Alternative explanation – These are the senses which can torment even the mumukshus (liberation seekers) in this samsAram who are fully engaged in service to the lord of nithyasUris. We have seen that in viSvAmithra, sugrIva et al. Even the very wise sage viSvAmithra had fallen in the trap of worldly pleasure for a long duration; sugrIva mahArAja who was caring towards perumAL (SrI rAma), captivated in sensual enjoyment and even forgetting the route to SrI rAma’s residence, let perumAL suffer in lightning and thunder during the four months of rainy season.
+- *maN uL …* – Is AzhwAr not someone from the paramapadham? \[No – it appears like that based on his glories\] This is the natural habitat for the senses; I have placed myself in this trap and tightened the noose; when they catch me in this manner, what would they not do?
+- *maRRu nIyum vittAl* – When everyone else abandons, one would fall upon you who will sustain; but if you too abandon there is no hope. Had you protected me, could I not have won over the senses as sugrIva won over vAli? arjuna too said in SrI bhagavath gIthA 6.34 “*thasyAham nigraham manyE vAyOr iva sudhushkaram”* (I think that it is very difficult to restrain it, like controlling a fierce storm). Only if we can bind wind in a particular place, could the mind be controlled. If you who said “If you say ‘it is difficult to control my senses’, then place your mind in me”, abandon me now?
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *viN uLAr perumARku …* – These senses will even torment those who
-  serve the lord of nithyasUris.
-- *perumARku adimai seyvAraiyum seRum* – There are those who are born
-  along with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  serve him continuously like iLaiya perumAL (lakshmaNa). These senses
-  made even thiruvadi (garuda) think “For me” \[with ego\]. When a snake
-  named sumuka took refuge of emperumAn’s divine feet, periya thiruvadi
-  (garuda) ran to emperumAn and said “Why are you protecting this snake
-  which is my prey?” Feeling upset he further said “I carried your
-  highness and your consorts for a long time and travelled around; what
-  have I received in return?” This is the nature of this samsAram
-  (material realm). Just as emperumAn incarnates and feels anguished,
-  bewildered etc \[i.e. pretending to be so\], they \[nithyasUris\] too
-  feel anguished, bewildered etc. Alternative explanation – These are
-  the senses which can torment even the
-  [mumukshus](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  (liberation seekers) in this samsAram who are fully engaged in service
-  to the lord of nithyasUris. We have seen that in viSvAmithra, sugrIva
-  et al. Even the very wise sage viSvAmithra had fallen in the trap of
-  worldly pleasure for a long duration; sugrIva mahArAja who was caring
-  towards perumAL (SrI rAma), captivated in sensual enjoyment and even
-  forgetting the route to SrI rAma’s residence, let perumAL suffer in
-  lightning and thunder during the four months of rainy season.
-- *maN uL …* – Is
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) not someone
-  from the paramapadham? \[No – it appears like that based on his
-  glories\] This is the natural habitat for the senses; I have placed
-  myself in this trap and tightened the noose; when they catch me in
-  this manner, what would they not do?
-- *maRRu nIyum vittAl* – When everyone else abandons, one would fall
-  upon you who will sustain; but if you too abandon there is no hope.
-  Had you protected me, could I not have won over the senses as sugrIva
-  won over vAli? arjuna too said in [SrI bhagavath gIthA
-  6.34](http://githa.koyil.org/index.php/6-34/) “*thasyAham nigraham
-  manyE vAyOr iva sudhushkaram”* (I think that it is very difficult to
-  restrain it, like controlling a fierce storm). Only if we can bind
-  wind in a particular place, could the mind be controlled. If you who
-  said “If you say ‘it is difficult to control my senses’, then place
-  your mind in me”, abandon me now?
-
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “I have not abandoned you! How can I abandon you?”; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “am I losing you due to your absence or lack of ability?”
+emperumAn said “I have not abandoned you! How can I abandon you?”; AzhwAr says “am I losing you due to your absence or lack of ability?”
 
 - *paN uLAy* – You are not deaf to the tune of my anguished wail!
-- *kavi than uLAy* – You are not deaf to the words which are filled with
-  my anguish.
-- *paththiyin uLLAy* – You are not ignorant about the root cause of my
-  anguish.
-- *param IsanE* – There is nothing which is impossible for you. Is there
-  any place where your lordship does not rule?
+- *kavi than uLAy* – You are not deaf to the words which are filled with my anguish.
+- *paththiyin uLLAy* – You are not ignorant about the root cause of my anguish.
+- *param IsanE* – There is nothing which is impossible for you. Is there any place where your lordship does not rule?
 
-(You are also the lord of the senses) [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “Aside, is there anything you have not done previously?” [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “but, there is nothing more to do”; AzhwAr says “I am not blaming you in what you have already done; but I am just highlighting what you have not done yet”.
+(You are also the lord of the senses) AzhwAr is saying “Aside, is there anything you have not done previously?” emperumAn says “but, there is nothing more to do”; AzhwAr says “I am not blaming you in what you have already done; but I am just highlighting what you have not done yet”.
 
-- *en kaN uLAy nenjuLAy sol uLAy* – Is there any other target for my
-  external and internal senses? They always remain as said in
-  [thiruvAimozhi
-  3.9.1](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-1-mudiyane/)
-  “*nediyAnE*” (Oh great lord!), [thiruvAimozhi
-  3.8.4](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-4-kaigalal-ara/)
-  “*unnai mey koLLak kANa virumbum*” (desire to see you in front of me),
-  [thiruvAimozhi
-  3.8.2](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-2-nenjame/)
-  “*vanjanE*” (Oh mischievous one!) “*kavi than uLAy*” indicates the
-  pAsuram (poem); “*sol uLAy*” indicates the sense of speech.
+- *en kaN uLAy nenjuLAy sol uLAy* – Is there any other target for my external and internal senses? They always remain as said in thiruvAimozhi 3.9.1 “*nediyAnE*” (Oh great lord!), thiruvAimozhi 3.8.4 “*unnai mey koLLak kANa virumbum*” (desire to see you in front of me), thiruvAimozhi 3.8.2 “*vanjanE*” (Oh mischievous one!) “*kavi than uLAy*” indicates the pAsuram (poem); “*sol uLAy*” indicates the sense of speech.
 
-When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asked “what should I do?”,
+When emperumAn asked “what should I do?”,
 
-- *vandhu – onRu sollAyE* – You take a few steps towards me, and drive
-  away my fear saying as in [SrI bhagavath gIthA
-  18.66](http://githa.koyil.org/index.php/18-66/) “*mA Sucha:*” (do not
-  grieve). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  says “Is there any doubt in me about your existence? \[No\] My only
-  desire is see you arriving in front of me and speaking to me”.
+- *vandhu – onRu sollAyE* – You take a few steps towards me, and drive away my fear saying as in SrI bhagavath gIthA 18.66 “*mA Sucha:*” (do not grieve). AzhwAr says “Is there any doubt in me about your existence? \[No\] My only desire is see you arriving in front of me and speaking to me”.
 </details>
 </details>
 </details>

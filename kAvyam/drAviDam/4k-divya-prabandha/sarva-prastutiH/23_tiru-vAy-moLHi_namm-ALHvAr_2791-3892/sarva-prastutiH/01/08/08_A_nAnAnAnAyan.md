@@ -241,25 +241,24 @@ svAmi DeSikan describes the gist of this pASuram with the words 'vibhava sama ta
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) mercifully descended into dhEva (celestial), manushya (human) etc forms out of great attachment towards me”.
+In the eighth pAsuram, AzhwAr says “sarvESvaran mercifully descended into dhEva (celestial), manushya (human) etc forms out of great attachment towards me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that there is no limit to the incarnations of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which are focussed on his devotees.
+Subsequently, AzhwAr says that there is no limit to the incarnations of emperumAn which are focussed on his devotees.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “there is no limit to his incarnations that are aimed at me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – AzhwAr says “there is no limit to his incarnations that are aimed at me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -275,62 +274,36 @@ sangu – no sankyA (no limits)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who descended as krishNa (a cow-herd by who is naturally inclined towards protecting cows) also descended as fish, boar etc – while saying this we can see his most distinct incarnations are infinite. sangu – is explained as infinity as well as attachment. When explained as attachment – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “due to his attachment towards me, he assumed the forms of fish, boar etc.”.
+emperumAn who descended as krishNa (a cow-herd by who is naturally inclined towards protecting cows) also descended as fish, boar etc – while saying this we can see his most distinct incarnations are infinite. sangu – is explained as infinity as well as attachment. When explained as attachment – AzhwAr is saying “due to his attachment towards me, he assumed the forms of fish, boar etc.”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *AnAn An Ayan* – Born in a cow-herd family, out of great commitment
-  towards the birth, he engaged in herding the cattle instead of
-  desiring to be crowned in the kingdom.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AnAn An Ayan* – Born in a cow-herd family, out of great commitment towards the birth, he engaged in herding the cattle instead of desiring to be crowned in the kingdom.
 
 Did he stop with that?
 
-- *mInOdu Enamum thAn AnAn* – previously
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) spoke about
-  krishNAvathAram. When compared with these avathArams such as mathsya
-  (fish) and varAha (boar), krishNAvathAram is like nithyasUris
-  (in-front of samsAris).
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is sarvAdhika (greater than all), became one amongst these species
-  (of fish and boar). Though these two incarnations appeared in
-  sequence, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/),
-  out of hurry, recites them together as if they appeared at the same
-  time.
-- *AnAn* – his form, act etc match the particular species’ form, act
-  etc. The purpose of these three incarnations is to impart knowledge
-  \[mathsyAvathAram was taken to protect/retrieve vEdham, varAha
-  emperumAn is known as gyAnappirAn and krishNa is gIthAchAryan\].
+- *mInOdu Enamum thAn AnAn* – previously AzhwAr spoke about krishNAvathAram. When compared with these avathArams such as mathsya (fish) and varAha (boar), krishNAvathAram is like nithyasUris (in-front of samsAris). bhagavAn who is sarvAdhika (greater than all), became one amongst these species (of fish and boar). Though these two incarnations appeared in sequence, AzhwAr, out of hurry, recites them together as if they appeared at the same time.
+- *AnAn* – his form, act etc match the particular species’ form, act etc. The purpose of these three incarnations is to impart knowledge \[mathsyAvathAram was taken to protect/retrieve vEdham, varAha emperumAn is known as gyAnappirAn and krishNa is gIthAchAryan\].
 
 And the purpose of these incarnations is
 
 - *ennil thAnAya sangE* – three explanations:
-  - sangam is explained as bonding; the great desire of
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    to be united with me.
-  - sangE – mahA sankyA – a special measurement of identifying great
-    number such as lakhs, crore etc; his incarnations are
-    countless/infinite.
-  - sangE – mahA sankyA? – it is asked like a question; is it limited to
-    mahA sankyA? Is there an end to his incarnations? This is explained
-    in [srI bhagavath gIthA](http://githa.koyil.org/) 4.5  “*bahUni mE
-    vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken
-    many births and you have too. I remember all my births but you do
-    not).
+  - sangam is explained as bonding; the great desire of emperumAn to be united with me.
+  - sangE – mahA sankyA – a special measurement of identifying great number such as lakhs, crore etc; his incarnations are countless/infinite.
+  - sangE – mahA sankyA? – it is asked like a question; is it limited to mahA sankyA? Is there an end to his incarnations? This is explained in srI bhagavath gIthA 4.5  “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies (arjuna)! I have also taken many births and you have too. I remember all my births but you do not).
 </details>
 </details>
 </details>

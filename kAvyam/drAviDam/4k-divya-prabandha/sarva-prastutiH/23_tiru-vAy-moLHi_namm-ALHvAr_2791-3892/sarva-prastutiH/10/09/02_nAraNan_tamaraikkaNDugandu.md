@@ -169,25 +169,24 @@ Not satisfied with mere roaring with joy, as set out in the last song, the cloud
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the welcome given by the higher worlds.
+In the second pAsuram, AzhwAr mercifully explains the welcome given by the higher worlds.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,44 +217,26 @@ Being pleased on seeing the devotees of nArAyaNa who is natural lord, clouds whi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAraNan …* – Seeing those who have the natural lord, the clouds which
-  have pure water, being pleased, became the pUrNa kumbam (golden pots
-  which are given while welcoming revered personalities) on the high
-  sky. Implies – first the clouds became joyful and then they became the
-  pUrNa kumbams. They did not remain content thinking “We raised
-  tumultuous sound of a musical instrument once”. Alternatively, it is
-  explained as the dhEvathAs who wander on the sky placing pUrNa kumbams
-  all over the sky.
-- *nIr …* – Oceans which are having water, instead of remaining content
-  thinking “We danced once”, danced joyfully continuously.
-- *nedu varai …* – The residents of such worlds, planted welcome arches
-  which resembled huge mountains and worshipped too. As said in “*ulagam
-  enbadhu uyarndhOr*” (world indicates the great personalities who live
-  there), here the residents of such worlds are implied. As said in SrI
-  rAmAyaNam ayOdhyA kANdam 16.32 “*chathra chAmara pANisthu*” (lakshmaNa
-  protected SrI rAma by holding umbrella and fan in his hands and
-  remained with him on the chariot), due to the bliss, they performed
-  all services \[to the SrIvaishNavas who are ascending to
-  paramapadham\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAraNan …* – Seeing those who have the natural lord, the clouds which have pure water, being pleased, became the pUrNa kumbam (golden pots which are given while welcoming revered personalities) on the high sky. Implies – first the clouds became joyful and then they became the pUrNa kumbams. They did not remain content thinking “We raised tumultuous sound of a musical instrument once”. Alternatively, it is explained as the dhEvathAs who wander on the sky placing pUrNa kumbams all over the sky.
+- *nIr …* – Oceans which are having water, instead of remaining content thinking “We danced once”, danced joyfully continuously.
+- *nedu varai …* – The residents of such worlds, planted welcome arches which resembled huge mountains and worshipped too. As said in “*ulagam enbadhu uyarndhOr*” (world indicates the great personalities who live there), here the residents of such worlds are implied. As said in SrI rAmAyaNam ayOdhyA kANdam 16.32 “*chathra chAmara pANisthu*” (lakshmaNa protected SrI rAma by holding umbrella and fan in his hands and remained with him on the chariot), due to the bliss, they performed all services \[to the SrIvaishNavas who are ascending to paramapadham\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the welcome given by the higher worlds.
+Second pAsuram. AzhwAr mercifully explains the welcome given by the higher worlds.
 
 *nAraNan thamaraik kaNdugandhu nalnIrmugil*  
 *pUraNa poRkudam pUriththadhu uyar viNNil  

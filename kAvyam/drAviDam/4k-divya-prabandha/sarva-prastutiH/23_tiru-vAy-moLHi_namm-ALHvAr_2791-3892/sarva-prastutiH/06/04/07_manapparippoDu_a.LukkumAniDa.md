@@ -200,25 +200,24 @@ Just to give vent to His fury and quell ungodly demons?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For me who is having the heart which contemplates the activities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who appeared with his divine entourage being unable to bear the sufferings of his devotees and destroyed their enemies, who is equal in this expansive world?”.
+In the seventh pAsuram, AzhwAr says “For me who is having the heart which contemplates the activities of emperumAn who appeared with his divine entourage being unable to bear the sufferings of his devotees and destroyed their enemies, who is equal in this expansive world?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -263,66 +262,25 @@ Even while being born as one amongst the human species which is to be rejected w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *manap parippOdu azhukku mAnida sAdhiyil thAn piRandhu* – He who
-  eliminates this rejectable human body of the worldly people, himself
-  took birth in such human species. When a child falls into a well, a
-  mother will jump in with anguish and rescue the child. Similarly, he
-  takes birth with anguish thinking “I have not helped them
-  sufficiently”.
-- *thAn piRandhu* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is opposite of all defects, entered the womb along with his divine
-  entourage; he who is free from karma, took birth in species which are
-  hated even by those who are bound by karma \[and pushed to such
-  births\]; the reason for this is his kAruNyam (mercy).
-- *thanakku vENduruk koNdu* – With his divine entourage. When he is born
-  like that, would it be limited! People would wonder “dhvibhujOvA
-  chathurbhujOvA” (Is he with two shoulders or four shoulders!). Only
-  after he gave up his supremacy, he was given space here \[when krishNa
-  was born, vasudhEva asks him to hide his four shouldered form and asks
-  him to appear as a normal child, and
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  obliges\]. Since these forms are assumed by him for his devotees, he
-  would like them. They are also based on his own desire.
-- *thAn thana sIRRaththinai mudikkum* – While he eliminates the enemies
-  of his devotees, he would feel that his own anger was eliminated; just
-  as a mother would eliminate her anger on those who harmed her child,
-  by harming them. SrI rAmAyaNam yudhdha kANdam 50.136 “*kOpasya vaSamE
-  ivAn*” (On seeing hanuman being severely hurt by rAvaNa, SrI rAma
-  became engulfed with anger).
-- *punath thuzhAy mudi mAlai mArban* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
-  given a sacred bath after he killed the enemies of the devotees, and
-  was decorated with thuLasi (thiruththuzhAy) garland on his crown and
-  chest. The thuLasi garland having come in contact with his divine
-  body, acquired freshness as if standing in its own abode \[plant\].
-  And, he captured me with such decoration.
-- *than mAyangaLE ninaikkum nenjudaiyEn* – I am having a distinguished
-  heart which is contemplating his divine activities unlike an ordinary
-  heart which is said as in SrIvishNu purANam 6.7.28 “*mana Eva
-  manushyANAm kAraNam bandha mOkshayO:*” (For humans, mind is the cause
-  for bondage and liberation).
-- *enakku ini yAr nigar nIL nilaththE* – Across this expansive earth, is
-  there anyone matching me? Here, he is not considering anyone in
-  paramapadham; since there is no one who can sing verses in praise of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asking
-  “for me who can serve emperumAn through my verses right in this
-  material world, is there any match?”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *manap parippOdu azhukku mAnida sAdhiyil thAn piRandhu* – He who eliminates this rejectable human body of the worldly people, himself took birth in such human species. When a child falls into a well, a mother will jump in with anguish and rescue the child. Similarly, he takes birth with anguish thinking “I have not helped them sufficiently”.
+- *thAn piRandhu* – emperumAn who is opposite of all defects, entered the womb along with his divine entourage; he who is free from karma, took birth in species which are hated even by those who are bound by karma \[and pushed to such births\]; the reason for this is his kAruNyam (mercy).
+- *thanakku vENduruk koNdu* – With his divine entourage. When he is born like that, would it be limited! People would wonder “dhvibhujOvA chathurbhujOvA” (Is he with two shoulders or four shoulders!). Only after he gave up his supremacy, he was given space here \[when krishNa was born, vasudhEva asks him to hide his four shouldered form and asks him to appear as a normal child, and emperumAn obliges\]. Since these forms are assumed by him for his devotees, he would like them. They are also based on his own desire.
+- *thAn thana sIRRaththinai mudikkum* – While he eliminates the enemies of his devotees, he would feel that his own anger was eliminated; just as a mother would eliminate her anger on those who harmed her child, by harming them. SrI rAmAyaNam yudhdha kANdam 50.136 “*kOpasya vaSamE ivAn*” (On seeing hanuman being severely hurt by rAvaNa, SrI rAma became engulfed with anger).
+- *punath thuzhAy mudi mAlai mArban* – emperumAn was given a sacred bath after he killed the enemies of the devotees, and was decorated with thuLasi (thiruththuzhAy) garland on his crown and chest. The thuLasi garland having come in contact with his divine body, acquired freshness as if standing in its own abode \[plant\]. And, he captured me with such decoration.
+- *than mAyangaLE ninaikkum nenjudaiyEn* – I am having a distinguished heart which is contemplating his divine activities unlike an ordinary heart which is said as in SrIvishNu purANam 6.7.28 “*mana Eva manushyANAm kAraNam bandha mOkshayO:*” (For humans, mind is the cause for bondage and liberation).
+- *enakku ini yAr nigar nIL nilaththE* – Across this expansive earth, is there anyone matching me? Here, he is not considering anyone in paramapadham; since there is no one who can sing verses in praise of emperumAn, AzhwAr is asking “for me who can serve emperumAn through my verses right in this material world, is there any match?”.
 </details>
 </details>
 </details>

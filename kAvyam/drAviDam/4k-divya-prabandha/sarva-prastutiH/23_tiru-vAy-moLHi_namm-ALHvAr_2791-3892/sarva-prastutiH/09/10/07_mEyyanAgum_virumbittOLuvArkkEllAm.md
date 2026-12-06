@@ -165,25 +165,24 @@ The Lord stays in His worshippable from at Tirukkaṇṇapuram, revealing Himsel
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For ananyaprayOjana (those who expect nothing but kainkaryam) he remains easily approachable and for prayOjanAntharapara (those who seek other benefits) he fulfils their desires and remains away from them”.
+In the seventh pAsuram, AzhwAr says “For ananyaprayOjana (those who expect nothing but kainkaryam) he remains easily approachable and for prayOjanAntharapara (those who seek other benefits) he fulfils their desires and remains away from them”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -208,47 +207,25 @@ For those who desirously surrender unto him having him as the goal, he will shin
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *meyyan Agum …* – For those who are ananyaprayojana, whoever they may
-  be, he will completely fulfil their desires; for those who surrender
-  unto emperumAn seeking other benefits, he will eagerly grant those
-  benefits which lead to bondage and keep himself away from them. For
-  those who remain as said in mahAbhAratham dhrONa parvam
-  “*krishNASraya: krishNa balA: krishNa nAthAScha pANdavA:*” (for the
-  pANdavas, krishNa is the final goal to be attained, krishNa is their
-  strength and krishNa is their Lord), he will remain truthful; as he
-  gave his nArAyaNa sEnai (army of his associates) and gOpAla sEnai
-  (army of cowherds) to dhuryOdhana who came praying for army, he
-  remained with pANdavas and destroyed dhuryOdhana et al and hence
-  remained untruthful to them.
-- *seyyil …* – emperumAn, the supreme relative who is standing in
-  thirukkaNNapuram where the fish are jumping around and living joyfully
-  in the fields. Implies that the abode is so enjoyable that even the
-  animals are living there joyfully. For those who keep him in their
-  hearts, he will be their servitor; for those who are ananyaprayOjana,
-  he will remain as said in  SrI rAmAyaNam bAla kANdam 31.4 SrI rAma
-  tells viSvAmithra “*imau sma muniSArdhUla! kinkarau sampasthithau \|
-  AgyApaya yathEshtam vai SAsanam karavAva kim \|\|*” (Oh best among
-  sages! We are near you to serve your highness. You can order us. What
-  should we do?)
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *meyyan Agum …* – For those who are ananyaprayojana, whoever they may be, he will completely fulfil their desires; for those who surrender unto emperumAn seeking other benefits, he will eagerly grant those benefits which lead to bondage and keep himself away from them. For those who remain as said in mahAbhAratham dhrONa parvam “*krishNASraya: krishNa balA: krishNa nAthAScha pANdavA:*” (for the pANdavas, krishNa is the final goal to be attained, krishNa is their strength and krishNa is their Lord), he will remain truthful; as he gave his nArAyaNa sEnai (army of his associates) and gOpAla sEnai (army of cowherds) to dhuryOdhana who came praying for army, he remained with pANdavas and destroyed dhuryOdhana et al and hence remained untruthful to them.
+- *seyyil …* – emperumAn, the supreme relative who is standing in thirukkaNNapuram where the fish are jumping around and living joyfully in the fields. Implies that the abode is so enjoyable that even the animals are living there joyfully. For those who keep him in their hearts, he will be their servitor; for those who are ananyaprayOjana, he will remain as said in  SrI rAmAyaNam bAla kANdam 31.4 SrI rAma tells viSvAmithra “*imau sma muniSArdhUla! kinkarau sampasthithau \| AgyApaya yathEshtam vai SAsanam karavAva kim \|\|*” (Oh best among sages! We are near you to serve your highness. You can order us. What should we do?)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For ananyaprayOjana (those who expect nothing but kainkaryam) he remains easily approachable and for prayOjanAntharapara (those who seek other benefits) he fulfils their desires and remains away from them”.
+Seventh pAsuram, AzhwAr says “For ananyaprayOjana (those who expect nothing but kainkaryam) he remains easily approachable and for prayOjanAntharapara (those who seek other benefits) he fulfils their desires and remains away from them”.
 
 *meyyan Agum virumbith thozhuvArkkellAm*  
 *poyyan Agum puRamE thozhuvArkkellAm*  

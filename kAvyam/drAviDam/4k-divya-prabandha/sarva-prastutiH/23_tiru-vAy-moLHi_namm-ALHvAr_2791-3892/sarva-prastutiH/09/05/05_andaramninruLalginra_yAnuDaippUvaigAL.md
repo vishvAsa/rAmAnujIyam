@@ -173,25 +173,24 @@ Nāyakī puts some strange construction on the Lord bearing Mahālakṣmī, His 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells her own mynAs which torment her “He is looking for a good means to finish me off; it is not apt for you to do the same”.
+In the fifth pAsuram, parAnguSa nAyaki tells her own mynAs which torment her “He is looking for a good means to finish me off; it is not apt for you to do the same”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,56 +216,31 @@ nangu eNNinAn – planned clearly.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh mynAs whom I considered to be mine, who are standing in between and needlessly being agitated! There is no reason for you to torment me; don’t make incoherent sounds! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is showing his clairvoyant qualities, form and activities to make us think them to be true, is having these seven worlds, has captivated us by showing his love towards pirAtti who is on his divine chest and as planned clearly, to consume our life.
+Oh mynAs whom I considered to be mine, who are standing in between and needlessly being agitated! There is no reason for you to torment me; don’t make incoherent sounds! emperumAn who is showing his clairvoyant qualities, form and activities to make us think them to be true, is having these seven worlds, has captivated us by showing his love towards pirAtti who is on his divine chest and as planned clearly, to consume our life.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *andharam ninRu uzhalginRa* – While you have nothing to torment here,
-  you are feeling agitated needlessly here.
-- *yAnudaip pUvaigAL* – Oh my mynAs! Can you, who are my belonging, do
-  what is done by common persons? It appears that whenever I claim
-  something as mine, that is sufficient to be tormented \[by that\]!
-  Even he remained mine and tormented me!
-- *num thiRaththu Edhum idai illai* – on your side, there is no reason
-  to torment me; also implies her saying “there is nothing left in me
-  for your enthusiasm”.
-- *kuzhaREnmin* – Don’t finish me off with your incoherent sounds! Only
-  if he remains relaxed in his efforts, you should be trying hard in
-  this manner! Did he leave any opportunity for you!
-- *indhira gyAlangaL kAtti* – Showing his beautiful form which cannot be
-  ignored by anyone, his qualities (simplicity) and activities. Since
-  these are ever changing, she is saying “*poygaL*” (illusion).
-  indhiragyAlam and poy (false) are synonyms.
-- *Ezh ulagum koNda* – While setting out to take away others’
-  belongings, he will completely take them away without leaving anything
-  for them.
-- *nam thirumArvan* – Showing me the fame he acquired by his love. He
-  did not engage with pirAtti due to his love; it is only to attract
-  others by showing that relationship. Also explained as her saying –
-  just as he told a few lies to \[re\]claim the earth, he pretended to
-  engage with me and separate from me, as a means to finish me off.
-- *nam Avi uNNa nangu eNNinAn* – He looked out for a good means to
-  finish us off. You have nothing to do here. Are you thinking that
-  there is some shortcoming in the acts of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is sarvaSakthi (omnipotent) and trying to help him! Also said as – she
-  is feeling distressed and saying “he gave a deadly glance to finish me
-  off”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *andharam ninRu uzhalginRa* – While you have nothing to torment here, you are feeling agitated needlessly here.
+- *yAnudaip pUvaigAL* – Oh my mynAs! Can you, who are my belonging, do what is done by common persons? It appears that whenever I claim something as mine, that is sufficient to be tormented \[by that\]! Even he remained mine and tormented me!
+- *num thiRaththu Edhum idai illai* – on your side, there is no reason to torment me; also implies her saying “there is nothing left in me for your enthusiasm”.
+- *kuzhaREnmin* – Don’t finish me off with your incoherent sounds! Only if he remains relaxed in his efforts, you should be trying hard in this manner! Did he leave any opportunity for you!
+- *indhira gyAlangaL kAtti* – Showing his beautiful form which cannot be ignored by anyone, his qualities (simplicity) and activities. Since these are ever changing, she is saying “*poygaL*” (illusion). indhiragyAlam and poy (false) are synonyms.
+- *Ezh ulagum koNda* – While setting out to take away others’ belongings, he will completely take them away without leaving anything for them.
+- *nam thirumArvan* – Showing me the fame he acquired by his love. He did not engage with pirAtti due to his love; it is only to attract others by showing that relationship. Also explained as her saying – just as he told a few lies to \[re\]claim the earth, he pretended to engage with me and separate from me, as a means to finish me off.
+- *nam Avi uNNa nangu eNNinAn* – He looked out for a good means to finish us off. You have nothing to do here. Are you thinking that there is some shortcoming in the acts of emperumAn who is sarvaSakthi (omnipotent) and trying to help him! Also said as – she is feeling distressed and saying “he gave a deadly glance to finish me off”.
 </details>
 </details>
 </details>

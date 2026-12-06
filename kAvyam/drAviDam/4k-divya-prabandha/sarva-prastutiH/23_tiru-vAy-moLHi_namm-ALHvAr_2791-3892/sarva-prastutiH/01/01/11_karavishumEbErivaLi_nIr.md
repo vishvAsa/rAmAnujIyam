@@ -509,72 +509,35 @@ As such, by realizing the greatness of Nammāḻvār’s utterances, the Saint M
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) concludes that these 10 pAsurams are offered as devotional service at the lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is explained in the 10 pAsurams in great detail (same is explained in [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction).
+In the end, nammAzhwAr concludes that these 10 pAsurams are offered as devotional service at the lotus feet of emperumAn who is explained in the 10 pAsurams in great detail (same is explained in nampiLLai‘s introduction).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, summarizing the supremacy of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) that is explained previously, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) declares that the result of (learning/reciting/understanding) this decad is mOksham.
+Subsequently, summarizing the supremacy of bhagavAn that is explained previously, AzhwAr declares that the result of (learning/reciting/understanding) this decad is mOksham.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+- In the first pAsuram, bhagavAn having auspicious qualities, being the master of nithya vibhUthi (spiritual realm) and having beautiful and distinct form are explained.
+- In the second pAsuram, bhagavAn‘s svarUpam (true nature) – the abode of the previously said aspects (auspicious qualities, being with spiritual realm and having divine body) – is explained as distinct from chith and achith.
+- In the third pAsuram, AzhwAr enjoys the leelA vibhUthi (material realm) which is similar to nithya vibhUthi in the sense that both are owned/controlled by him.
+- In the fourth pAsuram, AzhwAr says that the leelA vibhUthi’s svarUpam (true nature) is under bhagavAn‘s control.
+- In the fifth pAsuram, AzhwAr says that the existence of the material realm is also under bhagavAn‘s control.
+- In the sixth pAsuram, AzhwAr says that action and inaction are under bhagavAn’s control.
+- In the seventh pAsuram AzhwAr says that since jagath (material realm) and Iswara share body and soul relationship, the aikyam (union) explained between jagath and Iswara is based on sarIra-Athma bhAvam.
+- In the eighth pAsuram, AzhwAr refutes kudhrushtis (ones who misinterpret vEdham).
+- In the ninth pAsuram, AzhwAr refutes sUnyavAdhis (ones who reject vEdham and say that everything is void).
+- In the tenth pAsuram, AzhwAr explains the convenient nature of emperumAn‘s vyApthi (omni-presence).
 
-- In the first pAsuram,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  having auspicious qualities, being the master of nithya vibhUthi
-  (spiritual realm) and having beautiful and distinct form are
-  explained.
-- In the second pAsuram, 
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  svarUpam (true nature) – the abode of the previously said aspects
-  (auspicious qualities, being with spiritual realm and having divine
-  body) – is explained as distinct from chith and achith.
-- In the third pAsuram,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  enjoys the leelA vibhUthi (material realm) which is similar to nithya
-  vibhUthi in the sense that both are owned/controlled by him.
-- In the fourth pAsuram,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  says that the leelA vibhUthi’s svarUpam (true nature) is under
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  control.
-- In the fifth pAsuram,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  says that the existence of the material realm is also under
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  control.
-- In the sixth pAsuram, AzhwAr says that action and inaction are under
-  bhagavAn’s control.
-- In the seventh
-  pAsuram [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  says that since jagath (material realm) and
-  [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  share body and soul relationship, the aikyam (union) explained between
-  jagath and
-  [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is based on sarIra-Athma bhAvam.
-- In the eighth pAsuram,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  refutes kudhrushtis (ones who misinterpret vEdham).
-- In the ninth pAsuram,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  refutes sUnyavAdhis (ones who reject vEdham and say that everything is
-  void).
-- In the tenth pAsuram,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  explains the convenient nature of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
-  vyApthi (omni-presence).
-
-Thus, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s parathvam (supremacy) is elaborately established by [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) previously. In this pAsuram, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that ones who engage in this decad, gets the same result (bhagavath kainkarya mOksham) as he (AzhwAr) had got.
+Thus, bhagavAn‘s parathvam (supremacy) is elaborately established by AzhwAr previously. In this pAsuram, AzhwAr says that ones who engage in this decad, gets the same result (bhagavath kainkarya mOksham) as he (AzhwAr) had got.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -595,101 +558,62 @@ poRai – forbearance (attribute of earth)
 Ay ninRa – being these dharmi (elements) and dharmams (their attributes)  
 paran – the most supreme  
 adi mEl – on the lotus feet (which removes sorrows)  
-kUrukUrch chatakOpan – one who is born in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) and one who wins over bhAhyas and kudhrushtis who are identified by sata (ignorance, etc)  
+kUrukUrch chatakOpan – one who is born in AzhwArthirunagari and one who wins over bhAhyas and kudhrushtis who are identified by sata (ignorance, etc)  
 sol – mercifully spoken  
 niraniRai Ayiraththu – enriched/complete due to the words, meanings, tunes, music etc coming together  
 ivai paththum – these 10 pAsurams which reveal his supremacy  
-vIdE – (*vidappattana –* submitted) offered to the lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). Since these 10 pAsurams lead one to mOksham, *vIdE* (*vIdu* = mOksham in thamizh) can also be taken as indicating the ultimate result.,
+vIdE – (*vidappattana –* submitted) offered to the lotus feet of emperumAn. Since these 10 pAsurams lead one to mOksham, *vIdE* (*vIdu* = mOksham in thamizh) can also be taken as indicating the ultimate result.,
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-These 10 pAsurams (which are mercifully spoken and which are most enriching/complete) are offered by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) (who is born in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)) at the lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is the supreme lord and is the abode of pancha bhUtham (AkAsa, vAyu, agni, jalam and bhUmi) and their respective qualities (sound, strength, heat, coolness and forbearance) or has them as his attributes. Just like vAlmIki is glorified in srI rAmAyaNam bAla kaNtam 4.1 for his trustworthy nature, here [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) ‘s trustworthy nature is highlighted. Since the count 1000 is highlighted, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the divine force behind these pAsurams is established. This padhgam (decad) falls under the thamizh poem category of “*kali viruththam*“.
+These 10 pAsurams (which are mercifully spoken and which are most enriching/complete) are offered by nammAzhwAr (who is born in AzhwArthirunagari) at the lotus feet of emperumAn who is the supreme lord and is the abode of pancha bhUtham (AkAsa, vAyu, agni, jalam and bhUmi) and their respective qualities (sound, strength, heat, coolness and forbearance) or has them as his attributes. Just like vAlmIki is glorified in srI rAmAyaNam bAla kaNtam 4.1 for his trustworthy nature, here AzhwAr ‘s trustworthy nature is highlighted. Since the count 1000 is highlighted, bhagavAn who is the divine force behind these pAsurams is established. This padhgam (decad) falls under the thamizh poem category of “*kali viruththam*“.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-This thiruvAimozhi (padhigam/decad) explains [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who has two vibhUthis – [nithya vibhUthi](http://granthams.koyil.org//readers-guide) (spiritual realm – bhOga upakaraNa – tool for his joy) and [leelA vibhUthi](https://granthams.koyil.org/readers-guide-english/) (material realm – leelA upakaraNa – tool for his sport). [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) focusses this on his lotus feet since it is the most suitable object of worship. Looking at the beauty of the words, meaning, tune, truthful nature of the pAsurams etc [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) desires that 1000 such pAsurams are sung to glorify [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+This thiruvAimozhi (padhigam/decad) explains emperumAn who has two vibhUthis – nithya vibhUthi (spiritual realm – bhOga upakaraNa – tool for his joy) and leelA vibhUthi (material realm – leelA upakaraNa – tool for his sport). AzhwAr focusses this on his lotus feet since it is the most suitable object of worship. Looking at the beauty of the words, meaning, tune, truthful nature of the pAsurams etc AzhwAr desires that 1000 such pAsurams are sung to glorify emperumAn.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *kara visumbu … ivai misai* … *poRai Ay ninRa* – By explaining the
-  five elements and their qualities – leelA vibhUthi is explained. leelA
-  vibhUthi is explained as upalakshaNam (a sample) for nithy vihUthi.
-  Thus, the supreme lord who is the master of both realms.
-- *kurukUrch chatakOpan* – As said in srI rAmAyaNam bAla kANtam 4.1
-  “*vAlmIkir bhagavAn rushi:*” (the most knowledgable sage vAlmIki),
-  here
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
-  name is revealed to highlight his trustworthy nature.
-- *nira niRai* – Can be “*niral niRai*” (made of best words and filled
-  with great meanings) or “*niran niRai*” (Having 4 lines where line is
-  similarly composed and matching the tunes of music etc in proper
-  andhAdhi (last word/letter in one pAsuram matching next pAsuram’s
-  first word, letter etc.,) format as explained for srI rAmAyaNam
-  slOkams).
-- *Ayiram* – Similar to srI rAmAyaNam bAla kANtam 2.41 “…*kAvyam
-  rAmAyaNam kruthsnamIdhrusai: karavANyaham*” (Let me compose this epic
-  called srI rAmAyaNm in such manner) which was composed by vAlmIki (by
-  the blessings of brahmA),
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  who was fully blessed by
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  with blemishless knowledge declares that he is going to compile these
-  pAsurams. Also, since his experiences cannot be revealed at once, he
-  says he will reveal them in 1000 pAsurams in sequence. Also, it can be
-  said that, since
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  greatness cannot be explained in a few words,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  says he will explain them over 1000 pAsurams.
-- *ivai paththum vIdE* – These are offered at the lotus feet of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  It can also be explained as – Just like when one looks at a field that
-  has paddy crop and says “this field is filled with paddy” (even when
-  it is not grown, yet indicating the result will be paddy), here,
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  says these 10 pAsurams will lead to vIdu (mOksham).
-- [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  mercifully explains that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  mercy gave him blemishless knowledge, that knowledge leads him to
-  mOksham and one who engages in this prabandham in any manner, will
-  also get the same benefit.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kara visumbu … ivai misai* … *poRai Ay ninRa* – By explaining the five elements and their qualities – leelA vibhUthi is explained. leelA vibhUthi is explained as upalakshaNam (a sample) for nithy vihUthi. Thus, the supreme lord who is the master of both realms.
+- *kurukUrch chatakOpan* – As said in srI rAmAyaNam bAla kANtam 4.1 “*vAlmIkir bhagavAn rushi:*” (the most knowledgable sage vAlmIki), here AzhwAr‘s name is revealed to highlight his trustworthy nature.
+- *nira niRai* – Can be “*niral niRai*” (made of best words and filled with great meanings) or “*niran niRai*” (Having 4 lines where line is similarly composed and matching the tunes of music etc in proper andhAdhi (last word/letter in one pAsuram matching next pAsuram’s first word, letter etc.,) format as explained for srI rAmAyaNam slOkams).
+- *Ayiram* – Similar to srI rAmAyaNam bAla kANtam 2.41 “…*kAvyam rAmAyaNam kruthsnamIdhrusai: karavANyaham*” (Let me compose this epic called srI rAmAyaNm in such manner) which was composed by vAlmIki (by the blessings of brahmA), AzhwAr who was fully blessed by emperumAn with blemishless knowledge declares that he is going to compile these pAsurams. Also, since his experiences cannot be revealed at once, he says he will reveal them in 1000 pAsurams in sequence. Also, it can be said that, since bhagavAn‘s greatness cannot be explained in a few words, AzhwAr says he will explain them over 1000 pAsurams.
+- *ivai paththum vIdE* – These are offered at the lotus feet of emperumAn. It can also be explained as – Just like when one looks at a field that has paddy crop and says “this field is filled with paddy” (even when it is not grown, yet indicating the result will be paddy), here, AzhwAr says these 10 pAsurams will lead to vIdu (mOksham).
+- AzhwAr mercifully explains that bhagavAn‘s mercy gave him blemishless knowledge, that knowledge leads him to mOksham and one who engages in this prabandham in any manner, will also get the same benefit.
 
 Thus ends the English translation for thiruvAimozhi 1st centum 1st decad.
 
-[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) thiruvadigaLE charaNam  
-[emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) thiruvadigaLE charaNam  
-[piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/) thiruvadigaLE charaNam  
-[nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/) thiruvadigaLE charaNam  
-[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) thiruvadigaLE charaNam  
-[vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/) thiruvadigaLE charaNam  
-[periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) thiruvadigaLE charaNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/) thiruvadigaLE charaNam  
-[jIyar](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) thiruvadigaLE charaNam
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. Summarising the supremacy of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) that is explained previously, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) declares that the result of (learning/reciting/understanding) this decad is mOksham.
+Eleventh pAsuram. Summarising the supremacy of bhagavAn that is explained previously, AzhwAr declares that the result of (learning/reciting/understanding) this decad is mOksham.
 
 *kara visumbu eri vaLi nIr nilam ivai misai*  
 *varanavil thiRalvali aLi poRai Ay ninRa*  
 *paran adi mEl kurukUrch chatakOpan sol*  
 *niraniRai Ayiraththu ivai paththum vIdE*
 
-These 10 pAsurams (which are mercifully spoken and which are most enriching/complete) are offered by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) (who is born in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)) at the lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is the supreme lord and is the abode of pancha bhUtham (AkAsa, vAyu, agni, jalam and bhUmi) and their respective quality (sound, strength, heat, coolness and forbearance) or has them as his attributes.
+These 10 pAsurams (which are mercifully spoken and which are most enriching/complete) are offered by nammAzhwAr (who is born in AzhwArthirunagari) at the lotus feet of emperumAn who is the supreme lord and is the abode of pancha bhUtham (AkAsa, vAyu, agni, jalam and bhUmi) and their respective quality (sound, strength, heat, coolness and forbearance) or has them as his attributes.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -707,15 +631,6 @@ These 10 pAsurams (which are mercifully spoken and which are most enriching/comp
 ये १० पासुरम (अत्यंत कृपा संग गाये गए , और जो सम्पूर्ण कल्याण करने वाले हैं ) नम्माळ्वार (जो आळ्वारतिरुनगरी में जन्में) एम्पेरुमान के दिव्य चरण कमलों में समर्पित किए गए हैं। जो पञ्चभूतों (आकाश, वायु, अग्नि, जल, और भूमि) और उन्के गुणों (नाद , ताकत , गर्मी, शीतलता, और सहनशीलता) के निवास हैं; जिन्के ये सभी लक्षण हैं।  
 
 अडियेन प्रीती रामानुज दासी
-
-आधार: <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-1-1-tamil-simple/>
-
-archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेय (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाण (शास्त्र) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (आचार्य) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षा/बालकों का पोर्टल – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -728,16 +643,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 निरऩिऱै आयिरत्तु इवै पत्तुम् वीडे
 
 मऱैन्दु इरुक्कुम् आगासम्, अक्ऩि, वायु, जलम्, पूमि आगिय इवऱ्ऱै इरुप्पिडमागक्कॊण्ड, मेलुम् इवऱ्ऱुक्कुत् तऩ्मैगळाग उळ्ळ उयर्न्ददाऩ सप्तम्, ऎरिक्कुम् तऩ्मै, वलिमै, कुळिर्त्ति, पॊऱुमै आगिय इन्दप् पॊरुळ्गळुम् अवऱ्ऱिऩ् तऩ्मैगळुम् ऎल्लाम् तऩक्कु प्रगारमाम्बडि (सरीरमाम्बडि) निऩ्ऱ सर्वेच्वरऩुडैय तिरुवडि विषयमाग, तिरुनगरियैप् पिऱप्पिडमाग उडैयराय्, ऎदिर्वादम् सॆय्बवर्गळै वॆल्लुम् तऩ्मैयैयुडैयवराऩ आऴ्वार् अरुळिच्चॆय्ददाय् पॊरुत्तमाग निऱैन्दिरुक्कुम् आयिरम् पासुरङ्गळुक्कुळ्, इन्दप् पदिगम्, ऎम्बॆरुमाऩ् तिरुवडिगळिल् समर्प्पिक्कप्पट्टऩ। इवै मोक्षत्तै अळिक्कगूडियवै।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -750,17 +655,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 निरैनिरै आयिरत्तु इवै पत्तुम् वीडे!**  
   
 हॆच्चागि समृद्धगॊळिसुव ई हत्तु पासुरगळन्नु ( आऴ्वार् तिरुनगरियल्लि अवतरिसिद) नम्माऴ्वार्, सर्वोच्चनाद , पंचभूतगळिगॆ( अग्नि, वायु, जल, आकाश मत्तु पृथ्वि) मत्तु अवुगळ गुणगळिगॆ (ज्वालॆ, ध्वनि,बल, तंपु मत्तु सहिष्णुतॆ) वासस्थळनाद हागु अवुगळन्नु तन्न गुणगळागि हॊंदिरुव ऎंपॆरुमानिन पादकमलदल्लि समर्पिसिद्दारॆ.
-
-अडियेन् रूप रामानुज दासि
-
-मूल- <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-1-1-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -773,17 +667,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 निरनिऱै आयिरत्तु इवै पत्तुं वीडे
 
 पंच भूताललो (आकाशमु, वायु, अग्नि, जलं, भूमि) वाटि गुणाललो (शब्दं, शक्ति, सीतोष्णमुलु, सहनं) निवासमुन्न भगवान् यॊक्क पाद पद्माल यंदु नम्माळ्वर् ई पदि पाशुरालनु समर्पिस्तुन्नारु.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-1-1-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

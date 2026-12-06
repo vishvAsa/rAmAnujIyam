@@ -307,38 +307,37 @@ SrI Ve'nkaTeSAcArya uses the version "jagad ayanatayA", and gives the explanatio
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 When asked who is this Iswara who is explained as approachable by everyone?
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In this 10th pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains thirumanthram with its meaning and thus instructs everyone to approach [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+In this 10th pAsuram, nammAzhwAr explains thirumanthram with its meaning and thus instructs everyone to approach emperumAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the complete nature of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) being the most apt goal.
+Subsequently, nammAzhwAr explains the complete nature of emperumAn being the most apt goal.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In this 10th pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains that while approaching [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), meditate upon thirumanthram with its meanings.
+In this 10th pAsuram, nammAzhwAr explains that while approaching emperumAn, meditate upon thirumanthram with its meanings.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+10th pAsuram – Nice. We agree with your suggestions. What is the manthram that anchors our devotion? nammAzhwAr explains that thirumanthram (asthAksharam) is the manthram and instructs that one should meditate on the meaning of that manthram. Others (other than prapannas) use this manthram in japam, hOmam etc to attain their objectives. Our AchAryas knowing that “the meaning of this manthram reminds one’s true nature and leads such persons who meditate on the true meanings to mOksham”, themselves meditate upon the meanings of the same and also instruct/teach the same to the ones who approach them (for such true knowledge).
 
-10th pAsuram – Nice. We agree with your suggestions. What is the manthram that anchors our devotion? [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains that thirumanthram (asthAksharam) is the manthram and instructs that one should meditate on the meaning of that manthram. Others (other than prapannas) use this manthram in japam, hOmam etc to attain their objectives. Our AchAryas knowing that “the meaning of this manthram reminds one’s true nature and leads such persons who meditate on the true meanings to mOksham”, themselves meditate upon the meanings of the same and also instruct/teach the same to the ones who approach them (for such true knowledge).
-
-Both vEdham and AzhwArs(s) realize this manthram, sometimes they explain the manthram and then its meaning; other times they explain the meaning of the manthram first and then the manthram itself. This is because meditating on the meaning always accompanies remembering/realising/reciting the manthram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says in thiruvAimozhi 1.3.3 “*yAvarum yAvaiyum thAnAm amaivudai **nAraNan***” ([nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is such that everyone and everything is a manifestation of his – i.e., everything is his body)  and in thiruvAimozhi 2.7.2 “***nAraNan** muzhu Ezhu ulagukkum nAdhan*” ([nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the lord of all the universes). vEdham too explains similarly as in nArAyaNa sUktham “*anthar bahis cha thath sarvam vyApya **nArAyaNas** sthitha:*” (inside, outside and everywhere [nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is pervaded) and “***nArAyaNa** parOjyOthi:*” ([nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the supreme light).
+Both vEdham and AzhwArs(s) realize this manthram, sometimes they explain the manthram and then its meaning; other times they explain the meaning of the manthram first and then the manthram itself. This is because meditating on the meaning always accompanies remembering/realising/reciting the manthram. nammAzhwAr says in thiruvAimozhi 1.3.3 “*yAvarum yAvaiyum thAnAm amaivudai **nAraNan***” (nArAyaNan is such that everyone and everything is a manifestation of his – i.e., everything is his body)  and in thiruvAimozhi 2.7.2 “***nAraNan** muzhu Ezhu ulagukkum nAdhan*” (nArAyaNan is the lord of all the universes). vEdham too explains similarly as in nArAyaNa sUktham “*anthar bahis cha thath sarvam vyApya **nArAyaNas** sthitha:*” (inside, outside and everywhere nArAyaNan is pervaded) and “***nArAyaNa** parOjyOthi:*” (nArAyaNan is the supreme light).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-eN – (As explained in thaiththirIya upanishath – Anandhavalli about the bliss of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) for count  
+eN – (As explained in thaiththirIya upanishath – Anandhavalli about the bliss of bhagavAn) for count  
 perukku – grown infinitely  
 an nalaththu – those auspicious qualities such as bliss etc which match that brahmAnandham (bliss of brahmam explained in Anandhavalli)  
-oN poruL – the distinct group of all [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s explained by the phrase (in Anandhavalli) “*akAmahatha srOthriya*” (unaffected by desire and most knowledgable)  
+oN poruL – the distinct group of all jIvAthmAs explained by the phrase (in Anandhavalli) “*akAmahatha srOthriya*” (unaffected by desire and most knowledgable)  
 IRila – innumerable and unlimited  
 vaN pugazh – auspicious qualities, having thus  
-nAraNan – the master who is known as [nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)  
+nAraNan – the master who is known as nArAyaNan  
 thiN – firm (stable), such that those who approach him are fully protected  
 kazhal – lotus feet  
 sEr – approach, surrender
@@ -346,95 +345,41 @@ sEr – approach, surrender
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the owner of infinite jIvAthmAs, who has auspicious qualities such as Anandham (bliss) etc. He has unlimited auspicious qualities. Surrender unto the firm lotus feet of that master known as [nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+nArAyaNan is the owner of infinite jIvAthmAs, who has auspicious qualities such as Anandham (bliss) etc. He has unlimited auspicious qualities. Surrender unto the firm lotus feet of that master known as nArAyaNan.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-Iswara is the one who owns infinite [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s (who have auspicious qualities such as Anandham etc) and who has most auspicious qualities himself.  Surrender unto his lotus feet which continuously protect those who surrender.
+Iswara is the one who owns infinite jIvAthmAs (who have auspicious qualities such as Anandham etc) and who has most auspicious qualities himself.  Surrender unto his lotus feet which continuously protect those who surrender.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
 
-Similar to [piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
 
-Similar to [piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  explains thirumanthram with its meaning through this pAsuram.
-- When
-  [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  was explaining thiruvAimozhi, for this pAsuram,
-  [AzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  tells his two sons [parAsara
-  bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  and [srI rAma piLLai (vEdha vyAsa
-  bhattar)](https://acharyas.koyil.org/index.php/2013/04/16/vedha-vyasa-bhattar/)
-  “You hear the meaning of this pAsuram from your AchAryan” (as
-  thirumanthram is traditionally explained by one’s own samAsrayaNa
-  AchArya – both bhattars are direct sishyas of
-  [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/)). When
-  bhattars get ready to leave,
-  [AzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  changes his mind and tells them “We never know who will survive even
-  for a moment. So, while you are here you listen to the meaning”,
-  explains the meaning of thirumanthram and tells them “Remember this
-  pAsuram as explaining thirumanthram”.
-- *eN perukku* – infinite number of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-- *nalaththu* –
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  are abode of gyAnam (knowledge). In the 3rd letter of praNavam
-  (makAram),
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  are explained as the abode of gyAnam and knower,
-- *oN poruL* – distinct object (knowledgable object) – unlike
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  (matter) which does not have knowledge,
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  (chith) knows himself through dharmi gyAnam (consciousness) and other
-  objects through dharma bhUtha gyAnam (perceptive knowledge).
-- *IRila vaNpugazh nAraNan* – countless. IRila is explained with both
-  “*oNporuL*” and “*vaNpuguzh*“, i.e.,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  having countless
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  and countless great qualities. And this combination is the distinct
-  quality of
-  [nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  Having infinite eternal
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  who are of three kinds (nithya – ever-liberated \[and not having any
-  connection with materialistic realm\], muktha – liberated \[from
-  materialistic realm\] and badhdha – bound souls) and eternal
-  auspicious qualities is the main identity for
-  [nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-- *thiN kazhal sErE* – Knowing that the relationship is eternal between
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s,
-  he will never let go of the ones who have clear knowledge about this
-  eternal relationship. His lotus feet are explained as “*thiN kazhal*”
-  (firm feet) to indicate that they will always protect the ones who
-  surrender.
-- *sEr* – You surrender unto him. After knowing that he is your own
-  master, surrender immediately. This is “*nama:*” in thirumanthram
-  (which explains emperumAn is the means to attain him).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- nammAzhwAr explains thirumanthram with its meaning through this pAsuram.
+- When kUraththAzhwAn was explaining thiruvAimozhi, for this pAsuram, AzhwAn tells his two sons parAsara bhattar and srI rAma piLLai (vEdha vyAsa bhattar) “You hear the meaning of this pAsuram from your AchAryan” (as thirumanthram is traditionally explained by one’s own samAsrayaNa AchArya – both bhattars are direct sishyas of embAr). When bhattars get ready to leave, AzhwAn changes his mind and tells them “We never know who will survive even for a moment. So, while you are here you listen to the meaning”, explains the meaning of thirumanthram and tells them “Remember this pAsuram as explaining thirumanthram”.
+- *eN perukku* – infinite number of jIvAthmAs
+- *nalaththu* – jIvAthmAs are abode of gyAnam (knowledge). In the 3rd letter of praNavam (makAram), jIvAthmAs are explained as the abode of gyAnam and knower,
+- *oN poruL* – distinct object (knowledgable object) – unlike achith (matter) which does not have knowledge, jIvAthmA (chith) knows himself through dharmi gyAnam (consciousness) and other objects through dharma bhUtha gyAnam (perceptive knowledge).
+- *IRila vaNpugazh nAraNan* – countless. IRila is explained with both “*oNporuL*” and “*vaNpuguzh*“, i.e., bhagavAn having countless jIvAthmAs and countless great qualities. And this combination is the distinct quality of nArAyaNan. Having infinite eternal jIvAthmAs who are of three kinds (nithya – ever-liberated \[and not having any connection with materialistic realm\], muktha – liberated \[from materialistic realm\] and badhdha – bound souls) and eternal auspicious qualities is the main identity for nArAyaNan.
+- *thiN kazhal sErE* – Knowing that the relationship is eternal between bhagavAn and jIvAthmAs, he will never let go of the ones who have clear knowledge about this eternal relationship. His lotus feet are explained as “*thiN kazhal*” (firm feet) to indicate that they will always protect the ones who surrender.
+- *sEr* – You surrender unto him. After knowing that he is your own master, surrender immediately. This is “*nama:*” in thirumanthram (which explains emperumAn is the means to attain him).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the complete nature of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) being the most apt goal.
+Tenth pAsuram. nammAzhwAr explains the complete nature of emperumAn being the most apt goal.
 
 *eN perukku annalaththu oN poruL IRila*  
 *vaN pugazh nAraNan thiN kazhal sErE*
 
-[nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the owner of infinite jIvAthmAs and has auspicious qualities such as Anandham (bliss) etc. He has unlimited auspicious qualities. Surrender unto the firm lotus feet of that master known as [nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+nArAyaNan is the owner of infinite jIvAthmAs and has auspicious qualities such as Anandham (bliss) etc. He has unlimited auspicious qualities. Surrender unto the firm lotus feet of that master known as nArAyaNan.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

@@ -162,25 +162,24 @@ All pilgrim centers, without distinction of big and small are sacred indeed, and
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, when asked “Aren’t all these abodes mentioned in previous pAsuram, hereditary for him?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “he is attached to thirukkadiththAnam since it facilitates his union with me”.
+In the ninth pAsuram, when asked “Aren’t all these abodes mentioned in previous pAsuram, hereditary for him?” AzhwAr says “he is attached to thirukkadiththAnam since it facilitates his union with me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -210,40 +209,25 @@ The ultimate lord of the cowherd boys, the lord who has amazing qualities and ac
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thAyap padhigaL …* – In all the greatly distinguished, ancient
-  abodes.
-- *mAyaththinAl* – With attachment, with desires. As said in dictionary
-  “*mAyA vayunam gyAnam*” (mAyA is synonymous with knowledge, desire
-  etc).
-- *manni vIRRirundhAn* – He mercifully remained in this dhivaydhESam
-  manifesting all his opulence, desirously. Alternative meaning – one
-  who remained there with the greatness of his opulence.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAyap padhigaL …* – In all the greatly distinguished, ancient abodes.
+- *mAyaththinAl* – With attachment, with desires. As said in dictionary “*mAyA vayunam gyAnam*” (mAyA is synonymous with knowledge, desire etc).
+- *manni vIRRirundhAn* – He mercifully remained in this dhivaydhESam manifesting all his opulence, desirously. Alternative meaning – one who remained there with the greatness of his opulence.
 - *uRai* – eternally residing.
-- *thEsaththu amarar …* – In thirukkadiththAnam which is the ultimate
-  destination for the radiant nithyasUris.
-- *Ayarkku adhipadhi* – One who incarnated in the cowherd clan and
-  became their leader.
-- *aRpudhan* – One who has amazing forms/qualities.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “though
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  desire for all dhivyadhESams, he mercifully remained in
-  thirukkadiththAnam manifesting his supremacy and simplicity, to attain
-  me”.
+- *thEsaththu amarar …* – In thirukkadiththAnam which is the ultimate destination for the radiant nithyasUris.
+- *Ayarkku adhipadhi* – One who incarnated in the cowherd clan and became their leader.
+- *aRpudhan* – One who has amazing forms/qualities. AzhwAr is saying “though emperumAn has desire for all dhivyadhESams, he mercifully remained in thirukkadiththAnam manifesting his supremacy and simplicity, to attain me”.
 </details>
 </details>
 </details>

@@ -169,25 +169,24 @@ The Āḻvār’s desire to reach this pilgrim centre is so great that even the 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If I were to get both SrIvaikuNtam (paramapadham) and thiruvARanviLai, my heart will choose thiruvARanviLai which is desired and reached by the residents of paramapdham itself”.
+In the ninth pAsuram, AzhwAr says “If I were to get both SrIvaikuNtam (paramapadham) and thiruvARanviLai, my heart will choose thiruvARanviLai which is desired and reached by the residents of paramapdham itself”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -226,39 +225,24 @@ As the cruel sins no longer fit in the heart, even if I get to reach the supreme
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thIvinai* … – when asked “You are talking about thiruvARanviLai as
-  the goal due to the shrunk knowledge while being here; when the
-  knowledge expands, you will change paramapadham to be your goal”,
-  AzhwAr says “it is not like that; would you like to hear how I would
-  be when my knowledge expands?”
-- *thI vinai uLLaththin sArvallavAgi* – The previously carried out
-  avidhyA (ignorance), karma (acts), vAsanA (impressions) and ruchi
-  (tastes) stopped touching the AthmA.
-- *theLi visumbu ERal uRRAl* – While setting out to reach thirunAdu
-  (paramapadham).
-- *nAvin uLLum …* – thiruvARanviLai which is eternally, perfectly
-  enjoyable, to be desired by those most wise souls who are present in
-  paramapadham and reach out here with their mind, speech and body.
-- *mEvi …* – I should go and reach that abode of thiruvARanviLai and
-  engage in favourable acts.
-- *kai thozhak kUdum kol ennum en sindhanaiyE* – My heart is not
-  obedient to me, as said in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO
-  nAnyathra gachchathi*” (hanuman says – my mind will not focus on
-  anyone else).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thIvinai* … – when asked “You are talking about thiruvARanviLai as the goal due to the shrunk knowledge while being here; when the knowledge expands, you will change paramapadham to be your goal”, AzhwAr says “it is not like that; would you like to hear how I would be when my knowledge expands?”
+- *thI vinai uLLaththin sArvallavAgi* – The previously carried out avidhyA (ignorance), karma (acts), vAsanA (impressions) and ruchi (tastes) stopped touching the AthmA.
+- *theLi visumbu ERal uRRAl* – While setting out to reach thirunAdu (paramapadham).
+- *nAvin uLLum …* – thiruvARanviLai which is eternally, perfectly enjoyable, to be desired by those most wise souls who are present in paramapadham and reach out here with their mind, speech and body.
+- *mEvi …* – I should go and reach that abode of thiruvARanviLai and engage in favourable acts.
+- *kai thozhak kUdum kol ennum en sindhanaiyE* – My heart is not obedient to me, as said in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (hanuman says – my mind will not focus on anyone else).
 </details>
 </details>
 </details>

@@ -172,25 +172,24 @@ To a question, supposed to have been put to the Āḻvār, as to whether all tho
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, when asked “Would he not indulge in this manner with whosoever he interacts with?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Did nithyarsUris who are fully immersed in his qualities go through what I went through?”
+In the ninth pAsuram, when asked “Would he not indulge in this manner with whosoever he interacts with?” AzhwAr says “Did nithyarsUris who are fully immersed in his qualities go through what I went through?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,59 +218,31 @@ Ar uyir pattadhu – did the nithyasUris who enjoy him eternally immerse in the 
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having eyes which resemble a lotus with large petal; his lips/mouth resemble a reddish fruit; he resembles a beautiful cloud having dark beauty; he is having thirukkAtkarai as his residence; he is having four huge, divine shoulders which are having vIraSrI (bravery) and beauty; he is the ocean which is the originating place for dhEvathAs; did nithyasUris, who enjoy such emperumAn, eternally immerse in him the same way that my AthmA immersed in him as the enjoyable object? Implies that the experience with new/beloved person is more enjoyable than prevailing/married person.
+emperumAn is having eyes which resemble a lotus with large petal; his lips/mouth resemble a reddish fruit; he resembles a beautiful cloud having dark beauty; he is having thirukkAtkarai as his residence; he is having four huge, divine shoulders which are having vIraSrI (bravery) and beauty; he is the ocean which is the originating place for dhEvathAs; did nithyasUris, who enjoy such emperumAn, eternally immerse in him the same way that my AthmA immersed in him as the enjoyable object? Implies that the experience with new/beloved person is more enjoyable than prevailing/married person.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Ar uyir pattadhu enadhu uyir pattadhu* – Did nithyasUris become
-  immersed as I did in him? Did nithyasUris who reside in nithyavibhUthi
-  (paramapadham) get the experience I got in this material realm which
-  is no place for enjoying bhagavAn?
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) says
-  “*ingu enadhuyir pattadhu angu Aruyir pattadhu*?” (whatever I
-  experienced here, did anyone experience it there?).
-  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) mercifully
-  explained – I asked \[[parASara
-  bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)\]
-  “Isn’t everyone engaged in enjoying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities? Why is this distinguished experience for AzhwAr?” he
-  explained “Just a newly married woman will sweat and have goosebumps
-  when coming in contact with her husband,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is feeling
-  this way since this experience is new to him \[got it in this birth
-  only\]”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ar uyir pattadhu enadhu uyir pattadhu* – Did nithyasUris become immersed as I did in him? Did nithyasUris who reside in nithyavibhUthi (paramapadham) get the experience I got in this material realm which is no place for enjoying bhagavAn? emperumAnAr says “*ingu enadhuyir pattadhu angu Aruyir pattadhu*?” (whatever I experienced here, did anyone experience it there?). nanjIyar mercifully explained – I asked \[parASara bhattar\] “Isn’t everyone engaged in enjoying emperumAn‘s qualities? Why is this distinguished experience for AzhwAr?” he explained “Just a newly married woman will sweat and have goosebumps when coming in contact with her husband, AzhwAr is feeling this way since this experience is new to him \[got it in this birth only\]”
 
 Subsequently, AzhwAr explains how his life was finished.
 
-- *pEr idhazhth thAmaraik kaN kanivAyadhu Or* – One who is having eyes
-  which resemble a lotus with large petal and reddish lips/mouth.
-- *kAr ezhil mEgath thenkAtkarai kOyil koL* – Having a form which
-  resembles dark and beautiful cloud, and having thirukkAtkarai as his
-  abode.
-- *sIr ezhil nAl thadam thOL* – Having four, well-rounded, divine
-  shoulders which resemble well branched out kalpa tharu (celestial
-  tree), having vIraSrI (bravery) and beauty.
-- *dheyva vArikku* – vAri – ocean. The ocean which is the origin for
-  dhEvathAs. The creator of dhEvathAs. One who is the creator of
-  prideful dhEvathAs, finished me who has no pride! He finished
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) by showing
-  his beauty and his presence in this town.
+- *pEr idhazhth thAmaraik kaN kanivAyadhu Or* – One who is having eyes which resemble a lotus with large petal and reddish lips/mouth.
+- *kAr ezhil mEgath thenkAtkarai kOyil koL* – Having a form which resembles dark and beautiful cloud, and having thirukkAtkarai as his abode.
+- *sIr ezhil nAl thadam thOL* – Having four, well-rounded, divine shoulders which resemble well branched out kalpa tharu (celestial tree), having vIraSrI (bravery) and beauty.
+- *dheyva vArikku* – vAri – ocean. The ocean which is the origin for dhEvathAs. The creator of dhEvathAs. One who is the creator of prideful dhEvathAs, finished me who has no pride! He finished AzhwAr by showing his beauty and his presence in this town.
 </details>
 </details>
 </details>

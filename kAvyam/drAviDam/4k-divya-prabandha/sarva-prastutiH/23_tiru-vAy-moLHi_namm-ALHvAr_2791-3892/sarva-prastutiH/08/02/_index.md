@@ -62,57 +62,44 @@ Against this background, the key stanzas of this decad are the seventh, eighth a
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[![](https://divyaprabandham.koyil.org/wp-content/uploads/2019/02/parAnguSanAyaki-mAyakkUththan.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2019/02/parAnguSanAyaki-mAyakkUththan.jpg)nammAzhwAr (as parAnguSa nAyaki) with mAyakkUththan emperumAn ([thirukkuLanthai](http://thirukkulanthai.koyil.org))
+nammAzhwAr (as parAnguSa nAyaki) with mAyakkUththan emperumAn (thirukkuLanthai)
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the second decad – as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s arrival in his heart as desired by him, seeing emperumAn’s completeness, he became intent on enjoying emperumAn with great urge, highlights the following aspects of emperumAn:
+In the second decad – as AzhwAr enjoyed emperumAn‘s arrival in his heart as desired by him, seeing emperumAn’s completeness, he became intent on enjoying emperumAn with great urge, highlights the following aspects of emperumAn:
 
-1.  the great qualities such as saulabhyam (easy approachability) of
-    ISvara who is the goal, which make him accessible 2.  his enjoyable state 3.  his attractive, beautiful form 4.  his having the tools to destroy \[our\] undesirable aspects 5.  his great, endless radiance 6.  his being very incomprehensible even for most intelligent persons 7.  his divine forms which cause desire \[for others\] 8.  his being difficult for those who are attached to aspects other than
-    him 9.  his act of making us remain exclusive for him 10. his great divine form, which captures heart
+1.  the great qualities such as saulabhyam (easy approachability) of ISvara who is the goal, which make him accessible 2.  his enjoyable state 3.  his attractive, beautiful form 4.  his having the tools to destroy \[our\] undesirable aspects 5.  his great, endless radiance 6.  his being very incomprehensible even for most intelligent persons 7.  his divine forms which cause desire \[for others\] 8.  his being difficult for those who are attached to aspects other than him 9.  his act of making us remain exclusive for him 10. his great divine form, which captures heart
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, determined that unless one gives up worldly attachments, one cannot enjoy such sarvESvaran. He reveals his detachment towards everything else to those who care for him and who stop him from engaging with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to pacify him. This is explained by AzhwAr as follows: a divine consort (parAnguSa nAyaki \[AzhwAr in feminine mood\]) of nAyaka (emperumAn) gets separated from him; due to her desire to unite with emperumAn, she becomes totally detached from her friends, mothers, the birds such as parrot, mynah, peacock, cuckoo and everyone; giving up from sthrIthva (femininity) etc, having her heart captivated by his beautiful form, mercifully explains these in this decad.
+AzhwAr meditated upon these aspects, determined that unless one gives up worldly attachments, one cannot enjoy such sarvESvaran. He reveals his detachment towards everything else to those who care for him and who stop him from engaging with emperumAn to pacify him. This is explained by AzhwAr as follows: a divine consort (parAnguSa nAyaki \[AzhwAr in feminine mood\]) of nAyaka (emperumAn) gets separated from him; due to her desire to unite with emperumAn, she becomes totally detached from her friends, mothers, the birds such as parrot, mynah, peacock, cuckoo and everyone; giving up from sthrIthva (femininity) etc, having her heart captivated by his beautiful form, mercifully explains these in this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-The focus of previous decad is prApakam (means); the focus of this decad is prApyam (goal). In the previous decad, AzhwAr unnecessarily doubted [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities and intrinsic nature and acquired clarity, eliminated the question of having any qualification for self effort by saying in [thiruvAimozhi 8.1.8](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-8-manandha-peraya/) “*vaNangum ARu aRiyEn*” (I don’t know how to worship you), highlighted nyasthabharathai (total dependence) on him by saying in [thiruvAimozhi 8.1.9](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-9-yanum-nidhane/) “*yAnum nIdhAnE AvadhO meyyE*” (I am you due to being your attribute, this is truth) and incidentally established that emperumAn is the means. As emperumAn is the means, there is no reason for the delay in attaining the goal, AzhwAr wondered “what could be the reason for his non arrival? There is nothing to be seen in him in that aspect, it should be something in us only”. sIthAp pirAtti too said as in SrI rAmAyaNam sundhara kANdam 38.48 “*mamaiva dhushkrutham kinchin mahadhasthi na samSaya:*” (No doubt, my sins are huge). AzhwAr too thinks “Since time immemorial, we have been in this samsAram and enjoyed whatever we saw; since emperumAn is sarvagya (omniscient), it is not that he does not know our previous state and current desire; while we don’t know, there should be some defect in us, where he is not convinced of our attachment towards him” and further thinks “whether we have the attachment towards him or not, let us make it clear to his divine heart that we have no attachment towards anything other than him”, and mercifully explains his distaste for prApya virOdhi \[hurdles in the goal, i.e. worldly pleasures\] and prApaka virOdhi (hurdles in means, i.e. other upAyams such as karma yOga etc), through someone else’s words. A pirAtti (consort, parAnguSa nAyaki) who united with sarvESvaran and separated, as she observes his non arrival, set out to go to his abode to meet him; her friends and others observed that and gave good advice saying “this is not good for you” and tried to retract her; speaking to them, as if revealing her detachment for her friends and others, she impresses the same in his divine heart.
+The focus of previous decad is prApakam (means); the focus of this decad is prApyam (goal). In the previous decad, AzhwAr unnecessarily doubted emperumAn‘s qualities and intrinsic nature and acquired clarity, eliminated the question of having any qualification for self effort by saying in thiruvAimozhi 8.1.8 “*vaNangum ARu aRiyEn*” (I don’t know how to worship you), highlighted nyasthabharathai (total dependence) on him by saying in thiruvAimozhi 8.1.9 “*yAnum nIdhAnE AvadhO meyyE*” (I am you due to being your attribute, this is truth) and incidentally established that emperumAn is the means. As emperumAn is the means, there is no reason for the delay in attaining the goal, AzhwAr wondered “what could be the reason for his non arrival? There is nothing to be seen in him in that aspect, it should be something in us only”. sIthAp pirAtti too said as in SrI rAmAyaNam sundhara kANdam 38.48 “*mamaiva dhushkrutham kinchin mahadhasthi na samSaya:*” (No doubt, my sins are huge). AzhwAr too thinks “Since time immemorial, we have been in this samsAram and enjoyed whatever we saw; since emperumAn is sarvagya (omniscient), it is not that he does not know our previous state and current desire; while we don’t know, there should be some defect in us, where he is not convinced of our attachment towards him” and further thinks “whether we have the attachment towards him or not, let us make it clear to his divine heart that we have no attachment towards anything other than him”, and mercifully explains his distaste for prApya virOdhi \[hurdles in the goal, i.e. worldly pleasures\] and prApaka virOdhi (hurdles in means, i.e. other upAyams such as karma yOga etc), through someone else’s words. A pirAtti (consort, parAnguSa nAyaki) who united with sarvESvaran and separated, as she observes his non arrival, set out to go to his abode to meet him; her friends and others observed that and gave good advice saying “this is not good for you” and tried to retract her; speaking to them, as if revealing her detachment for her friends and others, she impresses the same in his divine heart.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-1-nangal-varivalai/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-2-vendich-chenru/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-3-kalam-ilaikkil/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-4-kudach-chenren/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-5-azhi-valavanai/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-6-thollai-anjodhi/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-7-mal-ari-kesavan/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-8-idai-illai/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-9-kan-koduppan-allan/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-10-ennudai-nannudhal/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-2-11-padham-adaivadhan/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

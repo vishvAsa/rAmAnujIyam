@@ -192,25 +192,24 @@ Alas! this humble lover cannot, for a moment, be apart.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as soon as he desired, he says “If I don’t see you immediately, I will not survive even for a moment”.
+In the ninth pAsuram, since AzhwAr did not see emperumAn as soon as he desired, he says “If I don’t see you immediately, I will not survive even for a moment”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I will never leave your divine feet which are having most enjoyable beauty”.
+Subsequently, AzhwAr says “I will never leave your divine feet which are having most enjoyable beauty”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,71 +256,42 @@ killEn – unable to do.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You are unreachable while appearing to have arrived and being within reach; due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”, you will arrive and be fully subservient. You are manifesting to me your beautiful form with reddish, attractive, lotus-like divine eyes, divine lips which are enjoyable like reddish fruit and which say “*mAmEkam SaraNam vraja*“, four divine shoulders which embrace devotees saying “*sugAdam parishasvajE*” and are eternally enjoyable for the devotees, and have become my sustaining force; Oh one who is residing on thirumalA where the radiance of valuable, wish fulfilling gemstones make night to be like day! Alas! I, who am totally subservient to you, without any other refuge, am unable to leave your divine feet even for a moment. andhO implies [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wondering “Even after having so much sorrow in separation, I have to even manifest my desire separately!”.
+You are unreachable while appearing to have arrived and being within reach; due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”, you will arrive and be fully subservient. You are manifesting to me your beautiful form with reddish, attractive, lotus-like divine eyes, divine lips which are enjoyable like reddish fruit and which say “*mAmEkam SaraNam vraja*“, four divine shoulders which embrace devotees saying “*sugAdam parishasvajE*” and are eternally enjoyable for the devotees, and have become my sustaining force; Oh one who is residing on thirumalA where the radiance of valuable, wish fulfilling gemstones make night to be like day! Alas! I, who am totally subservient to you, without any other refuge, am unable to leave your divine feet even for a moment. andhO implies AzhwAr wondering “Even after having so much sorrow in separation, I have to even manifest my desire separately!”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vandhAypOlE vArAdhAy* – Due to the overwhelming internal experience,
-  one would feel “we have got external experience” and be satisfied, and
-  would consider that to be real and stretch his/her hand to embrace him
-  – at that time
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  would be unreachable.
-- *vArAdhAypOl varuvAnE* – When one thinks “he will never be reachable”,
-  he quickly arrives and is at one’s disposal. Alternative explanation –
-  In the case of those who are not surrendered, when they think “he is
-  within our reach”, he will remain outside their reach, and in the case
-  of those who are surrendered, when they think “he is unreachable”, he
-  would arrive and be at their disposal.
-- *sem thAmarai …* – Oh one who is enjoyable due to having cool, divine
-  eyes which will remove all sufferings, reddish, ripened, divine lips,
-  and divine shoulders which appear like branched out kalpa tharu
-  (wish-fulfilling, celestial tree)!
-- *enadhuyirE* – Oh one who let me enjoy this beautiful form and made me
-  to not sustain myself in separation from you!
-- *sindhA maNigaL …* – The radiance of distinguished gemstones which
-  turned night into day; eliminating the difference between day and
-  night. periya thirumozhi 4.10.8 “*maNigaLin oLiyAl vidi pagal
-  iravenRARivaridhAya*” (due to the radiance of the gemstones, unable to
-  differentiate between day and night). With this,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
-  about experiencing the bliss of paramapadham which is described as
-  “*na kAla: thathravai prabhu:*” (Time is not the controller in
-  paramapadham), right here in thirumalA itself.
-- *andhO* – While there is infinite enjoyment, he is also present here
-  and I am also having great desire, I am unable to reach him and enjoy
-  him! \[What a pity!\]
-- *adiyEn una pAdham agalagillEn iRaiyumE* – You are not realising my
-  state on seeing my true nature; while seeing your divine feet, I
-  cannot even take my eyes off for a moment, where such act will enhance
-  the experience, while seeing again.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhAypOlE vArAdhAy* – Due to the overwhelming internal experience, one would feel “we have got external experience” and be satisfied, and would consider that to be real and stretch his/her hand to embrace him – at that time emperumAn would be unreachable.
+- *vArAdhAypOl varuvAnE* – When one thinks “he will never be reachable”, he quickly arrives and is at one’s disposal. Alternative explanation – In the case of those who are not surrendered, when they think “he is within our reach”, he will remain outside their reach, and in the case of those who are surrendered, when they think “he is unreachable”, he would arrive and be at their disposal.
+- *sem thAmarai …* – Oh one who is enjoyable due to having cool, divine eyes which will remove all sufferings, reddish, ripened, divine lips, and divine shoulders which appear like branched out kalpa tharu (wish-fulfilling, celestial tree)!
+- *enadhuyirE* – Oh one who let me enjoy this beautiful form and made me to not sustain myself in separation from you!
+- *sindhA maNigaL …* – The radiance of distinguished gemstones which turned night into day; eliminating the difference between day and night. periya thirumozhi 4.10.8 “*maNigaLin oLiyAl vidi pagal iravenRARivaridhAya*” (due to the radiance of the gemstones, unable to differentiate between day and night). With this, AzhwAr is thinking about experiencing the bliss of paramapadham which is described as “*na kAla: thathravai prabhu:*” (Time is not the controller in paramapadham), right here in thirumalA itself.
+- *andhO* – While there is infinite enjoyment, he is also present here and I am also having great desire, I am unable to reach him and enjoy him! \[What a pity!\]
+- *adiyEn una pAdham agalagillEn iRaiyumE* – You are not realising my state on seeing my true nature; while seeing your divine feet, I cannot even take my eyes off for a moment, where such act will enhance the experience, while seeing again.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I will never leave your divine feet which are having most enjoyable beauty”.
+Ninth pAsuram. AzhwAr says “I will never leave your divine feet which are having most enjoyable beauty”.
 
 *vandhAy pOlE vArAdhAy vArAdhAy pOl varuvAnE*  
 *sendhAmaraik kaN sengani vAy nARROLamudhE enadhuyirE*  
 *sindhAmaNigaL pagarallaip pagal sey thiruvEngadaththAnE*  
 *andhO adiyEn una pAdham agalagillEn iRaiyumE*
 
-You are unreachable while appearing to have arrived and being within reach; due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”, you will arrive and be fully subservient. You are manifesting to me your beautiful form with reddish, attractive, lotus-like divine eyes, divine lips which are enjoyable like reddish fruit and which say “*mAmEkam SaraNam vraja*“, four divine shoulders which embrace devotees saying “*sugAdam parishasvajE*” and are eternally enjoyable for the devotees, and have become my sustaining force. Oh one who is residing on thirumalA where the radiance of valuable, wish fulfilling gemstones make night to be like day! Alas! I, who am totally subservient to you, without any other refuge, am unable to leave your divine feet even for a moment. andhO implies [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wondering “Even after having so much sorrow in separation, I have to even manifest my desire separately!”
+You are unreachable while appearing to have arrived and being within reach; due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”, you will arrive and be fully subservient. You are manifesting to me your beautiful form with reddish, attractive, lotus-like divine eyes, divine lips which are enjoyable like reddish fruit and which say “*mAmEkam SaraNam vraja*“, four divine shoulders which embrace devotees saying “*sugAdam parishasvajE*” and are eternally enjoyable for the devotees, and have become my sustaining force. Oh one who is residing on thirumalA where the radiance of valuable, wish fulfilling gemstones make night to be like day! Alas! I, who am totally subservient to you, without any other refuge, am unable to leave your divine feet even for a moment. andhO implies AzhwAr wondering “Even after having so much sorrow in separation, I have to even manifest my desire separately!”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

@@ -204,23 +204,22 @@ The earthly opulence goes on dwindling with the passage of time; from the beginn
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “From the time of srushti (creation) till date, I have not seen anyone who has survived being a wealthy person”.
+In sixth pAsuram – AzhwAr says “From the time of srushti (creation) till date, I have not seen anyone who has survived being a wealthy person”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. While asked “Like doctors would count those who survived, why are you counting \[speaking about\] those who died? Is there no one who lived for long?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  says “You should hear about those”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. While asked “Like doctors would count those who survived, why are you counting \[speaking about\] those who died? Is there no one who lived for long?”, AzhwAr  says “You should hear about those”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -255,63 +254,31 @@ Those who think that they are living, are like a bubble in the heavy rain which 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vAzhndhArgaL* … – The life of those who think that they lived. They
-  think that they lived a great life;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that
-  their lives were disastrous. Whatever they think as glorious life,
-  AzhwAr thinks about them as disastrous as said in thiruvAimozhi 6.9.8
-  “*innam keduppAyO*” (would you spoil me further?).
-- *mA mazhai mokkuLil* – In a bubble in a heavy rain;
-  *jalabudhbudhavathsamam* (Like a water bubble which appears and
-  disappears very quickly). AzhwAr is saying “*mA mazhai*” (heavy rain)
-  to imply that the droplet will be crushed very quickly.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAzhndhArgaL* … – The life of those who think that they lived. They think that they lived a great life; AzhwAr thinks that their lives were disastrous. Whatever they think as glorious life, AzhwAr thinks about them as disastrous as said in thiruvAimozhi 6.9.8 “*innam keduppAyO*” (would you spoil me further?).
+- *mA mazhai mokkuLil* – In a bubble in a heavy rain; *jalabudhbudhavathsamam* (Like a water bubble which appears and disappears very quickly). AzhwAr is saying “*mA mazhai*” (heavy rain) to imply that the droplet will be crushed very quickly.
 - *mAyndhu mAyndhu* – crushed again and again.
-- *AzhndhAr enRallAl* – For the sins committed during their life,
-  falling to the lowest state – there is no other option.
-- *anRu* … – There is no question of any one surviving/living in the
-  same manner continuously from the time of srushti (creation) until
-  today.
+- *AzhndhAr enRallAl* – For the sins committed during their life, falling to the lowest state – there is no other option.
+- *anRu* … – There is no question of any one surviving/living in the same manner continuously from the time of srushti (creation) until today.
 - *niRkuRil* – if you desire for the eternal goal.
-- *AzhndhAr* … – sarvESvara who has the deep/vast ocean as his bed.
-  Having depth which ensures that there is no trouble for his divine
-  tender body and having vastness which allows him to spread his divine
-  limbs and rest comfortably.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  descends to thiruppARkadal (milk ocean) and rests there to provide
-  refuge to others, not being bound by karma (virtues/vices); this being
-  the case, to fulfil his desire, you pursue the goal which is apt for
-  your true nature.
-- *adiyavar AminO* – When he is being the SEshi (lord), you try to
-  accept your servitude towards him \[Become a servitor, is an order\].
-  Alternative explanation –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking
-  based on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  opinion of accepting the AthmA who was not a servitor before, as a
-  servitor now.
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  is considering that the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  has become a servitor, by showing the inclination to do so\].
+- *AzhndhAr* … – sarvESvara who has the deep/vast ocean as his bed. Having depth which ensures that there is no trouble for his divine tender body and having vastness which allows him to spread his divine limbs and rest comfortably. emperumAn descends to thiruppARkadal (milk ocean) and rests there to provide refuge to others, not being bound by karma (virtues/vices); this being the case, to fulfil his desire, you pursue the goal which is apt for your true nature.
+- *adiyavar AminO* – When he is being the SEshi (lord), you try to accept your servitude towards him \[Become a servitor, is an order\]. Alternative explanation – AzhwAr is speaking based on bhagavAn‘s opinion of accepting the AthmA who was not a servitor before, as a servitor now. \[emperumAn is considering that the AthmA has become a servitor, by showing the inclination to do so\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “From the time of srushti (creation) till date, I have not seen anyone who has survived being a wealthy person. Hence become a servitor of the lord of kshIrAbdhi”.
+Sixth pAsuram. AzhwAr says “From the time of srushti (creation) till date, I have not seen anyone who has survived being a wealthy person. Hence become a servitor of the lord of kshIrAbdhi”.
 
 *vAzhndhArgaL vAzhndhadhu mA mazhai mokkuLin mAyndhu mAyndhu*  
 *AzhndhAr enRallAl anRu mudhal inRaRudhiyA*  
@@ -325,7 +292,7 @@ Those who think that they are living, are like a bubble in the heavy rain which 
 
 छठवे पाशुरम में आऴ्वार् कहते हैं कि “सृष्टि (संसार के निर्माण) के समय से लेकर आज तक, मैंने किसी भी ऐसे व्यक्ति को नहीं देखा जो सदैव एक धनी व्यक्ति के रूप में जीवित रहा हो (अर्थात धन सदा किसी के पास नहीं रहता)। इसलिए, आप सभी क्षीरसागर के स्वामी (भगवान विष्णु) के सेवक (दास) बन जाएँ।”
 
-**छठा पाशुरम** ** –**
+**छठा पाशुरम  –**
 
 *वाऴ्न्दार्गळ् वाऴ्न्ददु मा मऴै मॊक्कुळिन् माय्न्दु माय्न्दु  
 आऴ्न्दार् ऎन्ऱल्लाल् अन्ऱु मुदल् इन्ऱऱुदिया  

@@ -168,25 +168,24 @@ Seeing that there is none to plead with the Lord on his behalf, the Āḻvār hi
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “When are you going to have me under your divine feet permanently?”
+In the eighth pAsuram, AzhwAr asks emperumAn “When are you going to have me under your divine feet permanently?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,53 +224,25 @@ Oh Sriya:pathi who remained in standing posture and is having the lengthy divine
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enRE* – When
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  said “we will fulfil your desire”
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “when?”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enRE* – When emperumAn said “we will fulfil your desire” AzhwAr asks “when?”
 - *ennai* – Me who cannot remain without caring for you.
-- *un …* – Under your naturally beautiful divine feet which are
-  decorated with abundantly beautiful ornaments. The divine feet which
-  must be performed mangaLASAsanam.
-- *ninRE Atcheyya* – Instead of accepting favours and leaving as said in
-  yajur vEdham “*dhEhimE dhadhAmi thE*” (I will do something for you and
-  you grant me something), to serve continuously.
-- *nI koNdaruLa* – Unlike my climbing on a resting elephant , you should
-  consider in your divine heart that I should be engaged in some
-  service.
-- *ninaippadhudhAn* – Only
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  thought/desire will lead to results.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
-  that his own desire is useless.
-- *kunREzh …* – When emperumAn’s seated posture in thiruvaNparisAram
-  itself as said in previous pAsuram “*vaN parisAraththirundha*”
-  deserves to be performed mangaLASAsanam, when he performs super-human
-  activities, should he not be performed mangaLASAsanam? Oh Sriya:pathi
-  who is having the lengthy divine feet which measured the seven
-  anchoring mountains, seven islands, the seven oceans which surround
-  them and the seven types of worlds, in standing posture itself and who
-  is having the divine chakra in his hand! When will I pamper and
-  massage your tender divine feet to relax them, which measured the
-  uneven earth though you are the Sriya:pathi who are carrying the
-  divine weapons such as Sanka, chakra etc? Alternatively,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “You who can accomplish most difficult tasks, should mercifully think
-  that I should reach your divine feet and serve there”.
+- *un …* – Under your naturally beautiful divine feet which are decorated with abundantly beautiful ornaments. The divine feet which must be performed mangaLASAsanam.
+- *ninRE Atcheyya* – Instead of accepting favours and leaving as said in yajur vEdham “*dhEhimE dhadhAmi thE*” (I will do something for you and you grant me something), to serve continuously.
+- *nI koNdaruLa* – Unlike my climbing on a resting elephant , you should consider in your divine heart that I should be engaged in some service.
+- *ninaippadhudhAn* – Only emperumAn‘s thought/desire will lead to results. AzhwAr considers that his own desire is useless.
+- *kunREzh …* – When emperumAn’s seated posture in thiruvaNparisAram itself as said in previous pAsuram “*vaN parisAraththirundha*” deserves to be performed mangaLASAsanam, when he performs super-human activities, should he not be performed mangaLASAsanam? Oh Sriya:pathi who is having the lengthy divine feet which measured the seven anchoring mountains, seven islands, the seven oceans which surround them and the seven types of worlds, in standing posture itself and who is having the divine chakra in his hand! When will I pamper and massage your tender divine feet to relax them, which measured the uneven earth though you are the Sriya:pathi who are carrying the divine weapons such as Sanka, chakra etc? Alternatively, AzhwAr is saying “You who can accomplish most difficult tasks, should mercifully think that I should reach your divine feet and serve there”.
 </details>
 </details>
 </details>

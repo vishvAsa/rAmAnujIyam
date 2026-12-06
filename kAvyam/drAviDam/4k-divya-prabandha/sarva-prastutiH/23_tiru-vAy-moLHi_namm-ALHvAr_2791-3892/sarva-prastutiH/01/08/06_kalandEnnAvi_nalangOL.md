@@ -223,32 +223,31 @@ kalandu en Avi, nalam koL nAthan pulan koL mANAi, nilam koNDAnE.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vividly explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) transformed him to be fully subservient, after bonding with him.
+In the sixth pAsuram – AzhwAr vividly explains how emperumAn transformed him to be fully subservient, after bonding with him.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, AzhwAr says that emperumAn transformed his [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (self) to be subservient just like how he brought the whole world to be subservient.
+Subsequently, AzhwAr says that emperumAn transformed his AthmA (self) to be subservient just like how he brought the whole world to be subservient.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram – When asked “what did he do after bonding with you?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “He is not stopping with liking my body, he enjoyed my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) as well”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram – When asked “what did he do after bonding with you?” AzhwAr replies “He is not stopping with liking my body, he enjoyed my AthmA as well”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 kalandhu – mixing (like water)  
-en Avi – my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s  
-nalam – wellness (of being distinguished subservient to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+en Avi – my AthmA‘s  
+nalam – wellness (of being distinguished subservient to bhagavAn)  
 koL – had (as his benefit)  
 nAdhan – one who is sEshi (master)  
 pulan – for the senses  
@@ -260,45 +259,32 @@ koNdAn – accepted it
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-vAmana [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), with a youthful celibate dwarf form that is enchanting for the senses (of the on-looker), accepted earth as his. That same master mixed with my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and established my servitude towards him. Here earth is indicated as a sample for other parts of the world which were measured/accepted by vAmana at that time.
+vAmana emperumAn, with a youthful celibate dwarf form that is enchanting for the senses (of the on-looker), accepted earth as his. That same master mixed with my AthmA and established my servitude towards him. Here earth is indicated as a sample for other parts of the world which were measured/accepted by vAmana at that time.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “after winning over me, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) desiring to give more pleasure to me, shows his beautiful form, attracts mahAbali and grabs the world from him”.
+AzhwAr says “after winning over me, emperumAn desiring to give more pleasure to me, shows his beautiful form, attracts mahAbali and grabs the world from him”.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kalandhu ennAvi nalam koL* – Bonded with me like water mixing with
-  water (so they cannot be separated) and subsequently established my
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
-  eternal servitude towards him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kalandhu ennAvi nalam koL* – Bonded with me like water mixing with water (so they cannot be separated) and subsequently established my AthmA‘s eternal servitude towards him.
 
 Did he stop with that?
 
-- *nAdhan* – As explained in thirunedundhANdagam 25 “*ennai ALum koNdu*”
-  (ruling over me), eliminated the thought of my existing for my own
-  pleasures (and made me exist fully for his pleasure).
+- *nAdhan* – As explained in thirunedundhANdagam 25 “*ennai ALum koNdu*” (ruling over me), eliminated the thought of my existing for my own pleasures (and made me exist fully for his pleasure).
 
 Are you the only one who was caught by him like that?
 
-- *pulan koL mANAy nilam koNdAnE* – mahAbali too was captured by him; he
-  did not give himself to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (like me), but only gave a little bit of land. Assuming a form that
-  will enchant all the senses,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  grabbed the earth which was considered by mahAbali as his own.
+- *pulan koL mANAy nilam koNdAnE* – mahAbali too was captured by him; he did not give himself to bhagavAn (like me), but only gave a little bit of land. Assuming a form that will enchant all the senses, emperumAn grabbed the earth which was considered by mahAbali as his own.
 </details>
 </details>
 </details>

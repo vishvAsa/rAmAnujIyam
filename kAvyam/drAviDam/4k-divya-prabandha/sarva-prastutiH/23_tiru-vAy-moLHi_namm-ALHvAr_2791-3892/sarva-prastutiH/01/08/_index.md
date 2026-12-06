@@ -194,80 +194,53 @@ Tirukkurukaippirāṉ Piḷḷāṉ, the earliest glossator on ‘Tiruvāymoḻi
 
 srImath varavaramunayE nama:
 
-[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-piraviththuyar/ "thiruvAimozhi – 1.6 – parivathil")
+Previous Decad
 
-**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurugaippirAn piLLAn‘s introduction**
 
-This decad explains the divine wealth of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who thus mixed with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+This decad explains the divine wealth of emperumAn who thus mixed with AzhwAr.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh decad – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains – When [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) bonds with chEthanas (mukthas \[liberated souls\], badhdhas \[bound souls\]) one of the two should become subdued. Since, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) feels that instead of reforming [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s, it would be enjoyable for him to subdue his glories. This is just like while irrigating water from a lower level to a higher plain – one would put in lot of efforts to bring the water up. Thus [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) minimizes his glories and presents himself in an acceptable nature to the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s and mixes with them.
+In seventh decad – nammAzhwAr explains – When bhagavAn bonds with chEthanas (mukthas \[liberated souls\], badhdhas \[bound souls\]) one of the two should become subdued. Since, emperumAn feels that instead of reforming jIvAthmAs, it would be enjoyable for him to subdue his glories. This is just like while irrigating water from a lower level to a higher plain – one would put in lot of efforts to bring the water up. Thus emperumAn minimizes his glories and presents himself in an acceptable nature to the jIvAthmAs and mixes with them.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In seventh decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to speak about the charming [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s Arjavam (honesty/sincerity) who mixes with badhdhAthmAs (bound souls) of material realm (instead of shying away from lowly nature) just like he would do with nithyasUris (eternally free souls) and mutkthas (liberated souls), explains that by highlighting the following aspects:
+In seventh decad – AzhwAr desiring to speak about the charming emperumAn‘s Arjavam (honesty/sincerity) who mixes with badhdhAthmAs (bound souls) of material realm (instead of shying away from lowly nature) just like he would do with nithyasUris (eternally free souls) and mutkthas (liberated souls), explains that by highlighting the following aspects:
 
-- the first aspect for such quality of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) –
-  his being together with nithyasUris
-- the glories of his avathArams which he takes to bond with the
-  residents of material realm
-- the common positioning of archAvathAram for both spiritual and
-  material realm
-- his nature of helping when needed, which is done by him to bond with
-  his devotees
-- the ultimate manifestation of such bonding of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself
-- such bonding being casually done with everyone by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-- bonding of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with devotees desiring to fulfil their desires completely
-- there being no limit to the number of avathArams which are taken by
-  him to mix with his devotees
-- such avathArams of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  appearing with divine/distinct symbols for the enjoyment of his
-  devotees
-- such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being
-  understood only through vEdham.
+- the first aspect for such quality of emperumAn – his being together with nithyasUris
+- the glories of his avathArams which he takes to bond with the residents of material realm
+- the common positioning of archAvathAram for both spiritual and material realm
+- his nature of helping when needed, which is done by him to bond with his devotees
+- the ultimate manifestation of such bonding of emperumAn with AzhwAr himself
+- such bonding being casually done with everyone by emperumAn
+- bonding of emperumAn with devotees desiring to fulfil their desires completely
+- there being no limit to the number of avathArams which are taken by him to mix with his devotees
+- such avathArams of emperumAn appearing with divine/distinct symbols for the enjoyment of his devotees
+- such emperumAn being understood only through vEdham.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as nirathisaya bhOgyan (infinitely enjoyable). Here, he explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s Arjavam (honesty/sincerity). What is saulabhyam, sauseelyam, Arjavam? saulabhyam – Accepting humble forms amidst the residents of material realm, while having a great assembly in srIvaikuNtam; sauseelyam – while descending (minimizing his stature), not thinking in his divine heart “I have minimized my stature for these insignificant souls”. Now, Arjavam means – while bonding with different types of chEthanas ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s), going by their ways and presenting himself in a manner that is acceptable to them \[In previous padhigams (decads), saulabhyam and sauseelyam were explained and now we are seeing Arjavam\].  ALavandhAr too said in sthOthra rathnam 18 “*vasI vadhAnyO guNavAn rujus…*” \[being subservient to devotees, being benevolent towards the ones who desire for different aspects, one who has sauseelyam, one who has Arjavam\] – “*guNavAn*” (one who has the auspicious quality of sauseelyam) first followed by “*ruju:*” (one who has Arjavam (sincerity)).
+In the previous decad, AzhwAr explained emperumAn as nirathisaya bhOgyan (infinitely enjoyable). Here, he explains emperumAn‘s Arjavam (honesty/sincerity). What is saulabhyam, sauseelyam, Arjavam? saulabhyam – Accepting humble forms amidst the residents of material realm, while having a great assembly in srIvaikuNtam; sauseelyam – while descending (minimizing his stature), not thinking in his divine heart “I have minimized my stature for these insignificant souls”. Now, Arjavam means – while bonding with different types of chEthanas (jIvAthmAs), going by their ways and presenting himself in a manner that is acceptable to them \[In previous padhigams (decads), saulabhyam and sauseelyam were explained and now we are seeing Arjavam\].  ALavandhAr too said in sthOthra rathnam 18 “*vasI vadhAnyO guNavAn rujus…*” \[being subservient to devotees, being benevolent towards the ones who desire for different aspects, one who has sauseelyam, one who has Arjavam\] – “*guNavAn*” (one who has the auspicious quality of sauseelyam) first followed by “*ruju:*” (one who has Arjavam (sincerity)).
 
-Some explain that this decad explains sarvEsvaran’s aiSwaryam (wealth/control); Others say that this decad explains the nature of ISwara (supreme lord). Some others say that since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “*pAdi iLaippilam*” in 10th pAsuram of previous padhigam, here he is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) mercifully explained this as speaking about Arjava guNam (quality of honesty/sincerity). chEthanas ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s) are of three types – badhdhas (bound souls), mukthas (liberated souls), nithyas (ever-free souls). While mixing with them, instead of his forcing his views on them, he subdues himself to their expectation and mixes with them – thus his Arjavam (sincerity) is explained by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+Some explain that this decad explains sarvEsvaran’s aiSwaryam (wealth/control); Others say that this decad explains the nature of ISwara (supreme lord). Some others say that since AzhwAr said “*pAdi iLaippilam*” in 10th pAsuram of previous padhigam, here he is enjoying emperumAn. bhattar mercifully explained this as speaking about Arjava guNam (quality of honesty/sincerity). chEthanas (jIvAthmAs) are of three types – badhdhas (bound souls), mukthas (liberated souls), nithyas (ever-free souls). While mixing with them, instead of his forcing his views on them, he subdues himself to their expectation and mixes with them – thus his Arjavam (sincerity) is explained by AzhwAr.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-1-odum-pulleri/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-2-ammanay/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-3-kannavan/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-4-verpai-onreduththu/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-5-vaigalum-venney/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-6-kalanthu-ennavi/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-7-kondan-ezhvidai/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-8-anan-anayan/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-9-sangu-chakkaram/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-10-nathan-gyalam/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-11-nir-purai/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

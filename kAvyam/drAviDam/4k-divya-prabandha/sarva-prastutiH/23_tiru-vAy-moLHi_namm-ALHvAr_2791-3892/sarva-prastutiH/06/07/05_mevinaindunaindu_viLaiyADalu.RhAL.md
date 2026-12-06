@@ -186,25 +186,24 @@ Even during childhood, the Nāyakī’s sole pastime was to sing the holy names 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “How \[well\] will my daughter like the gardens, ponds and his temple which decorate thirukkOLUr?”.
+In the fifth pAsuram, parAnguSa nAyaki‘s mother says “How \[well\] will my daughter like the gardens, ponds and his temple which decorate thirukkOLUr?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -216,7 +215,7 @@ uRAL – being not interested
 en siRuth thEvi – my daughter who is adolescent yet having distinguished nature  
 pOy – leaving from here  
 than – one who is specially existing for her  
-thirumAl – SrImAn’s (one who has [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) as his divine consort)  
+thirumAl – SrImAn’s (one who has SrI mahAlakshmi as his divine consort)  
 thirukkOLUr – in thirukkOLUr  
 pU – flower  
 iyal – naturally having  
@@ -243,134 +242,36 @@ My daughter who is adolescent yet having distinguished nature, is thinking (abou
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *mEvi* – Focussing on the qualities of bhagavAn.
-- *naindhu naindhu* – Like fire which destroys its own base, the
-  qualities destroy her heart; as said in thiruvAimozhi 9.6.2
-  “*ninaidhoRum sollum thoRum nenjidindhugum*” (my thoughts, words and
-  mind will tremble). She did not approach an entity which is nirguNa
-  (devoid of qualities); is she not engaged with one who is said in
-  [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*uyarvaRa uyar nalam udaiyavan*” (the one who has great, auspicious
-  qualities)?
+- *naindhu naindhu* – Like fire which destroys its own base, the qualities destroy her heart; as said in thiruvAimozhi 9.6.2 “*ninaidhoRum sollum thoRum nenjidindhugum*” (my thoughts, words and mind will tremble). She did not approach an entity which is nirguNa (devoid of qualities); is she not engaged with one who is said in thiruvAimozhi 1.1.1 “*uyarvaRa uyar nalam udaiyavan*” (the one who has great, auspicious qualities)?
 - *mEvi* – Even while she was here, she did not engage with us.
-- *naindhu naindhu* – She would not stop weakening; will not sustain
-  herself.
-- *viLaiyAdal urAL* – She gave up the activities which match her age.
-  She had not just given up her playful activities, approached him and
-  had become weakened; instead she fully immersed in him, and then gave
-  up everything else. As said in [mUnRAm thiruvandhAdhi
-  14](https://divyaprabandham.koyil.org/index.php/2018/03/munram-thiruvandhadhi-14/)
-  “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as one focusses on
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  will give up sensual pleasures), as she focussed on bhagavAn’s
-  qualities, she gave up other pleasures. When there are good and bad
-  aspects, one should naturally give up the bad aspects and pursue good
-  aspects. As said in bhArhaspathya smruthi “*paramAthmani yOraktha:
-  viraktha: aparamAthmani*” (one who is having great attachment towards
-  paramAthmA and great detachment towards all other aspects) and
-  [iraNdAm thiruvandhAdhi
-  42](https://divyaprabandham.koyil.org/index.php/2017/11/irandam-thiruvandhadhi-42/)
-  “*manaippAl* *piRandhAr pirAndhu eydhum pErinbam ellAm* *thuRandhAr
-  thozhudhArath thOL*” (Those who worship the divine shoulders of
-  emperumAn will detest the small \[worldly\] pleasures which are
-  attained by those who are born in samsAram (materialistic realm)).
-- *mEvi naindhu naindhu viLaiyAdal uRAL* – She is not of the type where
-  one becomes more detached after growing up. She is not of the type
-  where one learns from SAsthram “the sensual pleasures are to be given
-  up” and gives them up and pursues bhagavAn thinking “bhagavath
-  vishayam is good” \[Here,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s special
-  status of being fully blessed with divine knowledge and devotion by
-  bhagavAn himself is implied\].
-- *en siRuth thEvi* – Here the mother is saying “younger goddess” since
-  subsequently the “older goddess” is highlighted by “thirumAl” (divine
-  consort of [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)).
-- *en siRuth thEvi* – Though she is not grown up, she is comparable to
-  the divine consorts of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  who are the crowned queens. She does not consider her to be merely her
-  own daughter. periya thirumozhi 8.2.9 “*kaNapuram kai thozhum
-  piLLaiyaip piLLai enRu eNNap peRuvarE*” (a child who worships
-  thirukkaNNapuram sourirAjap perumAL, even if it is one’s own child, it
-  should be revered instead of being treated like a small child). Here
-  she is saying that she should purify her tongue which advised her.
-- *ini pOy* – She has the mood of enjoying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  the \[adolescent \] stage when one desires to enjoy sensual pleasures.
-  With such maturity did she go there seeking anything better?
-- *ini* – If one gets the mood as said in chAndhOgya upanishath 8.12.3
-  “*nOpajanam smaran idham SarIram*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will not contemplate about the material body after reaching the
-  spiritual realm), is there anything more to enjoy after reaching
-  there?
-- *than thirumAl thirukkOLUril* – Just as
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  too attached to [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), he
-  has the same attachment towards [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) too. The
-  relationship/conduct with one’s beloved \[wife\] is unlike his
-  lord-servant relationship in the world. He cannot interact with those
-  who are dear, as stated in nArAyaNa sUktham “*pathim viSvasya*” (The
-  lord of the universe). In the town where her wealth, Sriya;pathi
-  (divine lord of SrI mahAlakshmi) is resting.
-- *pUviyal pozhilum* – Instead of being with leaves, stem, creepers etc,
-  the garden being filled with flowers only. Eternally blooming garden.
-- *thadamum* – The pond which is spread all over the garden and is
-  helping to nourish the garden.
-- *avan kOyilum kaNdu* – Seeing the temple where he joyfully resides,
-  for the full satisfaction of the eyes as said in periya thirumozhi
-  “*mA maNik kOyilE vaNangi*” (Worshipping the thanjaimAmaNik kOyil,
-  temple which is greatly decorated with gems). Just as his divine
-  nature is revealed by his divine form, both his divine nature and form
-  are revealed brightly in the temple. As soon as one sees the temple,
-  one can vouch for the entity inside the temple. Just as a beautiful
-  jewel box for the gold inside.
-- *kaNdu* – Seeing to the full satisfaction of her who only experienced
-  him internally and became anguished \[due to not seeing him\].
-  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) used to
-  mercifully explain “I saw and enjoyed from behind, how  piLLai
-  thirunaRaiyUr araiyar and
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) were
-  slowly going around the temple and were seeing the temple
-  walls/structure etc as if eating them with their eyes”. When AchchAn
-  and ANdAn were going east \[to thirukkudandhai\], they would neither
-  cross over thiruppErnagar nor enter the town, but would just see the
-  temple from outside and enjoy it.
-- *Avi uL kuLira* – When [parASara
-  bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was
-  mercifully explaining this section briefly, [sIrAmap piLLai (vEdha
-  vyAsa
-  bhattar)](http://acharyas.koyil.org/index.php/vedha-vyasa-bhattar/)
-  who was present there said “jIyA (Oh learned)! Do you not remember how
-  [embAr](http://acharyas.koyil.org/index.php/embar/) used to mercifully
-  explain this in detail?”. Just as a dry land becomes flooded with
-  water all over the place.
-- *enganE ugakkum kol* – The mother is saying – when she was not
-  matured, she gave up everything else and became weakened meditating
-  upon him – I saw that and enjoyed it; but when she physically sees him
-  and enjoys him – I am not seeing that.
-- *inRE* – When I am grieving here today, she is having great enjoyment!
-  How is the same day bringing different emotions to different persons!
-  The reaction is based on the object \[she is enjoying due to attaining
-  him, and I am suffering due to losing her\].
+- *naindhu naindhu* – She would not stop weakening; will not sustain herself.
+- *viLaiyAdal urAL* – She gave up the activities which match her age. She had not just given up her playful activities, approached him and had become weakened; instead she fully immersed in him, and then gave up everything else. As said in mUnRAm thiruvandhAdhi 14 “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as one focusses on emperumAn, he will give up sensual pleasures), as she focussed on bhagavAn’s qualities, she gave up other pleasures. When there are good and bad aspects, one should naturally give up the bad aspects and pursue good aspects. As said in bhArhaspathya smruthi “*paramAthmani yOraktha: viraktha: aparamAthmani*” (one who is having great attachment towards paramAthmA and great detachment towards all other aspects) and iraNdAm thiruvandhAdhi 42 “*manaippAl* *piRandhAr pirAndhu eydhum pErinbam ellAm* *thuRandhAr thozhudhArath thOL*” (Those who worship the divine shoulders of emperumAn will detest the small \[worldly\] pleasures which are attained by those who are born in samsAram (materialistic realm)).
+- *mEvi naindhu naindhu viLaiyAdal uRAL* – She is not of the type where one becomes more detached after growing up. She is not of the type where one learns from SAsthram “the sensual pleasures are to be given up” and gives them up and pursues bhagavAn thinking “bhagavath vishayam is good” \[Here, AzhwAr‘s special status of being fully blessed with divine knowledge and devotion by bhagavAn himself is implied\].
+- *en siRuth thEvi* – Here the mother is saying “younger goddess” since subsequently the “older goddess” is highlighted by “thirumAl” (divine consort of SrI mahAlakshmi).
+- *en siRuth thEvi* – Though she is not grown up, she is comparable to the divine consorts of emperumAn, who are the crowned queens. She does not consider her to be merely her own daughter. periya thirumozhi 8.2.9 “*kaNapuram kai thozhum piLLaiyaip piLLai enRu eNNap peRuvarE*” (a child who worships thirukkaNNapuram sourirAjap perumAL, even if it is one’s own child, it should be revered instead of being treated like a small child). Here she is saying that she should purify her tongue which advised her.
+- *ini pOy* – She has the mood of enjoying emperumAn in the \[adolescent \] stage when one desires to enjoy sensual pleasures. With such maturity did she go there seeking anything better?
+- *ini* – If one gets the mood as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), is there anything more to enjoy after reaching there?
+- *than thirumAl thirukkOLUril* – Just as emperumAn is too attached to SrI mahAlakshmi, he has the same attachment towards parAnguSa nAyaki too. The relationship/conduct with one’s beloved \[wife\] is unlike his lord-servant relationship in the world. He cannot interact with those who are dear, as stated in nArAyaNa sUktham “*pathim viSvasya*” (The lord of the universe). In the town where her wealth, Sriya;pathi (divine lord of SrI mahAlakshmi) is resting.
+- *pUviyal pozhilum* – Instead of being with leaves, stem, creepers etc, the garden being filled with flowers only. Eternally blooming garden.
+- *thadamum* – The pond which is spread all over the garden and is helping to nourish the garden.
+- *avan kOyilum kaNdu* – Seeing the temple where he joyfully resides, for the full satisfaction of the eyes as said in periya thirumozhi “*mA maNik kOyilE vaNangi*” (Worshipping the thanjaimAmaNik kOyil, temple which is greatly decorated with gems). Just as his divine nature is revealed by his divine form, both his divine nature and form are revealed brightly in the temple. As soon as one sees the temple, one can vouch for the entity inside the temple. Just as a beautiful jewel box for the gold inside.
+- *kaNdu* – Seeing to the full satisfaction of her who only experienced him internally and became anguished \[due to not seeing him\]. nanjIyar used to mercifully explain “I saw and enjoyed from behind, how  piLLai thirunaRaiyUr araiyar and bhattar were slowly going around the temple and were seeing the temple walls/structure etc as if eating them with their eyes”. When AchchAn and ANdAn were going east \[to thirukkudandhai\], they would neither cross over thiruppErnagar nor enter the town, but would just see the temple from outside and enjoy it.
+- *Avi uL kuLira* – When parASara bhattar was mercifully explaining this section briefly, sIrAmap piLLai (vEdha vyAsa bhattar) who was present there said “jIyA (Oh learned)! Do you not remember how embAr used to mercifully explain this in detail?”. Just as a dry land becomes flooded with water all over the place.
+- *enganE ugakkum kol* – The mother is saying – when she was not matured, she gave up everything else and became weakened meditating upon him – I saw that and enjoyed it; but when she physically sees him and enjoys him – I am not seeing that.
+- *inRE* – When I am grieving here today, she is having great enjoyment! How is the same day bringing different emotions to different persons! The reaction is based on the object \[she is enjoying due to attaining him, and I am suffering due to losing her\].
 </details>
 </details>
 </details>

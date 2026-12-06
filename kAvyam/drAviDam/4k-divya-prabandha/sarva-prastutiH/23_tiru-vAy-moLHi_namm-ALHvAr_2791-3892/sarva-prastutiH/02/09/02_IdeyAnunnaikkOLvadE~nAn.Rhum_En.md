@@ -230,24 +230,23 @@ Mutaliyāṇṭāṉ and Empār were colleagues and co-disciples of Śrī Rāmā
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requests [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to mercifully bless him quickly to be fulfilled to say “I have attained the goal \[that was explained in previous pAsuram\]”.
+In the second pAsuram – AzhwAr requests emperumAn to mercifully bless him quickly to be fulfilled to say “I have attained the goal \[that was explained in previous pAsuram\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requests [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to bless him with the knowledge that matches this relationship (between himself and emperumAn).
+Subsequently, AzhwAr requests emperumAn to bless him with the knowledge that matches this relationship (between himself and emperumAn).
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 Second pAsuram. In the first pAsuram, he desired for the goal for his body; here, he desires for the goal for the mind.
 </details>
 
@@ -285,81 +284,47 @@ Oh my lord who is having abundantly blackish form resembling a radiant beautiful
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+Though in the previous pAsuram AzhwAr said “*IdhE*” (only this – being connected to your lotus feet), emperumAn thought “Sometimes if we hear the same matter repeatedly, mind may desire for something else; so, I should confirm if AzhwAr is well engaged in this goal” and asked “What do you need in addition to this?”
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Though in the previous pAsuram [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “*IdhE*” (only this – being connected to your lotus feet), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thought “Sometimes if we hear the same matter repeatedly, mind may desire for something else; so, I should confirm if AzhwAr is well engaged in this goal” and asked “What do you need in addition to this?”
-
-- *IdhE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  says “this only”.
+- *IdhE* – AzhwAr says “this only”.
 
 How will I know that you are engaged in this goal only?
 
-- *yAn unnaik koLvadhu* – Our nature is the proof. I, the servitor, will
-  have only this from you, the master.
+- *yAn unnaik koLvadhu* – Our nature is the proof. I, the servitor, will have only this from you, the master.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Though my swAmithvam (lordship) and your SEshathvam (servitude) existed forever, you had missed out on the opportunity to serve; that is why I have this doubt; how many days will this firmness last?”
+emperumAn says “Though my swAmithvam (lordship) and your SEshathvam (servitude) existed forever, you had missed out on the opportunity to serve; that is why I have this doubt; how many days will this firmness last?”
 
-- *engyAnRum* – As long as the AthmA exists (that is, forever), this
-  will be my request.
+- *engyAnRum* – As long as the AthmA exists (that is, forever), this will be my request.
 
-[ISwaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) asks “Who trained/educated you to be firm in this goal?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Is there anything else? Your physical beauty only”…
+ISwaran asks “Who trained/educated you to be firm in this goal?” AzhwAr asks “Is there anything else? Your physical beauty only”…
 
-- *en mai thOy …* – Oh my lord who revealed your lordship by showing the
-  complexion which resembles a precious gem which has radiant black hue.
+- *en mai thOy …* – Oh my lord who revealed your lordship by showing the complexion which resembles a precious gem which has radiant black hue.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Good. What shall I do for you?”
+emperumAn says “Good. What shall I do for you?”
 
-- *eydhA nin kazhal yAn eydha* – You make me attain your divine feet
-  which are difficult to attain by anyone’s self effort. I should attain
-  it with the thought that “You blessed me that favour”.
+- *eydhA nin kazhal yAn eydha* – You make me attain your divine feet which are difficult to attain by anyone’s self effort. I should attain it with the thought that “You blessed me that favour”.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Did you not get that when you were blessed “*mayarvaRa madhinalam*” (pure knowledge/devotion without any fault)”?
+emperumAn asks “Did you not get that when you were blessed “*mayarvaRa madhinalam*” (pure knowledge/devotion without any fault)”?
 
-- *gyAnak kai thA* – It is not as sufficient as you think; you have to
-  make me realize that “I have attained it”. The favour of knowledge is
-  like giving a helping hand to a drowning person.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
-  “*gyAnamAna kaiyaith thA*” (give me knowledge that is the helping
-  hand). Here, we should recollect the words of
-  [mudhaliyANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/) to
-  [embAr](http://acharyas.koyil.org/index.php/embar/) which is “when
-  someone falls in a well, if two persons give their hand, it will be
-  easy on both those who are helping and the one being helped; so be it”
-  \[A Sishya of
-  [mudhaliyANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/)
-  goes to [embAr](http://acharyas.koyil.org/index.php/embar/) and serves
-  him when mudhaliyANdAn was away. embAr thinks he has not had pancha
-  samskAram (initiation) and performs the same to him without realizing
-  [ANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/) is already
-  his AchArya, but later comes to know about it. When ANdAn returns, the
-  Sishya returns to ANdAn and informs about the incident. At that time
-  ANdAn tells embAr not to worry saying the aforementioned words – such
-  was his magnanimity\].
-- *gyAnak kai thA* – Alternatively, when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  asks “Is that goal not achieved only by those who have para bhakthi,
-  para gyAnam and parama bhakthi?”,
-- *gyAnak kai thA* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even
-  those, you need to bestow them to me and accept me at your lotus
-  feet”.
+- *gyAnak kai thA* – It is not as sufficient as you think; you have to make me realize that “I have attained it”. The favour of knowledge is like giving a helping hand to a drowning person. AzhwAr says “*gyAnamAna kaiyaith thA*” (give me knowledge that is the helping hand). Here, we should recollect the words of mudhaliyANdAn to embAr which is “when someone falls in a well, if two persons give their hand, it will be easy on both those who are helping and the one being helped; so be it” \[A Sishya of mudhaliyANdAn goes to embAr and serves him when mudhaliyANdAn was away. embAr thinks he has not had pancha samskAram (initiation) and performs the same to him without realizing ANdAn is already his AchArya, but later comes to know about it. When ANdAn returns, the Sishya returns to ANdAn and informs about the incident. At that time ANdAn tells embAr not to worry saying the aforementioned words – such was his magnanimity\].
+- *gyAnak kai thA* – Alternatively, when emperumAn asks “Is that goal not achieved only by those who have para bhakthi, para gyAnam and parama bhakthi?”,
+- *gyAnak kai thA* – AzhwAr says “even those, you need to bestow them to me and accept me at your lotus feet”.
 
-When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “I will do so”,
+When emperumAn said “I will do so”,
 
-- *kAlak kazhivu seyyEl* – Azhwr says “Don’t delay. My word/request has
-  always been ‘immediately’ “.
+- *kAlak kazhivu seyyEl* – Azhwr says “Don’t delay. My word/request has always been ‘immediately’ “.
 </details>
 </details>
 </details>

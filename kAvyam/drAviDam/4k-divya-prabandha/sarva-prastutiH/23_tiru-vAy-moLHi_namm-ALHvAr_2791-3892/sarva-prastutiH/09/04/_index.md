@@ -62,55 +62,44 @@ The ‘Śāstras’ (Scriptural texts) proclaim, on the one hand, that the Supre
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-3-orayiram/)
+Previous decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the fourth decad, previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s great simplicity and became heart-broken, and desired saying “I should enjoy such Sriya:pathi with simplicity” and highlighted the following aspects:
+In the fourth decad, previously, AzhwAr enjoyed emperumAn‘s great simplicity and became heart-broken, and desired saying “I should enjoy such Sriya:pathi with simplicity” and highlighted the following aspects:
 
 1.  his being with lakshmi which matches AzhwAr’s desire 2.  the greatly desirable aspect in him 3.  his protection of his devotees 4.  his being related to everyone 5.  his qualities such as kAraNathva (being the cause) 6.  his residing in paramapadham 7.  his being very pleasant 8.  his qualities such as being antharyAmi of all 9.  his acceptance of our small services 10. his natural relationship
 
-Meditating upon these, due to the desire of “I should enjoy such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“, as emperumAn manifests himself to relieve AzhwAr’s sorrow, where AzhwAr and his senses became immersed in him, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes very blissful saying “I have sung this thiruvAimozhi at his divine feet for the pleasure of his devotees and got uplifted”.
+Meditating upon these, due to the desire of “I should enjoy such emperumAn“, as emperumAn manifests himself to relieve AzhwAr’s sorrow, where AzhwAr and his senses became immersed in him, AzhwAr becomes very blissful saying “I have sung this thiruvAimozhi at his divine feet for the pleasure of his devotees and got uplifted”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-For ISvara’s svAthanthriyam (independence), he is the cause; for his qualities such as Seelam (simplicity), pirAtti is the cause. Will his simplicity not be under his control then? No – it is not like that; when we analyse, just as his svAthanthriyam, his togetherness with her is also eternal \[thus, his simplicity is also eternal and fully under his control\]. [bhAshyakArar](http://acharyas.koyil.org/index.php/emperumanar/), \[in [SrI gIthA bhAshyam](http://githa.koyil.org)\], who desired to describe [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as “*SrI vallabha:*” (one who is dear to SrI mahAlakshmi), while determining his svarUpam (true nature), before highlighting gyAnam, Anandham (omniscience, bliss) etc, referred to his being “*Sriya:pathi:*” (divine consort of SrI mahAlakshmi) \[hence, his simplicity which is caused by pirAtti, is also a natural/eternal quality only\]. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed such emperumAn’s simplicity and it’s cause – his being the consort of pirAtti, in the previous decad. Since emperumAn has great, auspicious qualities which stimulate the desire to attain him quickly and since pirAtti who facilitates such attainment of him is present near him, AzhwAr got the desire to attain him immediately. But since he did not attain emperumAn immediately, he became distressed. As the attainable lord with auspicious qualities is present and the one who facilitates the attainment is present in close proximity, he could not be patient; hence, pretending like chEthanas (sentient beings), each of his senses started craving for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) separately and he too craved to attain him, due to his recollection of the state in [thiruvAimozhi 3.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-mudiyane/) “*mudiyAnE*“. This decad reflects [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state in many other decads; AzhwAr’s mood in decads such as thiruvAimozhi 10.7 “*senjoRkavi*“, [thiruvAimozhi 4.5](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-virrirundhu/) “*vIRRirundhu Ezhulagu*“, [thiruvAimozhi 7.9](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-9-enraikkum/) “*enRaikkum ennai*” and [thiruvAimozhi 3.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-mudiyane/) “*mudiyAnE*” are reflected in this decad. In this manner AzhwAr and his senses craved for emperumAn individually. emperumAn hurriedly arriving to rescue SrI gajEndhrAzhwAn can be said as patient arrival when we see how he quickly arrived \[within a fraction of a moment\] through the pillar to rescue prahlAdhAzhwAn; AzhwAr too expects similar arrival of emperumAn here. AzhwAr meditates about his own state, the craving which is the reason for such state and how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) arrived knowing AzhwAr’s craving and showed himself. He becomes blissful and says “I have accomplished what is to be accomplished; I got to serve emperumAn; became enlivened; I have become a benefactor for all SrIvaishNavas; what an amazing gain for a person, is this!” He speaks about the benefit he attained and completes the decad.
+For ISvara’s svAthanthriyam (independence), he is the cause; for his qualities such as Seelam (simplicity), pirAtti is the cause. Will his simplicity not be under his control then? No – it is not like that; when we analyse, just as his svAthanthriyam, his togetherness with her is also eternal \[thus, his simplicity is also eternal and fully under his control\]. bhAshyakArar, \[in SrI gIthA bhAshyam\], who desired to describe emperumAn as “*SrI vallabha:*” (one who is dear to SrI mahAlakshmi), while determining his svarUpam (true nature), before highlighting gyAnam, Anandham (omniscience, bliss) etc, referred to his being “*Sriya:pathi:*” (divine consort of SrI mahAlakshmi) \[hence, his simplicity which is caused by pirAtti, is also a natural/eternal quality only\]. AzhwAr enjoyed such emperumAn’s simplicity and it’s cause – his being the consort of pirAtti, in the previous decad. Since emperumAn has great, auspicious qualities which stimulate the desire to attain him quickly and since pirAtti who facilitates such attainment of him is present near him, AzhwAr got the desire to attain him immediately. But since he did not attain emperumAn immediately, he became distressed. As the attainable lord with auspicious qualities is present and the one who facilitates the attainment is present in close proximity, he could not be patient; hence, pretending like chEthanas (sentient beings), each of his senses started craving for emperumAn separately and he too craved to attain him, due to his recollection of the state in thiruvAimozhi 3.8 “*mudiyAnE*“. This decad reflects AzhwAr‘s state in many other decads; AzhwAr’s mood in decads such as thiruvAimozhi 10.7 “*senjoRkavi*“, thiruvAimozhi 4.5 “*vIRRirundhu Ezhulagu*“, thiruvAimozhi 7.9 “*enRaikkum ennai*” and thiruvAimozhi 3.8 “*mudiyAnE*” are reflected in this decad. In this manner AzhwAr and his senses craved for emperumAn individually. emperumAn hurriedly arriving to rescue SrI gajEndhrAzhwAn can be said as patient arrival when we see how he quickly arrived \[within a fraction of a moment\] through the pillar to rescue prahlAdhAzhwAn; AzhwAr too expects similar arrival of emperumAn here. AzhwAr meditates about his own state, the craving which is the reason for such state and how emperumAn arrived knowing AzhwAr’s craving and showed himself. He becomes blissful and says “I have accomplished what is to be accomplished; I got to serve emperumAn; became enlivened; I have become a benefactor for all SrIvaishNavas; what an amazing gain for a person, is this!” He speaks about the benefit he attained and completes the decad.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-1-maiyar-karunganni/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-2-kanne-unnai/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-3-azhaikkinra-adinayen/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-4-uruvadhidhu-enru/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-5-ariyaya-ammanai/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-6-karuththe-unnai/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-7-ugandhe-unnai/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-8-uruvagiya/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-9-kandu-kondu/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-10-adiyan-ivan/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-11-ara-madha-yanai/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -206,25 +206,24 @@ The Āḻvār is well aware of his incompetence to sing the praise of the Lord o
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Your intense love \[towards me\] is beyond my words”.
+In ninth pAsuram – AzhwAr says “Your intense love \[towards me\] is beyond my words”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Can I complete speaking about your nature of supremacy and supreme radiance?”.
+Subsequently, AzhwAr says “Can I complete speaking about your nature of supremacy and supreme radiance?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. When asked “Why can’t you speak about what you have perceived/understood?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Your intense love \[towards me\] is beyond my words”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. When asked “Why can’t you speak about what you have perceived/understood?”, AzhwAr replies “Your intense love \[towards me\] is beyond my words”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -266,48 +265,32 @@ I am not capable (to sing your loving attitude towards your devotees); when will
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uraikka vallEn allEn* – I can only drown in enjoying your praNayithva (loving attitude), but cannot conclude speaking about it.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “You may not be able to speak fully. But can you not explain a little bit?”, AzhwAr replies
 
-- *uraikka vallEn allEn* – I can only drown in enjoying your praNayithva
-  (loving attitude), but cannot conclude speaking about it.
+- *un* … – Can I even enter the shore of the ocean of greatness which came about due to your endless love?
 
-When asked “You may not be able to speak fully. But can you not explain a little bit?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+When asked “If you cannot even enter the shore, why do you set out to talk about it?”, AzhwAr replies
 
-- *un* … – Can I even enter the shore of the ocean of greatness which
-  came about due to your endless love?
+- *kAdhal maiyal ERinEn* – I became bewildered due to my love \[towards you\]. Would any one ask a mad person “Why are you behaving like this?”?
 
-When asked “If you cannot even enter the shore, why do you set out to talk about it?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+When asked “Why did you get mad in this matter? Don’t you have some support?”, AzhwAr replies “I saw the nithyasUris madly praising him; I too followed them”. This matter \[greatness of bhagavAn\] is no different when it comes to nithyasUris, or AzhwAr or bhagavAn himself. Even if emperumAn who is sarvagya (omniscient) and sarvaSaktha (omnipotent) tries to understand himself, he cannot understand that. He will meet with the same fate as vEdhams which set out to comprehend his qualities and failed \[thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech returned unable to comprehend emperumAn‘s quality of bliss)\].
 
-- *kAdhal maiyal ERinEn* – I became bewildered due to my love \[towards
-  you\]. Would any one ask a mad person “Why are you behaving like
-  this?”?
-
-When asked “Why did you get mad in this matter? Don’t you have some support?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “I saw the nithyasUris madly praising him; I too followed them”. This matter \[greatness of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\] is no different when it comes to nithyasUris, or AzhwAr or bhagavAn himself. Even if [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is sarvagya (omniscient) and sarvaSaktha (omnipotent) tries to understand himself, he cannot understand that. He will meet with the same fate as vEdhams which set out to comprehend his qualities and failed \[thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech returned unable to comprehend [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s quality of bliss)\].
-
-- *puraippu ilAdha param paranE poy ilAdha param sudarE* – Oh one who
-  does not have any falsehood in the radiance acquired due to uniting
-  with me just as there is no falsehood in your being the supreme lord
-  of all! Alternative explanation – Just as there is no falsehood in
-  your perfect love, Oh one who reveals the radiance acquired by uniting
-  with me without any falsehood!
-- *iraiththu* … –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Did I
-  praise him considering myself capable \[of praising him\]? \[No\] As I
-  saw the nithyasUris who have parama bhakthi praise
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  like an ocean with rising tides, I too praised him”.
+- *puraippu ilAdha param paranE poy ilAdha param sudarE* – Oh one who does not have any falsehood in the radiance acquired due to uniting with me just as there is no falsehood in your being the supreme lord of all! Alternative explanation – Just as there is no falsehood in your perfect love, Oh one who reveals the radiance acquired by uniting with me without any falsehood!
+- *iraiththu* … – AzhwAr says “Did I praise him considering myself capable \[of praising him\]? \[No\] As I saw the nithyasUris who have parama bhakthi praise emperumAn like an ocean with rising tides, I too praised him”.
 </details>
 </details>
 </details>

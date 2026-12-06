@@ -175,25 +175,24 @@ Would not unto me care to come.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even after seeing my suffering in this night, \[alas!\] the whole world is sleeping instead of saying something about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)!”.
+In the tenth pAsuram, parAnguSa nAyaki says “Even after seeing my suffering in this night, \[alas!\] the whole world is sleeping instead of saying something about emperumAn!”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I am suffering in this night, \[alas!\] the whole world is sleeping instead of saying something about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, who accepted the earth fully for him!”.
+Subsequently, parAnguSa nAyaki says “While I am suffering in this night, \[alas!\] the whole world is sleeping instead of saying something about emperumAn, the great benefactor, who accepted the earth fully for him!”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -221,71 +220,40 @@ orukAl – once
 sollAdhu – without saying so  
 ulagu – world  
 uRangum – sleeping  
-O! – [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) saying with disgust “what kind of attitude is this?”
+O! – parAnguSa nAyaki saying with disgust “what kind of attitude is this?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-In the night which is continuing where the vastly spacious sky is waning with tiny droplets melting, as I am staying here melting, the whole world is sleeping without even saying “is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor of the whole world who measured the earth back then, coming?”. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) saying this with disgust “what kind of attitude is this?”.
+In the night which is continuing where the vastly spacious sky is waning with tiny droplets melting, as I am staying here melting, the whole world is sleeping without even saying “is emperumAn, the great benefactor of the whole world who measured the earth back then, coming?”. parAnguSa nAyaki saying this with disgust “what kind of attitude is this?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninRu* … – The sky which is vast and provides space for all the entities to stay, became tiny droplets and started falling down.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “like whom?”, parAnguSa nAyaki says,
 
-- *ninRu* … – The sky which is vast and provides space for all the
-  entities to stay, became tiny droplets and started falling down.
-
-When asked “like whom?”, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *ninRu uruguginREnE pOla* – An example must be perceivable/visible –
-  so, she is highlighting herself as the example. As said in SrI
-  rAmAyaNam AraNya kANdam 37.18 “*yasya sA janakAthmajA … apramEyam hi
-  thath thEja:*” (The greatness of the one (SrI rAma) who is married to
-  the daughter of janaka, is beyond comprehension), parAnguSa nAyaki,
-  brings about greatness for even those who are already great. It is
-  said that “due to being Sriya:pathi (lord of SrI mahAlakshmi), he is
-  greater than all”. In such a \[lengthy, tormenting\] night.
-- *anRu orukAl* … – The reason for my survival even in his separation is
-  his nature – that is, will he who protected everyone \[as
-  vAmana/thrivikrama\], not protect me, that too, from the suffering
-  caused by himself? No one says “it is not natural for him to protect
-  others, but it happens rarely, as the path laid out by a moving worm
-  sometimes ends up as an art”.
-- *anRu orukAl* – No one is there \[even\] to say “He did it once long
-  ago, it is not a natural quality of him” \[everyone is sleeping\].
+- *ninRu uruguginREnE pOla* – An example must be perceivable/visible – so, she is highlighting herself as the example. As said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasya sA janakAthmajA … apramEyam hi thath thEja:*” (The greatness of the one (SrI rAma) who is married to the daughter of janaka, is beyond comprehension), parAnguSa nAyaki, brings about greatness for even those who are already great. It is said that “due to being Sriya:pathi (lord of SrI mahAlakshmi), he is greater than all”. In such a \[lengthy, tormenting\] night.
+- *anRu orukAl* … – The reason for my survival even in his separation is his nature – that is, will he who protected everyone \[as vAmana/thrivikrama\], not protect me, that too, from the suffering caused by himself? No one says “it is not natural for him to protect others, but it happens rarely, as the path laid out by a moving worm sometimes ends up as an art”.
+- *anRu orukAl* – No one is there \[even\] to say “He did it once long ago, it is not a natural quality of him” \[everyone is sleeping\].
 - *pirAn* – while saying *pirAn* \[benefactor\],
-- *vArAn* – she is also saying “he is not coming”. \[Isn’t this
-  contradictory?\] No one is there \[even\] to say “If you are thinking
-  that he is the benefactor who measured the whole world \[so he will
-  help you also who is part of this world\], that happened once like a
-  flood, his nature is to not come \[and give protection\]”.
-- *onRu* – Should we say “*vArAn*” (not coming), or should we say
-  “*varum*” (will come)? Only for those who have the desire to see him
-  and survive, it will be possible to say “*varum*“. \[I am more
-  focussed on you all saying something, instead of sleeping\] you can
-  say either “*vArAn*” or “*varum*“.
-- *orukAl –* \[Just saying once is enough\] Only for those who can
-  survive after hearing once that he will not come, it is required to
-  say twice or more times. She will die as soon as she hears that he
-  will not come.
-- *ulagu O! uRangumE* – Initially she was anguished that the mothers and
-  friends were sleeping; subsequently she became so anguished that the
-  whole world is sleeping. The world became similar to the
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  separated from me \[both are not speaking at all\].
+- *vArAn* – she is also saying “he is not coming”. \[Isn’t this contradictory?\] No one is there \[even\] to say “If you are thinking that he is the benefactor who measured the whole world \[so he will help you also who is part of this world\], that happened once like a flood, his nature is to not come \[and give protection\]”.
+- *onRu* – Should we say “*vArAn*” (not coming), or should we say “*varum*” (will come)? Only for those who have the desire to see him and survive, it will be possible to say “*varum*“. \[I am more focussed on you all saying something, instead of sleeping\] you can say either “*vArAn*” or “*varum*“.
+- *orukAl –* \[Just saying once is enough\] Only for those who can survive after hearing once that he will not come, it is required to say twice or more times. She will die as soon as she hears that he will not come.
+- *ulagu O! uRangumE* – Initially she was anguished that the mothers and friends were sleeping; subsequently she became so anguished that the whole world is sleeping. The world became similar to the emperumAn who separated from me \[both are not speaking at all\].
 </details>
 </details>
 </details>

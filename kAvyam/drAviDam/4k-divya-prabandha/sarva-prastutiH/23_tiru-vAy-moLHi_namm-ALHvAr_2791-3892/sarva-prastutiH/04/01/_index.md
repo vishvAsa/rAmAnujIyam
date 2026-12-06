@@ -82,64 +82,45 @@ For facility of recapitulation it may be pointed out that the Āḻvār has been
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[![ramanuja-selvapillai-2](https://divyaprabandham.koyil.org/wp-content/uploads/2016/11/ramanuja-selvapillai-2.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2016/11/ramanuja-selvapillai-2.jpg)This decad is dedicated to thirunArAyaNapuram selva nArAyaNan emperumAn by [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/).
+This decad is dedicated to thirunArAyaNapuram selva nArAyaNan emperumAn by emperumAnAr.
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being pleased after enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s infinitely enjoyable nature, form, qualities, incarnations and activities, out of that joy, spoke towards others “Give up aiSwarya (mundane wealth) and kaivalya (self-enjoyment) and immediately go and take shelter of the divine lotus feet of emperumAn (which are the ultimate goal) who is Sriya:pathi (lord of SrI mahAlakshmi) and infinitely enjoyable”.
+AzhwAr being pleased after enjoying emperumAn‘s infinitely enjoyable nature, form, qualities, incarnations and activities, out of that joy, spoke towards others “Give up aiSwarya (mundane wealth) and kaivalya (self-enjoyment) and immediately go and take shelter of the divine lotus feet of emperumAn (which are the ultimate goal) who is Sriya:pathi (lord of SrI mahAlakshmi) and infinitely enjoyable”.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction. [thiruvAimozhi 1.2](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-2-vidumin/) “vIdumin muRRavum” explains how to take shelter of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). This decad explains the defective nature of other purushArthams (goals) \[than emperumAn\] to stimulate vairAgya (detachment) \[in oneself\].
+See piLLAn‘s introduction. thiruvAimozhi 1.2 “vIdumin muRRavum” explains how to take shelter of bhagavAn. This decad explains the defective nature of other purushArthams (goals) \[than emperumAn\] to stimulate vairAgya (detachment) \[in oneself\].
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In first decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), to explain the chEthana’s exclusive enjoyment of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), highlights the following aspects:
+In first decad – AzhwAr, to explain the chEthana’s exclusive enjoyment of bhagavAn, highlights the following aspects:
 
-1.  the natural relationship of enjoyable
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    \[with the AthmA\] 2.  his lordship of SrI mahAlakshmi which reveals his supremacy over
-    everyone 3.  his saulabhyam (simplicity) which is accompanied by his enjoyable
-    nature 4.  his ability to eliminate the hurdles which block such enjoyment 5.  his togetherness with distinguished forms etc 6.  his reclining in the \[milk\] ocean which is the root cause for his
-    enjoyable nature of the incarnations 7.  the greatness of parathvam \[his presence in paramapadham\] which is
-    the root cause for his form in milk ocean too 8.  his nature of being united with his devotees 9.  his having garuda flag which indicates that he is the bestower of
-    all results 10. his infinite control/governance over everyone
+1.  the natural relationship of enjoyable emperumAn \[with the AthmA\] 2.  his lordship of SrI mahAlakshmi which reveals his supremacy over everyone 3.  his saulabhyam (simplicity) which is accompanied by his enjoyable nature 4.  his ability to eliminate the hurdles which block such enjoyment 5.  his togetherness with distinguished forms etc 6.  his reclining in the \[milk\] ocean which is the root cause for his enjoyable nature of the incarnations 7.  the greatness of parathvam \[his presence in paramapadham\] which is the root cause for his form in milk ocean too 8.  his nature of being united with his devotees 9.  his having garuda flag which indicates that he is the bestower of all results 10. his infinite control/governance over everyone
 
-Explaining these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully speaks about jIvAthmA’s exclusive enjoyment of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by instructing everyone to take shelter of such apt ISwara without getting caught in aiSwarya and kaivalya.
+Explaining these, AzhwAr mercifully speaks about jIvAthmA’s exclusive enjoyment of emperumAn by instructing everyone to take shelter of such apt ISwara without getting caught in aiSwarya and kaivalya.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully spoke about the latter half of the [dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) in the first 3 centums; now with the next 3 centums \[starting with the 4th centum up to 6th centum\], he mercifully speaks about the former half of the [dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html). Now, he establishes the upAyam (means) for the purushArtham (goal) which was explained in the previous 3 centums. Only those who do not understand this will go behind other upAyams which are really diversions from the goal. In previous decad, AzhwAr was infinitely joyful. He remained satisfied himself and also was able to eliminate the dissatisfaction/defects of those who approached him. \[Here in this decad\] He tells the samsAris (worldly people) “Knowing that what you are holding on to is unworthy, give them up and approach the lord of SrI mahAlakshmi” and becomes engaged in parOpadhESam (instructing others). AzhwAr engaged in parOpadhESam in [thiruvAimozhi 1.2](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-2-vidumin/) “*vIdumin muRRavum*“, [thiruvAimozhi 
-3.9](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-9-sonnal/) “*sonnAl virOdham*” and in this decad too; though all of these decads contain all essential meanings, each one is focussed on a particular aspect. In “*vIdumin muRRavum*“, AzhwAr said “Giving up other worldly pleasures, engage in devotion towards bhagavAn”; in “*sonnAl virOdham*“, AzhwAr said “With the sense organs which exist for bhagavAn, instead of praising others, try to engage in praising bhagavAn”; in this decad, considering ‘they are praising others to get some benefits from them”, AzhwAr explains the insignificance, impermanence and faulty nature of such benefits. aiSwaryam (worldly wealth) is unworthy due its insignificant and impermanent nature; AthmalAbham (kaivalyam – self enjoyment) is unworthy due its permanent nature \[once kaivalyam is attained, there is no return from that state\] even though it is not an apt goal for the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) \[who is subservient to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]; thus explaining the unworthy nature of aiSwaryam and kaivalyam, AzhwAr starts instructing others about the goodness of approaching bhagavAn saying “sarvESvaran is the abode of all auspicious qualities and the one bestower of all results; this being the case, engage in worshipping him”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not of the type where he would instruct \[only\] when samsAris (worldly people) approach him after controlling their senses/desires and request him to instruct them for their well-being; instead, he is like pirAtti (sIthA) and SrI vibhIshaNAzhwAn who instructed rAvaNa \[who was least bothered to hear from them\]; as said in SrI rAmAyaNam yudhdha kANdam 16.21(16.22) “*pradhIpthamSaramyathA*” (SrI vibhIshaNAzhwAn to rAvaNa – I cannot see you being destroyed .. as no one would ignore a house which is burning), in a burnt down house, as one would seek out for a unburnt piece of wood which can be used \[similarly they instruct even the most fallen persons to see if they can be reformed\].
+AzhwAr mercifully spoke about the latter half of the [dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) in the first 3 centums; now with the next 3 centums \[starting with the 4th centum up to 6th centum\], he mercifully speaks about the former half of the [dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html). Now, he establishes the upAyam (means) for the purushArtham (goal) which was explained in the previous 3 centums. Only those who do not understand this will go behind other upAyams which are really diversions from the goal. In previous decad, AzhwAr was infinitely joyful. He remained satisfied himself and also was able to eliminate the dissatisfaction/defects of those who approached him. \[Here in this decad\] He tells the samsAris (worldly people) “Knowing that what you are holding on to is unworthy, give them up and approach the lord of SrI mahAlakshmi” and becomes engaged in parOpadhESam (instructing others). AzhwAr engaged in parOpadhESam in thiruvAimozhi 1.2 “*vIdumin muRRavum*“, thiruvAimozhi 3.9 “*sonnAl virOdham*” and in this decad too; though all of these decads contain all essential meanings, each one is focussed on a particular aspect. In “*vIdumin muRRavum*“, AzhwAr said “Giving up other worldly pleasures, engage in devotion towards bhagavAn”; in “*sonnAl virOdham*“, AzhwAr said “With the sense organs which exist for bhagavAn, instead of praising others, try to engage in praising bhagavAn”; in this decad, considering ‘they are praising others to get some benefits from them”, AzhwAr explains the insignificance, impermanence and faulty nature of such benefits. aiSwaryam (worldly wealth) is unworthy due its insignificant and impermanent nature; AthmalAbham (kaivalyam – self enjoyment) is unworthy due its permanent nature \[once kaivalyam is attained, there is no return from that state\] even though it is not an apt goal for the jIvAthmA \[who is subservient to bhagavAn\]; thus explaining the unworthy nature of aiSwaryam and kaivalyam, AzhwAr starts instructing others about the goodness of approaching bhagavAn saying “sarvESvaran is the abode of all auspicious qualities and the one bestower of all results; this being the case, engage in worshipping him”. AzhwAr is not of the type where he would instruct \[only\] when samsAris (worldly people) approach him after controlling their senses/desires and request him to instruct them for their well-being; instead, he is like pirAtti (sIthA) and SrI vibhIshaNAzhwAn who instructed rAvaNa \[who was least bothered to hear from them\]; as said in SrI rAmAyaNam yudhdha kANdam 16.21(16.22) “*pradhIpthamSaramyathA*” (SrI vibhIshaNAzhwAn to rAvaNa – I cannot see you being destroyed .. as no one would ignore a house which is burning), in a burnt down house, as one would seek out for a unburnt piece of wood which can be used \[similarly they instruct even the most fallen persons to see if they can be reformed\].
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-1-oru-nayagamay/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-2-uymmin/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-3-adi-ser/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-4-ninaippan-pugin/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-5-panimin-thiruvarul/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-6-vazhndhargal/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-7-amin-suvai/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-8-gunam-kol/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-9-padi-mannu/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-10-kuruga-miga/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-11-ahdhe-uyya/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
@@ -151,7 +132,7 @@ Among the three purushArththams (goals) namely aiSvaryam (worldly pleasures), ka
 
 श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः
 
-[कोयिल् तिरुवाय्मोऴि](https://divyaprabandham.koyil.org/index.php/2020/07/koyil-thiruvaimozhi-hindi-simple/)
+कोयिल् तिरुवाय्मोऴि
 
 तीन पुरुषार्थों (लक्ष्यों)—अर्थात ऐश्वर्य (सांसारिक सुख), कैवल्य (आत्मा का शाश्वत आनंद), और भगवद् कैंकर्य (भगवान की शाश्वत सेवा) में से, आऴ्वार् इस विषय पर प्रकाश डालते हैं कि ऐश्वर्य और कैवल्य जीवात्मा के वास्तविक स्वरूप के अनुकूल नहीं हैं और निकृष्ट (तुच्छ) भी हैं। अपनी असीम कृपा के कारण, वे संसारियों (सांसारिक बंधनों में बंधे जीवों) को श्रियःपति (श्री महालक्ष्मी के दिव्य पति, श्रीमन्नारायण), जो कि सर्वेश्वर हैं, के चरण कमलों में कैंकर्य (सेवा) प्राप्त करने का उपदेश देते हैं। एम्पेरुमानार् (श्री रामानुजाचार्य) ने यह दशक (10 पासुरों) तिरुनारायणपुरम् (मेलुकोटे, कर्नाटक) के तिरुनारायण भगवान  (एम्पेरुमान्) को समर्पित किया था।
 

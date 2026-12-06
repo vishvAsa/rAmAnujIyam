@@ -173,25 +173,24 @@ The Āḻvār was beseeching the Lord all along, panting and craving for Him, to
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully mentions in brief as to how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) came and united with him.
+In the first pAsuram, AzhwAr mercifully mentions in brief as to how emperumAn came and united with him.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To eliminate all my suffering as I called out as a seeker, he entered my heart as a seeker and resided there as some one who attained a great benefit”.
+Subsequently, AzhwAr says “To eliminate all my suffering as I called out as a seeker, he entered my heart as a seeker and resided there as some one who attained a great benefit”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -227,76 +226,34 @@ irundhAn – resided
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being astonished at me who was calling out every day for a long time seeking him saying “he will place me at his perfectly enjoyable divine feet”, entered my heart as loving vAmana to remain firmly, manifesting his distinction, and resided there, fully seeing me.
+emperumAn being astonished at me who was calling out every day for a long time seeking him saying “he will place me at his perfectly enjoyable divine feet”, entered my heart as loving vAmana to remain firmly, manifesting his distinction, and resided there, fully seeing me.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ennaith than pon adik kIzh – viyandhu – iruththum enRu* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  would place me who was interested in worldly pleasures without knowing
-  his greatness, at his glorious divine feet, feeling astonished
-  thinking “in this samsAra (material world) which has been given up by
-  me as said in [SrI bhagavath gIthA
-  7.19](http://githa.koyil.org/index.php/7-19/) ‘*sa mahAthmA sa
-  dhurlabha:’* (Such large-hearted souls are rare to attain), there is
-  someone who is desiring me” and make me inseparable and engage me in
-  service. With this, prApya (goal) and prApaka (means) are explained.
-  The nature of prApyam is explained by “*than pon adik kIzh*”
-  (emperumAn’s enjoyable divine feet); by saying “*iruththum*” (he will
-  place), it is explained that emperumAn himself is the means.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ennaith than pon adik kIzh – viyandhu – iruththum enRu* – emperumAn would place me who was interested in worldly pleasures without knowing his greatness, at his glorious divine feet, feeling astonished thinking “in this samsAra (material world) which has been given up by me as said in SrI bhagavath gIthA 7.19 ‘*sa mahAthmA sa dhurlabha:’* (Such large-hearted souls are rare to attain), there is someone who is desiring me” and make me inseparable and engage me in service. With this, prApya (goal) and prApaka (means) are explained. The nature of prApyam is explained by “*than pon adik kIzh*” (emperumAn’s enjoyable divine feet); by saying “*iruththum*” (he will place), it is explained that emperumAn himself is the means.
 - *viyandhu iruththum* – Would place me there as a benefit for him.
-- *aruththiththu* – To be a chEthana entity (sentient) one should at
-  least have this \[seeking to reach him\].
-- *enaiththu Or pala nAL* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is stating
-  what he said in [thiruvAimozhi
-  8.5.8](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-8-okkum-amman/)
-  “*nAL nALum*” (everyday).
-- *azhatiththERku* – AzhwAr is stating what he said in [thiruvAimozhi
-  8.5.6](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-6-kondal-vanna/)
-  “*ennai ALak kUppittazhaiththakkAl*” (When I call out for you to
-  enslave me). piLLAn explains – AzhwAr is saying “Without knowing his
-  great love, I considered him to be delaying and I am having great
-  desire towards him, and called out for him”. When we think about his
-  love, starting with our seeking, everything seems superfluous; it is
-  said in thiruvAimozhi 9.3.9 “*ezhudhum ennum idhu migai*” (worshipping
-  him and rising are also superfluous).
-- *poruththam udai* – I said in [thiruvAimozhi
-  8.5.8](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-8-okkum-amman/)
-  “*idhuvO poruththam*” (is this matching?) towards the one who has such
-  matching love.
-- *vAmanan* – What have I done seeking from him? He was the one who
-  became a seeker himself to regain his own belonging.
+- *aruththiththu* – To be a chEthana entity (sentient) one should at least have this \[seeking to reach him\].
+- *enaiththu Or pala nAL* – AzhwAr is stating what he said in thiruvAimozhi 8.5.8 “*nAL nALum*” (everyday).
+- *azhatiththERku* – AzhwAr is stating what he said in thiruvAimozhi 8.5.6 “*ennai ALak kUppittazhaiththakkAl*” (When I call out for you to enslave me). piLLAn explains – AzhwAr is saying “Without knowing his great love, I considered him to be delaying and I am having great desire towards him, and called out for him”. When we think about his love, starting with our seeking, everything seems superfluous; it is said in thiruvAimozhi 9.3.9 “*ezhudhum ennum idhu migai*” (worshipping him and rising are also superfluous).
+- *poruththam udai* – I said in thiruvAimozhi 8.5.8 “*idhuvO poruththam*” (is this matching?) towards the one who has such matching love.
+- *vAmanan* – What have I done seeking from him? He was the one who became a seeker himself to regain his own belonging.
 - *thAn pugundhu* – To get me, he entered my heart as a seeker.
-- *en than karuththai uRa* – He accepted my thoughts as I said in
-  thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should
-  accept me for his own sake).
-- *vIRRirundhAn* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  manifested the distinction in his physical form after having attained
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and remained
-  as krutha kruthya (one who completed the task that has to be
-  completed).
-- *kaNdu koNdE* – Just as parents would lovingly keep seeing their child
-  who survived a great disease, emperumAn is seeing AzhwAr as he escaped
-  the suffering he went through in [thiruvAimozhi
-  8.5](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-mayakkuththa/)
-  “*mAyak kUththA*“.
+- *en than karuththai uRa* – He accepted my thoughts as I said in thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own sake).
+- *vIRRirundhAn* – emperumAn manifested the distinction in his physical form after having attained AzhwAr and remained as krutha kruthya (one who completed the task that has to be completed).
+- *kaNdu koNdE* – Just as parents would lovingly keep seeing their child who survived a great disease, emperumAn is seeing AzhwAr as he escaped the suffering he went through in thiruvAimozhi 8.5 “*mAyak kUththA*“.
 </details>
 </details>
 </details>

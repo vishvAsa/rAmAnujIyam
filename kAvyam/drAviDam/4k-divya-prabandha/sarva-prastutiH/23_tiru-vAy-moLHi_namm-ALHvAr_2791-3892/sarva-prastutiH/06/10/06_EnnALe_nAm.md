@@ -175,25 +175,24 @@ There was indeed no need for the Lord to set a date for His union with the Āḻ
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Isn’t performing kainkaryam to me in SrIvaikuNtam the goal for all?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Aren’t those from SrIvaikuNtam descending to thirumalA with great desire and serving you? When will I get to serve you in thirumalA completely?”. Also explained as AzhwAr asking “When will I truly attain your divine feet which are attractive to be served even by dhEvas who are not exclusively devoted to you?”.
+In the sixth pAsuram, emperumAn says “Isn’t performing kainkaryam to me in SrIvaikuNtam the goal for all?” and AzhwAr responds “Aren’t those from SrIvaikuNtam descending to thirumalA with great desire and serving you? When will I get to serve you in thirumalA completely?”. Also explained as AzhwAr asking “When will I truly attain your divine feet which are attractive to be served even by dhEvas who are not exclusively devoted to you?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -232,71 +231,40 @@ en nAL – when!
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Groups of nithyasUris are always standing and praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “when will we get to see both of your divine feet which measured all worlds indicated by earth and mingled with everyone,  and are having overwhelming simplicity”. Oh one who is present in thirumalA to be worshipped in this manner and to be served by them! When will I, being an exclusive servitor, attain your divine feet like seeing \[clearly\] in a dream, and fit there properly.
+Groups of nithyasUris are always standing and praising emperumAn saying “when will we get to see both of your divine feet which measured all worlds indicated by earth and mingled with everyone,  and are having overwhelming simplicity”. Oh one who is present in thirumalA to be worshipped in this manner and to be served by them! When will I, being an exclusive servitor, attain your divine feet like seeing \[clearly\] in a dream, and fit there properly.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *en nALE nAm maN aLandha iNaith thAmaraigaL kANbadhaRku enRu* – Just
-  as those who are here
-  \[[AzhwArs/AchAryas](http://acharyas.koyil.org)\] desire to go to
-  paramapadham to serve him as said in [thiruvAimozhi
-  3.2.1](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-1-munnir-gyalam/)
-  “*ennAL yAn unnai ini vandhu kUduvanE*” (When will I reach you
-  there?), those who are there (nithyasUris) desire to see his
-  saulabhyam (simplicity) here in thirumalA. When will I get to see the
-  most easily accessible
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine feet? The divine feet which effortlessly measured the earth and
-  seeing such act, one would desire to keep those feet on his/her head
-  due to their enjoyability.
-- *en nALum* – They \[AzhwArs\] would never have anything else to do at
-  any time.
-- *imaiyOrgaL …* – nithyasUris, would praise him forever and then fall
-  at his divine feet, and like those who venture as groups into flooded
-  river ….
-- *meyn nA …* – … surrender unto him \[in groups\] with their mind,
-  speech and body. Alternative explanation – they would worship with
-  their mind, speech and body. That is, they will surrender unto him
-  with their faculties which are exclusively devoted to him. When
-  “*imaiyOrgaL*” implies nithyasUris, their acts are considered as
-  kainkaryam (service); when it is said in the context of dhEvas such as
-  brahmA et al, their acts are considered as upAsanA (worship \[to get
-  something other than
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]).
-- *meyn nAn eydhi …* – I will not be satisfied by just meditating upon
-  your qualities and enjoying you in my heart/mind; When will I fully
-  reach your divine feet, and not be ever separated? Even if
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) loses grip
-  of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  one divine foot, his existence will become doubtful.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en nALE nAm maN aLandha iNaith thAmaraigaL kANbadhaRku enRu* – Just as those who are here \[AzhwArs/AchAryas\] desire to go to paramapadham to serve him as said in thiruvAimozhi 3.2.1 “*ennAL yAn unnai ini vandhu kUduvanE*” (When will I reach you there?), those who are there (nithyasUris) desire to see his saulabhyam (simplicity) here in thirumalA. When will I get to see the most easily accessible emperumAn‘s divine feet? The divine feet which effortlessly measured the earth and seeing such act, one would desire to keep those feet on his/her head due to their enjoyability.
+- *en nALum* – They \[AzhwArs\] would never have anything else to do at any time.
+- *imaiyOrgaL …* – nithyasUris, would praise him forever and then fall at his divine feet, and like those who venture as groups into flooded river ….
+- *meyn nA …* – … surrender unto him \[in groups\] with their mind, speech and body. Alternative explanation – they would worship with their mind, speech and body. That is, they will surrender unto him with their faculties which are exclusively devoted to him. When “*imaiyOrgaL*” implies nithyasUris, their acts are considered as kainkaryam (service); when it is said in the context of dhEvas such as brahmA et al, their acts are considered as upAsanA (worship \[to get something other than bhagavAn\]).
+- *meyn nAn eydhi …* – I will not be satisfied by just meditating upon your qualities and enjoying you in my heart/mind; When will I fully reach your divine feet, and not be ever separated? Even if AzhwAr loses grip of emperumAn‘s one divine foot, his existence will become doubtful.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Isn’t performing kainkaryam to me in SrIvaikuNtam the goal for all?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Aren’t those from SrIvaikuNtam descending to thirumalA with great desire and serving you? When will I get to serve you in thirumalA completely?” Also explained as AzhwAr asking “When will I truly attain your divine feet which are attractive to be served even by dhEvas who are not exclusively devoted to you?”
+Sixth pAsuram. emperumAn asks “Isn’t performing kainkaryam to me in SrIvaikuNtam the goal for all?” and AzhwAr responds “Aren’t those from SrIvaikuNtam descending to thirumalA with great desire and serving you? When will I get to serve you in thirumalA completely?” Also explained as AzhwAr asking “When will I truly attain your divine feet which are attractive to be served even by dhEvas who are not exclusively devoted to you?”
 
 *en nALE nAm maN aLandha iNaith thAmaraigaL kANbadhaRkenRu*  
 *en nALum ninRu imaiyOrgaL Eththi iRainji inam inamAy*  
 *mey nA manaththAl vazhipAdu seyyum thiruvEngadaththAnE!*  
 *mey nAn eydhi en nAL un adikkaN adiyEn mEvuvadhE?*
 
-Groups of nithyasUris are always standing and praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “When will we get to see both of your divine feet which measured all worlds indicated by earth and mingled with everyone,  and are having overwhelming simplicity?” Oh one who is present in thirumalA to be worshipped in this manner and to be served by them! When will I, being an exclusive servitor, attain your divine feet like seeing \[clearly\] in a dream, and fit there properly.
+Groups of nithyasUris are always standing and praising emperumAn saying “When will we get to see both of your divine feet which measured all worlds indicated by earth and mingled with everyone,  and are having overwhelming simplicity?” Oh one who is present in thirumalA to be worshipped in this manner and to be served by them! When will I, being an exclusive servitor, attain your divine feet like seeing \[clearly\] in a dream, and fit there properly.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

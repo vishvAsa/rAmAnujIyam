@@ -199,25 +199,24 @@ To extricate ourselves from the otherwise inextricable bondage of ‘Karma’ an
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the thirumalai (divine hill) where [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) mercifully resides to remove the bondage of karma and let the devotees serve and live \[happily\], is the apt refuge”.
+In the fourth pAsuram – AzhwAr says “the thirumalai (divine hill) where sarvESvaran mercifully resides to remove the bondage of karma and let the devotees serve and live \[happily\], is the apt refuge”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “to attain thirumalai which is surrounded by huge gardens and which is the abode of rakshaka (protector) , is the apt action \[for devotees\]”.
+Subsequently, AzhwAr says “to attain thirumalai which is surrounded by huge gardens and which is the abode of rakshaka (protector) , is the apt action \[for devotees\]”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,83 +248,41 @@ thiRam – to be done
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lifted the big (gOvardhana) hill and protected the cowherd girls/boys, eternally resides manifesting his radiance in the divine abode of mAlirunjOlai that has very tall and wide gardens which are touched by the floating, laden clouds; he resides there to remove the karmas which are bondage and which are difficult to remove, and to accept the services of the jIvAthmAs; thus, to reach that thirumalai itself is that which is to be done \[by all\]. Since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) emphasises thirumalai with the adjective of mAlirunjOlai (tall, wide gardens), the beautiful gardens of thirumalai being the goal is highlighted.
+emperumAn who lifted the big (gOvardhana) hill and protected the cowherd girls/boys, eternally resides manifesting his radiance in the divine abode of mAlirunjOlai that has very tall and wide gardens which are touched by the floating, laden clouds; he resides there to remove the karmas which are bondage and which are difficult to remove, and to accept the services of the jIvAthmAs; thus, to reach that thirumalai itself is that which is to be done \[by all\]. Since AzhwAr emphasises thirumalai with the adjective of mAlirunjOlai (tall, wide gardens), the beautiful gardens of thirumalai being the goal is highlighted.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *karumavan pAsam kazhiththu uzhanRu uyyavE* –
-  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kurathazhwan/)
-  explained once “Can we do anything other than approaching thirumalai
-  to remove the bondage?”; that is also a nice explanation.
-  Alternatively –
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
-  explains this as “emperumAn descended here to remove our bondage and
-  accept our service”. Just like murAsura who built a fort covered by
-  pAsam (ropes) and tried to protect himself (eventually to be killed by
-  krishNa), the karmas which are covered by avidhyA (ignorance) etc.  To
-  remove the karma in the form of strong ropes and to uplift the
-  jIvAthmAs by accepting their services towards him. It is the objective
-  of his incarnations to remove the enemies and uplift others as
-  explained in bhagavadh gIthA 4.8 “*parithrANAya sAdhUnAm*” (to protect
-  the devotees).
-- *peru malai eduththAn* – He would perform impossible tasks to protect
-  his devotees. As the gOpas (cowherd boys) and gOpis (cowherd girls)
-  suffered as explained in SrIvishNu purANam 5.11.13
-  “*gOgOpIjanasankulam”* (cows, cowherd boys and girls are all
-  suffering), he protected them by lifting the gOvardhana hill. With
-  such glories, he arrived in thirumAlirunjOlai to reside here.
-- *peru malai* – the hill is so wide that all 5 lakh families who are
-  residents of the town \[AyarpAdi\] can take shelter underneath it.
-- *pIdu udai kOyil* – pIdu – perumai – aiSwaryam – wealth/greatness,
-  quality of helping while in danger etc.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  protected having a hill as AdhEyam (one that is held), is now having a
-  hill as AdhAram (one that holds) to protect \[his devotees\]. The
-  temple where he manifests the greatness acquired by protecting cows
-  and cowherd boys/men
-- *varu mazhai thavazhum mAlirum chOlai* – As said in SrI rAmAyaNam
-  kishkinthA kANdam 28.22 “*samudhvahanthassalilAthibhAram balAkinO
-  vAridharA nadhantha: \| mahathsu SrungEshu mahItharANAm viSramya
-  viSramya puna: prayAnthi \|\|*” (Clouds which are laden with abundance
-  of water, which have nicely formed rows like a group of cranes which
-  make sounds, are resting on the great peaks of the mountains and
-  travelling subsequently), the clouds are travelling like pregnant
-  ladies elegantly climbing the hills. Clouds too are of kinds – those
-  which stay at the top and rain and those which keep travelling; here
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  compared to clouds as he was referred to as “*puyal mazhai vaNNar*”
-  previously.
-- *thirumalai adhuvE adaivadhu thiRamE* – it is the duty for every one
-  to reach thirumalai which is known as mAlirunjOlai; this is to be
-  done. Also explained as – take shelter of thirumalai which has
-  mAlirunjOlai (mAl – tall, irum – wide, chOlai – garden).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karumavan pAsam kazhiththu uzhanRu uyyavE* – kUraththAzhwAn explained once “Can we do anything other than approaching thirumalai to remove the bondage?”; that is also a nice explanation. Alternatively – emperumAnAr explains this as “emperumAn descended here to remove our bondage and accept our service”. Just like murAsura who built a fort covered by pAsam (ropes) and tried to protect himself (eventually to be killed by krishNa), the karmas which are covered by avidhyA (ignorance) etc.  To remove the karma in the form of strong ropes and to uplift the jIvAthmAs by accepting their services towards him. It is the objective of his incarnations to remove the enemies and uplift others as explained in bhagavadh gIthA 4.8 “*parithrANAya sAdhUnAm*” (to protect the devotees).
+- *peru malai eduththAn* – He would perform impossible tasks to protect his devotees. As the gOpas (cowherd boys) and gOpis (cowherd girls) suffered as explained in SrIvishNu purANam 5.11.13 “*gOgOpIjanasankulam”* (cows, cowherd boys and girls are all suffering), he protected them by lifting the gOvardhana hill. With such glories, he arrived in thirumAlirunjOlai to reside here.
+- *peru malai* – the hill is so wide that all 5 lakh families who are residents of the town \[AyarpAdi\] can take shelter underneath it.
+- *pIdu udai kOyil* – pIdu – perumai – aiSwaryam – wealth/greatness, quality of helping while in danger etc. emperumAn who protected having a hill as AdhEyam (one that is held), is now having a hill as AdhAram (one that holds) to protect \[his devotees\]. The temple where he manifests the greatness acquired by protecting cows and cowherd boys/men
+- *varu mazhai thavazhum mAlirum chOlai* – As said in SrI rAmAyaNam kishkinthA kANdam 28.22 “*samudhvahanthassalilAthibhAram balAkinO vAridharA nadhantha: \| mahathsu SrungEshu mahItharANAm viSramya viSramya puna: prayAnthi \|\|*” (Clouds which are laden with abundance of water, which have nicely formed rows like a group of cranes which make sounds, are resting on the great peaks of the mountains and travelling subsequently), the clouds are travelling like pregnant ladies elegantly climbing the hills. Clouds too are of kinds – those which stay at the top and rain and those which keep travelling; here emperumAn is compared to clouds as he was referred to as “*puyal mazhai vaNNar*” previously.
+- *thirumalai adhuvE adaivadhu thiRamE* – it is the duty for every one to reach thirumalai which is known as mAlirunjOlai; this is to be done. Also explained as – take shelter of thirumalai which has mAlirunjOlai (mAl – tall, irum – wide, chOlai – garden).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “to attain thirumalai which is surrounded by huge gardens and which is the abode of rakshaka (protector) , is the apt action \[for devotees\]”.
+Fourth pAsuram. AzhwAr says “to attain thirumalai which is surrounded by huge gardens and which is the abode of rakshaka (protector) , is the apt action \[for devotees\]”.
 
 *karumavan pAsam kazhiththu uzhanRuyyavE*  
 *perumalai eduththAn pIdudai kOyil*  
 *varumazhai thavazhum mAlirunjOlai*  
 *thirumalai adhuvE adaivadhu thiRamE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lifted the huge (gOvardhana) hill and protected the cowherd girls/boys, eternally resides manifesting his radiance in the divine abode of mAlirunjOlai that has very tall and wide gardens which are touched by the floating, laden clouds; he resides there to remove the karmas which are bondage and which are difficult to remove, and to accept the services of the jIvAthmAs; thus, to reach that thirumalai itself is that which is to be done \[by all\].
+emperumAn who lifted the huge (gOvardhana) hill and protected the cowherd girls/boys, eternally resides manifesting his radiance in the divine abode of mAlirunjOlai that has very tall and wide gardens which are touched by the floating, laden clouds; he resides there to remove the karmas which are bondage and which are difficult to remove, and to accept the services of the jIvAthmAs; thus, to reach that thirumalai itself is that which is to be done \[by all\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

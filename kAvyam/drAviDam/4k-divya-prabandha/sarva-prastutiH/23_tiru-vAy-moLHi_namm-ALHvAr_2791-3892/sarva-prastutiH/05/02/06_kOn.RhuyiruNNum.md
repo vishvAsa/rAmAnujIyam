@@ -196,25 +196,24 @@ The Lord’s devotees are here in this abode to quell all evils, just as His dis
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “SrIvaishNavas spread everywhere singing and dancing to remove the sorrows of everyone, you also give up any doubts regarding supremacy of other dhEvathAs and save yourself by surrendering unto [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+In the sixth pAsuram, AzhwAr says “SrIvaishNavas spread everywhere singing and dancing to remove the sorrows of everyone, you also give up any doubts regarding supremacy of other dhEvathAs and save yourself by surrendering unto emperumAn“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully says to those who were highlighted in the previous pAsuram “the devotees of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has the divine chakra for the protection of his devotees, spread everywhere to remove the worldly sorrows; you surrender unto them to save yourself”.
+Subsequently, AzhwAr mercifully says to those who were highlighted in the previous pAsuram “the devotees of sarvESvaran who has the divine chakra for the protection of his devotees, spread everywhere to remove the worldly sorrows; you surrender unto them to save yourself”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. SrIvaishNavas spread everywhere in this world, to remove all the sorrows; you too surrender unto [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), along with them and be saved.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. SrIvaishNavas spread everywhere in this world, to remove all the sorrows; you too surrender unto emperumAn, along with them and be saved.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -232,7 +231,7 @@ ulagil – in world
 ninRu – standing  
 kadivAn – to destroy  
 nEmi – having the weapon, chakra (disc)  
-pirAn – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s  
+pirAn – sarvESvaran‘s  
 thamar – servitors  
 pOndhAr – being  
 nanRu – distinguished  
@@ -255,50 +254,36 @@ uymmin – see that you are saved.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is standing in this world, having the weapon, chakra (disc), to destroy all the cruel nature such as the disease which finishes the body and consumes the vital air, enmity, hunger etc; the devotees of such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) are singing distinguished songs, dancing joyfully jumping and spreading out all over the world; Oh fickle minded ones! see that you are saved by perfectly placing your heart which is focussed on external matters, approaching such bhAgavathas and engaging in activities which match the quality of servitude.
+sarvESvaran is standing in this world, having the weapon, chakra (disc), to destroy all the cruel nature such as the disease which finishes the body and consumes the vital air, enmity, hunger etc; the devotees of such emperumAn are singing distinguished songs, dancing joyfully jumping and spreading out all over the world; Oh fickle minded ones! see that you are saved by perfectly placing your heart which is focussed on external matters, approaching such bhAgavathas and engaging in activities which match the quality of servitude.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *konRuyir …* – Disease which can shed one’s body and snatch the vital
-  airs. Alternative explanation – disease which can separate the vital
-  airs from the body and finish the body. In this second explanation –
-  *uyir* means body. Enmity and hunger which can also do the same.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *konRuyir …* – Disease which can shed one’s body and snatch the vital airs. Alternative explanation – disease which can separate the vital airs from the body and finish the body. In this second explanation – *uyir* means body. Enmity and hunger which can also do the same.
 
 When asked “Why is each one of them individually highlighted?”, AzhwAr says “to have those lowly aspects”,
 
 - *ninRu ivvulagil kadivAn* – destroyed without leaving behind anything.
-- *nEmip pirAn thamar pOndhAr* – Those who were captivated by the
-  beautiful combination of his hand and the chakra, arrived.
-- *nanRu* … – Singing distinguished songs, dancing by jumping up and
-  down, and spreading out everywhere in this manner.
-- *senRu thozhudhu uymmin* – You go towards them, worship/serve them and
-  be saved; also explained as – you worship/serve
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  along with them and be saved.
-- *thoNdIr* – You who are serving unsuitable matters. You who are
-  qualified to be reformed.
+- *nEmip pirAn thamar pOndhAr* – Those who were captivated by the beautiful combination of his hand and the chakra, arrived.
+- *nanRu* … – Singing distinguished songs, dancing by jumping up and down, and spreading out everywhere in this manner.
+- *senRu thozhudhu uymmin* – You go towards them, worship/serve them and be saved; also explained as – you worship/serve sarvESvaran along with them and be saved.
+- *thoNdIr* – You who are serving unsuitable matters. You who are qualified to be reformed.
 
 While doing that,
 
-- *sindhaiyaich chenniRuththiyE* – Worship in such a manner that you
-  don’t say as in “*dhEhi mE dhadhAmi thE*” (I give you something and
-  you give me something back) \[i.e., worship purely, without expecting
-  anything in return\].
+- *sindhaiyaich chenniRuththiyE* – Worship in such a manner that you don’t say as in “*dhEhi mE dhadhAmi thE*” (I give you something and you give me something back) \[i.e., worship purely, without expecting anything in return\].
 </details>
 </details>
 </details>

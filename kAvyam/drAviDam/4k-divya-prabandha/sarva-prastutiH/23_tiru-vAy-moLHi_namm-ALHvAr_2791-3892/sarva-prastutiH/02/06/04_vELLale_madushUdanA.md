@@ -214,25 +214,24 @@ In the preceding song, the Āḻvār was again harping on his lowliness while ac
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “you are of such nature that you give yourself to us, you have all auspicious qualities led by the quality of destroying my hurdles; after experiencing you (who are of such nature), is there any reason for me to leave you?”
+In the fourth pAsuram – AzhwAr asks emperumAn “you are of such nature that you give yourself to us, you have all auspicious qualities led by the quality of destroying my hurdles; after experiencing you (who are of such nature), is there any reason for me to leave you?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “is there any reasons for me to leave you who are benevolent in all manners?”.
+Subsequently, AzhwAr asks emperumAn “is there any reasons for me to leave you who are benevolent in all manners?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In fourth pAsuram – when [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was asked by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “how long will this love last?”, AzhwAr replies “After experiencing your nature, is there any reason to leave you?”.
+In fourth pAsuram – when AzhwAr was asked by emperumAn “how long will this love last?”, AzhwAr replies “After experiencing your nature, is there any reason to leave you?”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram – On [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) manifesting his humility by saying “*nAm maruvi nangEththi uLLi vaNangi nAm magizndhu Ada*” (we, who are very lowly, approached you, glorified you with our speech, meditated upon you, worshiped you and danced in great joy), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) doubts “what if he leaves me?” AzhwAr says “On experiencing your divine beauty as shown by you and becoming weak, is there any reason for me to leave you?”
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – On AzhwAr manifesting his humility by saying “*nAm maruvi nangEththi uLLi vaNangi nAm magizndhu Ada*” (we, who are very lowly, approached you, glorified you with our speech, meditated upon you, worshiped you and danced in great joy), emperumAn doubts “what if he leaves me?” AzhwAr says “On experiencing your divine beauty as shown by you and becoming weak, is there any reason for me to leave you?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -272,58 +271,31 @@ Oh lord who is being most generous (irrespective of whether being asked or not),
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaLLalE* – Oh most generous one who bestowed yourself to me unconditionally!
+- *madhusUdhanA* – While you gave yourself to me, you removed the hurdles which stop me from reaching you, just like you destroyed the demon named madhu
+- *en maradhaga malaiyE* – you bestowed upon me your unlimited divine beautiful form which brings glories to you, is greater than your true nature and that eliminates the fatigue of the beholder.
+- *unai ninaindhu eLgal thandha endhAy* – Oh the one who made me give up on worldly pleasures on meditating upon you! Also explained as – eLgal – attachment; AzhwAr saying – on mediating upon you my lord, you mesmerised me and made me become unconscious as said in periya thiruvandhAdhi 34 “*kAlAzhum nenjazhiyum kaNsuzhalum*” (legs become weak, heart becomes broken, eyes get dizzy)
+- *unnai enganam vidugEn* – Should I leave you because you have no generosity? Should I leave you because you cannot eliminate the hurdles? Should I leave you because you are not beautiful? After having engaged in you, is there any reason to leave you? Also explained as AzhwAr saying – Once I meditate upon you and have become detached from worldly pleasures, is there any reason to leave you?
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+Further, AzhwAr removes emperumAn‘s doubts,
 
-- *vaLLalE* – Oh most generous one who bestowed yourself to me
-  unconditionally!
-- *madhusUdhanA* – While you gave yourself to me, you removed the
-  hurdles which stop me from reaching you, just like you destroyed the
-  demon named madhu
-- *en maradhaga malaiyE* – you bestowed upon me your unlimited divine
-  beautiful form which brings glories to you, is greater than your true
-  nature and that eliminates the fatigue of the beholder.
-- *unai ninaindhu eLgal thandha endhAy* – Oh the one who made me give up
-  on worldly pleasures on meditating upon you! Also explained as – eLgal
-  – attachment;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying – on
-  mediating upon you my lord, you mesmerised me and made me become
-  unconscious as said in periya thiruvandhAdhi 34 “*kAlAzhum nenjazhiyum
-  kaNsuzhalum*” (legs become weak, heart becomes broken, eyes get dizzy)
-- *unnai enganam vidugEn* – Should I leave you because you have no
-  generosity? Should I leave you because you cannot eliminate the
-  hurdles? Should I leave you because you are not beautiful? After
-  having engaged in you, is there any reason to leave you? Also
-  explained as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  saying – Once I meditate upon you and have become detached from
-  worldly pleasures, is there any reason to leave you?
-
-Further, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) removes [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s doubts,
-
-- *veLLamE …* – having entered into your ocean-like auspicious qualities
-  in all directions, having immersed in them, singing with great love,
-  becoming prideful due to that and becoming greatly attached to you
-- *uLLa nOygaL ellAm thurandhu* – driving out all types of diseases such
-  as those which are experienced due to karma, those sufferings due to
-  separation from you, those sufferings due to considering myself
-  unworthy and leaving you etc.
-- *uyndhu* – having uplifted/revived myself as said in thaiththiriya
-  upanishath “*santhamEnam thathO vidhu:*” (they know him as existing
-  due to his having true knowledge)
+- *veLLamE …* – having entered into your ocean-like auspicious qualities in all directions, having immersed in them, singing with great love, becoming prideful due to that and becoming greatly attached to you
+- *uLLa nOygaL ellAm thurandhu* – driving out all types of diseases such as those which are experienced due to karma, those sufferings due to separation from you, those sufferings due to considering myself unworthy and leaving you etc.
+- *uyndhu* – having uplifted/revived myself as said in thaiththiriya upanishath “*santhamEnam thathO vidhu:*” (they know him as existing due to his having true knowledge)
 - *pOndhu* – being different from samsAris (materialistic people)
-- *irundhu* – being free from burden – Oh most generous! Oh destroyer of
-  madhu! How (Why) will I leave you?
+- *irundhu* – being free from burden – Oh most generous! Oh destroyer of madhu! How (Why) will I leave you?
 </details>
 </details>
 </details>

@@ -159,25 +159,25 @@ My soul, badly mixed up with matter, my thought, word and deed.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)**
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All the desire he has towards temples starting with thirumalai, is being shown by him towards my limbs and is not separating from me even for a moment; what an amazing state is his!”
+Eighth pAsuram. AzhwAr says “All the desire he has towards temples starting with thirumalai, is being shown by him towards my limbs and is not separating from me even for a moment; what an amazing state is his!”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,62 +214,31 @@ emperumAn, being the cause for all entities which are controlled by time, to acq
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thirumAlirunjOlai malai …* – emperumAn desired equally for thirumalai
-  in southern direction, thiruppARkadal and AzhwAr’s top-most limb; he
-  desired equally for SrIvaikuNtam, thirumalai in northern direction and
-  AzhwAr’s divine form.
-- *thirumAl vaigundham* – As said in Siva \[linga\] purANam “*vaikuNtE
-  thu parE lOkE SriyAsArdham jagath pathE*” (In the divine world of
-  vaikuNtam, vishNu is present with SrI mahAlakshmi, being served by
-  nithyasUris), the divine abode which matches the divine couple. Thus,
-  emperumAn showed all the desire he showed on the two thirumalais, para
-  (paramapadham) and vyUha (kshIrAbdhi) on AzhwAr’s divine form itself.
-- *aru …* – emperumAn desired equally for AzhwAr’s AthmA and mind,
-  speech and body. By the avadhAraNam (exclusivity in “E” in the end of
-  each word), it is explained that even in such desire/enjoyment,
-  emperumAn is enjoying continuously without any break, in no particular
-  sequence, assuming many forms like saubhari did.
-- *aru …* – AthmA is remaining as sentient for namesake, but since time
-  immemorial being united with achith (insentient, matter), he remained
-  as achith only. Since it is said as “aru”, on AthmA which is united
-  with achith which is difficult to cross over by anyone as said in [SrI
-  bhagavath gIthA 7-14](http://githa.koyil.org/index.php/7-14/) ‘*mama
-  mAyA dhurathyayA’* (it is difficult to crossover my primordial
-  matter).
-- *manamE vAkkE karumamE* – Previously, AzhwAr explained how emperumAn
-  desired for the whole body together; here AzhwAr is explaining how
-  emperumAn is desiring equally in each of the faculties.
-- *oru mA nodiyum piriyAn* – He will not separate even for a fraction of
-  a moment. He is not taking himself off from one limb to other and
-  enjoying it \[he is enjoying all of them at once\].
-- *en Uzhi mudhalvan oruvanE* – To enter me, he is remaining the
-  distinguished, cause of all entities which are under the control of
-  time. Just as during samhAram (annihilation) all the entities cannot
-  sustain without emperumAn, here emperumAn is unable to sustain without
-  AzhwAr’s divine body. sarvESvaran who has all chith and achith, both
-  in causal and effectual states, to be under his control, is now having
-  his sustenance under the control of my body.
-- *en Uzhi mudhalvan oruvanE!* – “This desirous person is known as
-  ISvaran! What a distinguished one!” says AzhwAr.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumAlirunjOlai malai …* – emperumAn desired equally for thirumalai in southern direction, thiruppARkadal and AzhwAr’s top-most limb; he desired equally for SrIvaikuNtam, thirumalai in northern direction and AzhwAr’s divine form.
+- *thirumAl vaigundham* – As said in Siva \[linga\] purANam “*vaikuNtE thu parE lOkE SriyAsArdham jagath pathE*” (In the divine world of vaikuNtam, vishNu is present with SrI mahAlakshmi, being served by nithyasUris), the divine abode which matches the divine couple. Thus, emperumAn showed all the desire he showed on the two thirumalais, para (paramapadham) and vyUha (kshIrAbdhi) on AzhwAr’s divine form itself.
+- *aru …* – emperumAn desired equally for AzhwAr’s AthmA and mind, speech and body. By the avadhAraNam (exclusivity in “E” in the end of each word), it is explained that even in such desire/enjoyment, emperumAn is enjoying continuously without any break, in no particular sequence, assuming many forms like saubhari did.
+- *aru …* – AthmA is remaining as sentient for namesake, but since time immemorial being united with achith (insentient, matter), he remained as achith only. Since it is said as “aru”, on AthmA which is united with achith which is difficult to cross over by anyone as said in SrI bhagavath gIthA 7-14 ‘*mama mAyA dhurathyayA’* (it is difficult to crossover my primordial matter).
+- *manamE vAkkE karumamE* – Previously, AzhwAr explained how emperumAn desired for the whole body together; here AzhwAr is explaining how emperumAn is desiring equally in each of the faculties.
+- *oru mA nodiyum piriyAn* – He will not separate even for a fraction of a moment. He is not taking himself off from one limb to other and enjoying it \[he is enjoying all of them at once\].
+- *en Uzhi mudhalvan oruvanE* – To enter me, he is remaining the distinguished, cause of all entities which are under the control of time. Just as during samhAram (annihilation) all the entities cannot sustain without emperumAn, here emperumAn is unable to sustain without AzhwAr’s divine body. sarvESvaran who has all chith and achith, both in causal and effectual states, to be under his control, is now having his sustenance under the control of my body.
+- *en Uzhi mudhalvan oruvanE!* – “This desirous person is known as ISvaran! What a distinguished one!” says AzhwAr.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All the desire he has towards temples starting with thirumalai, is being shown by him towards my limbs and is not separating from me even for a moment; what an amazing state is his!”
+Eighth pAsuram. AzhwAr says “All the desire he has towards temples starting with thirumalai, is being shown by him towards my limbs and is not separating from me even for a moment; what an amazing state is his!”
 
 *thirumAlirunjOlai malaiyE thiruppARkadalE en thalaiyE*  
 *thirumAl vaigundhamE thaN thiruvEngadamE enadhudalE  

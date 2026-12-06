@@ -73,69 +73,53 @@ In order to put through the proceedings contemplated by the Nāyakī in the prec
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-pirAtti ([parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)), who was firmly situated in engaging in madal, became too distressed to engage in madal;
+pirAtti (parAnguSa nAyaki), who was firmly situated in engaging in madal, became too distressed to engage in madal;
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth decad – this [pirAtti](http://acharyas.koyil.org/index.php/nammazhwar/), not engaging in madal, due to her inability, the night set out, and she became grieved in separation, as everything fell asleep, and all her relatives too being unable to bear her suffering, were sleeping, having lost their control over themselves, thinking about
+In the fourth decad – this pirAtti, not engaging in madal, due to her inability, the night set out, and she became grieved in separation, as everything fell asleep, and all her relatives too being unable to bear her suffering, were sleeping, having lost their control over themselves, thinking about
 
-- the endless night which appears to last for many eons and very dark
-  and not giving her opportunity to survive
+- the endless night which appears to last for many eons and very dark and not giving her opportunity to survive
 - the cruel sin which led to such suffering for her
-- purushOththaman (supreme lord) who will help her in such dire
-  situations
+- purushOththaman (supreme lord) who will help her in such dire situations
 - his qualities such as dhakshiNa (being courteous, helpful) etc
 
-and repeating these again and again, being greatly distressed since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) neither felt compassionate and blessed her nor he appeared and said “this is not apt” and condemned her; because of this she decided to finish herself but then realising emperumAn’s yOga nidhrA (meditation in milky ocean) where he resides thinking about the protection of the universe, and thinks “such emperumAn will not disregard seeing my distressed state” and survives.
+and repeating these again and again, being greatly distressed since emperumAn neither felt compassionate and blessed her nor he appeared and said “this is not apt” and condemned her; because of this she decided to finish herself but then realising emperumAn’s yOga nidhrA (meditation in milky ocean) where he resides thinking about the protection of the universe, and thinks “such emperumAn will not disregard seeing my distressed state” and survives.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the fourth decad – previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) due to his great desire to enjoy [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) , with great urge, set out to attain him even with his own efforts \[engaging in madal\], though the time is ripe for enjoying emperumAn, as he was not present, being greatly anguished, became incapable of doing anything and very grieved, being unable to handle the delay \[in his arrival\], highlights the following aspects which are reasons for his arrival and protection, \[while he was\] in such state:
+In the fourth decad – previously, AzhwAr due to his great desire to enjoy bhagavAn , with great urge, set out to attain him even with his own efforts \[engaging in madal\], though the time is ripe for enjoying emperumAn, as he was not present, being greatly anguished, became incapable of doing anything and very grieved, being unable to handle the delay \[in his arrival\], highlights the following aspects which are reasons for his arrival and protection, \[while he was\] in such state:
 
-1.  his actions which are done for the protection of all the worlds 2.  his humility which reveals his beautiful form 3.  his ability to eliminate unfavourable aspects 4.  his satisfaction of the newly acquired beautiful feature etc which
-    came out of having his desires fulfilled 5.  his having a divine form which is a favour in itself 6.  his having the tools to sustain her 7.  his having distinguished symbol, which creates desire \[in others to
-    see him\] 8.  his taking up arms for the protection of his devotees and
-    accomplishing the task that is required 9.  his great wealth 10. his acts which make one be exclusively exist for him
+1.  his actions which are done for the protection of all the worlds 2.  his humility which reveals his beautiful form 3.  his ability to eliminate unfavourable aspects 4.  his satisfaction of the newly acquired beautiful feature etc which came out of having his desires fulfilled 5.  his having a divine form which is a favour in itself 6.  his having the tools to sustain her 7.  his having distinguished symbol, which creates desire \[in others to see him\] 8.  his taking up arms for the protection of his devotees and accomplishing the task that is required 9.  his great wealth 10. his acts which make one be exclusively exist for him
 
-Meditating upon these aspects, AzhwAr thinks “[ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) with such nature, is not coming to protect this AthmA (me) in this situation; what is the method to protect this [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) \[I\] which is totally dependent on emperumAn that I cannot even kill myself?”; in this manner, AzhwAr explains his calling out, being unable to bear the delay, in the mood of a beloved woman (parAnguSa nAyaki) who is suffering in separation in the lengthy night time from his beloved man who is supreme lord himself.
+Meditating upon these aspects, AzhwAr thinks “ISvara with such nature, is not coming to protect this AthmA (me) in this situation; what is the method to protect this AthmA \[I\] which is totally dependent on emperumAn that I cannot even kill myself?”; in this manner, AzhwAr explains his calling out, being unable to bear the delay, in the mood of a beloved woman (parAnguSa nAyaki) who is suffering in separation in the lengthy night time from his beloved man who is supreme lord himself.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-Previously – it went along with great urge for [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) where she said “*nAdum iraikkavE – yAmadalUrndhum*“; but she lost all her strength \[as time passed by\] and engaging in madal became as difficult as attaining him; now, when one engages in madal, the picture of his/her beloved person should be drawn on the cloth; either [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) hid the sun as said in periyAzhwAr thirumozhi 4.1.8 “*AzhikoNdu aniRiravi maRaippa*” (hiding the sun with his sudharSana chakra, back then) or by divine arrangement, the sun set and the night arrived \[making it difficult to draw\] and it is not just the evening time but midnight when everything is fast asleep; as everyone irrespective of those who blame or those who give favourable advise to withdraw her from him, were sleeping and she was alone; at that time, she started meditating upon the qualities of purushOththama, who is the protector of all, and is of the nature of helping during total deluge; but such meditation during separation causes more anguish and she starts thinking to hang herself with the help of her own hair to kill herself and be saved \[by giving up her life, she no longer needs to undergo the pain of separation\].
+Previously – it went along with great urge for parAnguSa nAyaki where she said “*nAdum iraikkavE – yAmadalUrndhum*“; but she lost all her strength \[as time passed by\] and engaging in madal became as difficult as attaining him; now, when one engages in madal, the picture of his/her beloved person should be drawn on the cloth; either emperumAn hid the sun as said in periyAzhwAr thirumozhi 4.1.8 “*AzhikoNdu aniRiravi maRaippa*” (hiding the sun with his sudharSana chakra, back then) or by divine arrangement, the sun set and the night arrived \[making it difficult to draw\] and it is not just the evening time but midnight when everything is fast asleep; as everyone irrespective of those who blame or those who give favourable advise to withdraw her from him, were sleeping and she was alone; at that time, she started meditating upon the qualities of purushOththama, who is the protector of all, and is of the nature of helping during total deluge; but such meditation during separation causes more anguish and she starts thinking to hang herself with the help of her own hair to kill herself and be saved \[by giving up her life, she no longer needs to undergo the pain of separation\].
 
 \[Is there anyone who tried to commit suicide like this in separation? sIthAp pirAtti’s example is highlighted from SrI rAmAyaNam sundhara kANdam 28.25\] *vishaysa dhAthA* – Will we find any more generous person who will give this best material \[here, poison is considered good because it will help end her life\]? *mE* – Even if such generous person is there would he give it \[and end my agony\]? *SasthrasyavA* – Or is there any one who can give me a weapon that will finish me quickly unlike poison which may take some time to finish me? *vEsmani rAkshasasya* – In this town where rAvaNa kills me every day by keeping me separated from SrI rAma, is there anyone who will give me the tool for my mercy killing?
 
-As [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) becomes desirous of killing herself, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) reminds her “Since I am sarvarakshaka (protector of all), I have descended to thiruppARkadal (divine milky ocean) for the protection of all and have set to out to protect you, and you appear to be running out of patience”; she then thinks “as he is protector of all, he is destined to protect me, and it is I who am becoming impatient; should my protection naturally happen?” and having realised about his qualities, she sustains herself.
+As parAnguSa nAyaki becomes desirous of killing herself, emperumAn reminds her “Since I am sarvarakshaka (protector of all), I have descended to thiruppARkadal (divine milky ocean) for the protection of all and have set to out to protect you, and you appear to be running out of patience”; she then thinks “as he is protector of all, he is destined to protect me, and it is I who am becoming impatient; should my protection naturally happen?” and having realised about his qualities, she sustains herself.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-4-1-urellam-thunji/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-4-2-avi-kappar/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-4-3-niyum-pangallai/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-4-4-pen-pirandhar/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-4-5-ar-ennai/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-6-pin-ninra/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-7-kappar-ar/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-8-dheyvangal/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-9-venjudaril/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-10-ninruruginrene/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-11-uranguvan-pol/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

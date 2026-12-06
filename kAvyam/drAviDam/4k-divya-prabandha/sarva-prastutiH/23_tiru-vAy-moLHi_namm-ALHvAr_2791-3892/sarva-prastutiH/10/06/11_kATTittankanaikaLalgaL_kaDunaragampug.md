@@ -218,25 +218,24 @@ e
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “nithyasUris are the ones who can enjoy this decad”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “nithyasUris are the ones who can enjoy this decad”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,52 +267,31 @@ nammAzhwAr, the controller of beautiful AzhwArthirunagari, composed thousand pAs
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kAttith than kanai kazhalgaL* – Without any reason, emperumAn
-  manifested his divine form which reveals his svarUpa (true nature),
-  rUpa (forms), guNa (qualities), vibhUthi (wealth).
-- *kadu naragam pugal ozhiththa* – He fulfilled our desire as prayed in
-  thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate
-  this lowly life anymore).  For those who are wise, this samsAram is
-  the unbearable hell.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAttith than kanai kazhalgaL* – Without any reason, emperumAn manifested his divine form which reveals his svarUpa (true nature), rUpa (forms), guNa (qualities), vibhUthi (wealth).
+- *kadu naragam pugal ozhiththa* – He fulfilled our desire as prayed in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly life anymore).  For those who are wise, this samsAram is the unbearable hell.
 - *vaLam …* – AzhwAr who owns the beautiful AzhwArthirunagari.
-- *pAttAya …* – Hearing this decade among the thousand pAsurams which
-  are well mixed with music as said in SrI rAmAyaNam bAla kANdam 4.8
-  “*pAtyE gEyE cha madhuram*” (both words and music are sweet).
-- *ArAr vAnavargaL* – After hearing this, they \[nithyasUris\] will say
-  “recite again, recite again” and will never be satiated with what was
-  heard. Those who just weep and stammer being unable to reveal their
-  emotions after enjoying bhagavAn’s qualities, will not leave these
-  pAsurams after hearing them.
+- *pAttAya …* – Hearing this decade among the thousand pAsurams which are well mixed with music as said in SrI rAmAyaNam bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (both words and music are sweet).
+- *ArAr vAnavargaL* – After hearing this, they \[nithyasUris\] will say “recite again, recite again” and will never be satiated with what was heard. Those who just weep and stammer being unable to reveal their emotions after enjoying bhagavAn’s qualities, will not leave these pAsurams after hearing them.
 
 When asked “What is the reason for their ever unsatiated state? Is it due to experiencing his qualities such as simplicity?” AzhwAr says “No, it is because of being won over by these pAsurams”.
 
-- *sevikkiniya* – As said in SrI rAmAyaNam sundhara kANdam 31.1
-  “*samSravE madhuram vAkhyam*” (words which are sweet to hear), instead
-  of becoming sweet after entering through the ear and reaching the
-  heart, it is pleasing to the ear itself.
+- *sevikkiniya* – As said in SrI rAmAyaNam sundhara kANdam 31.1 “*samSravE madhuram vAkhyam*” (words which are sweet to hear), instead of becoming sweet after entering through the ear and reaching the heart, it is pleasing to the ear itself.
 
 When asked “What is the reason for that?” AzhwAr says,
 
-- *senjollE* – It is because the thoughts, speech and action are in
-  harmony. He himself said in thiruvAimozhi 6.5.11 “*sindhaiyAlum
-  sollAlum seygaiyinAlum dhEvapirAnaiyE*” (having attained him with the
-  three faculties viz mind, speech and body) and “*sendhamizh paththum*”
-  (this decad in the form of thamizh pAsurams which honestly reveal the
-  meanings) \[in the same pAsuram\].
+- *senjollE* – It is because the thoughts, speech and action are in harmony. He himself said in thiruvAimozhi 6.5.11 “*sindhaiyAlum sollAlum seygaiyinAlum dhEvapirAnaiyE*” (having attained him with the three faculties viz mind, speech and body) and “*sendhamizh paththum*” (this decad in the form of thamizh pAsurams which honestly reveal the meanings) \[in the same pAsuram\].
 </details>
 </details>
 </details>

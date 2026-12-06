@@ -169,25 +169,24 @@ The bright-eyed ‘Apsaras’, the sweet damsels in the upper regions, cast thei
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “dhEvasthrIs (celestial women) joyfully welcomed SrIvaishNavas and uttered blessings”.
+In the sixth pAsuram, AzhwAr says “dhEvasthrIs (celestial women) joyfully welcomed SrIvaishNavas and uttered blessings”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -221,53 +220,30 @@ As the vaidhikas offered all dharma, fragrant incense emitting nice fragrance sp
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vELviyuL maduththalum* – As the vaidhikas offered the results of
-  their yAgams, others engaged in burning fragrant incenses made of
-  eagle-wood trees etc.
-- *virai kamazh naRum pugai* – Very desirable incense due to being very
-  fragrant.
-- *kALangaL …* – As these SrIvaishNavas were accepting what was offered
-  by the vaidhikas and others, some others \[celestial persons\] started
-  playing wind instruments and right-curled conches.
-- *kalandhu engum isaiththanar* – They reverberated everywhere (While
-  there is sound, there must be those who are making the sound).
-- *AzhiyAn thamar* *– ANmingaL vAnagam* – They are praising the
-  SrIvaishNavas saying “You who are servitors of sarvESvaran, should
-  rule over this place”. Even emperumAn has his wealth for his devotees
-  as said in jithanthE sthOthram “*bhakthAnAm*” (everything is for your
-  devotees). They would ask “What stops you from ruling us?”
-- *vAL oN kaN …* –  The consorts of those dhEvathAs who perform the duty
-  of AdhivAhika (guiding in the path leading to paramapadham), blessed
-  the SrIvaishNavas. Just as mothers would give their cool glance
-  towards their children who are going away to far away lands,  these
-  dhEvasthrIs glanced at the SrIvaishNavas with their radiant, beautiful
-  eyes.
-- *magizhndhE* – They are not doing it as something ordained, just
-  because their husbands are honouring them. They are doing it with
-  affection. His (SrIvaishNava’s) great fortune is in being honoured by
-  those who are greater (due to being in higher worlds), after shedding
-  the body, while the same SrIvaishNava was insulted by much lower
-  persons due to his relationship with bhagavAn during his times in
-  material realm!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vELviyuL maduththalum* – As the vaidhikas offered the results of their yAgams, others engaged in burning fragrant incenses made of eagle-wood trees etc.
+- *virai kamazh naRum pugai* – Very desirable incense due to being very fragrant.
+- *kALangaL …* – As these SrIvaishNavas were accepting what was offered by the vaidhikas and others, some others \[celestial persons\] started playing wind instruments and right-curled conches.
+- *kalandhu engum isaiththanar* – They reverberated everywhere (While there is sound, there must be those who are making the sound).
+- *AzhiyAn thamar* *– ANmingaL vAnagam* – They are praising the SrIvaishNavas saying “You who are servitors of sarvESvaran, should rule over this place”. Even emperumAn has his wealth for his devotees as said in jithanthE sthOthram “*bhakthAnAm*” (everything is for your devotees). They would ask “What stops you from ruling us?”
+- *vAL oN kaN …* –  The consorts of those dhEvathAs who perform the duty of AdhivAhika (guiding in the path leading to paramapadham), blessed the SrIvaishNavas. Just as mothers would give their cool glance towards their children who are going away to far away lands,  these dhEvasthrIs glanced at the SrIvaishNavas with their radiant, beautiful eyes.
+- *magizhndhE* – They are not doing it as something ordained, just because their husbands are honouring them. They are doing it with affection. His (SrIvaishNava’s) great fortune is in being honoured by those who are greater (due to being in higher worlds), after shedding the body, while the same SrIvaishNava was insulted by much lower persons due to his relationship with bhagavAn during his times in material realm!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “dhEvasthrIs (celestial women) joyfully welcomed SrIvaishNavas and uttered blessings”.
+Sixth pAsuram. AzhwAr says “dhEvasthrIs (celestial women) joyfully welcomed SrIvaishNavas and uttered blessings”.
 
 *vELviyuL maduththalum virai kamazh naRum pugai*  
 *kALangaL valampuri kalandhengum isaiththanar  
@@ -309,8 +285,7 @@ As the vaidhikas offered all dharma, fragrant incense emitting nice fragrance sp
 आण्मिंगळ् वानगं आळियान्‌ तमर्‌ ऎन्ऱु  
 वाळॊण्‌ कण्‌ मडंदैयर्‌ वाळ् त्तिनर्‌ मगिळ् न्दे
 
-वैधिकुलु तम धर्मालनु अर्पिंचिन तरुवात, मंचि धूप सुगंधमुलु अन्नि चोट्ला व्यापिंप जेस्तारु. शंखालु मॊदलैन वायु वायिद्यालु ऊद बड्डायि; अंदमैन मॆरिसे कळ्ळु उन्न आ देव स्त्रीलु आनंदमुतो 
-“मीरु स्वर्गालनु एलालि” अनि तिरुवाळि उन्न सर्वेश्वरुनि दासुलनु आशीर्वदिस्तारु.
+वैधिकुलु तम धर्मालनु अर्पिंचिन तरुवात, मंचि धूप सुगंधमुलु अन्नि चोट्ला व्यापिंप जेस्तारु. शंखालु मॊदलैन वायु वायिद्यालु ऊद बड्डायि; अंदमैन मॆरिसे कळ्ळु उन्न आ देव स्त्रीलु आनंदमुतो “मीरु स्वर्गालनु एलालि” अनि तिरुवाळि उन्न सर्वेश्वरुनि दासुलनु आशीर्वदिस्तारु.
 </details>
 </details>
 </details>
