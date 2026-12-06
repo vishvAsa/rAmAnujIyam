@@ -10557,7 +10557,7 @@ por aquellos que **han escuchado** los Upaniṣads” (es decir, por aquellos qu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 जीवमात्रोपासकस्य अर्चिरादिगतिर्नास्तीति सिद्धम्।
 </details>

@@ -2881,7 +2881,7 @@ Por lo tanto, el qué **se ora** aquí
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 तथापि एवम् उपायत्वेन स्थातव्यम् इत्यपेक्षायाम् उपायान्तर-व्यवधानं विना अभिमत-फल-विशेषो दातव्य इति प्रार्थितं न स्यात् किम्।
 </details>

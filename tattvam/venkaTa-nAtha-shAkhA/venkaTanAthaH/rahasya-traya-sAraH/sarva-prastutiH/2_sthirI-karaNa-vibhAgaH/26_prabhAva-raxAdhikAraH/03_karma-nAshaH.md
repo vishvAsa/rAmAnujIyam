@@ -178,7 +178,7 @@ y **destruye** incluso aquellos pecados que **han comenzado** a **operar** (prar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 प्रारब्धान्यपि अभिभूय स्व-फलं दातुं समर्थां प्रपत्तिं कृतवते
 </details>

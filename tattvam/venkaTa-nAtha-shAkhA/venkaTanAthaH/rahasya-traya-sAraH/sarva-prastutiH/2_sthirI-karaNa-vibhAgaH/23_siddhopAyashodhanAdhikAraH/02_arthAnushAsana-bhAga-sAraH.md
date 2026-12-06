@@ -282,7 +282,7 @@ y el objetivo o objetivo final de la vida,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 मुमुक्षुर् भूत्वा स्वाधिकारानुरूपं कञ्चिद् उपाय-विशेषं परिगृह्य,
 </details>

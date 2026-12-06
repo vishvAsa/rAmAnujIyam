@@ -8247,7 +8247,7 @@ y como se **ha dicho** también en los versos tamiles, -
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 प्रपन्नस्य अन्तिमस्मृत्यादिषु निर्बन्धो नास्ति।
 </details>

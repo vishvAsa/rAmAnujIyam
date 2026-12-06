@@ -1410,7 +1410,7 @@ Y de nuevo:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 अस्मिन् युगे एतेषु प्रदेशेषु भागवत-परिगृहीतानि स्थलान्येव परिग्राह्याणि।
 </details>

@@ -301,7 +301,7 @@ Y de nuevo:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 इत्युक्तप्रकारेण प्रारब्धकर्मविशेषाधीनतया ईश्वरेण क्रियमाणेषु देहयात्रादिषु संक्षयरहितः सन्
 </details>

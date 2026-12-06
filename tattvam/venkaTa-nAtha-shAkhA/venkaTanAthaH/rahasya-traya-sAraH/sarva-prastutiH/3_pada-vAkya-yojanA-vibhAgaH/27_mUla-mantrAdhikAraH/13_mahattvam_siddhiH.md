@@ -2590,7 +2590,7 @@ El **desarrollo** imperfecto de las cualidades espirituales
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 अष्टैश्वर्यादीनामप्यप्राप्तिरुपेक्षया।
 </details>

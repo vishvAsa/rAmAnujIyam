@@ -763,7 +763,7 @@ uno **no puede adoptar** un upāya por su propia independencia.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 कथम् इति चेत् — स्व-रक्षणाय उपयुक्तानि वशीकरणानि शास्त्र-नियुक्तेन स्वेन अनुष्ठीयमानत्वात् रक्षायां स्वस्यापि कर्तृत्वे प्रतिभासमाने
 </details>

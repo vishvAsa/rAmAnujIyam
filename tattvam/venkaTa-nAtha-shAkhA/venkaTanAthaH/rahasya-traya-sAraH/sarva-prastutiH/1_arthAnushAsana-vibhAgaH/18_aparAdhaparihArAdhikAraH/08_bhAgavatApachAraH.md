@@ -5271,7 +5271,7 @@ Como **se ha dicho** en el Śloka:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 सामान्यविषयत्वेऽपि भागवतविषये अपराधः कैमुतिकन्यायेन सिद्धः।
 </details>

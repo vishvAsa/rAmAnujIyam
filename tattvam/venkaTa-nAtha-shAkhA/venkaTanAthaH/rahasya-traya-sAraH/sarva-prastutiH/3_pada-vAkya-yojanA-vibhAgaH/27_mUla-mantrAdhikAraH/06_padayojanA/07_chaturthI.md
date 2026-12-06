@@ -251,7 +251,7 @@ it may be thought that the fourth case is used because of the word namas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 तदा अस्याः चतुर्थ्याः प्रयोजनातिशयो नास्ति।
 </details>

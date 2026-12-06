@@ -2470,7 +2470,7 @@ de nuevo,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 "एऱाळुम् इऱैयोऩ्" इत्यत्रापि यथोक्तम् ।
 </details>
@@ -9464,7 +9464,7 @@ y por **quitarle** los males de la vida,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 अस्वतन्त्राणां मुक्तानां केनचिद् हेतुना आवृत्तिशङ्का किं न स्यादिति चेत् ।
 </details>

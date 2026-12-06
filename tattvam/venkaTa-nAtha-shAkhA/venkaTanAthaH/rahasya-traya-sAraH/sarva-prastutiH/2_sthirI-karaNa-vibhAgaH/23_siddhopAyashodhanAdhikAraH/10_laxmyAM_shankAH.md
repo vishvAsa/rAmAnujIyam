@@ -858,7 +858,7 @@ pero esa **adoración y servicio se deben** a ella y a su cónyuge, Nārāyaṇa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 अत्र शब्दे एकरूपे सति, स्वारस्ये बाधकाभावे च सति,
 </details>

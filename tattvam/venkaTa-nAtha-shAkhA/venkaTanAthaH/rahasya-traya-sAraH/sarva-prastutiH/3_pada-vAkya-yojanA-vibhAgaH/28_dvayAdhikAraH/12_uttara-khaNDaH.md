@@ -1960,7 +1960,7 @@ Aunque la palabra Śrī **usada** aquí **tiene** varios significados **como se 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>नीलमेघः (सं) (यान्त्रिक-पाठः)</summary>
+<details><summary>Gemini 4 Neon (सं)</summary>
 
 “श्रिञ् सेवायाम्” इति धातौ सेव्यत्वादीनि उक्त्वा कैङ्कर्य-प्रतिसम्बन्धित्व-परम्।
 </details>
