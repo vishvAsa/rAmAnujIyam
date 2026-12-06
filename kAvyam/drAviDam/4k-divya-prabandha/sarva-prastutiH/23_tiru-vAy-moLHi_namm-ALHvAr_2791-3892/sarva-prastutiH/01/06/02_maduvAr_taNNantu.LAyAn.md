@@ -1,7 +1,6 @@
 +++
 title = "०२ मदुवार् तण्णन्तुऴायान्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४७ - ०२</summary>
 
 मदुवार् तण्णन् दुऴायाऩ्  
@@ -247,5 +246,15 @@ Nammāḻvār in the previous stanza declared, ‘seeking no personal good, burn
 \(iii\) As Bādarāyaṇa (*Sage Vyāsa*) has pointed out in his ‘Brahma Sūtra,’[^sm_01_06_1] the Lord can be known only through the authority of the Vedas, as distinguished from Ocular and inferential knowledge. The Supreme Lord is revealed by the Vedas, as the first and foremost.
 
 [^sm_01_06_1]:  ‘lakṣmyā saha hṛśīkeśo devyā kāruṇya rūpayā’ (Śrī Pāñcarātra.)
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मतुवार् तण्णन् तुऴायाऩ् मुतुवेत मुतल्वऩुक्कु  
+ऎतुवेतु ऎऩ्पणि ऎऩ्ऩातु अतुवे आट्चॆय्युमीटे.  
+
+madhu vAr taNNam tuzhAyAn muzhu veda mudalvanukku edu Edu en paNi ennAdu aduvE AT-ceyyum IDE.
+
+"madhu vAr taN am tuzhAyAn, muzhu veda mudalvanukku edu paNi, Edu en paNi, ennAdaduvE AL Seyyum IDu – The qualification to perform kai'nkaryam to emperumAn who wears the beautiful, cool, honey-laden tuLasi garlands, and who is the One revealed by all the veda-s as the Supreme Deity, is to not even think in terms of "What is it that will serve as kai'nkaryam to Him? There is really nothing that I can do that will qualify as kai'nkaryam" etc." In the previous pASuram, AzhvAr indicated that there is no dravya niyamam – [[P173]] restriction on items to be used for His worship; in the current pASuram, he points out that there is no 'adhikAri niyamam' also – no restriction on who can worship Him. One need not think that because of His Supremacy – as identified by the tuLasI garland that is one of PerumAL's lakshaNa-s (distinguishing mark), that only the likes of nitya sUri-s are qualified to worship Him. Anyone is qualified to worship Him – He is a sulabhan – easy to access. svAmi DeSikan describes this guNam of BhagavAn sung in this pASuram as 'anihita vividha abhyarcanAt' – Because His worship (abhyarcanam) does not have to follow any set rules (it is aniyatam), and can be in varied forms as well (vividham). SrI PBA gives the explanation that BhagavAn can be worshiped in many different ways, without any restriction on who can perform the worship to Him – adhikAri niyamAdikaL illAda paDi pal vagai ArAdhana'ngaLum uDaiyavan. SrI UV's interpretation is that "the worship by the same person can be different because of 'deSa kAla bheda-s' – differences because of the time and place that one might find oneself in; so His ArAdhanam is aniyata – not strictly defined as one particular method only for a given individual; it can also differ because of different individuals' specific circumstances, other than deSam, kAlam etc., such as jAti (birth, race), guNa (aptitude) etc, and thus the worshp is vividha – of different kinds. Still they are all His worship. The instruction here is that one should stop finding excuses such as feeling that one is at too low a level to offer proper worship to the Supreme Deity, and instead, involve oneself whole-heartedly and with devotion in the worship of emperumAn. AzhvAr declares that the only qualification, and the true qualification needed for worshiping Him is to remove the thought about whether one is qualified or not – edu paNi, Edu en paNi ennAdu AL Seyyum IDu, and involve oneself in His kai'nkaryam with devotion.
 </details>
 </details>

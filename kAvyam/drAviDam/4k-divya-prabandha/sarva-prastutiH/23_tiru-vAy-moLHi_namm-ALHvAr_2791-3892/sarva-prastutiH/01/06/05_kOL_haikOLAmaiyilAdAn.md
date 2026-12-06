@@ -1,7 +1,6 @@
 +++
 title = "०५ कॊळ् हैकॊळामैयिलादान्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५० - ०५</summary>
 
 कॊळ्गैगॊ ळामैयि लादाऩ्  
@@ -217,5 +216,35 @@ In the above said context, if asked, ‘what is the inner meaning?’ The answer
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār presented to us the Lord as One, who would welcome to His benevolent fold every one, without distinction of high and low, seeking His protection. And now, we are told that the Lord is free from likes and dislikes and is, therefore, not prone to extend preferential treatment to some and be indifferent to others on the basis of their individual attainments, while enlisting them in His service. All that He looks for is whether these devotees arc steadfast in their devotion, true to their essential nature of being the objects of His sole enjoyment (ananya bhōgyatva) or merely seek from Him the fulfilment of their own personal desires, the odds and ends. While the latter class seeking the lesser fruits get what they want and also get parted from the Lord in the bargain, to the former class who stand rivetted to, and nestled, in Him, He is a veritable nectar of incomparable excellence, ever fresh and insatiable.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कॊळ्कै कॊळामै इलाताऩ् ऎळ्कल् इराकम् इलाताऩ्  
+विळ्कै विळ्ळामै विरुम्पि उळ्कलन्तार्क्कु ओरमुते.  
+
+koLgai koLAmai ilAdAn eLgal irAgam ilAdAn viLgai viLLAmai virumbi uL kalandArkku Or amudE.
+
+"BhagavAn does not discriminate between different persons when it comes to His antara'nga kai'nkaryam; He does not have love for one and lack of love for another; He only distinguishes between those who seek Him for some benefit and then move away from Him, and those who seek Him with steadfastness and never move away from Him; He is the insatiable Nectar to those who seek Him as their only goal."
+
+svAmi DeSikan describes the sukara bhajanatvam aspect sung in this pASuram through the words "sva vishaya niyateshu AdarAt" – virumbi uL kalandArkku Or amudE – To those who seek Him as their only goal, He makes Himself available as insatiable Nectar to them. SrImad TirukkuDandai ANDavan explains this as "tannaip payanAgak karudugiRa paramaikAntigaLiDam Adaravu uLLavan" – He is One who is attached to those who seek Him as their only benefit, and who do not seek any other benefit from other deities. SrI UV notes that the more the devotee is attached to Him, the more He is also attached to them. For the others who seek trivial pleasures, He bestows those pleasures to them and then [[P177]] moves away from them.
+
+AzhvAr is reflecting BhagavAn's words from the following giTA Slokam literally in his pASuram:
+
+समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः।  
+ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम्॥  
+samo'ham sarva bhUteshu na me dveshyo'sti na priyah ।  
+ye bhajanti tu mAm bhaktyA mayi te teshu cApyaham ॥ --(9.29)  
+
+"I consider all beings equal. There is none hateful or dear to Me. But those who worship Me with devotion abide in Me, and I do abide in them". Bhagavad RAmAnuja explains that the meaning is that BhagavAn does not accept anyone based on considerations such as birth, race, etc.; the only consideration is if the person has taken refuge in Him. The sukara bhajanatvam is reflected in His becoming subservient to the devotee who unequivocally seeks Him. Another bhagavad gIta Slokam that is relevant in this context is:
+
+तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।  
+ददामि बुद्धियोगं तं येन मामुपयान्ति ते॥  
+teshAm satata yuktAnAm bhajatAm prIti pUrvakam ।  
+dadAmi buddhi yogam tam yena mAm upayAnti te ॥ (10.10)  
+
+"To those who desire to be constantly united with Me and who worship Me with immense love, I lovingly grant that mental disposition by which they come to Me".
+
+[[P178]] In this tiruvAimozhi, earlier it has been pointed out that BhagavAn does not distinguish between the items that are used for His worship, as long as they are offered with devotion. In this pASuram, it is pointed out that BhagavAn does not distinguish between the worship of people based on birth etc. SrI UV notes that still one should follow the injunctions of the SAstra-s in performing the worship, and the meaning here is that BhagavAn accepts all of these offerings as equal when they are performed with devotion, and according to the SAstric injunctions.
 </details>
 </details>

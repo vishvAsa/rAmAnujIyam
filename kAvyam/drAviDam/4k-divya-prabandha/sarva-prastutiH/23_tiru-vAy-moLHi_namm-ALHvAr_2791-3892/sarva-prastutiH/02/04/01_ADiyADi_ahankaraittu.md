@@ -1,7 +1,6 @@
 +++
 title = "०१ आडियाडि अहङ्करैत्तु,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३४ - ०१</summary>
 
 आडियाडि यगम्गरैन्दु, इसै  
@@ -276,5 +275,19 @@ e
 Had He not once got on to the hip of the Āḻvār in the course of His ascent to the Āḻvār’s head? (1-9-4).
 
 \(iv\) Says the gnostic mother: “My daughter is indeed worried, over and over again, whether the Lord would help only Prahḻāda and not her. She has not, however, given up hopes as yet and that is why life is still sticking to her”. Face is the index of the mind and Parāṅkuṣa Nāyakī’s lingering hopes are reflected on her forehead.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आटियाटि अकम् करैन्तु इचै  
+पाटिप्पाटिक् कण्णीर् मल्कि, ऎङ्कुम्  
+नाटि नाटि नरचिङ्का ऎऩ्ऱु  
+वाटिवाटुम् इव्वाणुतले.  
+
+ADi ADi agam karaindu icai pADip pADik kaNNIr malgi, e'ngum nADi nADi narasi'ngA enRu vADi vADum iv-vAL nudalE.
+
+iv-vAL nudal agam karaindu icai pADip pADi ADi ADi kaNNIr malgi e'ngum nADi nADi narasi'ngA enRu vADi vADum – This daughter of mine with the bright forehead [indicative of her deep devotion to You] is unable to bear the separation from You, and is totally faded and spent because she has been spending all her time singing of You, is moving around hither and thither restlessly, shedding tears all the time because of her separation from You, and is calling out Your nAma 'nArasimha!' hoping that You will appear in front of her just as You did for prahlAda, and not having been blessed with Your appearance after all that, she is totally exhausted in body and mind, and is now unable to even move any more.
+
+SvAmi deshikan presents the key guNam sung in this pAsuram as 'prahlAdArthe nR^isimham' - nADi nADi narasi'ngA enRu - He who appeared as Lord nR^isimha for the sake of prahlAda. The idea is that BhagavAn will appear in any form desired by a true devotee, at any place designated by the devotee, and at the instant in which the devotee desires His appearance - that is His established fame - vyakta kIrti, as shown by the incidence of prahlAda. While the pAsuram reveals BhagavAn's guNam of being known to help the devotee who seeks Him with sincere devotion, it also shows the kind of intensity with which the devotee should be seeking Him; agam karaindu, kaNNir malgi, vADi vADum, etc., explicitly describe the depth of intensity of the devotion; the words 'ADi ADi', 'pADip pADi' etc., convey the state of despair in which the devotee searches all over aimlessly and calling out His name in all directions during the time when the devotee has not yet reached Him. For such a devotee, BhagavAn is always guaranteed to appear with certainty, as in the case of prahlAda.
 </details>
 </details>

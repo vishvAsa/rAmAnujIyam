@@ -1,7 +1,6 @@
 +++
 title = "+०८ ओडुम् पुळ्ळेऱि,"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,76 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
 गोपाद्यर्थं धृताद्रौ, श्रित-तनु-रसिके, वामनी-भाव-दृश्ये ।  
 सच्-चित्तानन्य-वृत्तौ, विभव-समतनौ, स्वायुधारूढ-हस्ते  
 नीचोच्च-ग्राह्य-पादे निरुपधिम् **ऋजुतां** नीर-वर्णे **जगाद** ॥ (1-8) 19
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P203]] tiruvAimozhi 1.8 - ODum puL
+
+सूरीणां स्वैर सेव्ये (1.8.1) स्वयम् अवतरति (1.8.2) क्षुद्र दिव्यैक नेत्रे (1.8.3)  
+गोपाद्यर्थं धृताद्रौ (1.8.4) श्रित-तनु-रसिके (1.8.5) वामनी-भाव-दृश्ये (1.8.6) ।  
+सत्-चित्त-अनन्य-वृत्तौ (1.8.7) विभव-सम-तनौ (1.8.8) स्वायुधारूढ-हस्ते (1.8.9)  
+नीचोच्च ग्राह्य-पादे (1.8.10) निरुपधिमृजुतां (1.8) नीर वर्णे जगाद ॥  
+
+sUrINAm svaira sevye (1.8.1) svayam avatarati (1.8.2)
+
+kshudra divyaika netre (1.8.3)
+
+gopAdyartham dhRtAdrau (1.8.4) Srita-tanu-rasike (1.8.5)
+
+vAmanI-bhAva-dRSye (1.8.6) ।  
+
+sat-citta-ananya-vRttau (1.8.7) vibhava-sama-tanau (1.8.8) svAyudhArUDha-haste (1.8.9)
+
+nIcocca grAhya-pAde (1.8.10) nirupadhimRjutAm (1.8) nIra varNe jagAda ॥  
+
+svAmi DeSikan captures the message of this tiruvAimozhi – "ODum puL" through the words "nirupadhimRjutAm" –One who is sincere in his associations with His devotees (nirupadhi means 'without any conceit'; Rju – one who is honest in his dealings, straightforward, Favorable). Another term that has been used by svAmi DeSikan to describe the gist of this tiruvAimozhi is "Arjavam", which is also the term that has been used almost unanimously by all pUrvAcArya-s; this occurs in dramiDopanishad sAram - "…suSIlam svArAdham [[P204]] sarasabhajanam svArjava guNam…" Arjavam means "consistency of behavior between thought, word and deed". When applied to BhagavAn, an example given is that when He moves with His devotee at the devotee's level (sauSIlyam), He does this not only at the external level, but He also simultaneously does not even have the feeling that He is moving with a person at a very low level. SrI PBA gives the example of Lord RAma's response to SUrpaNakhA when she asks Him who He is. Lord RAma could have just given her a brief reply without wasting time to explain to her who He is, but instead, He gives her a detailed and honest reply about who He is etc. VAlmIki uses the word 'Rju buddhitayA' – with honesty, truthfulness, to describe how RAma responds to her: "Rju buddhitayA sarvam AkhyAtum upacakrame".
+
+The word Rju has been used by ALavandAr in stotra ratnam (18) as one of the guNa-s of BhagavAn. svAmi DeSikan explains the term Rjuh in stotra ratna vyAkhyAnam as:
+
+आश्रितेषु मनोवाक् काय वृत्तीनाम् एकरूपतया कौटिल्य रहितः।  
+एतेन विश्वसनीयत्वं व्यज्यते। -  
+ASriteshu mano-vAk-kAya vRttInAm eka rUpatayA kauTilya rahitah ।  
+etena viSvasanIyatvam vyajyate । -  
+
+To His devotees, bhagAavAn's disposition in thought, word and deed are consistent with each other. This is a confirmation that He can be completely relied on. These are illustrated by BhagavAn's life in His incarnations. In his vyAkhyAnam for Slokam 18 of ALavandAr's stotra ratnam, svAmi DeSikan gives references to SrImad RAmAyaNam:
+
+न तु प्रतिज्ञां संश्रुत्य ब्राह्मणेभ्यो विशेषतः।  
+
+na tu pratij~nAm samSrutya brAhmaNebhyo viSeshatah (AraNya. 10.19) [[P205]] ASrita vatsalan - SrI Bhaktavatsalan of tiruninRavUr thanks: SrI ananth padmanabhan
+
+[[P206]] द्यौः पतेत् पृथिवी शीर्येत् हिमवान् शकली भवेत्।  
+शुष्येत् तोय निधिः कृष्णे न मे मोघं वचो भवेत्॥  
+dyauh patet pRthivI SIryet himavAn SakalI bhavet ।  
+Sushyet toya nidhih kRshNe! na me mogham vaco bhavet ।  
+
+Oh draupadI! The Earth may fall from its orbit; The land may shatter; the HimAlayA mountains may shatter to pieces; the seas may become dry without water; but My words will not be untrue".
+
+Lots of discussion and research are presented by vyAkhyAna-kartA-s on the meaning of the word 'Arjavam' as used here, and SrI UV has given a very detailed discussion on this topic in his tiruvAimozhi vyAkhyAnam. As a summary, a brief note is given below listing the different interpretations of the message of this tiruvAimozhi, without discussion: ARAyirap paDi – ASrita vAtsalyamAgiRa mahA guNattai uLLa paDiyE pESiRRu it-tiruvAimozhi – Extreme affection towards the devotee is revealed in this tiruvAimozhi as it is meant to be.
+
+SrImad TirukkuDandai ANDavan – ip–pattu guNa'ngaLAl avanuDaiya Arjava guNam (aiSvaryam) Sollap paTTadu – Through the ten guNa-s sung in the 10 pASuram-s of this tiruvAimozhi, BhagavAn's Arjava guNam (aiSvaryam – wealth, Supreme Lordship) is sung in this tiruvAimozhi.
+
+36-Ayirap paDi – trividha cetanarODum parimARum iDattil avargaL tan ninaivilE varum paDi paNNugai anRikkE, tannai avrgaLukku IDAga amaittup parimARum ennum av-vazhiyAlE ivanuDaiya Arjava guNam SollugiRAr. – BhagavAn's Arjava guNam is revealed in this tiruvAimozhi, by His bringing Himself to the level of the devotee rather than trying to get the devotee to His level.
+
+[[P207]] PeriyavAccAn PiLLai – RjuvAnavan (Rju – one who is honest in his dealings, straightforward. Favorable.)
+
+Ve'nkaTeSAcArya – emperumAniDattilE nirupAdhikamAna Arjavattai upapAdittu aruLinAr – BhagavAn's disposition to the devotee is one of utmost sincere association with the devotee at the level of the devotee (utmost sauSIlyam – not only in deed, but in thought as well.) PBA – Arjavam – RjuvAi irukkum tanmai. Mano vAk kAyam all in unison. ALavandAr's stotra ratnam also talks about this Rju guNam in the Slokam 'vaSI vadAnyah'. svAmi DeSikan in sAram refers to 'Arjava guNam' as the main emphasis of this tiruvAimozhi – "suSIlam svArAdham sarasabhajanam svArjava guNam…"
+
+R. Rangachari - He is ever truthful, this – His gracious nature – undeviating.
+
+In the concluding pASuram of this tiruvAimozhi – 1.8.11, NammAzhvAr describes emperumAn as 'nIr purai vaNNan' – One who has the complexion resembling water'. SrI PBA comments that the comparison of BhagavAn's complexion to water does not stop there, but extends to His guNam of molding Himself to the wishes of His devotees just as water lends itself to any shape that the container has – a reference to BhagavAn's Arjava guNam that is the subject of this tiruvAimozhi. SrI PBA gives a comparison of BhagavAn's guNas resembling water through a list of 21 points in his tiruvAimozhi vyAkhyAnam. The ten pASuram-s of this tiruvAimozhi thus sing the Arjava guNam of BhagavAn, supported by the following thoughts in each of the pASurams of this tiruvAimozhi: BhagavAn lends Himself for worship and kai'nkaryam by nitya sUri-s such as garuDan as they wish, without any constraint (1.8.1)
+
+He takes incarnations on His own with all His aiSvaryam intact and undiminished, and moves with the likes of us in His leelA vibhUti with the same Arjavam as He does in His nitya vibhUti (without distinction, at our level, in thought, word, and deed) (1.8.2)
+
+He has taken the arcA incarnation in triruVe'nkaTam just to be accessible to both the samsAri-s like us and to the nitya sUri-s at the same time (1.8.3) He bore the govardhana mountain tirelessly in order to protect the cows and the cowherds who sought His protection. (1.8.4)
+
+[[P216]] He mingles with great sincerity with the bodies of those who surrender to Him (1.8.5)
+
+He engages the devotee's soul in His kai'nkaryam by captivating the devotee through His beautiful incarnations such as His VAmana incarnation (1.8.6) He acts such that He makes His wishes coincide with His devotee's wishes. (1.8.7)
+
+He takes countless incarnations among all different species such as His VarAha incarnation, just to be accessible to all, and to attract everyone to His feet (1.8.8)
+
+He carries the divine conch and discus in His beautiful hands in all these incarnations, for protecting His devotees just as they would want (think Arjavam at the tiruvAimozhi level), and also to attract them to Him (1.8.9) He made His divine feet accessible to all without distinction of high and low levels of beings in His Trivikrama incarnation (1.8.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

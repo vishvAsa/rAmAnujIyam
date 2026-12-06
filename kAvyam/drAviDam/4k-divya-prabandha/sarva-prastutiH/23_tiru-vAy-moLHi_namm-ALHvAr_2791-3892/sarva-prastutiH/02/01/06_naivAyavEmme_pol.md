@@ -1,7 +1,6 @@
 +++
 title = "०६ नैवायवॆम्मे पोल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०६ - ०६</summary>
 
 नैवाय ऎम्मेबोल् नाण्मदिये नीयिन्नाळ्,  
@@ -227,5 +226,37 @@ Reclining on the serpent with its five hoods.
 \(i\) The Moon waxes and wanes because of its different phases, but Parāṅkuśa Nāyakī attributes the waning of the Moon and the resultant diminution of its brightness to a mental malady, on a par with her own.
 
 \(ii\) In her present state of mental depression, the Nāyakī is so sore with the Lord that she says that the Lord’s utterances should not be taken at their face value. No doubt, Śrī Rāma averred that his tongue shall never lie. Unfortunately, however, the Āḻvār reproaches the Lord as being double-tongued like the serpent on which He reclines. The serpent has a double-forked tongue in each of its hoods and here is a serpent with five hoods. And then, it was with His discus that the Lord covered the Sun and converted day into the illusory night; thus, the discus was a pawn in the game, an accomplice of the Lord for carrying out the strategy. If, as Śrī Rāma, the Lord scrupulously adhered to truth, as Śrī Kṛṣṇa, He would not mind swerving from it, if thereby He could do a good turn to His devotees. It could not, therefore, be said that the Lord was guilty of falsehood, merely sticking to the letter with academic zeal, without going into the spiritbehind His actions. The Lord is beneficial to His is devotees both ways, by adhering to the truth, as Śri Rāma did, and swerving from it, as Śrī Kṛṣṇa did. Nunipiḷḷai observed: “We seek shelter alike in Rāma’s truthfulness and Kṛṣṇa’s diplomacy (seeming falsehoods).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नैवाय ऎम्मेपोल् नाण्मतिये नी इन्नाळ्  
+मैवाऩ् इरुळकऱ्ऱाय् माऴान्तु तेम्पुतियाल्  
+[[P15]] ऐवायरवणैमेल् आऴिप्पॆरुमाऩार्  
+मॆय्वाचकम् केट्टुऩ् मॆय्नीर्मै तोऱ्ऱाये.  
+
+naivAya emmE pOl nAN madiyE! nI in-nAL mai vAn iruL agaRRAi mAzhAndu tEmbudiyAl ai-vAi aravaNai mEl Azhip perumAnAr mei vAcagam kETTu un mei nIrmai tORRAyE.
+
+nAN madiyE! nI in-nAL mai-vAn iruL agaRRAi; mAzhAndu tEmbudiyAl naivAya emmE pOl ai-vAi aravaNai mEl Azhip perumAnAr mei vAcagam kETTu un mei nIrmai tORRAyE – Oh moon who used to be full the other day! Today you don't have the power to remove the pitch-black darkness around, because you, just like us, have waned away by trusting the words of the One who reclines of the five-faced serpent AdiSeshan, and you have lost your attribute of being able to remove the darkness in the night.
+
+svAmi deshikan presents the gist of this pAsuram with words 'kArshya dainyAdi kR^ittvAt' - Separation from BhagavAn leads to emaciation and a sorrowful state (kArshyam - thinness, emaciation; dainyam - poor and pitiable condition, dejection, grief, sorrow) - mai vAn iruL agaRRAi mAzhAndu tEmbudiyAl (just like the waning moon that is losing its power to remove the darkness in the night, and looks pitiable).
+
+There is a shlokam in shrImad BhAgavatam that conveys the same message as the current pAsuram -
+
+त्वं यक्ष्मणा बलवताऽसि गृहीत इन्दो  
+क्षीणस्तमो न निजदीधितिभिः क्षिणोषि।  
+कच्चिन्मुकुन्दगदितानि यथा वयं त्वं  
+विस्मृत्य भोः स्थगितगीरुपलक्ष्यसे नः॥  
+
+tvaM yakShmaNA balavatA'si gR^ihIta indo
+
+kShINas-tamo na nija dIdhitibhiH kShiNoShi ।  
+
+kaccin mukunda gaditAni yathA vayaM tvaM
+
+vismR^itya bhoH sthagita gIr-upalakShyase naH ॥ --- bhAga 10.90.18  
+Meaning:  
+
+My dear moon, having contracted a severe case of some consumptive disease, you have become so emaciated that you are unable to dispel the darkness with your rays. Or is it that you appear [[P16]] dumbstruck because, like us, you cannot remember the encouraging promises mukunda once made to you?
 </details>
 </details>

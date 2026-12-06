@@ -1,7 +1,6 @@
 +++
 title = "०९ कमलक्कण्णनॆन् कण्णिनुळ्ळान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८७ - ०९</summary>
 
 कमलक्कण्णऩॆऩ्कण्णिऩुळ्ळाऩ्काण्बऩ् अवऩ्कण्गळाले,  
@@ -258,5 +257,19 @@ Nammāḻvār, in this stanza asseverates, ‘after being satisfied the presence
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord, hitherto not visible, could now be seen in all His grandeur and enjoyed by the Āḻvār, not only through his eyes but all his other senses as well. This was possible only due to the Lord’s redemptive grace, shed in super-abundance through His benevolent looks. Finding that the Āḻvār could assimilate this grand experience, the Lord next passed on to the Āḻvār’s forehead on the penultimate lap of His Journey to the Āḻvār’s crown.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कमलक्कण्णऩ् ऎऩ् कण्णिऩुळ्ळाऩ् काण्पऩ् अवऩ्कण्कळाले  
+अमलङ्कळाक विऴिक्कुम् ऐम्पुलऩुम् अवऩ् मुमूर्त्ति  
+कमलत्तयऩ् नम्पि तऩ्ऩैक् कण्णुतलाऩॊटुम्तोऱ्ऱि  
+अमलत् तॆय्वत्तोटु उलकमाक्कि ऎऩ्नॆऱ्ऱियुळाऩे.  
+
+kamalak kaNNan en kaNNiNuLLAn kANban avan kaNgaLAlE amala'ngaLAga vizhikkum aim-pulanum avan mUrti kamalattu ayan nambi tannait kaNNudalAnODum tORRi [[P229]] amalat daivattODu ulagamAkki en neRRiyuLAnE.
+
+"en neRRiyuLAnE - BhagavAn has now reached my forehead - He who created Sivan and brahmA and all the other deva-s entered into my eyes, and I see Him. By His divine sight on me, I have become completely pure, and all my indriya-s - all the senses - are now subservient to Him. And now He has taken residence in my forehead."
+
+svAmi DeSikan describes the union of BhagavAn with AzhvAr described in this pASuram as 'sthitam alika taTe' - (alikam - the forehead) - He who has taken residence in the forehead. Though in this pASuram, BhagavAn occupying AzhvAr's forehead is the union of BhagavAn with AzhvAr that is sung, there is mention again about BhagavAn entering AzhvAr's eyes (kamalak kaNNan en kaNNiNuLLAn - the subject of the previous pASuram), His giving AzhvAr the ability to see Him in person (kANban), and BhagavAn blessing AzhvAr with His kaTAksham (amala'ngaLAga vizhikkum). There is discussion about whether AzhvAr is having a yogic experience of seeing BhagavAn's tirumEni here, or whether he is actually seeing bhahavAn's tirumEni. The veda-s declare that He is beyond perception by human eyes - 'na mAmsa cakshubhir vIkshate tam', 'na cakshushA paSyati', etc. SrImad TirukkuDandai ANDavan comments that the veda-s just took an exception here - similar to BhagavAn giving the divine vision to arjuna that enabled him to see BhagavAn's viSva rUpam.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० कळ्वानॆम्मैयुम् एऴुलहुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२१ - १०</summary>
 
 कळ्वा ऎम्मैयु मेऴुलगुम्, निऩ्  
@@ -225,5 +224,21 @@ Like a thief, your greatness and to us for favours resort”.
 \(i\) The Celestials, including Rudra, with the white bull as bis mount, the four-headed Brahmā, Indra and others of that exalted band, seek various boons from Mahā Viṣṇu, the Supreme Lord, and their power to grant, in turn, the wishes of their votaries is thus derived from Him alone. And yet, they wish to tickle their vanity by making it appear that even the Supreme Lord seeks favour from them. It is noteworthy, Lord Kṛiṣṇa just tickled the vanity of Rudra when He sought from the latter that He be blessed with a son through His consort, Rukmiṇi. It is for this that the Lord has been referred to, in this stanza, as a thief.
 
 \(ii\) Divya Kavi (The poet, *par excellence*), Piḷḷai Perumāḻ Ayyangār exclaims: “Oh, Lord, what a paradox that you, from whom all things emanate, are dubbed a thief for having stolen butter! Actually, we are the thieves, who think and act as if we are our own, not realising that we belong to you, the rightful owner”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+‘कळ्वा ऎम्मैयुम् एऴुलकुम्, निऩ्  
+ऩुळ्ळे तोऱ्ऱिय इऱैवा!’ ऎऩ्ऱु  
+वॆळ्ळेऱऩ् नाऩ्मुकऩिन्तिरऩ् वाऩवर्  
+पुळ्ळूर्तिकऴल् पणिन्तेत्तु वरे.  
+
+'kaLvA! emmaiyum Ezh ulagum, nin uLLE tORRiya iRaiva!' enRu veL ERan nAnmugan indiran vAnavar puL Urdi kazhal paNindu EttuvarE.
+
+veL ERan nAnmugan indiran puL Urdi kazhal paNindu 'kaLvA! emmaiyum Ezh ulagum nin uLLE tORRiya iRaivA!' enRu Ettuvar – The one who has the white bull as his vehicle (rudra), the fourfaced brahmA (nAnmugan), indra the Chief of deva-s, and all other gods prostrate at the feet of the One who has garuDan as His vehicle (ViShNu), and praise Him by saying: "You are the Supreme Lord who created all of us as well as the worlds we live in, and You are the Cheat who goes around in Your incarnations, acting as if You are subservient to us, and thus cheat us of our position of servitude to You!"
+
+There are stories in purANa-s that we encounter, where BhagavAn in His incarnations, goes and prays to rudra and 'gets His wishes fulfilled'. He indeed puts on that show in His incarnations, as revealed by the likes of rudra in instances such as the bANAsura incident, the ghaNTAkarNa incident, etc. For those who still have doubt as to who the Supreme Deity is, AzhvAr reveals in this pAsuram that the same deities - rudra, brahmA, etc., whom some people mistakenly consider the supreme deities - declare loudly and clearly that they are not the supreme deities, and that Lord ViShNu is their Lord and the Supreme Deity. At least that should convince the otherwise mistaken folks, says AzhvAr.
+
+SvAmi deshikan captures the gist of this pAsuram with the words 'rudrAdi stutya lIlam' - He who puts on the leelA-s where He ends up being worshipped by rudra, brahmA, indra, etc., - veL ERan nAnmugan indiran vAnavar puL Urdi kazhal paNindu EttuvarE. The words 'nin uL tORRiya' reveal [[P35]] that He is the Cause of all including brahmA and rudra; 'iRaivA!' reveals that He is their Lord and the Supreme Deity, and 'Ettuvar' reveals that these are the very words of these deities themselves.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ मायनॆन्निञ्जिलुळ्ळान् मऱ्ऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८४ - ०६</summary>
 
 मायऩॆऩ्ऩॆञ्जिऩुळ्ळऩ् मऱ्ऱुम्यवर्क्कुम् अदुवे,  
@@ -274,5 +273,21 @@ Nammāḻvār, in this stanza adds, ‘the Lord Śrīman Nārāyaṇa is the sar
 \(ii\) Speaking about clarity and copfusion, precision and prevarication, in the above context, it is worth mentioning the following incident by way of illustrating that devotion and conviction go hand in hand and where devotion is wanting, there doubt, ignorance and bewilderment prevail.
 
 \(iii\) Among the many listeners of Śrī Parāśara Bhaṭṭar’s scintillating discourses, there was a learned Pandit whom Bhaṭṭar, however, treated with no more than the barest ordinary courtesy. On the other hand, there was an aged Śrī Vaiṣṇava without any academic learning, whom Bhaṭṭar received with great respect and attention. A third party who felt puzzled over this marked disparity in treatment, and that too, in the reverse order, reverently approached Bhaṭṭar and prayed for clarification. Bhaṭṭar coolly replied, “You may come tomorrow as usual and watch. The parties in question will also come and I will tell you what it is”. The morning came, the Pandit first came and paid obeisance to Bhaṭṭar who, however, received him as usual with ordinary politeness; the third party was also with them by now, when Bhaṭṭar asked the learned Pandit: “Whom have you settled in your mind as the ‘Paratattva’ (ultimate Truth)?” The Pandit went about it, in a ponderous manner, full of doubts and uncertainty, quoting certain texts in favour of the Supremacy of Brahmā (who is but the demi-urge, the appointed agent for creation), some in favour of the overlordship of the All-pervading Viṣṇu and some others, establishing the Sovereign sway of Rudra (the appointed agent for destruction). Ultimately, he wound up by betraying his helplessness that, in the face of these conflicting texts, it would not be possible to arrive at any conclusion. At this stage, the aforesaid elderly person also arrived. Receiving him with great reverence, Bhaṭṭar asked: “Pray, who to you is the Ultimate Truth?” Pat came the reply, with pin-point precision: “I know of none other than Lord Śrīman Nārāyaṇa, whom you discourse about, all these days; I also know of no other truth than what you preach to us daily, namely, Śrī Rāmānuja is my sole Saviour, the Means as well as the End of my salvation”. Turning to the questioner of the previous day (third party) Bhaṭṭar said “I do hope You are now convinced that my attention to the elderly person is not misplaced. Now say, to whom I should bend”. Need it be added that the questioner was fully satisfied?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मायऩ् ऎऩ्ऩॆञ्चिऩुळ्ळाऩ् मऱ्ऱुम् यवर्क्कुम् अःते  
+कायमुम् चीवऩुम् ताऩे कालुम् ऎरियुम् अवऩे  
+चेयऩ् अणियऩ्यवर्क्कुम् चिन्तैक्कुम् कोचरमल्लऩ्  
+तूयऩ् तुयक्कऩ् मयक्कऩ् ऎऩ्ऩुटैत् तोळिणैयाऩे.  
+
+mAyan en ne'njil uLLAn maRRum yavarkkum ahdE kAyamum Seevanum tAnE kAlum eriyum avanE SEyan aNiyan yavarkkum Sindaikkum gocaram allan tUyan tuyakkan mayakkan ennuDait tOLiNaiyAnE.
+
+"ennuDait tOLiNaiyAnE - He got on to my shoulders, just as He is seated on His garuDan. He who is both my body and my soul, He who is Himself the five great elements - air, fire, etc., He who is readily accessible to the devotee and at the same time beyond the remotest comprehension of the non-devotee, He who is bent upon being together with those who have surrendered to Him and therefore has made my mind long after Him - He has now occupied my two shoulders. Has this happened to anyone else?"
+
+svAmi DeSikan captures AzhvAr's anubhavam of bhagavad samSlesham - union with emperumAn, in this pASuram through the words 'bhuja Sikhara gatam' - He has climbed on to the top of my shoulders - ennuDait tOLiNaiyAnE - just as He is seated on garuDan.
+
+Just as we want to have physical contact with the object of our liking, BhagavAn is having physical contact with His devotee whom He likes immensely. tUyan - He who does not have any other objective except to be united with His [[P226]] devotee; tuyakkan - He who keeps always stirring up the mind of the devotee by showing His kalyANa guNa-s; mayakkan - He who mesmerizes the devotee through happiness of thoughts of Him. mAyan - He who is full of wondrous acts such as these; mAyan en ne'njin uLLAn - He who is on my chest; ennuDait tOLiNaiyAnE - has now climbed on to my shoulders; maRRum yavarkkum ahdE - AzhvAr exclaims: Has anyone else had this wonderful union with emperumAn!
 </details>
 </details>

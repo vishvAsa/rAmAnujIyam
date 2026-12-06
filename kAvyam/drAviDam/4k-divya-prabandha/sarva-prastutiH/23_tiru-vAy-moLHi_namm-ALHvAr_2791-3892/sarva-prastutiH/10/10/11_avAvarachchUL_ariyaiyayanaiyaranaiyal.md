@@ -1,7 +1,6 @@
 +++
 title = "११ अवावरच्चूळ् अरियैययनैयरनैयलऱ्ऱि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८९२ - ११</summary>
 
 अवावरच्चूळ् अरियैययनैयरनैयलऱ्ऱि  
@@ -994,5 +993,38 @@ In his inimitable diction, Aḻakiya Maṇavāḷa Perumāḷ Nāyaṉār descri
 (10-9): The Lord should have felt embarrassed by the rather inconvenient question put to Him by the Āḻvār, in the preceding decad. He, therefore, tried skilfully to tide over this unenviable situation, by bringing within the Āḻvār’s mental comprehension the entire panorama of his ascent to Heaven. The clouds and the oceans roared like an orchestra, heralding the Āḻvār’s ascent to Heaven and the inhabitants of all the seven islands, bestowed on him their choicest offerings. The sweet music and the fanfare of trumpets etc., from the land of the Kinnaras, Gandharvas and Garuḍas in the upper regions, hailing the Āḻvār’s ascent to Heaven, were made to fall on his ears; the chanks and bugles sounded all over, beautiful damsels with spear-shaped eyes sang in chorus the Āḻvār’s glory. The Maruth Gaṇas and Aṣṭa vasus kept chanting the laudatory hymns continually. The upward journey to Heaven through the exhilarating route, known as Arcirādi Gati, the propitiation of the Āḻvār by the Angels, *enroute*, the Āḻvār’s entry into Heaven and the grand ovation accorded to him by the denizens on the yonder side, his access to the gem-set hall, where Lord Mahāviṣṇu holds His ceremonial Durbar, duly conducted by the guides nominated for the purpose, and attainment of the Lord’s feet, all these were experienced mentally by the Āḻvār and voiced forth by him, *in the penultimate decad*, in an impersonal manner. He just depicts how, as a class, the devotees of the Supreme Lord, Śrīmān Nārāyaṇa are on their ascent to Heaven through this exalted route, exclusively ear-marked for them, greeted all along the route and received with special honours by the denizens of the upper regions, showering praises on the new-comers, so on and so forth.
 
 (10-10): It was indeed a rude jolt to the Āḻvār, who was shocked into a sense of stark reality, when he opened his eyes and found that all that exhilarating experience, expatiated on, by him in the preceding decad, was a mere mental comprehension and nothing more. Eaten up by the cruel pangs of frustration at that he is still lingering in the unenviable mesh of ‘prakṛti’ (matter), the Āḻvār voices forth his deep yearning with the utmost effort, like the full-throated call for relief from one engulfed by wild fire. Weighed down by a gnawing sense of guilt, the merciful Lord of remarkable tenderness of heart, felt even more depressed than the Āḻvār himself. And so, the Lord and His Divine Consort rushed down, mounted on Garuḍa, flying at supersonic speed. The Lord cut out the Āḻvār’s material contacts, *in toto*, and led him to the transcendental abode (Śrī vaikuṇṭam). There, in the high Heaven, the ultimate destination of the yearning soul, the Āḻvār entered the august gathering of the great devotees of Lord Vaikuṇṭanātha and mingled freely with them, the joyous intercourse with the holy band in that exalted land, pined for by him since long, thus becoming an accomplished fact. According to the Āḻvār’s own admission in the penultimate song of *this concluding decad*, the Lord’s love for him outgrew his own and made it dwindle down to naught. The Āḻvār’s love progressed, by stages, as one can perceive, going through the entire gamut of this grand hymnal and currently, it has attained its full stature (Parama Bhakti), outstripping all else, assuming supra-cosmic proportions, even to the extent of enveloping the Lord Himself. The Lord, however, forestalled the Āḻvār, enveloped his ‘avā’ (deep love) and thereby held him, in His sweet embrace. In the concluding stanza of this decad, which is also the grand finale of this great hymnal, the Āḻvār gives vent to his sense of completion and fulfilment, saying that he has reached the ultimate destination, all the impediments having been eradicated, root and branch. Thus ends the ‘Avāvilantāti’, a special species of prosody, charged with ‘Bhakti’, in which the closing word of each song is the opening word of the next one.
+</details>
+
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (उपसंहारः)</summary>
+
+इत्थं सेव्यं सुभोग्यं शुभसुभगतनुं सर्वभोग्यप्रकृष्टं  
+श्रेयस्तद्धेतुभूतं प्रपदनसुलभं स्वाश्रितानिष्टजिष्णुम् ।  
+भक्तच्छन्दानुरक्तं निरुपधिसुहृदं सत्पदव्यां सहायं  
+श्रीशं प्राह स्वसिद्धेः स्वयमिह करणं स्वप्रबन्धे शठारिः ॥ 125
+
+आद्ये स्वीयप्रबन्धे शठजिदभिदधे संसृतेर्दुस्सहत्वं  
+द्वैतीयीके स्वरूपाद्यखिलमथ हरेरन्वभूत्स्पष्टदृष्टम् ।  
+तार्तीयीके स्वकीयां भगवदनुभवे स्फोरयामास तीव्राम्  
+आशां तुर्ये यथेष्टं भगवदनुभवादाप मुक्तिं शठारिः ॥ 126
+
+श्रीमान्सीमातिलङ्घि स्थिरतरकरुणः सर्ववित्सर्वशक्तिः  
+स्वामी सर्वस्य जन्तोस्स्वचरणयुगळस्वीकृतास्माकभारः ।  
+किं नः कृत्यं स्वहेतोः किमिह न सुलभं का विपत्तिर्भवित्री  
+कस्यान्यस्याधमर्णा वयमिति विदुषामाह तुङ्गत्वमन्ते ॥ 127
+
+शास्त्रे देहातिरिक्तात्मनि तदधिपतौ तत्प्रसादाद्युपाये  
+तस्मान्निश्श्रेयसाप्तौ तदपचरणतोऽनन्ततापाभिभूते ।  
+तद्भक्तानां प्रभावे तदुपचेतनतः स्वान्तकालुष्यशान्तौ  
+सारं वेद्यं स्ववेदे सकलमकथयत्सानुकम्पः शठारिः ॥ 128
+
+इत्थं सत्सम्प्रदायक्रमसमधिगताशेषवर्णार्हवेद-  
+श्रद्धाशुद्धाशयानामघटयदनघं कौतुकं वेङ्कटेशः ।  
+सम्यक्त्वे तस्य साक्षाच्छठरिपुरथ वा सर्वसाक्षी स साक्षी  
+सावद्यत्वेऽपि सोढुं प्रभवति भजतामप्रकम्प्यानुकम्पः ॥ 129
+
+शोकः श्लोकत्वमभ्यागत इति नयतः शुद्धबोधार्णवोद्यत्-  
+नानाकल्लोलनाथानुभवरसपरीवाहतः श्राव्यवेदात् ।  
+वेदान्ताचार्यकश्रीबहुमतबहुविद्वेङ्कटेशोद्धृतेयं  
+रम्या तात्पर्यरत्नावलिरनघगुणा रञ्जनी रङ्गभर्तुः ॥ 130
 </details>
 </details>

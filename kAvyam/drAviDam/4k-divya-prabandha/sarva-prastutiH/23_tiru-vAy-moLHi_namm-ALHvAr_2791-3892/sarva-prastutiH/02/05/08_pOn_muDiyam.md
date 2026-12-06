@@ -1,7 +1,6 @@
 +++
 title = "०८ पॊन् मुडियम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५२ - ०८</summary>
 
 पॊऩ्मुडियम्बोरेऱ्ऱै यॆम्माऩैनाल्दडन्दोळ्,  
@@ -199,5 +198,21 @@ Better tell me how to laud (my Lord), ye worldlings voluble!
 \(i\) The Āḻvār says that it is beyond his capacity to describe the condescending love of One, so great, mingling with him, so low.
 
 \(ii\) The Lord’s crown and tulacī garland proclaim His sovereignty. If His glory is limitless, there is also no limit to the Āḻvār’s abjectness and yet He has chosen to mingle with the Āḻvār. By His deeds and traits, the Lord enthralled the Āḻvār who, however, finds that words are not adequate to describe his experience.. On the other hand, the worldlings revel in their own spheres and wax eloquent. The Āḻvār turns round and asks them how they could freely indulge in all that rhetoric, when he himself suffered from tardiness of expression, overawed.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पॊऩ्मुटियम् पोरेऱ्ऱै ऎम्माऩै नाल् तटन्तोळ्  
+तऩ् मुटिवॆऩ्ऱिलात तण्टुऴाय् मालैयऩै  
+ऎऩ् मुटिवुकाणाते ऎऩ्ऩुळ् कलन्ताऩै  
+चॊल्मुटिवु काणेऩ् नाऩ् चॊल्लुवतॆऩ् चॊल्लीरे.  
+
+[[P73]] pon muDi ampOrERRai emmAnai nAl taDam tOL tan muDivu onRillAda taN tuzhAi mAlaiyanai en muDivu kANAdE ennuL kalandAnai sol muDivu kANEn nAn solluvadu en sollIrE.
+
+I cannot describe through words the saushIlyam of my Lord who wears the beautiful golden crown on His head, who is invincible by anyone, with His four broad shoulders, and decorated with the cool and fragrant tuLasI garlands, and yet with all His greatness on one side, He chooses to mingle with me who is the lowliest of lowly beings, without the least hesitation, and enjoys every bit of this union with me.
+
+SvAmi deshikan describes the bhagavad guNam sung in the pAsuram as ‘durabhilapa rasam’ – He who gives delight beyond description to the devotee - ‘sol muDivu kANEn nAn’ (abhilapa – description; durabhilapa – beyond description).
+
+shrI UV points out that the idea conveyed here – that BhagavAn’s guNam, His beauty, His saushIyam, etc., are all beyond description through words – is the same thought that is expressed in the kenopaniShad mantra - ‘na vidmo na vijAnImo yathaitadanushiShyAt’ (1.3) - ‘We do not know Brahman fully as such. We are not aware how it can be taught’ (as it cannot be known by external or internal sense organ). The taittirIya upaniShad mantra – ‘yato vAco nivartante aprApya manasA saha’ also conveys the same thought.
 </details>
 </details>

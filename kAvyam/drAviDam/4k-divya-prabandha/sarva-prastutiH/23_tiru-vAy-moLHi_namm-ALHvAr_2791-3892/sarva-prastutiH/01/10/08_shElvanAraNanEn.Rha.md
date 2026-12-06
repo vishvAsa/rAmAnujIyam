@@ -1,7 +1,6 @@
 +++
 title = "०८ शॆल्वनारणनॆन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९७ - ०८</summary>
 
 सॆल्वनारण ऩॆऩ्ऱसॊल्गेट्टलुम्,  
@@ -248,5 +247,21 @@ Within the above stated situation, if asked, ‘what the Lord did after spiritua
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “How unworthy and unbecoming,” the Āḻvār rattled, “would be the union of one so vile and abject like me and the Supreme Lord, pure and exalted beyond words!” And so, he fled away and hid himself behind a ruined wall, in a remote corner, with little or no scope of hearing and talking about God-head. Thus he would forget all about God and, as a further precaution against possible detection and intrusion on his privacy, he even put a veil over his head. But what happened? A wayfarer, with a heavy headload, rested a while there, after unburdening himself. While discharging the load, he ejaculated ‘Śrīman Nārāyaṉa [Nārāyaṇa]’! in a relaxing mood. The moment this magic word struck the ears of the Āḻvār, he got himself transformed into the ecstatic state, described in this stanza, as above. The Saint was indeed most agreeably surprised that the Lord should shed on him His grace and affection in such super-abundance and reclaim him despite his determination to forget all about Him, for fear of tainting Him. Oh, what a grip the Lord has over His chosen subjects!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चॆल्व नारणऩॆऩ्ऱ चॊल् केट्टलुम्  
+मल्कुम् कण्पऩि नाटुवऩ् मायमे  
+अल्लुम् नऩ्पकलुम् इटैवीटिऩ्ऱि  
+नल्कि ऎऩ्ऩै विटाऩ् नम्पि नम्पिये.  
+
+Selva nAraNan enRa Sol kETTalum malgum kaN paNi nADuvan mAyamE allum nan pagalum iDai vIDinRi algi ennai viDAn nambi nambiyE.
+
+"Selva nAraNan enRa Sol kETTalum kaN pani malgum; nADuvan; mAyamE. nambi nal allum pagalum iDai vIDu inRi nambi nalgi ennai viDAn - My eyes fill with tears of joy the moment I hear the name SrIman nArAyaNan, and I keep seeking Him. BhagavAn who is overflowing with infinite kalyANa guNa-s is trying day and night without stopping, with great attachment to me, and with full confidence, to get me under His control."
+
+The word nambi occurs twice in the pASuram. The first nambi means 'paripUrNan' - One who is full in all respects; the second - 'nambiyE' means 'trusting'. Even when a devotee feels that he is too flawed and inferior to aspire for BhagavAn's feet, BhagavAn won't rest, and will ceaselessly hold on to that devotee and take Him to His feet.
+
+svAmi DeSikan captures the principal bhagavad guNam sung in this pASuram as 'nata jana satata SleshINam' - BhagavAn seeks His devotees and holds on to [[P248]] them without any let-up (nata jana - those who have bowed to Him, who have surrendered to Him; Slesha - clinging to, adhering to; satata - always, without interruption - allum naR-pagalum). SrI UV suggests the alternate pATham - pravaNa jana bhRSa SleshiNam' - (pravaNa - favorably disposed; bhRSa - intensely), which seems to give the same meaning.
 </details>
 </details>

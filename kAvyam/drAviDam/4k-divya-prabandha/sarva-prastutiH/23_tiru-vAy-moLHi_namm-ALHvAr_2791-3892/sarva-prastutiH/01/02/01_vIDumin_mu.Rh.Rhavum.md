@@ -1,7 +1,6 @@
 +++
 title = "०१ वीडुमिन् मुऱ्ऱवुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०२ - ०१</summary>
 
 वीडुमिऩ् मुऱ्ऱवुम्--वीडुसॆय्दु उम्मुयिर्  
@@ -270,5 +269,19 @@ The word, ‘surrender’ also refers to the mode of submission. That is, the Ā
 \(ii\) What is emphasised in this stanza is the sacrifice of the worldly appetites to the surpassing love and beauty of God, the supreme preference to God, as against the adulteration of the senses towards earthly disposition-
 
 If giving up has been mentioned first and surrender to the Lord next, one has to appreciate this sequence in the context of a child holding by the hand a live snake, and the elders around crying out: “*Drop it* down, *drop it* down, it is a snake!” Another example would be a passer-by, seeing a house on fire, exhorts the inmates of the house, “*Come out, come out*, your house is on fire”. The emphasis thus rests on that which is to be eschewed, it being obnoxious, the very antithesis of the Lord to whom we owe undivided allegiance.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वीटुमिऩ् मुऱ्ऱवुम् वीटुचॆय्तु उम्मुयिर्  
+वीटुटैयाऩिटै वीटुचॆय्म्मिऩे.  
+
+vIDumin muRRavum vIDu Seidu um uyir vIDu uDaiyAniDai vIDu SeimminE.
+
+muRRavum vIDu Seidu um uyir viDumin; vIDu Seidu, vIDu uDaiyAniDai vIDu iSaimin.
+
+The guNam identified by svAmi DeSikan is svAmivAt - Lordship over all. The phrase that reflects this guNa in the pASuram is "um uyir vIDu uDaiyAn iDai vIDu SeitiDumin" - surrender your AtmA to Him whose abode it is"; or, vIDu uDaiyAn iDai - surrender to Him who has SrI vaikunTham as His abode. AzhvAr also tells us how to surrender to Him - vIDumin muRRavum - give up attachment in everything else, and surrender to Him alone as the only Object to be attained.
+
+[[P77]] (Remember the guNa at the daSakam level, sarva yogyan (sarva saman, sarva ArAdhyan), as we go through each pASuram. vIDu or moksham is available equally to everyone, without distinction. BhagavAn is sarva-saman, and is available for everyone to surrender to. SrI UV refers us to the Upanishad vAkyam - sarvasya SaraNam suhRt - He considers anyone who surrenders to Him unconditionally as extremely dear to Him.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎळिवरु मियल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१४ - ०२</summary>
 
 ऎळिवरु मियल्विऩऩ् निलैवरम् पिलबल पिऱप्पाय्,  
@@ -336,5 +335,25 @@ If asked, ‘how the Lord’s qualities exist?’, the Āḻvār resolves it as,
 अळिवरु मरुळिनोडकत्तर्न प्रतन नमैन् ॥
 
 **ता॥** (सर्वेश्वरन सौलभ्यवन्नु स्मरिसि तावे चिर-काल [[नोपाविष्ट रागिद्द|मोहाविष्टरागिद्द]] शठारि-मुनिवररु पुनः प्रबुद्धरागि इल्लि परोपदेशव [[माडु तारॆ|माडुत्तारॆ]].) सर्वेश्वरनु तन्न सौलभ्यदिन्द नाना-प्रकारवाद अवतारगळन्नु माडुवाग ऒन्दु विधवाद स्थितिय नियतियू इल्लदवनागिद्दाग्यू आद्यन्तविल्लद परिपूर्ण-कल्याण-गुणगळुळ्ळवनागि [[दिव्यतॆयोनिधि यागि|दिव्य-तेजो-निधियागि]], यावागलू [[मोक्षानफलप्रदनागि|मोक्ष-ज्ञान-फल-प्रदनागि]] एकादश-स्थितियुळ्ळवनागियू चॆन्नागि प्रकाशिसुत्तिद्दानॆ. मत्तु सकल-लोकोपकारकवाद तन्न कृपा-गुणदिन्द आश्रितरिगॆ [[अरङ्गप्रियनागियू|अन्तरङ्ग-प्रियनागियू]], असाश्रितरिगॆ बाह्यनागियू (दुर्लभनागियू) इरुत्तानॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎळिवरुम् इयल्विऩऩ् निलैवरम् पिलपल पिऱप्पाय्  
+ऒळिवरु मुऴुनलम् मुतलिल केटिल वीटाम्  
+[[P95]] तॆळितरुम् निलैमैयतु ऒऴिविलऩ् मुऴुवतुम् इऱैयोऩ्  
+अळिवरुम् अरुळिऩोटु अकत्तऩऩ् पुऱत्तऩऩ् अमैन्ते.  
+
+eLivarum iyalvinan nilai varambu ila pala piRappAi oLi varum mazhu nalam mudal ila kEDu ila vIDAm teLi taru nilaimaiyadu ozhivilan muzhuvadum iRaiyOn aLivarum aruLinODu agattanan purattanan amarndE.
+
+"iRaiyOn eLivarum iyalvinan; nilai varambu ila pala piRappAi oLi varum mudal ila kEDu ila, muzhu nalam vIDAm teLi tarum adu nilaimai muzhuvadum ozhivilan, aLi varum aruLinODu amaindu agattanan purattanan" - BhagavAn is One who has saulabhyam as a natural guNam; This is evidenced by His taking different incarnations in different forms, while being in no way constrained by the limitations of any of these forms; on the other hand, He is of Infinite effulgence in these incarnations, endowed with Infinite Bliss, and bestows the ability for His devotees to enjoy Him fully (SrI vaikuNTham), and at the same time He is inaccessible to those who are not devoted to Him. svAmi DeSikan captures the primary guNa to be enjoyed in this pASuram through the phrase: "adhikatara guNa ananta divya avatArAt" - He is anantasulabhan as revealed by His taking many divine births, in many forms, with all His kalyANa guNa-s, and thus being easily accessible to everyone who desires to attain Him.
+
+pUrvAcArayas' anubhavam is that when NammAzhvAr sang His sulabhatvam in the previous pASuram by being tied to the mortar, AzhvAr lost consciousness because of His deep meditation in this extreme simplicity of emperumAn, and when he recovered after six months, he continued with his anubhavam of BhagavAn's sulabhatvam once again in pASuram 1.3.2, and now he sings about how BhagavAn makes Himself easily available to those who desire to attain Him through His divine incarnations.
+
+[[P96]] sulabhatvam is BhagavAn's nature - eLivarum iyalvinan. There is no constraint to the varNa in which He will take His incarnation; there is no constraint to the acts that He will perform during His incarnations; He will take His incarnations in human forms, or as fish, tortoise, or anything else that He chooses, but He will not be subject to any limitations of any kind in any of His incarnations - nilai varambu ila pala piRappu. The veda declares this as - ajAyamAno bahudhA vijAyate. In particular, He will bestow moksham to those who deserve it during these incarnations as well - as exemplified by His giving moksham to the maruda trees. He will show His viSva rUpam, and at the same time He will bend down and be a charioteer for His devotee. But His guNa of moksha pradatvam will never be away from Him - vIDu Am teLi tarum adu nilaimai muzhuvadum ozhivilan. Thus, BhagavAn is agattanan - antara'ngam or One Who is intimate to those who are devoted, and at the same time, purattanan - inaccessible to the others.
+
+SrI UV notes that His divine incarnations are of more benefit for the devotees than even His form in SrI vaikuNTham, in the sense that more of His kalyANa guNa-s are revealed for us to enjoy during His incarnations in our midst. This is the significance of the word adhika-tara in svAmi DeSikan's description of emperumAn's guNa for this pASuram - adhika-tara guNa ananta divya avatArAt.
+
+svAmi DeSikan sings the avatAra rahasyam (the six rahasya-s about BhagavAn's incarnations) of BhagavAn in Slokam 17 of his SaraNagati dIpikA. The explanation for this Slokam can be easily found in the bhakti list archives and www.sundarasimham.org (E-Book No.57) and other sources.
 </details>
 </details>

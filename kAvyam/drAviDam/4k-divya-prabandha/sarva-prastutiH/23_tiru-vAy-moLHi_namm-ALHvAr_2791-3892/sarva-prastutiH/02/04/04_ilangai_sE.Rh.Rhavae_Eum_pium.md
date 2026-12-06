@@ -1,7 +1,6 @@
 +++
 title = "०४ इलङ्गै सॆऱ्\u200cऱवऩे ऎऩ्ऩुम् पिऩ्ऩुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३७ - ०४</summary>
 
 इलङ्गै सॆऱ्‌ऱवऩे ऎऩ्ऩुम् पिऩ्ऩुम्  
@@ -202,5 +201,25 @@ Tears well up her eyes and badly upset, And stunned she stands, with joined palm
 > is worshipping You. I just don’t know what to do”.
 
 \(ii\) It is worth noting that, whatever be the mood and mode of speech of the Āḻvār, be he calm or agitated, his basic stance as the Lord’s sole servitor (Śeṣatva) remains quite *in tact*; in other words, his essential nature (svarūpa) does not undergo any modification. That is how reference is made to the Parāṅkuṣa Nāyakī’s worshipping posture even in such an extremely critical state of mental cogitation (see, in this connection, aphorism 119 of ‘Ācārya Hṛdayam’).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इलङ्कै चॆऱ्ऱवऩे ऎऩ्ऩुम्, पिऩ्ऩुम्  
+वलङ्कॊळ्पुळ्ळुयर्त्ताय् ऎऩ्ऩुम्, उळ्ळम्  
+मलङ्क वॆव्वुयिर्क्कुम्, कण्णीर् मिकक्  
+कलङ्किक् कैतॊऴुम् निऩ्ऱिवळे.  
+
+ila'nkai seRRavanE ennum, pinnum valam koL puL uyarttAi ennum, uLLam mala'nga vevvuyirkkum, kaNNIr migak kala'ngik kai tozhum ninRu ivaLE.
+
+'My daughter is crying out to You with hope, while breathing out hot air in her agony, recounting that You burnt the whole of la'nkA for the sake of sItA PirATTi. She is recounting Your riding with the powerful garuDan, with him being in Your flag as well. Tears are flowing out of her eyes as she is constantly thinking of You with folded hands'.
+
+svAmi deshikan chooses the phrase 'kShvelapratyarthi ketam'- (kShveda - venom, poison; [[P55]] pratyartha - to combat; pratyarthin - hostile, inimical; keta - mark, sign) - One who has garuDan, the remover of all poison, adorning His high-rising flag - 'valam koL puL uyarttAi'. It is not very clear what instance in BhagavAn's leelA-s is being referred to here by svAmi deshikan, when he refers to 'garuDan who removes all poison'. The meaning given by shrI Ve'nkaTEshAcArya, shrImad ANDavan, and Sri PBA are all consistent, and give the above meaning for the words 'kShevala pratyarthi ketam'.
+
+In his tAtparya ratnAvali vyAkhyAnam, shrI UV comments that the incident referred to is garuDan removing the poison from the nAgAstram that had bound Lord rAma when indrajit used the nAgAstram (the 'snake' astra) on Lord rAma during the battle. shrI UV notes that the guNam of vyasana nirasanam or removal of distress by BhagavAn is indicated by His appearing at the very instant as the 'garuDa dhvajan' (One with venom-removing garuDan in His flag) to provide help to His devotee.
+
+In his detailed vyAkhyAnam for this pAsuram, shrI UV makes the following comments: Even though the phrase "valam koL puL uyarttAi" does not pertain to rAmAvatAram (which is referenced by AzhvAr at the start of the pAsuram - 'ila'nkai seRRavanE'), it is used here with reference to instances such as the gajendra mokSham, the incident of His rescuing rukmiNi from shishupAlan, His rescuing of the many girls in narakAsuran's prisons, etc. In all of these cases, He came riding His garuDa vAhanam, though none of these involved the removal of poison etc. In rAmAvatAram itself, when rAma was bound by nAga pAsham by indrajit, garuDan came and released Him from the poison of the nAgAstram, and BhagavAn gave him the high position in His flag. It is said: garuDa dhvajAnusmaraNAt viSha vIryaM prashAmyati - 'meditation on the garuDa dhvaja of BhagavAn removes the power of the worst poison'. It is probably with this in mind that SvAmi deshikan describes the guNam to meditate on in this pAsuram as 'kShvelapratyarthi ketam' - One who has GaruDan who removes all poison adorning His high-rising flag.
+
+The sense in which BhagavAn's guNam is to be understood here is that He is One who helps His devotees in distress by hurrying in His garuDa who has the power to destroy His devotee’s enemies. shrI Rangachari has described this guNam of BhagavAn with the following words: "On His ensign is venom's antidote (garuDa) - assurance of security to the distressed". AzhvAr uses the word 'valam koL puL uyarttAi', where 'valam koL puL' refers to 'the strong and mighty garuDan'. He is both the vAhanam (vehicle) and flag for emperumAn. In pAsuram 1.4.1 (a'nciRaiya maDa nArAi pAsuram), AzhvAr refers to the role garuDan plays in BhagavAn's protection of His devotees - ve'nciRaip puL uyarttArkku, which is captured by svAmi deshikan as 'trANe baddha dhvajatvAt' - 'valam koL puL uyarttAi' – ve’nciRaip puL uyarttArkku - BhagavAn has raised His flag declaring that He will protect His devotee at all costs. It is the same idea [[P56]] that is conveyed here.
 </details>
 </details>

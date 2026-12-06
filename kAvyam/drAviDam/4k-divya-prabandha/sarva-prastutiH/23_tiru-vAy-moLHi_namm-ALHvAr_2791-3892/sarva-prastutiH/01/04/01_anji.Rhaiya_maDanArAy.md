@@ -1,7 +1,6 @@
 +++
 title = "०१ अञ्जिऱैय मडनाराय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२४ - ०१</summary>
 
 अञ्जिऱैय मडनाराय्। अळियत्ताय्। नीयुम्निऩ्  
@@ -377,5 +376,19 @@ The Commentator, to the utterance, ‘if you reach over and if per chance He put
 \(ii\) It may be noted that the help of the male stork is solicited through the female, following the imperative need for seeking the Lord through the good offices of the Divine Mother, the grand Intercessor between God and man.
 
 \(iii\) Putting the birds in prison should not be taken literally and, in fact, it is most unlikely that the Lord would ever do so, It would indeed be worse than putting them in the toughest prison if He just remained cold and indifferent and would not even look at them, an experience comparable with that of the Princes not getting fed when hunger pinches them.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अञ्चिऱैय मटनाराय्! अळियत्ताय्! नीयुम् निऩ्  
+अञ्चिऱैय चेवलुमाय् आवा ऎऩ्ऱु ऎऩक्करुळि  
+वॆञ्चिऱैप्पुळ्ळुयर्त्तार्क्कु ऎऩ् विटुतूताय्च् चॆऩ्ऱक्काल्  
+वऩ्चिऱैयिल् अवऩ्वैक्किल् वैप्पुण्टाल् ऎऩ्चॆय्युमो.  
+
+a'nciRaiya maDa nArAi! aLiyattAi! nIyum nin [[P111]] a'nciRaiya SevalumAi AvA enRu enakku aruLi Ve'nciRaip puL uyarttArkku en viDu tUdAi SenRakkAl van SiRaiyil avan vaikkil vaippu uNDAl en SeyyumO.
+
+am SiRaiya maDam nArAi! aLiyattAi! nIyum nin am SiRaiya SevalumAi 'Ah' 'Ah' enRu enakku aruLi, vem SiRai puL uyarttArkku en viDu tUDAi SenRakkAl, avan vaN SiRaiyil vaikkil vaippu uNDAl en Seyyum- "Oh she-crane with beautiful wings and with the modesty to fulfil my request! You with the bent of mind to show mercy! You, together with your male counterpart who has equally beautiful wings, should show pity on me, and go as my messenger to the Lord who has the garuDa in His flag, (and convey my longing from separation from Him); if that results in your being imprisoned by Him, there is nothing wrong in your gladly accepting that also."
+
+svAmi DeSikan identifies the principal guNa of BhagavAn sung in this pASuram through the words 'trANe baddha-dhvajatvAt' - vem SiRaip puL uyarttArkku - BhagavAn has raised His flag declaring that He will protect His devotee at all costs. In His flag, BhagavAn has garuDan who is violently dedicated to eliminating anyone who is opposed to Him, thereby protecting anyone who has sought refuge in Him. The underlying guNa is that BhagavAn will forgive all the sins of a devotee who surrenders to Him unconditionally. "vem SiRai" refers to the powerful wings of garuDan that will destroy anyone opposed to the Lord. ASrita duhkha nirasaneshu krUra paksha-s - those wings that are intensely powerful in destroying the sorrow of those who have sought refuge in Him. The different finer aspects of this pASuram are very beautiful to enjoy, but they are not covered here for the sake of brevity.
 </details>
 </details>

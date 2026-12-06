@@ -1,7 +1,6 @@
 +++
 title = "०३ ईडुमॆडुप्पुमिलीशन्, माडुविडादॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४८ - ०३</summary>
 
 ईडु मॆडुप्पुमि लीसऩ्  
@@ -248,5 +247,15 @@ In the above noted context, some devotee asked the Āḻvār, ‘since you are n
 \(i\) The Lord does not extend special favours by reason of one’s high parentage, calibre and conduct, nor does He give up those of low descent, meagre intellect and poor conduct. He is absolutely impartial. †Prahlāda and Vibhīṣaṇa of Asura and Rākṣasa clan, respectively, were among His beneficiaries. If the other Asuras and Rākṣasas came to grief the fault was not with the Lord. It is like a few persons falling, now and then, into the tank dug up for the common good of all and killing themselves.
 
 \(ii\) It is noteworthy that the Āḻvār stands rivetted to the Lord by word, deed and thought.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ईटुम् ऎटुप्पुम् इल् ईचऩ् माटु विटातु ऎऩ् मऩऩे  
+पाटुम् ऎऩ् ना अवऩ् पाटल् आटुम् ऎऩ् अङ्कम् अणङ्के.  
+
+[[P174]] IDum eDuppum il ISan mADu viDAdu en mananE pADum en nA avan pADal ADum en a'ngam aNa'ngE.
+
+"en manan IDum eDuppum il ISan mADu viDAdu; en nA avan pADal pADum; en a'ngam aNa'ngu ADum – My mind does not ever move away from the Lord who has the guNam that does not discriminate between people, such as favoring some people and ignoring some. My tongue will always keep singing His Glory. My body will keep dancing with joy thinking of Him. (aNa'ngu ADal = to be taken over by a deity, and then dancing under that influence)." svAmi DeSikan captures the guNam conveyed in this pASuram through the words 'alpa tushTeh' – Even if what we do towards His worship is alpam – meager, He becomes extremely pleased by accepting it - IDum eDuppum il en ISan – One who does not favor one thing while discarding another. All that AzhvAr does is sit in one place and devote his thought, word and deed on emperumAn, and AzhvAr is saying that with this 'meager offering', PerumAL is very pleased.
 </details>
 </details>

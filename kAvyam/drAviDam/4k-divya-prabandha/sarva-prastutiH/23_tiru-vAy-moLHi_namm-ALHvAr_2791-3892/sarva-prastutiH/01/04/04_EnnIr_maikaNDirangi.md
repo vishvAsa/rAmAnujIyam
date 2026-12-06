@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎन्नीर् मैकण्डिरङ्गि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२७ - ०४</summary>
 
 ऎऩ्नीर्मै कण्डिरङ्गि यिदुदगा तॆऩ्ऩाद  
@@ -289,5 +288,19 @@ Though the Commentator, after commending the Nāyakī’s sufferings as above, b
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When Sri Parāśara Bhaṭṭar was discoursing on this song, a Tamil Scholar contended that the expression, “having seen my plight”, in the first line (original text) should be ‘having heard of my plight’. His doubt was how, when they had already been locked in the joy of union, could God, one of the pair, see the signs of pain of the other, after separation. To this, Bhaṭṭar replied: “Don’t you know what the Tamil Savant Tiruvaḷḷuvar has said? The lady-love lay in tight embrace with her lover but, now and then, they got a little unlocked while turning on their sides; this slight distance between them was enough to make her lose the colour on her skin, a decolouration resulting from the gloom of separation! Again, in the poems of ‘*Kuṟuntokai*’ it has been said, whereever, wherever the lover touched, there, there, a flush of colour arose; wherever, wherever the touch had ceased, there, there, the colour sank. The scholar could at once realise that the message in question only reminds the Lord of what He had Himself noticed during His erstwhile union with Parāṅkuśa Nāyakī.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्नीर्मै कण्टिरङ्कि इतुतकातु ऎऩ्ऩात  
+ऎऩ्नीलमुकिल्वण्णऱ्कु ऎऩ् चॊल्लि याऩ् चॊल्लुकेऩो?  
+नऩ्ऩीर्मै इऩियवर् कण् तङ्कातॆऩ्ऱु ऒरुवाय्च्चॊल्  
+नऩ्ऩील मकऩ्ऱिल्काळ्! नल्कुतिरो नल्कीरो.  
+
+en nIrmai kaNDu ira'ngi idu tagAdu ennAda en nIla mugil vaNNarkku en Solli yAn SollugEnO nan nIrmai ini avarkaN ta'ngAdu enRu oru vAic-col nan nIla maganRilgAL nalgudirO- nalgIrO.
+
+en nIrmai kaNDu ira'ngi, idu tagAdu ennAda en nIla mugil vaNNarkku en Solli yAn SolluvEn- nal nIla maganRilgAL! nal nIrmai avarkaN ini ta'ngAdu enRu oru vAi Sol nalgudirO- nalgIrO- "He has personally witnessed my condition in the state of separation, and still He does not realize that I do not deserve to be left in this state. What is it about my condition that my Lord with the hue of the water-laden dark clouds does not know, for me to communicate that condition through a messenger - Oh blue-colored maganRil birds! (krau'nca pakshi - a kind of water-bird, the male and female of which never live separated). Will you, or will you not, communicate to Him without any hesitation that a good jIvan (one that is totally dedicated to Him) will not live if it is [[P115]] separated from its Lord?"
+
+svAmi DeSikan captures the principal guNam of emperumAn brought out in this pASuram through the phrase "timyan-megha-svabhAvAt" - He who has the nature of water-laden clouds - en nIrmai kaNDu ira'ngi. The root is: 'tima' "ArdrI-bhAve" - to become wet. SrI UV explains that the dark water-laden cloud will not desist from showering its waters for the benefit of everyone (ellArkkum peyyum mazhai); so also, BhagavAn is bound to forgive the sins of His devotees (The only delay is because the messenger has not gone and delivered the message!). SrI UV brings out the importance of the AcAryan for attaining Him, by pointing out that for the rain to shower, the assistance of the wind is needed; so also, the messenger (read AcArya) is needed for BhagavAn to shower His mercy.
 </details>
 </details>

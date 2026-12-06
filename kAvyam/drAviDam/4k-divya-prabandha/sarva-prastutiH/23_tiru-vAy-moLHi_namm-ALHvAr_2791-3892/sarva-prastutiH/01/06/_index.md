@@ -1,7 +1,6 @@
 +++
 title = "+०६ परिवदिलीशनैप्पाडि,"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,62 @@ title = "+०६ परिवदिलीशनैप्पाडि,"
 प्रह्वा-वर्ज्येश-भावात्, स्व-विषय-नियतेष्व् आदरात्, स्वादु-भूम्ना ।  
 पादासक्त-प्रसत्तेः+++(←सद्)+++, सकृद्-उपचेतने मोक्षणाद् धर्मसौस्थ्यात्  
 क्षिप्र-क्षिप्ताहितत्वात् सु-कर-भजनतां **माधवस्याभ्यधत्त** ॥ (1-6) 17
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P168]] tiruvAimozhi 1.6 - parivatil
+
+अक्रीतैः अर्च्य भावात् (1.6.1) अनिहित विविधाभ्यर्चनात् (1.6.2) अल्प-तुष्टेः (1.6.3)  
+प्रह्व आवर्ज्य ईश भावात् (1.6.4) स्व विषय नियतेषु आदरात् (1.6.5)  
+स्वादु भूम्ना (1.6.6) ।  
+पाद आसक्त प्रसक्तेः (1.6.7) सकृद् उपसदने मोक्षणात् (1.6.8)  
+धर्म सौस्थ्यात् (1.6.9)  
+क्षिप्र क्षिप्त अहितत्वात् (1.6.10) सुकर भजनतां माधवस्याभ्यदत्त (1.6) ॥  
+
+akrItair-arcya bhAvAt (1.6.1) anihita vividhAbhyarcanAt (1.6.2) alpa-tushTeh (1.6.3)
+
+prahva Avarjya ISa bhAvAt (1.6.4) sva-vishaya niyateshu AdarAt (1.6.5)
+
+svAdu-bhUmnA (1.6.6) ।  
+
+pAda Asakta-prasakteh (1.6.7) sakRd-upasadane mokshaNAt (1.6.8) dharma-sausthyAt (1.6.9)
+
+kshipra kshipta ahitatvAt (1.6.10) sukara bhajanatAm madhavasya -
+
+abhyadatta (1.6) ॥  
+
+The central theme of all the pASuram-s in this tiruvAimozhi is identified by svAmi DeSikan as 'the ease with which mAdhavan can be worshiped'. This is [[P169]] captured in the last half of the last line in the above Slokam – sukara bhajanatAm mAdhavasya abhyadatta.
+
+For ease of understanding, I am giving here the summary of this Slokam as given by SrI R. Ra'ngAchAri in English: No need to buy anything to adore Him - Water, herb, leaf or flower will do; (1.6.1)
+
+Yes, no prescribed ritual too – one can cherish Him in his own way; (1.6.2) Strange, He is pleased with ever so little! (1.6.3)
+
+He is the Master charmed by our good feeling! (1.6.4)
+
+To those who are lost in Him, He is all support! (1.6.5)
+
+His greatness is ambrosia – sweet! (1.6.6)
+
+To the devotees who adore His feet, He is passing dear; (1.6.7) Let them but once cherish Him, Salvation is sure for them! (1.6.8) He is rooted in dharma and is its fruit as well! (1.6.9)
+
+In an instant, He would wipe out clear all our sins; (1.6.10) So, mAdhava (the Lord of SrI) is most easy to adore. (1.6) The first 10 lines capture the thoughts identified by svAmi DeSikan for the first 10 pASuram-s of this tiruvAimozhi, and the 11th line is the sAram of this tiruvAimozhi as a whole.
+
+In his bhagavad vishaya sAram, SrImad TirukuDanthai ANDavan notes that through these pASuram-s, AzhvAr points out that for BhagavAn's worship, there is no constraint of materials, no constraint on time, no constraint on who has the right to worship Him, no constraint on tools, etc. ALavandAr's stotra [[P170]] ratnam-28, which is referenced in the next section, emphasizes the same points – kadA'pi, kenacit, yathA tathA vA'pi, etc.
+
+Thus, the ten Sloka-s of this tiruvAimozhi point to the ease with which He can be worshiped: There is no need to expend any money or other wealth on acquiring materials to worship Him – He can be worshiped with mere water, freely available [[P186]] flowers, etc. (1.6.1)
+
+Anyone can worship Him without distinction of varNa-s, using the different ways available as prescribed in the SAstra-s (1.6.2)
+
+He becomes pleased with any sincere offering, without distinguishing between the level of the people who are making the offering, or the value of the object that is offered (1.6.3)
+
+He becomes subservient to those who become subservient to Him (1.6.4) To those who seek Him as their only goal, He makes Himself available as insatiable Nectar to them (1.6.5)
+
+He is sweet as a result of the abundance of auspicious qualities (1.6.6) Meditating on His divya caritram will help one cross the ocean of this samsAra very easily (1.6.7)
+
+He will bestow moksham on anyone who surrenders at His feet just once (1.6.8)
+
+He will remove the effect of all our karma-s because of His association with MahA LakshmI who is karuNA incarnate, when we surrender to Him (1.6.9) He will remove the effects of our karma-s in a fraction of a moment when we surrender to Him unconditionally (1.6.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

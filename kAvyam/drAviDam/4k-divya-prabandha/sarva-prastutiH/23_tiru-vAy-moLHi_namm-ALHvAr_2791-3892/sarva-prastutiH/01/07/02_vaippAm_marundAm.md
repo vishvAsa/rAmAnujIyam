@@ -1,7 +1,6 @@
 +++
 title = "०२ वैप्पाम् मरुन्दाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५८ - ०२</summary>
 
 वैप्पाम्मरुन्दा मडियरै, वल्विऩैत्  
@@ -298,5 +297,21 @@ The Lord Kṛṣṇa’s butter thefts etc., have shaken the city already. When 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Having decried and detested, in the preceding stanza, the ‘*Kevalas*’ seeking from the gracious Lord the inferior stature of *Kaivalya*, the Āḻvār now depicts the Lord in relation to those who seek Him as the goal, to the exclusion of everything else. Towering above all, beyond speech and comprehension, He still condescended to come down here as Gopālakṛṣṇa, of amazing simplicity.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वैप्पाम्मरुन्ताम् अटियरै वल्विऩैत्  
+तुप्पाम् पुलऩैन्तुम् तुञ्चक्कॊटाऩ् अवऩ्  
+ऎप्पाल् यवर्क्कुम् नलत्तालुयर्न्तुयर्न्तु  
+[[P190]] अप्पालवऩ् ऎङ्कळ् आयर्क्कॊऴुन्ते.  
+
+vaippAm marundAm aDiyarai val vinait tuppAm pulan aindum tu'njak koDAn avan eppAl evarkkum nalattAl uyarndu uyarndu appAl avan e'ngaL Ayar kozhundE.
+
+nalattAl eppAl evarkkum uyarndu uyarndu appAl avan – BhagavAn, in the joy that He bestows on His devotees, is far, far above anything that is known (as described in Ananda valli – ucchritocchritan), and is also beyond our reach (vA'ng manasA agocaran – yato vAco nivartante aprApya mansA saha…). e'ngaL Ayar kozhundu – However, for the sake of the ananya prayojana-s among us (those who seek nothing except Him as the only desired goal), He has taken birth as the Chief among the cowherds.
+
+avan – That sarveSvaran, val vinait tuppAm pulan aindu tu'njak koDAn – will not let the five senses that are skilled in inducing one into bad karma-s destroy His devotee (tuppu – skill, sAmarthyam; tu'nja – naSikka, to destroy); marundAm – (Thus) He is the Medicine for the disease of samsAra (He is the upAyam – means to attain Him); vaippAm – He is also the Treasure (He is also the final goal to be attained). When BhagavAn is held in one's mind like a treasure (vaippu), He will act as the medicine (marundu) that prevents the indriya-s from going in their own uncontrolled way and sinking the person in deep karma.
+
+svAmi DeSikan describes the aspect sung in this pASuram in support of BhagavAn's 'sevanam' being 'svAdu' - "worship being sweet – a source of delight" through the words "agha Samana nidheh" – BhagavAn is the Wealth [[P191]] that removes all the blemishes in us (agha – blemish; Samana – removal, destruction; nidhi – wealth) – avan val vinait tuppAm pulan aindu tu'njak koDAn marundAm vaippAm. The detailed meaning for the pASuram given in the previous paragraph clearly provides the basis for svAmi DeSikan's choice of the guNa sung in the pASuram - "agha Samana nidhi". Because BhagavAn destroys all the effects of karma-s caused by the effect of indriya-s of His devotees, worship of BhagavAn is svAdu or the most delicious.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० आणल्लन् पॆण्णल्लन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५४ - १०</summary>
 
 आणल्लऩ्पॆण्णल्लऩ् अल्ला अलियुमल्लऩ्,  
@@ -213,5 +212,44 @@ The form the devout desire while unto others He is just inaccessible.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In Ṛg Veda, ‘Āraṇyaka’, the Lord is said, to be quite apart, that is, different from the rest. Therefore it is, the Āḻvār says that He is neither male nor female, nor the ‘in-between’. A Tamil Pundit, who was listening to Śrī Parāśara Bhaṭṭar’s discourse on this song, observed that it smacked of the doctrine of nothingness (Śūnya), as the Lord could not be brought under any of the three known categories of beings. But the learned discourser pointed out that, in this song, the Lord has not been referred to, in the neuter gender but described only in the masculine gender, as a male, who is, however, very different from other males and hence not the male, we know of.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आणल्लऩ् पॆण्णल्लऩ् अल्ला अलियुमल्लऩ्  
+काणलुमाकाऩ् उळऩल्लऩ् इल्लैयल्लऩ्  
+पेणुङ्काल् पेणुमुरुवाकुम् अल्लऩुमाम्  
+कोणै पॆरितुटैत्तु ऎम्पॆम्माऩैक्कूऱुतले.  
+
+AN allan peN allan allA aliyum allan kANalum AgAn uLan allan illai allan pENumkAl pENum uruvAgum allanumAm kONai peridu uDaittu em-pemmAnaik kUrudalE.
+
+My Lord is not like the males in all the worlds, nor like any woman, nor an enuch. He is of easy access to a believer, and impossible to access for a non-believer. He takes whatever form a [[P75]] believer wants Him to take, but at the same time, He is not One, Who can be said to have that as His form. In short, my Lord is beyond any description in a straightforward way. SvAmi deshikan captures the spirit of this pAsuram with the words ‘vishva vyAvR^itti citram’ – ‘He who is of a wonderful appearance that is unlike anything else that exists in all the worlds’ (vyAvR^itti - exclusion, distinction, removal, difference). Recall that the guNam at the dashakam level is ‘vraja yuvati gaNakhyAta nItyA anvabhu~Nkta - (vraja yuvati gaNAH – the gathering of cowherd girls; khyAta nItyA – by the same rule, in the same way; anvabhu~Nnkta – rejoiced, felt immense pleasure) – AzhvAr felt happy the same way the cowherd girls felt happy because kR^iShNa was happy by associating with them. In the current pAsuram, AzhvAr sings the exceptional beauty in form and in guNa-s that is natural to BhagavAn, and this is a natural result of His happiness in uniting with His devotee.
+
+Several supports are given from the shruti-s that convey the point that BhagavAn is beyond description, which is what AzhvAr is conveying in this pAsuram.
+
+न भूतसङœघ संस्थानो देहोऽस्य परमात्मनः  
+
+na bhUta san’gha saMmsthAno deho'sya paramAtmanaH ---mahAbhArata - shAnti parva 206-60 His body is not made up of the combination of elements like earth, water, etc. etc.
+
+नैनं वाचा स्त्रियं ब्रुवन्। नैनमस्त्रीपुमान्ब्रुवन्। पुमांसं न ब्रुवन्नेनम्। वदन्वदति कश्चन।  
+अ इति ब्रह्म।  
+nainaM vAcA striyaM bruvan । nainam astrI pumAn bruvan ।  
+pumAMsaM na bruvan na enam । vadan vadati kashcana ।  
+a iti brahma । ---R^ig veda AraNyaka 2.2  
+
+‘One who tries to explain the paramAtman neither describes Him as a male, nor a female, nor a eunuch; that Supreme Brahman is represented by the letter ‘a’.
+
+स वै न देवासुरमर्त्यतिर्यङœ न स्त्री नषण्ढो न पुमान्न जन्तुः।  
+नायं गुणः कर्म न सन्न चासन्निषेधशेषो जयतादशेषः॥  
+
+sa vai na devAsura-martya-tiryang
+
+na strI na ShaNDho na pumAn na jantuH ।  
+
+nAyaM guNaH karma na san na cAsan
+
+niShedha-sheSho jayatAd asheShaH ॥ ---shrImadbhAgavatam 8.3.24  
+
+[[P76]] ‘He is neither demigod nor demon, neither human nor bird nor beast. He is not woman, man or neuter, nor is He an animal. He is not a material quality, a furtive activity, a manifestation or nonmanifestation. He is the last word in the discrimination of "not this, or not that," and He is unlimited. All glories to the Supreme Personality of Godhead’. The Supreme Bliss! - namperumAL and shrIranganAcciyAr serti utsavam - shrIrangam Thanks: shrI N Santhanagopalan
 </details>
 </details>

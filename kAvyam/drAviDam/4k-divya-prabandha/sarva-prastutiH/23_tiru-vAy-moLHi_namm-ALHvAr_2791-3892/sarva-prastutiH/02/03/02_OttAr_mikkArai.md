@@ -1,7 +1,6 @@
 +++
 title = "०२ ऒत्तार् मिक्कारै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२४ - ०२</summary>
 
 ऒत्तार्मिक्कारै इलैयायमामाय,  
@@ -237,5 +236,21 @@ And Preceptor, ‘tis beyond me to list out all your favours.
 \(i\) While patting on the back of his forward mind, in the preceding song, the Āḻvār realised that even such an evolved mind was but the Lord’s gift and, therefore, he passed on to sing the glory of God.
 
 \(ii\) When this song was discoursed upon, by that great preceptor, Empār, the question was raised by some one in the learned assembly as to who is the first spiritual preceptor for every Individual. Some said, “The Guru who imparts the requisite spiritual knowledge”, while some others observed “It is the Śrī Vaiṣṇava who puts us on to the spiritual preceptor for acceptance”. Empār, however, clarified: “Indeed, the Lord, seated in the region of our heart, is the first Preceptor, hidden and unseen though, for it is He who, from His vantage position inside us, granted us the impulse not to resist but to yield to the good offices of the visible preceptors outside and of the helpers who put us on to such preceptors.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऒत्तार् मिक्कारै इलैयाय मामाया  
+ऒत्तायॆप्पॊरुट्कुम् उयिराय्, ऎऩ्ऩैप् पॆऱ्ऱ  
+[[P39]] अत्तायाय्त् तन्तैयाय् अऱियातऩ अऱिवित्त  
+अत्ता! नी चॆय्तऩ अटियेऩऱियेऩे.  
+
+ottAr mikkArai ilai Aya mA mAya!
+
+ottAi ep poruTkum uyirAi, ennaip peRRa at-tAyAit tandaiyAi aRiyAdana aRivitta attA! nI seydana aDiyEn aRiyEnE.
+
+My Lord with no one equal to You or to exceed You! You are One full of great wonders! You take incarnations that are compatible with all species in this world! I cannot even comprehend the help You have given to me in the form of mother, father, and AcAryan. SvAmi deshikan presents the guNam sung in this pAsuram as 'upakR^itibhiH priyam' - He who is dear to us by all the help that He gives us (in the form of our mother, father, AcAryan, etc.) - peRRa at-tAyAit tandaiyAi aRiyAdana aRivitta attA!
+
+sAkShAt svAmi explains the gist of this pAsuram as 'sammilita svarasa sadR^isha rasattai anubhavittavar ippATTil sammilita sarva priya jana sambandha rasattai anubhavikkiRAr - AzhvAr who was enjoying the experience of the nectar of all tastes in his association with emperumAn in the previous pAsuram, is now enjoying the nectar of his association with his well-wishers in the form of his mother, father and AcAryan, for all of which emperumAn is the Sole cause by being their antaryAmi.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ अमरर् मुऴुमुदल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६५ - ०९</summary>
 
 अमरर मुऴुमुद लागिय आदियै, 
@@ -241,5 +240,21 @@ Nammāḻvār personally questions, ‘is there any reason to declare that, even
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Unto the Devas, who wanted ‘Amṛt’ (ambrosia), the mere extract from the ocean and not the Lord Himself, He gave the Amṛt; He, however, gave Himself to the Cowherds in whose midst He was born, because they wanted Him, the real ‘Amṛt’ and not that artificial stuff. The Āḻvār’s soul got steeped in Him to such an extent and in such a manner that the one couldn’t be told from the other and hence there was no question of separation, as if they were two different entities,
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अमरर् मुऴु मुतल् आकिय आतियै  
+अमरर्क्कु अमुतीन्त आयर् कॊऴुन्तै  
+अमरवऴुम्पत् तुऴावि ऎऩ्ऩावि  
+अमरत्तऴुविऱ्ऱु इऩि अकलुमो?  
+
+[[P199]] amarar muzhu mudal Agiya Adiyai amararkku amudu Inda Ayar kozhundai amara azhumbat tuzhAvi en Avi amarat tazhuviRRu ini agalumO?
+
+"en Avi amarar mudal Agiya Adiyai, amararkku amudu Inda Ayar kozhundai, amara azhumbat tuzhAvi amarat tazhuviRRu; ini agalumO? – My soul has embraced Him - who is the First Cause of all the deva-s, who is the Cause for all of us, who gave the nectar of long life to the deva-s, and who is the delight of the cowherds of AyarpADi – tightly with the realization that He is my soul's Soul and that I am always subservient to Him. That being the case, my soul won't leave Him, and He won't leave me either."
+
+svAmi DeSikan captures the gist of this pASuram as 'svAtma SlishTatvAt' (Slish – to embrace, to cling to or adhere to) – He who is united with us inseparably – 'azhumbat tazhuviRRu ini agalumO?' SrI Ve'nkaTeSAcArya explains this as 'oruvarAlum pirikka muDiyAda paDi oru nIrAgak kalandu niRkumavanAi'.
+
+Recall that the theme emphasized by svAmi DeSikan in this tiruvAimozhi is 'sevanam svAdu' – Worship of BhagavAn is sweet, it is supreme delight (bhajanam parama bhogyam). The idea conveyed by AzhvAr in this pASuram is that it is a delight for the prapanna who has realized his nitya dAsyatvam – the eternal servitude of the self to emperumAn, to ever be united with Him inseparably, and there is no way that the soul of the prapanna can ever separate from Him; it is mixed with Him like a body of water mixed with another body of water. After one gets the realization of the natural relationship of Sesha-SeshI bhAvam or the servant-Master relationship between the individual soul and emperumAn, it is impossible to live without performing the kai'nkarya-s that are a natural enjoyment of this eternal relationship. Thus He is sevanam svAdu.
 </details>
 </details>

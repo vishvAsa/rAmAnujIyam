@@ -1,7 +1,6 @@
 +++
 title = "१० परन्द तण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०० - १०</summary>
 
 परन्ददण् परवैयुळ्नीर्दॊऱुम् परन्दुळऩ्  
@@ -253,5 +252,21 @@ Hereafter, the Commentator appropriately points out the presence of the Lord wit
 \(i\) The Individual Soul, of the size of a minute speck, pervades the body it gets into, only by dint of its attributive consciousness; in the very nature of things, it cannot be co-extensive and co-expansive with the body it occupies, like God, who is omnipresent, not being conditioned by any limiting adjuncts of the other two entities, namely, spirit (Jiva) and matter.
 
 \(ii\) The doubt as to how the Lord can pervade the inside out of the Individual Soul, of the size of a mere speck (subatomic) gets automatically resolved, seeing that the Lord, in but a juvenile form, contains all the worlds during the period of deluge—if the golden stomach, which devoured all the butter stored up by the damsels in the pastoral village of Gokul, could contain within it all the worlds as well, why should one doubt the Lord’s power of pervasion of the minutest of things, both in and out?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+परन्ततण् परवैयुळ् नीर्तॊऱुम् परन्तुळऩ्  
+परन्त अण्टमितॆऩ निलविचुम्पॊऴिवऱ  
+करन्त चिलिटन्तॊऱुम् इटन्तिकऴ् पॊरुळ्तॊऱुम्  
+करन्तॆङ्कुम् परन्तुळऩ् इवैयुण्ट करऩे.  
+
+paranda taN paravaiyuL nIr torum paranduLan paranda aNDan idu ena nila viSumbu ozhivaRak karanda Sil iDam toRum iDam tigazh poruL toRum karandu e'ngum paranduLan ivai uNDa karanE.
+
+ivai uNDa Suran paranda taN paravaiyuL nIr torum paranduLan; idu paranda nilam, viSumbu ozhivaRa, karanda Sil iDam toRum, iDam tigazh poruL toRum, e,ngum karandu paranduLan.
+
+[[P73]] He exists in all cetanAcetana-s-SrI sArngapAni's bimbam seen everywherethanks:SrI Venkat sarva tattveshu pUrteh - He who is present integrally in all the tattva-s without exception, with His full power. He Who is present in everything without exception, including all the cetana-s and acetana-s in all the worlds, at all times, with His full Sakti (Powers). The One who destroyed this world, is in every minute part of the waters after the Great Deluge - pralaya, in the minutest part comprising every drop of the ocean. And He is in them hidden without being recognizable. There is no place where He does not exist, good or bad. There is no body in which He is not present, tiny or huge. In fact, the presence of a body is not a requirement for Him to be present in it ( e.g., the jIva etc.). [[P74]] There is no world in which He is not present in everything, whether it is this world or the upper worlds or the lower worlds. He is present in every cetana and acetana in all of these worlds in the past, present or future, without exception. In fact, existence is defined by His being present in them and giving them the ability to exist. The term pUrNam signifies that He is integrally present in even the minutest thing with all His Sakti, without the minutest diminution of any kind, without the slightest discomfort or inconvenience. There are three tattva-s (Reals) that describe everything that exists in all the worlds, including SrI vaikunTham. These three are ISvara, cetana (sentient, those endowed with the ability to think etc.), and acetana-s (non-sentient or those that do not possess independent thinking capability). The cetana-s are categorized into three - the baddha jIva-s or bound souls (including the deva-s, human beings, the animals, and the trees and plants), the mukta jIva-s or liberated souls, and the nitya jIva-s or the eternally liberated souls. The acetana-s are of three categories: matter or prakRti subject to the three guNa-s of sattva, rajas and tamas, time or kAla, and Suddha sattva which is of pure sattva in nature. BhagavAn is present as their Controller in all these cetana-s and acetana-s in their entirety, without exception. The use of the word pUrNa (filled, complete) is significant. The requirement of a body for the purpose of pervasion, the relative size (for instance, the atomic-sized jIva vs. Brahman - implying 'big') etc., are not concerns in His being present as an integral part of the existence of everything. He exists with His full Sakti in everything - pUrNatvam.
+
+The last line of Slokam 11 of svAmi DeSikan: param paSyan yogI - NammAzhvAr who has thus seen emperumAn as sarvasmAt paran - Supreme above all; tat-pada kamala natau Atma cittau anvaSAt - is ordering his mind to prostrate at emperumAn's feet.
 </details>
 </details>

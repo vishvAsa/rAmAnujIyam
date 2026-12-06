@@ -1,7 +1,6 @@
 +++
 title = "०५ इनियार् ञानङ्गळाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२७ - ०५</summary>
 
 इऩियार्ञाऩङ्गळा लॆडुक्कलॆऴादवॆन्दाय्,  
@@ -217,5 +216,25 @@ As the Boar unique and so have I your feet now attained.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that he has been reclaimed by the Lord from the Ocean of Saṃsāra, even as He reclaimed the Earth from under the Oceanic waters, after slaying Hiraṇyākṣa, the golden-eyed demon.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इऩियार् ञाऩङ्कळाल् ऎटुक्कलॆऴात ऎन्ताय्  
+कऩिवार् वीट्टिऩ्पमे ऎऩ्कटल्पटा अमुते  
+तऩियेऩ् वाऴ्मुतले पॊऴिलेऴुमेऩमॊऩ्ऱाय्  
+नुऩियार् कोट्टिल् वैत्ताय्! उऩ् पातम् चेर्न्तेऩे.  
+
+iniyAr j~nAna'ngaLAl eDukkal ezhAda endAi!
+
+kanivAr vITTu inbamE! en kaDal paDA amudE!
+
+taniyEn vAzh mudalE! pozhil Ezhum Enam onRAi nuniyAr kOTTil vaittAi! un pAdam sErndEnE!
+
+[[P42]] iniyAr j~nAna'ngaLAl eDukkal ezhAda endAi! kanivAr vITTu inbamE! kaDal paDa en amudE! taniyEn vAzh mudalE! Enam onRAi Ezh pozhilum nuni Ar kOTTil vaittAi! un pAdam sErndEn – My Lord! You are beyond the grasp of anyone through pure knowledge! You are the delight of Salvation for those with the mature minds that deserve it! You are my delightful and eternal Nectar for which I didn't have to churn the ocean (I didn't have to make any effort!)! You are the cause for my existence, who has no other go except You! You are the One who lifted the seven worlds from beneath the Ocean in Your varAha incarnation! At last I have attained Your feet.
+
+SvAmi deshikan presents the guNam from this pAsuram as 'bhajad amR^ita rasam' - kanivAr vITTu inbamE! en kaDal paDA amudE! taniyEn vAzh mudalE! pozhil Ezhum Enam onRAi nuni Ar kOTTil vaittAi! - He who is Nectar for those who have surrendered to Him, without any effort on their part. The ease of accessibility of BhagavAn to the devotees is sung here by AzhvAr. shrI UV quotes the ease with which hanumAn could carry lakShmaNan from the battlefield, while rAvaNan with his twenty hands couldn't even as much as move him - laghutvam agamat kapeH. He is like the treasure that is inside the house itself, without one having to look for it elsewhere. In the three words 'bhajad amR^ita rasam', svAmi deshikan captures a lot of thoughts conveyed by AzhvAr in this pAsuram - kanivAr vITTu inbamE! en kaDal paDA amudE! taniyEn vAzh mudalE! pozhil Ezhum Enam onRAi nuniyAr kOTTil vaittAi! - He who bestows Salvation to those who sincerely desire It; there is no effort involved in attaining Him for a devotee; He is available even for those with scant means, and He uplifts the soul deeply drowned in samsAra and retrieves it to safety, even as He demonstrated in His varAha incarnation by lifting all the seven worlds from the depth of the ocean and bringing them to safety.
+
+shrImad ANDavan illustrates this joy with the example of YashodA - tollai inbattu irudi kaNDALE - YashodA found the upper limit of joy through the pranks of Child KR^iShNa!.
 </details>
 </details>

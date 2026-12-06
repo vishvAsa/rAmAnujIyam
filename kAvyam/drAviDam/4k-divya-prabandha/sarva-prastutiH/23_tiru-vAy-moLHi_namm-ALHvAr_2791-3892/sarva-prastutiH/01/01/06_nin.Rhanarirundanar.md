@@ -1,7 +1,6 @@
 +++
 title = "०६ निन्ऱनरिरुन्दनर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९६ - ०६</summary>
 
 निऩ्ऱऩर् रिरुन्दऩर् किडन्दऩर् तिरिन्दऩर्  
@@ -277,5 +276,12 @@ Moreover, if the content and treatment of this verse is accepted, then the above
 \(i\) In stanzas 4 and 5, the Supreme Lord was shown to be the Sole Architect and Sustainer of the created world of differences (*līlā vibhūti*) and now, in this stanza, He is declared to be the cause of motion as well as rest—‘*pravṛtti*’ as well as ‘*nivṛtti*’.
 
 \(ii\) To a poser whether God, on Whom all our actions or motions are said to be dependent, is again required to bring our activity to rest, Empār replied in the affirmative and brought home the point by citing the example of sage Viśvāmitra, who had pushed King ‘Triśaṅku’, bodily, on to *Svarga*, arresting his fall therefrom and making him stay mid-way in the process.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+pASuram starting with "ninRanar irundanar kiDandanar": svAmi DeSikan gives the guNa for this pASuram as 'yatana vaibhavAt' - BhagavAn is the One Who gives the power to the cetana-s to indulge in any kind of activity or desist from any activity - all their actions are bhagavad adhInam - under His total control. SrI Ve'nkaTeSAcArya explains yatana vaibhavam as "cetanAcetana samasta vastu pravRtti nivRttikaLum tat-sa'nkalpa adhInam".
+
+SrImad TirukkuDandai ANDAvan explains the concept involved here by pointing out that He is the antaryAmI in those whose actions include standing, sitting, lying down, or walking. (ninRanar irundanar kiDantanar tirindanar) This covers everything a cetana can do, and these are examples of pravRtti. Those who desist from doing any of these actions - ninRilar, irundilar, kiDantilar, tirintilar (nivRtti) also have Him as their antaryAmI, and so He is responsible for their [[P68]] inactions also. Works and the absence of works are all as He ordains. SrImad ANDavan's words are: niRpadu, utkAruvadu, paDuppadu mudaliya pravRttikaLaic ceikiravarkaLukkum avan antaryAmIyAga irukkiRAn.
 </details>
 </details>

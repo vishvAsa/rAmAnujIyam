@@ -1,7 +1,6 @@
 +++
 title = "०७ उळ् उळ् आवि उलर्न्दु उलर्न्दु ऎऩ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४० - ०७</summary>
 
 उळ् उळ् आवि उलर्न्दु उलर्न्दु ऎऩ  
@@ -189,5 +188,21 @@ LL
 \(iv\) Śrī Rāma had exclaimed that he couldn’t be away from Sītā, the dark-eyed, even for a trice.
 
 The Lord’s position vis-a-vis Parāṅkuśa Nāyakī should also be just the same and yet, the mother witnesses things happening in the reverse Order here and she, therefore, calls it a mere treachery.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उळ्ळुलावि उलर्न्तुलर्न्तु, ऎऩ  
+वळ्ळले कण्णऩे यॆऩ्ऩुम्, पिऩ्ऩुम्  
+वॆळ्ळ नीर्क् किटन्तायॆऩ्ऩुम्, ऎऩ  
+कळ्विताऩ् पट्ट वञ्चऩैये.  
+
+uL uL Avi ularndu ularndu, ena vaLLalE kaNNanE ennum, pinnum veLLa nIrk kiDandAi ennum, ena kaLvi tAn paTTa van'canaiyE.
+
+uL uL Avi ularndu ularndu en vaLLalE! en kaNNanE ennum pinnum veLLam nIr kiDandAi ennum en kaLvi tAn paTTa van'canaiyE – My daughter’s inner soul that is more delicate than the mind is all dried up; (and yet, she is hiding all this suffering from me, and) she is calling Your names with affection – 'My most merciful One! My own dear lovely KR^iShNa!', and continues on: 'Oh My Lord [[P58]] reclining in the overflowing Milk Ocean!' It is astounding that she who manages to cheat me by hiding her sorrow from me, is being squarely cheated by You! Or, alternately, My daughter who is capable of attracting You to herself, is now caught in the dragnet of Your guNa-s, and is suffering because You are cheating her by not showing Yourself to her. svAmi deshikan captures the guNam that stands out in this pAsuram through the words 'trANe dattAvadhAnam' – (trANe – in/for protection; avadhAnam – attention; datta – He who gives; He who devotes His attention to the protection of His devotees) - veLLa nIrk kiDandAi ennum - BhagavAn has His abode in tirup pArkkaDal – the Milky Ocean, only so that He is easily accessible to the likes of the deva-s when they need His protection.
+
+sAkShAt svAmi brings out another aspect of BhagavAn’s dedication for the protection of the devotees from this pAsuram. He gives the interpretation for the word 'vaLLal' as 'One who gives His own AtmA to us' – He protects us all by being our antaryAmI – the Soul of our souls. AzhvAr himself reminds us of BhagavAn’s utmost concern for the protection of all the jIva-s in several places – e.g., 'kAkkum iyalvinan kaNNa perumAn' (2.2.9).
+
+shrI UV has suggested an alternate pATham for svAmi deshikan’s description of the guNam for this pAsuram – dAne dattAvadhAnam – He who devotes great attention to giving or bestowing His blessings to the devotees. Beyond giving this alternate pATham, he does not discuss the reason for his alternate choice. One wonders whether the motivation for the alternate pATham is sAkShAt svAmi’s interpretation given above for the word 'vaLLal' from the pAsuram, with its emphasis on BhagavAn giving His own AtmA for the protection of all.
 </details>
 </details>

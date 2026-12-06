@@ -1,7 +1,6 @@
 +++
 title = "०८ इरुळिन् तिणिवण्णम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०८ - ०८</summary>
 
 इरुळिऩ्तिणिवण्णम् मानीर्क्कऴिये,पोय्,  
@@ -205,5 +204,21 @@ Of the Lord who the (demon in the) rolling wheel shattered?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Parāṅkuśa Nāyakī gropes her way through, in darkness, and not being able to distinguish land from water, comes to a channel discharging lots of water and making plenty of noise in the process. She thinks that the channel is also lamenting its separation from Lord Kṛṣṇa, who destroyed Śakaṭāsura and whose grace it pines for.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इरुळिऩ् तिणिवण्णम् मानीर्क्कऴिये! पोय्  
+मरुळुऱ्ऱिराप्पकल् तुञ्चिलुम् नी तुञ्चायाल्  
+उरुळुम् चकटमुतैत्त पॆरुमाऩार्  
+अरुळिऩ् पॆरुनचैयाल् आऴान्तु नॊन्ताये.  
+
+iruLin tiNi vaNNam mA nIr kazhiyE! pOi maruLuRRu irAp pagal tu'ncilum nI tu'ncAyAl uruLum sakaTam udaitta perumAnAr aruLin peru nasaiyAl AzhAndu nondAyE.
+
+iruLin tiNi vaNNam mA nIr kazhiyE! irAp pagal tu'ncilum pOi maruL uRRu nI tu'ncAyAl, uruLum sakaTam udaitta perumAnAr aruLin peru nasaiyAl AzhAndu nondAyE – Oh deep backwaters of the Ocean that look even darker and deeper than the dark black night! Even though days and nights are rolling by, you are completely disoriented, and you are not able to sleep. I think you are deeply hurt because of your unfructified desire for union with Him who destroyed the asura in the form of the wheel when the asura came to destroy Him, by just kicking the asura. svAmi deshikan describes the gist of this pAsuram through the words 'vi-saMj~nI karaNAt' - depriving the devotee of the ability to continue with subsequent activities (saMj~nA - consciousness, knowledge, understanding; vi-saMj~nI karaNam - depriving the person of the knowledge or understanding to function in a coordinated way) - maruLuRRu irAp pagal tu'njilum nI tu'ncAyAl.
+
+shrI Ve'nkaTeshAcArya explains this as 'onRum teriyAda paDi madi mayakkattai uNDAkkugaiyAlum' - He causes a state where the mind is totally disoriented and can't understand anything (like that of a mad person).
+
+Imagine the backwaters being constantly bombarded by the flowing waters back and forth from the ocean, and never being able to settle down in peace for even a moment! That is the state of [[P18]] the mind of the devotee when separated from BhagavAn, as conveyed by AzhvAr in this pAsuram - vi-saMj~nI karaNam - leading to a state of complete disorientation.
 </details>
 </details>

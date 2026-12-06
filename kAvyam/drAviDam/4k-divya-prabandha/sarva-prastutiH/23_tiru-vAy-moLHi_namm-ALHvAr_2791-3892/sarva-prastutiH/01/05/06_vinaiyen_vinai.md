@@ -1,7 +1,6 @@
 +++
 title = "०६ विनैयेन् विनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४० - ०६</summary>
 
 विऩैयेऩ् विऩैदीर् मरुन्दाऩाय्।  
@@ -288,5 +287,33 @@ Oh! Śrīdhara, the husband of Śrī Lakṣmī you owned Vīralakṣmī, the wea
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is a song sung in the same mood as the immediately preceding song.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+विऩैयेऩ् विऩैतीर् मरुन्ताऩाय्! विण्णोर् तलैवा! केचवा!  
+मऩैचेर् आयर् कुलमुतले! मा मायऩे! मातवा!  
+चिऩैयेय् तऴैय मरामरङ्कळ् एऴुम् ऎय्ताय्! चिरीतरा!  
+इऩैयाय्! इऩैय पॆयरिऩाय्! ऎऩ्ऱु नैवऩ् अटियेऩे.  
+
+vinaiyEn vinai tIr marundAnAi! viNNOr talaivA! kESavA!
+
+manai SEr Ayar kula mudalE! mA mAyanE! mAdhavA!
+
+SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi SirIdharA!
+
+inaiyAi! inaiya peyarinAi! enRu naivan aDiyanE.
+
+Even though I am afflicted with the disease of trying to keep away from You, You are turning out to be the medicine that cures that disease! Oh Slayer of kESi! You were a part of all the cowherd families, and You were their Leader as well! You are the Great mAyan who hid Your Supremacy from all of them! When sugrIvan doubted Your valor, You aimed Your arrow and pierced the seven huge trees with dense leaves and branches with one arrow! You who are [[P157]] attached very much to Periya PirATTi! You have infinite such kalyANa guNa-s (auspicious attributes), and infinite nAma-s that describe these kalyANa guNas! I am Your eternal servant who is moved to the utmost just by thinking about Your sauSIlyam!
+
+svAmi DeSikan captures the sauSIlya guNam of BhagavAn sung in this pASuram as "gopAdyApteh" (gopAdi Apteh) – a friend of the cowherds etc. – viNNOr talaivA! manai SEr Ayar kula mudalE! – He is the Supreme Lord of all the gods, and at the same time, He is an integral part of all the households of all the cowherds, and their Leader too. Look at how AzhvAr simultaneously refers to His Supremacy – viNNOr talaivA!, and immediately in the next word, brings out His coming down as 'manai SEr Ayar kula mudalE!', thus vividly bringing out His sauSIlyam. AzhvAr points to another case of His sauSIlyam in this pASuram as well – His friendship with sugrIvan, the king of the monkeys, by referring to the incident of BhagavAn piercing the seven trees to 'convince' sugrIvan that He is truly sugrIvan's friend who will protect him - SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi SirIdharA.
+
+It is very moving to go through SrImad TirukkuDandai ANDavan's thoughts summarizing this pASuram in his bhagavad vishaya sAram, where he portrays AzhvAr repeatedly alternating between BhagavAn's paratvam and sauSIlyam in this pASuram: "The Lord of nitya sUri-s! (viNNOr talaivA!); One who created brahmA and Siva! (keSavA!); Even so, One who became part and parcel of every household in AyarpADi! (Ayar manai SEr); One who became the Leader of the cowherds! (Ayar kula mudalE!); One who performed great wonders, such as letting Himself be tied to a mortar by a woman even though He is paramaAtman Himself (mA mAyanE!); The Consort of LakshmI! (mAdhavA!); One who instills confidence in those who are unsure of His nature of protection, and then protecting them! (sauSIlyam - SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi); One who pierced seven huge trees that were so densely grown that one could not even identify the individual tree stems, all with a single arrow in one shot (valor - SinaiyEi tazhaiya marAmara'ngaL Ezhum eidAi); One who is endowed with vIra SrI (SirIdharA!); One who is endowed with infinite kalyANa guNa-s! (inaiyAi!); One who is known by infinite nAma-s representing the infinite kalyANa gunA-s! (inaiya peyarinAi!).
+
+[[P158]] viNNOR talaivA- The Lord of tiruviNNagaram!
+
+158 [[P159]] SrI PBA explains svAmi DeSikan's words – 'gopAdyApteh' as "iDak-kai valak-kai aRiyAda iDaiyargaLODum kalandu pazhagubavan" - BhagavAn's sauSIlya guNam of moving at their level with the cowherds who can't even distinguish between their right hand and their left hand.
+
+The reference to svAmi DeSikan's Slokam from dayA Satakam (nishAdAnAm… - dayA Satakam 65) that we saw in the pASuram 1.5.1 is appropriate as further explanation for the current pASuram as well. Please refer to the earlier writeup for the significance.
 </details>
 </details>

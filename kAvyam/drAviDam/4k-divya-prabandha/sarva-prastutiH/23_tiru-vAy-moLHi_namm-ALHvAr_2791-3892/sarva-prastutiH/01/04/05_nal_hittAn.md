@@ -1,7 +1,6 @@
 +++
 title = "०५ नल् हित्तान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२८ - ०५</summary>
 
 नल्गित्ताऩ् कात्तळिक्कुम् पॊऴिलेऴुम् विऩैयेऱ्के,  
@@ -310,5 +309,21 @@ The Commentator, after describing the status of the Nāyakī as such, theo-philo
 \(ii\) When a doubt was expressed as to how the Saints, soaked in God-love, could address the senseless birds to carry messages to God, the illustrious Nampiḷḷai replied: In affairs of love to God, even storks and stones can serve as messengers, albeit the party at the other end is as exalted as Sītā, the crown jewel of Janaka’s clan. On one occasion, Parāśara Bhaṭṭar was informed of the death of a low-caste devotee in such ordinary language as “he has breathed his last.” Bhaṭṭar at once admonished his informant and said that the news should have been worded as: “He bade farewell here to go and join the ranks of the celestials in Heaven.” He added that caste is of no account, when good men go to God and so also, when messengers are for God, they may be even stones and plants, not to talk of the animate birds.
 
 \(iii\) *Line* 4: ‘*a sinner He cannot throw down*’: “Having roused my appetite for Him, where there was none before, could He now give me up on account of my past sins? Could He who, as Nārāyaṇa, extends protection to one and all (universal), give up His chosen ones like me? Have I sinned to the extent of making even the oceanic water go dry as it is being pumped out?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नल्कित्ताऩ् कात्तळिक्कुम् पॊऴिलेऴुम् विऩैयेऱ्के  
+नल्कत्ताऩ् आकातो नारणऩैक् कण्टक्काल्  
+मल्कुनीर्प् पुऩऱ्पटप्पै इरैतेर्वण् चिऱुकुरुके!  
+मल्कुनीर्क् कण्णेऱ्कु ओर् वाचकङ्कॊण्टु अरुळाये.  
+
+nalgit tAn kAttu aLikkum pozhil Ezhum vinaiyERke nalgattAn AgAdO- nAraNanaik kaNDakkAl malgu nIr punal paDappai irai tEr vaN SiRu kurugE!
+
+malgu nIr kaNNERku Or vAcakam koNDu aruLAyE.
+
+pozhil Ezhum nalgik kAttu aLikkum tAn, vinaiyERku nalga AgAdu tAnO-malgu nIr punal paDappai irai tEr vaN SiRu kurugE! nAraNanaik kaNDakkAl malgu nIr kaNNERku Or vAcakam koNDu aruLAi - Is it possible that emperumAn who is a friend to all the jIva-s in all the seven worlds, and removes all their sufferings and bestows His blessings, just feels that it is not appropriate to be friendly to [[P116]] a sinner like me - Oh merciful little sArasa bird looking for food in the rich waters in the gardens! If by chance you see my Lord NArAyaNan anywhere, please bring some word of comfort from Him for me who am filled with tearful eyes.
+
+svAmi DeSikan summarises the primary guNa of BhagavAn sung in this pASuram through the words "jagad-upajanana sthApana ati-priyatvAt" - He who delights Himself in creating and protecting all the beings of the world - nalgit tAn Ezh pozhilum kAttu aLikkum. (nalgi - sa-snehamAga - By displaying extreme attachment - ati-priyatvAt; tAn - By His own free will; By His very nature - kAkkum iyalvinan. svAmi DeSikan's thoughts here are more elaborately reflected in the pASuram "kAkkum iyalvinan kaNNa perumAn". BhagavAn undertakes all the three functions - creation, protection, and destruction only for the benefit of the jIva-s, because of the attachment He has for the jIva-s who are but His children. Of special note in the context of BhagavAn's guNam of aparAdha-sahatvam at the daSakam level, is that He puts up with the inadvertent violations of His command not only by those who are inclined towards Him, but also the deliberate aparAdham-s of those who are avowed nAstika-s or non-believers. Note that AzhvAr has chosen the word NAraNan in the pASuram - nAraNanaik kaNDAl. All jIva-s without exception are covered by the word 'nAra', and He is their ayanam or final resort. Thus, He gives a new body to all at the end of current life so that they have another chance to seek Him with a new body with full vigor, and He takes their old body away when their current body becomes too old to be of use to them in trying to attain Him. And when the jIva is associated with a body in this world, BhagavAn creates all the things needed for their enjoyment and nourishment, and thus He protects the jIva-s. All this is because of His extreme aparAdha sahatvam.
 </details>
 </details>

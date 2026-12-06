@@ -1,7 +1,6 @@
 +++
 title = "०७ मुन्नल् याऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२९ - ०७</summary>
 
 मुऩ्नल्याऴ्बयिल् नूल् नरम्बिऩ्मुदिर्सुवैये,  
@@ -212,5 +211,29 @@ In none but you, take note and make me yours.
 \(i\) Notwithstanding the assertion, as in the last song, that he belonged to the Lord from time immemorial, the Āḻvār apprehends the frightful possibility of getting separated from the Lord, over again, and he, therefore, entreats Him to note that he cannot brook separation from Him Who is sweetness itself. The sweetness of music which attracts the cow, the infant and the snake alike, is proverbial, and the Lord is the very source of this sweetness.
 
 \(ii\) That the Lord is pure needs no special mention but what is emphasised here is that He purifies worldlings like us and makes us fit to join the rank and file of the pure souls in the yonder Heavens.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मुऩ्ऩल् याऴ्पयिल् नूल् नरम्पिऩ् मुतिर्चुवैये  
+पऩ्ऩलार् पयिलुम् परऩे पवित्तिरऩे  
+[[P44]] कऩ्ऩले अमुते कार्मुकिले ऎऩ् कण्णा  
+निऩ्ऩलालिलेऩ् काण् ऎऩ्ऩै नी कुऱिक्कॊळ्ळे.  
+
+mun nal yAzh payil nUl narambin mudir SuvaiyE!
+
+pal nalAr payilum paranE! pavittiranE!
+
+kannalE! amudE! KAr mugilE! en kaNNA!
+
+nin alAl ilEn kAN ennai nI kuRikkoLLE.
+
+My Lord! You are the pleasing sound that comes out of the strings of the vINA when it is played as declared in the shAstra-s! You are the Superior Being that is sought after and enjoyed by the exalted beings all over! You are One who purifies all! You are sweet as sugarcane and nectar! You are like the showering clouds that pour out their rains for the benefit of all! You are One who has blessed me by giving Yourself to me! Without You I can't survive! Please bless me with Your sight!
+
+The Lord Who is Supreme Delight in all ways!
+
+namperumAL with ubhaya nAccimAr-s - shrIrangam (Thanks: shrI N Santhanagopalan) [[P45]] SvAmi deshikan captures the gist of this pAsuram with the words 'sarvAkSha prINanArham' - He who is sweet to be enjoyed by all the indriya-s (senses) (akSha = indriya-s, senses); in other words, He is parama bhogyan - One who is Supreme Delight in all ways. PiLLAn captures this guNam with the words 'sarva karaNa'ngaLukkum niravadhika bhogya bhUtanAi' - He is the limitless joy in all ways in which we can enjoy Him. AzhvAr points out that BhagavAn is absolute unadulterated delight no matter whichever way we wish to enjoy Him - sweet for the ears like sound from the vINA played by the likes of sage nArada, sweet for the tongue - like sugarcane juice that is devoid of the tasteless parts of the sugarcane stem etc., cool and fragrant like nectar from kShIrabdhi - cool for the sense of touch and fragrant for the sense of smell, and 'kAr mugilE' and 'en kaNNA' - sweet for the eyes as well. In other words, He is pure delight with no flaw, and nothing left to be desired for the devotee. All the above ideas are packed into three words 'sarva akSha prINanArham' by svAmi deshikan.
+
+shrI UV brings out even more deep thoughts embedded in the pAsuram - the sequence 'pavittiranE! kannalE! amudE!' signifying that He first purifies the devotees' minds, then gives the delight to the devotees through their worship of Him - bhajanam, and then gives them moksham - amudE!'; also, He gives these benefits to all devotees without distinction - like the rain clouds that pour the rain for the benefit of all without distinction - kAr mugilE!. shrI PBA points out that 'pannalAr payilum paranE!' signifies that what has been enjoyed by the nitya sUri-s by their kainkaryam to BhagavAn is only a tiny fraction of what there is to be enjoyed - He is such an Infinite source of delight.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ मयर् वऱयॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६० - ०४</summary>
 
 मयर्वऱवॆऩ्मऩत्ते मऩ्ऩिऩाऩ् ऱऩ्ऩै,  
@@ -272,5 +271,19 @@ Apart from the above stated thinking, the Āḻvār goes further and inquires by
 \(i\) In the preceding song, the Āḻvār acknowledged the Lord’s benevolence in rooting out all his ignorance. This is exactly what he had prayed for in his supplication to the Lord in the very first song of his first work (Tiruviruttam). Having achieved his purpose, can the Āḻvār now afford to forget the Lord? No, having removed all the vestiges of ignorance in the Āḻvār, the Lord continually resides in his mind, shutting out effectively the further growth of nescience in him. And what more? He is continually heaping upon the Āḻvār torrents of wisdom (Jñāna) and love (Bhakti). A beautiful bundle of brilliance, He is also the first Lord of the ‘Nitya Sūrīs’ (Eternal Heroes). How can the Āḻvār get himself divested of One, so great and so charming, ever inducing in him a passionate desire to be very close to Him? Thus, nothing is wanting on the Lord’s side to admit of a divorce from Him. If at all one wishes to throw odium on such a loving Lord, it can only be a sin-contrived dodge, like the one in the following anecdote:
 
 \(ii\) A peasant boy who visited his father-in-law, was asked by the latter to help him to work a water-lift. The two of them started the work early in the morning and the boy who was high up on the lift, naturally felt tired when it was past mid-day. The father-in-law did not, however, have the courtesy to give the young son-in-law the much-needed relief. There upon, the latter, in sheer exasperation, spat on the back of the elder, just to provoke him. “How cool!” exclaimed the elder and went on with the work. The boy sharply jumped down, saying, “Better get hold of one who will spit on you hot!”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मयर्वऱ ऎऩ्मऩत्ते मऩ्ऩिऩाऩ् तऩ्ऩै  
+उयर्विऩैयेतरुम् ऒण्चुटर्क्कऱ्ऱैयै  
+अयर्विल् अमरर्कळ् आतिक्कॊऴुन्तै, ऎऩ्  
+इचैविऩै ऎऩ्चॊल्लि याऩ्विटुवेऩे.  
+
+mayarvaRa en manattE manninAn tannai [[P193]] uyarvinaiyE tarum oN SuDark kaRRaiyai ayarvil amarargaL Adik kozhundai, en iSaivinai en Solli yAn viDuvEnO.
+
+"What fault can one find with my sweet Lord who permanently stays in my mind and removes all ignorance, who only keeps on elevating me higher and higher in my knowledge and devotion with His supreme brilliance, and who is the eternal sustenance and the Lord for all the deva-s? (There is no fault of any kind that can be found in Him that can justify my leaving Him.)"
+
+svAmi DeSikan captures the gist of this pASuram through the words "tyAge hetu ujjhitasya" – He who is devoid of any reason whatsoever that can justify someone leaving Him - en Solli yAn viDuvenO? (tyAga – to leave, to abandon; hetu- reason; ujjhita – to abandon, leave, quit; to avoid, escape from). AzhvAr points out why it is impossible to move away from Him, even if he wanted to. BhagavAn has entered his mind of His own accord, and has removed his ignorance and filled it with true knowledge (mayarvaRa manattE manninAn); BhagavAn only keeps elevating the enjoyment of Him by AzhvAr (uyarvinaiyE tarum); He keeps illuminating AzhvAr's mind ever more by His unexcelled brilliance, and in fact He shines brilliantly as if He has derived immense benefit by occupying AzhvAr's mind (oN SuDark kaRRai); the joy He gives is equal to the joy that the deva-s derive from worshipping Him (ayarvu il amarar Adik kozhundu); and, BhagavAn is occupying AzhvAr's heart and mind exactly as AzhvAr desires (en iSaivinai). Thus, there is no cause or ground on which AzhvAr sees that one can even consider not worshiping Him. AzhvAr can't see a justification for anyone leaving Him by saying that their aj~nAnam continues, or that He is too far away to attain, or that He is really interested in someone else, or that He is not helping us, or that His Supremacy is not adequate enough and there is someone else who is truly more supreme, or that He is looking for some help in return from us. There is absolutely no cause for not worshiping Him - He is a delight to worship – sevanam svAdu.
 </details>
 </details>

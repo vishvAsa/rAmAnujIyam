@@ -1,7 +1,6 @@
 +++
 title = "०६ कलन्दॆन्नावि, नलङ्गॊळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७३ - ०६</summary>
 
 कलन्दॆऩ्ऩावि, नलङ्गॊळ् नादऩ्,  
@@ -208,5 +207,15 @@ When Nammāḻvār was asked, ‘what did the Lord do after mixing with you?’[
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As dwarfish Vāmaṉa of bewitching personality, He enticed away Emperor Bali and made all his possessions, His own; likewise, mixing now with the Āḻvār, the Lord has taken possession of his soul and made him His sole servitor, in keeping with his essential nature.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कलन्तु ऎऩ्ऩावि नलङ्कॊळ्नातऩ्  
+पुलङ्कॊळ्माणाय् निलम्कॊण्टाऩे.  
+
+kalandu en Avi, nalam koL nAthan pulan koL mANAi, nilam koNDAnE.
+
+"kalandu, en Avi nalam koL nAthan, pulan koL mANAi nilam koNDAnE – Having mingled with my body, He subjugated my soul to Him; just to do this, He took the attractive form of VAmana and captivated my mind with His beauty. Just as He captivated mahAbali's mind, He captivated my mind as well." svAmi DeSikan presents the gist of this pASuram with the words 'vAmaNi bhAva dRSye' – pulan koL mANAi. SrI PBA explains this as "VAmana vaDivu koNDadanAl spRhaNiyanAnavan – He who became extremely desirable by taking His captivating VAmana incarnation - (spRhaNIya – to be desired or longed for, enviable, desirable). SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as "pArkkiRa pErgaLuDaiya dRshTi cittApahAriyAna VAmana rUpattai uDaiyavanumAi" – He who has the VAmana rUpam that steals the hearts of all those who look at the beauty of His form. The idea is that He takes such beautiful forms to attract the likes of mahAbali who first thought the land was [[P212]] his, but then gave himself along with his land to the beauty of that VAmana rUpam. So also, BhagavAn first took possession of AzhvAr's body, and then stole His soul. Same is what He did with the gopi-s. He ultimately does what is good for the soul of the devotee, and establishes His Lordship over the soul and engages the soul in His kai'nkaryam.
 </details>
 </details>

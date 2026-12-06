@@ -1,7 +1,6 @@
 +++
 title = "०१ पत्तुडैयडि यवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१३ - ०१</summary>
 
 पत्तुडै यडियवर्क् कॆळियवऩ्, पिऱर्गळुक् करिय  
@@ -428,5 +427,25 @@ The Āḻvār, graciously interprets the nature of the Lord’s simplicity. ‘W
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is said to have gone into a trance for as many as six months, contemplating the amazing simplicity of the Supreme Lord, as brought out in this stanza.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पत्तुटै अटियवर्क्कु ऎळियवऩ्, पिऱर्कळुक्कु अरिय  
+वित्तकऩ् मलर्मकळ् विरुम्पुम् नम् अरुम्पॆऱल् अटिकळ्  
+मत्तुऱु कटैवॆण्णॆय् कळविऩिल् उरविटैयाप्पुण्टु  
+ऎत्तिऱम् उरलिऩोटु इणैन्तिरुन्तु एङ्किय ऎळिवे!  
+
+pattuDai aDiyavarkku eLiyavan, piRargaLukku ariya vittagan malar magaL virumbum nam arum peRal aDigaL mattuRu kaDai veNNai kaLavinil uraviDai yAppuNDu ettiRam uralinODu iNaindirundu E’ngiya veLivE.
+
+peRal arum, malar magaL virumbum nam aDigaL, pattuDai aDiyavarkku eLiyavan, piRargaLukku ariya vittagan, mattuRu kaDai veNNai kaLavinil uram iDai yAppuNDu uralinODu iNaindirundu E’ngiya eLivu ettiram! – It is impossible to describe the saulabhyam of emperumAn, the Consort of SrI, who is easily accessed by His true devotees, and who is beyond reach for the non-devotees, as illustrated by His act of remaining – as if helpless, tied to the mortar after stealing butter from the gopis’ houses.
+
+svAmi DeSikan identifies the guNa sung in pASuram 1.3.1 as ‘sva-bhaktaih bandanArhatvAt’ – He who lets Himself be bound by His devotees. It was not just yaSodA who was able to thus bind Him through love; all His devotees can bind Him through love – He is such a sulabhan – easy to attain through devotion. [[P93]] Paratvam alone is not sufficient in order to enable the jIva-s to surrender to Him with the full confidence that He will accept the jIva. saulabhyam is equally essential. It is this guNa of saulabhyam of emperumAn that is sung in tiruvAimozhi 1.3. BhagavAn is difficult to access only for those who do not have devotion to Him; but, for His devotees He is sulabhan. pASuram 1.3.1 sings about "pattuDai aDiyavarkku eLiyavan" - sva-bhaktaih bandhArhatvAt - He lets Himself be tied by His devotees through their devotion. YaSodA tied Him with a tiny stretch of rope, and He stood powerless, just pretending to cry - mattuRu kaDai veNNai kaLavinil uraliDai AppuNDu ettiRam uralinODu iNaindirundu E'ngiya eLivE!". Many gopi-s tied Him up with their love for Him. The guNa to be enjoyed is that He submits Himself to easy access and lets Himself be tied by their devotion.
+
+In the first tiruvAimozhi, BhagavAn's paratvam is pointed out; in the second, AzhvAr advises us to surrender to Him with devotion. The natural question that arises is: Given that He is sarvasmAt paran, is it even possible to approach Him- This is like asking someone who has lost both his hands, to climb on an elephant. In the current tiruvAimozhi, AzhvAr points out that BhagavAn is easily accessible to those who truly want to attain Him - He is like the elephant that kneels down so that the person without both hands can still climb on it.
+
+He takes incarnations so that He is available to those of us who want to access Him. He takes incarnations such as the KRshNa incarnation that are filled with saulabhyam. It is up to us to meditate on Him and attain Him. SrI KRshNa incarnation that is filled with saulabhyam [[P94]] SrImad TirukkuDandai ANDavan points out that 'pattu' in "pattu uDai" is not a reference to bhakti yoga that is very difficult to follow for even the most intense practitioners; it is a reference to 'paRRu' - 'ASA lESam' - the tiniest amount of desire to reach Him. Some even interpret the word 'pattu' to mean 'advesham - lack of hatred to Him'; in other words, He is a sulabhan to those who do not have hatred towards Him; that is all what He looks for. It is His nature to not forsake anyone who approaches Him with genuine love - "mitra bhAvena samprAptam ne tyajeyam". He is One who declared that He is the 'servant' of sage ViSvAmitra when He accompanied him to protect his yAga - imau sma muni SardUla ki'nkarau samupasthitau. He tells arjuna that it is His nature that He is easily accessed by a truly devoted one, just as the complexion of an individual (being dark, fair, etc,) is natural to that individual. BhagavAn has demonstrated this by being a messenger, by being a Charioteer, etc. Perhaps more illustrative is the fact that rAvaNa could not even as much as move LakshmaNa when he had lost conscience in the battlefield, whereas devotee HanumAn just easily carried away the same LakshmaNa with no difficulty whatsoever. He is One who let the cowherd girl YaSodA tell Him - "Now, if You are capable, release Yourself from this mortar to which You are tied" - "yadi Saknoshi gaccha tvam"; She tells this Infinite Power above all powers - "If You are capable". He just remains tied - such is His saulabhyam to His devotee. She says "Shut up!", and He just stands without crying, without moving. All we need to do is to have the faintest amount of desire to attain Him (ASA leSam, to use SrImad ANDavan's words).
+
+SrI UV points out that, consistent with AzhvAr's use of the plural - "paTTuDai aDiyavarkku", svAmi DeSikan uses the plural "bhaktaiH". He also gives another interesting meaning to the words "bhaktaih bandha arhatvAt" of svAmi DeSikan - He Who has made Himself easily available to mix with His devotees.
 </details>
 </details>

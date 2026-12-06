@@ -1,7 +1,6 @@
 +++
 title = "०७ पाम्बणैमेल् पाऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५१ - ०७</summary>
 
 पाम्बणैमेल्बाऱ्कडलुळ् पळ्ळियमर्न्ददुवुम्,  
@@ -203,5 +202,21 @@ For the sake of Piṉṉai of shoulders fine and pierced the trees seven.
 \(i\) In terms of the new technique adopted by the Lord, as set out in the previcus song, the Lord exhibited a few of the wondrous deeds performed by Him long back and the Āḻvār records them here, as envisioned by him.
 
 \(ii\) According to one tradition, Nappiṇṇai, the charming shepherdess, believed to be an incarnation of Goddess Nīlā Devī, was a niece of Yaśodhā. Her father had set up a precondition for any one seeking her hand, namely, the taming of seven unruly bulk, all at once. Śrī Kṛṣṇa’ assumed seven different forms, tackled these bulls effectively and tamed them to win the charming bride. A Demon named Kālanēmi had been slain by the Lord in a previous Yuga. The seven sons of the demon swore vendetta against the Lord and were reborn as seven bulls, determined to kill Śrī Kṛṣṇa.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पाम्पणैमेल् पाऱ्कटलुळ् पळ्ळियमर्न्ततुवुम्  
+काम्पणै तोळ् पिऩ्ऩैक्का एऱुटऩेऴ् चॆऱ्ऱतुवुम्  
+तेम्पणैय चोलै मरामरमेऴ् ऎय्ततुवुम्  
+पूम्पिणैयतण्टुऴाय्प् पॊऩ् मुटियुम्पोरेऱे.  
+
+pAmbaNai mEl pARkaDaluL paLLi amarndaduvum kAmbaNai tOL pinnaikkA EruDan Ezh seRRaduvum tEmbaNaiya sOlai marAmaram Ezh eydaduvum pUmbiNaiya taN tuzhAip pon muDi am pOrERE.
+
+pAl kaDaluL pAmbaNai mEl paLLi amarndaduvum kAmbu aNai tOL pinnaikkAi Ezh Eru uDan seRRaduvum tEmbaNaiya sOlai marAmaram Ezh eydaduvum pUmpiNaiya taN tuzhAi pon muDi ampOr ErERE – My Lord is the same one who presents Himself like a ferocious bull ready to knock out anything that opposes it; He is the same One who wears the fragrant, cool tuLasI on His golden crown, is reclining on the AdisheShan in the Milky Ocean for the protection of all, destroyed the seven wild bulls for the sake of nappinnai, and pierced all seven huge trees with one arrow to please sugrIvan.
+
+AzhvAr’s anubhavam is that BhagavAn performs all these feats just for endearing Himself to AzhvAr.
+
+SvAmi deshikan describes the bhagavad guNam central to this pAsuram as ‘prakhyAta prIti lIlam – He who is full of many famous sports that are motivated by His desire to please His devotee as part of His leelA (prakhyAta – famous; prIti lIlam – His famous sports that are meant to please His devotee). It should be noted that all these leelA’s of BhagavAn are a result of His prIti – affection and attachment – to His devotees.
 </details>
 </details>

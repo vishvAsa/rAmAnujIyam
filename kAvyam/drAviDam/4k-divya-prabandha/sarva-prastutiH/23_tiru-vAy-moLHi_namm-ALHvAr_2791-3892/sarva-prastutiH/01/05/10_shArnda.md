@@ -1,7 +1,6 @@
 +++
 title = "१० शार्न्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४४ - १०</summary>
 
 सार्न्द इरु वल् विऩैगळुम्  
@@ -276,5 +275,17 @@ The Āḻvār, starting from here and up to muṉiyē! nāṉmukaṉē ‘Oh! Ba
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Immensely pleased with the assurance given by the Āḻvār in the previous song not to get parted from Him any more, the Lord now contemplates putting the Āḻvār in Heaven, so as to eliminate the possible risk of further separation from Him. And for this purpose, the Lord, in His unbounded love for the Āḻvār, wants to renovate even that Eternal Land, ever fresh and pure, which hardly needs touching up or a facelift, as such! Indeed, The Āḻvār feels enthralled by the Lord’s extraordinary love for him (as the word ‘Neṭumāl’ in the text connotes).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चार्न्त इरुवल् विऩैकळुम् चरित्तु मायप् पऱ्ऱऱुत्तु  
+तीर्न्तु तऩ्पाल् मऩम्वैक्कत् तिरुत्ति वीटु तिरुत्तुवाऩ्  
+आर्न्त ञाऩच् चुटराकि अकलम् कीऴ्मेल् अळविऱन्तु  
+नेर्न्त उरुवाय् अरुवाकुम् इवऱ्ऱिऩ् उयिराम् नॆटुमाले!  
+
+[[P165]] SArnda iru val vinaigaLum Sarittu mAyap paRRu aRuttu tIrndu tan pAl manam vaikka tirutti vIDu tiruttuvAn Arnda j~nAnac cuDarAgi agalam kIzh mEl aLaviRandu nErnda uruvAi aruvAgum ivaRRin uyirAm neDu mAlE.
+
+neDu mAl SArnda val iru vinaigaLum Sarittu mAyap paRRu aRuttu tIrndu tam pAl manam vaikkat tirutti vIDu tiruttuvAn Arnda j~nAnac cuDarAgi agalam kIzh mEl aLavu iRandu nErnda uruvAi aru Agum ivaRRin uyirAm – BhagavAn who is deeply attached to us removes the effects of our two types of karma-s – the good deeds as well as the prohibited deeds both of which create our bonding to samsAra; He removes our attachment to the objects of material enjoyment, helps us realize that He is both the object of attainment and the means of attainment, and redeems us so that our minds are always directed to Him. In the leelA vibhUti, He permeates everything – both sentient and non-sentient, both inside and outside and is the antaryAmI of everything. He fills the nitya vibhUti also with His absolute Knowledge, Bliss and all other auspicious qualities, as if to keep it ready for us when we ultimately reach parama padam. svAmi DeSikan captures the gist of this pASuram through the words: tad-ahita SamanAt" – 'Because He removes all that is opposed to attainment of Him for His devotees'. Every single thought conveyed in this pASuram is a reflection of this guNam of BhagavAn – He removes the effects of our puNyam and pApam so that we are relieved of the bondage of samsAra; He removes our attachment to materialistic benefits and enjoyment; He gives us the realization that He is the final goal to be attained as well as the means to attain Him; He permeates all the things in the leelA vibhUti without exception inside out so that we don't ever get separated from Him; He is the antaryAmI of all so that He is with us constantly; He is in the nitya vibhUti also with all His kalyANa guNa-s, ever ready to receive us – all these are because of His extreme vyAmoham – affection and attachment to us. Thus, His sauSIlyam is revealed in several dimensions in this pASuram.
 </details>
 </details>

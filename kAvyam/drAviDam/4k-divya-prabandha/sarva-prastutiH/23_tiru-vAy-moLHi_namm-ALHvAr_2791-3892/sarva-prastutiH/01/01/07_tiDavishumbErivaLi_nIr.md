@@ -1,7 +1,6 @@
 +++
 title = "०७ तिडविशुम्बॆरिवळि नीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९७ - ०७</summary>
 
 तिड+++(=दृढ)+++-विशुम्ब्+++(=ख)+++-ऎरि-वळि+++(=वायु)+++-नीर्-निलम्+++(=भू)+++ इवैमिशै,  
@@ -286,5 +285,25 @@ Nammāḻvār, by cheerfully thinking to deal with the śarīrātmabhāva at lat
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The preceding stanzas, which declare that God is all-in-all, might smack of monistic philosophy, making it out that God is the one and only entity from whom all things emanated, which are thus merely His manifestations. Now it is clarified that the Lord is apart from the non-sentient things and sentient beings and enters them all as ‘Antaryāmin’ (Internal Controller), like unto the soul inside the body, an enunciation based on no less than the authority of the scintillating Vedas. (*Herein lies the key to the Viśiṣṭādvaita philosophy*).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तिटविचुम्पॆरिवळि नीर्निलम् इवैमिचै  
+पटर्पॊरुळ् मुऴुवतुमाय् अवै अवैतॊऱुम्  
+उटल्मिचै उयिरॆऩक् करन्तॆङ्कुम् परन्तुळऩ्  
+चुटर्मिकु चुरुतियुळ् इवैयुण्ट चुरऩे.  
+
+tiDa viSumbu eri vaLi nIr nilam ivai miSaip paDar poruL muzhuvadumAi avai avai toRum uDal misai uyir enak karandu e'ngum paranduLan SuDar migu SurutiyuL ivai uNDa SuranE.
+
+SuDar migu SurutiyuL uLan, tiDa viSumbu, eri, vaLi, nIr, nilam ivai misai paDar poruL muzhuvadumAi, avai avai toRum uDal misai uyir ena e'ngum karandu, ivai uNDa SuranE.
+
+vaiSva rUpyAt - One who has the whole Universe as His body. viSvam refers to 'world', and rUpam means 'body'. In this pASuram, AzhvAr points out that the relationship between BhagavAn and everything else is that of SarIri-SarIra bhAvam - the Soul-body relationship, with Him being the Controller. It is not one of aikyatvam or identity between Him and the rest, as the ku-dRshTi-s would like us to believe.
+
+Some people try to interpret AzhvAr's words in the previous three pASuram-s as declaring identity between Him and the jIva-s. For instance, pASuram 1.1.4 states: "nAm avan ivan uvan- Ay ninRa avarE" - All the things in this Universe are none but Him". Even though antaryAmitvam is what is indicated here, some [[P69]] ill-informed people argue that the world and BhagavAn are identical. AzhvAr clarifies in the current pASuram that all things have a body-soul relationship to Him, with BhagavAn being the soul of everything, and everything being part of His body - avai avai toRum uDal miSai uyir enak karandu e'ngum paranduLan - He is hidden as the soul in the bodies of everything, and exists everywhere inside and out. Just as the jIva-s have their own bodies, BhagavAn has everything as His body, and He is the Soul of everything.
+
+The soul controls the body, and the body is purely at the command and service of the soul. Thus, the guNa of His being viSva-rUpan and everything else being His body, goes to support His paratvam over everything.
+
+tirukkurugaip pirAn piLLAn in his ARAyirappaDi vyAkhyAnam gives close to 60 supports from the Sruti, smRti-s, purANa-s, itihAsa-s etc., that echo the thought conveyed in this pASuram.
 </details>
 </details>

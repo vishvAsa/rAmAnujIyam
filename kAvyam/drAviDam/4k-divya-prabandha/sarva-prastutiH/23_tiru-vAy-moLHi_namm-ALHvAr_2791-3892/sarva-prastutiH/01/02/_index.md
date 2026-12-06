@@ -1,7 +1,6 @@
 +++
 title = "+०२ श्रीः श्रीयैनमः"
 +++
-
 श्रीः श्रीयैनमः
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -25,6 +24,37 @@ title = "+०२ श्रीः श्रीयैनमः"
 तादृक्-सर्वानुकूल्याच् च्यवनवद्-इतर-प्राप्य-वैषम्यवत्त्वात् ।  
 सर्वत्राप्य् अक्षि-पातात् शुभ-विभवतया मानसाद्य्-अर्च्य-भावात्  
 सङ्कोचोन्मोचकत्वाज् जगद्-**अयनतयोपादिशत्** सर्व-योग्यम् ॥ (1-2) 12
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P75]] tiruvAimozhi 1.2 - vIDumin muRRavum
+
+स्वामित्वात् (1.2.1) सु-स्थिरत्वात् (1.2.2)  
+निखिलनिरुपधि-स्वात्मविद्-ग्राह्य-भावात् (1.2.3)  
+तादृक्-सर्वानुकूल्यात् (1.2.4) च्यवनवद्-इतर-प्राप्य-वैषम्यवत्वात् (1.2.5) ।  
+सर्वत्रापक्षपातात् (1.2.6) शुभ-विभवतया (1.2.7) मानसाद्-यर्च्य-भावात् (1.2.8)  
+सङ्कोचोन्मोचकत्वात् (1.2.9) जगद् अवनतया (1.2.10) उपादिशत् सर्व-योग्यम् (1.2)॥  
+
+SvAmitvAt (1.2.1) su-sthiratvAt (1.2.2) nikhilanirupadhi-svAtmavid-grAhyabhAvAt (1.2.3)
+
+tAdRk-sarvAnukUlyAt (1.2.4) cyavanavad-itara-prApya-
+
+vaishamyavatvAt । (1.2.5)  
+
+sarvatrApakshapAtAt (1.2.6) Subha-vibhavatayA (1.2.7)
+
+mAnasAd-yarcya-bhAvAt (1.2.8)
+
+sa'nkoconmocakatvAt (1.2.9) jagad avanatayA (1.2.10)
+
+upAdiSat sarva-yogyam (1.2) ॥  
+
+AzhvAr enjoyed BhagavAn's paratvam in the first tiruvAimozhi. In the second, he is giving upadeSam to others. SrImad TirukkuDandai ANDavan points out that it is not because AzhvAr is satisfied with the enjoyment of BhagavAn that he has turned to giving upadeSam to others, but it is because he is overwhelmed by his joy of enjoying BhagavAn that he wants to share his joy [[P76]] with others. So he is addressing those who are receptive, and tells them that they should discard their bad tendencies and acquire devotion to Him; he hopes that he can then enjoy BhagavAn together with the people who have thus become purified. The first pASuram of the second tiruvAimozhi starts with "vIDumin muRRavum" - muRRavum vIDumin - give up everything that is opposed to worshiping Him as the Supreme Deity.
+
+The guNam that svAmi DeSikan has identified for this tiruvAimozhi is that BhagavAn is sarva-yogyan - One whom everyone should be able to worship with equal ease (found in the lat line of Slokam 12 above); He is sarva-saman - equally accessible to all, impartial to everyone; He is sarva-ArAdhyan - fit to be worshiped by all. The ten guNa-s of the ten pASuram-s of this tiruvAimozhi are those that have been chosen such that they stand in support of this guNam at the daSakam level.
+
+Thus, AzhvAr is instructing us through the 10 guNa-s sung in the 10 pASuram-s of tiruvAimozhi 1.2 that BhagavAn as 'sarva yogyan' - as described by svAmi DeSikan in the last line of Slokam 12 of tAtparya ratnAvali - "upAdiSat sarvayogyam".
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

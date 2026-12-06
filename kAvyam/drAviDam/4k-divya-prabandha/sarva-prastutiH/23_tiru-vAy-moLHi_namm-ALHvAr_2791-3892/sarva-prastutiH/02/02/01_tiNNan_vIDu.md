@@ -1,7 +1,6 @@
 +++
 title = "०१ तिण्णन् वीडु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१२ - ०१</summary>
 
 तिण्णऩ्वीडु मुदल्मुऴुदुमाय्,  
@@ -221,5 +220,19 @@ Who at once ate up all the worlds, for their sustentation.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār affirms that Lord Kṛṣṇa who enthralled him by His innumerable auspicious traits, is the Supreme Lord of the whole Universe, the granter of Mokṣa, the final bliss. During the period of deluge, He did sustain all the worlds by keeping them within His stomach and this is referred to here, as His having eaten them up. This ‘eating up’ actually connotes that the Lord sustains the worlds and their contents within His stomach with the same relish as one has for food. The minor deities, Brahmā, Rudra and others, are also among those, so sustained by the Lord. Need it be specifically said that the one who sustains is superior to those sustained?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तिण्णऩ् वीटु मुतल् मुऴुतुमाय्  
+ऎण्णिऩ् मीतियऩ् ऎम्पॆरुमायऩ्  
+मण्णुम् विण्णुमॆल्लामुटऩुण्ट, नङ्  
+कण्णऩ् कण्णल्लतिलैयोर् कण्णे.  
+
+tiNNan vIDu mudal muzhudumAi eNNin mIdiyan emperumAyan maNNum viNNum ellAm uDan uNDa, nam kaNNan kaN alladu illai Or kaNNE.
+
+vIDu mudal muzhudumAi, eNNin mIdiyan emperumAyan, maNNum viNNum ellAm uDan uNDa nam kaNNan kaN alladu Or kaN illai; tiNNanE – Absolutely and without question, it can be declared that there is no Supreme Deity other than our Lord KaNNan, who gives the ultimate Goal of Salvation, who is beyond reach of anyone's thoughts, who swallowed all the three worlds at the time of praLaya to protect all from the great deluge, and who took incarnation amongst us all for us to see and enjoy.
+
+svAmi deshikan captures the gist of the current pAsuram as 'pUrNa aishvarya avatAram' - BhagavAn took His incarnation as KaNNan, a cowherd among the cowherds, with all His Glory intact - nam KaNNan kaN alladu illai Or kaNNE. The word 'kaN' in this pAsuram is explained as 'nirvAhakan' - There is no one other than our KaNNan who qualifies as the Supreme Deity. He is One who gave mokSham to dadhipANDan and the like, showed the whole Universe to YashodA inside His mouth, and showed His vishva rUpam in its entirety to arjunan. shrI PBA comments that this pAsuram indicates that BhagavAn who protected all beings, including all the other deities, at the time of praLaya by swallowing them all and keeping them in His stomach, can be the only one who can qualify as the Supreme Deity, and not any of these other deities who had to be protected by Him in His stomach and then brought out later - nam kaNNan kaN alladu illai Or kaNNE.
 </details>
 </details>

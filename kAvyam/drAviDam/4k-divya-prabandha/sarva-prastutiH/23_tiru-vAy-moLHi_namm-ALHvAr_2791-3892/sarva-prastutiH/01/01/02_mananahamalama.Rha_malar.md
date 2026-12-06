@@ -1,7 +1,6 @@
 +++
 title = "०२ मननहमलमऱ मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९२ - ०२</summary>
 
 मनऩ् अग+++(=अन्तः)+++मलम् अऱ+++(=नाशिसुव)+++ मलर्+++(=अरळुव)+++-मिशैय्+++(=ऊर्ध्व)+++ ऎऴु+++(=पूरिसि)+++-तरुम्,  
@@ -606,5 +605,23 @@ So, with the back ground of commentation, by changing words in such a way, the p
 \(i\) In the first stanza, it was said that there was none above the Lord. The doubt might, however, arise whether He has any equal and now it is declared that He has no equal either.
 
 \(ii\) It might sound strange that the Lord is beyond the comprehension of even the ‘Yogi with a thoroughly cleansed mind; the fact is, even he can comprehend Him only as infinite and immeasurable, free from the limiting adjuncts of the other two entities (Tattvas), namely, ‘Jiva’ (individual soul or ‘cit’, that which perceives) and matter (‘acit’, that which does not perceive).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मऩऩ् अकम् मलमऱ मलर् मिचै ऎऴु तरुम्  
+मऩऩुणर्वु अळविलऩ् पॊऱियुणर्वु अवैयिलऩ्  
+इऩऩुणर् मुऴुनलम् ऎतिर्निकऴ् कऴिविऩुम्  
+इऩऩिलऩ् ऎऩऩ् उयिर् मिकुनरै यिलऩे.  
+
+[[P59]] manan agam malam aRa malar misai ezhu tarum manan uNarvu aLavilan poRi uNarvu avai ilan inan uNar muzhunalam edir nigazh kazhivinum inan ilan enan uyir migu narai ilanE.
+
+inan, manan agam malamaRa malar, misai ezhu tarum manan uNarvu aLavu ilan, poRi uNarvu avai ilan, edir nigazh kazhivinum ivan ilan, migunar ilan, enan uyir, muzhu uNar, muzhu nalam.
+
+amita rasatayA - In this pASuram, AzhvAr refers to three of BhagavAn's principal guNa-s: "muzhu uNar" - fully j~nAna svarUpan - personification of absolute flawless knowledge, "muzhu nalam" - totally Ananda svarUpan - total Bliss, and "edir nigazh" - He has none that can equal Him or surpass Him in any aspect in the past, present and future. Of these, the j~nAna and Ananda svarUpatvam are of a different category than the last one; Given His j~nAna and Ananda svarUpatvam, the third guNa - that He has none that is equal to Him, easily follows. Between the j~nAna and Ananda svarUpatvam, Ananda svarUpam already implies j~nAna sva rUpam (note the taittirIya Upanishad - the sequence of anna maya, prANa maya, manomaya, vij~nAna maya, and the final stage of Ananda maya, in increasing order of subtlety). svAmi DeSikan selects the Ananda svarUpatvam as the guNa of import for this pASuram - "muzhu nalam" - amita rasatayA. One could argue that the jIva also in its nature is of Ananda svarUpam. To distinguish BhagavAn's Ananda svarUpam from that of the Ananda svarUpam of the jIva-s (which is not fully manifested because of the effects of karma-s), svAmi DeSikan adds the word amita - unlimited, flawless. niravadhika Ananda svarUpan.
+
+Remember that that these guNa-s at the pASuram level are all guNa-s that support the guNa at the daSakam level - paratvam, and the guNa at the Satakam level - sevyatvam. This concept that is fundamental to tAtparya ratnAvaLi, should be kept in mind when meditating on the guNa for each [[P60]] pASuram as we go along. Also note the extent of thought and analysis that have gone into the choice of the principal guNa for this pASuram. This is an example of the rigorous analytical thought process that has gone into the selection of one principal guNa for each pASuram by svAmi DeSikan, which is the unique contribution of tAtparya ratnAvaLi.
+
+Also recall that this is a ratnAvaLi - a garland that has a thread of sequence embedded in it. There is a connection between the guNa in the previous pAsuram with that in the current pASuram and so on. The first pASuram talked of His infinite kalyANa guNa-s; the current pASuram gives the basis for that - namely, that His divya Atma svarUpam is flawless, and of the nature of Infinite Bliss - there is no room for any negatives.
 </details>
 </details>

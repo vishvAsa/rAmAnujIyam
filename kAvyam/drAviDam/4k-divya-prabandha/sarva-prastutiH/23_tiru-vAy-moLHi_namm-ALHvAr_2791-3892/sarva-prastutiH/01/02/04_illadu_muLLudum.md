@@ -1,7 +1,6 @@
 +++
 title = "०४ इल्लदु मुळ्ळुदुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०५ - ०४</summary>
 
 इल्लदु मुळ्ळदुम्--अल्ल तवऩुरु  
@@ -242,5 +241,15 @@ Through this verse, Nammāḻvār affirmatively explains about the sweetness of 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 An inexhaustible fountain of bliss that the Lord is, one has to attach oneself to such a fountain, only through a complete severance of attachment to the ephemeral and illusory worldly pleasures and distractions, with uncompromising rigidity; hence, this advice of the Āḻvār to the fellow-beings.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इल्लतुम् उळ्ळतुम् अल्लतु अवऩुरु  
+ऎल्लैयिल् अन्नलम् पुल्कु पऱ्ऱऱ्ऱे.  
+
+illadum uLLadum alladu avan uru ellai il annalam pulgu paRRaRRE.
+
+"illadum uLLadum alladu avan uru, ellai il an'nalam pulgu paRRaRRE" - He is very different from the acetana-s and cetana-s (the insentient and sentiments); His nature is one of being endowed with infinite auspicious qualities. Remove yourself from all other attachments, and embrace Him tightly. [[P80]] svAmi DeSikan has described the guNam sung in this pASuram as "tAdRk sarvAnukUlyAt". For such people (namely, those who have overcome the sense of 'I' and 'nine'), BhagavAn is favorable to them, kind to them. In other words, He makes Himself easily accessible to them. The key word in the pASuram that relates to this guNa chosen by svAmi DeSikan for this pASuram is 'pulgu' - embrace Him tightly. SrImad TirukkuDandai ANDAvan places special emphasis on this word in the pASuram. There is nothing more enjoyable for our soul than to tightly embrace Him. He is more enjoyable than all things known, in all ways - sarva prakArattAlum sarvattinum anukUlan AgaiyAl. Not only that; He is anukUlan in this manner to everyone without distinction - everyone who has given up attachment to everything else and has surrendered to Him. Note that the guNa at the daSakam level is sarva-yogyan, sarva-saman, sarva-ArAdhyan; the guNa chosen by svAmi DeSikan for the current pASuram nicely supports the guNa at the daSakam level.
 </details>
 </details>

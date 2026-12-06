@@ -1,7 +1,6 @@
 +++
 title = "०७ अडङ्गॆऴिल् शम्बत्तु,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०८ - ०७</summary>
 
 अडङ्गॆऴिल् सम्बत्तु--अडङ्गक्कण्डु ईसऩ्  
@@ -263,5 +262,29 @@ If asked, ‘if the above mentioned situation is accepted, why today only the de
 > heart’s content. So does our fear to approach the Almighty vanish as
 > soon as we realise that we are His children, the natural objects of
 > His boundless love.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अटङ्कॆऴिल् चम्पत्तु अटङ्कक्कण्टु ईचऩ्  
+अटङ्कॆऴिल् अःतॆऩ्ऱु अटङ्कुक उळ्ळे.  
+
+aDa’ngu ezhil sampattu aDa’ngak kaNDu ISan [[P83]] aDa’ngu ezhil ahdu enRu aDa’nguga uLLE.
+
+"aDa’ngu ezhil sampattu aDa’ngak kaNDu ahdu ISan aDa’ngu ezhil enRu uL aDa’nguga" - Realize that all the wealth in both the leelA vibhUti and nitya vibhUti are totally under His control, and become totally subservient to Him, realizing that you are all part of His wealth.
+
+svAmi DeSikan describes the guNa that stands out in this pASuram as "Subha vibhavatayA" - Because all His belongings are auspiciously disposed to our reaching Him. (vibhava - wealth, Subha - auspicious).
+
+In the previous pASuram we saw that BhagavAn is a suhRt (well-wisher, friend) for everyone without bias. But He has as His wealth, both the nitya vibhUti and the leelA vibhUti. In His nitya vibhUti He has the nitya sUri-s who are far above us in realization. Some of us might feel hesitant to approach Him, feeling that these nitya sUri-s may laugh at us because of lowly status. BhagavAn also has as His possession the devatA-s in His leelA vibhUti, and they are known to create obstacles to our approaching Him as evidenced by the Sruti. bRhadAraNya upanishad (1.4.10) says: tasmAt eshAm tan'na priyam yadetanmanushyA vidyuh - The gods do not like us to know Brahman. This is because the deva-s consider that we are all like animals that should toil for them alone, and if we worship BhagavAn and stop worshipping them, it causes pain to them. This is also declared in the bRhadAraNyaka Upanishad -
+
+यथापशुरेवं स देवानाम्। यथा ह वै बहवः पशवो भुञ्ज्युः। एवमेकैकः पुरुषो देवान् भुनक्ति।  
+एकस्मिन्नेव पशवादीयमानेऽप्रियं भवति।  
+yathApaSurevam sa devAnAm । yathA ha vai bahavah paSavo bhu~njyuh ।  
+evamekaikah purusho devAn bhunakti ।  
+ekasminneva paSavAdIyamAne'priyam bhavati ।  
+
+[[P84]] But we should remember that the nitya sUri-s in His nitya vibhUti and the gods in His leelA vibhUti are both His belongings, and are subject to His will. They will have no choice except being auspicious to us if He wills so, as declared in the same mantra in bRhadAraNya Upanishad - tasya ha devASca na abhUtyA ISate. If we surrender to Him with the realization that we are also part of His vibhUti just as these deva-s etc. are, and if we realize that it is our birthright to perform eternal kai'nkaryam to Him, nothing can interfere with that. And His wealth is available for all of us to enjoy, as we are all His children, just as a father's wealth is there for the son to enjoy. This is the message conveyed by the phrase "Subha vibhavan".
+
+AzhvAr's instruction to us in this pASuram is that we should clearly realize that all that exists is under His control, and we should therefore surrender to Him with mahA viSvAsam without the slightest doubt - ISan aDa'ngu ezhil ahdu enRu uL aDa'nguka.
 </details>
 </details>

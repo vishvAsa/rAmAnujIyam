@@ -1,7 +1,6 @@
 +++
 title = "०८ करुत्तिल् तेवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१९ - ०८</summary>
 
 करुत्तिल्देवु मॆल्लाप्पॊरुळुम्,  
@@ -195,5 +194,19 @@ To preserve by sheer will all the three worlds?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This cuts across the popular notion that Brahmā is the functional Deity for creation and Viṣṇu, the Deity for sustentation. Actually, Mahā Viṣṇu controls all the three functions of creation, preservation and dissolution, and Brahmā and Rudra are mere functionaries on His behalf.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+करुत्तिल् तेवुम् ऎल्लाप् पॊरुळुम्  
+वरुत्तित्त मायप्पिराऩैयऩ्ऱि, आरे  
+[[P32]] तिरुत्तित् तिण्णिलै मूवुलकुम्, तम्मुळ्  
+इरुत्तिक् काक्कुम् इयल्विऩरे?  
+
+karuttil dEvum ellAp poruLum varuttitta mAyap pirAnai anRi, ArE tiruttit tiN nilai mU ulagum tammuL iruttik kAkkum iyalvinarE.
+
+Who else is there other than shrIman nArAyaNan, Who, by His mere will, created all the gods including rudra, indra etc., is the antaryAmi in everyone, a well-wisher for all without exception, ensures an orderly functioning of everything in all the universes, and bestows auspiciousness on all and removes inauspiciousness for all?
+
+SvAmi deshikan presents the aspect of BhagavAn's Supreme Lordship that is sung in this pAsuram as 'jagad avana dhiyam' - He whose mind is set on protection of all things in the worlds that He created - mU ulagum tammuL iruttik kAkkum iyalvinarE. shrI PBA explains this as 'mU ulaga'ngaLaiyum kAppadaiyE eppOdum sindai seybavan' - He whose thoughts are always on protecting what He has created, which includes everything without exception in all the worlds. Just as He created everything with His mere will, He protects everything with His mere sankalpam (will) as well. He alone is sarveshvaran because His mind is always devoted to protection of all the beings that He created, even as the mind of the mother who gives birth to a child considers it her responsibility to protect the child she gave birth to. One need not be confused thinking that the Protector has to be different from the Creator, as is sometimes incorrectly believed by some. He accomplishes the function of creation of all things by being the antaryAmI of the four-faced brahmA, and by being his guide and power.
 </details>
 </details>

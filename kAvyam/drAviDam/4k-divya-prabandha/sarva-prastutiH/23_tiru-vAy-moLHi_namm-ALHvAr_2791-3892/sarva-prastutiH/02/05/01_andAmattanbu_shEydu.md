@@ -1,7 +1,6 @@
 +++
 title = "०१ अन्दामत्तन्बु शॆय्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४५ - ०१</summary>
 
 अन्दामत्तऩ्पुसॆय् तॆऩ्ऩाविसेरम्माऩुक्कु,  
@@ -229,5 +228,21 @@ His lips and feet also like lotus red, aglow is His person like red gold.
 \(ii\) Tirumālai Aṇṭāṉ, referred to earlier, told Śrī Rāmānuja, while studying this song, that he had heard it said by his preceptor, yāmunācārya, that the Āḻvār rejoices in this song as the Lord has joined him along with the entire band of ‘Nityā Sūrīs’ as apired for by him. But Śrī Rāmānuja opined that this song relates how the Lord’s person, His jewels, weapons etc, all of which lacked lustre and were as good as non-existent before He mingled with the Āḻvār, now shine with extra brilliance which fascinated the Āḻvār so much.
 
 \(ii\) Yet another version is: In that section of the Vedās, known as the ‘Antarāditya Vidyā,’ the Lord is said to shine inside the Sun, assuming a body glittering like gold, lotus-eyed, bejewelled and so on; the Lord has now entered the Āḻvār’s person with all that splendour.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अन्तामत् तऩ्पु चॆय्तु ऎऩ्ऩाविचेर् अम्माऩुक्कु  
+अन्तामवाऴ् मुटिचङ्कु आऴिनूलारमुळ  
+चॆन्तामरैत् तटङ्कण् चॆङ्कऩिवाय् चॆङ्कमलम्  
+चॆन्तामरैयटिकळ् चॆम्पॊऩ् तिरुवुटम्पे.  
+
+an-dAmattu anbu seidu en Avi sEr ammAnukku an-dAma vAzh muDi sa'ngu Azhi nUl Aram uLa sen-tAmarait taDam kaN se'nkani vAi se'nkamalam sen-tAmarai aDik-kaN sempon tiru uDambE.
+
+Having the same great attachment to me that He displays towards the nitya sUri-s in shrI vaikuNTham, and having intermingled with my soul, BhagavAn’s divine ornaments (His divine conch and cakra, as well as His Sacred thread and His pearl necklace), and His divine tirumEni all shine with new brilliance. His divine eyes become wide and beautiful like the freshly blossomed lotus flower; His beautiful lips are smiling and look like the wide open beautiful red lotus flower, and His divine Feet display the same happiness by turning beautiful like the freshly blossomed red lotus flower. His whole beautiful body is glittering like gold – all because of His extreme delight in associating with His devotee.
+
+svAmi deshikan describes the guNam reflected in the first pAsuram as ‘sva-prAptyA siddha kAntim’ – ‘an-dAmattu anbu seidu en Avi sEr ammAn’ - He who attains a special effulgence in His whole appearance, including all His weapons etc., as soon as He unites with His devotee. The description is self-explanatory, based on AzhvAr’s pAsuram and its meaning given above. sAkShAt svAmi describes that in this pAsuram, AzhvAr brings out the point that just as the divine beauty of His tirumEni and the beauty of the divine weapons are attributes of emperumAn, the natural union of emperumAn with His devotee is also a natural trait of emperumAn – ‘en Avi sEr ammAn’.
+
+shrImad ANDavan describes this as ‘viDAyar maDuviLE serumAp pOlE sErndAn’ – He embraces [[P67]] His devotee with the same intensity with which an extremely thirsty person will jump and consume the water when he spots a pool of water. And He does this because He is the Lord of the devotee, and the devotee is His own property from whom He has been separated for too long. shrImad ANDavan notes that this tiruvAimozhi is sung in the spirit of ‘puNarcci magizhdal’ – a girl sharing with her close friend the delight of her union with her beloved consort. BhagavAn’s guNam of seeking His devotee and blessing Him and feeling great joy in the process is compared to Ganges coming by itself and soaking a lame person wherever he stands.
 </details>
 </details>

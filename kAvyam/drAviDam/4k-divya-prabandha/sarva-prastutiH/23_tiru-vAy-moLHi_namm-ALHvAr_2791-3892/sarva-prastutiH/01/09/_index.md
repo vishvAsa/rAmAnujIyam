@@ -1,7 +1,6 @@
 +++
 title = "+०९ इवैयु मवैयुमुवैयुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,51 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 चित्ते कॢप्त-प्रवेशं, भुज-शिखर-गतं, तालु-सिंहासनस्थम् ।  
 चक्षुर्-मध्ये निविष्टं, स्थितम् अलिक+++(=भाल)+++-तटे, मस्तके तस्थिवांसं,  
 प्रत्याहारोक्त-रीत्या विभुम् **अनुबुभुजे** सात्म्य-भोग-प्रदानात् ॥ (1-9) 20 +++(5)+++
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P217]] tiruvAimozhi 1.9 - ivaiyum avaiyum
+
+पर्यन्ते [दृष्टम्] (1.9.1) अत्के च दृष्टं (1.9.2) स्व-विरह-विधुरं (1.9.3)  
+डिम्भवत् पार्श्व लीनं (1.9.4)  
+चित्ते „प्त प्रवेशं (1.9.5) भुज शिखर गतं (1.9.6) तालु सिम्हासनस्थम् (1.9.7)।  
+चक्षुर्मध्ये निविष्टं (1.9.8) स्थितम् अलिकतटे (1.9.9) मस्तके तस्थिवांसं (1.9.10)  
+प्रत्याहारोक्तरीत्या विभुम् अनुबुभुजे सात्म्य भोग प्रदानात् (1.9) ॥  
+
+paryante [dRshTam] (1.9.1) atke ca dRshTam (1.9.2)
+
+sva-viraha-vidhuram (1.9.3) Dimbhavat pArSva lInam (1.9.4) citte klRpta praveSam (1.9.5) bhuja Sikhara gatam (1.9.6)
+
+tALu simhAsanastham (1.9.7) ।  
+
+cakshur-madhye nivishTam (1.9.8) sthitam alikataTe (1.8.9) mastake tasthivAmsam (1.9.10)
+
+pratyAhAroktarItyA vibhum anububhuje sAtmya bhoga pradAnAt (1.9) ॥  
+
+svAmi DeSikan describes the message of this tiruvAimozhi as reflecting BhagavAn's guNam expressed as 'sAtmya bhoga pradAnAt' - 'Because He gives the enjoyment of Himself to His devotee in small doses at a time such that the devotee completely enjoys, digests, and assimilates every instance of His revealing Himself' - in other words, in small steps at a time. In our [[P218]] tradition, it is considered that BhagavAn does not reveal Himself completely to a devotee all at once, because such an experience could be unbearable for the devotee in one dose. This is the explanation given for ANDAL having gone through great agony and suffering of being separated from Him (nAcciyAr tirumozhi); He reveals Himself to her only in gradual steps, before She ultimately unites with Him. We will see the ten pASuram-s of this tiruvAimozhi supporting this aspect of BhagavAn's guNam.
+
+In his introduction to this tiruvAimozhi in his 'bhagavad vishaya sAram', SrImad TirukkuDandai ANDavan notes that BhagavAn interacts with AzhvAr in different roles each time: as He would with PirATTi - His consort, as He would with garuDan - His vehicle, as with AdiSeshan - His bed, and as with YaSodA - His mother. In each case, He lets AzhvAr completely digest that experience and enjoy it, and AzhvAr is describing these different experiences in this tiruvAimozhi. AzhvAr sang in pASuram 1.8.5 - "poi kalavAdu en mei kalandAnE" - 'He mingled with my body in actual fact'. In the current tiruvAimozhi, AzhvAr describes the different ways and the different steps in which BhagavAn mingled with him.
+
+In conclusion of this tiruvAimozhi, it is noted that just as bhakti yogi-s take a stepwise approach in adopting the steps of bhakti yoga, and thus gradually advancing their level of bhakti, so also, BhagavAn has bestowed His union with AzhvAr in gradual steps to AzhvAr, such that each step and its full enjoyment are digested completely by AzhvAr. This is referred to as 'pratyAhAra kramam' - 'withholding, approaching in gradual steps' in bhakti yoga. Thus, AzhvAr has described the steps through which BhagavAn bestowed His samSlesham - mei kalanda vagai - physical union, with AzhvAr in gradual steps. This is supported by the following thoughts in the ten pASuram-s of this tiruvAimozhi: BhagavAn approaches AzhvAr, along with PirATTi, with all His Glory expressly revealed to AzhvAr, by appearing in the region around AzhvAr, as if looking for the best point to approach AzhvAr and present Himself to him (1.9.1)
+
+[[P232]] Having taken many incarnations etc., in which He performs great acts beyond comprehension just to attract AzhvAr to Him, and after attracting AzhvAr to Him through His infinite kalyANa guNa-s, BhagavAn gets even closer to AzhvAr now (1.9.2).
+
+Though He has garuDan and PirATTi close to Him, He prefers to be with AzhvAr rather than mingling with garuDan, PirATTi, the nitya sUri-s, etc., and instead, is looking for the best way to climb on to AzhvAr's waist like Child KRshNa trying to get on to YaSodA's waist (1.9.3).
+
+BhagavAn in the form of KaNNan has now climbed on to AzhvAr's waist, and is giving AzhvAr the experience of Mother YaSodA (1.9.4)
+
+BhagavAn has now moved to AzhvAr's chest, even as PirATTi resides eternally in BhagavAn's vaksha sthalam - agalakillEn iRaiyum enRu alarmEl ma'ngai uRai mArbhA! (1.9.5)
+
+Next, BhagavAn climbs on to AzhvAr's shoulders, just as He is seated on nitya sUri garuDAzhvAr (1.9.6)
+
+Next He takes His seat on AzhvAr's tongue, a place from which no one can take Him away (1.9.7)
+
+BhagavAn next occupies the center of AzhvAr's eyes, with His delicate form (1.9.8)
+
+BhagavAn moves over to AzhvAr's forehead next (1.9.9)
+
+From there, He moves over and takes permanent residence on AzhvAr's head, with His divine feet worshipped by all the deva-s (1.9.10)
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

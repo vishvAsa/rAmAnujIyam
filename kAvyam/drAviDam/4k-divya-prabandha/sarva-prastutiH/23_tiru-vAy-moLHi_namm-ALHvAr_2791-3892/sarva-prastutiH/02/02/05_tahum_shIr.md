@@ -1,7 +1,6 @@
 +++
 title = "०५ तहुम् शीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१६ - ०५</summary>
 
 तगुंसीर्त् तऩ्तऩिमुदलिऩुळ्ळे,  
@@ -200,5 +199,32 @@ C.f. Śloka 12 of the hymnal gems of Yāmuna, where He queries:
 
 > “Who but Śrīman Nārāyaṇa is the red lotus-eyed?  
 > Who but He is Puruṣottama, the highest?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तकुम् चीर्त् तऩ् तऩिमुतलिऩुळ्ळे  
+मिकुन्तेवुम् ऎप्पॊरुळुम् पटैक्क  
+तकुम् कोलत् तामरैक् कण्णऩॆम्माऩ्  
+मिकुम् चोति मेलऱिवार् यवरे?  
+
+tagum sIrt tan tani mudalinuLLE migum dEvum epporuLum paDaikka tagum kOlat tAmaraik kaN en ammAn migum cOdi mEl aRivAr yavarE?
+
+[[P27]] tan tani mudalil uLLE migum dEvum ep-poruLum paDaikka tagum sIr tagum kOlam tAmaraik kaNNan en ammAn migum cOdi mEl evar aRivAr? – No one can even comprehend the immense beauty and greatness of the tirumEni - divine form - of our Lord who has all the knowledge and the power to create all the great gods and everything else by His mere will and without any other accessories, and who has the beautiful lotus-like reddish eyes that befit His Supreme Lordship.
+
+SvAmi deshikan identifies the key aspect that is presented in this pAsuram in support of BhagavAn's Supreme Lordship as the beauty of His eyes - 'tad-anuguNa dR^isham' - He is One with beautiful lotus-like eyes that befit His Supreme Lordship - tagum kOlat tAmaraik kaNNan. There are some unique aspects of BhagavAn that do not apply to anyone else - the shrIvatsam mole on His chest, His being the Consort of lakShmI, His beautiful lotus-like eyes, etc. AzhvAr specifically sings about His beautiful eyes here - tagum kOlat tAmaraik kaN en ammAn. It is not just the beauty of the eyes that stands out about His eyes; the very sight of His eyes falling on anyone will wipe out all their sins.
+
+The beauty of His eyes are sung in the veda-s. In the upaniShad, when the process of creation is described, the word 'aikShata' is the one that is used: sad eva saumyedam agra AsId ekam eva advitiyam tad aikShata bahu syaM prajayeya (taitt. 2.1.1), and also in the subsequent description. Even though the word is generally translated as 'It thought', it really is derived from the word 'IkSha' - to see.
+
+By the very beauty of His eyes, He can conquer anyone. 'jitaM te puNDarIkAkakSha namaste vishva bhAvana' - The Creator of the Universe, shrIman nArAyaNan, wins over the devotee by His very lotus-eyes.
+
+HanumAn describes rAma to sItAdevI through a reference to His lotus-like eyes that steal the minds of all devotees - "rAmah kamala patrAkShaH sarva sattva manorathaH”. In chAndogya upaniShad (1.6.6 & 7), we have the description –
+
+य एषोऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते---।  
+तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी---॥  
+ya eShaH antarAditye hiraNmayaH puruSho dR^ishyate …. ।  
+tasya yathA kapyAsaM puNDarIka evam akShiNI ….. ॥  
+
+He shines like gold in the middle of the Sun, and His eyes shine like the blossoming lotus. The write-ups for the nAma-s padma nibhekShaNaH (347), aravindAkShaH (349), and [[P28]] shubhekShaNaH (395), in the shrI ViShNu sahasra nAma e-book contain a lot more detail about the mahimA - greatness of BhagavAn's lotus eyes, with many additional supports from the shruti and smR^iti-s.
 </details>
 </details>

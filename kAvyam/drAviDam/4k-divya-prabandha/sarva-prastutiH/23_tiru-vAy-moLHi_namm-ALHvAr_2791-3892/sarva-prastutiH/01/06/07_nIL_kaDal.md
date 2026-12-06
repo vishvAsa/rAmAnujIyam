@@ -1,7 +1,6 @@
 +++
 title = "०७ नीळ् कडल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५२ - ०७</summary>
 
 नीळ्गडल् सूऴिलङ् गैक्कोऩ्  
@@ -218,5 +217,17 @@ The devotees of the Lord Śrīman Nārāyaṇa asked Nammāḻvār, ‘you advis
 प्र॥ नी कडल्-विशालवाद समुद्रदिन्द, श - परिवृतवाद, इल-लङ्कापुरिगॆ, को-नायकनाद रावण, तोळ् कळ्-(२०) बाहुगळन्नू, त-(१०) तलॆगळन्नू, तुणिरॆय भेदिसि तुण्डु तुण्डु माडिदवन (श्रीरामन), ताळिकुळ् पादगळन्नु कुरितु, तलै यिल्‌वण-शिरस्सिनिन्द प्रणाममाडि, नाटक-कालवॆम्ब [[समुद्र वन्नु|समुद्रवन्नु]], कर्मि-दाटिरि.
 
 [[P69]] ता॥ ([[निरतिशयोग्यनाद|निरतिशयभोग्यनाद]] [[भगवनन्नु|भगवन्तनन्नु]] हॊन्दुववरिगू हेगॆ कालक्षेपवन्नु माडबेकॆन्दरॆ) लङ्कापुरीनायकनाद (दुष्टराक्षसनाद) रावणन [[बाहुतिर्द परस्परॆगळन्नॆल्ला|बाहुशिरःपरम्परॆगळन्नॆल्ला]] भेदिसि [[(साधुपरित्रा णवम्माडिद)|(साधुपरित्राणवम्माडिद)]] [[श्री वन शापारविगळल्लि|श्रीरामन पादारविन्दगळल्लि]] साष्टाङ्गप्रणामवं माडुत्त [[(तद्गुणकीर्त नन्द|(तद्गुणकीर्तनदिन्द)]], कालसमुद्रवन्नु [[दाटरि,|दाटिरि.]]
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नीळ्कटल् चूऴ् इलङ्कैक्कोऩ् तोळ्कळ् तलैतुणि चॆय्ताऩ्  
+ताळ्कळ् तलैयिल् वणङ्कि नाळ् कटलैक् कऴिमिऩे.  
+
+nIL kaDal SUzh ila'ngaik kOn tOLgaL talai tuNi SeidAn tALgaL talai vaNa'ngi nAL kaDalaik kazhiminE.
+
+"Pass the ocean of time in this birth by worshiping the Lotus Feet of the Lord who severed the shoulders and the heads of rAvaNan who was the chief of [[P180]] la'nkA surrounded by the vast ocean".
+
+svAmi DeSikan captures the aspect of sukara bhajanatvam in this pASuram with the words "pAda Asakta prasakteh" – He who is attached to those who are devoted to His divine Feet (Asakti – devotion, attachment; prasakti – attachment, devotion) – tALgaL talai vaNa'ngi nAL kaDalaik kazhiminE. Those who possess the knowledge about Him will realize that this samsAra is like an ocean. But they pass this ocean easily by meditating on His great valor in destroying the likes of the mighty rAvaNa. For those who are devoted to His Feet, the ocean of time in this samsAra passes very easily. SrImad TirukkuDandai ANDavan explains svAmi DeSikan's words - 'pAda Asakta praskatan'- as 'tan tiruvaDigaLait talaiyAl vaNa'ngugiravargaLiDam anugraham uLLavan' – He who is benevolent to those who worship Him with bowed heads. SrI UV comments that rAvaNan with 10 heads and 20 shoulders wouldn't even bow with just one of those heads, and so the Lord had to kill him; all we need to do is surrender to Him with humility and with bowed head at His Feet, and He takes care of getting us over the ocean of samsAra and to His abode. The aspect to enjoy in this pASuram is the extreme mercy that BhagavAn displayed towards even the likes of rAvaNan. BhagavAn gave ample opportunity to rAvaNan to realize his mistake and surrender to Him. One day at the end of the day's fight, when He could have finished off rAvaNan easily, BhagavAn told him instead: "Go and recoup some strength and come back; then we will continue the fight" – gaccha! anujAnAmi, ASvAsya niryAhi". Even though several well-wishers of rAvaNan advised him to surrender to Lord RAma, he came back to fight and refused to surrender. Even then, the Lord severed his head only one at a time, leaving behing the remaining heads and thus giving him an opportunity to surrender till the last moment - such is His mercy. In the current pASuram, AzhvAr advises us to spend our time meditating on the great story of Lord RAma and on all His brave deeds that show His enormous mercy also simultaneously; our time in this samsAra will pass very [[P181]] easily with His Grace. SrI UV points out that BhagavAn keeps aiming the arrow of viveka (discernment) at the devotee and thereby removes the confusion caused by the ten indriya-s and the mind, and the devotee is thus able to attain Him easily - 'daSa indriya Ananam ghoram yo mano rajanIcaram viveka Sara jAlena Samam nayati yoginAm' (SASvata samhitA).
 </details>
 </details>

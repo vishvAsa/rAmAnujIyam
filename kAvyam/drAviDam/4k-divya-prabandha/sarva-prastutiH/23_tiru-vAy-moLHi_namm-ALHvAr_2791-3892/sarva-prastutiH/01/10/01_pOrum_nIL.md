@@ -1,7 +1,6 @@
 +++
 title = "०१ पॊरुम् नीळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९० - ०१</summary>
 
 पॊरुमानीळ्बडै याऴिसङ्गत्तॊडु,  
@@ -307,5 +306,21 @@ As that of the Lord’s weapons, His devotees also due to the overwhelmed affect
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Even in his dreams, Mahābali had not conjured up the vision of the charming Lord presenting Himself before him, in all His grandeur and asking for a gift. Likewise, the Āḻvār had not the remotest idea that the Lord would ever come to him and reveal His exquisite charm to his naked eyes. No wonder then, he goes into raptures over the Lord’s spontaneous grace. This is indeed the key stanza for this decad.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पॊरुमा नीळ्पटै आऴिचङ्कत्तॊटु  
+तिरुमा नीळ्कऴल् एऴुलकुम् तॊऴ  
+ऒरुमाणिक्कुऱळाकि निमिर्न्त, अक्  
+करुमाणिक्कम् ऎऩ् कण्णुळताकुमे.  
+
+poru mA nIL paDai Azhi Sa'ngattODu tiru mA nIL kazhal Ezh ulagum tozha oru mANik kuraLAgi nimirnda, akkaru mANikkam en kaNNuLaDAgumE.
+
+"oru mANik kuraLAgi poru mA nIL paDai Azhi Sa'ngattODu tiru mA nIL kazhal Ezh ulagum tozha nimirnda ak-karu mANikkam en kaN uLadAgum - BhagavAn who appeared as a beautiful BrahmacAri in the form of VAmana, and who grew as Trivikrama with His divine weapons and with His unique marks of Sa'nkha and cakra on His feet that measured all the three worlds and that were worshipped by all, and whose tirumEni resembles a beautiful blue diamond, is now visible to [[P236]] my eyes."
+
+svAmi DeSikan describes BhagavAn's guNam conveyed in this pASuram through the words 'vishvag-vikrAnti dRSyam' - (vishvak - all-pervading, going or being everywhere; vikrAnti - step, stride) - He whose all-pervading strides were extended everywhere where there was a devotee during His Trivikrama incarnation.
+
+In the SabdArtham for this pASuram, SrI sAkshAt svAmi describes His divine feet as - ASritar irunda iDamaLavum nINDu varak kUDiyadAna tiruvaDi - His feet could extend to wherever there was a devotee who wanted to worship them. Not only that - now He is granting that same vision to AzhvAr (en kaNNuLaDAgumE).
 </details>
 </details>

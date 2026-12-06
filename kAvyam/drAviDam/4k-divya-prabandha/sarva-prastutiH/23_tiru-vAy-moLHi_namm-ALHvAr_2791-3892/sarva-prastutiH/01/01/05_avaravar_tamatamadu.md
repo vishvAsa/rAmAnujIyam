@@ -1,7 +1,6 @@
 +++
 title = "०५ अवरवर् तमतमदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९५ - ०५</summary>
 
 अवरवर् तमदम तऱिवऱि वगैवगै  
@@ -307,5 +306,25 @@ The above statement of the verse shall be commented in a different direction. As
 [^sm_01_01_1]:  “na sampadam samāhare vibhatām vinivartane, samartho dhriśyate kaścit tam vinā puruottamaṃ.”
 
 \(ii\) But for the influx of the requisite power from the Supreme Lord, which maintains the minor deities in their respective positions of authority, the minor deities, by themselves, would be incapable of extending favours to their votaries and vouch-safing protection to them; if they did, all by themselves, it would indeed be just as miraculous as the earthen elephants and horses, stationed in battle array, in the precincts of the petty pagodas of demi-gods (*Śāsthā*), on the outskirts of villages and towns, actually going to battle—a veritable impossibility!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+pASuram staring with "avar avar tama tamadu aRivu aRi vagai": sakala devatAntara AtmatayA ArAdhyanAi sakala phala pradan AgaiyinAlE rakshaNamum tad-adhInam. The guNa that is chosen by svAmi DeSikan for this pASuram is sthiti - protection. One has to understand the meaning of the full pASuram to appreciate how this guNa is derived. Very briefly, the idea reflected here is BhagavAn has established several devatA-s (such as varuNa, agni, vAyu etc.), and has given them powers to bestow the necessities for the people of the world, such as rain, air, heat, etc. All these are needed for the [[P66]] protection of the beings in this world. Some may be tempted to think that it is these gods who are performing at least some part of the act of our protection. AzhvAr reminds us in this pASuram that these gods have indeed the power of offering the protection in their respective areas, but it is only because BhagavAn has given them these powers, and they are able to perform these functions only because He is their antaryAmI. In other words, all these gods are also bhagavad-adhInam - in other words, they and their powers do not exist without Him, which is another guNa that supports the guNa of paratvam. 'avar avar vidi vazhi aDaiya, ninRanarE" - BhagavAn stands as the Supreme One who bestows the powers to these gods (such as indra, rudra, brahmA etc.), based on their karma phalans.
+
+SrI Ve'nkaTeSAcArya captures this idea in the following explanation for svAmi DeSikan's choice of sthiti (protection) as the guNa here: emperumAn sakala devatAntara AtmatayA ArAdhyanAi sakala phala pradan AgaiyAlE rakshaNamum tad- adhInam. SrImad TirukkuDandai ANDavan explains the idea conveyed as follows: antaryAmIyAna nArAyaNan tAn phalan koDukkiRAn enbadAl devarkaLAl Seyyap paDukiRa rakshaNamum (kAppARRutalum) SrIman NArAyaNan tAn SeikiRAn - aham hi sarva yaj~nAnAm bhoktA ca prabhureva ca. The concept that the function of sthiti - protection, is assigned to the gods by BhagavAn, is found in the following Slokam from the gItA:
+
+देवान् भावयतानेन ते देवा भावयन्तु वः।  
+परस्परं भावयन्तः श्रेयः परमवाप्स्यथ॥  
+devAn bhAvayatAnena te devA bhAvayantu vah ।  
+parasparam bhAvayantah Sreyah param avApsyatha ॥ ---gItA 3.11  
+
+"By this (by this sacrifice), you propitiate the gods who form My Body and have Me as their self. Worshiped by sacrifices, may these gods, who have Me as [[P67]] their self, nourish you with food, drink etc. Thus supporting each other, may you attain the highest good called moksha!"
+
+The key concept relevant for us here is that BhagavAn has established the gods such as varuNa, vAyu etc. to give us the necessities for our living. Thus, in a sense they are performing the act of rakshaNam - protection. But this should not be taken to mean that these gods are doing the actual act of rakshaNatvam of us. It is He who is giving them this power, based on their karma phalan and their rigorous worship of Him, and they are purely subservient to Him - they are His adhInam - under His control. BhagavAn is the Ultimate Enjoyer and Recipient of all our offers to these gods:
+
+aham hi sarva yaj~nAnAm bhoktA ca prabhureva ca । (gItA 9.24)  
+
+"I am the only Enjoyer and the only Lord of all sacrifices". Bhagavad RAmAnuja explains that "I am the only Lord" here means that He is the only One who bestows the benefits or the rewards everywhere.
 </details>
 </details>

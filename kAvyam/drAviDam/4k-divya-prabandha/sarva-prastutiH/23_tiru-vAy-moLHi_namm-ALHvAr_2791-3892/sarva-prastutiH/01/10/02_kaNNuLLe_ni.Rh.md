@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्णुळ्ळे निऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९१ - ०२</summary>
 
 कण्णुळ्ळे निऱ्कुम् कादऩ्मैयाल्दॊऴिल्,  
@@ -271,5 +270,25 @@ Once Vēlveṭṭi Nambiyār enquired Nampiḷḷai, ‘when Śrī Rāma surrend
 \(i\) It is by no means surprising that the Lord Who is bound by the deep love of the devotees, always keeps Himself in their vicinity. But the Āḻvār now touches upon the Lord’s overwhelming generosity in presenting Himself even to those who utter the number twenty-six, in the course of casual enumeration. The non-sentient body has 24 ingredients, such as Mind, senses, tanmātrās etc; the sentient soul which takes possession of the body and directs it, is the 25th tattva (principle) and the Lord is the 26th tattva, controlling, as He does, both the body and the Soul which constitute, as it were, His bodies. This explains the significance of number 26, denoting the Lord.
 
 \(ii\) The Āḻvār exclaims: “When the Lord can be got at even by casual enumeration, what more do we need for our salvation?” By this, he means that God’s grace is the sole means of salvation and nothing is needed on our part. There are no special conditions supporting His grace which operates unasked and unaided. What is wanted is non-resistance or nonrejection when Grace is offered. When it was pointed out to the great Ācārya, Nampiḷḷai, by one of his disciples, named, Vēlveṭṭippiḷḷai that Śrī Rāma offered Śaraṇāgati to the king of the oceans, facing east and observing other ritualistic formalities, the learned Preceptor elucidated that it was done so by Śrī Rāma as a matter of course, in keeping with his orthodox background and not as something mandatory. As a matter of fact, Śrī Rāma resorted to the said ‘Śaraṇā-gati’ only on the advice of Vibhīṣaṇa who, however, did not have a single dip in the ocean before he sought asylum at the feet of Śrī Rāma. The lesson to be learnt from this contrasting picture is that ‘Śaraṇāgati’ (surrender to the Lord’s loving grace) could be performed iṇ any manner, with or without a bath, the one who hasn’t had his bath already, not being under any compulsion to take a bath and, conversely, the one who has had his bath already, need not defile himself by way of emulating the former.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कण्णुळ्ळे निऱ्कुम् कातऩ्मैयाल् तॊऴिल्  
+ऎण्णिलुम् वरुम् ऎऩ् इऩिवेण्टुवम्?  
+मण्णुम् नीरुम् ऎरियुम् नल्वायुवुम्  
+विण्णुमाय् विरियुम् ऎम्पिराऩैये.  
+
+kaNNuLLE niRkum kAdanmaiyAl tozhil eNNilum varum en ini vENDuvam?
+
+maNNum nIrum eriyum nal vAyuvum viNNumAi viriyum em pirAnaiyE.
+
+"kAdanmaiyAl tozhil, kaNNuLLE niRkum; kAdanmaiyAl tozhil eNNilum varum; maNNum eriyum nal vAyuvum viNNumAi viriyum em pirAnai ini en vENDuvam? - If we worship Him with devotion, He will present Himself to us in person; if we meditate Him with devotion, then again He will appear to us; For the sake of the jIva-s, He Himself has become the five elements - earth, water, agni, air, [[P237]] and the vast expanse of space; What more do we need to ask of Him?" svAmi DeSikan describes BhagavAn's guNam sung by AzhvAr in this pASuram, and that supports His guNam of 'sva-vitaraNa mahA audAryam' - His magnanimity of giving Himself freely and without restraint to His devotee - through the words 'vigaNana sulabham' - eNNilum varum. 'vigaNana' is given the meaning 'computing, calculation'; or, 'considering, deliberating' in the dictionary. To understand the meaning of 'vigaNana sulabham' in our context, one should look at the multiple interpretations that have been given by AcAryas for AzhvAr's words - 'eNNilum varum'.
+
+He will come as soon as one thinks of Him with pure devotion (One is reminded of gajendra moksham, draupadi vastrApaharaNam, etc.) He will appear when one meditates on Him with devotion e.g., as when doing mantra japa with the counting of beads Even when one is only counting numbers starting with 1 and sequentially counting, when the person reaches the number 26, BhagavAn will be willing to consider that the person really was thinking of Him as the 26th tattva, and will appear to that devotee (this is na'njIyar's interpretation). SrI Ve'nkaTeSAcArya offers this as his interpretation for svAmi DeSikan's description - vigaNana sulabhan.
+
+He who exceeds all expectations of His devotee in conferring bliss. This is given as the main gist of this pASuram in PiLLAn's vyAkhyAnam - sarva jagadISvaranAna emperumAn tannuDaiya abhiniveSattAlE ennuDaiya manorathattai vi'njum paDi ennuDaiya kaNgaL tuDakkamAga uLLa sarva karaNa'ngaLukkum bhogyamAga, ini namakku vENDuvadunDO engiRAr. Of the above interpretations, SrI UV comments that svAmi DeSikan's words 'vigaNana sulabhan' best corresponds to na'njIyar's interpretation - the third in the list above. Alternately, if vi- is taken as negation, and gaNanam is 'cintanam' - thinking, expectation, manoratham, - then 'vigaNana sulabhan' [[P238]] could be taken to mean that He is sulabhan who exceeds all expectations of the devotee (the last interpretation above).
+
+The interpretation that BhagavAn is easily attainable through meditation and repeated chanting of His nAma-s with devotion seems to explain well the words 'eNNilum varum' - vigaNana sulabhan, which is close to the second interpretation above. SrI UV describes this as 'japa kAlattil mantra japa eNNikkaiyilum varuvAn.'
 </details>
 </details>

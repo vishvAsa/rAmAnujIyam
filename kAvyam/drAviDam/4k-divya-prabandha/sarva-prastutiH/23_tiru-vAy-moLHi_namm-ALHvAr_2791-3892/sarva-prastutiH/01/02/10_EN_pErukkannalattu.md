@@ -1,7 +1,6 @@
 +++
 title = "१० ऎण् पॆरुक्कन्नलत्तु,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८११ - १०</summary>
 
 ऎण्+++(=गणना)+++पॆरुक्क्+++(=वर्धयत्)+++ +++(ज्ञाननानन्दादि-)+++ अन्-नलत्तु+++(=गुण)+++  
@@ -280,5 +279,27 @@ For better understanding of the commentary, the Tamiḻ phrase, ’īṟu ila’
 > on ‘Tirumantra’. This only goes to emphasize that not a moment should
 > be lost in learning the Science that will lead us to God, the more so,
 > when human life is precarious and uncertain.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎण्पॆरुक्कु अन्नलत्तु ऒण्पॊरुळ् ईऱिल  
+वण्पुकऴ् नारणऩ् तिण्कऴल् चेरे.  
+
+eN perukku an'nalattu oN poruL IRla vaN pugazh nAraNan tiN kazhal SerE.
+
+"eN perukku an'nalattu oNporuL Iru ila; eN perukku vaN pugazh IRu ila; Iru ila vaN pugazh nAraNan tiN kazhal SEr" - Surrender at the never-failing Feet of NArAyaNan, who has as His possession the infinite collection of jIvAtmA-s whose nature is one of infinite bliss and knowledge, and who Himself in full of Infinite auspicious qualities.
+
+For ease of understanding the meaning of this pASuram, it is useful to remember the following words: IRu – antam, end; IRu ila – uncountable, immeasurable, infinite. The phrase 'IRu ila' is to be taken with 'eN poruL an'nalattu oN poruL IRu ila', 'vaN pugazh IRu ila', and 'IRu ila vaN pugazh nAraNan'. 'nalam' refers to auspicious qualities – recall 'uyarvara uyar nalam uDaiyavan', in the very first pASuram of tiruvAimozhi. vaN = strong, [[P89]] bounteous, liberal; oN = bright, beautiful, abundant.
+
+svAmi DeSikan captures the essence of this pASuram through the words "jagad avanan" - (nAraNan tiN kazhal SEr) - The Protector of everything in all the Universes. An alternate pATham is "jagad ayanan", a direct reference to NArAyaNan, the name that has the word "ayana" embedded in it. ayanam means 'abode'. Since He is the final resting place for all the beings, the NArAyaNa nAma uniquely applies only to emperumAn. AzhvAr's instruction to us in this pASuram is - "vaN pagazh nAraNan tiN kazhal SErE" - "Resort to the divine Feet of Lord SrIman NArAyaNa who is endowed with infinite kalyANa guNa-s, and whose divine Feet will never ever forsake anyone who surrenders to them". There are several interpretations for the NArAyaNa nAmam. The one that AzhvAr specifically picks in this pASuram is He who is the Lord of the countless jIva-s who by nature are j~nAna Ananda svarUpa-s" - eN perukku an'nalattu eRu ila oNporUL; Has infinite kalyANa guNa-s Iru ila vaNpugazh nAraNan Has the auspicious and never-failing Lotus Feet available to those who surrender to Him As the Lord and owner of all the jIva-s, He is the Protector of all - jagad avanan, the guNa described by svAmi DeSikan. His infinite kalyANa guNa-s are there solely for the protection of the jIva-s - "na tE rUpam na cAkAro nAyudhAni na cAspadam tatA'pi purushAkAro bhaktanAm tvam prakASase" - (jitante - 1-5) - His AtmasvarUpa, His ma'ngala vigraha, His divine weapons, His dwelling SrI vaikunTham, none of these are for His benefit; they are all for the benefit of His devotees, and He Himself belongs to His devotees. His Lotus Feet never fail anyone who seeks their protection -
+
+सकृदेव प्रपन्नाय तवास्मीति च याचते। अभयं सर्वभूतेभ्यो ददाम्येतद्व्रतम् मम॥  
+sakRdeva prapannAya tavAsmIti ca yAcate ।  
+[[P90]] abhayam sarva bhUtebhyo dadAmyetad vratam mama ॥  
+
+AzhvAr himself declares that it is BhagavAn's nature to protect - kAkkum iyalbinan kaNNa perumAn" (tiruvAimozhi 2.2.9). All these are captured by svAmi DeSikan in the phrase "jagad avanan".
+
+SrI Ve'nkaTeSAcArya uses the version "jagad ayanatayA", and gives the explanation - "Sine He is the AdhAra or Support for all the worlds, the antaryAmI in everything, and the sole means to attain Him". He is sarva ArAdhyan because of these attributes or guNa-s.
 </details>
 </details>

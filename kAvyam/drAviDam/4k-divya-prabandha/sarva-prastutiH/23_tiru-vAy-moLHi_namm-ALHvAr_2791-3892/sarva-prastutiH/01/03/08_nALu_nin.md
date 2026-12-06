@@ -1,7 +1,6 @@
 +++
 title = "०८ नाळु निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२० - ०८</summary>
 
 नाळु निऩ् ऱटु नमबऴ मैयङ् गॊडुविऩैयुडऩे  
@@ -313,5 +312,23 @@ After discussing the above facts, by following the gracious feet of Nammāḻvā
 \(ii\) Again, assuming that the worldlings further pleaded that time has run out already, and they have very little time left in the present span, the Aḷvār says that it is never too late; even if a decrepit old man dies, leaning forward on bis stick, the Lord will be gracious enough to take it as an act of obeisance to Him. The Aḷvār stresses that it is better to bow unto Him, at least during the last moments of one’s life, unlike Rāvaṇa whose creed was[^sm_01_03_2] not to bow unto any one till his death, and even while dying.
 
 [^sm_01_03_2]:  ‘na nameyam tu kasyacit’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाळुम् निऩ्ऱटुनमपऴमै अङ्कॊटु विऩैयुटऩे  
+माळुम्, ओर् कुऱैविल्लै; मऩऩक मलमऱक् कऴुवि  
+नाðम् नम् तिरुवुटै अटिकळ्तम् नलङ्कऴल् वणङ्कि  
+[[P104]] माळुम् ओरिटत्तिलुम् वणक्कॊटु माळ्वतु वलमे.  
+
+nALum ninRu aDu nama pazhamai am koDu vinai uDanE mALum; Or kuRaiu illai; mananagam malamaRak kazhuvi nALum nam tiruvuDai aDigaL tam nalam kazhal vaNa'ngi mALum Or iDattilum vaNakkoDu mALvadu valamE.
+
+mananagam malam aRak kazhuvi, nam tiruvuDai nam aDigaL tam nalam kazhal vaNa'ngi, nALum ninRu, nama pazhamai am koDu vinai uDanE mALum; nALum Or kuRaivu illai; mALum Or iDattilum vaNakkoDu mALvadu valamE. - By removing all other desires from our mind completely, and meditating on the Lotus feet of our Lord who is ever associated with our Divine Mother MahA LakshmI, all our eternal and huge sins will be immediately destroyed, and all our desires will be fulfilled; even when our soul leaves the body, it is best to die having surrendered thus to Him, over the path of bhakti yoga.
+
+svAmi DeSikan captures the essence of the pASuram as 'sarva kAla ASrayatvAt' - mALum Or iDattilum vaNakkoDu mALvadu valamE - BhagavAn is One to whom we can surrender at any time in this birth, even including at the time of death, with complete redemption from all the sins accumulated over uncountable prior births. AzhvAr points out that BhagavAn is such a sulabhan that He will accept our surrender at any time, and redeem us from all our accumulated sins over countless births - uDanE mALum, tIyinil tUSAgum, and we need not be worried that we have such huge sins accumulated to our account. SrImad TirukkuDandai ANDavan refers us to the following: "meru madara mAtro'pi rASih pApasya karmaNah keSavam vaidyam AsAdya durvyAdhiriva naSyati" (VishNu dharmam 69.110) - One might have accumulated sins the size the Meru mountain; however if this person worships keSava, the sins disappear just as the worst diseases disappear when treated by a good vaidya or doctor.
+
+[[P105]] na vAsudeva bhaktAnAm aSubham vidyate kvacit (VishNu sahasra nAmam - phala Sruti) - Nothing inauspicious ever occurs to the devotees of vAsudeva. SrI UV quotes the upanishad text: "iha ced avedIt atha satyamasti na cedihAvedIt mahatI vinashTih:" (keno. 2.5) - If one has realized (Brahman) in this birth itself, then he becomes worthy of having existed. If one has not realized, then it is a great loss.
+
+Every single word that AzhvAr has chosen is full of significance: mananam malamaRak kazhuvi - leaving behind all attachments to anya devatA-s completely; Or kuRaivu illai - There is nothing that is left to be desired or accomplished; mALum Or iDattilum - SaraNAgati at His Lotus feet can be performed even at the time of death, and He will offer His protection; tiruvuDai nam aDigaL - BhagavAn is to be worshipped together with SrI or MahA Lakshmi; uDanE mALum - You don't have to wait for another birth after surrendering to Him; nalam kazhal - His Lotus feet will never fail anyone who has surrendered to Him once. These are the guNa-s of emperumAn that make Him a sulabhan (recall the guNa identified by svAmi DeSikan at the daSakam level).
 </details>
 </details>

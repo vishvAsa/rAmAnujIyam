@@ -1,7 +1,6 @@
 +++
 title = "०७ तोळिणैमेलुम् नन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८५ - ०७</summary>
 
 तोळिणैमेलुम् नऩ्मार्बिऩ्मेलुम् सुडर्मुडिमेलुम्,  
@@ -281,5 +280,21 @@ To the proclamation, ‘His radiant feet, He wears the cool and the beautiful ga
 > devotees, where their salvation lies.
 
 \(iii\) *Peerless Lord*: That the Lord is of incomparable excellence is brought out succinctly, later on, in III-1-2, the comparisons with lotus, gold etc., touching only a fringe of the subject. The things with which the Lord is compared actually suffer in comparison and lag far behind Him, rather pale into insignificance.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तोळिणैमेलुम् नऩ्मार्पिऩ्मेलुम् चुटर्मुटिमेलुम्  
+ताळिणैमेलुम् पुऩैन्त तण्णन्तुऴायुटैयम्माऩ्  
+केळिणैयॊऩ्ऱुमिलाताऩ् किळरुम् चुटर् ऒळि मुमूर्त्ति  
+नाळणैन्तॊऩ्ऱुम् अकलाऩ् ऎऩ्ऩुटैनाविऩुळाऩे.  
+
+tOLiNai mElum nan mArbin mElum SuDar muDi mElum tALiNai mElum punainda taNNan tuzhAi uDai ammAn kELiNai onRum ilAdAn kiLarum SuDar oLi mUrti nAL aNaindu onRum agalAn ennuDai nAvil uLAnE.
+
+"ennuDai nAvil uLAnE - He is in my tongue - BhagavAn who wears the cool and fragrant tuLasI garlands on His broad shoulders, on His vaksha sthalam - chest, on His head and on His feet, has no equal to Him in any sense, and has the tirumEni that radiates incomparable effulgence, will never leave me once He has mingled with me, and is permanently seated in my tongue."
+
+svAmi DeSikan describes the gist of this pASuram with the words 'tALu simhAsanastham' - He who is seated on my tongue as His simhAsanam. tALu means jaw or tongue. SrI UV notes that the meaning is like that of 'cAru jihvAsanastham' - cAru - beautiful, jihvA - tongue, Asanastham - seated. The word 'Asana' indicates that He is physically seated; it does not refer to His being the antaryAmI of vAk or speech, which is true also. Here it means that [[P227]] BhagavAn took a seat in the tongue that sings His praise superbly. His physical presence is what is sung here - BhagavAn is aghaTita ghaTanA sAmarthyan. He is seated with tirut-tuzhAi (tuLasI) decorating His broad shoulders with which He embraces AzhvAr, His chest on which PirATTi who makes Him embrace the devotee is seated (in Her role of purushakArattvam), His crown which shows His Seshittvam or Lordship over all, and His Feet where the devotee surrenders and which reinforces His Supreme Lordship. This order is also as if a hero garlands his weapons first, then his wife, then himself, and then gives the garland to his servant. BhagavAn decorates Himself with the tuLasI garlands as AzhvAr sings of Him, and is seated in his tongue now, with the determination that He won't be separated from AzhvAr.
+
+Just as the nAyakan decorates himself attractively when he comes to see his nAyaki, BhagavAn is enhancing His natural beauty with tuLasI garlands decorating all parts of His tirumEni and comes to AzhvAr. SrI PBA comments that since AzhvAr keeps repeatedly referring to 'taNNam tuzhAi' when he sings about PerumAL in tiruviruttam, BhagavAn decided to come to AzhvAr fully decorated with taNNam tuzhAi.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎन्नुळ् कलन्दवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४७ - ०३</summary>
 
 ऎऩ्ऩुळ्गलन्दवऩ् सॆङ्गऩिवाय्सॆङ्गमलम्,  
@@ -203,5 +202,17 @@ There’s scarcely a thing that doesn’t in Him converge.
 \(i\) Not only Lakṣmī, Brahmā and Rudra, but whatever exists subsists in Him alone. Even so, it is now made to appear that the Lord cannot subsist except by mingling with the Āḻvār. who has, in this context, given Him yet another name (like Nārāyaṇa Vāsudēva) namely, ‘The one iṇ me mingled’.
 
 \(ii\) The Lord is in full bloom and joy only after He mingled with the Āḻvār and has acquired stability like a mountain. The Lord’s resplendent person, eyes, mouth, hands and feet, all resembling red lotus, are indeed far more attractive now, than ever before, having acquired new dimensions. Little wonder then, the Āḻvār is never tired of describing the Lord’s exquisite form and His charming features, as reoriented.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P68]] ऎऩ्ऩुळ् कलन्तवऩ् चॆङ्कऩिवाय् चॆङ्कमलम्  
+मिऩ्ऩुम् चुटर्मलैक्कुक् कण्पातम् कै कमलम्  
+मऩ्ऩुमुऴुवेऴुलकमुम् वयिऱ्ऱिऩुळ  
+तऩ्ऩुळ् कलवाततु ऎप्पॊरुळुम् ताऩिलैये.  
+
+ennuL kalandavan se'nkani vAi se'nkamalam minnum cuDar malaikkuk kaN pAdam kai kamalam mannu muzhu Ezh ulagum vayiRRinuLa tannuL kalavAdadu epporuLum tAn illaiyE.
+
+ennuL kalandavan minnum cuDar malaikku se'nkani vAi se'nkamalam kaN pAdam kai kamalamE; mannum muzhu Ezh ulagum vayiRRin uLa; tannuL kalavAdadu epporuLum tAn illaiyE – By the very act of intermingling with me, My Lord’s tirumEni (divine form) grew like an effulgent beautiful huge mountain; His beautiful mouth, His lotus eyes, His hands, His feet, all got the beauty of the freshly blossomed red lotus flower; This huge divine form that He got because of His great happiness in intermingling with me resulted in His accommodating and protecting all the seven worlds in His stomach. There was nothing left behind that did not become part of Him. SvAmi deshikan describes the bhagavad guNam reflected in this pAsuram with the words ‘visphurat tun’ga mUrtim’ – minnum cuDar malai - He who grows immensely with happiness when He associates with His devotee (visphurat – glittering; tun’ga – high, tall; mUrti – form, body). AcArya-s who have written vyAkhyAna-s for this pAsuram enjoy ‘ennuL kalandavan’ as another nAma for emperumAn, just like His other nAma-s such as nArAyaNa, vAsudeva, mukunda, etc. In other words, the nAma ‘ennuL kalandavan’, shows that it is part of His nature to redeem the jIva-s by mingling with them and drawing them to Him. Just as the rest of the world suffers by being away from Him, He suffers when He is not united with the jIva-s who have not attained Him, and feels great happiness when He gets to mingle with His devotees, and shines like a glittering mountain when He unites with them.
 </details>
 </details>

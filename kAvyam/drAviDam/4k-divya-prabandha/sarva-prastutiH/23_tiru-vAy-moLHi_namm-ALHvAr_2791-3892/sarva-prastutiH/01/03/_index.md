@@ -1,7 +1,6 @@
 +++
 title = "+०३ पत्तुडैयडि यवर्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,36 @@ title = "+०३ पत्तुडैयडि यवर्"
 सर्वेष्व् आसक्तिमत्त्वात्, नत-**सुगमतया** स्व-**प्रबोध-प्रदत्वात्** ।  
 ख्याताभिख्यादि-चिह्नात् स्व-रुचि-**वितरणात्** सर्व-कालाश्रयत्वात्  
 शर्वादेः स्वाङ्ग-**दानात्**, **प्रहित**-पदतया ऽनन्त-**सौलभ्यम् आह** ॥ (1-3) 13
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P91]] TiruvAimozhi 1.3 - pattuDai
+
+बन्धार्हत्वात् स्व-भक्तैः (1.3.1) अधिकतर गुण अनन्त दिव्य अवतारात् (1.3.2)  
+सर्वेषु आसक्तिमत्वात् (1.3.3) नत सुगमतया (1.3.4) स्व-प्रबोध-प्रदत्वात् (1.3.5)।  
+ख्याताभिख्यादि-चिह्नात् (1.3.6) स्व-रुचि-वितरणात् (1.37)  
+सर्व-काल-आश्रयत्वात् (1.3.8)  
+शर्वादेः-स्व-अङ्ग-दानात् (1.3.9) प्रहित-पदतया (1.3,10)  
+अनन्त-सौलभ्यम् (1.3) आह॥  
+
+bandhArhatvAt sva-bhaktaih (1.3.1) adhikatara guNa ananta divya - avatArAt (1.3.2)
+
+sarveshu AsaktimatvAt (1.3.3) nata sugamatayA (1.3.4)
+
+sva-prabodha-pradatvAt (1.3.5) ।  
+
+khyAtAbhikhyAdi-cihnAt (1.3.6) sva-ruci-vitaraNAt (1.3.7)
+
+sarva-kAla-ASrayatvAt (1.3.8)
+
+SarvAdeh-sva-a'nga-dAnAt (1.3.9) prahita-padatayA (1.3.10)
+
+ananta-saulabhyam (1.3) Aha ॥  
+
+The guNam that is being emphasized in this tiruvAimozhi is captured by svAmi [[P92]] DeSikan as "ananta-saulabhyam" - Infinite Ease of access". (svAmi DeSikan has included the guNa emphasized at the daSakam level at the end of the corresponding Slokam for each tiruvAimozhi, as is indicated above by highlighting). We will notice that the guNa chosen for each pASuram of tiruvAimozhi 1.3 by svAmi DeSikan stands out to support this guNa of anantasaulabhyam at the daSakam level.
+
+As noted earlier, svAmi DeSikan concludes Sloka 13, identifying the 10 key guNa-s of the ten pASuram-s of tiruvAimozhi 1.3, with the summary for this tiruvAimozhi - ananta saulabhyam Aha - AzhvAr is revealing the infinite saulabhyam (infinite ease of access to the true devotee), through the ten pASuram-s of tiruvAimozhi 1.3 (pattuDai aDiyavarkku eLiyavan).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

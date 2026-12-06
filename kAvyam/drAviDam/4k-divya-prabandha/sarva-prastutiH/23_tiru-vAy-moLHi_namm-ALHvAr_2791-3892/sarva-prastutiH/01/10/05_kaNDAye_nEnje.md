@@ -1,7 +1,6 @@
 +++
 title = "०५ कण्डाये नॆञ्जे\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९४ - ०५</summary>
 
 कण्डायेनॆञ्जे करुमङ्गळ्वाय्क्किऩ्ऱु, ओर्  
@@ -237,5 +236,21 @@ Nammāḻvār in this stanza conveyed his heart as, ‘the previous statement, �
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord extends His grace out of His own sweet will, unasked and un-premeditated by us. It is this spontaneous grace of the Lord that Bhaṭṭar has emphasised all along in this decad.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कण्टाये नॆञ्चे! करुमङ्कळ् वाय्क्किऩ्ऱु, ओर्  
+ऎन्ताऩुमिऩ्ऱिये वन्तियलुमाऱु  
+उण्टाऩै उलकेऴुम् ओर् मुमूवटि  
+कॊण्टाऩैक् कण्टु कॊण्टऩैनीयुमे.  
+
+kaNDAyE ne'njE! karuma'ngaL vAikkinRu, Or eN tAnum inRiyE vandu iyalumARu unDAnai ulagu Ezhum Or mUvaDi koNDAnaik kaNDu koNDanai nIyumE.
+
+"ne'njE! ulagu Ezhum uNDAnai, Or mUvaDi Ezh ulagum koNDAnai, nIyum kaNDu koNDanai. karuma'ngaL vAikkinRu Or eN tAnum inRiyE vandu iyalumARu kaNDAyE - Oh my mind! You are enjoying along with me the empirAn who swallowed all the seven worlds and kept them in His stomach during the praLaya, and took over all the seven worlds by measuring them with His three strides. Now you have seen for yourself the way by which untold benefits are bestowed on us without our even thinking about them".
+
+svAmi DeSikan describes BhagavAn's guNam sung in this pASuram with the words - svayam udaya jusham - He who chooses to appear of His own choice (svayam - By Himself; udayam - appearance; jush - to choose) - Or eN tAnuminRiyE vandu iyalumARu. AzhvAr tells his mind: I was not expecting or [[P243]] counting on having His darSanam, nor were you. But both of us saw Him in person. This is just like His keeping all things in His stomach during praLaya, which no one was expecting; and also similar to His extending the purification extended to all the jIva-s by the touch of His feet during His Trivikrama incarnation, which nobody knowingly sought or expected. These are proofs that He is One who offers His protection of His own choice without our least expecting it.
+
+ulagu Ezhum Or mUvaDi koNDa Aayanar at Thiruvahindrapuram Indra Vimanam [[P244]] It should be kept in mind that the benefits that one derives certainly are related to one's karma-s, and not independent of it - karuma'ngaL vAikkinRu. The time when they bear fruit is purely up to Him - they will come when we least expect it - Or eN tAnum inRiyE vandu iyalum. It is not independent of our karma-s or actions. So one should strive for good karma-s all along. Also, it is not worthwhile contemplating and worrying about all our karma-s in our countless previous births, but instead, we should dedicate ourselves to devotion to Him uninterruptedly here and now. He will give the benefits without any constraints at the most unexpected time, and they will exceed all our expectations.
 </details>
 </details>

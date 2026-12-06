@@ -1,7 +1,6 @@
 +++
 title = "०५ ऒक्कलैवैत्तु मुलैप्पालुण्णिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८३ - ०५</summary>
 
 ऒक्कलैवैत्तुमुलैप्पाल् उण्णॆऩ्ऱुदन्दिडवाङ्गि,  
@@ -265,5 +264,19 @@ Nammāḻvār, in this stanza declares, ‘the Lord Śrīman Nārāyaṇa, who i
 [[प्र|प्र॥]] नक्सपिरानॊडु - [[(ननागि|(नग्नागि]] ईश्वरनॆन्दु हॆसरुळ्ळ) रुद्रनॊडनॆ, अनु ([[आयोजनॆन्दु|अब्जजनेन्दु]] प्रसिद्धनाद ब्रह्मनू [[इन्निरनुम्|इन्दिरनुम्]] ([[परश्वर विशिष्ट नॆन्दु|परमैश्वर्यविशिष्टनॆन्दु]] तन्नन्नु भाविसिकॊण्डिरुव) इन्द्रनू, [[मुदलाकन्नड मॊदलाद|मुदलाक-मॊदलाद]] समस्त पदार्थगळन्नू, ऒक्क-ऒन्दॆ, सलक्कॆ, तॆ - [[उदॆ निवन्तॆ|उदयिसुवन्तॆ]] माडिद, ईश -सर्वेश्वरनाद [[भग नन्ननु|भगवन्तनु]], ऒक्कलै नैत्तु (यशोदॆयन्तॆ) सॊण्टदल्लिट्टुकॊण्डु, मुलॆ पालुण्णॆन्नु-[[प्रपान|स्तन्यपान]] माडॆन्दु, [[तन्नड - (सैनवन्नु|तडवा - (स्तन्यवन्नु]] त्वरॆयिन्द बायल्लि) इडलु, ना -(अदन्नु स्वीकरिसि हिडिदुकॊण्डु, शिक्क- (आ [[भूतनॆय|पूतनॆय]] [[दुस्वभाववु|दुस्स्वभाववु]], रॆक अवळॊडनॆ नष्टवागुवन्तॆ, अण्णु- आ दिन, असा. अवळ (विषमिश्रवाद हालन्नू, उयिर्-प्राणनन्नू, शक-सारहॊन्दुवन्तॆ, उ-आकर्षिसि भक्षिसिद, पॆरुर्मा- स्वामियाद, [[मार्य आश्चरभूतनादवनु|मायन्-आश्चर्यभूतनादवनु]], ऎ-नन्न, नॆट्ट नुर्ळा- हृदयदॊळगॆ [[प्रविश्वनागिद्दानॆ.|प्रविष्टनागिद्दानॆ.]]
 
 [[P97]] ता॥ (सर्वदेवादि सृष्टियन्नू माडि [[विरोधिसिरसनशीलनागि यू|विरोधिनिरसनशीलनागियू]] इरुव श्रीकृष्णने नन्न हृदयदॊळु ईग प्रविष्टनागिद्दानॆन्दु [[हेळुत्तारॆ.|हेळुत्तारॆ.)]] ब्रह्मरुद्रादि समस्त [[बगतृष्टियन्नू|जगत्सृष्टियन्नू]] माडिद [[भग नन्नने|भगवन्तने]] पूतनास्तन्यपानवं माडि अवळ [[दुस्वभाववु|दुस्स्वभाववु]] अवळॊडनॆ नष्टवागुवन्तॆ अवळ प्राणवन्नु अपहरिसिद अद्भुतचेष्टितनाद नन्न स्वामियागि [[(श्रीकृष्णरूपियागि|(श्रीकृष्णरूपियागि)]] ईग नन्न हृदयदॊळु प्रविष्टनागिद्दानॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऒक्कलै वैत्तु मुलैप्पाल् उण्णॆऩ्ऱु तन्तिटवाङ्कि  
+चॆक्कञ्चॆक अऩ्ऱवळ्पाल् उयिर्चॆकवुण्टपॆरुमाऩ्,  
+नक्कपिराऩोटु अयऩुम् इन्तिरऩुम् मुतलाक  
+ऒक्कवुम् तोऱ्ऱिय ईचऩ् मायऩ् ऎऩ्ऩॆञ्चिऩुळाऩे.  
+
+okkalai vaittu mulaip pAl uN enRu tandiDa vA'ngi Sekka'nceka enRu avaL pAl uyir Sega uNDa emperumAn nakka pirAnODu ayanum indiranum mudalAga okkavum tORRiya ISan mAyan en ne'njil uLAnE.
+
+"en ne'njil uLAnE - BhagavAn is now in my chest - The same emperumAn who sucked the life out of demoness pUtanA with His beautiful red lips when she tried to feed Him poisoned milk from her breasts, and the same One who created rudra, brahmA, indra and the other principal gods and is their Supreme Lord, is now in my chest. SrI UV notes - 'agakillEn iRaiyum enRu alarmEl ma'ngai uRai mArbA' - now BhagavAn is residing in AzhvAr's vaksham - chest, just as PirATTi is residing in His vaksha sthalam."
+
+svAmi DeSikan describes AzhvAr's union with BhagavAn in this pASuram with the words 'citte klRpta praveSam', according to most pATham-s. The meaning is "He who has successfully entered into the heart". 'ne'nju' normally means 'mind, thought', etc. However, since AzhvAr is describing his external union with PerumAL in these pASuram-s, the word is interpreted as 'chest' by AcArya-s. SrI UV suggests the alternate pATham 'citta sthAna pravishTam' - [[P225]] He who has entered the 'place' of the heart - namely, the chest. (ne'nju - mind, heart, chest) - en ne'njil uLAnE.
 </details>
 </details>

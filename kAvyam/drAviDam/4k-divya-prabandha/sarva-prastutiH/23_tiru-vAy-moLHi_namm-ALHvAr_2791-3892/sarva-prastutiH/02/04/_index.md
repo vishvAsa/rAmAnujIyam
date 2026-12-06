@@ -1,7 +1,6 @@
 +++
 title = "+०४ आडियाडि अहङ्करैत्तु,"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,46 @@ title = "+०४ आडियाडि अहङ्करैत्तु,"
 क्ष्वेल+++(=कम्प)+++-प्रत्यर्थि-केतुं, श्रम-हर-तुलसी-मालिनं धैर्य-हेतुम् ।  
 त्राणे दत्तावधानं, स्व-रिपु-हति-कृताश्वासनं, दीप्त-हेतिं,  
 सत्-प्रेक्षा-रक्षितारं, व्यसन-निरसनं, व्यक्त-कीर्तिं **जगाद** ॥ (2-4) 26
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 26 tiruvAimozhi 2.4 - ADiyADi
+
+प्र’ादार्थे नृसिंहं क्षपितविपदुषावल्लभं क्षिप्तलङ्कं  
+क्ष्वेलप्रत्यर्थिकेतं श्रमहरतुलसीमालिनं धैर्यहेतुम्।  
+त्राणे दत्तावधानं स्वरिपुहतिकृताश्वासनं दीप्तहेतिं  
+सत्प्रेक्षारक्षितारं व्यसननिरसन(नं) व्यक्तकीर्तिं जगाद॥  
+
+prahlAdArthe nR^isimhaM (2.4.1) kShapita vipad uShA vallabhaM (2.4.2) kShipta la'nkaM (2.4.3)
+
+kShvela pratyarthiketaM (2.4.4) shrama hara tulasI mAlinaM (2.4.5)
+
+dhairya hetum (2.4.6) ।  
+
+trANe dattAvadhAnaM (2.4.7) sva ripu hati kR^itAshvAsanaM (2.4.8) dIpta hetim (2.4.9)
+
+satprekShA rakShitAraM (2.4.10) vyasana nirasana vyakta
+
+kIrtiM (2.4) jagAda ॥  
+
+In this tiruvAimozhi, AzhvAr sings emperumAn's guNam of His never forsaking His devotee under any circumstance. - vyasana nirasana vyakta kIrtiM jagAda (vyasanam - distress; nirasanam - removing; vyakta kIrtim - demonstrated fame) - One whose fame in relieving the distress of the devotees has been well demonstrated. The pAsuram-s of this tiruvAimozhi can be expected to refer to instances that will be in support of this guNam and that should be familiar to most of us - e.g., the prahlAda caritram etc.
+
+In the previous tiruvAimozhi, AzhvAr expressed his deep desire to leave this body and be united with the nitya sUri-s in eternal service to Him. This did not happen right away. So AzhvAr becomes restless. The devotees who see AzhvAr's state are now appealing on his behalf to emperumAn. This tiruvAimozhi is set with AzhvAr in the role of BhagavAn's nAyaki suffering from separation from Him, and the devotees appealing to emperumAn are characterized as the nAyaki's mother appealing to Him on behalf of their daughter. In a previous tiruvAimozhi - a'nciRaiya maDa nArAi, AzhvAr sent messengers to BhagavAn in the role of His nAyaki; in 'vAyum tirai' tiruvAimozhi, the nAyaki's sorrow from separation from Him is even more intense, and this sorrow is reflected in everything she saw around him. In the current tiruvAimozhi, the nAyaki's sorrow from separation from Him has become so intense that others [[P52]] around her are feeling that sorrow, and are appealing to Him on behalf of the nAyaki. This demonstrates that as the devotee gets more and more anubhavam - experience - of closeness to Him, the more and more unbearable the separation from Him becomes.
+
+Summary of tiruvAimozhi 2.4: To recapitulate, the guNam sung in this tiruvAimozhi - namely, that BhagavAn is One whose fame in relieving the distress of the devotees has been well demonstrated - is supported by the following ten guNa-s sung in the ten pAsuram-s of this tiruvAimozhi: BhagavAn appeared at an instant in the pillar as Lord nR^isimha to make prahlAda's word come true, and thus relieved the ordeals to which prahlAda was subjected (2.4.1) He relieved the distress of aniruddha, His grandson, by severing the thousand shoulders of bANAsuran when the latter was imprisoned by the asura (2.4.2). He destroyed rAvana who was causing enormous distress to the deva-s and to the other devotees, and He went further and destroyed all the other evil rAkShasa-s as well (2.4.3) He has the mighty garuDan who can remove even the worst poison afflicting the devotee, on His flag (2.4.4).
+
+He is endowed with the beautiful divine tirumEni, decorated with the sacred tuLasI garlands that will remove all the distress of the devotee at the very sight of them (2.4.5). He provides uninterrupted courage and sustenance to the inner soul of the devotee and keeps the hope alive that the devotee will ultimately attain Him (2.4.6). He is intensely concerned about the protection of the devotees as His primary function, by reclining in tiruppARkkaDal to be within easy reach of the deva-s when they need to go to Him to seek His protection; or, He protects and guides all the jIva-s by being their antaryAmi (2.4.7)
+
+He will eliminate all the obstacles that stand in the path of His devotees, as demonstrated by His act of eliminating the evil kamsa (2.4.8)
+
+He carries the divine cakra and other weapons in His hands ever ready to offer protection to His devotees without the slightest delay (2.4.9)
+
+He ensures that the path chosen by those who observe the proper code of conduct as laid down in the shAstra-s is preserved and protected (2.4.10)
+
+AzhvAr sings BhagavAn’s well-demonstrated trait of relieving the distress of the devotees readily through several examples in this tiruvAimozhi, and concludes by recalling His vAmana incarnation, where He begged for His own belongings in order to bless mahAbali and the rest of the jIva-s along with him. This single act of His alone stands out as a reinforcement of His 'vyasana nirasana vyakta kIrti', and no one can ever say that BhagavAn does not have concern for His devotees – vATTam il pugazh vAmanan (2.4.11).
+
+[[P64]] The Lord of shrIvaikuNTham - namperumAL and tAyAr panguni uttiram serti - shrIrangam Thanks: www.thiruvarangam.com
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

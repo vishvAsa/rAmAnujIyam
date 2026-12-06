@@ -1,7 +1,6 @@
 +++
 title = "०१ वायुन्दिरैयुगळुम् काऩल्मडनाराय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०१ - ०१</summary>
 
 वायुन्दिरैयुगळुम् काऩल्मडनाराय्,  
@@ -243,5 +242,37 @@ Like me, have you unto Tirumāl lost your heart?
 \(ii\) The Āḻvār thinks that decoloration has set in throughout the body of the stork like the fast-spreading poison, and that is why it is white all over. About the decoloration of the lover due to the gloom of separation, see notes below 1-4-4.
 
 \(iii\) The soul can neither be split nor burnt, neither wetted nor dried up, and yet the Āḻvār has, in several places, referred to his getting split, burnt, wetted and dried up; the inanimate mind is raised by him to the status of an animate being and he extols it and denounces it alternately, recording to its tempo and behaviour; each sense-organ, each faculty, is made to acquire an independent stature of its own, as if it is a separate animate entity by itself and these compete with each other in the matter of God-enjoyment, exceeding and even transcending their functional limitations (3-8); God-love, engendered in the Āḻvār also acquires a similar stature and is said to thaw down like ice. And now, the Āḻvār sees the very elements, water, wind and lire, as comrades-in-distress, and weeps along with them, bespeaking the intensity of his God-thirst, not conforming to the conventional norms of thinking and behaviour, (aphorism 132 of Ācārya Hṛdayam).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वायुन्तिरैयुकळुम् काऩल् मटनाराय्  
+आयुम् अमरुलकुम् तुञ्चिलुम् नी तुञ्चायाल्  
+नोयुम् पयलैमैयुम् मीतूर ऎम्मेपोल्  
+नीयुम् तिरुमालाल् नॆञ्चम्कोट् पट्टाये.  
+
+vAyum tiraiugaLum kAnal maDa nArAi Ayum amar ulagum tu'ncilum nI tu'ncAyAl nOyum payalaimaiyum mIdUra emmE pOl nIyum tiru mAlAl ne'ncam kOT paTTAyE.
+
+vAyum tiraiugaLum kAnal maDa nArAi! Ayum amar ulagum tu'ncilum, nI tu'ncAyAl, nOyum mIdUra, [[P8]] nIyum emmE pOl tirumAlAl ne'ncam kOT paTTAyE – Oh crane standing at the backwaters of the sea where the beautiful waves are washing constantly! Even when your mother and others in this world, and the nitya-sUri-s above who don't know sleep may go to sleep, you are not sleeping because of your separation from emperumAn. I now know that your very pale color is because this great longing of separation from Him is affecting you, just as it is affecting me. The crane is standing still at the backwaters looking for food, and its natural color is white. AzhvAr in his nAyikA bhAvam laments: Oh crane! You are oblivious to the huge waves of the ocean, and you are meditating on Him intensely by standing without moving even when the waves are splashing like this on you! It is like the yogi who will continue on the yoga without being conscious of rain falling on the body while immersed in yoga. svAmi deshikan describes the gist of this pAsuram with the words 'nidrAdric-chedakatvAt' - Because the joy of association with Him is intensely blissful, the separation from Him even for a moment is unbearable, to the point that the devotee won't even be able to sleep - Ayum amar ulagum tu'ncilum nI tu'ncAyAl.
+
+shrI UV suggests an alternate pATham - nidrA vicchedakatvAt - because of interrupted sleep. If one asks how 'inducing the state of sleeplessness' can be considered a bhagavad guNam, this is one aspect of His guNam of being ati-bhogyan - One who delights the devotee by His association to the point that the devotee cannot tolerate even a moment of separation from Him, and ends up not being able to even sleep without interruption. The words 'nIyum tirumAlAl ne'ncam kOT paTTTAyE' convey that Azhvar's ne'ncam is out of control and is unable to involve in acts such as sleep because of separation from Him.
+
+shrI UV refers us to a shlokam in shrImad bhAgavatam that has the same subject as nammAzhvAr's pAsuram:
+
+कुररि विलपसि त्वं वीतनिद्रा न शेषे  
+स्वपिति जगति राÈयामीश्ववरो गुप्तबोधः।  
+वयमिव सखि कच्चिद्गाढनिर्भिन्नचेता  
+नलिननयनहासोदारलीलेक्षितेन॥  
+
+kurari vilapasi tvaM vIta nidrA na sheShe
+
+svapiti jagati rAtRyAm Ishvaro gupta bodhaH ।  
+
+vayamiva sakhi kaccit gADha nirbhinna cetA
+
+nalina nayana hAsodAra lIlekShitena ॥ ---bhAga. 10.90.15  
+[[P9]] Meaning:  
+
+My dear friend kurari (osprey bird), it is now night, and Lord shrI kR^iShNa is sleeping. You yourself are not asleep or resting but are lamenting. Should I presume that you, like us, are affected by the smiling, liberal, playful glances of lotus-eyed kR^iShNa? If so, your heart is deeply pierced. Is that why you are showing these signs of sleepless lamentation?
 </details>
 </details>

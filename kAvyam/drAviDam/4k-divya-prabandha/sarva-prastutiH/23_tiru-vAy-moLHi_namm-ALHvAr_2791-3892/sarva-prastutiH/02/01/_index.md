@@ -1,7 +1,6 @@
 +++
 title = "+०१ १ वायुन्तिरैयुहळुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -18,6 +17,52 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 अन्वेष्टुं **प्रेरकत्वाद्** विलय-**वितरणात्** कार्श्य-दैन्यादि-**कृत्त्वात्** ।  
 चित्ताक्षेपाद् **विसञ्ज्ञी-करणत**, उपसंशोषणावर्जनाभ्यां  
 **दृष्टास्वादस्य** शौरेः क्षण-विरह-दशा-दुस्-सहत्वं **जगाद** ॥ (2-1) 23
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 23 tiruvAimozhi 2.1 – vAyum tirai
+
+निद्रादि(वि)च्-छेदकत्वात् अरतिजन नतोऽजस्त्रसंक्षोभकत्वात्  
+अन्वेष्टुं प्रेरकत्वात् विलयवितरणात् कार्श्य दैन्यादिकृत्त्वात्।  
+चित्ताक्षेपाद्विसंज्ञीकरणत उपसंशोषणावर्जनाभ्यां  
+दृष्टास्वादस्य शौरेः क्षणविरहदशादुस्सहत्वं जगाद॥  
+
+nidrAdi (vi)c-chedakatvAt (2.1.1) aratijana nataH (2.1.2)
+
+ajasra-saMkShobhakatvAt (2.1.3)
+
+anveShTuM prerakatvAt (2.1.4) vilaya vitaraNAt (2.1.5)
+
+kArshya dainyadi kR^ittvAt (2.1.6)
+
+cittAkShepAt (2.1.7) visaMj~nIkaraNataH (2.1.8)
+
+upasaMshoShaNa (2.1.9) AvarjanAbhyAM (2.1.10)
+
+dR^iShTAsvAdasya shaureH kShaNa viraha dashA duH-
+
+sahatvaM jagAda ॥ (2.1)  
+
+In support of BhagavAn's guNam of ati-bhogyatvam (extreme likeability and joy that results from our attaining Him), the first tiruvAimozhi of the second pattu (2.1) sings the impossibility of putting up with separation from KR^iShNa.
+
+[[P20]] Summary of tiruvAimozhi 2.1 It should be remembered that the states of unbearable suffering caused in a devotee when separated from BhagavAn described in AzhvAr's pAsuram-s and summarized below, are states of DELIGHTFUL pain caused by His thoughts, as conveyed by shrI R. Rangachari in his translations. These are the kinds of pains caused in true lovers when they are separated from each other even momentarily.
+
+BhagavAn gives so much joy in association with Him that a true devotee loses sleep by being separated from Him even for a moment, and suffers paleness of complexion etc. - nirnidratvam and vaivarNyam. (2.1.1)
+
+BhagavAn makes the devotee's mind restless beyond control when the devotee is separated from Him. (2.1.2)
+
+BhagavAn causes a state of confusion and despair in the devotee when the devotee is separated from Him. (2.1.3)
+
+BhagavAn drives the devotee to ceaselessly search for Him day and night in the oceans, mountains, and skies when they are separated from Him (confusing every body of water, any hill, or space above as kShIrabdhi, tiruve'nkaTam Hills, and shrIvaikuNTham) (2.1.4) He (His kalyANa guNa-s) causes the whole body of the devotee melt away, thinking about Him while in separation (2.1.5)
+
+BhagavAn causes a state of emaciation and a state of pitiable, sorrowful condition in the devotee if separated from Him (2.1.6), (making sure the devotee never separates from Him) He diverts the devotees' minds such that they can't concentrate on anything when they are separated from Him (2.1.7)
+
+Separation from Him causes total disorientation of the devotee's mind (2.1.8) Separation from BhagavAn scorches the devotee's soul inside out, like a flame that is dried out inside out as it burns, and the soul of the devotee loses its innate ability to even identify objects around (2.1.9)
+
+Even after all this, BhagavAn retains the devotee ever at His feet by performing divine pastimes such as the slaying of the asura keshi, the felling down of the two maruda trees even when He was but a crawling child, His trivikrama incarnation when He measured the three with His mere steps, etc. (2.1.10)
+
+AzhvAr brings out the key guNam at the tiruvAimozhi level - viraha dashA duHsahatvam - the utter impossibility for a true devotee to be able to put up with separation from Him even for a moment, and supports this guNam through different aspects of this guNam as summarized above at the pAsuram level.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

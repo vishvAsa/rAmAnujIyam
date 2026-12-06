@@ -1,7 +1,6 @@
 +++
 title = "०५ मानेय् नोक्कि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३९ - ०५</summary>
 
 मानेय् नोक्कि मडवाळै मार् विल् कॊण्डा मादवा,  
@@ -327,5 +326,31 @@ The episode in Rāmāyaṇa relates to Śrī Rāma having hit, out of a boyish p
 \(ii\) ‘Matucūta’, the Sanskrit word being ‘Madhusūda’ means: Slayer of the demon called Madhu.
 
 \(iii\) The grace which could condone the sin of the Āḻvār, attempting to run away from the Lord like unto the ruthless rejection of the food served at the dining table.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+माऩेय् नोक्कि मटवाळै मार्पिल् कॊण्टाय्! मातवा!  
+कूऩे चितैय उण्टैविल् निऱत्तिल् तॆऱित्ताय्! कोविन्ता!  
+वाऩार् चोति मणिवण्णा! मतुचूता! नी अरुळाय् उऩ्  
+तेऩे मलरुम् तिरुप्पातम् चेरुमाऱु विऩैयेऩे.  
+
+mAnEi nOkki maDavALai mArbil koNDAi! mAdhavA!
+
+kUnE Sidaiya uNDai vil niRattil teRittAi! gOvindA!
+
+[[P155]] vAnOr SOdi maNi vaNNA! madusUdA! nI aruLAi un tEnE malarum tirup-pAdam SerumARu vinaiyEnE!
+
+mAdhavA! mAnei nOkki maDavALai mArbil koNDAi! gOvindA! uNDai vil niRattil kUnE Sidaiya neRittAi! VAnOr Sodi maNi vaNNA! madusUdA! vinayEn tEnE malarum un tirup-pAdam SerumARu nI aruLAi! - O Consort of MahA LakshmI! You bear MahAlakshmI, whose beautiful eyes resemble that of a deer, in Your vaksha sthalam (Divine chest). gOvindA! You were gracious enough to straighten the hunch back of trivakrai and made it straight like Your bow when it releases the arrow. Oh Lord with the beautiful hue of the dark-blue clouds that fill the whole firmament! O Destroyer of the demon by name madhu! Please bless the great sinner that I am, so that I can attain Your Lotus Feet, through Your sauSIlyam.
+
+svAmi DeSikan captures the essence of this pASuram through the words "svA'nghri sakta aikarasyAt – He who responds with the same intensity of affection and attachment to those who are attached to His divine Feet (svaa'nghri – His own Divine Feet; sakta – attached to; aika-rasyAt – with the same intensity, to the same extent – eka rasam) – nI aruLAi un tEnE malarum tirup pAdam SERumARu vinaiyEnE.
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as follows: "niratiSaya bhogyamAna tan tiruvaDigaLilE anuraktarAnavargaLidattil tAnum anuraktan AgaiyAlum" – He becomes attached to the devotees who are attached to His Divine Feet that give eternal bliss to them.
+
+SrI PBA gives the explanation for svAmi DeSikan's words as "tan tiruvaDigaLil paRRuDaiyAr pakkalil tAnum paRRuDaiyAn" - He who gets attached tot hose who are devoted to His divine feet.
+
+AzhvAr has given two examples of this in this pASuram: mAnEi nOkki maDavALai mArbil koNDAi – PirATTI's pleasure is to do pAda [[P156]] sevai to PerumAL. PerumAL's attachment to Her is such that He carries Her inseparably in His vaksha sthalam. In other words, that is how BhagavAn is attached to PirATTi who rejoices in doing pAda sevai to Him. kUnE Sidaiya uNDai vil niRattil teRittAi! – A hunch-backed woman by name tri-vakrai was so attached to KRshNa that she offered sandalwood paste to Him during His KRshNa incarnation; He reciprocated that love to her by gently touching her back, and gone was the bend in her back, and she became a very beautiful woman.
+
+svAmi DeSikan beautifully captures this deep attachment that He has to His devotees through the words "svA'nghri sakta aikarasyAt" – another aspect of His sauSIlyam.
 </details>
 </details>

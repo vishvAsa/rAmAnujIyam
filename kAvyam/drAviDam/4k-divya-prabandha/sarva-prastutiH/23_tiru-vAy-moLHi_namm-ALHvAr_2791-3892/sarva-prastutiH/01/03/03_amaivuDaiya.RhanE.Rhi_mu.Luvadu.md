@@ -1,7 +1,6 @@
 +++
 title = "०३ अमैवुडैयऱनॆऱि मुऴुवदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१५ - ०३</summary>
 
 अमैवुडै यऱनॆऱि मुऴुवदु मुयर्वऱ वुयर्न्द,  
@@ -267,5 +266,23 @@ In the line of Nammāḻvār’s thinking, there is another way of commenting th
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 None can indeed comprehend this divine secret, neither the ever-free, eternal angels (*Nitya Sūrīs*) in the yonder Heaven, totally immersed in the enjoyment of the Lord, in that transcendent setting nor the worldlings, engrossed in their pursuit after food and raiment nor even the *Āḻvārs*, although blest by the Lord with perfect knowledge, as they just get entranced by the mere contemplation of the Lord’s astounding simplicity and thaw down.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अमैवुटै अऱनॆऱि मुऴुवतुम् उयर्वऱ उयर्न्त  
+अमैवुटै मुतल्कॆटल् ऒटिविटैयऱ निलमतुवाम्  
+अमैवुटै अमररुम् यावैयुम् यावरुम् ताऩाम्  
+[[P97]] अमैवुटै नारणऩ् मायैयै अऱिपवर् यारे.  
+
+amaivuDai aRa neRi muzhuvadum uyarvaRa uyarnda amaivuDai mudal keDal oDiviDai aRa nilam aduvAm amaivuDai amararum yAvaiyum yAvarum tAnAm amaivuDai nAraNan mAyaiyai aRibavar yArE.
+
+amaivuDai muzhuvadum aRam neRi uyarvaRa uyarnda amaivuDai mudal keDal iDai oDivu aRa nilam aduvAm amaivuDai amararum yAvaiyum yAvarum tAnAm amaivuDai nAraNan mAyaiyai yAr aribavar- - Lord SrIman NArAyaNan is the antaryAmI (Inner Controller) of all the cetana-s (sentient) and acetana-s (insentient) in all the worlds; This includes all the deva-s including brahmA and rudra, who have attained their superior positions of creation and destruction respectively through their superior dharma-s, to the point that one sometimes wonders whether they themselves are the supreme beings. BhagavAn has all of them as His body. Who will ever be able to comprehend the avatAra rahasyam of Lord NArAyaNan?
+
+SrI UV points to two versions for svAmi DeSikan's description of the primary guNa to be enjoyed in pASuram 1.3.3 - "sarveshu AsattimatvAt" and "sarveshu AsaktimatvAt", and prefers the first version. SrI Ve'nkaTeSAcArya has used the second pATham. Asatti means "intimate union, close contact"; and "Asakti" means "attachment, devotion, fondness". The first version - sarveshu AsattimatvAt, is interpreted in terms of His being the AtmA of everything starting from brahmA and rudra, extending all the way to all the cetana-s and acetana-s. The second version is interpreted in terms of His being attached with fondness to all the souls starting from brahmA and rudra, all the way to all the other cetana-s and acetana-s.
+
+The phrase in the pASuram that corresponds to either of these interpretations is "amaivuDai amararum yAvaiyum yAvarum tAnAm" - tAnAm - He Who is all these things Himself, in the sense that they are all His body. If we interpret [[P98]] the phrase as "tAn amararum yAvaiyum yAvarum Am", then it can mean that He is the antaryAmI of everything - Asatti.
+
+Given that the guNa at the daSakam level is BhagavAn's ananta-saulabhyam, His being attached with fondness and with the same affection to all, no matter whether it is the deva-s or the lowliest of acetana-s, is more appealing than His being the AtmA and guiding force of all the deva-s as well as all the other cetana-s and acetana-s. SrImad TirukkuDandai ANDavan summarizes the essence of the pASuram 1.3.3 and says that it the nature of NArAyaNan to consider that everything starting from brahmA, rudra etc., all the way down to all the other cetana-s and acetana-s, are part of His body, and He is their AtmA. They are all very dear to Him, and He loves all equally. amaivuDai amararum yAvaiyum yAvarum tAnAm amaivuDai nAraNan - He is ananta-sulabhan because He is the AtmA or the Guiding Soul for everything from the more accomplished souls such as the deva-s, to the less evolved souls including the acetana-s etc., without distinction, and they are all part of His body. It is significant that NammAzhvAr uses the nAma 'NArAyaNan' in the pASuram to describe this guNa. SrI UV points out that the meaning for the NArAyaNa Sabdam that is brought out here is that He is One who is the Cause for all sentient and insentient objects, and One who is worshipped by all including the likes of bramA, rudra etc. - nArAj-jAtAni tattvAni nArAnIti vidur budhAh nArANAm ayanam yena tena nArAyaNah Srutah
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ कोट्पट्टशिन्दैयैयाय् क्कूर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०२ - ०२</summary>
 
 कोट्पट्टसिन्दैयाय्क् कूर्वाय अऩ्ऱिले,  
@@ -227,5 +226,41 @@ Of the Lord, reclining on His serpent couch?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Just as he was addressing the stork, the Āḻvār heard the Aṉṟil birds in the neighbouring palmyra tree, crying out their agony of separation, as and when their bills got unlocked during sleep, vide also the preamble to this decad. The Āḻvār extends his sympathy to these birds, looking upon them as comrades-in-distress.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कोट्पट्ट चिन्तैयाय्क् कूर्वाय अऩ्ऱिले  
+चेट्पट्ट यामङ्कळ् चेरातिरङ्कुतियाल्  
+आट्पट्ट ऎम्मेपोल् नीयुम् अरवणैयाऩ्  
+ताट्पट्ट तण्टुऴाय्त् तामम् कामुऱ्ऱाये.  
+
+kOT paTTa cindaiyAik kUrvAya anRilE sET paTTa yAma'ngaL serAdu ira'ngudiyAl AT paTTa emmE pOl nIyum aravaNaiyAn tAT paTTa taN tuzhAi tAmam kAmuRRAyE?
+
+Oh krau'nca bird with a confused mind because of long nights during which you have not had any association with Him! You are screaming with the high-pitched voice that pierces the hearts of those hearing your cries. I believe you are also longing for the sacred tuLasI garlands that have been sanctified by association with the divine feet of the One who has AdisheShan as His bed. The crane in the previous pAsuram was only pale and sleepless; but the krau'nca bird is crying throughout the night because of separation from Him (AzhvAr's anubhavam in the nAyikA bhAvam) - the krau'nca bird is, in fact, crying because of separation from her male counterpart, but that is not how parA'nkusha nAyaki sees it.
+
+svAmi deshikan captures the gist of this pAsuram through the words 'arati jananataH' - He who causes a state of restlessness (arati - uneasiness, restlessness) - sET paTTa yAma'ngaL serAdu ira'ngudiyAl.
+
+shrI Ve'nkaTeshAcArya explains this as "orukkAlum dhariyAda paDi shaithilyattai uNDAkkugaiyAlum" - Because BhagavAn makes the devotee's mind restless beyond control by making the devotee long for union with Him through His kalyANa guNa-s, His wondrous acts, His beautiful tirumEni, etc. (shaithilyam - laxity, inattention, despair). Recall the guNam being supported at the dashakam level - viraha dashA duH-sahatvam - the unbearability of being separated from Him for a devotee.
+
+shrI PBA explains the intensity of restlessness that AzhvAr is conveying here by explaining the [[P10]] analogy about the krau'nca bird. These birds always stay together with their pair. If even for a moment they are separated, then the bird cries in a moving voice very loudly two or three times; if the pair does not appear right away, the bird will die! In the night, the pair lock their beaks together, and if for some reason the beaks get separated, then again they cry in very highpitched voice of agony. AzhvAr has chosen the krau'nca birds as his example to convey the intensity of suffering that BhagavAn causes in His devotees when they are separated from Him - arati jananataH.
+
+shrI UV gives reference to the shlokam from shrImad BhAgavatam that is similar in meaning to this pAsuram. Recall that we had seen that shlokam 10.90.15 of shrImad BhAgavatam conveyed the message of pAsuram 2.1.1 almost literally; now we see that shlokam 10.90.16 of shrImad BhAgavatam conveys the same message as pAsuram 2.1.2. We will see next that shlokam 10.90.17 of BhAgavatam will convey the same message as pAsuram 2.1.3. Later we will also see that shlokam 10.90.21 matches with pAsuram 2.1.5, and shlokam 10.90.18 matches with pAsuram 2.1.6.
+
+नेत्रे निमीलयसि नक्तमदृष्ट बन्धुः  
+त्वं रोरवीषि करुणं तव चक्रवाकि।  
+दास्यं गता वयमिवाच्युतपादजुष्टां  
+किंवा स्रजं स्पृहयसे कवरेण वोढुम्॥  
+
+netre nimIlayasi naktam adR^iShTa bandhuH
+
+tvaM roravIShi karuNaM tava cakravAki ।  
+
+dAsyaM gatA vayam iva acyuta pAda juShTAM
+
+kiM vA srajaM spR^ihayase kavareNa voDhum ॥ ---bhAga. 10.90.16  
+Meaning:  
+
+Poor cakravAkI, even after closing your eyes, you continue to cry pitifully through the night for your unseen mate. Or is it that, like us, you have become the servant of acyuta and hanker to wear in your braided hair the garland He has blessed with the touch of His feet?
 </details>
 </details>

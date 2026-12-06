@@ -1,7 +1,6 @@
 +++
 title = "+०२ तिण्णन् वीडु"
 +++
-
 तिण्णन् वीडु
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -25,6 +24,44 @@ title = "+०२ तिण्णन् वीडु"
 नाभी-**पद्मोत्थ**-विश्वं तद्-अनुगुण-दृशं, कल्प-तल्पी-कृताब्धिम् ।  
 **सुप्तं** न्यग्रोध-पत्रे, जगद्-अवनधियं रक्षणायावतीर्णं  
 रुद्रादि-स्तुत्य-लीलं **व्यवृणुत** ललितोत्तुङ्ग-भावेन नाथम् ॥ (2-2) 24
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 24 tiruvAimozhi 2.2 - tiNNan vIDu
+
+पूर्णैश्वर्यावतारं भवदुरितहरं वामनत्वे महान्तं  
+नाभीपद्मोत्थविश्वं तदनुगुणदृशं कल्पतल्पीकृताब्धिम्।  
+सुप्तं न्यग्रोधपत्रे जगदवनधियं रक्षणायावतीर्णं  
+रुद्रादिस्तुल्यलीलं व्यवृणुत ललितोत्तुङ्गभावेन नाथम्॥  
+
+pUrNa aishvarya avatAraM (2.2.1) bhava durita haraM (2.2.2) vAmanatve mahAntaM (2.2.3)
+
+nAbhI padmottha vishvaM (2.2.4) tad-anuguNa-dR^ishaM (2.2.5)
+
+kalpa talpI kR^itAbdhim ।(2.2.6)  
+
+suptaM nyagrodha patre (2.2.7) jagad-avana-dhiyaM (2.2.8)
+
+rakShaNAya avatIrNaM (2.2.9)
+
+rudrAdis-tutya lIlam (2.2.10) vyavR^iNuta lalita uttu'nga
+
+bhAvena (2.2) nAtham ॥  
+
+shrI UV notes that the guNam sung in this tiruvAimozhi is sarveshvaratvam or paratvam. SvAmi deshikan identifies the guNam sung in this tiruvAimozhi as 'lalita uttu'nga bhAvam' (uttu'nga - lofty, high, tall; lalita – beautiful) - BhagavAn who presents Himself as simple, easily accessible, etc., in His incarnations amongst us, is also simultaneously the Supreme Being with all His infinite kalyANa guNa-s. BhagavAn's Supremacy was the topic of the very first (1.1) tiruvAimozhi as well. sAkShAt svAmi points out that there, the emphasis was His upAyatvam - His being the means for the final Goal of Salvation; here it is to bring out that this Supreme Being fully deserves to be enjoyed - as described in the preceding tiruvAimozhi 2.1. There, he enjoyed BhagavAn's Supremacy, and here, he is instructing the rest of us on His Supremacy; there, he described the Supremacy supported by shruti-s, and here, he describes it based on itihAsa-s and purANa-s; there, he sang that BhagavAn alone is Supreme; here, he will point out that no other deity even remotely qualifies as the supreme deity. The stress of the current tiruvAimozhi is that His full Supremacy resides in Him in His incarnations in this world amongst us, where He assumes human and other forms also. sAkShAt svAmi makes the point that while in the very first tiruvAimozhi, nammAzhvAr's enjoyment of BhagavAn's Supremacy was based on His being the ParamAtmA, here the enjoyment is much more intense, because this sings His 'manuShyatve paratvam' - His Supremacy which is equally present to the same full extent in His human incarnations as well. [[P22]] The Supreme Lord - namperumAL - shrIrangam (Thanks:www.thiruvarangam.com) [[P23]] The current tiruvAimozhi is interpreted as one in which AzhvAr is instructing us on BhagavAn's unquestioned Supremacy over all, and to correct the incorrect understanding of some to the contrary, and to lead them back in the right path.
+
+Summary of tiruvAimozhi 2.2 Thus, AzhvAr reveals that BhagavAn's incarnations in this world, among us, in human forms, are endowed with all His Glory undiminished, just as in shrI VaikuNTham. BhagavAn's 'lalita uttu'nga bhAvam' - His guNam of presenting Himself as simple, easily accessible, etc., in His incarnations amongst us - even though He is the Supreme Being with all His infinite kalyANa guNa-s in these incarnations - is revealed by AzhvAr through the following ten examples in this tiruvAimozhi: He took incarnation amongst us with all His Glory as KaNNan (2.2.1). He is the One who protects the other deities such as rudra whenever they get into difficulties and need His protection - such as removing the curse of the brahmahatti doSham on rudran (2.2.2).
+
+He took the vAmana incarnation in which, while short in form to start with, He grew to take the trivikrama incarnation where He measured all the three worlds with His foot, and blessed brahmA and rudra by the touch of His feet just as He blessed all the other jIva-s without exception (2.2.3).
+
+BhagavAn created brahmA first, and then give Him the knowledge and the power to create rudra and the other great deities; He is the only Supreme Deity, and fit to be worshipped (2.2.4).
+
+Our Lord is the One who has all the knowledge and the power to create all the great gods and everything else by His mere will and without any other accessories, as evidenced by the beautiful lotus-like reddish eyes that befit His Supreme Lordship, and that can remove the sins of all by His mere sight (2.2.5).
+
+BhagavAn is sarveshvaran - the Only Supreme Deity, because He is the only One who has the absolute and infinite knowledge to contain all the worlds in Himself at the time of the deluge and then recreate them in His next cycle of creation (2.2.6). He is also sarveshvaran because He is deep as an ocean - samudra iva gAmbhIrye - in His divine acts that are beyond the comprehension of anyone (2.2.7).
+
+BhagavAn alone is sarveshvaran because He, having created everything in all the three worlds, has His mind constantly set on protecting all His creation, just as a mother who gives birth to a child considers it her duty to protect the child that she gave birth to (2.2.8). He alone is sarveshvaran, who takes incarnations amongst us for the sole function of Protection, though He is also responsible for the other two functions - Creation and [[P36]] Destruction, as aids to His main purpose of protection (2.2.9). If none of the above is sufficient to convince some doubters, these deities - rudra, brahmA, and all the other gods - whom some people mistake as supreme deities, themselves praise Him as the Only Supreme Deity, their Lord, and their Cause and Creator; at least the words of rudra and brahmA themselves should convince anyone that BhagavAn is the Only Supreme Deity (2.2.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

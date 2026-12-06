@@ -1,7 +1,6 @@
 +++
 title = "+०५ अन्दामत्तन्बु शॆय्दु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,53 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 प्रीत्य्-उन्मेषातिभोग्यं नव-घन-सु-रसं नैक-भूषादि-दृश्यम् ।  
 प्रख्यात-प्रीति-लीलं दुर्-अभिलप-रसं सद्-गुणामोद-हृद्यं  
 विश्व-व्यावृत्ति-चित्रं व्रज-युवति-गण-ख्यात-नीत्या **ऽन्वभुङ्क्त** ॥ (2-5) 27
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 27 tiruvAimozhi 2.5 - andAmattanbu
+
+स्वप्राÞया सिद्धकान्तिं सुघटितदयितं विस्फुरत्तुङ्गमूर्तिं  
+प्रीत्युन्मेषातिभोग्यं नवघनसुरसं नैकभूषादिदृश्यम्।  
+प्रख्यातप्रितिलीलं दुरभिलपरसं सद्गुणामोदहृद्यं  
+विश्वव्यावृत्तिचित्रं व्रजयुवतिगणख्यातनीत्याऽन्वभुङ्क्त॥  
+
+sva-prAptyA siddha kAntiM (2.5.1) sughaTita dayitaM (2.5.2) visphurat-tun’gamUrtiM (2.5.3)
+
+prItyunmeShAtibhogyaM (2.5.4) navaghana surasaM (2.5.5)
+
+naikabhUShAdidR^ishyam (2.5.6) ।  
+
+prakhyAta prIti lIlaM (2.5.7) durabhilaparasaM (2.5.8)
+
+sadguNAmoda hR^idyaM (2.5.9)
+
+vishva vyAvR^itti citraM (2.5.10) vraja yuvati gaNakhyAta
+
+nItyA anvabhu~Nkta (2.5) ॥  
+
+tirukkurugaip pirAn PiLLAn gives the gist of ths tiruvAimozhi in the following words: nitya nirdoSha niratishaya kalyANa divya dhAmattil paNNum prEmattai en pakkalilE paNNik koNDu sarva divya bhUShaNAyudha bhUShitamAi niratishaya saundaryAdi kalyANa guNa vishiShTamAi shuddha jAmbUnada prabhamAna divya rUpattODE vandu ennODu kalandaruLinAn - enkiRAr.
+
+The essence of the above words is that BhagavAn has the guNam of presenting Himself to His devotee in this world in the same form in which He presents Himself to the nitya sUri-s in shrI vaikuNTham, and derives even more pleasure when He is associated with His devotee than the pleasure that the devotee gets by association with Him. This guNam is the subject of this tiruvAimozhi. sAkShAt svAmi calls this guNam ‘svApti-muditatvam’ – (tAn AshritarODu samshleShikkap peRRAl niratishayamAga Anandikkum svabhAvam) - His becoming happy beyond measure when He is in union with His devotees.
+
+SvAmi deshikan presents this guNam with the words - ‘vraja yuvati gaNakhyAta nItyA anvabhu~Nkta’ - (vraja yuvati gaNAH – the gathering of cowherd girls; khyAta nItyA – by the same rule, in the same way; anvabhu~Nkta – rejoiced, felt immense pleasure) – AzhvAr felt happy the same way the cowherd girls felt happy because kR^iShNa was happy by associating with them. [[P66]] Note that they were not happy because they got to associate with Him; but they were happy because His mingling with them made kR^iShNa happy, and it was kR^iShNa’s happiness that made them happy. It was His pleasure that was important to them. AzhvAr’s happiness, conveyed in this tiruvAimozhi, follows the same logic – (vraja yuvati gaNAkhyAta nItyA), as we will see in the different pAsuram-s of this tiruvAimozhi. AzhvAr rejoices the union with Him because it makes Him happy to mingle with AzhvAr.
+
+Summary of tiruvAimozhi 2.5: In the ten pAsuram-s of this tiruvAimozhi, AzhvAr enjoys and describes the Supreme Bliss of PerumAl. This Supreme Bliss is attributed to His having mingled with His devotee - AzhvAr. sAkShAt svAmi describes this guNam of BhagavAn as ‘svApti muditatvam’. AzhvAr in turn rejoices because PerumAL is happy. SvAmi deshikan compares AzhvAr’s joy with that of the gopis – whose whole joy in mixing with BhagavAn is purely based on the fact that BhagavAn’s happiness is because He is mingling with His devotees – vraja yuvati gaNakhyAta nItyA anvabhu~Nkta. In the ten pAsuram-s, we will be seeing AzhvAr describing BhagavAn’s Supreme Bliss from different [[P77]] aspects: His whole divine tirumEni and His divine weapons etc., get a new effulgence when BhagavAn gets to unite with His devotee (2.5.1)
+
+He intermingles with His dear devotee with all the intense affection towards a beloved (2.5.2) He acquires a whole new level of effulgence and grows like a glittering mountain when He mingles with His devotee intimately, and this unique effulgence is seen in His beautiful eyes, His reddish hands that look soft like the fresh lotus petals, etc. (2.5.3) He continues to be the Insatiable Nectar and a delight to the devotee irrespective of how many yuga-s have passed (2.5.4)
+
+He showers His mercy on His devotees like a fresh water-laden cloud during the rainy season (2.5.5)
+
+He presents Himself with a variety of beautiful ornaments, in innumerable forms, etc., to the devotee because of His joy in mingling with the devotee (2.5.6) He is full of many famous sports (leelA-s) that are motivated by His desire to please His devotee (prakhyAta – famous; prIti lIlam – His famous sports that are meant to please His devotee). (2.5.7)
+
+He is attached to His devotees beyond description through words (2.5.8) He presents Himself as extremely likable to the devotee through His infinite kalyANa guNa-s and His delightful appearance. (2.5.9)
+
+He possesses guNa-s that are beyond description, as well as a form that is beyond description. (2.5.10)
+
+॥ श्रीमते श्रीरङ्गरामानुज महादेशिकाय नमः॥  
+॥ shrImate shrI ran’ga rAmAnuja mahA deshikAya namaH ॥  
+
+dAsan kR^iShNamAcAryan From tiruvAimozhi 2.6 - To be Continued in Part 2, Vol.2
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

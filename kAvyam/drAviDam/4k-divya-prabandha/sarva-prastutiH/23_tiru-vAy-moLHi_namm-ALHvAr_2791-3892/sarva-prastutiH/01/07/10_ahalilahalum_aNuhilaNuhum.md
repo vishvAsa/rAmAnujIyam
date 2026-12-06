@@ -1,7 +1,6 @@
 +++
 title = "१० अहलिलहलुम् अणुहिलणुहुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६६ - १०</summary>
 
 अगलिल् अगलुम् अणुगिल् अणुगुम्,  
@@ -263,5 +262,19 @@ Nammāḻvār through this stanza announces, ‘I will not be mentally satisfied
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the immense struggle between the Lord on the one side and the worldlings on the other, the latter, swayed by the stronger pull of earthly pleasures, stray away from Him. Indeed, the Lord grieves over this state of affairs. Unto those who seek Him exclusively, He responds so well that it is said, when man walks towards God, He runs towards him. When man ascends to the foot-stool of God, He enters the soul of man. Inexhaustible are His auspicious qualities and therefore it is that we can never reach the end and feel satiated in singing His praise.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P200]] अकलिल् अकलुम् अणुकिल् अणुकुम्  
+पुकलुम् अरियऩ् पॊरुवल्लऩ् ऎम्माऩ्  
+निकरिल् अवऩ् पुकऴ् पाटि इळैप्पिलम्  
+पकलुम् इरवुम् पटिन्तु कुटैन्ते.  
+
+agalil agalum aNugil aNugum pugalum ariyan poruvu allan emmAn nigaril avan pugazh pADi iLaippilam pagalum iravum paDindu kuDaindE.
+
+agalil agalum, aNugil aNugum; pugalum ariyan; poruvu allan; emmAn; nigar il avan pugazh pADi, pagalum iravum paDindu kuDaindu iLaippu ilam – He moves away from those who seek lesser benefits than Him and move away from Him after getting those benefits; He lets Himself be within reach of those who resort to Him as the only Goal to be attained; He is One whom His enemies cannot even dream to approach; He places no obstruction whatsoever to those who seek Him, and He is my Lord; He is incomparable, and is not like other, lesser benefits. By singing His praise day and night, and by deeply getting immersed in the enjoyment of His infinite kalyANa guNa-s, we are relieved of all sufferings.
+
+svAmi DeSikan captures the bhagavad guNam that supports the 'sevanam svAdu' guNam of BhagavAn in this pASuram with the words 'gAyac-chrama hara yaSasah' – He who has the kalyANa guNa-s that drive away the sufferings of those who sing His praise – nigar il avan pugazh pADi iLaippilam. SrImad TirukkuDandai ANDavan explains the meaning of the pASuram in moving words: BhagavAn moves away WITH SORROW from those who have resorted to Him only for other benefits, and forget Him after attaining those [[P201]] lesser benefits; Even when He destroyed rAvaNan who took the position "na nameyam (I won't bow to You)", He destroyed Him with tears in His eyes, hoping against hope that rAvaNan will surrender – "yadi vA rAvaNas-svayam". If one shows the slightest interest in Him by giving up interest in lesser benefits, He will fall on that person with all affection – aNugil aNugum. When vibhIshaNan approached Him, He considered vibhIshaNan as His own brother, with the same affection that He had towards LakshmaNan. He is easily accessible to those who surrender to Him with absolute ease – poruvallan. By singing His praise day and night, AzhvAr still is not satisfied (iLaippilam) that he has sung His praise well enough and sufficiently enough. Such is the nature of BhagavAn's infinite and delightful kalyANa guNa-s.
 </details>
 </details>

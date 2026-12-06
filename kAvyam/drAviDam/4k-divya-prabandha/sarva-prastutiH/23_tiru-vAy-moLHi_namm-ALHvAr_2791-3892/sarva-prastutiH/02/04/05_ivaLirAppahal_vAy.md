@@ -1,7 +1,6 @@
 +++
 title = "०५ इवळिराप्पहल् वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३८ - ०५</summary>
 
 इवळिराप्पगल् वाय्वॆरीइ, तऩ  
@@ -218,5 +217,21 @@ To you of disposition pure and your qualify of mercy.
 
 > “Well, if there were a few persons like you the girls would indeed
 > prosper very well!”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इवळिराप्पकल्वाय् वॆरीइ, तऩ्  
+कुवळैयॊण् कण्णनीर् कॊण्टाळ्, वण्टु  
+तिवळुम् तण्णन्तुऴाय् कॊटीर्, ऎऩ  
+तवळवण्णर् तकवुकळे.  
+
+ivaL irAp pagal vAi verI, tan kuvaLai oN kaNNa nIr koNDAL, vaNDu tivaLum taNNam tuzhAi koDIr, ena tavaLa vaNNar tagavugaLE.
+
+Because she has not succeeded in having Your sight, she is incoherent in her talk day and night, and is full of tears welling in her beautiful eyes constantly. You decorate Your tirumEni with the cool and fragrant tuLasI garlands that attract a large crowd of bees, but You are not giving Your tuLasI garland to her, which is all what she asks for. Is this the type of behavior that speaks for Your impartial and unbounded Mercy towards Your devotees?
+
+The attribute or guNam of emperumAn that is to be enjoyed in this pAsuram is the very beauty of His tirumEni, further enhanced by the beautiful, cool, and fragrant tuLasI garland that He wears the very meditation on which will remove all sins of the devotee. SvAmi deshikan captures this thought through the words 'shrama hara tulasI mAlinam' - One who wears the tulasI garlands that remove the devotee's distress. That the very sight of His tirumEni destroys all our sins and purifies us is well known.
+
+The above guNam identified by svAmi deshikan is a reflection of AzhvAr’s words - 'vaNDu tuvaLum taNNamtuzhAi koDIr'. AzhvAr in the nAyaki's role longs for the tulasI grland that has come in contact with His tirumEni, since even the contact with the tuLasI garland will help remove the distress that AzhvAr is undergoing when separated from Him.
 </details>
 </details>

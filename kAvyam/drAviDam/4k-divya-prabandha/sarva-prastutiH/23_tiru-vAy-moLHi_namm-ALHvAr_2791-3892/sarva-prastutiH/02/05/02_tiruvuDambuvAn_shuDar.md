@@ -1,7 +1,6 @@
 +++
 title = "०२ तिरुवुडम्बुवान् शुडर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४६ - ०२</summary>
 
 तिरुवुडम्बुवाऩ्सुडर् सॆन्दामरैगण्गैगमलम्,  
@@ -215,5 +214,19 @@ And aglow like the lotus red are His eyes and hands.
 \(iii\) “The Āḻvār, who is our greatest wcḷḷ-wisher, speaks of the Lord’s body beaming with brilliance. Indeed, there is hardly a sin as heinous as denying the Lord, His form and attributes, even as there is no favour done by the Lord to us, so great as this one of our being kept outside the pale of such a heresy”.
 
 \(iv\) It is noteworthy that it is not a mere fantastic visionary but Saint Śaṭakōpa, endowed by an Omniscient Lord with knowledge, full and complete, shorn of doubts, despair, discrepancies and deviations, (See I-1-1) that goes into raptures over the Lord’s exquisite Form. Compare also, Lord Rāma offering His body, in embrace, to Hanumān, the glorious emissary, on the latter’s return from his pioneering visit to Laṅkā, deemed by the Lord as the choicest gift. He could māke, befitting the particular context. Surely, it was not an illusory or fictitious body that the Lord palmed off as the choicest gift but one most coveted by Himself and specifically assumed by Him for the purpose of His avatāra.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तिरुवुटम्पु वाऩ्चुटर् चॆन्तामरै कण् कैकमलम्  
+तिरुविटमे मार्वम् अयऩिटमे कॊप्पूऴ्  
+ऒरुविटमुम् ऎन्तै पॆरुमाऱ्कु अरऩेयो  
+ऒरुविटमॊऩ्ऱिऩ्ऱि ऎऩ्ऩुळ् कलन्ताऩुक्के.  
+
+tiru uDambu vAn cuDar sen-tAmarai kaN kai kamalam tiru iDamE mArvam ayan iDamE koppUzh oruvu iDamum endai perumARku aranEyO oruvu iDam onRinRi ennuL kalandAnukkE.
+
+endai perumARku oruvu iDam onRu inRi ennuL kalandAnukku tiru uDambu vAn cuDar; kaN sentAmarai; kai kamalam; mArvam tiru iDamE; ayan iDam koppUzh; oruvu iDam aranE –Oh! Oh! What a great wonder! As soon as BhagavAn – My own Lord and the Lord of all – mingled with me and became one with me with His whole tirumEni completely, His divine tirumEni attained a unique intense brilliance; His eyes blossomed like the full-bloomed lotus, and so did His divine hands become beautifully reddish like the lotus petals; He who thus shines beautifully because of His association with me with His whole tirumEni, gave a place to Periya PirATTi on His vakSha sthalam only, a place to the four-faced brahmA in the lotus rising from His navel only, and a place to rudra only in a small place on the left-over space. But in my case, He mingled with me with His whole tirumEni without any exception.
+
+SvAmi deshikan identifies the guNam sung in this pAsuram with the words ‘sughaTita dayitam’ - oruvu iDam onRu inRi ennuL kalandAn. – He who intermingles with His dear devotee with all the intense affection of a beloved (sughaTita - well-joined, united, contrived, arranged; dayitam – cherished, beloved, dear). The thought to be enjoyed here is that BhagavAn gave only a small part of His tirumEni to pirATTi, and a small part to brahmA and rudra each, but He gave the whole of His tirumEni and mingled with AzhvAr – oruvu iDam inRi ennuL kalandAn.
 </details>
 </details>

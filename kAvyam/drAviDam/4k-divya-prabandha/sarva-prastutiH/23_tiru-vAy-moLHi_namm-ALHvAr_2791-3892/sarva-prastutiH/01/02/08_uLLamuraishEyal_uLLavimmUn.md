@@ -1,7 +1,6 @@
 +++
 title = "०८ उळ्ळमुरैशॆयल्, उळ्ळविम्मून्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०९ - ०८</summary>
 
 उळ्ळ मुरैसॆयल्--उळ्ळविम् मूऩ्ऱैयुम्  
@@ -219,5 +218,40 @@ If all are attached with the wealth of the Lord, then, ‘is there ‘differenti
 उळ्ळिकॊडुत्ति -उळ्ळिकॊडुख् ॥
 
 **ता॥** मनोवाक्कायगळॆम्ब करण-त्रयवु [[गनुभवक्कोस्करव|भगवद्-अनुभवक्कोस्करवे]] हुट्टिदुदॆन्दु तिळिदु [[तम्म 57 विषयगळु|तम्म तम्म विषयगळल्लि]] प्रवर्तिसदन्तॆ करण-त्रयवन्नू [[भगवन्यनल्लिये|भगवन्तन्नल्लिये]] समर्पिसि [[कृतार्थ ागु|कृतार्थनागु]].
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उळ्ळम् उरै चॆयल् उळ्ळ इम्मुमूऩ्ऱैयुम्  
+उळ्ळिक् कॆटुत्तु इऱै युळ्ळिलॊटुङ्के.  
+
+uLLam urai Seyal uLLa im-mUnRaiyum uLLik keDuttu iRai uLLil oDu’ngE.
+
+"uLLa uLLam, urai, Seyal idu mUnRaiyum uLLi, keDuttu, iRai uLLil oDu’ngu" - Divert your thought, word and deed from involvement in external diversions, realize that that these instruments that we have already been gifted with are purely for service to Him, and devote them totally to Him. Whatever we need for worshipping Him is available to us all, without our having to look for something new - namely, our thoughts, words, and actions. SvAmi DeSikan reflects this through the guNa "mAnasAdi arcya bhAvAt". To meditate on Him, to sing His praise though our words, and to prostrate to Him [[P85]] with our bodies - these are means that are available to everyone equally. One does not have to undertake any effort whatsoever to acquire these three; He has given these to all, and this again illustrates that He is sarva saman, and treats everyone equally. These three instruments - thought, word and deed, are given to us for the sole purpose of devoting them to His kai'nkaryam. AzhvAr's message to us that we should realize this simple truth, turn these three away from the pursuit of worldly interests, and devote them to His worship instead. AzhvAr explicitly tells us to think - uLLi, as to why we have been given the mind, the body and the ability to speak - and realize that these are all given to us for His kai'nkaryam. Once we have realized this, the next step is 'keDuttu' - diverting them from the external materialistic distractions and turning them inwards, and iRai uLLil oDu'ngu - get them immersed in thoughts about Him.
+
+AzhvAr describes the activities of his own "uLLam, urai, Seyal" in pASuram 8.10.4 -
+
+पॊङ्केऴ् पुकऴ्कळ् वायवाय्प् पुलऩ्कॊळ् वटिवु ऎऩ्मऩत्तताय्  
+अङ्केय् मलर्कळ् कैयवाय् वऴिपट्टोट अरुळिले  
+
+po'ngEzh pugazhgaL vAyavAi pulan koL vaDivu en manattAi a'ngEi malargaL kaiyavAi vazhi paTTODa aruLilE --- tiruvAi. 8.10.4 "Being immersed in eternal kai'nkaryam to the Lord, my mouth will utter the infinite kalyANa guNa-s of emperumAn. His captivating tirumEni's beauty that would madden my senses will remain in my mind, and my hands will offer flowers at His Lotus Feet" - note uLLam, urai, Seyal - manasAdi arcya bhAvAt. BhUtattAzhvAr echoes the same thoughts in his 2nd tiruvantAdi pASuram 21.
+
+तामुळरे, तम्मुळ्ळम् उळ्ळुळते तामरैयिऩ्  
+पूवुळते एत्तुम् पॊऴुतुण्टे - वामऩ्  
+[[P86]] तिरुमरुवु ताळ्मरुवु चॆऩ्ऩियरे चॆव्वे  
+अरुनरकम् चेर्वतु अरितु.  
+
+tAm uLarE; tam uLLam uL uLadE; tAmarayin pU uLadE; Ettum pozhudu uNDE - vAman tiru maruvu tAn maruvu SenniyarE SevvE aru narakam SErvadu aridu. (2nd tiruvantAdi - 21).
+
+"We have been given this body and the indriya-s for His worship; We have been given our minds to think of Him; He has created the lotus flowers that we can offer to Him; There is plenty of time to worship Him; We have the head so that we can bow to Him. When we have been given everything needed to worship Him, there is no narakam (hell) for us" (if only we use all these for His worship!).
+
+Poigai AzhvAr conveys the same message in his 1st tiruvantAdi pASuram 95 -
+
+नावायिल् उण्टे नमो नारणा ऎऩ्ऱु  
+ओवातु उरैक्कुम् उरैयुण्टे - मुमूवात  
+माक् कतिक्कण् चॆल्लुम् वकैयुण्टे, ऎऩ्ऩॊरुवर्  
+तीक् कतिक्कण् चॆल्लुम् तिऱम्.  
+
+nA, vAyil uNDE; namo nAraNA enRu OvAdu uraikkum urai uNDE; - mUvAda mAk-kadikkaN Sellum vagai uNDE; en oruvar tIk-kadikkaN Sellum tiRam "We have been given a tongue inside our mouth for praising Him; We have been given the ashTAkshara mantra that we can repeat continuously without [[P87]] interruption; we have been the easy path to SrI vaikuNTham from which we never have to return; When we have all this, why is it that some people insist on following only the path to narakam?"
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎन् पिऴैकोप्पदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३० - ०७</summary>
 
 ऎऩ्पिऴैगोप् पदुबोलप् पऩिवाडै यीर्गिऩ्ऱतु  
@@ -309,5 +308,19 @@ Apart from these, there is another mode of commentation to the above asserted th
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is the key stanza of this decad. The messages sent in this decad, keep in the forefront the Lord’s noble trait of forgiveness (aparādha sahatvaṃ). If the Lord is not prepared to concede even the simple request (as in the preceding stanza) of some day passing through the street where the Āḻvār lives, alienated by his shortcomings, the question is now asked, what has happened to His accredited trait of forgiveness, His boundless grace, avidly gorging all our sins. In the inimitable language of ‘Iṭu’ the Āḻvār queries, “My Lord, have I obstructed the influx of your sweet grace, through over-indulgence in genuflections and circumambu-lations?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्पिऴैक् कोप्पतुपोलप् पऩिवाटै ईर्किऩ्ऱ  
+ऎऩ्पिऴैये निऩैन्तरुळि अरुळात तिरुमालार्क्कु  
+ऎऩ्पिऴैत्ताळ् तिरुवटियिऩ् तकविऩुक्कु ऎऩ्ऱु ऒरुवाय्च्चॊल्  
+ऎऩ्पिऴैक्कुम् इळङ्किळिये! याऩ्वळर्त्त नीयलैये?  
+
+enbu izhai kOppadu pOla pani vADai IrginRa en pizhaiyE ninaindu aruLi aruLAda tirumAlArkku en pizhaittAL tiruvaDiyin tagavinukku enRu oru vAi Sol enbu izhaikkum iLam kiLiyE! yAn vaLartta nI alaiyE.
+
+enbu pani vADai izhai kOppadu pOl IrginRadu; en pizhaiyE ninaindu aruLi aruLAda tiru mAlArkku tiruvaDiyin tagavinukku en pizhaittAL enRu oru vAi Sol; enbu izhaikkum en kiLiyE! yAn vaLartta nI alaiyE - The cold breeze is piercing the fleshless bones of my body like a thread that is stringing the bones together. Please bring word from my Lord as to why, in spite of blessing me with flawless and complete knowledge of Him, He is still keeping in His mind all my previous sins, and refusing to bless me with union with Him. Ask Him what sin I have committed that overrides even His unbounded mercy. You are grinding the fleshless bones of my body further by not helping me. Aren't you one who has been brought up by me?
+
+svAmi DeSikan captures the key guNam of BhagavAn sung in this pASuram as "anugata mahishI sannidheh" - He who is endowed with an ever-forgiving nature because of His inseparable association with PirATTi - tirumAlArkku. The [[P120]] bhAvam here is that the parrot (read AcAryan) will present the jIva's case for surrender in front of Periya PirATTi (tiru), who functions in the role of purushakAratvam (recommending to emperumAn to forgive all the sins of the jIva and accept the surrender). Our AcArya-s remind us of PirATTi's words - na kaScin nAparAdhyati (yuddha kANDam 116-49). Recall also the similarity here between RAman suffering from the cool breeze from the pampA river while separated from PirATTi, and AzhvAr expressing his suffering from the cool breeze and feeling the pain in the bones of the body as if they are being pierced and a thread inserted through them (enbu izhai kOppadu pOla pani vADai IrginRa). BhagavAn's guNam of kshamA - aparAdha sahastvam when one surrenders to Him unconditionally, is being emphasized by recalling the integral role of purushakAratvam of PirATTi. In other words, His kshamA or aparAdha sahatvam is because of the inseparable Duality that is BhagavAn with PirATTi, and it is this inseparable Duality that we should worship.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ निनैन्दुनैन्दुळ् करैन्दुरुहि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३६ - ०२</summary>
 
 निऩैन्दु नैन्दुळ् करैन्दुरुगि,  
@@ -309,5 +308,19 @@ The Lord as prakāri remained with its originality without having any sorts of c
 \(i\) In this stanza, the Āḻvār realises that he is unfit even to say that he has defiled the Lord, What is his title, cither way, to dabble in God-head? It is something like a person, who, by reason of his birth, is precluded from learning the Vedas, saying that he has not learnt the Vedas, as if he has failed to learn a thing he is entitled to learn. This feeling of the Āḻvār could be inferred from his present observation that even the worship offered through their triple faculties of word, deed and thought, by the exalted Devas, like Brahmā, and Sages of the eminence of Sanaka, pales into insignificance and would only detract from His great glory, as the Supreme Architect of all. It is little better than a team of ants worshipping the majestic lion.
 
 \(ii\) Once the seed is sown, what comes up is the tree; cotton disappears, when turned into thread which again disappears, when turned into a fabric. But it redounds to the great glory of the Lord, one of His many marvels, that He remains unchanged despite His being the material cause of the entire universe. Well, What glory is there in His being worshipped by His own creatures? It would make sense only if the Lord is worshipped by persons of comparable stature but alas! there is none falling in this category.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+निऩैन्तु नैन्तु उळ्करैन्तुरुकि इमैयोर् पलरुम् मुऩिवरुम्  
+पुऩैन्त कण्णि नीर्चान्तम् पुकैयोटु एन्ति वणङ्किऩाल्  
+निऩैन्त ऎल्लाप् पॊरुळ्कट्कुम् वित्ताय् मुतलिल् चितैयामे  
+मऩञ्चॆय् ञाऩत्तु उऩ्पॆरुमै माचूणातो मायोऩे!  
+
+ninaindu naindu uL karaindu urugi imaiyOr palarum munivarum punainda kaNNi nIr SAndam pugaiyODu Endi vaNa'nginAl ninainda ellAp poruLgaLukkum vittAi mudalil SidaiyAmE manam Sei j~nAnattu un perumai mASUNAdO mAyOnE!
+
+mAyOnE! ninainda ellAp poruLgaLukkum vittAi mudalil SidaiyAmE manam Sei j~nAnattu un perumai, imaiyOr palarum munivar palarum ninaindu naindu uL karaindu urugi punainda kaNNi nIr SAndam pugaiyODu Endi vaNa'nginAl mASUNAdO? - The Lord of prakRti! Your paratvam (Supremacy) that is [[P151]] evidenced by Your being the Material cause of everything that exists through Your sheer will, while not undergoing the slightest change Yourself, is beyond the comprehension of all gods and Rshi-s. No matter what kind of superior and well-planned worship is offered by all these imperfect beings including all the different gods and Rshi-s – using flowers, water, sandalwood paste, incense etc., they can't do justice to Your greatness, and it will end up being totally inadequate. (Yet you willingly take the arcA form as desired by them, and make Yourself available to them for worship).
+
+Ideally, if emperumAn takes into consideration the fact that the 'worship' offered by even the best of gods and Rshi-s only ends up being at so low a level that it ends up being an 'insult' to His true greatness, then it will be understandable if He desists from taking His arcA form so that He can avoid being 'insulted' with lowly and inadequate worship. But, in spite of this poor worship bordering on 'insult', He makes Himself available to us through His arcA incarnation, because He wants to come and be in our midst and be accessible to us easily – because of His sauSIlyam. It is this aspect that svAmi DeSikan captures as the essence of this pASuram – nija-mahima-tiraskAraka arcA priyatvAt – He gladly accepts the arcA form, even though the worship offered to Him in this form totally abuses His Supremacy. This is in the same category as the 'insult' to His greatness by His being called a 'thief', 'the leader of a set of uneducated cowherds', etc., that AzhvAr referred to in the previous pASuram. In both instances, it would be appropriate if BhagavAn decides to keep away from the likes of us, but because of His sauSIlyam, He loves to come down to our level, and associate with us and bestow His blessings on us. Even abandoning the ArAdhanam performed by the nitya sUri-s who truly know His greatness, He comes down to us samsAri-s, and accepts our inadequate worship with delight – a reflection of His unlimited sauSIlyam.
 </details>
 </details>

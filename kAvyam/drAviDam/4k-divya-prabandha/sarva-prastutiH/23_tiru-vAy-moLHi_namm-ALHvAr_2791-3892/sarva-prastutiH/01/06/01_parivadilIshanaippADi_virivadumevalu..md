@@ -1,7 +1,6 @@
 +++
 title = "०१ परिवदिलीशनैप्पाडि, विरिवदुमेवलुऱुवीर्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४६ - ०१</summary>
 
 परिवदि लीसऩैप् पाडि  
@@ -291,5 +290,47 @@ By hearing the above mentioned statement of Śrī Parāśara Bhaṭṭar, Nañj�
 \(ii\) Being the repository of innumerable auspicious traits, a veritable fountain of inexhaustible bliss, the Lord is naturally free from grief of any kind, on His own. But then, He grieves over the woes of His countless subjects and this trait of commisseration with the miseries of others, with a complete sense of identity and deep compassion for them, is indeed praiseworthy. Actually, this heads the list of many good qualities noticed in Śrī Rāma by the Citizens of Ayodhyā and enumerated by them in King Daśaratha’s court. Even so, the question is asked, why the Almighty Lord who can jolly well quell all our miseries in no time, should grieve for us, as we weaklings do, merely expressing our grief over the miseries of others, being incapable of giving them any kind of relief. This erroneous impression can be set at naught if we take into account our own every day experience, the parents feeling distressed over the sufferings of the young ones, notwithstanding the active steps taken by the former promptly to administer the requisite relief to the latter. Draupati, in dire distress, was no doubt prevented from getting disrobed due to the plentiful supply of clothes arranged for by Lord Kṛṣṇa, and yet, He cried out His heart, lamenting that He remained a debtor unto Draupati, having failed to be present at the scene of the dastardly occurence and worse still, having failed to avert the incident altogether. When Gajendra, the elephant raised a piteous alarm for succour at the end of a titanic struggle with its mighty opponent, the crocodile, the Lord went post-haste to the scene of distress and retrieved the elephant. All the same, the Lord very much repented that He had not rushed to Gajendrā’s aid much earlier.
 
 \(iii\) Serving the Lord who is but our Father, should by-no-means be difficult, seeing that the son need have no qualms nor be fastidious and fretsome, in regard to the food served to his own father, by virtue of the natural bonds of Kinship and mutual concern. Discoursing on this song, Śrī Parāśara Bhaṭṭar pointed out that the text of the song bears cut that no flower is taboo, and in the name of burning incense, as part of worship, even waste wooden chips from the carpenter’s chisel could be burnt and smoke raised therefrom. There is no specification, as such, regarding the flower to be offered and the incense to be burnt. When his stalwart disciple, Nañcīyar, observed that there is a śāstraic injunction against the use of the flower, known in Samskṛit as ‘Kar ḍakārika’, for the Lord’s worship, Bhaṭṭārya elucidated that the injunction in question is solely weighted in favour of the worshipper, to eliminate the risk involved in plucking this flower from its thorny plant.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+परिवतिल् ईचऩैप् पाटि विरिवतु मेवलुऱुवीर्!  
+पिरिवकैयिऩ्ऱि नऩ्ऩीर्तूय् पुरिवतुवुम् पुकै पूवे.  
+
+parivadu il ISanaip pADi virivadu mEval uruvIr !
+
+pirivagai inRi nal nIr tUy purivaduvum pugai pUvE.
+
+"Some of you might think that BhagavAn who is without any flaw should be only worshiped through perfection by singing sAma gAnam properly, etc. Not true! Even if you sprinkle some water with devotion, any incense, any flower at all, He will gladly accept them."
+
+svAmi DeSikan identifies the guNam sung in this pASuram as 'akrItaih arcya bhAvAt' – He can be worshiped with materials that do not even have to be bought by paying money – those that are available for free will do just fine, such as by 'sprinkling' a tiny amount of water – nal nIr tUy. The pASuram declares that there is no 'dravya nyAyam' for BhagavAn's worship – devotion is the sole requirement for worship of BhagavAn, and there are no constraints regarding the materials that need to be offered to Him; there is no excuse for one to keep away from Him on this pretext.
+
+SrI UV quotes the following Sloka that echoes the same thought (note the words 'akrIta labhyeshu'):
+
+पत्रेषु पुष्पेषु फलेषु तोयेषु अक्रीत लभ्येषु सदैव सत्सु।  
+भक्त्येक लभ्ये पुरुषे पुराणे मुक्त्यै कथं न क्रियते प्रयत्नः॥  
+patreshu pushpeshu phaleshu toyeshu akrIta-labhyeshu sadaiva satsu ।  
+[[P171]] bhaktyeka-labhye purushe purANe muktyai katham na kriyate prayatnah ॥  
+
+---MahAbhArata "The Ancient Purusha is easily attainable by devotion alone, with the offer of just leaves, flowers, fruits, and even water, that are always attainable without cost. When such is the case, how is it that people do not even want to try to work towards emancipation?"
+
+SrI UV also gives reference to stotra ratnam – 28, declaring that praying with folded hands is all that is needed to worship Him:
+
+त्वद्ङ्घ्रिमुद्दिश्य कदाऽपि केनचित्  
+यथा तथा वाऽपि सकृत् कृतोऽञ्जलिः।  
+तदैव मुष्णात्यशुभान्यशेषतः  
+शुभानि पुष्णाति न जातु हीयते॥  
+
+tvad an'ghrim uddiSya kadA'pi kenacit
+
+yathA tathA vA'pi sakRt kRto'njalih ।  
+
+tadaiva mushNAti aSubhAnyaSeshatah
+
+SubhAni pushNAti na jAtu hIyate ॥  
+
+"Oh Lord! When one thinks of Your sacred feet as upAyam and phalan and folds his hands in a'njali mudrA even once at any time, all his ancient and sorrowgiving karmAs are destroyed without any left-overs, and he enjoys Eternal Bliss at Your supreme abode, SrI VaikuNTham".
+
+There are several beautiful points to be enjoyed in this pASuram in the context [[P172]] of the ease of worshiping BhagavAn. nal nIr tUy – mere sprinkling of a tiny bit of plain water is sufficient, if that act is done with devotion; the water does not even have to be scented with cardamom etc. (The word 'nal' here is to be understood as 'plain', rather than 'good', which brings out the emphasis that nothing special is needed to worship BhagavAn). The order - Pugai and pU as given in the pASuram is contrary to the SAstric injunction that pU (flower) is offered first, followed by incense. AzhvAr gives the reverse order, signifying that there is no constraint whatsoever in worshiping Him, and there is no excuse for not worshiping Him; the only requirement is that the worship should be offered with devotion. There is a SAstric injunction that flowers with thorns are not to be offered to PerumAL (na kaNTakAri pushpam devAya vinivedayet); the anubhavam of AcArya-s is that this restriction is not because He will not accept the offering of thorny flowers, but the restriction is so that the devotee does not get the thorn pricking his hand and thereby getting hurt! So, it is His concern for the devotee that explains the SAstric restriction on the unsuitability of thorny flowers for worship!
 </details>
 </details>

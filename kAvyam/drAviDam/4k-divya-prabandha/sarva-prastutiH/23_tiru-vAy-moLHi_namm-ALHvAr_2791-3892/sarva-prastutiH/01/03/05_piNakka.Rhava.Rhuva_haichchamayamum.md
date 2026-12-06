@@ -1,7 +1,6 @@
 +++
 title = "०५ पिणक्कऱवऱुव हैच्चमयमुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१७ - ०५</summary>
 
 पिणक्कऱ अऱुवगैच् चमयमुम् नॆऱियुळ्ळि युरैत्त,  
@@ -293,5 +292,17 @@ For all the people, the knowledge may be incurred with demerits because of the b
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As regards the concrete manner of worshipping the Supreme Lord, the Āḻvār, calls upon the fellow beings to tread the path of ‘Bhakti’ (God-love of melting tenderness of heart) indicated by the Lord Himself in His ‘Song Celestial’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पिणक्कऱ अऱुवकैच् चमयमुम् नॆऱियुळ्ळि उरैत्त  
+कणक्कऱु नलत्तऩऩ् अन्तमिल् आतियम् पकवऩ्  
+वणक्कुटैत् तवनॆऱि वऴिनिऩ्ऱु पुऱनॆऱि कळैकट्टु  
+[[P100]] उणक्कुमिऩ्, पचैयऱ अवऩुटै उणर्वु कॊण्टुणर्न्ते.  
+
+piNakkaRa aRu-vagaic-camayamum neRi uLLi uraitta kaNakkaRu nalattanan antam-il Adi am-bhagavan vaNakkuDait-tava neRi vazhi ninRu puRa neRi kaLai kaTTu uNakkumin paSai aRa avanuDai uNarvu koNDu uNarndE.
+
+antam-il Adi em-bhagavan, aRu vagaic-camayamum neRi uLLi, piNakku aRa uraitta kaNakkaRu nalattanan. avanuDai uNarvu koNDu uNarndu, vaNakkuDai tava neRi vazhi ninRu, puRam neRi kaLai kaTTu, paSai aRa uNakkumin - In order to resolve this dispute once and for all, emperumAn who is the Creator of all and who is endowed with infinite auspicious qualities, and who naturally possesses infinite knowledge etc., analysed the six non-vedic faiths compared to the path shown by the veda-s, and showed us through His own words (through the gItA) that the path of devotion to Him to the exclusion of all other paths, is the correct path to follow. Realize this truth shown by Him very clearly, and completely detach yourself from all other attachment. svAmi DeSikan captures the essence of this pASuram through the phrase "svaprabodha pradatvAt" - Because He gives us the true knowledge about Himself through SAstra-s such as the gItA - piNakkaRa aRu vagaic-camayamum neRi uLiLi uraitta kaNakkaRu nalattanan. (Even though He is the same One who created the diverse faiths) He has revealed the true knowledge about Himself through His own words in the form of the gItA, the pA'ncarAtra, etc. He is a sulabhan (recall the guNam at the daSakam level) because He has made this information available to us through these easy means, so that we can be free of confusion, and attain Him through the path He has shown us. The gItA makes it crystal clear that we should not follow the tAmasic and rAjasic grantha-s, but should follow the sAttvic texts, that we should do all our actions by dedicating any benefit to Him alone, and that worship of anya devatA-s is for those with inferior intellect.
 </details>
 </details>

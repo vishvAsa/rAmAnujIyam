@@ -1,7 +1,6 @@
 +++
 title = "०९ उळनॆनिलुळन् अवनुरुवमिव्वुरुवुहळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९९ - ०९</summary>
 
 उळऩॆऩि लुळऩव ऩुरुवमिव् वुरुवुगळ्  
@@ -282,5 +281,33 @@ In this place, before refuting Sarva Sūnyavādins, at the first, it is necessar
 \(i\) The theists (Vaidikas) are those; who subscribe to the authority of the Vēdas;
 
 \(ii\) The atheists (Nāstikas) are those who deny the existence of God. Denial can and ought to be only with respect to a thing, which forms the subject of such denial. That thing should be there, at least notionally, as ‘nothing’, as such, does not warrant denial, rather needs no denial. Thus, this stanza cuts across the exponents of ‘Śunya Vāda’ or the doctrine of nothingness. The Upaniṣadic text ‘*asat vā idamagra āsīth*’ refers to the invisible subtle state (too subtle to be visible), when this world which forms Brahman’s body was gradually reabsorbed into Brahman, each constituent element being refunded into its immediate cause. The word ‘asat’ italicized in the text, does not connote a state of nothingness or non-existence but the ‘subtle’ state as distinguished from the gross or visible, manifest state.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उळऩॆऩिल् उळऩ् अवऩ् उरुवम् इव्वुरुवुकळ्  
+उळऩलऩॆऩिल् अवऩरुवम् इव्वरुवुकळ्  
+उळऩॆऩ इलऩॆऩ इवैकुणमुटैमैयिल्  
+उळऩ् इरु तकैमैयॊटु ऒऴिविलऩ् परन्ते.  
+
+uLan enil uLan avan uruvam iv-uruvugaL uLan alan enil avan aruvam iv-aruvugaL uLan ena ilan ena ivai guNam uDaimaiyil [[P71]] uLan iru tagaimaiyoDu ozhivilan parandE.
+
+uLan enil uLan; avan uruvam iv-uruvugaL; uLan alan enil uLan avan aruvam ivaruvugaL; uLan ena ilan ena ivai guNam uDainaiyil iru tagaimaiyoDu ozhivilan parandu uLan.
+
+He Who stands irrefutably established by pramANa-s whether He is considered 'sat' or 'asat'; He Who is covered by the terms sat as well as asat. BhagavAn has as His possession all the cetana-s and acetana-s at all times - both at the times when they have bodies to enjoy the effects of their karma (in their sthUla form), and at the time of pralaya when they have only their sUkshma form, and He protects them in His stomach. 'sat' and 'a-sat' refer to these two forms of His respectively.
+
+The following Sruti declarations, when correctly interpreted, clearly establish that He always exists, and is the Owner and Protector of all that ever existed and exist, either in their sUkshma form at the time of pralaya (referred to as a-sat), or as objects with names and forms (sat).
+
+"asad vA idam agra AsIt । tato vai sat ajAyata । tad AtmAnam svayam akuruta  
+। tasmAt tat sukRtam ucyata iti ।" (taitt. Ananda. 7.1) - All this was in the  
+
+beginning unmanifested Brahman (without articulation of names and forms). From that the manifested came into existence. That Brahman created Itself by Itself. So Brahman is called the one of good deed".
+
+"asad eva idam agra AsIt । idam vA agre naiva ki'ncana AsIt । tat sadAsIt । tat  
+samabhavat ।" - (chAnd. 3.19.1) - Prior to creation, all this universe was without  
+
+differentiation of names and forms, the avyAkRta. That was the 'sat' tending towards the division of names and forms. That assumed a gross form. That became manifested".
+
+SrI Ve'nkaTeSAcArya's vyAkhyAnam is: "evam bhUtanAna ISvaranai 'illai' enRu SUnya vAdikaLAlE Solli muDikka oNNAda paDi avasthA bhedattAlE sat asat vAcyanAi aRiyap paDuvadAlum". Even though the SunyavAdi-s (a branch [[P72]] of Buddhists called mAdhyamika-s) claim that ISvaran does not exist, they are clearly proven wrong by pramANa-s. The words sat and asat both refer to BhagavAn's existence according to pramANa-s. When we say BhagavAn exists (sat), we mean that He has as His belonging everything that exists in sthUla form - with names and forms, after creation. They all form His body. When He is referred to as asat, it means that He has as His possession all the things that are in sUkshma form, at the time of pralaya, when they do not have any names or forms; but He still exists, and has all these in their sUkshma form as His belonging, and protects them in His stomach. He exists with all the things that don't exist in their sthUla form with their own bodies etc. This is what is meant by His a-sat form.
 </details>
 </details>

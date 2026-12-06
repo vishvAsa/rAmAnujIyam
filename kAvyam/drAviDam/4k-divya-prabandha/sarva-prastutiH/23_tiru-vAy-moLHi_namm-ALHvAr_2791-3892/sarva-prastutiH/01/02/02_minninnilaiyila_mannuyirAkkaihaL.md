@@ -1,7 +1,6 @@
 +++
 title = "०२ मिन्निन्निलैयिल, मन्नुयिराक्कैहळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०३ - ०२</summary>
 
 मिऩ्ऩिऩ् निलैयिल--मऩ्ऩुयि राक्कैगळ्  
@@ -226,5 +225,19 @@ In the first verse of this decade, Nammāḻvār advises us, ‘by leaving out t
 ऎन्नु विडप-उन्नु मि९नीरे ॥
 
 **ता॥** नित्यनाद आत्मनिगॆ भोग्यवागि तोरुत्तिरुव प्राकृत-शरीरादिगळु मिञ्चिगिन्तलू [[अति सरवादुदरिन्द|अति-नश्वरवादुदरिन्द]] इदन्नु नीवे चॆन्नागि परिशीलिसि [[भगवत्स रणवन्ने|भगवत्-स्मरणवन्ने]] माडिरि.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मिऩ्ऩिऩ् निलैयिल मऩ्ऩुयिर् आक्कैकळ्  
+ऎऩ्ऩु मिटत्तु इऱै उऩ्ऩुमिऩ् नीरे.  
+
+minnin nilaiyila man-uyir AkkaigaL ennum iDattiRai unnumin nIrE.
+
+nIrE man uyir AkkaigaL minnin nilai ila ennum iDattu iRai unnumin. The guNam chosen by svAmi DeSikan is su-sthiratvAt - He Who alone is permanent, not subject to any change, decay, aging, birth, etc., unlike everything else in all the worlds, which are all subject to change and decay. Our body is even less permanent than lightning - at least, the lightning first appears and then decays, but the body can die in the womb itself, before even appearing outside.
+
+The choice of the word su- in su-sthirtatvam of emperumAn by svAmi DeSikan is very significant. Our AtmA is also sthiram, and is neither born nor perishes or ages. But it clings to the imperfect body for the purpose of enjoying its karma-s. Unlike this soul of ours, BhagavAn is su-sthiran, with no limitations of any kind.
+
+In the first pASuram, AzhvAr advises us to give up attachment to everything else, and surrender to Him. The current pASuram tells us the reason why we should give up interest in everything else - it is because they are all a-sthira or transient and impermanent, or sthira with some caveats; He alone is su-sthira.
 </details>
 </details>

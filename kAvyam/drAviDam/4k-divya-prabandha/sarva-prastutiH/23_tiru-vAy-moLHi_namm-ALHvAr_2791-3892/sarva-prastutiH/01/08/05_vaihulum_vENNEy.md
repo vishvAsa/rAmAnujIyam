@@ -1,7 +1,6 @@
 +++
 title = "०५ वैहुलुम् वॆण्णॆय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७२ - ०५</summary>
 
 वैग लुंवॆण्णॆय्, कैग लन्दुण्डाऩ्,  
@@ -219,5 +218,17 @@ If asked Nammāḻvār, ‘if you enjoy the religious nobilities of the Lord Śr
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 On the one hand, the Āḻvār goes into raptures in contemplation of the Lord’s auspicious attributes and, on the other, the Lord covets the Āḻvār’s body with the same avidity with which He swallowed butter in Gokula.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वैकलुम्वॆण्णॆय् कैकलन्तुण्टाऩ्  
+पॊय्कलवातु ऎऩ् मॆय् कलन्ताऩे.  
+
+vaigalum veNNai kai kalandu uNDAn poi kalavAdu en mei kalandAnE.
+
+"Vaigalum veNNai poi kalavAdu kai kalandu uNDAn, poi kalavAdu en mei kalandAnE – He ate the butter every day without hiding the fact that He was stealing the butter – by dipping His hands deep inside the containers; similarly, He mingled with my imperfect body also without any hesitation. What a great wonder He is!"
+
+[[P211]] svAmi DeSikan describes the gist of this pASuram through the words 'Srita tanu rasike' – He who mingles with the bodies of His devotees with sincere desire. Just as AzhvAr has interest only in BhagavAn's kalyANa guNa-s, BhagavAn has only interest in His devotee's body. Just as He enjoyed the butter in tiruvAippADi, He enjoys intermingling with His devotee. Even though this devotee has a body that is afflicted by the flaws of association with the three guNa-s, He still sincerely mingles with the devotee's body because of His Arjavam. Just as the vaikuNTha nAthan dived into the pot of butter with both His hands with great love of butter, He mingled with AzhvAr's body truly with the same love.
 </details>
 </details>

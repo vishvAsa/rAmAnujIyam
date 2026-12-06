@@ -1,7 +1,6 @@
 +++
 title = "०२ शूऴल् पलपलवल्लान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८० - ०२</summary>
 
 सूऴल पलबल वल्लाऩ् तॊल्लैयङ् गालत् तुलगै 
@@ -269,5 +268,21 @@ There are two different episodes about the Earth having been picked out of the o
 \(a\) Hiraṇyākṣa, the demon with golden eyes, had rolled up the Earth like a mat, tucked under his arm-pit and then hid himself inside the oceanic waters. Lord Viṣṇu, at the request of the Devas, incarnated as a Boar with a gigantic tusk, bent and protruding, chased the demon under the waters and forked the Earth out on the unique tusk.
 
 \(b\) At the end of the last epoch, Known as ‘Pādma Kalpa’ (the current one is Śveta Varāha Kalpa) Lord Śrīman Nārāyaṇa assumed the form of the Primordial Boar with the unique tusk, long and bent, and retrieved the Earth which had gone inside the watery expanse of the deluge.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P220]] चूऴल् पलपल वल्लाऩ् तॊल्लैयङ्कालत्तु उलकै  
+केऴल् ऒऩ्ऱाकियिटन्त केचवऩ् ऎऩ्ऩुटैय अम्माऩ्  
+वेऴमरुप्पै यॊचित्ताऩ् विण्णवर्क्कु ऎण्णलरियाऩ्  
+आऴनॆटुङ्कटल् चेर्न्ताऩ् अवऩॆऩ्ऩरुकलिलाऩे.  
+
+cUzhal pala pala vallAn tollai am kAllattu ulagaik kEzhal onRAgi iDanda kESavan ennuDai ammAn vEzha maruppai oSittAn viNNavarkku eNNal ariyAn Azha neDum kaDal SErndAn avan en arugalilAnE.
+
+"avan en arugalilAnE - He who is far, far away is getting closer to me - He is the same Lord who takes many different incarnations in the forms of different species with the aim of attracting His devotees, the same KeSavan who took the incarnation as the Great Boar to retrieve the Earth from below the seas, My own Lord KaNNan, the same One who broke the tusk of the elephant kuvalayApIDam, One who is beyond the comprehension of even the deva-s, and One who is reclining in the Milky Ocean - is getting closer to me after having shown all His kalyANa guNa-s and His divya ceshTita-s (His wonderful acts) to me and thus having attracted me to Him".
+
+AzhvAr's anubhavam is that BhagavAn takes different beautiful incarnations in which He performs many incomprehensible acts - such as retrieving the Earth from the depth of the ocean, easily breaking the tusk of the powerful elephant by name kuvalayApIDam, etc., just to attract the devotees. He shows His infinite kalyANa guNa-s to AzhvAr and attracts him first, and then gets even closer to AzhvAr.
+
+svAmi DeSikan describes AzhvAr's experience in this pASuram through the words 'atke ca dRshTam' - avan en arugal ilAnE - He is getting closer to me, [[P221]] after attracting me with his wonderful acts and His infinite kalyAna guNa-s - after these experiences have been digested. (One interpretation that SrI UV involves his use of the pATham 'arugal il' - il meaning 'dwelling' - One who has His dwelling place closer to me). Note that the word 'cUzhal' was used in the previous pASuram to indicate 'surroundings', and in this pASuram it is used to denote 'incarnations' - taken to 'surround' or attract the devotee to Him.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ कॊण्डानेऴ् विडै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७४ - ०७</summary>
 
 कॊण्डा ऩेऴ्विडै, उण्डा ऩेऴ्वैयम्,  
@@ -228,5 +227,17 @@ Nammāḻvār declares that, the Lord Śrīman Nārāyaṇa made him as subservi
 \(ii\) During the period of deluge, the Lord held within Himself all the worlds and sustained them and now, He could sustain Himself only by entering the Āḻvār’s soul and dissolving into it.
 
 \(iii\) The Āḻvār was pining for his ascent to Heaven, dipping in the Sacred river Vrajā, coursing on its border and chanting Sāma Veda in heaven; these very thoughts the Lord would, however, think in the reverse order, namely, pining for the Āḻvār’s body in Tirunakari, dipping in the river Tāmraparṇi and singing the hymns composed by the Sweet-tongued poet (Madhura Kavi) in adoration of the Āḻvār.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कॊण्टाऩ् एऴ्विटै उण्टाऩ् एऴ्वैयम्  
+तण्तामम् चॆय्तु ऎऩ् ऎण्ताऩ् आऩाऩे.  
+
+koNDAn Ezh viDai uNDAn Ezh vaiyam taN tAmam Seidu en eN tAn AnAnE.
+
+"Ezh viDai koNDAn, Ezh vaiyam uNDAn, taN tAmam Seidu, en eN tAn AnAn – He who slew the seven bulls for the sake of Nappinnai, and swallowed the seven worlds to protect them from the great deluge, did what I longed for, and made my mind His abode, treating it as parama padam itself."
+
+svAmi DeSikan describes the gist of this pASuram through the words – 'satcitta ananya vRttau' – en eNNam tAn AnAn - He who makes it His job to be exactly as the devotee desires. SrI Ve'nkaTeSAcArya explains this as 'ASrita manoratha sadRSa vyApArattai uDaiyanumAi'. BhagavAn made AzhvAr's mind His dwelling place (taN tAmam Seidu) exactly as AzhvAr desired (en eN tAn AnAn). He considered AzhvAr's mind the same as SrI vaikuNTham, and made it His resort. Another way to look at this is that while AzhvAr wanted to be in SrI vaikuNTham with PerumAL, He reciprocated by wanting to come to tirunagari and be with AzhvAr – 'sat citta ananya vRttau'. AzhvAr wanted to mingle with emperumAn intimately, and He took over that desire and mingled with AzhvAr, and performed feats such as killing the seven bulls for the sake of Nappinnai, swallowing the seven worlds, etc., just to captivate AzhvAr by these acts of His. AzhvAr wanted to reach parama padam, immerse himself in virajA river, and enjoy Him by singing sAma gAnam to Him; BhagavAn [[P213]] reciprocated and wanted to come to tirunagari, immerse Himself in tAmraparAaNi river, and enjoy listening to kaNNiNuN SiRuttAmbu and enjoy NammAzhvAr – en eNNam tAn AnAn – sat-citta ananya vRttau.
 </details>
 </details>

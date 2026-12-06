@@ -1,7 +1,6 @@
 +++
 title = "०१ वळवेऴुलहिन् मुदलाय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३५ - ०१</summary>
 
 वळवे ऴुलगिऩ् मुदलाय्  
@@ -354,5 +353,38 @@ To this verse, it shall be commented as follows. Nammāḻvār felt sorry and de
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, in his present mood of self-denouncing humility, feels that he has defiled and desecrated the Supreme Lord by word, when he recounted His mysterious deeds and addressed Him as ‘My Sire’, by thought, when he meditated on Him, and by deed, when he melted down, in ecstasy, as it were, a mockery of devotion.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वळवेऴ् उलकिऩ् मुतलाय वाऩोर् इऱैयै अरुविऩैयेऩ्  
+कळवेऴ् वॆण्णॆय् तॊटुवुण्ट कळ्वा ऎऩ्पऩ्, पिऩ्ऩैयुम्  
+तळवेऴ् मुऱुवल् पिऩ्ऩैक्काय् वल्लाऩ् आयर् तलैवऩाय्  
+इळवेऱेऴुम् तऴुविय ऎन्ताय् ऎऩ्पऩ् निऩैन्तुनैन्ते.  
+
+vaLa Ezh ulagin mudalAya vAnOr iRaiyai aru vinaiyEn kaLavEzh veNNai toDu uNDa kaLvA enban, pinnaiyum taLavEzh muRuval pinnaikkAi vallAn Ayar talaivanAi iLa Ezh ERum tazhuviya endAi enban ninaindu naindE.
+
+vaLam Ezh ulagin mudalAya vAnOr iRaiyai, aruvinaiyEn kaLavEzh veNNai toDu uNDa kaLvA enban; pinnaiyum ninaindu naindu, taLavEzh muruval pinnaikkAi vallAn Ayar talaivanAi iLa Ezhu ERum tazhuviya endAi enban – BhagavAn is the Lord of all the seven worlds, as well as the Lord of all the beings in nitya vibhUti; but I, full of all sins, call Him a cheat who stole butter in AyarpADi. Then again I think of His greatness, and realize that He is my Lord who took birth among the cowherds, and as the Leader of the cowherds, destroyed the seven mighty young bulls through His valor for the sake of the sweet smiling nappinnai.
+
+svAmi DeSikan presents the guNam enjoyed by AzhvAr in this pASuram through the words "kshudra AhvAna AbhimukhyAt"; kshudra means 'lowly'; AhvAna means 'being called'; Abhimukhyam means 'favorable disposition'. The [[P149]] phrase means that He brings Himself down to the level where many call Him lowly names such as "kaLvA" - a butter thief, 'Ayar taliavan' – chief of a bunch of (illiterate) cowherds, etc.; yet He treats them as His friends, interacts with them at their level, and blesses them. This is because of His extreme sauSIlyam.
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as "akhila jagad eka kAraNa bhUtanAi, ayarvaRum amarargaL adhipatiyAnavanai, veNNai kaLavu koNDu amudu Seyda kRtrimanE enRu kshudramAna pErAlE Solla, adu koNDu abhimukhan AgaiyAlum" – When this Lord of all worlds and Lord of all the gods and nitya sUri-s gets called by lowly names such as "the mischievous one who stole butter", He still is favorably disposed to them. This behavior is clearly indicative of His sauSIlyam.
+
+Other well-known instances of His sauSIlyam are His letting Himself be tied to the mortar by YaSodA with a rope, and then feigning fear and crying after He got tied just to satisfy her; His introducing guhan to PirATTi as His friend, and introducing PirATTi to guhan as 'your friend'. svAmi DeSikan gives a few other instances in his dayA Satakam Slokam 65:
+
+निषादानां नेता कपि कुल पतिः काऽपि शबरी  
+कुचेलः कुब्जा सा व्रजयुवतयो माल्यकृदिति।  
+अमीषां निम्नत्वं वृषगिरि पतेरुन्नतिमपि  
+प्रभूतैः स्रोतोभिः प्रसभमनुकम्पे समयसि॥  
+
+nishAdAnAm netA kapi-kulatapatih kA'pi SabarI
+
+kucelah kubjA sA vraja-yuvatayah mAlya-kRt iti ।  
+
+[[P150]] amIshAm nimnatvam vRsha-giri-pateh unnatimapi
+
+prabhUtaih srotobhih prasabham anukampe samayasi ॥  
+
+---dayA Satakam, 65 Instances mentioned in the above Slokam are: His closeness to guhan – the chief of hunters, sugrIvan – the leader of monkeys, SabarI – a huntress, the hunch-backed woman, the utterly poor Kucelar who did not even have decent cloths to wear, the gopi-s who were too ignorant to be even capable of distinguishing their right hand from their left hand, the poor mAlAkArar who lived by making flower garlands, etc. svAmi DeSikan points out that the greatness (unnati) of emperumAn on the one hand, and the lowliness (nimnatvam) of the likes of us, are just made equal (samayasi) by dayA devi's anukampA (dayA). That is His sauSIlyam.
 </details>
 </details>

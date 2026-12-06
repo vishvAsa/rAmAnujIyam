@@ -1,7 +1,6 @@
 +++
 title = "०१ ओडुम् पुळ्ळेऱि,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६८ - ०१</summary>
 
 ओडुम्बुळ्ळेरि, सूडुम तण्डुऴाय्, 
@@ -272,5 +271,19 @@ Apart from the above stated factor, since at the paramapada, there are the Garu�
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This refers to the state of affairs in the yonder heaven. The Lord is said to regale one and all over there, by granting them suitable opportunities for rendering Him the appropriate service.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ओटुम्पुळ्ळेऱि चूटुम् तण् तुऴाय्,  
+नीटुनिऩ्ऱवै आटुम् अम्माऩे.  
+
+ODum puL ERic cUDum taN tuzhAi, nIDu ninRavai, ADum ammAnE.
+
+"ammAn puL ERi ODum; taN tuzhAi SUDum; nIDu ninRa avai ADum - My Lord will climb on His GaruDan and hurry to different places; He will decorate Himself with the tender and fragrant tuLasI garlands; He will move intimately with the nitya sUri-s as they wish."
+
+garuDan and tuLasI are referred to in this pASuram as examples of nitya sUris with whom BhagavAn moves freely as they wish. If garuDan wants to perform kai'nkaryam by carrying BhagavAn on his shoulders, He immediately gets on garuDan and goes somewhere or the other. He creates some excuse to ride garuDan, and fulfils his wish to perform kai'nkaryam as he wishes. Similarly, [[P208]] when tuLasI wishes to decorate BhagavAn's tirumEni, He immediately wears the tuLasI garlands on Himself. 'nIDu ninRa avai' refers to the nitya sUri-s. BhagavAn 'dances to the tunes' of the nitya sUri-s, to make each one of them happy as they wish (ADum ammAn).
+
+svAmi DeSikan conveys the gist of this pASuram through the words 'sUrINAm svaira sevye' – He who makes Himself available for worship as desired by each nitya sUri (svaira – following one's own wish or fancy; unrestrained). SrI Ve'nkaTeSAcArya explains this as 'vainateyar mudalAna nitya sUrikaLAlE yatheshTa sevyanumAi' – He makes Himself available for kai'nkaryam by nitya sUri-s such as garuDan as they wish.
 </details>
 </details>

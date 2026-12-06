@@ -1,7 +1,6 @@
 +++
 title = "०४ नामवनिवनुवन् अवळिवळुवळॆवळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९४ - ०४</summary>
 
 नामवनिवनुवन् अवळिवळुवळॆवळ्,  
@@ -296,5 +295,26 @@ Nammāḻvār, in the first verse[^1_1_110], graciously puts forward the message
 [[P11]]
 
 **ता॥** (सकल-चेतनाचेतन-प्रपञ्चात्मक सर्वेश्वरने ऎन्दु [[शरीर शरिभावदिन्द|शरीर-शरीरि-भावदिन्द]] इल्लि प्रतिपादिसल्पडुत्तदॆ.) नावु, अवनु, इवनु, मध्यदल्लिरुववनु; अवळु, इवळु, मध्यदल्लिरुववळु; यावळु, तावु, अवरु, इवरु, मध्यदल्लिरुववरु; अदु, इदु, मध्यदल्लिरुवुदु, यावुदु, विनाशि-वस्तुगळु, ई वस्तुगळु, मध्य-वस्तुगळु, आ वस्तुगळु, ऒळ्ळॆय वस्तुगळु, कॆट्ट वस्तुगळु, बरुवुवु, अतीतवु-इत्यादि [[सर्ववन्नु गळन्नू|सर्व-वस्तुगळन्नू]] पडॆदु अवुगळॊळगॆ निन्तिरुववनु आ सर्वेश्वरने !
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+pASuram starting with "nAm avan ivan uvan": vividha nirdeSa nirdiSyamAna samasta vastu svarUpam bhagavad adhInam. What this means is that BhagavAn is the antaryAmI in everything, and they function because He is present in them as their antaryAmI; without Him they do not have an existence. This is the main guNa extolled in this pASuram - (yAvaiyum yAvarumAi) ninRa avarE. The term svarUpam here can be understood as 'amaippu' - the way the things are, with their unique attributes that identify them as they are; all this is as per His will, and under His total control. SrImad tirukkuDandai ANDavan explains that if He is not present in everything as their antaryAmI, then they cannot even have an existence - "avan uL nuzhindirAviDil avai irukkavE irukkAdu. AgaiyAl ellAm avan adhIna'nkaL enRa paDi".
+
+SrI UV gives the following supports -
+
+[[P65]] सर्वं खल्विदं ब्रह्म sarvam khalvidam brahma (Sruti) - Everything is but Brahman.  
+ज्योती‡षि विष्णुर्भुवनानि विष्णुर्वनानि विष्णुर्गिरयो दिशश्च।  
+नद्यः समुद्राश्च स एव सर्वं यदस्ति यन्नास्ति च विप्रवर्य॥  
+
+jyotIgmshi VishNuh bhuvanAni VishNuh
+
+vanAni VishNuh girayo diSaSca ।  
+
+nadyah samudrASca sa eva sarvam
+
+yadasti yannAsti sa vipravarya ॥ (V.P. 2.12.38)  
+
+'The stars are VishNu; the worlds are VishNu; forests, mountains, regions, rivers, oceans are VishNu; He is all that is and that is not". Lest someone jump to the conclusion that the above quote is a support for the advaita philosophy, note that this is just saying that it is their nature - svarUpam that they do not exist even for a moment without Him, and thus the quote from SrI VishNu purANam just declares their total dependence on Him for their essential nature. SrI UV notes that this supports the Sruti statement - bahu syAm prajAyeya - 'Let me become many'.
 </details>
 </details>

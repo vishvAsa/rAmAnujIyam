@@ -1,7 +1,6 @@
 +++
 title = "०९ मायोम् तीयवलवलैप्पॆरुमावञ्जप्पेय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४३ - ०९</summary>
 
 मायोम् तीय अलवलैप्  
@@ -273,5 +272,21 @@ If asked, ‘who was great personality, who sucked the poisonous milk as it were
 Here is the continuation of the dialogue referred to in the preceding stanza. The Āḻvār observed that unlike the palatable butter, mixing with him, a terrible sinner, will be bitter like poison. But the Lord had a ready reply for this also. He pointed out that even the milk of the poisonous breast of Pūtaṉā, the evil-minded imposter of a mother, was sucked by Him, with great relish, as if it were nectar. So saying. He pounced upon the Āḻvār and got hold of him. The Āḻvār also responded by avowing that he will never again part from Him. The line in this song narrating that the Lord, typical of a tender babe, relished the poisonous milk tendered by Pūtaṉā like nectar, follows the text of ‘Harivaṃśa [Harivaṃśam]’.[^sm_01_05_1]
 
 [^sm_01_05_1]:  ‘sthanyaṃ tat viṣa sammiśraṃ rasyamāsīth jagad guro’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P163]] मायोम् तीय अलवलैप् पॆरुमा वञ्चप् पेय्वीय  
+तूय कुऴवियाय् विटप्पाल् अमुता अमुतु चॆय्तिट्ट  
+मायऩ्, वाऩोर् तऩित्तलैवऩ् मलराळ् मैन्तऩ् ऎव्वुयिर्क्कुम्  
+तायोऩ् तम्माऩ् ऎऩ्ऩम्माऩ् अम्मा मुमूर्त्तियैच् चार्न्ते.  
+
+mAyOm tIya alavalai peru mA-va'njap pEi vIya tUya kuzhaviyAi viDap pAl amudA amudu SeidiTTa mAyan, vAnOr tAnOr tanit-talaivan malarAL maindan evvuyirkkum tAyOn tammAn en-ammAn am-mA mUrtiyai SArndE.
+
+tUya kuzhaviyAi, tIya avalai peru mA-va'njap pEi vIya viDam pAl amudA amudu SeidiTTa mAyan, vAnOr tanit-talaivan, malarAL maindan, evvuyirkkum tAyOn, tammAn, en ammAn, am-mA mUrtiyai SArndu mAyOm – As an innocent child, with Your inscrutable wonders that drowned the deceitful action of the evil demoness in the form of pUtanA, You sucked the poison from her breasts and drank it, enjoying it as if it was nectar; You are the Lord of all the gods; You are the Eternal Person and the Consort of MahA Lakshmi; You are the Sustainer of all like their Mother; You are One with no Master above You; You are my own Lord; Having resorted to You, I will never again be separated from You.
+
+svAmi DeSikan captures the gist of this pASuram through the words "Slishyan nASa vyapohAt" – Because He drives away (vyapoha – driving away, expelling) the difficulties of those who resort to Him (Slish – to embrace) - 'ammA mUrtiyaic SArndE mAyOm' - The same truth is echoed by Sage vyAsa in SrI VishNu sahasra nAmam from the mahA bhArata - 'na te yAnti parAbhavam, na te yAnti parAbhavam' – 'Never do they meet with any disrespect, Never do they meet with any disrespect'.
+
+[[P164]] How does He remove the difficulties? - by converting the viDam to amudam (viDap pAl amudA amudu SeidiTTa mAyan) – He converts even the worst poison into the best of nectars. If we perform our actions with Him alone in mind, and if we dedicate the results of all our actions to Him, then the 'difficulties' will not be felt as difficulties at all. One is reminded about PrahlAda caritram – when hiranyakaSipu subjected the young child PrahlAda to untold difficulties including having him be bitten by the most poisonous snakes, rolling him down steep mountains, throwing him into the deep ocean, etc., the great devotee PrahlAda could only think of the poison as NArAyaNa, the steep mountain as NArAyaNa, etc., and thus not the slightest harm came to him. A few very fundamental points are worth noting in this pASuram. AzhvAr refers to the 'mUrti' of emperumAn – BhagavAn's divine tirumEni. This refutes the position of some philosophies that claim that the Supreme Being does not have a tirumEni at all, and that Brahman is only pure divine Bliss with no attributes etc. AzhvAr also describes Lord VishNu here as the Supreme Lord – as he does in all the other 1101 pASuram-s - malarAL maindan vAnor tanit talaivan. So there is no ambiguity on who the Supreme Deity is in AzhvAr's view, and also there is no ambiguity on whose Feet we have to resort to in order to be redeemed – so that we don't suffer a wasted life - mAyOm. The implication is that by resorting to any other devatA, we will be in the category of mAyvOm – we will die having wasted one precious birth. Thus, the anya devatA worship should be avoided at all costs for those who want to be redeemed – the mumukshu-s.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नैनिहिऴ् क्किलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६४ - ०८</summary>
 
 ऎऩ्ऩै नॆगिऴ्क्किलुम् ऎऩ्ऩुडै नऩ्ऩॆञ्जन् 
@@ -245,5 +244,21 @@ The Commentator, for the proclamation, ‘My heart is so good He has not the pow
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār avers that history will not repeat itself. Even if the Almighty Lord, in His unbridled independence, tried His utmost to keep the Āḻvār away, He wouldn’t succeed in putting aside his chastened mind, inseparably steeped in Him. This robust confidence has indeed the solid backing of Piṉṉai (Goddess Nappinna) the unfailing Intercessor through whose good offices the Āḻvār courted the Lord.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩैनॆकिऴ्क्किलुम् ऎऩ्ऩुटै नऩ्ऩॆञ्चम्  
+तऩ्ऩै अकल्विक्कत् ताऩुम्किल्लाऩ् इऩि  
+पिऩ्ऩैनॆटुम्पणैत् तोळ् मकिऴ्पीटुटै  
+मुऩ्ऩै अमरर् मुऴुमुतलाऩे.  
+
+ennai negizhkkilum ennuDai nan'ne'njam tannai agalvikkat tAnum killAn inip pinnai neDum paNait tOL magizh pIDuDai [[P198]] munnai amarar muzhu mudal tAnE.
+
+"pinnai neDum paNait tOL magizh pIDu uDai, munnai amarar muzhu mudal, tAnE ennai negizhkkilum, ennuDaiya nal ne'njam tannai agalvikka ini tAnum killAn – Even if empeumAn who has the greatness attained by the joy of the embrace of the broad shoulders of Nappinnai, and who is the First Cause of all the eternal nitya sUri-s, wants to keep Himself away from me, even though He is sarva Saktan, He is Himself not capable of keeping my mind which is deeply dedicated to Him, away from Him after He has thus subjugated it to Him." svAmi DeSikan summarizes the gist of this pASuram with the words 'Srita hRdaya pRthak-kAra nitya akshamasya' (kshama – able, akshama – unable) BhagavAn Himself is never capable of separating Himself from the minds of those who have surrendered to Him) – nal ne'njam tannai agalvikkat tAnum killAn.
+
+The reason why even BhagavAn who is sarva Saktan is incapable of separating Himself from the minds of those who have surrendered to Him, is because the prapanna-s have surrendered to Him through Nappinnai's purushakAratvam, and He can't displease Nappinnai.
+
+In the previous pASuram, AzhvAr pointed that BhagavAn won't want to leave him. In the current pASuram, he points out that BhagavAn does not have the power to leave his mind even if He wants to, because that mind has surrendered to Nappinnai.
 </details>
 </details>

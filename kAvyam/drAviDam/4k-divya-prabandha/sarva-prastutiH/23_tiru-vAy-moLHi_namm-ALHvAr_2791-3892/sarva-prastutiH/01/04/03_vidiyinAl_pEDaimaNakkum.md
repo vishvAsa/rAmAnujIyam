@@ -1,7 +1,6 @@
 +++
 title = "०३ विदियिनाल् पॆडैमणक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२६ - ०३</summary>
 
 विधियिऩाल् पॆडैमणक्कुम् मॆऩ्ऩटैय अऩ्ऩङ्गाळ्।  
@@ -354,5 +353,21 @@ It is not so much the felicity of the swans that they remain duly mated, enjoyin
 \(ii\) The swans are briefed by the Āḻvār to tell the Lord that the sins of the Āḻvār are inexhaustible and that His redemptive grace alone can deliver the goods, in case the Lord insisted that the Āḻvār should first liquidate his sins and then only join Him.
 
 \(iii\) *Third line*: ‘*here lies one*’: It is hardly necessary to disclose the name of this one by way of identification for the Lord jolly well knew His victim as none other than poor Parāṅkuśa Nāyakī, reduced to this critical state by their erstwhile union—
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वितियिऩाल् पॆटैमणक्कुम् मॆऩ्ऩटैय अऩ्ऩङ्काळ्!  
+[[P113]] मतियिऩाल् कुऱळ्माणाय् उलकिरन्त कळ्वऱ्कु  
+मतियिलेऩ् वल्विऩैये माळातो ऎऩ्ऱु ऒरुत्ति  
+मतियॆल्लाम् उळ्कलङ्कि मयङ्कुमाल् ऎऩ्ऩीरे!  
+
+vidiyinAl peDai maNakkum men'naDaiya anna'ngAL!
+
+madiyinAl kuRaL mANAi ulagu iranda kaLvarkku madiyilEn val-vinaiyE mALAdO enRu orutti madiyellAm uL kala'ngi maya'ngumAl ennIrE.
+
+vidiyinAl peDai maNakkum mel naDaiya anna'ngAL! madiyinAl kuraL mANAi ulagu iranda kaLvarkku orutti madiyilEn val-vinaiyE mALAdO enRu madi ellAm uL kala'ngi maya'ngumAl ennIr - O swans who are fortunate enough to enjoy yourself in the company of your female partners! Please convey my status as of one who is extremely sad because of the immensity of my sins, and who is completely confused as to whether my sins will ever be eradicated, to the One who tricked mahAbali as a dwarf brahmacAri and usurped all the three worlds from him.
+
+svAmi DeSikan captures the principal guNa of bhagavan sung in this pASuram as "svArtha lAbhe arthitva bhAvAt" - He who stoops to the level of begging for His own wealth from one to whom it does not belong in the first instance - "madiyinAl kuraL mANai ulagu iranda kaLvar". The reference is to BhagavAn's VAmana incarnation. He forgave mahAbali's aparAdham and re-took His possession from mahAbali by appearing in front of Him as a dwarf brahmacAri and begging for three feet of land from Him. Here AzhvAr in the nAyikA bhAvam, says that similarly, He will forgive all the aparAdha-s of His devotees (recall the guNa at the daSakam level - kshamA, aparAdha sahatvam). SrI UV describes how emperumAn skillfully thought about how to take back the three worlds from mahAbali without killing him, without causing any harm to mahAbali's fame for giving when anyone seeks anything from him, by going as a [[P114]] brAhmin who looked harmless in the form of a dwarf, etc. - madiyinAl iranda kaLvar. He goes and seeks alms from mahAbali, for the wealth that belongs to Him to start with - Such is the extent to which He goes to forgive the aparAdha-s of devotees. Thus, even though the jIva commits enormous mistakes for which there is no end and no limit, and which cannot be fully expiated in infinite number of future births even, yet He will find an excuse to forgive all these sins in one swoop under some pretext (vyAjam).
 </details>
 </details>

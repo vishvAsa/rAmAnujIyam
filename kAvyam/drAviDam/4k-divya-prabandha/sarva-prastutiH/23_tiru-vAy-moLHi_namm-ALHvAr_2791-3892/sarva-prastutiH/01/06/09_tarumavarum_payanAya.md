@@ -1,7 +1,6 @@
 +++
 title = "०९ तरुमवरुम् पयनाय,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५४ - ०९</summary>
 
 तरुम अरुम्बय ऩाय  
@@ -239,5 +238,32 @@ If asked, ‘when the devotee surrenders to the Lord, does He eliminate his obst
 [^sm_01_06_1]:  ‘lakṣmyā saha hṛśīkeśo devyā kāruṇya rūpayā’ (Śrī Pāñcarātra.)
 
 \(ii\) For the attainment of final bliss, both merit (Puṇya) and demerit (Pāpa or Sins) are impediments. As Śrī Vedānta Deśika has put it, in his ‘Varadarāja pañcāsat’, the former is a golden fetter while the latter is tin iron fetter. A golden fetter is still a fetter and thus both ‘Puṇya’ and ‘Pāpa’ impede one’s advancement to the final goal. Hence the need to cut out both, an act of grace galore, on the part of Lakṣmī-Kānta (the gracious Consort of Goddess Mahālakṣmī).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तरुमवरुम् पयऩाय तिरुमकळार् तऩिक् केळ्वऩ्  
+पॆरुमै उटैय पिराऩार् इरुमै विऩैकटिवारे.  
+
+taruma arum payanAya tiru magaLAr tanik kELvan perumai uDaiya pirAnAr irumai vinai kaDivArE.
+
+"BhagavAn is the Consort of MahA Lakshmi and is the ultimate object attained through all the righteous conduct (dharma arum payan); He is One who is magnanimous enough to remove the effects of both types of our karma (puNya as well as pApa)".
+
+svAmi DeSikan describes the guNam revealed in this pASuram in support of BhagavAn's 'sukara bhajanatvam' or ease of worship, through the phrase "dharma sausthyAt"- dharuma arum payanAya. SrImad TirukkuDandai ANDAvan gives the meaning as "dharma'ngaLuDaiya parama (mElAna) phalanAi iruppavan" - Because He is the ultimate and highest benefit attained through dharma. SrI UV interprets svAmi DeSikan's phrase 'dharma sausthyAt' as meaning "BhagavAn and PirATTi together are well established as the upAyam – dharmam – for moksha". In other words, worshiping PirATTi and BhagavAn (tiru magaLAr tanik kELvan) with single-minded devotion will lead to the ultimate [[P183]] benefit of all (arum payan = moksham) – therein lies the sukara bhajanatvam, because PirATTi and PerumAL together are both the means and the end. One does not need to resort to any other upAyam or means.
+
+Based on a reading of the different interpretations for this pASuram, it is clear that the emphasis in this pASuram is that BhagavAn, because of His association with PirATTi, removes all our blemishes –both puNyam and pApam, and bestows moksham as the ultimate benefit, if we are firmly established in our devotion to Them, and realize that this is the sole upAyam or means to attain Them. Of particular emphasis is that BhagavAn has the magnanimity to forgive the 'irumai vinai' – both the effects of our good deeds as well as bad deeds, because of His being 'tirumAmagal tanik kELvan' – the Consort of the ever-compassionate MahA Lakshmi.
+
+A pramANam quoted in this context is:
+
+लक्ष्म्या सह हृषीकेशो देव्या कारुण्य रूपया।  
+रक्षकस्सर्व सिद्धान्ते वेदान्तेऽपि च गीयते॥  
+lakshmyA saha hRshIkeSo devyA kAruNya rUpayA ।  
+rakshakas sarva siddhAnte vedAnte'pi ca gIyate ॥  
+
+If it is asked how it is possible that BhagavAn will give the greatest of all benefits – moksham, by our just prostrating to this Duality of PirATTi and PerumAL, the answer is that the Personification of Mercy – kAruNya rUpiNI – MahA LakshmI, is inseparably associated with Him. SrI UV indicates that AzhvAr points to the importance of PirATTi in the function of moksha pradatvam – tarum avvarum payanAya, by referring to PirATTi as "tiru magaLAr" in plural, with the added respect, while referring to PerumAL as 'tanik kELvan' – in singular. In other words, PerumAL's mercy in bestowing moksham derives from His eternal association with PirATTi – kAruNya rUpiNI. [[P184]] The greatest among all His greatnesses is Sriyah patitvam. Veda sings the same point – SraddhayA devo devatvam aSnute – The Lord derives His divinity because of SraddhA – SrI or LakshmI.
+
+There is an alternate pATham for this pASuram that starts with "tarum avarum payanAya…': av-arum payanAya tarum; irumai vinai kaDivAr; tiru magaLAr tanik kELvan, perumai uDaiya pirAnAr – emperumAn who is the Consort of MahA Lakshmi, will bestow on us that kind of great benefit (referred to in the previous pASuram – azhivinRi Akkam – moksham), by removing the two kinds of fetters – puNyam and pApam; He is One with such great magnanimity.
+
+However, based on svAmi DeSikan's characterization of the guNa sung in this pASuram as "dharma saushthyAt', it seems that he has preferred the pATham "dharuma arum payanAya….".
 </details>
 </details>

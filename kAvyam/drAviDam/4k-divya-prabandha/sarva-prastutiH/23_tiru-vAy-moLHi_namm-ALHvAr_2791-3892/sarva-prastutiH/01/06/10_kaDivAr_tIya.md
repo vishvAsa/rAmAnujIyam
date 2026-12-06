@@ -1,7 +1,6 @@
 +++
 title = "१० कडिवार् तीय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५५ - १०</summary>
 
 कडिवार् तीय विऩैगळ्  
@@ -238,5 +237,17 @@ If asked, ‘when the Lord Śrīman Nārāyaṇa and Śrī Lakṣmī remove the 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 What is emphasised here is the utmost speed with which Mādhava, the Lord, in conjunction with the Divine Mother, roots out all the evils in us. And what more? The Lord extends to the Soul, reclaimed just then, the same affinity as He holds for the pre-eminent Garuḍa, the ‘Ever-free angel—Nitya Sūri’. The reclamation is put through in a trice through the instrumentality of Śrī Mahālakṣmī, who urges: “My Lord, here is the supplicant at your door-step, tossed between birth on one side, and death on the other, and smitten, in between, by maladies, both mental and physical; please bestow your grace and redeem him, turning a blind eye to all his sins; else, you may have to write off the entire ‘*Līlā Vibhūti*’ (Sportive universe)”,
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कटिवार् तीय विऩैकळ् नॊटियारुम् अळवैक्कण्  
+कॊटिया अटुपुळ् उयर्त्त वटिवार् मातवऩारे.  
+
+kaDivAr tIya vinaigaL noDi Arum aLavaikkaN koDiyA vaDu puL uyartta vaDivAr madhavanArE.
+
+"aDu puL koDiyA uyartta vaDivAr mAdhavanAr, noDi Arum AlavaikkaN tIya vinaigaL kaDivAr – Sriyah pati mAdhavan who has garuDan - the destroyer His devotees' enemies - as His flag, and who has a beautiful tirumEni, will remove all the bad karma-s of His devotees in a fraction of a moment." svAmi DeSikan captures the guNam sung in this pASuram through the words – kshipra kshipta ahitatvAt – He throws away or annihilates the worst karma-s of His devotee before a tiny fraction of one moment expires (kshipra – speedily, fast; kshipta – discarded, thrown away, ahitatva – bad karma-s (tIya [[P185]] vinaigaL) - koDiya tI vinaigaL noDi Arum aLavaikkaN kaDivAr. The fact that BhagavAn will remove the effect of the worst sins of His devotees when they surrender to Him has been mentioned in three different pASuram-s in this tiruvAimozhi: ninRa val vinai mALvittu azhivinRi Akkam tarumE (1.6.8), tiru magaLAr tanik kELvan irumai vinai kaDivArE (1.6.9), and kaDivAr tI vinaigaL noDi Arum aLavaikkaN (1.6.10).
+
+SrI PBA notes that there is no redundancy here – the first one stresses that He removes the negative effects of karma-s when one surrenders to Him; the next one stresses the role of PirATTi in this act; the last one stresses the speed with which this removal of the effects of karma-s takes place. The reference to periya tiruvaDi – garuDAzhvAn – in this pASuram is interpreted in more than one way: BhagavAn bestows the same level of kai'nkaryam to all the devotees who surrender to Him as He has given to garuDAzhvAr; He will raise His devotees to the high level to which He has raised periya tiruvaDi – a presence on His flag, at a higher level than even Himself. Equality with nitya sUri-s, and the speed with which He bestows this blessing on the true devotee who surrenders to Him unconditionally, are both emphasized. The aspect of sukara bhajanatvam is evident in that such a high blessing – the attainment of the utmost goal in life – is available just by the act of unconditional surrender to Him with no other benefit in mind except Him.
 </details>
 </details>

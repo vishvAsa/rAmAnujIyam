@@ -1,7 +1,6 @@
 +++
 title = "०६ अरुळादनीररुळि अवराविदुवरामुन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२९ - ०६</summary>
 
 अरुळाद नीररुळि यवरावि तुवरामुऩ्  
@@ -300,5 +299,24 @@ In the previous verse, the Nāyakī conveyed the message to the herons that, tho
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding stanza, the Lord was advised against imperilling His position as Nārāyaṇa. On second thoughts, the Āḻvār now apprehends the frightful possibility of the Lord staying away from him, choosing the lesser of the two evils, the greater one being contamination by the Āḻvār. Here then is a compromise formula—the Lord, being an ocean of grace, will certainly shed His grace on the Āḻvār also, the sooner the better, that is, ere his life ebbs out; even the simple gesture of His passing through the street where the Āḻvār lives, not often, but just one day, will do. The gracious Garuḍa could certainly oblige the Āḻvār and bring the Lord over here on his shoulders. This was precisely the message conveyed by Sītā to Śrī Rāma through Hanumān. Here is also a painful contrast, Parāṅkuśa Nāyakī, separated from her beloved Lord, undergoing all the pangs of mental torture experienced by Śrī Rāma after the abduction of Sītā. The Āḻvār now ruminates and keeps guessing whether his languishing like this without enduring his lot patiently, would be adjudged as his fault. But then, he would also recollect that Śrī Rāma fared no better when apart from Sīta.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अरुळात नीररुळि अवरावि तुवरामुऩ्  
+अरुळाऴिप् पुट्कटवीर् अवर्वीति ऒरुनाळ् ऎऩ्ऱु  
+
+[[P117]] AruL Azhi ammAn-kadalmallai vimAna vAsudevan-thanks SrI Senthil
+
+[[P118]] अरुळाऴियम्माऩैक् कण्टक्काल् इतुचॊल्लि  
+अरुळ् आऴि वरिवण्टे! यामुम् ऎऩ् पिऴैत्तोमे.  
+
+aruLAda nIr aruLi avar Avi tuvarA mun aruL Azhip puT-kaDavIr vIdi oru nAL enRu aruL Azhi ammAnaik kaNDakkAl idu Solli aruL Azhi vari vaNDE! yAmum en pizhaittOmE.
+
+Azhi vari vaNDE! AruL Azhi ammAnaik kaNDakkAl aruLAda nIr avar Avi tuvarA mun aruLi, aruL Azhi puL avar vIdi oru nAL kaDavIr enRu idu Solli aruL; yAmum en pizhaittOm? - Oh bee who is merrily circling around! If you happen to see that emperumAn with the divine cakra that is merciful in protecting His devotees, please favor me by informing Him that before the life of His PirATTi whom He has ignored by not blessing her through union with Him leaves her body, He should pass by her street at least once in His vehicle in the form of the merciful garuDan. (If He does not accede to this request even), I wonder what sin I have committed to be treated this way.
+
+svAmi DeSikan summarizes the essence of this pASuram as "kAruNya Aptatva yogAt" - "He who is a relative and a friend to everyone out of His sheer mercy" - aruL Azhi ammAn (kRpA samudra sudarSana dharanAna svAmi - The Supreme Lord who bears the sudarSana cakram who is the Ocean of Mercy). SrI UV explains svAmi DeSikan's words - "kAruNya Aptatva yogAt", as "tattva sAkshAtkAramum, upadeSa sAmarthyamum, prANigaLiDam karuNaiyum uLLavan" - He who possesses the knowledge of the Absolute Truth, who can skillfully impart it to others, and who has the utmost Mercy to do it. Notice AzhvAr using the words "aruL Azhi", "aruL puL", etc. - everything about emperumAn is "aruL" - Mercy.
+
+SrI UV gives an alternate pATham also here - kAruNya abdhitva yogAt, and notes that this will be consistent with AzhvAr's description - aruL Azhi ammAn. [[P119]] No additional explanation is provided, and the other commentators do not make a reference to this pATham. 'abdhi' means ocean, and this is also one meaning for the word 'Azhi'. Thus, this alternate pATham could mean "One who is associated with the quality of being an Ocean of Mercy".
 </details>
 </details>

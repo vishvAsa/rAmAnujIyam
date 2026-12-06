@@ -1,7 +1,6 @@
 +++
 title = "०९ नाडाद मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३२ - ०९</summary>
 
 नाडाद मलर्नाडि नाळ्दोऱुम् नारणन्दऩ्,  
@@ -297,5 +296,17 @@ As pointed out in the previous stanza, when the Parāṅkuśa Nāyakī of Nammā
 > an end to this insipid and futile existence”.
 
 \(ii\) The wind is the chief sustainer of life and appropriately symbolises the Ācārya (Preceptor).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाटात मलर्नाटि नाळ्तोऱुम् नारणऩ् तऩ्  
+वाटात मलरटिक्कीऴ् वैक्कवे वकुक्किऩ्ऱु  
+वीटाटि वीऱ्ऱिरुत्तल् विऩैयऱ्ऱतु ऎऩ् चॆय्वतो  
+ऊटाटु पऩिवाटाय्! उरैत्तीराय् ऎऩतुटले.  
+
+nADAda malar nADi nAL torum nAraNan tan vADAda malar aDik-kIzh vaikkavE vagukkinRu vIDADi vIRRirundu vinai aRRadu en SeivadO- UDADu pani vADAi! Uraittu IrAi en uDalE.
+
+UDu ADu pani vADAi! nAL tORum nADAda malar nADi nAraNan tan vADAda malar aDik kIzh vaikkavE vagukkiRu, vIDu Adi vIRRiruttal vinai aRRadu en SeivadO- uraittu en uDal IrAi - Oh cool breeze with a sweet fragrance who keeps roaming the space between me and my Lord! Instead of using my body and mind to worship Him through flowers such as j~nAnam, tapas, etc., I have ascended the throne of non-performance of devoted kai'nkaryam to Him because I am separated from Him; I do not know where else this sin of mine will lead me to. If your informing Him of my plight does not evoke His forgiveness for me, then you might as well shatter this body of mine into pieces. [[P123]] svAmi DeSikan stresses BhagavAn's relationship to us in multiple ways as another cause for His kshamA - nAnA bandhaih - nAraNan tan - mAtA pitA bhrAtA ityAdigaLin paDiyE sarva vidha sambandhattai uDaittAgaiyAlum - Because He is associated with us as our Mother, Father, Brother, and all else. In subAlopanishad, we have - mAtA pitA bhrAtA nivAsah SaraNam suhRt gatih nArAyaNah (subAlopanishad 6) - NArAyaNa is the Mother, Father, Brother, Abode, Refuge, Friend, and the Final goal. He puts up with our excesses just as our own father and mother put up with our mistakes. SrI UV explains this through the words - "kAraNattva, svAmittva, AdhArattva, niyantRttva, upAyattva AdigaLAna pala bandha'ngaLAl pizhai porukkum" - He who forgives our sins because He is our Cause, our Lord, our Support, our Controller, the means to attain Him, etc. SrI PBA refers us to tiruma'ngai AzhvAr's pASuram, describing the various relationships we have with the Lord - "empirAn entai ennuDai SuRRam, enakku araSu, ennuDai vANAL" (periya tirumozhi 1.1.6) - "My Lord, my Father, my relative, my king, my entire life".
 </details>
 </details>

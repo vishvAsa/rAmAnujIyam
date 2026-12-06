@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन् शॆय्य"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२५ - ०२</summary>
 
 ऎऩ्सॆय्य तामरैक्कण् पॆरुमाऩार्क् कॆऩ्तूदाय्  
@@ -322,5 +321,17 @@ The Above said message of this verse is analyzed over here. The Nāyakī of Namm
 [^sm_01_04_1]:  See aphorism 153 of Ācārya Hṛdayam, wherein other birds such as parrots, peacocks have also been brought in.
 
 \(ii\) Here is an interesting anecdote to drive home the point that our accumulated sins cannot be washed off by our own efforts and that it is only the Lord’s spontaneous grace that can cut the gordian knot and absolve us. Kōḷari Āḻvān and Teṟkāḷvāṉ, two residents of the famous pilgrim centre, Tirukkōṭṭiyūr, in the South, met on an auspicious day, at a bathing ghat. The former demanded of the latter to wash off his sins by taking a dip in the sacred tank. Sharp came the rejoinder from the latter: “Think not, friend, that mv sins will be washed merely by dipping in these waters once or twice. Unless the grace of Lord Saumya Nārāyaṇa (the presiding Deity of the place) descends on me and the discus in His hand destroys all my sins, all my personal exertions will be of no avail.” Śrī Parāśara Bhaṭṭar, who happened to overhear the conversation was thence forward well impressed with Teṟkāḻvāṉ about whom he had no high opinion before, on a mere superficial estimate.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्चॆय्य तामरैक्कण् पॆरुमाऩार्क्कु ऎऩ्तूताय्  
+ऎऩ्चॆय्युम् उरैत्तक्काल्? इऩक्कुयिल्काळ्! नीरलिरे?  
+[[P112]] मुऩ्चॆय्त मुऴुविऩैयाल् तिरुवटिक्कीऴ्क् कुऱ्ऱेवल्  
+मुऩ्चॆय्य मुयलातेऩ् अकल्वतुवो वितियिऩमे.  
+
+en Seyya tAmaraik kaN perumAnArkku en tUdAi en Seyyum uraittakkAl inak kuyilgAL nIr alirEmun Seyda muzhu vinaiyAl tiruvaDik-kIzh kuRREval mun Seyya muyalAdEn agalvaduvO vidiyinamE.
+
+inam kuyilgAL! en Seyaa tAmarai perumAnArkku en tUdAi uraittakkAl, en Seyyum nIr alirE- mun Seyda muzhu vinaiyAl tiruvaDik-kIzh kuRREval mun Seyya muyalAdEn inam agalvaduvO vidi- "O gathering of cuckoos! What can ever go wrong if you go as my messenger to my dear Lord and convey my message to Him - Aren't you capable of doing this? The message you should convey is that even though as a result of my accumulated unadulterated sins in my previous births, I have failed to even make an effort to perform kai'nkaryam to Him when I had ample opportunity, is it my misfortune that even after I have realized my mistake, He keeps me aloof and separated from Him?" svAmi DeSikan captures the key message from this pASuram as "Subha nayanatayA" - He who is endowed with auspicious sight that bestows His blessings on us - Seyya tAmaraik kaN perumAnAr. He is puNDarIka daLa amalAyata IkshaNan - He has eyes that resemble the freshly blossomed lotus, and His sight on us will remove all our blemishes without trace. SrI UV comments that the reddish eyes are not a result of His anger at the devotee, but a result of His constant concern for the devotee. The meaning is that these eyes of His can remove all undesirable elements from us, and bring us all desirable benefits - anishTa nivRtti and ishTa prApti.
 </details>
 </details>

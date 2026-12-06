@@ -1,7 +1,6 @@
 +++
 title = "+०३ ऊनिल् वाऴुयिरे"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,50 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 स्वात्म-न्यासार्ह-कृत्यं भजद्-अमृत-रसं भक्त-चित्तैक-भोग्यम् ।  
 सर्वाक्ष-प्रीणनार्हं स-पदि बहु-फल-स्नेहम् आस्वाद्य-शीलं  
 सभ्यैः साध्यैः समेतं **निरविशद्** अनघाशेष-निर्वेशम् ईशम् ॥ (2-3) 25
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 25 tiruvAimozhi 2.3 - Unil
+
+चित्रास्वादानुभूतिं प्रियमुपकृतिभिः दास्यसारस्यहेतुं  
+स्वात्मन्यासार्हकृत्यं भजदमृतरसं भक्तचित्तैकभोग्यम्।  
+सर्वाक्षप्रीणनार्हं सपदि बहुफलस्नेहमास्वाद्यशीलं  
+सभ्यैः साध्यैः समेतं निरविशदनघाशेषनिर्वेशमीशम्॥  
+
+citra AsvAda anubhUtiM (2.3.1) priyam upakR^itibhiH (2.3.2) dAsya sArasya hetuM (2.3.3)
+
+svAtmanyAsArha kR^ityaM (2.3.4) bhajad amR^ita rasaM (2.3.5)
+
+bhakta cittaika bhogyam (2.3.6) ।  
+
+sarvAkSha prINanArhaM (2.3.7) sapadi bahu phala sneham (2.3.8) AsvAdya shIlaM (2.3.9)
+
+sabhyaiH sAdhyaiH sametaM (2.3.10) niravishad anagha
+
+asheSha nirvesham Isham (2.3) ॥  
+
+Let us recall the subject matter of the second pattu; it is 'prApyatvam' - that BhagavAn is the final goal to be attained; it has also been described as 'bhogyatvam' - that BhagavAn is the most enjoyable - ati-bhogyan, and as 'upeyam' - that BhagavAn is the ultimate Goal to be attained. In the current tiruvAimozhi, AzhvAr describes his union with emperumAn, and describes that this union gives all the rasa-s -- aspects of such a divine union - without anything remaining to be desired.
+
+sAkShAt svAmi identifies the guNam of 'milat sarvAsvAdatvam' (milanam - joining, meeting; AsvAdaH - taste, relish, joy) - One who yields all the joy one can think of in His association with the devotee - as the topic of this tiruvAimozhi. svAmi deshikan captures the guNam sung in this tiruvAimozhi with the phrase 'anagha asheSha nirvesham Isham' (anagha - blemishless, asheSham - complete, without anything left to be desired; nirvesham – joy, gaining, obtaining) - AzhvAr enjoying perfect, blemishless bliss without anything left to be desired in his union with emperumAn.
+
+This tiruvAimozhi is in a sense a continuation of the topic of the first tiruvAimozhi of this pattu, where AzhvAr was suffering from separation from emperumAn. Finally, in the tenth pAsuram (2.1.10 - vEvArA vETkai nOi…) of that tiruvAimozhi, BhagavAn presents Himself to AzhvAr, and [[P38]] AzhvAr is praying to Him never to be separated from him again ('ini emmaic cOrElE' - pAsuram 2.1.10). In the current tiruvAimozhi, AzhvAr is singing the joy that resulted in his union with Him.
+
+Summary of tiruvAimozhi 2.3: It may be recalled that the subject of this tiruvAimozhi is that BhagavAn bestows all aspects of joy to the devotee without exception while in this world, and it continues in shrI VaikuNTham in the company of the nitya sUri-s and mukta jIva-s. AzhvAr is enjoying perfect, blemishless bliss in his union with emperumAn in this world, and concludes this tiruvAimozhi by longing for his association with the nitya sUri-s in shrI VaikuNTham for the continued joy of eternal kainkaryam to Him.
+
+Union with Him gives all the pleasant experiences one can dream of, without any exception (2.3.1)
+
+BhagavAn endears Himself to us by providing us all the help in the form of our mother, father and AcAryan (2.3.2)
+
+BhagavAn bestows the taste (ruci) in kainkaryam to Him without the devotee even being aware that BhagavAn has given Him this great blessing of the taste in kainkaryam. Note that this is the third pleasant experience that AzhvAr is singing about in this tiruvAimozhi (2.3.3) BhagavAn who is the Self of our self, guides it such that it realizes its eternal servitude to Him, and offers itself for eternal kainkaryam to Him (which is the ultimate goal to be achieved). (2.3.4)
+
+[[P49]] BhagavAn is the insatiable and delightful nectar to the devotee who has taken refuge in Him (2.3.5)
+
+To those who have ultimately attained Him, BhagavAn gives the extreme joy that makes them feel that they have never ever been separated from Him (2.3.6) BhagavAn is the limitless source of delight for enjoyment through all the indriya-s (senses) (akSha = indriya-s, senses); in other words, He is parama bhogyan - One who is Supreme Delight in all ways (2.3.7)
+
+BhagavAn is so much attached to His devotee that He bestows all the benefits that are normally attained by others over several births of practicing intense and difficult bhakti yogam, in a very short time in this birth itself to His true devotee (2.3.8) BhagavAn is sheer delight for a devotee because of His infinite auspicious qualities, which remove all the sins and all the worries resulting from our bondage to our birth and life on this earth. (2.3.9)
+
+The full and complete uninterrupted enjoyment of emperumAn with all the aspects of the pleasant joy of experiencing Him without anything left to be desired, continues in shrI VaikuNTham in the company of the niyta sUri-s and the mukta jIva-s. (2.3.10) [[P50]] The Lord Who appeared as nR^isimha for the sake of His devotee prahlAda! shrI jvAlA nRsimhar - shrI ahobilam (Thanks: shrI Mukund Srinivasan)
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

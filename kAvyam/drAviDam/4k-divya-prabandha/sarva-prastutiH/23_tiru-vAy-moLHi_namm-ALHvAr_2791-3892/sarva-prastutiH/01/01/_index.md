@@ -1,7 +1,6 @@
 +++
 title = "+०१ उयर् वऱ - परत्वम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं - प्रवेशः) (यान्त्रिक-पाठः)</summary>
@@ -52,6 +51,41 @@ title = "+०१ उयर् वऱ - परत्वम्"
 स्वायत्ताशेष-सत्ता-स्थिति-यतन-भिदा-वैभवाद् वैश्व-रूप्यात् ।  
 त्र्य्-अक्ष--ब्रह्मात्म-**भावात्**, सद्--अ-सद्-अवगतेः सर्व-तत्त्वेषु **पूर्तेः**  
 **पश्यन्** योगी परं तत्-पद-कमल-नताव् **अन्वशाद्** आत्म-चित्तम् ॥ (1-1) 11
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P55]] TiruvAimozhi 1.1 Having completed the avatArikA in the first ten Sloka-s, svAmi DeSikan now starts the description of the guNa-s sung by NammAzhvAr in each pASuram of tiruvAimozhi.
+
+It may be recalled that the emphasis of the first Satakam (group of 100) is the guNa of sevyatvam – One who is worthy of being surrendered to. Sloka-s 11 to 22 are devoted to describing the hundred guNa-s that are contained in the 100 pASuram-s of this first Satakam. Sloka 11 contains the description of the ten guNa-s that are the principal subject of the first tiruvAimozhi (tiruvAimozhi 1.1), of the first Satakam, consisting of the first ten pASuram-s. Similarly, Sloka 12 describes the ten guNa-s sung in the ten pASuram-s of tiruvAimozhi 1.2, and so on. In general, one Slokam is dedicated to each tiruvAimozhi; however, there are exceptions, and in some cases, svAmi DeSikan dedicates more than one Slokam to a given tiruvAimozhi. In the case of the first Satakam, there are 12 Sloka-s dedicated for describing the guNa-s sung in the ten tiruvAimozhi-s.
+
+[[P56]] 'He is worthy of being surrendered to'
+
+[[P57]] tiruvAimozhi 1.1 - uyarvaRa uyarnalam
+
+निस्-सीम-उद्यद्-गुणत्वात् (1.1.1) अमित-रसतया (1.1.2)  
+अनन्त-लीलास्पदत्वात् (1.1.3)  
+स्वायत्ताशेष-सत्ता-स्थिति-यतनभिदावैभवात् (1.1.4 to 1.1.6) वैश्व-रूप्यात् (1.1.7) ।  
+त्रयक्ष-ब्रह्मात्व-भावात् (1.1.8) सदसदवगतेः (1.1.9) सर्व-तत्त्वेषु-पूर्तेः (1.1.10)  
+पश्यन् योगी परं (1.1.) तत्-पद-कमलनतौ अन्वशात्-आत्म-चित्तम्॥  
+
+nis-sIma-udyad-guNatvAt (1.1.1) amita-rasatayA (1.1.2)
+
+ananata-leelAspadatvAt (1.1.3)
+
+svayattAsesha-sattA-sthiti-yatanabhidAvaibhavAt (1.1.4 to 1.1.6)
+
+vaiSva-rUpyAt । (1.1.7)  
+
+tRyaksha-brahmAtva-bhAvAt (1.1.8) sadsadavagateh (1.1.9)
+
+sarva-tattveshu-pUrteh (1.1.10)
+
+paSyan yogi param (1.1) tat-pada-kamalanatau anvaSat-Atma-cittam ॥  
+
+paratvam is the guNa chosen at the daSakam level for tiruvAimozhi 1.1 by svAmi DeSikan. This is found in the 4th pAda (last line) of Slokam 11 (paSyan yogi param tat) The ten guNa-s identified for pASuram-s 1.1.1 to 1.1.10, that are the subject of the current Sloka, are those that are identified by svAmi DeSikan as supporting the guNa of paratvam at the daSakam level.
+
+This concludes the ten guNa-s of the first tiruvAimozhi 1.1, and these ten guNa-s go to support and illustrate His parattvam or Supremacy, that is the guNa sung in this first tiruvAimozhi.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎप्पॊरुळुम् तानाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४८ - ०४</summary>
 
 ऎप्पॊरुळुम्दाऩाय् मरगदक्कुऩ्ऱमॊक्कुम्,  
@@ -190,5 +189,21 @@ Thro’ days, months, years and aeons.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In his preamble to this song, the illustrious Nampiḷḷai says: Seeing the Āḻvār comparing repeatedly the Lord’s eyes, lips, hands and feet to red lotus, some persons asked him why he went on repeating the same thing. The Āḻvār rejoined, “Well, I cannot help saying so, for every moment, down the days, months, years and a whole epoch, there is a freshness about Him, like the lotus in fresh bloom and hence there is no room for satiety nor is there any question of an insipid repetition of something, stale and static.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎप्पॊरुळुम् ताऩाय् मरकतकुऩ्ऱमॊक्कुम्  
+अप्पॊऴुतैत् तामरैप्पूक् कण् पातङ्कै कमलम्  
+ऎप्पॊऴुतुम् नाळ् तिङ्कळाण्टूऴि यूऴितॊऱुम्  
+अप्पॊऴुतैत् कप्पॊऴुतॆऩ् आरा अमुतमे.  
+
+[[P69]] epporuLum tAnAi maragadak kunRam okkum appozhudait tAmaraippUk kaN pAdam kai kamalam eppozhudum nAL tin’gaL ANDu UzhiyUzhi toRum appozhudaikkappozhudu en ArAvamudE.
+
+tAn epporuLumAi maragatak kunRam okkum tAn; nAL toRum, tin’gaL toRum, ANDu toRum Uzhi toRum Uzhi toRum appozhudukku appozhudu en ArA amudam kaN pAdam appozhudait tAmaraipU, kai appozhudaik kamalam – He is the antaryAmi in all things; He is like the beautiful green emerald mountain; He is the insatiable nectar to me every second of my life, every day, month, year, every yuga, and always. His whole divine form – His eyes, His hands, His feet, all look beautiful like the freshly blossomed lotus flower.
+
+SvAmi deshikan describes the primary attribute sung in this pAsuram as ‘prItyunmeSha atibhogyam’ (unmeSha – ever increasing, bhogyam – delight to experience and enjoy) – He who becomes even more delectable when He unites with His devotee - eppozhudum nAL tin’gaL ANDu Uzhi Uzhi toRum appozhudaikkappozhudu en ArAvamudE. He is the Insatiable Nectar every instant no matter how many eons have passed.
+
+shrI UV gives an alternate pATham, describing the guNam as ‘pratyunmeShAtibhogyam’, where unmeSham means ‘a small amount of time’, and pratyunmeSham refers to His being enjoyable every instant of time – pratikShaNam.
 </details>
 </details>

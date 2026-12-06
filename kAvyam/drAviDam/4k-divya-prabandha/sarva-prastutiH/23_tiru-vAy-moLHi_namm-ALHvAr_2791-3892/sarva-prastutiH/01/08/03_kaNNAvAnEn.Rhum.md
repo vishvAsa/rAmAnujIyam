@@ -1,7 +1,6 @@
 +++
 title = "०३ कण्णावानॆन्ऱुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७० - ०३</summary>
 
 कण्णा वाऩॆऩ्ऱुम्, मण्णोर्विण्णोर्क्कु,  
@@ -239,5 +238,15 @@ Nammāḻvār, in this stanza clarifies that, just like a mother who positioned 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Like unto the mother of twins lying in between her two kids, the Lord stays in Tiruvēṅkaṭam (in Andhra Pradesh), the meeting ground of the Earthlings and the Celestials. The Āḻvār even goes to the extent of calling this glorious hilly retreat as the home of the Celestials, on the ground that the Celestials visiting it far exceed the number of the earthly visitors. Actually, it is the amazing simplicity of the Supreme Lord, making Himself easily accessible even to the monkeys and hunters around this sacred spot, that drags the celestials on to this centre. It is reverently held by our elders that the fauna and flora on the sacred Hills are but Celestials transplanted there.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कण्णावाऩॆऩ्ऱुम् मण्णोर् विण्णोर्क्कु  
+तण्णार् वेङ्कट विण्णोर्वॆऱ्पऩे.  
+
+kaN AvAn enRum maNNOr viNNOrkku taNNAr Ve'nkaTa viNNOr veRpanE.
+
+"maNNOr viNNOrkkuk kaN AvAn; taN Ar vE'nkaTam viNNOr veRpanE – He who is the Lord of the deva-s as well as those in this world, took incarnation in the cool Hills of tiruVe'nkaTam where the nitya sUri-s dwell." svAmi DeSikan presents the emphasis of this pASuram through the words "kshudra divyaika netre" – maNNOr viNNOrkkuk kaN AvAn – He who took incarnation in His arcA form in tiruVe'nkaTam in a place accessible to the people of this world as well as to the nitya sUri-s (kshudra – lower level beings; refers to the jIva-s embodied in this world; divya – divine, refers to the nitya sUri-s). The message conveyed is that BhagavAn has taken His arcA incarnation in tiruVe'nkaTam such that He is accessible both to the nitya sUri-s and to us at the same time. enRum kaN AvAn – He who is always accessible to the eyes of the devotees in this world as well as to the nitya sUri-s. The 'cool Hills' refers to the fact that it removes the tApam or thirst of the devotees who wish to worship Him, and also removes His tApam for wanting to redeem His devotees by being accessible to them.
 </details>
 </details>

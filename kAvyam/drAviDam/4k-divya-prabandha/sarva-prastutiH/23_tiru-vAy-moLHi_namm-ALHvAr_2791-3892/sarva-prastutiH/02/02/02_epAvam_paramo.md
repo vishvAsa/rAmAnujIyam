@@ -1,7 +1,6 @@
 +++
 title = "०२ एपावम्\\! परमो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१३ - ०२</summary>
 
 एबावम्,परमे, येऴुलगुम्,  
@@ -207,5 +206,19 @@ Describe His glory, well beyond enumeration!
 \(ii\) The Āḻvār feels very much vexed that, in the midst of his God-enjoyment, he should have to leave the track and tackle these deluded enquirers, wasting much precious time in explaining the much-too-obvious, the difference between a priceless gem and poor clay.
 
 \(iii\) The ill-effects of the sins committed by us, in a trice, can hardly be liquidated even after the sufferings of ages and yet it is the Lord’s redemptive grace that grinds them to a halt.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ए पावम्! परमे! एऴुलकुम्  
+ई पावञ्चॆय् तरुळाळिप्पारार्  
+[[P24]] मापावम् विट अरऱ्कुप् पिच्चैपॆय्  
+कोपाल् कोळरि एऱऩ्ऱिये.  
+
+E pAvam! paramE! Ezh ulagum I-pAvam seidu aruLAl aLippAr Ar mA pAvam viDa araRkup piccai pei gOpAla kOLari ERu anRiyE.
+
+ararRku mA pAvam viDa piccai pei gOpAlan kOL ari ERu anRi Ezh ulagum aruLAl I-pAvam seidu aLippAr Ar? E pAvam paramE! – Oh Lord! Why am I given the burden to state the obvious - Who else is there that can remove the sins of all the seven worlds and protect them, except the mighty and merciful gopAlan the Lion, Who, out of His great mercy, removed the great sin of rudra by giving His own blood as alms to rudra to fill the skull that was stuck to His hand, when rudra had acquired the sin of brahmahatti doSham for having plucked the head of brahmA! This is one of the pAsuram-s where AzhvAr is openly dismayed at the condition of people who not only do not know that BhagavAn is the One and Only Supreme Deity, but also go around and worship some of the other deities such as rudra as Supreme Deity, with scant respect to all valid pramANa-s. Instead of spending his time purely in Bhagavad anubhavam, AzhvAr feels openly sad that he has to spend time stating the obvious -that gopAlan is the One and Only Supreme Deity. Neither rudra - who had to be relieved of his sin of brahmahatti doSham by BhagavAn, nor the four-faced brahmA who lost one of his heads when it was plucked away by rudra, can even remotely be considered supreme deities.
+
+SvAmi deshikan captures the gist of this pAsuram with the words 'bhava durita haram' - (duritam - sin; bhava - rudra; hara - to take away, remove) - He who removed rudra's great sin of brahmahatti doSham - mA pAvam viDa araRkup piccai pei gOpAla kOLari.
 </details>
 </details>

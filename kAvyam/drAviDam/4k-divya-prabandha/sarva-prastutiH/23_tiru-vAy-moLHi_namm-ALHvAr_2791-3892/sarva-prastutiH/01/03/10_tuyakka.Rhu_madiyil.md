@@ -1,7 +1,6 @@
 +++
 title = "१० तुयक्कऱु मदियिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२२ - १०</summary>
 
 तुयक्कऱु मदियिल् नन् ञानत्तुळ् अमररैत्तुयक्कूम्,  
@@ -266,5 +265,19 @@ After elucidating the immeasurable glories of the Lord, Nammāḻvār invites th
 \(i\) Speaking about the mental aberrations of even those exalted personages, here are two typical anecdotes: There was a time when the Devas were uprooted from their homes and their women folks were kidnapped by the Asuras. During His Avatāra, as Lord Kṛṣṇa, the Lord fought out the demons and restored the home and hearth to the Devas. While returning from that expedition, Śrī Kṛṣṇa took with Him a flower plant, plucked out from Indra’s garden, to be planted in His palace down below. The ungrateful Indra would, however, not tolerate it and, armed with his mace, he went in hot pursuit of the Lord to snatch the plant from Him.
 
 \(ii\) And then, during the same Kṛṣṇāvatāra, Garuḍā came down to Earth in pursuit of a snake which, however, sought asylum in Lord Kṛṣṇa. Naturally, the Lord refused to release the snake when demanded by *Garuḍa*, and the latter made no secret of his resentment and uttered such harsh words as: “Is this the reward for my having carried you and your consorts on my shoulders all these years?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तुयक्कऱु मतियिल्नल् ञाऩत्तुळ् अमररैत् तुयक्कुम्  
+मयक्कुटै मायैकळ् वाऩिलुम् पॆरियऩ वल्लऩ्  
+[[P107]] पुयऱ्करु निऱत्तऩऩ् पॆरुनिलम् कटन्त नल् अटिप्पोतु  
+अयर्प्पिलऩ् अलऱ्ऱुवऩ् तऴुवुवऩ् वणङ्कुवऩ् अमर्न्ते.  
+
+tuyakkaRu madi-il nal j~nAnattuL amararait tuyakkum mayakkuDai mAyaigaL vAnilim periyana vallan puyal karu niRattanan peru nilam kaDanda nal aDip pOdu ayarppilan, alaRRuvan, tazhuvuvan, vaNa'nguvan amarndE.
+
+tuyakkaRu madi il nal j~nAnattuL amararai tuyakkum mayakkuDai vAnilum periyana mAyaigaL vallan, puyal karu niRattanan, peru nilam kaDanda nallaDip pOdu amarndu, ayarppilan, alaRRuvan, tazhuvuvan, vaNa'nguvan. - I will stay put at the Lotus Feet of that dark-hued emperumAn who measured the three worlds, and who can control the minds of even the likes of rudra and brahmA who are endowed with superior knowledge and with clear minds beyond confusion, through His leelA-s that are more huge even than the sky itself, and I will not be distracted from my enjoyment of the greatness of those Lotus Feet, I will brag about their greatness incessantly, I will embrace them, and I will prostrate to them.
+
+svAmi DeSikan captures the most noteworthy guNa of BhagavAn from this pASuram through the words "prahita padatayA" - Because He gave the shelter of His extended Feet to all (during His trivikrama incarnation) - peru nilam kaDanda nal aDi. The word 'prahita' means 'Placed, extended, stretched out, dispatched, directed'. One derivation given by SrI UV for the word prahita is 'prakRshTam hitam pra-hitam', stressing that it is for the hitam or good of all. It is not just those who are not devoted to Him that have difficulty realizing His true nature; even the likes of brahmA and rudra, who know that He is the Supreme Deity, get distracted by their desires, and get confused about His true nature. If this is the case with the likes of brahmA and rudra, there is nothing to wonder about the state of confusion in which ordinary people find themselves in, when it comes to realizing who the Supreme Deity is, and in [[P108]] following the sure and correct path to redeem themselves from the bondage of samsAra. To redeem these countless jIva-s, BhagavAn in His Infinite Mercy, decided to take the tri-vikrama incarnation, decided to extend His Feet to reach all these jIva-s and became accessible to them without any effort on their part. Those Lotus Feet are the resort that NammAzhvAr reveals to us in this pASuram. Through this act, BhagavAn who is the utmost sulabhan (recall the guNa at the daSakam level) shows His deep attachment to all the jIva-s who are His possessions.
 </details>
 </details>

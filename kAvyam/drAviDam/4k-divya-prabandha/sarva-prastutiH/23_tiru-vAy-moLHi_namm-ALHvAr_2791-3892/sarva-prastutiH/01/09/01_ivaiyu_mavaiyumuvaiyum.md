@@ -1,7 +1,6 @@
 +++
 title = "०१ इवैयु मवैयुमुवैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७९ - ०१</summary>
 
 इवैयुम् अवैयुम् उवैयम् इवरुम् अवरुम् उवरुम्,  
@@ -277,5 +276,17 @@ Nammāḻvār through this stanza says that, the Lord Śrīman Nārāyaṇa is m
 [[P92]] प्र॥ [[इवैयुम्-सापदल्लिरुव|इवैयुम्-समीपदल्लिरुव]] वस्तुगळू, अनैयुव- [[दूरद इरुव|दूरदल्लिरुव]] वस्तुगळू, उवैयु-नडुवॆ इरुव वस्तुगळू, इवरु [[समासदल्लिरुव|समीपदल्लिरुव]] चेतनरू, अवरु-दूरदल्लिरुव चेतनरू, उवरुम् - नडुवॆ इरुव चेतनरू, यवैयुम्-[[सकल अचॆतनगळू|सकल अचेतनगळू]], यवरु-सकल चेतनरू, तन्नुळ्ळ - [[(प्रळयकालदल्लि तन्नॊळगॆ|(प्रळयकालदल्लि तन्नॊळगॆ)]], आकियु इरुवन्तॆ इट्टुकॊण्डू, आक्कियुम्-(पुनः अवुगळन्नॆल्ला) सृष्टि माडियू, काक्कु म्-रक्षिसुव, अवैयुक्-[[अवुगळॆल्ला (अन्न फ्यामियागि|अवुगळॆल्ला (अन्तर्यामियागि]] निन्तिरुव), तनिमुदल्- असदृशनागि कारणवस्तुवागिरुव, ऎम्मा-नन्न स्वामियु, कण्ण पिर्रा-कृष्णरूपियाद उपकारकनू, ऎं अमुदम्-ननगॆ अमृतस्वरूपियादवनू, तुवैर्य-रसिकाग्रगण्यनू, तिरुर्विमणार्ळ-लक्ष्मीदेविगॆ पतियादवनू, (इन्तह सर्वेश्वरने), ऎन्नु डैचल्-[[नन्न समासदल्लि|नन्न समीपदल्लि]] (बन्दु सेरि), उर्ळा इरुत्तानॆ.
 
 ता॥ (सर्वस्मात्परनाद [[भगवत्तने|भगवन्तने]] सर्वसुलभवागि नन्न [[समप दल्लिद्दु कॊण्डु|समीपदल्लिद्दुकॊण्डु]] ननगॆ भोग्यतमनागिद्दानॆन्दु हेळुत्तारॆ). [[समपदल्ल|समीपदल्लू]] दूरदल्लू, नडुवॆयू इरुव सकल चिदचिद्वर्गगळू तन्नॊळगॆ इरुवन्तॆ प्रळयकालदल्लि रक्षिसि, पुनः सृष्टिमाडि अवुगळन्नॆल्ला परिपालिसुत्त, [[अरामियागियूनिन्तु|अन्तर्यामियागियू निन्तु]], सर्वकारणभूतनागिरुव [[परात्परनॆ|परात्परने]], नन्न स्वामियागि, श्रीकृष्णरूपियागि, ननगॆ अमृतदन्तॆ भोग्यतमनागियू, रसिकाग्रगण्यनागियू, श्रियःपतियागियू प्रकाशिसुत्त, नन्न [[समासदल्लिये|समीपदल्लिये]] इद्दुकॊण्डु नन्नन्नु बिडदॆ इरुत्तानॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इवैयुम् अवैयुम् उवैयुम् इवरुम् अवरुम् उवरुम्  
+यवैयुम् यवरुम् तऩ्ऩुळ्ळे आकियुम् आक्कियुम् काक्कुम्  
+अवैयुळ् तऩि मुतल् ऎम्माऩ् कण्णपिराऩ् ऎऩ्ऩमुतम्  
+चुवैयऩ् तिरुविऩ् मणाळऩ् ऎऩ्ऩुटैच् चूऴलुळाऩे.  
+
+ivaiyum avaiyum uvaiyum ivarum avarum uvarum yavaiyum yavarum tannuLLE Agiyum Akkiyum kAkkum avaiyuL tani mudal emmAn kaNNa pirAn en amudam Suvaiyan tiruvin maNALan ennuDaic cUzhal uLAnE.
+
+[[P219]] "KaNNa pirAn who is my Lord, who is like nectar to me, and who is the Consort of LakhsmI, is making His appearance all around me, displaying all His wealth and greatness without hiding them from me - He who has swallowed all the sentient and insentient objects of the whole universe without exception at the time of praLaya, and gives them all bodies again in His next cycle of creation and protects them, who is the antaryAmI in everything, and who performs His creation by being the Material Cause in the creation Himself while undergoing no change of any kind and without recourse to any other material cause." AzhvAr's experience is given in graphic detail, step by step, in steps that are fully assimilated and digested. First, BhagavAn just comes in the regions near AzhvAr - not yet too close, but He appears, along with PirATTi, in the regions surrounding AzhvAr, as if trying to decide from which side to approach AzhvAr - ennuDai cUzhalil uLAnE. svAmi DeSikan describes this as 'paryante dRshTam' - He who is making His appearance in the adjoining regions. SrImad TirukkuDandai ANDavan comments that BhagavAn coming around AzhvAr looking for an entry is like His seeking the friendship of sugrIvan - the monkey-king, though He is the loka nAthan Himself: 'loka nAthah purA bhUtvA sugrIvam nAtham icchati', 'yasya prasAde sakalAh prasIdeyuh imAh prajAh sa rAmo vAnarendrasya prasAdam abhikA'nkshate' - RAma whose blessing will make all the citizens rejoice, is seeking the favor of the monkey-king sugrIvan. kaNNa pirAn is my Lord
 </details>
 </details>

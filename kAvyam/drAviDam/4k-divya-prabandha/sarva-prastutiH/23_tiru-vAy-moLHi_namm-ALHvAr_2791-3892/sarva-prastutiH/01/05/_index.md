@@ -1,7 +1,6 @@
 +++
 title = "+०५ वळवेऴुलहिन् मुदलाय"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,40 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 सर्वत्राप्य् अङ्घ्रि-**दानात्**, स-विध-शयनतः+++(=??)+++ स्व्-आङ्घ्रि-सक्तैक-रस्यात् ।  
 गोपाद्य्-आप्तेर्, अशेषेक्षण-विषयतया, भक्त-वस्तु-प्रसक्तेः  
 **श्लिष्यन्** नाश-व्यपोहात् तद्-अहित-शमनात् **प्राह** नाथं सुशीलम् ॥ (1-5) 16
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P147]] tiruvAimozhi 1.5 - vaLavezh
+
+क्षुद्र आह्वान आभिमुख्यात् (1.5.1) निज महिम तिरस्कारक अर्चा प्रियत्वात् (1.5.2)  
+सर्वत्र अपि अङ्घ्रि दानात् (1.5.3) सविध शयनतः (1.5.4) स्वाङ्घ्रि  
+सक्त ऐकरस्यात् (1.5.4)।  
+गोपाद्याप्तेः (1.5.6) अशेष ईक्षण विषयतया (1.5.7) भक्त वस्तु प्रसक्तेः (1.5.8)  
+श्लिष्यन्-नाश व्यपोहात् (1.5.9) तद् अहित शमनात् (1.5.10)  
+प्राह नाथं सुशीलम्॥ (1.5)  
+
+kshudra AhvAna AbhimukhyAt (1.5.1) nija mahima tiraskAraka arcA priyatvAt (1.5.2)
+
+sarvatra api a'nghri dAnAt (1.5.3) savidha Sayanatah (1.5.4) svA'nghri
+
+sakta aikarasyAt (1.5.5) ।  
+
+gopAdyApteh (1.5.6) aSesha IkshaNa vishayatayA (1.5.7)
+
+bhakta vastu prasakteh (1.5.8)
+
+Slishyan'nASa vyapohAt (1.5.9) tad ahita SamanAt (1.5.10)
+
+prAha nAtham su-Silam (1.5) ॥  
+
+The guNa of BhagavAn that is sung in this tiruvAimozhi is identified by svAmi DeSikan as sauSIlyam – BhagavAn's ability to be able move with even the [[P148]] lowliest of lowly beings without any differentiation (indicated by 'prAha nAtham su-Silam' at the end of the above Slokam). As in previous Slokam-s, svAmi DeSikan identifies the principal guNa sung in each of the ten pASuram-s of this tiruvAimozhi and shows that all of these lend support to PerumAL's guNam of sauSIlyam sung at the daSakam level.
+
+[[P166]] In summary, in the ten pASuram-s of tiruvAimozhi 1.5, AzhvAr sings different dimensions of BhagavAn's sauSIlya guNam (someone at a very high level moving with others at very low levels without distinction), and svAmi DeSikan captures the gist of the pASuram-s as follows: Even when people use insulting words by calling Him 'butter thief', still He comes down to their level and associates with them; Even though the ArAdhanam or worship offered by even the likes of brahmA to Him is far too inferior in quality compared to His level of Supreme Lordship over all, He still gladly accepts it He blessed everyone without distinction by giving them the association with His Feet and thus purified them in His Tri-vikrama incarnation He descends down from SrI vaikuNTham which is inaccessible to the gods and deva-s, and reclines in the Milky Ocean in order to be accessible to them when they get into trouble with the asura-s and need His protection He is extremely attached to those who are attached to His divine Feet He hides His Supremacy completely, and integrates Himself in the midst of His devotees – the cowherd families etc.
+
+He takes incarnations such that He is accessible to everyone who seeks Him He loves His devotees so much that He creates opportunities to move with them closely by even stealing their belongings and getting blamed – such as stealing their butter He removes all the difficulties of His devotees By being the In-dweller (antaryAmI) in everything and everyone, He is always concerned in the welfare and wellbeing of all, and removes the effects of bondage caused by the karma-s when one resorts to Him, and guides the devotee to parama padam.
+
+[[P167]] svAmi DeSikan concludes Slokam 16 of tAtparya ratnAvaLi, summarizing tirvAimozhi 1.5, by pointing out that AzhvAr sings BhagavAn's sauSIlya guNam in this tiruvAimozhi – prAha nAtham suSIlam, illustrated by different dimensions of His sauSilya guNam sung in each pASuram of this tiruvAimozhi. Note the choice of the word 'nAtham', followed by the word 'suSIlam' – that He is the Supreme Lord of all on the one hand, but He is also the epitome of sauSIlyam on the other.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

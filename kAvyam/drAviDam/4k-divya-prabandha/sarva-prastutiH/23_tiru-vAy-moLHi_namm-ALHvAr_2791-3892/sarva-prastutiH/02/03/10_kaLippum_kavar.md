@@ -1,7 +1,6 @@
 +++
 title = "१० कळिप्पुम् कवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३२ - १०</summary>
 
 कळिप्पुम्गवर्वुमऱ्ऱुप् पिऱप्पुप्पिणिमूप्पिऱप्पऱ्ऱु,  
@@ -224,5 +223,23 @@ The Āḻvār replied:
 > body should go and the scene shifted to the uncontaminated High
 > Heavens where I could enjoy the holy company of the ‘Nityas’
 > (ever-free angels) and the ‘Muktas’ (the released souls)”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कळिप्पुम् कवर्वुमऱ्ऱुप् पिऱप्पुप्पिणि मूप्पिऱप्पऱ्ऱु  
+ऒळिक्कॊण्ट चोतियमाय् उटऩ्कूटुवतॆऩ्ऱु कॊलो  
+तुळिक्किऩ्ऱ वाऩिन्निलम् चुटराऴि चङ्केन्ति  
+अळिक्किऩ्ऱ मायप्पिराऩ् अटियार्कळ् कुऴाङ्कळैये.  
+
+kaLippum kavarvum aRRu piRappup piNi mUppu iRappu aRRu oLik koNDa codiyamAi uDan kUDuvadu enRu kolO!
+
+tuLikkinRa vAn in-nilam cuDar Azhi sa'ngu Endi aLikkinRa mAyap pirAn aDiyArgaL kuzhA'ngaLaiyE.
+
+kaLippum kavarvum aRRu, piRappup piNi mUppu iRappu aRRu, oLi koNDa codiyamAi, cuDar Azhi sa'ngu Endi, tuLikkinRa vAn in-nilam aLikkinRa mAyap pirAn aDiyArgaL kuzhA'ngaLai enRu kUDuvadu kol? – When will I be relieved of all the materialistic pleasures, the thoughts about them when I don't have these pleasures, and the never-ending cycles of birth, disease, aging and death, and when will I attain the self-effulgent body and be united with the nitya sUri-s who are eternally serving empirAn who bears the divine cakra and the conch in His hands, and who performs the great wonder of protecting everything including those above the skies (in shrI VaikuNTham) and on this earth?
+
+[[P48]] SvAmi deshikan summarizes the gist of this pAsuram with the words 'sabhyaiH sAdhyaiH sametam' (sabhya - belonging to an assembly, faithful; sAdhya - a particular class of celestial beings) - BhagavAn who is always in the company of the nitya sUri-s and mukta-s who are enjoying the eternal kainkaryam to Him (oLik koNDa cOdiyamAi uDan kUDuvadu enRu kolO!). AzhvAr is expressing his longing for that company of nitya sUri-s and mukta-s along with BhagavAn in this pAsuram - company from which there is no return back to the cycle of birth, aging, suffering and death.
+
+It may be recalled that in the very first pAsuram of this tiruvAimozhi, AzhvAr said that he had all the enjoyment he could desire, without anything left to be desired (kalandu ozhindOm). Now, in the current pAsuram which is the penultimate pAsuram of this tiruvAimozhi, he is saying that he is longing for the day when he can be united with the nitya sUri-s and enjoy the eternal kainkaryam to Him in shrI VaikuNTham. Thus, he is saying that he has something still left to be desired. One may get the impression that the messages of the two pAsuram-s are not totally consistent with each other. That is not the case. In the first pAsuram, AzhvAr refers to his full enjoyment of BhagavAn in this impermanent world, in which there is always a possibility of returning back to samsAra after the current birth ends. AzhvAr wishes the anubhavam expressed in the first pAsuram to continue uninterrupted forever in the future, and this is only possible when he joins the niyta sUri-s in shrI VaikuNTham, with no more return to this world of repeated births and deaths, and that is the thought expressed in the current pAsuram.
 </details>
 </details>

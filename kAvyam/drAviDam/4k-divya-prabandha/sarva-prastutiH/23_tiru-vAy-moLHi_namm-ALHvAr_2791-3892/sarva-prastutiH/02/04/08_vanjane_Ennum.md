@@ -1,7 +1,6 @@
 +++
 title = "०८ वञ्जने\\! ऎन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४१ - ०८</summary>
 
 वञ्जऩे, ऎऩ्ऩुम् कैदॊऴुम्, तऩ्  
@@ -198,5 +197,21 @@ How You made her your vassal, to her unknown.
 > all his nefarious plans.  
 > How tantalising, and that too, for one whose sole refuge is the Lord!
 > This is the mother’s complaint.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वञ्चऩे! ऎऩ्ऩुम् कैतॊऴुम्, तऩ  
+नॆञ्चम् वेव नॆटितुयिर्क्कुम्, विऱल्  
+कञ्चऩै वञ्चऩै चॆय्तीर् उम्मैत्  
+तञ्चमॆऩ्ऱिवळ् पट्टऩवे.  
+
+van'canE! ennum kai tozhum, tana nen'cam vEva neDidu uyirkkum, viRal kan'canai van'canai seidIr ummait tan'cam enRu ivaL paTTanavE.
+
+[[P59]] My daughter cries out: “You Cheat who subjugates me to You without my knowledge!” And she folds her hands in prayer in gratitude for that act of Yours! She breathes out very heavily in her suffering. You who blessed all the good people by cheating the evil kamsa out of his life! The suffering that this daughter of mine is undergoing by trusting You who helps people in distress is beyond description!
+
+The key idea that svAmi deshikan stresses as supporting BhagavAn’s guNam of vyasana nirasana vyakta kIrti (the guNam at the tiruvAimozhi level) in this pAsuram, is His destroying the evil but mighty kamsa and thereby relieving the distress of the devotees. His words for identifying the corresponding guNam for the current pAsuram are - 'sva-ripu-hati-kR^ita-AshvAsanam' – 'He who destroyed the evil but mighty kamsa, and thereby put the minds of His devotees at rest and in peace'.
+
+shrI PBA explains the above thought as follows: “tannaik kolla ninaitta kamsanaik konRozhittu ippaDiyE Ashrita virOdhikaLai pOkka vallavan enRu aDiyavarkku AshvAsa janakanAmavan” – The devotees look at this incident of His eliminating the mighty but evil kamsa, and get the relief and confidence that likewise He will eliminate all their obstacles readily. shrI Ve’nkaTeshAcArya gives a different interpretation for svAmi deshikan’s words 'sva-ripu hati kR^ita AshvAsanam' – 'miDukkanAna kamsanai azhiyac ceidu tan-nimittamAna bhayattait tIrttu AshvAsanam paNNiyum'. The key words that give the difference in interpretation are – 'tan nimittamAna bhayattaip pOkki' – By removing the fear of the elders regarding His safety. By waiting to kill kamsa till He grew up, rather than killing Him even when He was only a child (as He did with the likes of pUtanA etc.), He relieved the fear and worry of devaki and vasudevar, who had pleaded with Him to hide His true identity from kamsa at the time He was born. In either interpretation, the key guNam revealed through the kamsa incident is that BhagavAn instills the confidence in the minds of His devotees that just as in the case of kamsa, He will always remove all the obstacles that come in the path of His devotees.
 </details>
 </details>

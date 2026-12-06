@@ -1,7 +1,6 @@
 +++
 title = "०९ शॊल्लीरॆन्नम्मानै ऎन्नावियाविदनै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५३ - ०९</summary>
 
 सॊल्लीरॆऩ्ऩम्माऩै यॆऩ्ऩावियाविदऩै,  
@@ -201,5 +200,17 @@ UMVE
 \(i\) Although the Āḻvār found himself speechless, yet he could not resist the urge to sing the Lord’s praise, in the company of the worldlings. And, therefore, he exhorts them to desist from the worldly affairs, at least for a while, and sing the Lord’s glory along with him.
 
 \(ii\) Being a ‘Puruṣa’ (Male), the Lord is certainly not a female and being a ‘Puruṣottama’ (gem of a male), He is very different from the other males, we know of. That is why it has been said here that He is neither the male nor the female *of the known variety*.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चॊल्लीरॆऩ्ऩम्माऩै ऎऩ्ऩावियावितऩै  
+ऎल्लैयिल् चीरॆऩ् करुमाणिक्कच्चुटरै  
+नल्ल अमुतम् पॆऱऱ्करिय वीटुमाय्  
+अल्लिमलर् विरैयॊत्तु आणल्लऩ् पॆण्णल्लऩे.  
+
+sollIr en ammAnai en AviyAvi tanai ellai il sIr en karumANikkac cuDarai nalla amudam peRaRkariya vIDumAi allimalar virai ottu ANallan peN allanE.
+
+nalla amudam peRaRku ariya vIDumAy alli malar virai ottu AN allan peN allan ellai il sIr en karu mANikkac cuDarai en AviyAvi tannai en ammAnai sollIr – All of you should sing the praise of my Lord who is Supreme Nectar here itself, obtained only through realizing and adopting Him as the only means, is like the fragrance of the lotus flower, [[P74]] very different from all those called men and women, is endowed with infinite auspicious qualities, is enjoyable and shining like the precious blue diamond, and is the Lord of my soul. SvAmi deshikan has described the main guNam sung in this pAsuram as ‘sad-guNa Amoda hR^idyam’ – (Amoda – delight, joy, pleasure; hR^idya – loved.) – He who is extremely likable because of His infinite kalyANa guNa-s and His delightful appearance. shrI UV lists the following guNa-s sung by AzhvAr in this pAsuram: ammAn – svAmittvam, His being the Lord of all; Avi – His act of controlling everything; en karu mANikkac cuDar – His saulabhyam or easy accessibility; ellai il sIr – His unlimited generosity associated with His unlimited wealth. In another dimension, He is a delight to enjoy in all respects cuDar – a delight for the eyes; amudu – a delight for the tongue; virai – a delight for the nose; Avi – a delight for the mind; and sollIr – a delight for the ears.
 </details>
 </details>

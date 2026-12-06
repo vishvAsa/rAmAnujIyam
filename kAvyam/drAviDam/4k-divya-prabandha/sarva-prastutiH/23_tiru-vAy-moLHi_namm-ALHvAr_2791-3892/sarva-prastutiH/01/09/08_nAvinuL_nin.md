@@ -1,7 +1,6 @@
 +++
 title = "०८ नाविनुळ् निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८६ - ०८</summary>
 
 नाविऩुळ्निऩ्ऱुमलरुम् ञाऩक्कलैगळुक्कॆल्लाम्,  
@@ -265,5 +264,17 @@ In this stanza, Nammāḻvār says, ‘the Lord Śrīman Nārāyaṇa is realiza
 \(i\) Certain branches of knowledge become extinct due to lack of propagation, due again to lack of interest or adequate intelligence to grasp them and various other causes; the Lord allows them to die out and gets them resuscitated, as and when He deems it necessary.
 
 \(ii\) Cf. IV-2 and 3 of Bhagavad Gītā where Lord Kṛṣṇa says that the Karma Yoga, explained by Him long back to Vivaswat, by him to Manu, and by Manu to Ikṣvāku, was lost through long lapse of time and the same Yoga was again being taught by the Lord to Arjuna (at the appropriate time).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाविऩुळ् निऩ्ऱु मलरुम् ञाऩक् कलैकळुक्कॆल्लाम्  
+आवियुम् आक्कैयुम् ताऩे अऴिप्पोटु अळिप्पवऩ् ताऩे  
+पूवियल् नाल्तटन्तोळऩ् पॊरुपटै आऴि चङ्केन्तुम्  
+कावि नऩ् मेऩिक् कमलक्कण्णऩ् ऎऩ्कण्णिऩुळाऩे.  
+
+nAvinUL ninRu malarum j~nAnak kalaigaLukkellAm Aviyum Akkaiyum tAnE aLippODu azhippavan tAnE pUviyal nal taDam tOLan poru paDai Azhi Sa'ngEndum kAvi nan mEni kamalak kaNNan en kaNNil uLAnE.
+
+[[P228]] "en kaNNil uLAnE - He has now occupied my eyes - the same emperumAn who is the body and soul (words as well as their meanings) of all the arts that originate in the tongue, is both the origin and destruction of all of these, is soft like the gentle flowers, has the four broad shoulders that bear the conch and the discus, has the beautiful dark-complexioned tirumEni, and has the beautiful lotus-like reddish eyes, is now seated inside my eyes." svAmi DeSikan describes AzhvAr's samSlesha anubhavam - experience of union with BhagavAn, with the words 'cakshur-madhye nivishTam' - He who is seated in the center of the eye (nivishTa - seated, encamped). SrI UV notes that BhagavAn is seated inside AzhvAr's delicate eyes with a soft tirumEni, with all His weapons etc. SrI UV stresses that the meaning here is NOT that BhagavAn is SEEN by AzhvAr with his eyes - He is physically seated in AzhvAr's eyes - another level of physical union with His devotee, and this He does because there is nothing that He cannot do. ARAyirappaDi vyAkhyAnam is "en kaNNukkuLLE pugundu aruLinAn" - He blessed me by entering my eyes. SAkshAt svAmi says in his word-for-word meaning for this pASuram - 'ennuDaiya cakshussukkuLLE pugundAn' - "He entered into my eyes; cakshurvishayamAnAn ennavumAm". Thus, both interpretations are given: 'He entered my eyes', and 'He became the object of my eyes'.
 </details>
 </details>

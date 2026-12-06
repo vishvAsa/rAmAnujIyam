@@ -1,7 +1,6 @@
 +++
 title = "०३ मायोनिहळाय् नडैकऱ्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३७ - ०३</summary>
 
 मायो ऩिगळाय् नडैगऱ्ऱ  
@@ -313,5 +312,21 @@ Nammāḻvār, in the first stanza of this decade expressed, ‘I, by thinking, 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Finding the Āḻvār in a state of unparalleled humility, shrinking back, the Lord draws his attention to the other mellowing aspect, namely, His loving condescension. Did He not span the entire universe with utter impartiality and set His tender feet over hill and dale, and one and all, without distinction of high and low? Contemplating this episode, the Āḻvār got into a mid-condition in which he would neither approach the Lord nor get away from Him but keep talking of the unique combination in the Lord, of exaltation and condescension, which cannot be found in any one else.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+मायोऩिकळाय् नटैकऱ्ऱ वाऩोर् पलरुम् मुऩिवरुम्  
+नीयोऩिकळैप् पटै ऎऩ्ऱु निऱैनाऩ् मुकऩैप् पटैत्तवऩ्  
+[[P152]] चेयोऩ् ऎल्ला अऱिवुक्कुम्, तिचैकळ् ऎल्लाम् तिरुवटियाल्  
+तायोऩ् ऎल्ला ऎव्वुयिर्क्कुम् तायोऩ् ताऩोर् उरुवऩे.  
+
+mA-yOnigaLAi naDai kaRRa vAnOr palarum munivarum nI yOnigaLaip paDai enRu niRai nAn-muganaip paDaittavan SeyOn ellA aRivukkum tiSaigaL ellAm tiru aDiyAl tAyOn ellA ev-vuyirkkum tAyOn tAn Or uruvanE.
+
+mA-yOnigaLAi naDai kaRRa vAnOr palarum munivarum yOnigaLai nI paDai enRu niRai nAnmuganaip paDaittavan ellA aRivukkum SeyOn tAn tiruvaDiyAl tAyOn, ellA ev-vuyirkkum tAyOn Or uruvanE – emperumAn who created the four-faced brahmA, and told him to go ahead and create the great deva-s and gods, is beyond anyone's reach through sheer knowledge; He is the same One who is like the Mother to all, and who, in His Tri-vikrama incarnation, measured everything in all directions including the up and down directions (and thus purified everything without exception by the touch of His Feet). This is another case of His sauSIlyam. svAmi DeSikan describes this aspect of His sauSIlyam sung in this pASuram through the words "sarvatra api a'nghridAnAt" – "tiSaigaL ellAm tiruvaDiyAl tAyOn, ellA evvuyirkkum tAyOn" - Because He blessed everything and everyone by bestowing the touch of His Divine Feet to all.
+
+SrI UV points out that this is like the mother who may kick the child, but whose feet alone the child will go and embrace. BhagavAn protects us by the touch of His Feet, just as the fish feed their offspring through their sight, the turtle by their thought, and the birds by the touch of their wings. BhagavAn's vAtsalyam towards us all is like that of the cow towards its calf. SrImad TirukkuDandai ANDavan points out that His vAtsalyam is such that even though His Feet are so delicate that they become reddish even by the delicate touch of His PirATTi-s, they pierced through all rough objects through [[P153]] the netherworlds and the upper worlds to bless all without distinction and without exception.
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's SrI sookti as "guNa aguNa nirUpaNam paNNAdE ellAr talaiyilum tiruvaDiyai vaikkaiyAl" – BhagavAn does not distinguish between those with 'good' conduct vs. those who are not of good deeds, and bestows the contact of His Feet to all.
 </details>
 </details>

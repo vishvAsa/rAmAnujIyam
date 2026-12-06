@@ -1,7 +1,6 @@
 +++
 title = "०६ उणर्न्दुणर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१८ - ०६</summary>
 
 उणर्न्दुणर् दिऴिन्दहन्ऱु उयर्न्दुरुवियन्दविन्निलैमै,  
@@ -285,5 +284,25 @@ The followers of Nammāḻvār ask, ‘Oh! the great saint!, you advise us to wo
 [[P30]]
 
 **ता।** ओ चेतनरे ! निमगॆ ज्ञातृत्ववे स्वभाववादुदरिन्द नीवु सर्व-दिक्कुगळल्लियू ज्ञान-प्रसरदिन्द [[आत्मवस्तुव|आत्म-वस्तुवु]] जड-वस्तुविगिन्त [[निलक्षणवादुदॆन्दु|विलक्षणवादुदॆन्दु]] चॆन्नागि परिशीलिसि, श्रवण-मनन-योग (निदिध्यासन) गळिन्द आत्म-साक्षात्कारवं पडॆदाग्यू, सर्वेश्वरनु सृष्टि-संहार-कर्तराद ब्रह्म-रुद्रर नडुवॆ [[गुप्तगागि|गुप्तनागि]] ([[रक्षणकतनागि|रक्षण-कर्तनागि]]) निन्तिरुव स्थितियु (निमगॆ) तिळियलशक्यवादुदु. आदुदरिन्द [[हरि, अ हर|हरि, अज, हर]]-ऎम्बी [[P31]] मूवर गुण-विभूत्यादिगळन्नॆल्ला नीवु चॆन्नागि परिशीलिसि शास्त्र-प्रमाणगळन्नू चिर-काल पठनमाडि विचारिसि, ई मूवरल्लि इवने सर्वेश्वरनॆन्दु निर्णयिसि इवन गुण-विग्रहादिगळन्ने [[अनुसन्मानमाडुत्त|अनुसन्धान माडुत्त]], इवन [[नन्न नामस्तोत्रादिगळन्ने|?? नाम-स्तोत्रादिगळन्ने]] पारायणमाडुत्त, इवनन्नॆ भजिसिरि.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P101]] उणर्न्तुणर्न्तिऴिन्तकऩ्ऱु उयर्न्तुरुवियन्त इन्निलैमै  
+उणर्न्तुणर्न्तुणरिलुम् इऱैनिलै उणर्वरितु उयिर्काळ्!  
+उणर्न्तुणर्न्तुरैत्तुरैत्तु अरिययऩरऩॆऩ्ऩुम् इवरै  
+उणर्न्तुणर्न्तुरैत्तुरैत्तु इऱैञ्चुमिऩ् मऩप्पट्टतॊऩ्ऱे.  
+
+uNarndu uNarndu izhindu aganRu uyarndu uruviyanda in'nilaimai uNarndu uNarndu uNarilum iRai nilai uNarvadu aridu uyirgAL ! uNarndu uNarndu uraittu uraittu ari ayan aran ennum ivarai uNarndu uNarndu uraittu uraittu iRai'njumin manappaTTadu onRE. uyirgAL! uNarndu uNarndu izhindu aganRu uyarndu uru viyanda in'nilaimai uNarndu uNarndu uNarilum, iRai nilai uNarvadu aridu; uNarndu uNarndu ari, ayan, aran ennum ivarai uraittu uraittu, manap paTTadu onRu uNarndu uNarndu uraittu uraittu iRai'njumin - Oh you jIva-s! The tattvam (true nature) of the Supreme Lord is not easy to grasp, even though it may be possible to grasp the subtle nature of your soul as different from the body through acquisition of knowledge, your own different experiences, intense analysis involving both depth and breadth, etc. Therefore, using all the available scriptural evidence, thoroughly analyse the tri-mUrti-s - brahmA, VishNu and Siva, with an unbiased mind, analyze, discuss, re-analyze and discuss over and over again their complete personality, traits, attributes, etc., and then come to a firm
+
+## conclusion over who is Supreme among the three, and then surrender to this
+
+one Supreme Deity unconditionally.
+
+svAmi DeSikan identifies the main guNa reflected in this pASuram by the phrase - khyAta abhikhyA Adi cihnAt (uNarndu uNarndu etc.) - Because He stands out through His well-known actions and the associated fame. (khyAta - well-known, renowned; abhikhyA - splendor, beauty, luster). His name - [[P102]] NArAyaNa, His infinite kalyANa guNa-s, His wondrous acts of protecting the other gods at their times of trouble, His infinite Mercy towards His devotees, etc., are all well-known, and clearly show Him to be the Supreme Deity over and above all the other gods. However, for the non-discerning souls, the arguments such as the tri-mUrti sAmyam - equality between the tri-mUrti-s etc., are presented to confuse their mind. AzhvAr advises us to make an effort to understand the significance behind BhagavAn's nAma-s, His actions, etc., based on a thorough, sincere, unbiased, and serious effort to understand these based on pramANa-s, and realize who the Supreme Deity is, and then surrender to Him.
+
+Note that AzhvAr is not coming out and declaring the parttvam of SrIman NArAyaNan in this pASuram explicitly; instead, he gives us a clear direction on how we should be able to find out the answer to who among the tri-mUrti-s is the Supreme Deity, if only we take the time to look at the existing pramANa-s, and think about it in an unbiased way. He does not want to ask us to just accept his word on this. In future pASuram-s, he will make it clear what his conclusive position is on who the Supreme Deity is.
+
+There are eight occurrences of the word uNanrndu in this pASuram.
 </details>
 </details>

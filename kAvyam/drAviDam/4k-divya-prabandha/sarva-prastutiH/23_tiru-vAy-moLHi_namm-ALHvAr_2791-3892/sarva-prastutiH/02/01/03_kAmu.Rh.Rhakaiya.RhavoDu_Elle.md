@@ -1,7 +1,6 @@
 +++
 title = "०३ कामुऱ्ऱकैयऱवोडु ऎल्ले"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०३ - ०३</summary>
 
 कामुऱ्ऱ कैयऱवो टॆल्ले इराप्पगल्,  
@@ -229,5 +228,41 @@ Destroyed Laṅkā? May you from grief be free and prosper!
 \(ii\) The sea roars and it is mere sound with no meaning, just like the indistinct sound coming from a throat, choked with grief. The Āḻvār is inclined to think that the poor thing is down with grief, too deep for words.
 
 \(iii\) The Āḻvār would appear to tell the sea: “Sītā was also a woman like me, and Śrī Rāma languished without food and sleep, bunded the Sea, a herculean task indeed, and got at her. He is, however, unmindful of me. Do you also feel tortured by His indifference, as I do?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कामुऱ्ऱकैयऱवोटु ऎल्ले इराप्पकल्  
+नीमुऱ्ऱक् कण्टुयिलाय् नॆञ्चुरुकियेङ्कुतियाल्  
+तीमुऱ्ऱत् तॆऩ्ऩिलङ्कै ऊट्टिऩाऩ् ताळ् नयन्त  
+यामुऱ्ऱतुऱ्ऱायो? वाऴिकऩैकटले.  
+
+[[P11]] kAmuRRa kaiyaRavODu ellE! irAp pagal nI muRRak kaN tuyilAi ne'ncurugi E'ngudiyAl tI muRRat ten ila'ngai UTTinAn tAL nayanda yAm uRRadu uRRAyO? vAzhi kanai kaDalE.
+
+ellE! Azhi kanai kaDalE! irAp pagal muRRak kaN tuyilAi kAmuRRa kaiyaRavODu ne'ncu urugi E'ngudi. ten-ila'ngai muRRat tI mUttinAn tAL nayanda yAm uRRadu uRRayO? vAzhi – Oh my friend in the form of the deep and noisy ocean! You are not sleeping day or night because you have not been able to attain what you desire, and you are saddened and afraid both externally as well as deep inside your heart. You are suffering from longing for the divine feet of that Lord who set fire to the whole of the beautiful Lanka, just as I am suffering. I hope you are relieved of your suffering and live long.
+
+svAmi deshikan describes the bhagavad guNam sung in this pAsuram as 'ajasra samkShopakatvAt' - He who creates constant commotion (longing for Him) in His devotees (ajasra - constant, perpetual; samkShobhah - agitation, trembling; disturbance, commotion) - nI muRRak kaN tuyilAi ne'ncurugi E'ngudiyAl.
+
+shrImad ANDavan explains the analogy with the suffering of the ocean that AzhvAr refers to in this pAsuram in very moving words. He says the disturbance of the sea is that it is losing its gAmbhIryam (depth) in its sorrow, and tries to move towards the shore. But, unable to climb to the shore, it falls back into the sea again. And all along, meaningful words don't come out because of its deep sorrow from not attaining His feet, and so it is just muttering garbled sounds - all because of its sorrow. The ocean is not only not sleeping; it is loudly crying. AzhvAr says: Your desire for being united with His feet cannot compare with my desire to be united with His shoulders. So cheer up and be happy.
+
+shrI UV gives another dimension to the 'suffering' of the ocean. The ocean has witnessed personally that rAma whom the ocean helped by letting Him cross it through a bridge to la'nkA, completely fed agni - one of the five elements, by feeding it with the whole city of la'nkA; having seen that rAma is a sharaNAgata vatsalan - One who will certainly protect those who surrender to Him, the ocean is seeking His feet to surrender to so that He will satisfy the ocean's quest too - water being another one of the five elements. Disappointed in not getting to His feet, the ocean is restless and crying. The ocean - sAgaram, was first worried that by the sin of its being born in the sagara race, it was ignored by Him, but then it is hoping to attain His feet because He forgives others' sins readily.
+
+The shlokam in shrImad BhAgavatam that comes next in sequence to the one we saw in the last pAsuram, again conveys the same meaning as the current pAsuram - the third in a row in shrImad BhAgavatam that matches the message of AzhvAr's pAsuram in sequence and in meaning almost [[P12]] literally!
+
+भो भो सदा निष्टनसे उदन्वन्  
+अलब्धनिद्रोऽधिगतप्रजागरः।  
+किंवा मुकुन्दापहृतात्मलाञ्छनः  
+प्राप्तां दशां त्वं च गतो दुरत्ययाम्॥  
+
+bho bho sadA niShTanase udanvan
+
+alabdha-nidro'dhigata-prajAgaraH ।  
+
+kiM vA mukundApahR^itAtma-lAn’chanaH
+
+prAptAM dashAM tvaM ca gato duratyayAm ॥ --- BhAgav. 10.90.17  
+Meaning:  
+
+Dear ocean, you are always crying loudly, and not sleeping at day or night. Have you also, like us, lost to mukunda your natural gAmbhIryam (depth, majesty), your courage, etc., that are natural to you, and reached a state of utter despair like us?
 </details>
 </details>

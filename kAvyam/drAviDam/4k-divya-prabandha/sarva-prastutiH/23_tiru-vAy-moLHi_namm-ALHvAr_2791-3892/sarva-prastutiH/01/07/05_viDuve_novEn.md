@@ -1,7 +1,6 @@
 +++
 title = "०५ विडुवे नोवॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६१ - ०५</summary>
 
 विडुवेऩोवॆऩ् विळक्कैऎऩ्ऩावियै,  
@@ -256,5 +255,19 @@ The Lord Śrīman Nārāyaṇa asks Nammāḻvār as, ‘you claimed yourself as
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The damsels of Gokula would even spurn Heaven, but not give up the inseparable company of Śrī Kṛṣṇa. The Lord having enthralled the Āḻvār likewise, there is no question of his giving Him up.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P194]] विटुवेऩो ऎऩ्विळक्कै ऎऩ्ऩावियै  
+नटुवेवन्तु उय्यक्कॊळ्किऩ्ऱ नातऩै  
+तॊटुवेचॆय्तु इळवाय्च्चियर् कण्णिऩुळ्  
+विटवेचॆय्तु विऴिक्कुम्पिराऩैये.  
+
+viDuvEnO en viLakkai en Aviyai naDuvE vandu uyyak koLginRa nAdanai toDuvE Seidu iLa Aycciyar kaNNiNuL viDavE Seidu vizhikkum pirAnaiyE.
+
+"en viLakkai, en Aviyai, naDuvE vandu uyyak koLginRa nAdanai, toDuvE Seidu iLa Aycciyar kaNNiNuL viDavE Seidu vizhikkum pirAnai, viDuvEnO? – I will never leave my Lord who is my guiding light, my soul's Soul, One who voluntarily comes and retrieves me from my indulgence in materialistic pleasures, and One who indulges in acts like stealing butter and then attracts the gopi-s by the very beauty of His looks."
+
+svAmi DeSikan conveys the message of this pASuram through the words 'pravahad upakRteh' – 'pirAn' - He whose help to His devotees is an unending and unstoppable stream. SrI PBA explains this as: pravAha rUpeNa SenRu koNDirukkiRa upakAra paramparaikaLaic ceidu koNDiruppavan. The word 'pirAn', which is the key word that svAmi DeSikan seems to have captured as the main thought from this pASuram - 'pravahad upakRteh', is explained in irupattu nAlAyirappaDi vyAkhyAnam as "upakAraka Sabda paryAyam" – means the same as "One who helps". The meaning 'piRarukkAgavE iruppavan pirAn' – He who devotes His existence purely for the sake of others, explains the word very well. SrI UV also gives the meaning "paramopakAran' to the word 'pirAn' – 'One who renders immense and supreme help'. Examples given by AzhvAr in [[P195]] this pASuram for this are: He removes our ignorance – our aj~nAnam (en viLakkai); He is the sole Support for our existence (en Aviyai); He is our Lord and we are His possessions and His eternal servants and He considers it His duty to protect us - kAkkum iyalbinan kaNNa perumAn - 2.2.9 (en nAthanai); He creates every opportunity for Him to interact with us and to be easily accessible to us (toDuvE Seidu iLa Aycciyar kaNNiNuL viDavE Seidu vizhikkum pirAnai). Thus the help He gives us is like a stream flowing with an unstoppable great force – pravahad upakRteh.
 </details>
 </details>

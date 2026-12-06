@@ -1,7 +1,6 @@
 +++
 title = "०९ पट्टपोदु ऎऴु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४२ - ०९</summary>
 
 पट्टबोदॆऴु पोदऱियाळ्, विरै  
@@ -211,5 +210,28 @@ or
 
 > Will you put her back among the worldlings buried in earthly pleasures
 > oblivious of their essential nature and their relationship with you?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पट्ट पोतॆऴुपोतऱियाळ्, विरै  
+मट्टलर् तण्टुऴाय् ऎऩ्ऩुम्, चुटर्  
+वट्टवाय् नुति नेमियीर्, नुमतु  
+इट्ट मॆऩ्कॊल् इव्वेऴैक्के.  
+
+paTTa pOdu ezhu pOdu aRiyAL, virai maTTu alar taN tuzhAi ennum, cuDar [[P60]] He removes the distress of His devotees - gajendra moksham [[P61]] vaTTa vAi nudi nEmiyIr, numadu iTTam en kol iv EzhaikkE.
+
+This daughter of mine does not know the difference between day and night any more; she just keeps meditating on the cool and fragrant honey-dripping tuLasI garlands that You wear. You with the piercing sharp cakra with its circular mouths spitting flames all around in Your hand! What is Your plan regarding this daughter of mine who has no other go but You! SvAmi deshikan captures the guNam reflected in this pAsuram in support of BhagavAn’s vyasana nirasana vyakta kIrti – His well-demonstrated trait of removing the distress of the devotee – with the words 'dIpta hetim' – cuDar vaTTa vAy nudi nEmiyIr – One who carries the flame-spitting sharp-edged cakra in His hand, ever ready to protect His devotee from their enemies (heti – a missile weapon; hetirAjan – the King of heti-s is a reference to cakrAyudham; dIpta – flaming). Does He really need the cakra or any other weapon for the purpose of protecting His devotee? Far from it – He can protect anyone from any harm whatsoever just by His mere will. But still He carries the divine weapons in order to instill confidence in the devotee’s mind. Another anubhavam is that He is ever ready with the weapons in His hand just so there is no time lost in looking for them if they are ever needed for protecting the devotee. This aspect of BhagavAn’s guNam of concern for the protection of the devotee is also reflected in the following pAsuram of AzhvAr in periya tiruvantAdi (87):
+
+ऎप्पोतुम् कै कऴल नेमियाऩ् नम् मेल् विऩै कटिवाऩ्  
+
+eppOdum kai kazhalA nEmiyAn nam mEl vinai kaDivAn – He is never separated from His divine cakra in His hand, which He carries for our protection; and also in shrI ra’ngarAja stavam (pUrva shatakam 12):
+
+पातु प्रणतरक्षायां विलम्बमसहन्निव।  
+सदा पञ्चायुधीं बिभ्रत्स नः श्रीरङ्गनायकः॥  
+pAtu praNata rakShAyAM vilambam asahanniva ।  
+sadA pa’ncAyudhIM bibhrat sa naH shrI ra'nganAyakaH ॥ –  
+
+May Lord RanganAtha - who ever stands ready with five weapons on His arms, as if to demonstrate that He cannot bear any delay in offering protection to the devotee - grant us protection!
 </details>
 </details>

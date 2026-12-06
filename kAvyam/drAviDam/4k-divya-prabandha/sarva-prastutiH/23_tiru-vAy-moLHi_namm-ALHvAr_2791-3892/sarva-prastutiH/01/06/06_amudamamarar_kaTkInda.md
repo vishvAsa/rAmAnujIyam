@@ -1,7 +1,6 @@
 +++
 title = "०६ अमुदममरर् कट्कीन्द,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५१ - ०६</summary>
 
 अमुदम् अमरगट् कीन्द  
@@ -235,5 +234,17 @@ So, the Āḻvār praises the Lord, ‘glowing radiant discus’. ‘He, the Ne�
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār has nothing but contemptuous pity for the Devas who sought the ‘amṛt’ obtained by churning the Milk-Ocean, instead of the far more delicious Lord holding the effulgent discus, enchanting beyond words. Although the Āḻvār’s contempt for the Devas is not explicit from the text of the song, the episode of delivering the “amṛt” to the Devas, referred to, in the first line of the song, pales into insignificance before the Lord’s own nectarean presence and exquisite charm enjoyed by the Āḻvār in the second line of the song and thus indirectly exhibits the Devas at a disadvantage. The Āḻvār has given yet another name to the Lord, namely, ‘*One who is more appetising than ambrosia* Nampi Tiruvaḻutināṭu Tācar remarked that the Devas were no better than the bovine species, not looking up and beholding the exquisite charm of the Lord churning and moving around with His thousand sinewy shoulders and the beautiful garlands adorning them. Instead, they were gazing at the ocean, with their heads bent down, content with a mere extract from the salt-water, what a pity!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अमुतम् अमरर्कट्कीन्त निमिर्चुटराऴि नॆटुमाल्  
+अमुतिलुम् आऱ्ऱ इऩियऩ् निमिर्तिरै नीळ्कटलाऩे.  
+
+amudam amararkku Inda nimir SuDar Azhi neDumAl amudilum ARRa iniyan nimir tirai nIL kaDalAnE.
+
+He gave the nectar to the dEva-s [[P179]] "amararkku amudam Inda nimir SuDar Azhi neDumAl nimir tirai nIL kaDalAn amudilum ARRa iniyan – He who gave the nectar to the deva-s, and holds the cakra that glows with shooting flame, is the Supreme Lord with glory beyond words, and is sweeter than the nectar that came out of the churning of the broad Milk Ocean with rising waves, in which He is reclining". svAmi DeSikan captures the gist of this pASuram with the words 'svAdu bhUmnA' – Because He is sweet as a result of the abundance of auspicious qualities (svAdu – sweet, pleasant to taste; bhUman – a great quantity, abundance, plenty, large number) – bhUmnA rasAnam gahanAh prayogAh - the term bhUmA is used to denote the depth and abundance of His auspicious qualities.
+
+SrI N. S. ananta ra'ngAcArya translates from SrI Ra'nga RAmAnuja muni's vyAkhyAnam for the chAndogya Upanishad mantram – yo vai bhUmA tat sukham (7.23.1) – He who has plentitude is Infinite Bliss, and points out that bhUmA means abundance, plentitude. It is of the form of the celebrity of auspicious qualities. Thus, the phrase 'svAdu bhUmnA' by svAmi DeSikan should be understood as: One who is sweet because of the abundance of auspicious qualities. There is nothing sweeter than Him, and His sweetness is beyond measure. If it is asked why the deva-s asked for just the nectar rather than ask for Him, it is because they just were not capable of realizing His greatness.
 </details>
 </details>

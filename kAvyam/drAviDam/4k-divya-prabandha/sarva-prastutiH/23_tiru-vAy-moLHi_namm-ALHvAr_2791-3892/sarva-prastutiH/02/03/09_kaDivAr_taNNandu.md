@@ -1,7 +1,6 @@
 +++
 title = "०९ कडिवार् तण्णन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३१ - ०९</summary>
 
 कडिवार्दण्णन्दुऴाय्क् कण्णऩ्विण्णवर्बॆरुमाऩ्,  
@@ -207,5 +206,17 @@ Revelling and singing profusely His traits auspicious.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that he could partake of the heavenly bliss even here, as the Lord is right with him in all His celestial grandeur, the dense sins which stood between him and the Lord having been eradicated, root and branch, by His grace. It is a case of the immaculate Lord purifying one and all falling within the purview of His sweet, spontaneous grace.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कटिवार् तण्णन्तुऴाय् कण्णऩ् विण्णवर् पॆरुमाऩ्  
+पटिवाऩमिऱन्त परमऩ् पवित्तिरऩ् चीर्  
+चॆटियार् नोय्कळ् कॆटप् पटिन्तु कुटैन्ताटि  
+अटियेऩ् वाय्मटुत्तुप् परुकिक् कळिन्तेऩे.  
+
+kaDi vAr taNNam tuzhAik kaNNan viNNavar perumAn paDi vAnam iRanda paraman pavittiran sIr seDiyAr nOygaL keDap paDindu kuDaindADi aDiyEn vAi maDuttup parugik kaLittEnE.
+
+kaDi vAr taN am tuzhAi kaNNan viNNavar perumAn vAnam paDi iRanda paraman pavittiran sIr seDi Ar nOygaL keDap paDindu kuDaindu ADi vAi maDuttup parugi aDiyEn kaLittEnE – I am rejoicing by completely immersing myself in the servitude of emperumAn - who took incarnation as KaNNan with the beautiful, honey-dripping, and fragrant tuLasI garlands, who is the Lord of all the nitya sUri-s, who has no one superior to Him or equal to Him even in shrI VaikuNTham - by totally immersing myself in His infinite auspicious qualities that destroy all the multitudes of diseases such as all the materialistic desires once and for all and completely. [[P47]] SvAmi deshikan describes the guNam sung in this pAsuram as 'AsvAdya shIlam' - He who is full of auspicious qualities that are most enjoyable to the devotee (AsvAdanam - tasting, enjoying, experiencing; shIlam - disposition, nature, character) - paDindu kuDaindADi aDiyEn vAi maDuttup parugik kaLittEnE. In this pAsuram, AzhvAr specifically mentions two guNa-s that are of utmost benefit to us - He is 'pavittiran' - He purifies us from all our sins; and devotion to Him will relieve us of all the diseases associated with our bondage to this world - seDi Ar nOygaL keDa. Among His other auspicious qualities that are of immediate and immense benefit to the devotee are His saulabhyam - ease of access to any devotee irrespective of his/her level, saushIlyam - His ability to mix with anyone at their level without any distinction, His vAtsalyam - attachment to the devotee like that of a mother cow to its calf, kAruNyam - His infinite mercy and His forgiving nature even towards the worst sins when one seeks His protection unconditionally, etc. shrI UV quotes lakShmaNa's words - guNair dAsyam upAgataH (kiShkindA. 12.4) - BhagavAn's qualities (guNa-s) are such that they will endear and enslave anyone to Him. AzhvAr is singing the kalyANa guNa-s of BhagavAn that relieve all the sorrows of the devotee once and for all (seDiyAr nOygaL keDa), and that are a sheer delight to indulge in, meditate on, and enjoy wholeheartedly - kuDaindADi, vAi maDuttup parugik kaLittEn.
 </details>
 </details>

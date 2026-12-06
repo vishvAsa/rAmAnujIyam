@@ -1,7 +1,6 @@
 +++
 title = "०८ शुररऱिवरुनिलै विण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९८ - ०८</summary>
 
 सुररऱि वरुनिलै विण्मुदल् मुऴुवदुम्  
@@ -303,5 +302,21 @@ The Commentator, at the first introduced the subject matter as, ‘supreme reali
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It has been made out in the preceding stanzas that (1) Lord Mahāviṣṇu is the Supreme Lord, proclaimed, as such, by the Vedas and (2) He is the Soul of all that exist, controls their creation, sustentation and dissolution. All these might appear to be one-sided, displaying a marked partiality for Mahāviṣṇu, ignoring the claims of the Stalwarts like Brahmā, Rudra and other powerful Devas, who have to their credit several achievements, such as creation of the worlds and dissolution thereof, destruction of the flying citadels of the three tough demons, etc. By way of dispelling the superficial belief and knowledge that Mahāviṣṇu is but a co-functionary, on a par with Brahmā and Rudra, that Mahāviṣṇu has the limited function of sustentation only, while the other two are the sole monarchs of their respective fields of creation and dissolution, it is now stated that all the three functions vest in Mahāviṣṇu alone, who gets them discharged through the appropriate authority. Śvetāśvatāropaniṣad clarifies that Brahmā emerged from the lotus flower that blossomed on the stalk sprouting from Mahāviṣṇu’s navel and was imparted by Him, the requisite knowledge of the Vēdas to carry on the work of creation and disseminate the Vēdas to others. As regards the function of dissolution, Rudra and Yama have their own limitations which Mahāviṣṇu transcends as their Inner Self, sustaining, directing and controlling them all.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चुररऱि वरुनिलै विण्मुतल् मुऴुवतुम्  
+वरऩ् मुतलाय् अवै मुऴुतुण्ट परपरऩ्  
+पुरमॊरु मुमूऩ्ऱॆरित्तु अमरर्क्कुमऱिवियन्तु  
+अरऩयऩ् ऎऩ उलकऴित्तमैत् तुळऩे.  
+
+surar aRi aru nilai viN mudal muzhuvadum varan mudalAi avai muzhudu uNDa para paran puram oru mUnRu eRittu amararkkum aRivu iyandu aran ayan ena ulagu azhittu amaittuLanE.
+
+Surar aRivaru nilai, viN mudal muzhuvadum varan mudalAi avai muzhudu uNDa para paran, ayan ena amararkku aRivu iyandu, aran ena oru mUnRu puram eRittu, ulagu amaittu, azhittuLan.
+
+[[P70]] tRyaksha brahmAtma bhAvAt - tRyaksha - one wth three eyes, a reference to rudra; brahmA - refers to the four-faced brahmA; Atma bhAvAt - because He is the AtmA or antaryAmI for rudra and brahmA. Since there are those who incorrectly argue that brahmA is the Supreme Deity because he has the function of creation, or those who incorrectly argue that rudra is the Supreme Deity because he controls samhAra, NammAzhvAr clarifies in this pASuram that brahmA and rudra get their power purely because of BhagavAn, and the true Creator, Destroyer and Protector is only BhagavAn. This is the guNa that svAmi DeSikan captures as the gist of this pASuram - "tri-aksha brahmA Atma bhAvAt".
+
+Recall the guNa of paratvam at the daSakam level, the guNa of sevyatvam at the Satakam level, and the gUna of BhagavAn being the only One worthy of worship and attainment at the grantham level. The guNa of His being the antaryAmI and controller of everything including the likes of brahmA and rudra, that is identified by svAmi DeSikan as the key guNa sung in this pASuram, explains and supports all the above guNa-s at the different levels.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ पलपलवे याबरणम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५० - ०६</summary>
 
 पलबलवेयाबरणम् पेरुम्बलबलवे,  
@@ -189,5 +188,36 @@ Thro’ the sensual channels many with appropriate Know-how.
 \(i\) The Āḻvār feels that the Lord, in union with him, is not satisfied with His assumption of a single form, a single set of jewels, a single method of enjoyment of the Āḻvār through the senses of seeing, smelling etc, or single type of knowledge bin wants to enjoy the Āḻvār in myriad ways, employing different techniques, assuming different forms, displaying different sets of jewels, so on and so forth.
 
 \(ii\) As Nampiḷḷai puts it, the Lord wants to enjoy the Āḻvār, assuming many forms, as Sage Śaubhari did, with regard to his umpteen wives. The Lord exhibits the same ardour iṇ His enjoyment of the Āḻvār as the emancipated soul does, on reaching Heaven, for enjoying the Lord.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पलपलवे आपरणम् पेरुम् पलपलवे  
+पलपलवे चोति वटिवु पण्पॆण्णिल्  
+पलपल कण्टुण्टु केट्टुऱ्ऱु मोन्तिऩ्पम्  
+पलपलवे ञाऩमुम् पाम्पणै मेलाऱ्केयो.  
+
+pala palavE AbharaNam pErum pala palavE pala palavE cOdi vaDivu paNbu eNNil pala pala kaNDu uNDu kEttuRRu mOndu inbam pala palavE j~nAnamum pAmbaNai mElARkEyO.
+
+pAmbaNai mElARku paNbu eNNil AbharaNam pala pala pErum pala pala cOdi vaDivu pala pala; kaNDu uNDu kETTu uRRu mOndu inbam pala pala; j~nAnamum pala pala – If one tries to comprehend the true nature of the One who has AdisheShan as His bed, His ornaments are innumerable; His nAma-s signifying His auspicious qualities such as j~nAna, shakti, vIrya, etc., are also numerous; His divine forms such as the matsya, kUrma, varAha, etc., are also numerous; the objects that He has created for enjoyment in these different incarnations, such as milk, butter, etc., are also many; the types of knowledge that He has created, such as the knowledge of medicine, yoga, grammar, etc., are also countless. The diversity of extensions of His attributes is beyond description. What a great wonder!
+
+SvAmi deshikan presents the trait of BhagavAn that supports His guNam of svApti muditatvam in this pAsuram as ‘naika bhUShAdi dR^ishyam’ – He presents Himself in various divine forms with a variety of beautiful ornaments and numerous auspicious qualities to the devotee and makes Himself intensely likable. In other words, BhagavAn presents Himself as a ParipUrNan – perfect in all respects, when He intermingles with AzhvAr, and AzhvAr in turn is delighted that BhagavAn [[P71]] is happy when He unites with His devotee.
+
+shrI PBA refers us to PeriyAzhvAr’s pAsuram describing the variety of decorations of PerumAL – naika bhUshAdi dR^ishyam.
+
+चॆङ्कमलक् कऴलिल् चिऱ्ऱितऴ् पोल् विरलिल्  
+चेर् तिकऴाऴिकळुम् किण्किणियुम्, अरैयिल्  
+तङ्किय पॊऩ्वटमुम् ताळ नऩ् मातुळैयिऩ्  
+पूवॊटु पॊऩ्मणियुम् मोतिरमुम् किऱियुम्  
+मङ्कल ऐम्पटैयुम् तोळ्वळैयुम् कुऴैयुम्  
+मकरमुम् वाळिकळुम् चुट्टियुम् ऒत्तिलक  
+ऎङ्कळ् कुटिक्करचे! ….  
+
+sen'kamalak kazhalil ciRRidazh pOl viralil sEr tikazh AzhigaLum kiN kiNiyum araiyil tan'giya pon vaDamum tALa nan mAduLaiyin pUvoDu pon maNiyum mOdiramum kiRiyum man'gala aimpaDaiyum tOL vaLaiyum kuzhaiyum makaramum vALigaLum suTTiyum ottilaga en'NgaL kuDikkaraSE!……. --periyAzhvAr tirumozhi 1.6.10 “Your feet are like the lotus flowers; the fingers of Your feet are like the lotus petals; the bracelets, the waist band, the rings decorating Your fingers, the coral strands, the decorations on Your shoulders, the beautiful ear-rings, the decoration in Your forehead, all shine beautifully… emperumAnAr describes BhagavAn’s multitude of ornaments in his sharaNAgati gadyam:
+
+किरीट मकुट चूडावतंस मकरकुण्डल ग्रैवेयक हार केयूर कटक श्रीवत्स कौस्तुभ मुक्तादाम उदरबन्धन पीताम्बर  
+काञ्चीगुण नूपुराद्यपरिमित दिव्यभूषण !  
+
+kirITa makuTa cUDAvataMsa makara kuNDala graiveyaka hAra keyUra kaTaka shrIvatsa kaustubha muktAdAma udarabandhana pItAmbara kAn'cIguNa nUpurAdyaparimita divya bhUShaNa… – ‘Oh nArAYANa! You are decorated with all kinds of ornaments such as the Crown bearing the central diadem of lustrous stone, other head ornaments, ear ornaments, necklaces, and other neck ornaments, garlands, shoulder-bracelets, bracelets in the hands, shrIvatsa and kaustubha, pearl [[P72]] garlands, waistlets, lace cloths, gold waist band, and leg ornaments and others precious and innumerable’.
 </details>
 </details>

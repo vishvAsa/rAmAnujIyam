@@ -1,7 +1,6 @@
 +++
 title = "०४ उडनमर् कादल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८२ - ०४</summary>
 
 उडऩमर्क्कादल्मगळिर् तिरुमगळ्मण्मगळ् आयर्  
@@ -282,5 +281,21 @@ The Āḻvār, in this stanza asserts that, the Lord is capable of performing im
 \(i\) The Universal Lord sits on the hip of the Āḻvār even as He sat on the hip of Yaśōda, during His Avatāra, as Śrī Kṛṣṇa.
 
 \(ii\) The three worlds referred to are the Svarga, up above, the Underworld, down below (Pāthāla) and the Earth, in between. The three Spouses of the Lord in His transcendental setting are: Śrī (Tirumakaḷ), Bhū (Maṇmakaḷ) and Nīla (Āyar maṭa makaḷ).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उटऩमर् कातल् मकळिर् तिरुमकळ् मण्मकळ् आयर्  
+मटमकळ् ऎऩ्ऱिवर् मुमूवर् आळुम् उलकमुम् मुमूऩ्ऱे,  
+उटऩवै यॊक्कविऴुङ्कि आलिलैच् चेर्न्तवऩ् ऎम्माऩ्,  
+कटल्मलि मायप् पॆरुमाऩ् कण्णऩ् ऎऩ् ऒक्कलै याऩे.  
+
+uDan amar kAdal magaLir tirumagaL maN magaL Ayar maDa magaL enRu ivai mUvar, ALum ulagum mUnRE uDan avai okka vizhu'ngi Alilaic cErndavan en ammAn kaDal mali mAyap perumAn kaNNan en okkalaiyAnE.
+
+"KaNNan en okkalaiyAn" - (okkal, okkalai - hip). KaNNan has climbed on to AzhvAr's waist, like He gets on to YaSodA's waist. The same KaNNan who has Periya PirATTi, BhUdevi and Nappinnai seated with Him, the One who rules over all the three worlds, the One who swallows all the three worlds at the time of praLaya and then reclines on a banyan leaf, my own Lord, and One whose leelA-s are beyond comprehension and deeper and broader than the oceans - He has now climbed on to my waist. It is one of His many leelA-s, that He has now made me His mother and He has become my child."
+
+svAmi DeSikan describes AzhvAr's anubhavam in this pASuram with the words 'Dimbhavat pArSva lInam' - (dimbhah - a small child; pArSva - on the side; lInam - climbing) - KaNNan en okkalaiyAnE. BhagavAn is giving the experience as Mother YaSodA to AzhvAr, by getting on to his waist in the form of Child KaNNan.
+
+BhagavAn gives the experience of Himself to His devotees according to their levels of accomplishment. He explained the extent of His vibhUti to arjuna, [[P224]] and when arjuna assimilated that and wanted to actually see BhagavAn in all His extensions, BhagavAn gave him the divine vision and then manifested His viSva rUpam. In AzhvAr's case, He goes beyond that, and gives AzhvAr the actual physical experience of Himself step by step, starting as Child KaNNan.
 </details>
 </details>

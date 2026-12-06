@@ -1,7 +1,6 @@
 +++
 title = "०८ आ नानानानायन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७५ - ०८</summary>
 
 आऩा ऩाऩायऩ्, मीऩो टेऩमुम्,  
@@ -224,5 +223,17 @@ If compared the prominence of the Lord’s avatāras[^1_8_37], Kṛṣṇāvatā
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār feels that the innumerable Avatāras of the Lord were all for his delectation, mainly directed towards getting hold of him and uniting with him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आऩाऩ् आऩ् आयऩ् मीऩोटेऩमुम्  
+ताऩाऩाऩॆऩ्ऩिल्, ताऩाय चङ्के.  
+
+AnAn An Ayan mInODu Enamum tAn AnAn; ennil tAnAya Sa'ngE.
+
+"An Ayan AnAn mInODu Enamum tAn AnAn; ennil tAn Aya Sa'ngE – The same One who took incarnation as a cowherd, also took incarnations as matsya (Fish), VarAha (Boar) etc. This way, the incarnations He has taken are countless (Sa'nkham – a very large number)."
+
+svAmi DeSikan describes the gist of this pASuram with the words 'vibhava sama tanau' – AnAn An Ayan mInODu Enamum – He whose incarnations are as unlimited as His greatness. SrI PBA explains this as: tannuDaiya vibhava'ngaLukku ellai illAdAp pOlE tan vigraha'ngaLukkum ellai illAdavan – Just as there is no limit to His greatness, there is no limit to His incarnations also. AzhvAr is enjoying His greatness, exclaiming that He took so many beautiful incarnations just to make it possible for AzhvAr to enjoy His greatness (another interpretation for 'ennil tAnAya Sa'ngE' – it is because of His great attachment to me that He took all these different incarnations. ennil = enniDattil, towards me; tAn Aya = for Him, naturally; Sa'ngu = attachment).
 </details>
 </details>

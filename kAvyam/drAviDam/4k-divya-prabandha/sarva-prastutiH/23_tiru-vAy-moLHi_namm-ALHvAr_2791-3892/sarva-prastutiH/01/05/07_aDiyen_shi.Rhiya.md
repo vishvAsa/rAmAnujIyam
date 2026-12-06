@@ -1,7 +1,6 @@
 +++
 title = "०७ अडियेन् शिऱिय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४१ - ०७</summary>
 
 अडियेऩ् सिऱिय ञाऩत्तऩ्,  
@@ -282,5 +281,23 @@ Nammāḻvār, in the previous stanza observed, ‘I, the servant, become deplet
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The preceding song ended on a despondent note, showing the Āḻvār sinking down, due to the poignance of separation from the Lord. The merciful Lord would not run the risk of testing him anymore, and was about to oblige him with His presence. Sensing this, however, the Āḻvār was once more weighed down by inferiority complex, egging him on to retreat again. The Āḻvār has all along vociferously condemned those who are content with mere self-enjoyment (Kaivalya) after perennial disembodiment, that is, liberation from the cycle of birth and death, which is far inferior to the bliss of constant service unto the Lord in Heaven. In the present context, however, the Āḻvār is inclined to hold that even this would be wholesome, as compared to a state of embodiment such as his, with its potentiality for such blasphemous conduct as pining for the Lord’s presence and mixing with Him, thereby defiling His sacred person. This is indeed the limit for the Āḻvār’s humility (naicya).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अटियेऩ् चिऱिय ञाऩत्तऩ् अऱितलार्क्कुम् अरियाऩै  
+कटिचेर् तण्णन् तुऴाय्क् कण्णि पुऩैन्ताऩ् तऩ्ऩैक् कण्णऩै  
+चॆटियार् आक्कै अटियारैच् चेर्तल् तीर्क्कुम् तिरुमालै  
+अटियेऩ् काण्पाऩ् अलऱ्ऱुवऩ् इतऩिऩ्् मिक्कोर् अयर्वुण्टे?  
+
+aDiyEn SiRiya j~nAnattan aRidalArkkum ariyAnai kaDi SEr taNNam tuzhAik kaNNi punaindAn tannaik kaNNanai SeDiyAr Akkai aDiyArai SErdal tIkkum tirumAlai aDiyEn kANbAn alaRRuvan idanin mikkOr ayarvu uNDE?
+
+Arkkum aRidal ariyAnai, kaDi SEr taNNam tuzhAi kaNNi punaindAn tannai, kaNNanai, SeDiyAr Akkai aDiyAraic SErdal tIrkkum tirumAlai, aDiyEn SiRiya j~nAnattan kANbAn alaRRuvan; idanin mikka ayarvu uNDE? – I, lower than the lowest, am crying to see the Lord who is beyond the reach of even the likes of brahmA, rudra etc., wears the beautiful and fragrant soothing tirut tuzhAi garland, helps remove the association with the sinful bodies for those who have sought the liberation from repeated birth and death, and is always inseparably associated with SrI. Is there anything more ignorant than this desire of mine to attain this Supreme Being (who is unattainable even by the most realized [[P160]] beings)?
+
+svAmi DeSikan captures the aspect of BhagavAn's sauSIlya guNam reflected in this pASuram through the words 'aSesha IkshaNa vishayatayA', which is generally explained as "Because He is the Object to be seen (realized) by all". At the outset, with this meaning, BhagavAn's sauSIlya guNam is not conveyed explicitly. SrI UV notes, and we can infer this from the high-level meaning of this pASuram given in the previous paragraph, that if anything, AzhvAr praises BhagavAn's Supremacy, and feels that he is at too low a level to even think of attaining BhagavAn. So, SrI UV notes that we have to 'infer' the reference to BhagavAn's sauSIlya guNam sung in this pASuram, (since it is not directly evident). He says that the sauSIlya guNam is inferred by the realization that on the one hand, His Supremacy is such that AzhvAr feels that he is at too low a level to even think of attaining Him (aDiyEn kANbAn alaRRuvan idanin mikkOr ayarvu uNDE), but then BhagavAn's sauSIlyam is such that He brings Himself down to the low level so that AzhvAr can still approach Him (Arkkum aRidal ariyAnai aDiyEn kANban alaRRuvan).
+
+SrI Ve'nkaTESAcArya's brief interpretation of svAmi DeSikan's words 'aSesha IkshaNa vishayatayA' – 'ellArkkum kANa vENDum vishayam AgaiyAlum' – Because He is the goal of attainment of everyone - does not provide an easier understanding of the sauSIlya guNam that is to be conveyed. SrI PBA's explanation is – 'aDiyEn kANbAn alaRRuvan' - 'nISanAna nAnum uTpaDa ellArum kANak kUDiyavan – He who can be realized by all, including me who is the lowliest among the lowly beings'. While this will support the sauSIlya guNam, this thought is not directly reflected in the pASuram, as SrI UV points out.
+
+In the pASuram, there is reference to BhagavAn as 'KaNNan'. SrImad TirukkuDandai ANDavan explains 'KaNNan' as 'One who was a sulabhan for the gopa-s and the gopi-s – the cowherds and the cowherdesses". The word 'KaNNan' has the literal meaning "One who has eyes" as given in the dictionary. [[P161]] When applied to BhagavAn, this word should be meditated as "One with eyes that are full of compassion; One who removes the sins of all on whom His eyes fall". The reference to the name of emperumAn as 'KaNNan' by AzhvAr in this pASuram certainly reflects His sauSIlya guNam. If we take the meaning for svAmi DeSikan's phrase 'aSesha IkshaNa vishayatayA' as "One for whom everything without exception is the object of His kaTAksham", then the sausIlya guNam is evident.
 </details>
 </details>

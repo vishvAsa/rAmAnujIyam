@@ -1,7 +1,6 @@
 +++
 title = "०१ ऊनिल् वाऴुयिरे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२३ - ०१</summary>
 
 ऊऩिल्वाऴुयिरे नल्लैबोउऩ्ऩैप्पॆऱ्ऱु,  
@@ -247,5 +246,19 @@ And into Him dissolve like honey, milk, nectar and candy.
 \(i\) In this decad, where the Āḻvār gives vent to his joy of communion with the Lord, the one he was pining for, praise is first bestowed on his forward mind which had overtaken him in its flight to God, seeking the bliss of union with Him. This is like a prince, restored back to his lost kingdom by some one, thanking that person first. The word ‘Uyir’ (soul) in the original text, by implication, refers to the mind, the principal adjunct, stirring up one’s thoughts either way.
 
 \(ii\) The last line refers to the blend of all that is delicious and it can either be an admixture of all these delicacies or the mixture of like things only, (i.e.) honey with honey, milk with milk, nectar with nectar and so on.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऊऩिल् वाऴियिरे नल्लै पो उऩ्ऩैप्पॆऱ्ऱु  
+वाऩुळार् पॆरुमाऩ् मतुचूतऩॆऩ्ऩम्माऩ्  
+ताऩुम् याऩुमॆल्लाम् तऩ्ऩुळ्ळे कलन्तॊऴिन्तोम्  
+तेऩुम् पालुम् नॆय्युम् कऩ्ऩलुम् अमुतुमॊत्ते.  
+
+Unil vAzh uyirE! nallai pO unnaip peRRu vAnuLAr perumAn madhusUdan en ammAn tAnum yAnum ellAm tan uLLE kalandu ozhindOm tEnum pAlum neyyum kannalum amudum ottE.
+
+O my mind who has to live in this body of flesh! You have done very well; because of your help, I who was suffering from separation from my Lord who is the Destroyer of the asura by name maddu and who is the Lord of all nitya-s and mukta-s in shrI vaikuNTham, have now united with Him inseparably with the resultant sweetness reflecting that of honey, milk, ghee, sugar, nectar, and everything else all at once.
+
+SvAmi deshikan describes the anubhavam from this pAsuram with the words 'citra AsvAda anubhUtim' - (citra - variegated, diversified; AsvAdaH - taste; anubhUti = anubhavam, experience) - One who gives all the diverse pleasant tastes through His union. AzhvAr is describing that this experience of his is the same as what the nitya-sUris and muktajIva-s have of Him - by his reference to BhagavAn as vAn uLAr perumAn; he also points out that BhagavAn also removes all the impediments that the jIva in this world may encounter in having such an experience - by his reference to BhagavAn as 'madhusUdan en ammAn' - Destroyer of the asura or evils. 'en ammAn tAnum yAnum' brings out the sheSha-sheShI bhAvam or the eternal Master-servant relationship between emperumAn and ourselves. Also to be enjoyed is the idea that because union with Him gives all the rasam-s without exception, there is nothing more left to be desired in this world.
 </details>
 </details>

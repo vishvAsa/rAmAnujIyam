@@ -1,7 +1,6 @@
 +++
 title = "०४ तानोरुरुव् तनिवित्ताय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३८ - ०४</summary>
 
 ताऩो रुरुवे तऩिवित्ताय्त्  
@@ -287,5 +286,23 @@ This introduction is the continuation of content part of the previous stanza. As
 \(i\) The Lord is at once the *Material* (Upādāna) cause, *Operative* (nimitta) cause and *Instrumental or efficient* (Sahakāri) cause of Creation.
 
 \(ii\) This is the key word for this stanza. The Master has come to reclaim His property (the Āḻvār) and He shall not be a party to its slipping through the fingers.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ताऩोर् उरुवे तऩिवित्ताय्त् तऩ्ऩिल् मुमूवर् मुतलाय  
+वाऩोर् पलरुम् मुऩिवरुम् मऱ्ऱुम् मऱ्ऱुम् मुऱ्ऱुमाय्  
+ताऩोर् पॆरुनीर् तऩ्ऩुळ्ळे तोऱ्ऱि अतऩुळ् कण्वळरुम्  
+वाऩोर् पॆरुमाऩ् मामायऩ् वैकुन्तऩ् ऎम् पॆरुमाऩे.  
+
+tAn Or uruvE tani vittAi tannil mUvar mudalAya vAnOr palarum munivarum maRRum maRRum muRRumAi tAn Or peru nIr tannuLLE tORRi adanuL kaN vaLarum vAnOr perumAn mA-mAyan vaikundan en perumAnE.
+
+emperumAn remains unchanging even though He is the Material Cause of all that exists; He is the antaryAmI of the tri-mUrti-s, all the deva-s, all the sages, all the moving and non-moving things, without exception. He created a great Ocean in Himself and is lying down in that Ocean in His yoga nidrA. This Lord of all gods, who is beyond all comprehension in His leelA, is my very own Lord.
+
+The thought to be enjoyed here is that BhagavAn, on the one hand, is the Supreme Lord who is the Material Cause, the Instrumental Cause, and Supporting Cause for everything; however, He does not undergo even the slightest change in he process; and He is the antaryAmI of everything that [[P154]] exists, and is responsible for their functioning. This Supreme Being, out of His extreme compassion, lies down in the Milky Ocean, only thinking about all the different ways of sustaining all His creation. It is because of His utmost sauSIlyam, that He has come down from SrI vaikuNTham, and is within easy access to the deva-s whenever they need protection. He is none other than the Lord above all the gods, the Lord of the nitya sUri-s, the Lord of SrI vaikuNTham, and AzhvAr declares, "He is my own Lord – en perumAnE". The "en" brings out the sauSIlyam. svAmi DeSikan expresses this aspect of His sauSIlyam through the words "savidha Sayanatah" – "tAnOr peru nIr tan uLLE tORRi adanuL kaN vaLarum". 'savidha' means 'proximate, nearby'. BhagavAn, the Supreme Lord of all, gives up SrI vaikuNTham, and is reclining in the Milky Ocean to be within easy reach of the deva-s as and when they need His protection.
+
+SrI UV comments that the words 'peru nIr tan uLLE' can be taken to refer to divya kshetra-s such as SrI ra'ngam, where PerumAL has taken His arcA form and is reclining on a sand hill in the river kAvEri, just to be within easy access of all of us.
+
+Thus, out of His sauSIlyam, He chose to recline in the Milky Ocean to be within easy reach of the deva-s, and in divya kshetram-s such as tiru ara'ngam, to be within ease reach of the likes of us. – savidha Sayanatah.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ ऎन्दैयेयॆन्ऱुम् ऎम्बॆरुमानॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९६ - ०७</summary>
 
 ऎन्दैयेयॆऩ्ऱु मॆम्बॆरुमाऩॆऩ्ऱुम्,  
@@ -229,5 +228,19 @@ Nammāḻvār, as he previously feared, at present became in reality now[^1_10_4
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Scriptures warn that one shall not utter anything ominous (inauspicious), Jest it should actually come to pass. In the fourth stanza of this decad, the Āḻvār, while exhorting his mind, apprehended the frightful possibility of his moving away from the Lord, haunted by his own lowliness. And here we find him suffering from that obsession again and so soon!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎन्तैये ऎऩ्ऱुम् ऎम्पॆरुमाऩॆऩ्ऱुम्,  
+[[P246]] चिन्तैयुळ् वैप्पऩ् चॊल्लुवऩ् पावियेऩ्  
+ऎन्तै ऎम्पॆरुमाऩ् ऎऩ्ऱु वाऩवर्  
+चिन्तैयुळ् वैत्तुच् चॊल्लुम् चॆल्वऩैये.  
+
+endaiyE enRum em perumAn enRum SindaiyuL vaippan Solluvan pAviyEn endai em perumAn enRu vAnavar SindaiyuL vaittuc collum SelvanaiyE.
+
+"VAnavar endai em perumAn enRu SindaiyuL vaittuc collum Selvanai, pAviyEn endaiyE enRum em perumAn enRum SindaiyuL vaippavan Solluvan - The same Lord whom the nitya sUri-s call their Father and Master and are meditate on in their minds, is being called by me as "my Father" and "my Master", and is being meditated upon by me also and sung about, though I am a lowly sinner myself." svAmi DeSikan captures the essence of this pASuram through the words - cintA stutyAdi lakshyam - He who will be visible through the thoughts and praises of the bound souls in this world at the same level that He is accessible to the nitya sUri-s of SrI vaikuNTham -. vallavarAna vAnavarin cintnaikkum stutikkum pOla nam cintA stutikkum vishayamAginRavanai. In other words, He is easily accessible to the mind and thought of the true devotee, irrespective of whether it is nitya sUri or a bound soul. SrI UV prefers the pATham - nIca stutyAdi lakshyam - He who is recognized by the praise and worship of even the lowly people, to the same extent that He is accessible to the nitya sUri-s of SrI vaikuNTham.
+
+In this pASuram, AzhvAr sings the saulabhyam (easy accessibility) of the Lord of the nitya sUri-s, towards even the lowliest of bound souls of this world. The nitya sUri-s who are equal to BhagavAn in most respects, and who can't be separated from Him even for a moment, feel free to address Him as 'Our Father', 'Our Lord', etc., and that is a reflection of His unlimited aiSvaryam - [[P247]] wealth. AzhvAr notes that this greatness of His extends to the level that He gladly gives the same level of liberty of closeness to the lowliest of the bound souls of this world as well.
 </details>
 </details>

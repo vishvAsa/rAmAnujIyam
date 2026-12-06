@@ -1,7 +1,6 @@
 +++
 title = "०४ याऋमोर् निलैमैयनॆन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१६ - ०४</summary>
 
 यारुमोर् निलैमैय ऩॆऩवऱि वरिय वॆम्बॆरुमाऩ्,  
@@ -262,5 +261,19 @@ Nammāḻvār glorified the Lord’s avatāra in the previous verse as, ‘who i
 पेरुहोगुरुवनु नुळदि यरिदिलै पिणक्के ॥
 
 **ता॥** नम्म स्वामियाद भगवनु अनेक-सहस्र-नाम-रूपगळुळ्ळवनु, इवनन्नु अनाश्रितराद नास्तिकरु (भक्तियिल्लदवरु) ऎष्टु [[शास गळन्नु|शास्त्रगळन्नु]] ओदि ज्ञानाधिकरागिद्दरू वस्तुतः तिळियलाररु; आश्रितराद आस्तिकरु (भक्तियुळ्ळवरु) ऎन्तह शास्त्र-ज्ञान-रहितरागिद्दरू तिळियबल्लरु, आदुदरिन्द [[भगवननिगॆ|भगवन्तनिगॆ]] नाम-रूपगळिल्लवे इल्लवॆन्दु हेळुव नास्तिकरिगू, नाम-रूपगळिद्दे इवॆयॆन्दु हेळुव आस्तिकरिगू परस्पर-विवादवु नित्यवागि इद्दे इदॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+यारुम् ओर् निलैमैयऩॆऩ अऱिवरिय ऎम्पॆरुमाऩ्  
+यारुम् ओर् निलैमैयऩॆऩ अऱिवॆळिय ऎम्पॆरुमाऩ्  
+पेरुम् ओरायिरम् पिऱपल उटैय ऎम्पॆरुमाऩ्  
+पेरुम् ओर् उरुवमुम् उळतिल्लै इलतिल्लै पिणक्के.  
+
+[[P99]] yArum Or nilaimaiyan ena aRivariya emperumAn yArum Or nilaimaiyan ena aRiveLiya emperumAn pErum Or Ayiram piRa pala uDaiya emperumAn pErum Or uruvamum uLadillai iladillai piNakkE.
+
+"He is One whose greatness is beyond realization by those who are opposed to Him, and He is also One whose greatness is easily realized by His devotees; for those devoid of devotion to Him, it is a matter of constant argument whether our emperumAn has in fact infinite guNa-s and nAma-s to be praised, or He is One who is devoid of forms and names".
+
+svAmi DeSikan captures the main guNa from this pASuram through the phrase "nata su-gamatayA" - He who is easily accessed by those who prostrate to Him - yArum Or nilaimaiyan ena aRiveLiya emperumAn. "Or nilaimaiyan" emphasizes that He gives the unique ease of accessibility to all His devotees without any distinction. His svarUpam and nature could be easily understood by a monkey (HanumAn), a cowherd woman (YaSodA), a huntress ( SabarI), etc. This same idea is conveyed by ALavandAr - "namo namo vA'ng-manasAtiIbhUmaye namo namo vA'ngmanasaika bhUmaye"- You are not accessible either through words or through thought to those who try to comprehend You by their own efforts, while You are easily accessible through words and through thought to those to whom You wish to reveal Yourself". What is it that the devotee easily realizes - It is the realization that BhagavAn is One who is endowed with infinite kalyANa guNa-s, and who takes countless incarnations each with its own divine form.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ आयर् कॊऴुन्दाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५९ - ०३</summary>
 
 आयर् कॊऴुन्दा यवराल् पुडैयुण्णुम्,  
@@ -253,5 +252,21 @@ Nammāḻvār, in the first stanza abused the kevalars, who are all after the se
 \(i\) Speaking about Gopālakṛṣṇa, in the last song, the Āḻvār had before him the entire panorama of His mysterious deeds and by merely meditating on them, he got all his accumulated nescience, born of age-long material contacts, eradicated in *toto*, root and branch.
 
 \(ii\) In the by-gone days, the Devas got nectar subject to various conditions. Even so, it is by no means comparable to the Āḻvār’s uninhibited and unrestricted Divine experience, drinking deep of that pure nectar which cleansed him thoroughly and rooted out his age-long sins sheathed in ignorance.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आयर् कॊऴुन्ताय् अवराल् पुटैयुण्णुम्  
+मायप्पिराऩै ऎऩ् माणिक्कच्चोतियै  
+तूय अमुतै परुकिप् परुकि, ऎऩ्  
+मायप्पिऱवि मयर्वऱुत्तेऩे.  
+
+Ayar kozhundAi avarAl puDai uNNum mAyap pirAnai en mANikkac cOdiyai tUya amudaip parugip parugi, en mAyap piRavi mayarvaRuttEnE.
+
+"Being a child of the cowherds clan, He got beaten up by those cowherds for stealing butter; He provides wonderful help and support to everyone (He is full of wonderful leelA-s); He is my Shining Light, and one who has a wonderful brilliant form; He is the unblemished and insatiable Nectar; By enjoying Him constantly, I have got rid of all the ignorance accumulated over all my countless births."
+
+In this pASuram, AzhvAr declares that the continuous thought of emperumAn automatically removes the sorrows resulting from samsAra. SrImad TirukkuDandai ANDavan comments that this Nectar is something that can be enjoyed without any niyamam – there are no constraints or requirements of any [[P192]] kind to enjoy Him and think of Him and His leelA-s. There is no kAla niyamam, deSa niyamam or daSA niyamam (no constraint of time, place, state, or any other constraint). The sorrow that is removed is the ignorance about the bodysoul relationship, the desire for materialistic benefits, the ignorance of our eternal relationship with Him as that of the Seshan to the SeshI or the servant to the Lord, etc.; the benefit is the realization of the true nature of our eternal subservience to Him, and the realization that He is both the means and the end to be attained.
+
+svAmi DeSikan captures the essence of this pASuram through the phrase "nitya bhogya amRtasya" – Because He is the eternal and insatiable Nectar to be enjoyed (recall 'sevanam svAdu' at the tiruvAimozhi level) – tUya amudaip parugip parugi en mAyap piRavi mayarvu aRuttEnE. He is not just the Nectar that gives long life to the deva-s, but also the Nectar that destroys the ignorance of the jIva-s and their bondage to samsAra in this world. SrI UV points out that AzhvAr is singing BhagavAn's sarva-rasatvam (enjoyable in all aspects) in this pASuram – kozhundu (saundaryam or beauty), puDai uNDu (sauSIlyam or His ability to mix with everyone at their level), pirAn (vAtsalyam or His attachment to His children – the jIva-s like that of the mother cow to its calves), en mANikkac cOdi (aujvalyam – His eternal effulgence), etc. SrI PBA adds saulabhyam and ASrita pAratantRyam – His ease of attainability and His becoming subservient to His devotees (avarAl puDai uNNum mAyap pirAn). Every word of every pASuram – not just this pASuram, is full of Nectar.
 </details>
 </details>

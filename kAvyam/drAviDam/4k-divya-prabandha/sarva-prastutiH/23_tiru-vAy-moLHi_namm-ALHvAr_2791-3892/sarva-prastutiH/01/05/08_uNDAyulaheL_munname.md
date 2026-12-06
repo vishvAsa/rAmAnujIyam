@@ -1,7 +1,6 @@
 +++
 title = "०८ उण्डायुलहेळ् मुन्नमे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४२ - ०८</summary>
 
 उण्डा युलगेऴ् मुऩ्ऩमे,  
@@ -270,5 +269,25 @@ At that time, I thought that, there would be some remnant in my stomach. So, you
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 We are indeed under a deep debt of gratitude to those intellectual stalwarts, our great *Pūrvācāryas*, which we can hardly repay. Look at how they have delved in and unfolded the genesis of this song, from the way it has been worded. The Lord was bent upon having a rapport with the Āḻvār and hit upon a plan which would work well and bring round the Āḻvār, shaking off his inferiority complex. There ensued a dialogue wherein the Lord wanted to elicit from the Āḻvār the purpose of His having come down to Gokul, as a cowherd and gobbled up all the available butter. When the Āḻvār pleaded ignorance, the Lord Himself gave out that it was just an antidote against the ill-effects of the mud, if any, still sticking inside His stomach, which had once kept all the seven worlds within and thrown them out after some time. The Āḻvār could hardly swallow such a fantastic explanation, firstly, because of the heavy time-lag between the two events and secondly, because there was no reason why He should have appropriated to Himself all the butter produced in that pastoral village, if it was to be a mere medicine. The Āḻvār opined that the Lord ate up avidly all that butter because it was produced by the loving hands of His devotees, a produce which He coveted very much and would not mind taking even stealthily, when not given for the asking. Precisely here, the Āḻvār fell into the Lord’s trap. The Lord was quick to point out that the Āḻvār was dear to Him for the same reason and, by trying to keep aloof from Him, he would only join the rank and file of those who tried to keep the butter from Him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उण्टाय् उलकेऴ् मुऩ्ऩमे उमिऴ्न्तु मायैयाल् पुक्कु  
+उण्टाय् वॆण्णॆय् चिऱुमऩिचर् उवलै आक्कै निलैयॆय्ति  
+मण्ताऩ् चोर्न्ततुण्टेलुम् मऩिचर्क्काकुम् पीर् चिऱितुम्  
+अण्टा वण्णम् मण्करैय नॆय्यवूण् मरुन्तो मायोऩे!  
+
+uNDAi ulagu Ezh munnamE umizhndu mAyaiyAl pukku uNDAi veNNai SiRu maniSar uvalai Akkai nilai eidi maN tAn SOrndadu uNDElum maniSarkAgum pIr SiRidum aNDA vaNNam maN karaiya nei UN marundO mAyOnE!
+
+mAyOnE! munnamE Ezh ulagu uNDAi; umizhndu, SiRu maniSar uvalai Akkai nilai eidi, pukku, mAyaiyAl maniSarkkAgum pIr SiRidum aNDA vaNNam veNNai uNDAi; maN tAn SOrndadu uNDElum, maN karaiya nei UN marundO! – Oh Lord of many wonders! Even before praLaya, you swallowed all the worlds and kept them in Your stomach; then as You created the worlds of jIva-s with their bodies according to their karma-s, You also took birth in their midst with a body apparently similar to theirs, and as if to prove that, You swallowed all the butter without leaving even a trace for anyone else. Is it because You considered the butter to be the medicine for any clay left over in Your stomach when You had swallowed all the worlds!
+
+[[P162]] svAmi DeSikan captures the rasam in this pASuram through the words 'bhakta vastu prasakteh' – "He who is extremely attached to things belonging to His devotees"
+
+(prasakti means devotion, attachment, addiction).
+
+SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as "ASritar ugaNda dravyaika dhArakan AgaiyAlum – Because BhagavAn supports Himself purely from the objects that are liked by His devotees. SrI UV comments that His devotees themselves are His vastu-s – His belongings, and He is very much attached to them, and therefore He is 'bhakta-vastu prasaktan' – 'bhaktargaLagiRa tan vastuvilE adhika prItiyinAlE…' AzhvAr enjoys this 'bhakta vastu prasakti' of BhagavAn – His liking for objects that are liked by His devotee, beautifully by noting that BhagavAn ate all the butter without leaving even a trace for anyone – maniSarkkAgum pIr SiRidum aNDA vaNNam veNNai uNDAi". AzhvAr wonders aloud: "Did You swallow the huge quantity of butter just to cure Yourself of any stomach ailment from the left-over clay when You had swallowed all the seven worlds before praLaya, and then spat them out! But then again, You swallowed the worlds before pralayam, and now You are swallowing the butter when You are devakI putran. So the reason that it is for medicinal purposes is not true. It is also not because of hunger, since You can eat the whole world when You wish, and so You didn't have to eat the butter from the gopis' houses. You swallowed the butter only because You love anything belonging to Your devotee, and also because You wanted to move intimately with them and be blamed and rebuked by them – all because of Your sauSIlyam. The gopi-s for their part wanted You to come and steal their butter, and that is why they sang very loudly as they were churning the butter"
+
+SrImad TirukkuDandai ANDavan comments that BhagavAn just cannot remain without associating with His devotees – bhakta prasaktan. His prasakti is so intense that He does not even leave a minute particle of the butter for the devotee – pIr SiRidum aNDA vaNNam.
 </details>
 </details>

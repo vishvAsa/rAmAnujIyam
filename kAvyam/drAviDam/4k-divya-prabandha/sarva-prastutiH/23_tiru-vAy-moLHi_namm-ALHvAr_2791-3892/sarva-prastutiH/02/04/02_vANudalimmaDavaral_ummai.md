@@ -1,7 +1,6 @@
 +++
 title = "०२ वाणुदलिम्मडवरल्, उम्मै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३५ - ०२</summary>
 
 वाणुदलिम्मडवरल्, उम्मैक्  
@@ -241,5 +240,17 @@ The Lord retorts saying,
 > impediments to the realisation of her desire are heavier still”.
 
 But then, the mother is not prepared to swallow this. She asks Him “For one who smote the thousand arms of the mighty Bāṇāsura, is it at all difficult to cut out these impediments?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P53]] वाणुतल् इम्मटवरल् उम्मैक्  
+काणुमाचैयुळ् नैकिऩ्ऱाळ्, विऱल्  
+वाणायिरन्तोळ् तुणित्तीर्, उम्मैक्  
+काणनीर् इरक्कमिलीरे.  
+
+vAL nudal im-maDavaral ummaik kANum Asaiyil naiginRAL, viRal vANan Ayiram tOL tunittIr, ummaik kANa nIr irakkam ilIrE.
+
+This young girl with the bright forehead is becoming weaker because of her unfulfilled but steadfast desire to attain You; but You, one who severed almost all the shoulders of bANAsuran with your divine discus, are not blessing her with Your appearance. SvAmi deshikan captures the guNam sung in this pAsuram through the words - 'kShapita vipad uShA vallabham' (kShapita - to throw, send, cast. vipad - calamity, distress, misfortune) - vANan Ayiram tOL tuNittIr - He who removed the distress of aniruddhan, who was dear to bANAsuran's daughter by name uShA (vANAsuranuDaiya magaLAna uShaikku vallabhanAna aniruddhAzhvAruDaiya Apattaip pOkkinavan - shrI PBA). The reference is to the well-known incident where Lord KR^iShNa rescued His grandson aniruddhan who had been imprisoned by bANAsuran who did not approve of his daughter's relationship with aniruddhan. One inner meaning revealed in shrI PBA's vyAkhyAnam for this pAsuram is that BhagavAn will remove all obstacles that a devotee may encounter in attaining Him, just as He removed the thousand shoulders of bANAsuran who was an obstacle to aniruddhan in living a happy life with uShA, bANAsuran's daughter. shrI sAkShAt svAmi explains the word 'nIr' in the pAsuram as 'One who is a sulabhan to those who are attached to Him’ (anukUlargaLukku sulabharAga prasiddhamAna nIr).
 </details>
 </details>

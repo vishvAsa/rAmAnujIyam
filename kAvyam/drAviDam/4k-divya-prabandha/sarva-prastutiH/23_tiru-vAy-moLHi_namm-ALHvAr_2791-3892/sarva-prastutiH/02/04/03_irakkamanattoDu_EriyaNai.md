@@ -1,7 +1,6 @@
 +++
 title = "०३ इरक्कमनत्तोडु ऎरियणै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९३६ - ०३</summary>
 
 इरक्कमऩत्तो टॆरियणै,  
@@ -234,6 +233,18 @@ Oh, what can I do for her?
 > grace. I daresay you who did so much for Sītā, will not lay yourself
 > open to the charge of cruel partiality and terrible discrimination by
 > not coming to my daughter’s aid, at once.”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इरक्कमऩत्तोटु ऎरियणै  
+अरक्कुम् मॆऴुकु मॊक्कुमिवळ्  
+इरक्कमॆऴीर् इतऱ्कॆऩ् चॆय्केऩ्  
+अरक्कऩ् इलङ्कै चॆऱ्ऱीरुक्के.  
+
+[[P54]] irakka manattODu eriyaNai arakkum mezhugum okkum ivaL irakkam ezhIr idarkku en seigEn arakkan ila'ngai seRRIrukkE.
+
+This daughter of mine is in extreme distress. Earlier, she resembled the hardened lacquer slowly melting, and now resembles the fast-melting wax held near the fire. But You continue without any sympathy towards her condition. What is there that I can do to deal with You, who destroyed the city of shrI la'nka that was ruled by the rAkShasa by name rAvaNa? In this third pAsuram of this tiruvAimozhi, AzhvAr makes one more well-known reference to BhagavAn's guNam of His 'vyakta kIrti' of 'vyasana nirasanam' or His well-established trait of removing the distress of His devotees, the instance of His destroying rAvaNa who was causing unbearable distress to the sages and other devotees of the Lord. SvAmi deshikan captures the trait of BhagavAn sung in this pAsuram with the words 'kShipta la'nkam' - arakkan ila'nkai seRRIrukku' - One who destroyed la'nkA of rAvaNa. (kShipta - eliminating). BhagavAn not only did not stop with eliminating rAvaNa, but He eliminated all the bad rAkShasa-s in lan'ka (ila'nkai seRRIrukku, not just 'arakkan seRRIrukku'). - such is the extent of His concern for the protection of His devotees.
 </details>
 </details>
 

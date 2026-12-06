@@ -1,7 +1,6 @@
 +++
 title = "०९ शङ्गुशक्करम्, अङ्गैयिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७६ - ०९</summary>
 
 सङ्गु सक्करम्, अङ्गैयिल् कॊण्डाऩ्,  
@@ -217,5 +216,17 @@ Nammāḻvār in this stanza says, ‘when the Lord Śrīman Nārāyaṇa takes 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord who thus incarnates, for my sake, through different gates of birth, always bears the inseparable Conch and Discus, like unto the potion carried by some to entice people. These may, however, be visible only to some Godly souls and not all. The Lord’s descent could be likened to the Earthly Kings moving round their cities during nights, disguised in black clothes, to study men and matters at first hand, and locate miscreants operating under cover of darkness. The security forces or bodyguards also keep stirring about during those occasions, suitably masked, ready at hand, in an emergency call from the King. The Conch and Discus and other intimate attendants of the Lord, likewise, keep Him company during the Avatāras.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चङ्कुचक्करम् अङ्कैयिल्कॊण्टाऩ्  
+ऎङ्कुम् ताऩायनङ्कळ् नातऩे.  
+
+Sa'ngu cakkaram am kaiyil koNDAn [[P214]] e'ngum tAnAya na'ngaL nAthanE.
+
+"e'ngum tAnAya na'ngaL nAthan am kaiyil Sa'ngu cakkaram koNDAn – Our Lord takes incarnations among all kinds of species, and His prowess is always part of Him, as evidenced by the Sa'nkha and cakra in His hands in all these incarnations."
+
+svAmi DeSikan describes the bhagavad guNam sung in this pASuram with the words 'svAyudhArUDha hasteh' – He who has the Sa'nkha and cakra in His hands always ready for the protection of the devotees'. SrI UV brings out the Arjava guNam sung here by pointing out that BhagavAn has the conch and the cakra in His hands, just because protection is what the devotees expect from Him – He acts consistent with the devotees' wishes. Ideally, He does not need any weapons for anything, since He can achieve all that He wants by His mere sa'nkalpam or wish. SrI UV also points out alternate pATham-s for svAmi DeSikan's description here – sva AyudhArUdha haste' or 'su-AyudhArUDha haste' – His own weapons in His divine hands, or beautiful weapons in His divine hands.
 </details>
 </details>

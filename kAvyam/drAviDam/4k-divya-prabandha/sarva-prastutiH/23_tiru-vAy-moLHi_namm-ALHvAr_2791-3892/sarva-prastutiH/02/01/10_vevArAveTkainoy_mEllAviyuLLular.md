@@ -1,7 +1,6 @@
 +++
 title = "१० वेवारावेट्कैनोय् मॆल्लावियुळ्ळुलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१० - १०</summary>
 
 वेवारावेट्कैनोय् मॆल्लावियुळ्ळुलर्त्त,  
@@ -236,5 +235,21 @@ Have badly dried up, pray, henceforth leave us not.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Seeing the Āḻvār’s pangs of separation from Him, the Lord approaches the Āḻvār, shedding His cool grace. Thereupon, the Lord is told by the Āḻvār that his tender soul, already worn out and emaciated due to its separation from the Lord, thaws down still further in contemplation of His wondrous deeds anti glorious traits. The Āḻvār also fervently prays to the Lord, not to forsake him any more.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वेवारावेट्कै नोय् मॆल्लावियुळ्ळुलर्त्त  
+ऒवातिराप्पकल् उऩ्पाले वीऴ्त्तॊऴिन्ताय्  
+[[P19]] मावाय्पिळन्तु मरुतिटैपोय् मण्णळन्त  
+मूवामुतल्वा इऩियॆम्मैच् चोरेले.  
+
+vEvArA vETkai nOi mel Avi uL ulartta OvAdu irAp pagal unpAlE vIzhttu ozhindAi mA vAi piLandu marudiDai pOi maN aLanda mUvA mudalvA! ini emmaic cOrElE.
+
+mA vAi piLandu marudi iDai pOi maN aLanda mUvA mudalvA! vEvu ArA vETkai nOi mel Avi uL ulartta OvAdu irAp pagal unpAlE vIzhttu ozhindAi; ini emmaic cOrEl – Oh Lord, Who is Creator of all and for whom there is no end! You are One who destroyed the asuran by name keshi who came in the form of the horse by splitting open his mouth, pulled down the two maruda trees by going between them as a child, and measured all the three worlds with your steps in Your trivikrama incarnation. You have let the inside of my delicate soul also be scorched by the disease of love to You, and You are now resting after having pushed me day and night to Your feet even after that. At least now, pray don't give up on me.
+
+This pAsuram is interpreted as one in which BhagavAn, unable to bear the suffering that AzhvAr is going through, has appeared in person to AzhvAr, and is being directly address by him - 'mUvA mudalvA!', and 'ini emmaic cOrElE!'. Thus, unlike in previous pAsuram-s of this tiruvAimozhi where AzhvAr was addressing external objects that he felt were suffering exactly like him, now he is addressing BhagavAn, and pleading with Him never to go away from him ever again. The guNam of BhagavAn that he is singing about in this pAsuram is His retaining the devotee under His feet without interruption through His countless acts that endear Him to His devotee - acts such as His destroying the asura by name keshi, His childhood act of pulling down the two maruda trees that stood side by side, His incarnations such as the trivikrama incarnation, etc. By all these acts of His, He endears His devotee to Himself such that the devotee cannot bear to live without Him even for a moment.
+
+svAmi deshikan has captures the guNa sung in this pAsuram as 'Avarjanam' (AvarjanAbhyAm), which means 'attracting, overcoming, victory; to bring down'. The words in the pAsuram that reflect this guNam are 'mA vAi piLandu marudiDai pOi maN aLanda mUvA! mudalvA'. shrI Ve'nkaTeshAcArya explains svAmi deshikan's words as 'maRandu pizhaikka oNNAda padi virodhi nirasanAdi vashIkaraNa ceShTita'ngaLai uDaiyavan AgaiyAlum' - He who performs wondrous acts such as the slaying of the asura by name keshi, the felling down of the two huge maruda trees even when He was a child 'crawling on all fours', His trivikrama incarnation, etc. - acts that are of a nature that the devotees will not be able to forget them and still continue to carry on with their lives even for a moment. He subjugates His devotees to His great kalyANa guNa-s and His wonderful acts, and thus conquers them over as His eternal devotees.
 </details>
 </details>

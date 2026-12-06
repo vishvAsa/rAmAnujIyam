@@ -1,7 +1,6 @@
 +++
 title = "०६ पिरान् पॆरुनिलङ्केण्डवन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६२ - ०६</summary>
 
 पिराऩ्पॆरुनिलङ् गीण्डवऩ्, पिऩ्ऩुम्  
@@ -269,5 +268,17 @@ Nammāḻvār, in his previous stanza averred, ‘now I wouldn’t leave the Lor
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is the Āḻvār’s reply to a question supposed to have been put to him as to what he would do, in case the Lord forsook him once again. The Āḻvār rules out such a contingency, seeing that the Lord is a self-less Benefactor like Sandal paste, flower, southerly breeze and the Moon, catering to the happiness of others, seeking nothing in return. Surely, the Āḻvār would not be a willing party to the separation and he just can’t survive in such an eventuality. As a matter of fact, the Āḻvār cannot bring himself to believe that the Lord would at all leave him and go without his permission. Did He not, as Śrī Rāma, go even to the extent of clearing up the misgivings in the mind of Sugrīva about His ability to vanquish Vāli and infusing the requisite confidence? Could such a one desert the Āḻvār, who has firm faith in Him?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पिराऩ् पॆरुनिलङ्कीण्टवऩ् पिऩ्ऩुम्  
+विराय् मलर्त्तुऴाय् वेय्न्तमुटियऩ्  
+मरामरम् ऎय्त मायवऩ् ऎऩ्ऩुळ्  
+इराऩॆऩिल् पिऩ्ऩैयाऩॊट्टुवेऩो.  
+
+pirAn peru nilam kINDavan pinnum virAi malart tuzhAi vEinda muDiyan marAmaram eida mAyavan ennuL irAn enil pinnai yAn oTTuvEnO.
+
+"pinnum virAi(virai) malar tuzhAi vEynda muDiyan, peru nilam kINDavan, marAmaram eida mAyavan, pirAn, ennuL irAn enil pinnai yAn oTTuvEno? – If my emperumAn - who wears the flower garland made of the fragrant tuLasi leaves on His crown, retrieved the Earth from the depth of the ocean in His VarAha incarnation, has to His credit amazing acts such as piercing the seven dense and strong trees with just one arrow, and One who is ever helpful to His devotees (pirAn) – if He does not stay in my mind always, then will I continue to live this life? There is no way that I will agree to His leaving me." svAmi DeSikan captures the gist of this pASuram through the words 'dus-tyaja [[P196]] sva anubhUteh' - One who gives us the experience of Himself such that it is impossible to give Him up after having experienced Him (anubhUti means anubhavam – experience; tyaj – to give up; dus-tyaja – impossible to give up); - ennuL irAn enil pinnai yAn oTTuvEno? "I will not let Him go, and He cannot go without my consent since He is 'pirAn' – One who is dedicated only for others". The examples that AzhvAr gives in this pASuram that support His acts that endear Him as 'pirAn' to the devotees are His retrieving the Earth that had been taken into the depth of the ocean by a demon, and the act of His 'proving' to sugrIvan that He can help sugrIvan against vAli, by piercing the seven sAla trees with one arrow. PurvAcArya-s point out that He, with His beautifully decorated tirumEni with the fragrant tuLasi garlands etc., did not mind that He would be covered with the moss etc., and went into the depths of the ocean to retrieve Earth from the ocean just because of His nature of providing help. He did not have to 'prove' anything to sugrIvan, but still proved His strength to sugrIvan to make him feel that He is 'worthy' of sugrIvan's friendship. Just as he dug out bhUmi from the deep ocean, He digs out His devotee from the ocean of samsAra. Such are His acts by which He gives the experience of Himself to His devotees and makes it impossible for them to part with Him even if they want to – dus-tyaja sva anubhUteh.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ नम्बियैत्तॆन् कुऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९८ - ०९</summary>
 
 नम्बियैत्तॆऩ् कुऱुङ्गुडिनिऩ्ऱ, अच्  
@@ -231,5 +230,21 @@ When asked Nammāḻvār, ‘instead of being with the Lord Śrīman Nārāyaṇ
 \(i\) Asked whether he would not forget the Lord like the worldlings and go in pursuit of food and raiment, the Āḻvār says, he just does not know how and on what grounds he can forget the Lord. By exhibiting His exquisite charm in His Arcā form at Tirukkuṟuṅkuṭi (deep down, in Tamil Nadu), He enthralled the Āḻvār. How then could he forget Him? Could it be on the ground that He is not perfect, that He is not near at hand, that His form is not attractive, that He is not exalted, that He does not extend any benefits? No, none of these grounds will hold good, as could be seen from this stanza.
 
 \(ii\) The Lord, in His Arcā (Iconic) form in Tirukkuṟuṅkuṭi, is referred to as the perfect one in whom all the auspicious qualities converge in a perfect measure. No doubt, the qualities of saulabhya (easy accessibility), Sauśīlya (condescension), Vātsalya (tender solicitude) etc. are also displayed by the Lord in His ‘Para’ or transcendent form in the High Heavens. But, in that land of perfect bliss and perpetual splendour, these qualities can be hardly perceptible in such a marked degree as they are in this land of darkness, delusion and despair. There is all the difference between a light burning in broad day light and the one shining forth in a dark room. (Iṭu)
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नम्पियैत् तॆऩ् कुऱुङ्कुटिनिऩ्ऱ, अच्  
+चॆम्पॊऩे तिकऴुम् तिरुमुमूर्त्तियै  
+उम्पर् वाऩवर् आतियञ्चोतियै  
+ऎम्पिराऩै ऎऩ् चॊल्लि मऱप्पऩो?  
+
+nambiyai ten-kuRu'nkuDi ninRa ac- SemponE tigazhum tiru mUrtiyai umbar vAnavar Adi am-SOdiyai empirAnai en Solli maRappanO?
+
+"ten-kuRu'nkuDi ninRa nambiyai, ac-SemponE tigazhum tiru mUrtiyai, umbar vAnavar Adi am-SOdiyai, empirAnai, en Solli maRappan? - What flaw can I attribute to forget that great nambi (paripUrNan - One who is full in all respects) who resides in ten-kuRu'nkuDi, shines with the tirumEni that shines like freshly molten pure gold, is the cause of eternal joy for the nitya sUri-s, and keeps helping me always? None."
+
+One cannot find any excuse to forget Him - One cannot say that He is not full in all auspicious qualities - because He is; one cannot say that His tirumEni is not beautiful - because It is; one cannot say that He is too far away to access - because He stands right here in tirukkuRu'nkuDi and other places; one cannot say that He does not help His devotee - because He always does. So there is no justifiable reason one can conjure up to keep away from Him. [[P249]] ten kuRu'nkuDi ninRa tirumUrti (thanks: SrI Senthil)
+
+249 [[P250]] svAmi DeSikan expresses the gist of this pASuram with the words 'darSita arcam' - He who displays all His attributes to the people of this world by taking the arcA tirumEni such as in ten-kuRu'nkuDi - ten-kuRu'nkuDi ninRa ac- SemponE tigazhum tiru mUrtiyai.
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ अम्मानाय् प्पिन्नुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६९ - ०२</summary>
 
 अम्माऩाय्प् पिऩ्ऩुम्, ऎम्माण पुमाऩाऩ, 
@@ -215,5 +214,15 @@ Nammāḻvār, in this stanza explicates that, how the Lord descends from the ni
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Although specific mention has been made here of the Lord’s incarnation as Kṛṣṇa, there is also a broad reference to all His Avatāras as well, wherein He mixes with the worldlings with remarkable transparence, even as He does with the denizens in heaven.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अम्माऩाय्प्पिऩ्ऩुम् ऎम्माण्पुम् आऩाऩ्  
+वॆम्मावाय्कीण्ट चॆम्मा कण्णऩे.  
+
+ammAnAip pinnum em mANbum AnAn vem mA vAi kINDa SemmA kaNNanE.
+
+"ammAnAi vem mA vAi kINDa SemmA kaNNan, pinnum em mANbum AnAn – This Lord of mine not only intermingled with nitya sUri-s without distinction. but also took incarnations in leelA vibhUti in such forms as the beautiful broad lotus-colored red-eyes KaNNan, to destroy the evil keSi who came in the form of a horse, and at the same time to move intimately and without distinction with the people of this world (another demonstration of His Arjavam). His aiSvaryam expressed in His many incarnations is sung here." svAmi DeSikan conveys the gist of this pASuram through the words "svayam avatarati" – He takes incarnations Himself, in which He is not born like those who are born because of karma, but with His aiSvaryam completely undiminished, through His own free will, etc., for the protection of dharma and for the destruction of evil. In these incarnations, He moves with the devotees [[P209]] of this world with Arjavam, at their level without distinction. SrI PBA comments that through incarnations such as the KRshNa incarnation where He destroyed the asura in the form of a horse by tearing open his mouth, BhagavAn revealed His Rjutvam in His incarnations. SrI TirukkuDandai ANDavan notes that His beauty in His incarnations in more notable than in His nitya vibhUti – sa u SreyAn bhavati jAyamAnah.
 </details>
 </details>

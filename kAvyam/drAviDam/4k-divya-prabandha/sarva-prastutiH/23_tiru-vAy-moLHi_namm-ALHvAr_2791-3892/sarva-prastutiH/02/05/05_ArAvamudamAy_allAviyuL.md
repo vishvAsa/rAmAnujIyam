@@ -1,7 +1,6 @@
 +++
 title = "०५ आरावमुदमाय् अल्लावियुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४९ - ०५</summary>
 
 आरावमुदमा यल्लावियुळ्गलन्द,  
@@ -196,5 +195,21 @@ The necklace huge, waist band and all that.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār who was hitherto comparing the Lord’s lips to red, fruits and His eyes, hands and feet to the red lotus flower, has now a closer look at the Lord inside him and finds that the Lord is of matchless beauty and incomparable excellence and that the things hitherto compared with Him, stand nowhere. Then the Āḻvār beholds the vast array of jewels on the Lord’s person and starts enumerating them, only to give it up as impossible. The Lord’s crown, tall and majestic, proclaims His sovereignty over the entire Universe, comprising the two Vibhū is ‘Nitya Vibhūtī’ (Eternal Land) and the ‘Līlā Vibhūti’ (Sportive Universe).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आरावमुतमाय् अल्लावियुळ् कलन्त  
+कारार् करुमुकिल् पोल् ऎऩ्ऩम्माऩ् कण्णऩुक्कु  
+नेरावाय् चॆम्पवळम् कण्पातम् कै कमलम्  
+पेरार नीण्मुटि नाण् पिऩ्ऩुम् इऴैपलवे.  
+
+ArAvamudamAi al-AviyuL kalanda kArAr karu mugil pOl en ammAn kaNNanukku nErA vAi sempavaLam kaN pAdam kai kamalam pErAra nIN muDi nAN pinnum izhai palavE.
+
+The dark blue water-laden clouds don’t really stand anywhere in comparison to the divine darkblue tirumEni of My Lord KaNNan, nor do the deep red corals stand any comparison to His beautiful red lips; so also, the freshly blossomed red lotus does not stand any comparison to His beautiful eyes, hand and feet. Decorated with big and beautiful necklaces, the huge crown, the [[P70]] waistband, and other innumerable ornaments, my Lord is the Insatiable Nectar who still blessed me by intermingling with a lowly person like me.
+
+AzhvAr has been singing the beauty of BhagavAn’s beautiful red lips, His hands and His feet by comparing them to the freshly blossomed lotus flower in previous pAsuram-s. In the current pAsuram, he says that they are only poor comparisons to the beauty of His lips etc. - en ammAn kaNNanukku nErA.
+
+SvAmi deshikan describes the guNam revealed in this pAsuram as ‘nava ghana surasam’ – He who is like the fresh water-laden cloud ready to shower His blessings on all – kArAr karu mugil pOl en ammAn.
 </details>
 </details>

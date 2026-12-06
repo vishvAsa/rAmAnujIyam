@@ -1,7 +1,6 @@
 +++
 title = "०९ काक्कूमियल् विनन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२० - ०९</summary>
 
 काक्कुमियल्विऩऩ् कण्णबॆरुमाऩ्,  
@@ -197,5 +196,21 @@ Ticaimukaṉ (Brahmā), Intiraṉ and Vāṉavar (Devas) and their worlds (holy 
 \(i\) Lord Kṛṣṇa is Supreme, because He controls all the three functions of creation, sustentation and dissolution. It was to dispel the undesirable gloom and grant the coveted felicities that the Lord incarnated as Śri Kṛṣṇa.
 
 \(ii\) At the time of dissolution, one and all, without any exception, get inside Him. This is then followed by re-creation of the worlds and that way, the cyclic process goes on, epoch after epoch.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+काक्कुमियल्विऩऩ् कण्णपॆरुमाऩ्  
+चेर्क्कै चॆय्तु तऩ्ऩुन्तियुळ्ळे  
+वाय्त्त तिचैमुकऩ् इन्तिरऩ् वाऩवर्  
+आक्किऩाऩ् तॆय्व उलकुकळे.  
+
+kAkkum iyalvinan kaNNa perumAn sErkkai seidu tan undiyuLLE vAitta tisaimugan indiran vAnavar AkkinAn daiva ulagugaLE.
+
+[[P33]] kaNNa perumAn kAkkum iyalvinan serkkai seidu tan undiyuLLE vAitta tisaimugan indiran vAnavar deivam ulagugaL AkkinAn - BhagavAn who takes incarnations such as KaNNan, and has the function of protection of all as His very nature; is the same One who merges all beings within Himself at the time of praLaya, and also creates the likes of brahmA, indra, and all the other gods as part of the function of creation.
+
+SvAmi deshikan captures the gist of this pAsuram through the words 'rakShaNAya avatIrNam' - kAkkum iyalvinan kaNNa perumAn - He who takes incarnations such as KaNNan for the primary purpose of protection. Note that kaNNan says 'paritrANAya sAdhUnam vinAshAya ca duShkR^itAm' - 'For the protection of the good and the destruction of the evil'; the primary purpose of the incarnations is protection, and in order to achieve that, if He has to destroy, then He will. AzhvAr also says: 'sERkkai seidu AkkinAn' - He goes through samhAram - destruction - for the purpose of giving new bodies to the jIva-s.
+
+In the previous pAsuram, AzhvAr pointed out that BhagavAn in not only the Creator, but the Protector also - 'ellAp poruLum varuttitta mAyap pirAn' and 'kAkkum iyalvinarE'. In the current pAsuram, he points out that samhAram - destruction, is also because of Him - 'sErkkai seidu'; thus, BhagavAn is responsible for creation (AkkinAn), and samhAram or destruction (sErkkai), but He does these as an aid to Protection, which is His very nature and the primary purpose behind the creation and destruction (kAkkum iyalvinan). Because this is His nature, He protects all the jIva-s in His stomach at the time of praLaya, which is called ‘destruction’ or samhAram traditionally, but it is really protection. This ‘samhAram’ again, is a prelude to creation that is in the welfare of the jIva-s, by giving them another opportunity to attain Him by giving them a new body and all the comforts to enjoy, and is thus really protection in truth. The key point to note that it is our KaNNa PerumAn who takes different incarnations among us to offer protection to us, and He is the same One who performs the functions of destruction and creation through the agency of rudra and brahmA, but with the intent of Protection of all as the only goal. Thus, it is He who is sarveshvaran, who controls the sR^iShTi, sthiti, and samhAram of everything, with the welfare of all beings as His only interest. BhagavAn is the One who creates brahmA first from the brahmANDam that He creates from His navel, and then gives him the power to create all other things, and thus He is the true Creator through brahmA also. He is the One who creates the worlds of rudra and brahmA before they themselves are created, and He is the One who destroys the worlds of rudra and brahmA when the times of brahmA and rudra ends. Thus, it is KaNNan who is responsible for the creation, protection, and destruction of everything starting from the four-faced brahmA to the tiniest blade of grass, and no one else. Thus, He alone is sarveshvaran. shrI UV comments that through this pAsuram, AzhvAr communicates that BhagavAn is the One who is responsible for the functions of creation, protection and destruction; that His powers are [[P34]] not the least diminished in His incarnations such as KaNNan, that KaNNan is none other than shrIman nArAyaNan - 'ivvaLavAl sR^iShTi, sthiti, samhArangaL seyyum perumAn oruvanE enRum, idanAlAm sarveshvaratvamAnadu ellA avatArangaLilum siRidum kunRada paDiyE uLadu enRum, avan kaNNan mudalAna avatArangaL seyyum tirumAlE enRum teLivAga aruLap peRRadu enga' - The Supreme Deity, shrIman nArAyaNan takes incarnations amongst us for the sole purpose of Protection of all the beings in all the words - rakShaNAya avatIrNam.
 </details>
 </details>

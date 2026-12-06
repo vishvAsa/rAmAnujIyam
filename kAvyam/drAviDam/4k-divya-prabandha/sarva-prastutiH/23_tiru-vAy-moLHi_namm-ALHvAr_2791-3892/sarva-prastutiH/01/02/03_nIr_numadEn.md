@@ -1,7 +1,6 @@
 +++
 title = "०३ नीर् नुमदॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०४ - ०३</summary>
 
 नीर्नुम तॆऩ्ऱिवै--वेर्मुदल् माय्त्तु इऱै  
@@ -257,5 +256,26 @@ After this explanation, the Commentator criticizes about the elimination of egoi
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It would indeed be difficult to enumerate the thousand and odd things to be eschewed and discarded. And so, the poet just tackles the root causes of all the evils, which have to be eradicated *in toto*. Instead of wording as ‘I’ and ‘Mine the Āḻvār has cautiously put it in the second person, as ‘You’ and ‘Yours in this stanza, lest the very things he abhors and advises others to eradicate should corrupt him even at the mere mention thereof, in the first person—the risk of getting his tongue blistered, avoided.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P78]] नीर्नुमतु ऎऩ्ऱिवै वेर्मुतल् माय्त्तु इऱै  
+चेर्मिऩ् उयिर्क्कु अतऩ् नेर्निऱै यिल्ले.  
+
+nIr numadu enRu ivai vEr mudal mAittu iRai SErmin uyikku adan nEr niRai illE.
+
+nIr, numadu enRa ivai vEr mudal mAittu iRai SErmin; uyirkku adan nEr niRai illai. The guNam chosen for this pASuram by svAmi DeSikan is 'nikhila nirupadhi svAtmavid grAhya bhAvAt' - He Who is grasped by those who have overcome the obstacles of the feelings of 'I' and 'nine'. upAdhi means 'limitation'. The upadhi-s are identified by NammAzhvAr in the pASuram - nIr, numadu enRu ivai - the feelings of 'I' and 'nine'. svAtma-vit refers to one who has realized his true nature, as one subservient eternally to SrIman NArAyaNa, and one who has realized that performing eternal kai'nkaryam to Him is the only goal to be attained.
+
+The choice of words by AzhvAr are very significant. nIr numadu enRu ivai vEr mudal mAittu - completely ridding oneself of the feelings of 'I' and 'nine' with all the roots - vEr mudal mAittu. iRai SErmin - surrender to Him; uyirkku adan nEr niRai illE - there is nothing more important or more precious for the AtmA to attain, and this is the atyanta hitam, the ultimate good for our soul. SrImad TirukkuDandai ANDavan refers us to the following: "acyuta! aham tavAsmi iti sa eva samsAra bheshajam" - "acyuta! The only cure for the affliction of samsAra is to surrender to You, with the full faith - mahA viSvAsam, that I belong only to You, and that You will protect me without any doubt whatsoever". SrImad ANDavan also gives another reference from SrI VishNu purANam:
+
+अनात्मन्यात्मबुद्धिर्या चास्वे स्वमिति या मतिः।  
+अविद्या तरु संभूतेः भीजमेतद्विधा स्थितम्॥  
+[[P79]] anAtman-yAtma-buddhir-yA ca asve svamiti yA matih ।  
+avidyA taru sambhUteh bhIjam etat dvidhA sthitam ॥ (V.P. 6.7.11)  
+
+"The feeling that this body which is not the soul is indeed same as the soul, and the feeling that that this soul belongs to us when in fact it belongs to emperumAn, are the twin seeds of the continued growth of the tree of samsAra".
+
+The ultimate limit to which those who have realized Him rid themselves of the aha'nkAram and mamakAram (the feelings of 'I' and 'nine') is signified by AzhvAr through the choice of his words 'nIr' and 'numadu'. He is telling us: "You should get rid of the feeling of 'you' and 'yours"; he carefully avoids using the words 'we should rid of the feeling of 'nAm, namadu', because he has reached the stage where he can't even bear to say words that suggest that he may still have any trace of the feelings of 'I' or 'nine' SrImad TirukkuDandai ANDavan's anubhavam is that NammAzhvAr's tongue will feel scorched if it has to utter the words 'I' and 'nine'. SrImad ANDavan's words are: "ivar 'nAn', 'ennuDaiyadu' enRu, viDuvadAgac connAlum, ivaruDaiya nAkku vendu viDumAm".
 </details>
 </details>

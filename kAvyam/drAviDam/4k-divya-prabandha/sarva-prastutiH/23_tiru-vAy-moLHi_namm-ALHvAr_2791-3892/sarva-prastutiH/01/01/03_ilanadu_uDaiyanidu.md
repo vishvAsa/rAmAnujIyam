@@ -1,7 +1,6 @@
 +++
 title = "०३ इलनदु उडैयनिदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९३ - ०३</summary>
 
 "इलन् अदु, उडैयन् इदु" ऎनन् इनैव् अरियवन्,  
@@ -337,5 +336,52 @@ In the epic Śrī Rāmāyaṇa, an incident is theologically sanctified. Once Ś
 \(i\) The Lord was revealed in the first stanza, in His transcendental glory in the High Heavens and He is now described as the all-pervasive Internal Controller, dwelling in the heart of every one, even on this side of heaven, the land of dark nescience, for the sustenance of His ‘*līlā-vibhūti*’ or the sportive universe.
 
 \(ii\) Notwithstanding the king’s sovereignty over the entire land, he and his royal consorts lovingly raise orchards and flower gardens as a matter of recreation, and tend them with special care. The sportive universe (*līlā vibhūti*) is a similar creation of the Lord, raised and retained at His volition.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इलऩतु उटैयऩितु ऎऩनिऩैवरियवऩ्  
+निलऩिटै विचुम्पिटै उरुविऩऩ् अरुविऩऩ्  
+पुलऩॊटु पुलऩलऩ् ऒऴिविलऩ् परन्त अन्  
+नलऩुटै ऒरुवऩै नणुकिऩम् नामे.  
+
+ilan adu uDaiyan idu ena ninaivu ariyavan nilaniDai viSumbiDai uruvinan aruvinan pulanoDu pulan alan ozhivilan paranda annalanuDai oruvanai naNuginam nAmE.
+
+adu ilan idu uDaiyan ena ninaivu ariyavan; nilaniDai viSumbiDai uruvinan aruvinan; pulanoDu pulan alan; ozhivilan paranda an'nalam uDai oruvanai nAm naNuginam. ananta leelAspadatvAt - "nilaniDai viSumbiDai uruvinan aruvinan" - He Who has as His possession everything both sentient and non-sentient, in all the worlds above and below - This refers to His leelA vibhUti. SrI Ve'nkaTeSAcArya [[P61]] describes this as "pAtAlam Arabhya parama pada paryantamAgavuNDa cetanAcetana vibhUtikan".
+
+BhagavAn' possessions are being sung here, as one more aspect of His paratvam (guNa at the daSakam level). He owns everything in His nitya vibhUti (in SrI vaikuNTham), as well as in His leelA vibhUti. The current pASuram specifically praises His Lordship of all things in His leelA vibhUti.
+
+When we say that He owns all the things -cetana-s and acetana-s that are imperfect and full of deficiencies, one could argue that this conflicts with His being 'uyar nalam uDaiyavan' - (pASuram 1.1.1). This is not so. He is not in the least affected by our deficiencies, and on the contrary, He removes all our sins. Note the other guNa-s in the pASuram - ilan adu uDaiyan idu ena ninaivu ariyavan, pulanoDu pulan alan, and an'nalanuDai oruvan. The first two are further elaborations of 'nilaniDai viSumbiDai uruvinan aruvinan' (2nd pAda) - the guNa chosen by svAmi DeSikan. The third one is a reference to His kalyANa guNa-s that we saw in pASuram 1.1.2 - muzhu nalam. svAmi DeSikan has treated the next three pASuram-s as one group, and has given the guNa-s for the three pASuram-s in one phrase - svAyatta aSesha sattA sthiti yatana bhidA vaibhavAt.
+
+svAyatta - subservient to Him, under His total control; aSesha - without exception, all the acetana-s and cetana-s, including the anya devatA-s such as brahmA, rudra, indra etc., who are jIva-s subject to their karma-s; sattA - being, existence; sthiti - protection; yatanam - effort, the ability to function and act; bhidA - kind, species, different; [[P62]] vaibhavam - greatness; here it refers to His Adhipatyam or Lordship, absolute control.
+
+pASuram-s 1.1.4, 1.1.5, 1.1.6:
+
+नामवऩ् इवऩ् उवऩ् अवळ् इवळ् उवळॆवळ्  
+ताम् अवर् इवर् उवर् अतुवितु उतुवॆतु  
+वीमवै इवैयुवै अवै नलम् तीङ्कवै  
+आमवै आयवै आय् निऩ्ऱ अवरे.  
+
+nAm avan ivan uvan avaL ivaL uvaL evaL tAm avar ivar uvar adu idu udu edu vIm avai ivai uvai avai nalam tI'ngavai Amavai Ayavai Ay ninRa avarE (1.1.4)
+
+अवरवर् तमतमतु अऱिवऱि वकैवकै  
+अवरवर् इऱैयवर् ऎऩअटि अटैवर्कळ्  
+अवरवर् इऱैयवर् कुऱैविलर् इऱैयवर्  
+अवरवर् वितिवऴि अटैय निऩ्ऱऩरे.  
+
+avar avar tama tamadu aRivu aRi vagai vagai avar ivar iRaiyavar ena aDi aDaivargaL avar ivar iRaiyavar kuRaivilar iRaiyavar avar avar vidi vazhi aDaiya ninRanarE (1.1.5)
+
+निऩ्ऱऩर् इरुन्तऩर् किटन्तऩर् तिरिन्तऩर्  
+निऩ्ऱिलर् इरुन्तिलर् किटन्तिलर् तिरिन्तिलर्  
+ऎऩ्ऱुमॊर् इयल्विऩर् ऎऩनिऩैवरियवर्  
+[[P63]] ऎऩ्ऱुमॊर् इयल्वॊटु निऩ्ऱ ऎम््तिटरे.  
+
+ninRanar irundanar kiDandanar tirindanar ninRilar irundilar kiDandilar tirindilar enRum Or iyalvinar ena ninaivu ariyavar enRum Or iyalvoDu ninRa em tiDarE. (1.1.6)
+
+enRum Or iyalvinar ena ninaivu ariyavar; enRum Or iyalvoDu ninRa em tiDar ninRanar, irundanar, kiDandanar, tirindanar, ninRilar, irundilar, kiDandilar tirindilar.
+
+svAyatta aSesha sattA sthiti yatanabhidA vaibhavAt - svAdhIna trividha cetanAtmaka svarUpa sthiti pravRtti bhedan (SrI Ve'nkaTeSAcArya). He Who is responsible for the inherent nature, existence and functioning of all without exception. This includes the people, the deva-s, the acetana-s etc. pASuram 1.1.4 refers to the nature of everything being subservient to Him, 1.1.5 refers to their protection and sustenance being purely under His control, and 1.1.6 refers to the actions of all things and beings under His total and absolute control. All of these again stand to support His guNa of paratvam (the guNa at the daSakam level), and sevyatvam, (the guNa at the Satakam level). SrImad TirukkuDandai ANDavan's anubhavam is that in the 1st pASuram of tiruvAimozhi (1.1.1), AzhvAr sang about BhagavAn's kalyANa guNa-s, tirumEni and aiSvaryam in the form of His nitya vibhUti. 2nd pASuram sang His svarUpa vailakshaNyam (difference, uniqueness). 3rd pASuram mentioned His leelA vibhUti. The next 7 pASurams (1.1.4 to 1.1.10) elaborate on the guNa-s sung in the first three pASuram-s further. Of these, pASuram-s 1.1.4 to 1.1.6 elaborate on His leelA vibhUti further, and point out that the svarUpam, sthiti and pravRtti of all cetana-s and acetana-s are bhagavad-adhInam. The word adhInam means "BhagavAn iTTa vazhakkAi irukkiRadu" - as BhagavAn wills it to be.
+
+[[P64]] The three words sattA, sthiti, and yatana that svAmi DeSikan has used are equivalent to the terms svarUpa, sthiti and pravRtti, that Bhagavad RAmAnuja uses in the gadya-trayam. For instance, in cUrNikA 5 of SaraNAgati gadyam, Bhagavad RAmAnuja describes BhagavAn's leelA vibhUti, and says: "sva sa'nkalpAnuvidhAyi svarUpa sthiti pravRtti sva Seshata eka svabhAva prakRti purusha kAlAtmaka vividha vicitra bhogya bhoktRvarga bhogopakaraNa boga sthAna rUpa nikhila jagadudaya vibhava laya leela!". - "Thy sport is creation, maintenance, and dissolution of the world, which contain in themselves many different kinds of enjoyment and suitable places of such enjoyment, such as prakRti, purusha and kAla which are by their nature ever under Your service, Oh Lord! In the matter of their form, their existence, and their activities, they always follow only Thy wishes and dictates of Thine". This last sentence reflects the idea that svAmi DeSikan is reflecting as the main thrust of the three pASuram-s we are looking at right now - svAyatta aSesha sattA sthiti yatana bhidA vaibhavAt.
 </details>
 </details>

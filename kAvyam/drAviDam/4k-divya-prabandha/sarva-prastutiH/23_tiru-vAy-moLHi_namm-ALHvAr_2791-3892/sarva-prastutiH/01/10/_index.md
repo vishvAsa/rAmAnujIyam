@@ -1,7 +1,6 @@
 +++
 title = "+१० पॊरुम् नीळ्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -18,6 +17,65 @@ title = "+१० पॊरुम् नीळ्"
 स्वान्त-स्वैकाग्र्य-हेतुं, स्वयम् उदय-**जुषं**, बन्ध-मात्रोपयातम् ।  
 चिन्ता-स्तुत्य्-आदि-**लक्ष्यं** नत-जन-सतत-श्लेषिणं **दर्शितार्चं**  
 स्मृत्यै चित्ते **मिषन्तं**+++(←छले)+++ स्व-वितरण-महौदार्य-तुष्टो **ऽभ्यचष्ट** ॥ (1-10) 21
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P233]] tiruvAimozhi 1.10 - porumA nIl paDai
+
+विष्वग्विक्रान्ति दृश्यं (1.10.1) विगणन सुलभं (1.10.2) व्यक्त पूर्वोपकारं (1.10.3)  
+स्वान्तस्य ऐकाग्र्य हेतुं (1.10.4) स्वयम् उदय जुषं (1.10.5) बन्ध मात्रोपयातम् (1.10.6)।  
+चिन्ता स्तुत्यादि लक्ष्यं (1.10.7) नत जन सतत श्लेषिणं (1.10.8) दर्शितार्चं (1.10.9)  
+स्मृत्यै चित्ते मिषन्तं (1.10.10) स्व वितरण महौदार्य तुष्टः (1.10) अभ्यचष्ट॥  
+
+vishvag vikrAnti dRSyam (1.10.1) vigaNana sulabham (1.10.2) vyakta pUrvopakAram (1.10.3)
+
+svAntasya aikAgrya hetum (1.10.4) svayam udaya jusham (1.10.5)
+
+bandha mAtropayAtam (1.10.6) ।  
+
+cintA stutyAdi lakshyam (1.10.7) nata jana satata SleshiNam (1.10.8) darSitArcam (1.10.9)
+
+smRtyai citte mishantam (1.10.10) sva vitaraNa mahaudArya
+
+tushTah (1.10) abhyacashTa ॥  
+
+In the previous tiruvAimozhi, AzhvAr described his samSlesham with PerumAL that was initiated by PerumAL. In the current tiruvAimozhi, he is describing the great joy that he is experiencing because of that samSlesham - 'akkalaviyaik koNDADugiRAr'. SrImad TirukkuDandai ANDavan explains the subject of this tiruvAimozhi through the words: it-tiruvAimozhiyil kuRRam illAda audArya guNam pESap paDugiRadu. upAyattin SiRumaiyaiyum, koDukkiRa [[P234]] purushArthattin mEnmaiyaiyum, vA'ngik koLgiRavanuDaiya tAzhmaiyaiyum pArAmal tannaiyE koDukkum guNam 'anagha viSrANanam' enbadu pESap paDugiRadu - BhagavAn's guNam of bestowing Himself without any restraint to the devotee - unmindful of the triviality of the means adopted by the devotee, the greatness of the benefit bestowed by Him, and the lowliness of the recipient. This guNam of emperumAn is described as His 'anagha viSrANana parattvam' - 'His flawless Supremacy of giving Himself without limit or constraint to His devotee'.
+
+AzhvAr is expressing his joy at BhagavAn's having bestowed the unique experience of samSlesham on Him. What is BhagavAn's guNam that is revealed here? It is BhagavAn's guNam of coming forward to bestow this kind of blissful experience on His devotee. svAmi DeSikan describes this as 'svavitaraNa mahA audArya tushTah' - AzhvAr's happiness at the greatness of emperumAn giving Himself to the devotee of His own free will (vitaraNa - granting, bestowing, donation, crossing over).
+
+'tannait tAnE tanda kaRpagamAgai' enRa audAryattaik kATTum guNa'ngaLai aruLic ceigiRAr - AzhvAr is singing the guNa-s revealing BhagavAn's magnanimity through which He offers Himself to His devotee without any constraint or requirement. (It should be remembered that the simple and essential requirements remain - that the person should be His devotee with ananya bhakti - no devotion to other deities for any benefit, be without any dvesham towards Him, and have sincere devotion to Him. SrI UV refers us to the following pramANam from the mahAbhArata:
+
+पत्रेषु पुष्पेषु फलेषु तोयेषु अक्रीत लभ्येषु सदैव सत्सु।  
+भक्त्येक लभ्ये पुरुषे पुराणे मुक्त्यै कथं न क्रियते प्रयत्नः॥  
+patreshu pushpeshu phaleshu toyeshu akrIta-labhyeshu sadaiva satsu ।  
+bhaktyeka-labhye purushe purANe muktyai katham na kriyate prayatnah ॥  
+
+---MahAbhArata [[P235]] "The Ancient Purusha is easily attainable by devotion alone, with the offer of leaves, flowers, fruits, and even water, which are always attainable without cost. When such is the case, how is it that people do not even want to try to work towards emancipation?"
+
+Thus, sincere effort with the spirit of sAtvika tyAgam is the basic requirement in attaining Him.
+
+Some hold the view that the message of this tiruvAimozhi is that BhagavAn's mercy is nirhetukam - not based on anything the devotee does. We will now see the different aspects of BhagavAn's 'sva-vitaraNa mahA audArya' guNam through the ten pASurams of this tiruvAimozhi.
+
+Summarizing the subject of this tiruvAimozhi, AzhvAr sings BhagavAn's guNam of "His magnanimity in giving Himself without constraint to His devotees" - 'sva vitaraNa audAryam' - through the following guNa-s of BhagavAn in the ten pASuram-s of this tiruvAimozhi: BhagavAn extended His sacred feet to as far out as it was necessary to cover wherever there was a devotee in His Trivikrama incarnation and sanctified them (1.10.1)
+
+He is a sulabhan for those who chant His nAma-s repeatedly with devotion (e.g., while doing japa mantra-s) (1.10.2)
+
+BhagavAn has been providing help and sustenance to all of us and to all our ancestors for time immemorial (1.10.3)
+
+BhagavAn helps the devotee's mind to be fully concentrated on Him with full dedication (1.10.4)
+
+BhagavAn is One who bestows benefits without the least expectation from us with regard to the timing when He bestows the benefits, the extent of the benefits etc. (1.10.5)
+
+BhagavAn offers His help to all His devotees because of His inseparable relationship with them, just as a mother and father offer their help to the child just because of that relationship between them (1.10.6). BhagavAn provides the same ease of accessibility to the lowliest of bound souls of this world when they meditate on Him and sing His praise with devotion, as He provides to the nitya sUri-s of SrI vaikunTham who constantly think of Him without interruption, and who are equal to Him in [[P252]] most respects (1.10.7).
+
+BhagavAn will not allow Himself to be separated from His devotee even for a moment (1.10.8)
+
+BhagavAn displays all His kalyANa guNa-s to the people of this world by taking the arcA tirumEni in different places, and is close to His devotees and keeps attracting them to Him (1.10.9)
+
+BhagavAn keeps eternally glittering in the mind of His devotee, and ensures that there is no way that the devotee will have any problem of not remembering Him even momentarily (1.10.10).
+
+This concludes svAmi DeSikan's tAtparya ratnAvaLi Sloka-s for the first 100 pASuram-s - also called mudal pattu because it consists of ten tiruvAimozhi-s. In conclusion of the first pattu, svAmi DeSikan gives us one Slokam that summarizes the contents of the first pattu in which NammAzhvAr has sung BhagavAn's sevyattvam (that BhagavAn has all the guNa-s that point to Him as the object of our worship).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>

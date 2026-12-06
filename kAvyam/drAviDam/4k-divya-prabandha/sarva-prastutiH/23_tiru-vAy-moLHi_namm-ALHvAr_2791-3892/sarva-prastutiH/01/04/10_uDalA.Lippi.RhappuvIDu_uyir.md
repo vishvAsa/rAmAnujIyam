@@ -1,7 +1,6 @@
 +++
 title = "१० उडलाऴिप्पिऱप्पुवीडु उयिर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३३ - १०</summary>
 
 उडलाडिप् पिऱप्पुवी टुयिर्मुदला मुऱ्ऱुमाय्,  
@@ -266,5 +265,19 @@ It is of the some Śrīvaiṣṇava scholars’ opinion that, the Parāṅkuśa 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When the details of service unto the Lord were spelt out by the Āḻvār in the preceding stanza, his mind, bent upon such service, was about to slip out of the body. It is held by some that the Āḻvār requested his mind not to get parted till stability with the Lord was attained. Being, however, a decad where the Āḻvār sends errands, it would be more appropriate to say that he sent his mind also on such an errand, briefing it not to leave the Lord till He eventually deigns to get restored to the Āḻvār.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उटलाऴिप् पिऱप्पुवीटु उयिर्मुतला मुऱ्ऱुमाय्  
+कटलाऴि नीर्तोऱ्ऱि अतऩुळ्ळे कण्वळरुम्  
+अटलाऴि अम्माऩैक् कण्टक्काल् इतुचॊल्लि  
+विटल् आऴि मटनॆञ्चे! विऩैयोम् ऒऩ्ऱामळवे.  
+
+uDal Azhip piRappu vIDu uyir mudalA muRRumAi kaDal Azhi nIr tORRi adanuLLE kaN vaLarum aDal Azhi ammAnaik kaNDakkAl idu Solli viDal Azhi maDa ne'njE! vinaiyOm onRAm aLavE.
+
+Azhi maDa ne'njE! uDal Azhip piRappu, vIDu uyir mudalA muRRumAi, Azhi nIrk kaDal tORRi, adanuLLE kaN vaLarum aDal Azhi ammAnaik kaNDakkAl, idu Solli, [[P124]] vinaiyOm onrAm aLavu viDal (viDEl) - Oh my deep mind who is ever subservient to Him! At least you don't give up on me as He has done, until I who am loaded with the heavy burden of prior karma-s, am united with Him who is the Cause for the cycles of our infinite births and deaths, is in the form of all our diverse objects of enjoyment as well as the means to enjoy them, and is reclining in the deep Milky ocean in His yoga nidrA with His powerful discus ever-ready to protect His devotees.
+
+svAmi DeSikan describes the aspect of kshamA that is reflected in this pASuram through the words "sva-rakshA avahita-tamatayA". avahita - gavanam uLLa - One who is intent on; avahita taman - One who is the best among those who is always intent on protecting all that is His, which includes all the cetana-s and acetana-s in al the worlds (avahitan, avahita taran, avahita taman - the best). AzhvAr's words that refer to this attribute of BhagavAn are "kaDal Azhi nIr tORRi, adanuLLE kaN vaLarum aDal Azhi ammAn". SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as: "tirup pARk kaDalilE loka rakshaNattilE avahitanAik koNDu kaN vaLarndu aruLugaiyAlum". One is repeatedly reminded of AzhvAr's pASuram "kAkkum iyalvinan kaNNa perumAn (tiruvAimozhi 2.2.9). SrI PBA explains svAmi DeSikan's words here as "tannuDaiyavargaLin rakshaNattilE migavum jAgarUkan" - One who is ever watchful in the protection of His property - which is the universe of all that exists, has existed, and will ever exist.
 </details>
 </details>

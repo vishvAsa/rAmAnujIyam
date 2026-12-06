@@ -1,7 +1,6 @@
 +++
 title = "०४ तेवुमॆप्पॊरुळुम् पडैक्क,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१५ - ०४</summary>
 
 तेवुमॆप् पॊरुळुम्बडैक्क,  
@@ -192,5 +191,30 @@ The Devas and the rest to create?
 \(ii\) Here is an interesting anecdote:
 
 Prior to his absorption into the Vaiṣṇavite fold, Empār, the illustrious Preceptor (a cousin of Śrī Rāmānuja) was, for some time, serving in the Śivā temple at Kāḷahasti, under the appellation of “Uḷḷaṅkai Koṇarnta Nāyaṉār”. One day, when he stood perched on a tree, gathering flowers for the diurnal worship of the Deity, right underneath, Śrī Tirumalai Nampi, his uncle, was discoursing on this particular stanza to his disciples. The votary, high up on the tree, burst out with an emphatic ‘NO’, in reply to the question put in this stanza, jumped down, tore off his Rudrākṣa necklace (worn by the votaries of Rudra) and fell at the feet of the learned discourser, seeking refuge in him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तेवुमॆप्पॊरुळुम् पटैक्क  
+पूविल् नाऩ्मुकऩैप् पटैत्त  
+तेवऩॆम् पॆरुमाऩुक् कल्लाल्  
+पूवुम् पूचऩैयुम् तकुमे?  
+
+dEvum epporuLum paDaikka pUvil nAnmuganaip paDaitta dEvan emperumAnukku allAl pUvum pUcanaiyum tagumE.
+
+Would it even be appropriate to make flower offerings and other worship to any deity other than our nArAyaNan who created the four-faced brahmA in His navel and entrusted him, under His direct control, with the function of creating all the other deities and the other different entities?
+
+[[P26]] SvAmi deshikan describes the guNa sung in this pAsuram with the words 'nAbhI padmottha vishvam' - He from whose navel the brahmANDa was created along with brahmA, who then created everything else inside the brahmANDa with BhagavAn being his Guide and antaryAmi (uttha - arising or originating from, born or produced from) - dEvum ep-poruLum paDaikka, pUvil nAnmuganaip paDaitta.
+
+shrI PBA explains svAmi deshikan's words as 'nAbhik kamalattilE (saddvArakamAga) sakalattaiyum paDaittavan'. nammAzhvAr makes it clear in his pAsuram 2.2.9 (kAkkum iyalvinan kaNNa perumAn) later in this tiruvAimozhi, that BhagavAn is the true Creator of everything, just using brahmA as the medium, but being his antaryAmi and guide. The vedAnta declares that Brahman is the One who is responsible for creation of the world, its sustenance and destruction –
+
+यतो वा इमानि भूतानि जायन्ते। येन जातानि जीवन्ति।  
+यत्प्रयन्त्यभिसंविशन्ति। तद्विजिज्ञासस्व। तदœ ब्रह्मेति।  
+yato vA imAni bhUtAni jAyante। yena jAtAni jIvanti ।  
+yatprayantya abhisamvishanti । tad vijij~nAsasva । tad brahmeti । ---taitt. bhR^igu. 1.  
+
+AzhvAr points out that it was from His navel that the brahmANDa came into being. brahmA was created by Him in this, and then subsequent creation took place. Thus, He is the Supreme Deity, and no one else.
+
+Note AzhvAr's use of words - dEvu to refer to all the other deities, and dEvan to refer to emperumAn, clearly distinguishing that He is above all, and the Lord of all. The word dEvan (from div-krIde - to indulge in sports) signifies that He indulges in the sports of Creation, protection, and destruction.
 </details>
 </details>

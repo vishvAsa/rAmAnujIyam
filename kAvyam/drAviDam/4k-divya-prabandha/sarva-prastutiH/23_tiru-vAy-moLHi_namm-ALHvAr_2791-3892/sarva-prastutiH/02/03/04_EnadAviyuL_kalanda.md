@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎनदावियुळ् कलन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२६ - ०४</summary>
 
 ऎऩतावियुळ्गलन्दबॆरु नल्लुदविक्कैम्माऱु,  
@@ -239,5 +238,23 @@ You are the Giver great, the Soul of my soul.
 For all the good done to him by the Lord, the Āḻvār wanted to recompense Him and so, he offered his soul to the Lord, adding, with extra gusto, that it was a firm offer from which he would not recant. A little introspection, however, made him realise that there is hardly anything which does not belong to God and there is, therefore, no question of surrendering the soul to the Lord to whom it rightly belongs. What is it that is being surrendered and whose was it before the surrender? To surrender to the Lord that which already belongs to Him would be tantamount to the assumption of an ill-conceived right of ownership of the thing surrendered, in derogation of the divine right of ownership.
 
 These very sentiments were echoed by Saint Yāmuna in ślokas 52 and 53 of ‘Stotra Ratna’ (hymnal gems). Well, the dilemma in which Saint Nammāḻvār and Saint Yāmunācārya were caught up, is bound to present itself to every one of us, as long as we live in this abode. Scared by the horrors of earthly existence, one is tempted to surrender one’s soul to the Lord, as if it is one’s own and could be bartered away in this manner, and. then the correction follows, based on the realisation of one’s essential nature and the inter-relationship between Man and God. Surrendering oneself unto the keeping of the Lord, with the full awareness and awakening of one’s essential nature (svarūpa), as the Lord’s own, solely dependent on Him, stands, however, on a different footing.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩतावियुळ् कलन्त पॆरुनल्लुतविक् कैम्माऱु  
+ऎऩतावितन्तॊऴिन्तेऩ् इऩिमीळ्वतॆऩ्पतुण्टे  
+ऎऩतावि यावियुम् नी पॊऴिलेऴुमुण्ट ऎन्ताय्  
+ऎऩतावि यार्? याऩार्? तन्त नी कॊण्टाक्किऩैये.  
+
+enadu AviyuL kalanda peru nal udavik kaimmARu enadu Avi tandu ozhindEn ini mILvadu enbadu uNDE?
+
+enadu Avi Aviyum nI pozhil Ezhum uNDa endAi!
+
+enadu Avi yAr? yAnAr? tanda nI koNDu AkkinaiyE.
+
+pozhil Ezhum uNDa endAi! enadu AviyuL kalanda peru nal udavik kaimmARu enadu Avi tandu ozhindEn; ini mILvadu enbadu uNDE? enadu Avi Aviyum nI; enadu Avi yAr? yAn Ar? tanda nI koNDu AkkinaiyE – Oh Lord, who swallowed all the seven worlds and kept them in Your stomach! To reciprocate for the great help You rendered to me by mixing with my soul, I have surrendered my soul to You. Now that this has happened, there is no question of its ever returning back to its original state. You are the Soul of my soul also. But then again, who am I to surrender Your belonging to You? What is the true nature of this soul that has been surrendered to You, and what is the true [[P41]] nature of me who is surrendering it to You? You are making me give Your property back to You now with the realization of 'aham te' - 'This AtmA belong to You', compared to what I have been thinking erroneously all along - 'aham me' - This AtmA belongs to me. SvAmi deshikan summarises the gist of this pAsuram as 'sva Atma nyAsa arha kR^ityam' - enadu Avi tandu ozhindEn - He develops us to a stage where we offer our souls to Him for eternal kai'nkaryam. He makes us realize He is our Master and we are His eternal servants, creates a desire in us for eternal kai'nkaryam to Him, and develops us to the stage where we surrender ourselves to Him unconditionally with the desire to do nitya kai'nkaryam (eternal service) to Him. The 'mixing' with the soul that AzhvAr is referring to the state where one does not have to be born again in this world and go through the cycle of birth and death. Note the use of the words 'peru nal udavi' - extremely great help. 'enadu Avi tandu ozhindEn' is bhara samarpaNam - surrender of the self - sharaNAgati; in other words, realizing the eternal state of servitutde to Him as long as this soul exists, and offering it as such to Him - which is forever. shrImad ANDavan gives the brief summary - 'Atma samarpaNam seidu, AtmA ennuDaiyadalla, avanuDaiya vastuvai avan koDutta buddhiyAl avanE koDukkum paDi seidu avanE svIkarittuk koNDAn enRu ninaikka vENum. idudAn seiyya aDuppadu' - One should do bhara samarpaNam - surrender the soul to His eternal kainkaryam - with the full realization that BhagavAn Himself is making us surrender the soul that belongs to Him, by giving us the ability to realize that, and making us offer it to Him, and He is accepting the offering of His own property. This is the only proper thing to do."
+
+PiLLAn also gives the same interpretation - "paNDE unakku sheShamAi irrukiRa ivvAtmAvai nI koNDaruLinAi ittainai" - (By making me offer my soul to You), You are just accepting the soul that has always been subservient to You.
 </details>
 </details>

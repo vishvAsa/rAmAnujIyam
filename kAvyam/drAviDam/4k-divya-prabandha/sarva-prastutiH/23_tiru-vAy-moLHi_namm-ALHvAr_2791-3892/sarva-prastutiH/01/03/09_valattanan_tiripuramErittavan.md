@@ -1,7 +1,6 @@
 +++
 title = "०९ वलत्तनन् तिरिपुरमॆरित्तवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८२१ - ०९</summary>
 
 वलत्तऩऩ् तिरिबुर मॆरित्तव ऩिडम्बॆऱत् तुन्दित्  
@@ -302,5 +301,19 @@ In this context, if somebody, out of doubt stated, ‘if the meaning is describe
 [[P34]]
 
 **ता॥** चतुर्दश-लोकगळिगू अधिपतियागि उन्नत-पदवियल्लिरुव चतुर्मुखनु तानु सृष्टिसिद लोकगळॊडनॆ सर्वेश्वरनाद श्रीमन्-नारायणन नाभि-पुटदल्लि अडगि इरुत्तानॆ; त्रिपुर-[[दहनवम्माडिद|दहनव माडिद]] रुद्रनु अवन बल-पार्श्वदल्लि सेरिकॊण्डिरुत्तानॆ. मत्तु आ सर्वेश्वरनु आश्रितर कण्णिगॆ दृश्यनागुवन्तॆ ताने तन्न प्रपञ्चदल्लि अवतारगळन्नू माडि वास माडुत्तानॆ. हीगॆ नावु अवन माया-चेष्टितगळन्नु हेळलुपक्रमिसिदरॆ, अवन गुणगळु अत्यद्भुतवागियू अगाधवागियू इन्नू ऒळगॆ ऒळगॆ गुप्तवागिये काणुवुवु. इवुगळॆल्ला अवन [[अत्य मृुतवाद|अत्यद्भुतवाद]] माया-चेष्टितगळागि लोकगळन्नॆल्ला भ्रमिसुवन्तॆ माडुत्तवॆ.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वलत्तऩऩ् तिरिपुरम् ऎरित्तवऩ्, इटम्पॆऱत् तुन्तित्  
+तलत्तु ऎऴु तिचैमुकऩ् पटैत्त नल्लुलकमुम् ताऩुम्  
+पुलप्पटप् पिऩ्ऩुम् तऩ्ऩुलकत्तिल् अकत्तऩऩ् ताऩे  
+चॊलप्पुकिल्, इवैपिऩ्ऩुम् वयिऱ्ऱुळ इवै अवऩ् तुयक्के.  
+
+valattanan tiri-puram erittavan iDam peRat tundittalattu ezhu tiSai-mukan paDaitta nal ulagamum tAnum pulappaDap pinnum tan ulagattil agattanan tAnE Solap pugil ivai pinnum vayiRRuLa ivai avan tuyakkE.
+
+[[P106]] tundit-talattu ezhu tiSai mukan paDaitta nal ulagamum tAnum tundit talattu iDam peRa, tiri-puram erittavan valattanan; pinnum tan ulagattil pulappaDa tAnE agattanan; Solap pugil, pinnum ivai vayiRRuLa; ivai avan tuyakkE. - The fourfaced brahmA who was born from the navel of BhagavAn has a place of sustenance at that same lotus navel, along with the worlds that he created; rudran who is credited with destroying the three cities in the form of the three asura-s, has a place of protection on the right side of emperumAn. While He is thus Supreme above all else, still He takes incarnations and presents Himself in that same world for all of us to see. If we are to list His kalyANa guNa-s, there are infinite such guNa-s that we don't even realize. Our inability to realize Him fully is just another of His mAyA-s.
+
+svAmi DeSikan captures the essence of this pASuram through the words "SarvAdeh svA'nga dAnAt" - Because He has offered a place of protection for rudra etc. in His body. SrImad TirukkuDandai ANDavan refers us to the following from moksha dharma, which conveys the same message: paSya ekAdaSa me rudrAn dakshiNam pArSvam ASritAn (moksha dharma 36.11). Even when BhagavAn shows His extreme saulabhyam by offering places of protection to rudra and brahmA in His own tirumEni, and even though He has given them the same treatment as He has given to PirATTi by offering a place in His tirumeni to them (refer to NammAzhvAr's pASuram ERALum iRaiyOnum tiSai muganum tirumagaLum kURALum tani uDamban - tiruvAi. 4.8.1), and even when He has revealed His superiority over all through His incarnations, still there are those who are confused about who the Supreme Deity is (ivai avan tuyakkE). The fact that BhagavAn is a sulabhan in not only revealed by His offering a place of protection to brahmA and rudra in His body, but also by His taking incarnations in the world in which even the likes of brahmA and rudra don't set foot, just to be accessible to His devotees.
 </details>
 </details>

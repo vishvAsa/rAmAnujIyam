@@ -1,7 +1,6 @@
 +++
 title = "०९ ऒडुङ्गववन् कण्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१० - ०९</summary>
 
 ऒडुङ्ग अवऩ्कण्--ऒडुङ्गलु मॆल्लाम्  
@@ -246,5 +245,21 @@ In another occasion, Embhār, the great Saint of the Śrīvaiṣṇava order gav
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As soon as the body drops off, salvation, sure and certain, waits at the door of one who entrusts oneself to the Lord’s keeping, with the spiritual awakening, as above.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऒटुङ्क अवऩ्कण् ऒटुङ्कलुम् ऎल्लाम्  
+विटुम्; पिऩ्ऩुम् आक्कै विटुम्पॊऴुतु ऎण्णे.  
+
+oDu’nga avan kaN oDu’ngalum ellAm viDum pinnum Akkai viDum pozhudu eNNE.
+
+"avan kaN oDu’nga, oDu’ngalum ellAm viDum; pinnum Akkai viDum pozhudu, eN." - When you devote your thought, word and deed to Him, all your karma-s will be removed from you; then, until your prArabdha karma-s (those karma-s that have already started giving fruits) are exhausted and your soul leaves your body, keep meditating on Him.
+
+svAmi DeSikan describes the key guNa sung in this pASram as "sa'nkoca unmocakatvAt" (oDu'ngalum ellAm viDum) - because He frees us from all the limitations to His kai'nkaryam. "avan kaN oDu'nga, ellA oDu'ngalum viDum" - Once we turn the three instruments (namely uLLam, urai and Seyal) towards Him, He removes all the enemies to bhagavat kai'nkaryam that we encounter, such as our sins, our ignorance (avidyA), etc. avidyA or ignorance is the lack of realization that we are eternally subservient to Him, tae lack of realization of our role as a jIva - to be performing eternal kai'nkaryam to Him, and the lack of realization that He is the only Goal to be attained, and that He alone is the means to attain Him. Meditating on His kalyANa guNa-s will automatically lead to the intense desire to perform kai'nkaryam to Him. LakshmaNa declares: aham asya avarah guNaih dAsyam upAgatah - It is my sa'nkalpam to perform kai'nkaryam to RAma because of His kalyANa guNa-s.
+
+All the obstacles to attaining Him - such as avidyA, karma, etc. are not natural [[P88]] attributes of the self; if we resort to Him by turning the karaNa-s - our thought, word and deed - towards Him, these obstacles disappear automatically. If we devote our thought, word and deed in His kai'nkaryam, then once the body falls, moksham is guaranteed - Akkai viDum pozhudu eN - once we get control of our karaNa-s, we should eagerly look forward to the time that our body falls, so that we attain Him.
+
+Again, all that is needed from us is the control of the three karaNa-s of thought, word and deed, and diversion of these towards Him. He takes care of the rest in attaining Him. This is available to everyone who has controlled the three karaNa-s and turned them towards Him, and so He is sarva saman and sarva yogyan – One who can be attained by all.
 </details>
 </details>

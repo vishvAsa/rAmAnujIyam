@@ -1,7 +1,6 @@
 +++
 title = "०४ कडलुम् मलैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०४ - ०४</summary>
 
 कडलुम्मलैयुंविसुम्बुम् तुऴायॆम्बोल्,  
@@ -239,5 +238,23 @@ Who does, in sweet array. Conch and Discuss wield.
 \(i\) If the wind is chill, the Āḻvār thinks it is due to delirium; i f the wind moves about, all over, all the time, gathering all the dust in the process, as is its wont, the Āḻvār thinks that it goes in search of the Lord with the frantic fervour of an importunate lover who dashes off, breaking all norms of feminine conduct, disfigures herself and musters public opinion for the acceleration of her union with her beloved.
 
 \(ii\) Periyāḻvār searched for the Lord in the milk ocean; Tirumaṅkai Āḻvār went roving round Tiruvēṅkaṭam, the Hill station and other pilgrim centres down below, playing the role of the importunate lover, referred to in (I) above. And here, Nammāḻvār is inclined to think that the wind is also a kindred soul, exhibiting a similar behaviour.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कटलुम् मलैयुम् विचुम्पुम् तुऴायॆम्पोल्  
+चुटर्कॊळिराप्पकल् तुञ्चायाल् तण्वाटाय्  
+अटल् कॊळ्पटै याऴियम्माऩैक् काण्पाऩ् नी  
+उटलुम् नोयिऱ्ऱायो ऊऴितोऱूऴिये.  
+
+kaDalum malaiyum visumbum tuzhAi em pOl cuDar koL irAp pagal tu'ncAyAl taN vADAi!
+
+aDal koL paDaiyAzhi ammAnaik kANbAn nI uDalum nOy uRRayO Uzhi tOr UzhiyE.
+
+taN vADAi! nI em pOl kaDalum malaiyum visumbum tuzhAi, cuDar koL irAp pagal tu'ncAyAl, aDal koL paDai Azhi ammAnaik kANbAn Uzhi Uzhi tORum uDalam nOy uRRAyO? - Oh cold breeze! Like me, you are also searching in the oceans, the mountains and the skies for the One who bears the powerful cakra in His hand, and it seems you also are afflicted with the disease that continues unabated for eons after eons. (AzhvAr's anubhavam is that the wind is shivering from cold because of its disease of separation from Him!)
+
+[[P13]] svAmi deshikan describes the gist of the current pAsuram with the words 'anveShTum prerakatvAt' (anveShaNam - searching for, seeking; preraka - urging, stimulating, impelling) - He impels His devotees to keep searching for Him day and night when they are separated from Him - cuDar koL irAp pagal tu'ncAyAl taN vADAi! 'The cold winds are blowing day and night without stopping, over the seas, mountains and skies, for several eons continuously, looking for Him all over, without winking their eyelids ever. It is as if they have made a promise to find Him one way or the other, and He has made a promise not to show Himself to them - such is the devotees' state when they feel separated from Him. BhagavAn drives His devotees to that state when they are separated from Him - one more of His guNa-s that supports His guNam of viraha dashA duHsahatvam (guNam at the dashakam level) - the utter unbearability of being separated from Him, experienced by a devotee.
+
+One is reminded of the mantra from the MahA nArAyaNa upaniShad that echoes AzhvAr's words in this pAsuram - ambhasya pAre bhuvanasya madhye nAkasya pR^iShThe mahato mahIyAn - 'The One who is greater than the great, resides in the vast ocean, in the atmospheric region, and in the celestial abode' - One who is residing in the Milky Ocean, in the Aditya maNDala, in shrI vaikuNTham, and also in the heart-cavity of all - kaDalum malaiyum visumbum tuzhAi em pOl.
 </details>
 </details>

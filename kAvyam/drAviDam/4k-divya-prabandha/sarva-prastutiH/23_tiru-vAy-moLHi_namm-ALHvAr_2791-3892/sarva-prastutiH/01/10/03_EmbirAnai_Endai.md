@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎम्बिरानै ऎन्दै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९२ - ०३</summary>
 
 ऎम्बिराऩैयॆन्दै तन्दैदन्दैक्कुम्  
@@ -242,5 +241,19 @@ Usually, the Lord, by pushing into the cruel samsāra punishes the bad people. I
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s tender solicitude for the devotees, overlooking their countless transgressions, springs from His close contact with the Divine Mother who is the very personification of grace.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎम्पिराऩै ऎन्तै तन्तै तन्तैक्कुम्  
+तम्पिराऩै तण् तामरैक् कण्णऩै,  
+कॊम्परावु नुण्णेरिटै मार्वऩै,  
+ऎम्पिराऩैत् तॊऴाय् मटनॆञ्चमे.  
+
+empirAnai endai tandai tandaikkum tam pirAnait taN tAmaraik kaNNanai kombarAvu nuN nEr iDai mArbanai empirAnit tozhAi maDa ne'njamE.
+
+"maDa ne'njamE! empirAnai, endai tandai tandaikkum tam pirAnai, taN tAmaraik kaNNanai, kombu arAvu nuN nEr iDai mArbanai, empirAnait tozhAi! - Oh my mind that is under my control! Continue to worship that empirAn who is my Lord, the Lord of all my ancestors, has beautiful lotus-like reddish eyes, and has PirATTi with the slender waist on His chest."
+
+svAmi DeSikan captures the gist of this pASuram through the words - vyakta pUrvopakAram - endai tandai tandaikkum tam pirAn - He who is known to have been One who has provided help and sustenance to all our ancestors from time immemorial. Note the mention of PirATTi by AzhvAr in this pASuram where he [[P239]] sings the praise of BhagavAn's guNam of being a paropakAran - always helping His devotees. AzhvAr meditates on the cause for this Mercy of His, and sings about PirATTi who is the cause of this mercy.
 </details>
 </details>

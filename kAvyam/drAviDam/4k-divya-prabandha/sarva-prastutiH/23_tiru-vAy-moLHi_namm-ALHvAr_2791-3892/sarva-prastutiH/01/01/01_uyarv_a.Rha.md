@@ -1,7 +1,6 @@
 +++
 title = "०१ उयर्व् अऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९१ - ०१</summary>
 
 उयर्व्+++(=औन्नत्य)+++-अऱव्+++(=इल्लाद)+++ उयर्-नलम्+++(=गुणम्|आनन्द)+++ उडैयवऩ् यवऩ् अवऩ्,  
@@ -1042,5 +1041,19 @@ Finally, the crux of this verse is placed. Through it, it is authoritatively den
 [^sm_01_01_1]:  “na sampadam samāhare vibhatām vinivartane, samartho dhriśyate kaścit tam vinā puruottamaṃ.”
 
 \(iv\) *Rid of ignorance*: Clear-cut knowledge, absolutely free from non-apprehension (*ajñāna*) or the error of mistaking the body for the soul, wrong apprehension (*anyatha-jñāna*) or the error of owing allegiance to other than the Supreme Lord (minor deities) and ‘*viparita-jñāna*’ (mis-apprehension or inverted apprehension), the error of thinking that the individual soul is the independent master and can enjoy itself (like the *kaivalya* class) whereas it is the sole servitor of the Lord, in whom vests the inviolable right to enjoy the former—such blemishless knowledge was dowered on the saint by the Lord’s free Grace—an act of Grace galore!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P58]] उयर्वऱ उयर् नलम् उटैयवऩ् यवऩ् अवऩ्  
+मयर्वऱ मति नलम् अरुळिऩऩ् यवऩ् अवऩ्  
+अयर्वऱुम् अमरर्कळ् अतिपति यवऩ् अवऩ्  
+तुयरऱु चुटर् अटि तॊऴुतु ऎऴु ऎऩ् मऩऩे!  
+
+urarvaRa uyar nalam uDaiyavan yavan avan mayarvaRa mati nalam aruLinan yavan avan ayarvaRum amarargaL adhipati yavan avan tuyar aRu SuDar aDi tozhudu ezhu en mananE!
+
+en mananE! uyarvaRa uyar nalam uDaiyavan yavan avan, mayarvaRa mati nalam aruLinan yavan avan, ayarvaRum amarargaL adhipati yavan avan, tuyar aRu SuDar aDi tozhudu ezhu.
+
+nis-sIma udyat guNatvAt - nis-sIma = unlimited, udyad-guNatvAt - having superior guNa-s; One Who has unlimited kalyANa guNa-s (uyarvaRa uyar nalam uDaimai). 'mayarvaRa mati nalam aruLudal' and 'amarargaL adhipatiyAi iruttal' are additional guNa-s sung in this pASuram, but the guNa that svAmi DeSikan has chosen as the principal guNa that goes to support the guNa of paratvam at the higher level is 'uyarvaRa uyar nalam uDaiyavan', or nis-sIma udyat guNavAn.
 </details>
 </details>

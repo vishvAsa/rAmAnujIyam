@@ -1,7 +1,6 @@
 +++
 title = "०७ यानॊट्टियॆन्नुळ् इरुत्तुव"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६३ - ०७</summary>
 
 याऩॊट्टियॆऩ्ऩुळ् इरुत्तुव मॆऩ्ऱिलऩ्,  
@@ -254,5 +253,19 @@ To the above said context, if asked, ‘after making the Āḻvār’s heart as 
 \(i\) The Lord entered the Āḻvār’s mind, pledged, as it were, to do so. This would show that the Āḻvār took no initiative in the matter. On the other hand, self-reliant and imperious that he was, he stood aloof, very much away from Him. But once a determined Lord took possession of the Āḻvār, the latter came under His magic spell, just like the miser who yielded to the resolute beggar, in the anecdote cited below.
 
 \(ii\) There was a Brāhman who was an abject miser; another was on his way to this man’s house to get a breakfast. People on the way told the latter that the man he was going to, was the most sordid wretch who would not give food to any one. Undaunted, the beggar sought out the miser and begged for food, showing his great need. The miser was adamant in refusing food but ṭhe beggar would not leave him. The miser had to yield at last and when he asked the beggar to produce his eating plate, the latter opened his garment and showed it. The miser grumbled and exclaimed “He who intends cutting another’s throat, certainly brings ṭhe sword with him”. So saying, he couldn’t help handing over to the persevering, rather provoking beggar, a little bit of rice and sauce to get rid of him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+याऩॊट्टियॆऩ्ऩुळ् इरुत्तुवमॆऩ्ऱिलऩ्  
+ताऩॊट्टिवन्तु ऎऩ्तऩि नॆञ्चै वञ्चित्तु  
+ऊऩॊट्टिनिऩ्ऱु ऎऩ् उयिरिल्कलन्तु - इयल्  
+वाऩॊट्टुमो इऩि ऎऩ्ऩै नॆकिऴ्क्कवे.  
+
+yAn oTTi ennuL iruttuvam enRilan tAn oTTi vandu en tani ne'njai va'njittu UnoTTi ninREn uyiril kalandu - iyal [[P197]] vAnoTTumO ini ennai negizhkkavE.
+
+"I did not make any effort to retain Him in my mind; He Himself has undertaken the effort to endear Himself to my 'independent' mind (unwilling to entertain Him) through His kalyANa guNa-s and His leelA-s; He Himself took the initiative to mingle with me and become part of my AtmA associated with my impure body; after doing all this, there is no way that He will let me get away from Him."
+
+svAmi DeSikan describes the thought from this pASuram through the words "tyAga AkA'ngkshA niroddhuh" – He who prevents any desire to leave Him (nirodhah, nirodhanam – confinement; restraint, check; obstruction) - yAn negizhkka avan ennai oTTmO? AzhvAr says: "BhagavAn fully knew that neither I nor my mind had any interest in getting Him and keeping Him in my mind. Yet He tricked me (va'njittu), and through His leelA-s and His kalyANa guNa-s, He succeeded in getting into my mind even though I am associated with an impure body etc. I am deeply attached to this body of mine, but He is even more attached to my body. He has taken a vow to enter into me and mingle with me. Having done all this, He has made sure that He will not let me have the slightest desire to wish to let Him get away now" – tyAga AkA'ngkshA niroddhuh.
 </details>
 </details>

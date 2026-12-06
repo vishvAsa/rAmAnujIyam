@@ -1,7 +1,6 @@
 +++
 title = "१० नादन् ञूलञ्गॊळ्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७७ - १०</summary>
 
 नादऩ्ञालङ्गॊळ् - पादऩ्, ऎऩ्ऩम्माऩ्,  
@@ -209,5 +208,17 @@ There is another commentation for the statement, ‘my Lord, the master has the 
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, who was all along maintaining that the Supreme Lord’s numerous incarnations were all for his sake, now says: “Who am I to voice forth the loving tenderness of the Lord, His uprightness which induced Him to incarnate so many times and iṇ so many ways? None is more competent to talk about Him Who, as Tṛivikrama, set His feet on one and all without distinction of high and low, than the Vedas, vociferous like the oceanic waters, in singing His glorious traits”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नातऩ् ञालङ्कॊळ् पातऩ् ऎऩ्ऩम्माऩ्  
+ओतम् पोल्किळर् वेतनीरऩे.  
+
+nAthan j~nAlam koL pAdan en ammAn Odam pOl kiLar veda nIranE.
+
+"My Lord is the Lord of all nitya sUri-s, as also One whose divine feet are worshiped by all in this world as well. His infinite auspicious qualities are sung by all the veda-s that extensively praise His greatness."
+
+The phrase 'j~nalam koL pAdan' in the above pASuram is interpreted as a reference to BhagavAn's Trivikrama incarnation – One whose divine feet were extended throughout all the three worlds. svAmi DeSikan captures this as the [[P215]] guNam emphasized in this pASuram – 'nIcocca grAhya pAde' – He whose divine feet extended to the reach of all without distinction of high and low level beings. Many vyAkhyAna-s stress the important message from this pASuram as 'One who is sung in all the veda-s'; however, SrI UV points out that svAmi DeSikan selected 'j~nAlam koL pAdan' as the primary guNam since it conveys His Arjava guNam more directly.
 </details>
 </details>

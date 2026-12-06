@@ -1,7 +1,6 @@
 +++
 title = "०८ नीयलैये शिऱुपूवाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३१ - ०८</summary>
 
 नीयलैये सिऱुबूवाय्। नॆडुमालार्क् कॆऩ्तूदाय्  
@@ -276,5 +275,19 @@ By hearing the complaint of the Nāyakī, mynah responds, ‘I accepted that, bu
 \(i\) ‘Pūvai’ is a nice-looking, tiny bird.
 
 \(ii\) Here is a thrilling anecdote. With declining health, Peria Tirumalai Nampi, one of the five Preceptors of Śrī Rāmānuja, became too feeble to offer the diurnal worship to the household Deity-Lord Kṛṣṇa, given the pet name of ‘*The little one dancing for butter*’. And so, one day, drawing aside the drapery that hung before the Deity, he prostrated and recited the last two lines of this particular song (as in the original text), the gist of which has been given above, in the last three lines.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नीयलैये चिऱुपूवाय्! नॆटुमालार्क्कु ऎऩ्तूताय्  
+नोयॆऩतु नुवलॆऩ्ऩ, नुवलाते इरुन्तॊऴिन्ताय्  
+चायलॊटु मणिमामै तळर्न्तेऩ् नाऩ् इऩि उऩतु  
+वायलकिल् इऩ्ऩटिचिल् वैप्पारै नाटाये.  
+
+nI alaiyE SiRu pUvAi! neDu mAlArkku en tUdAi nOi enadu nuval enna nuvalAdE irundu ozhindAi SAyaloDu maNi mAmai taLarndEn nAn ini unadu vAi alagil in aDiSil vaippArai nADAyE.
+
+SiRu pUvAi! nI alaiyE neDu mAlArkku en tUdAi enadu nOi nuval enna, nuvalAdE irundu ozhindAi. nAn maNi mAmai SayaloDu taLarndEn. ini unadu vAi alagil in adiSil vaippArai nADAyE - Oh little SarikA bird! Even after I asked you to go to [[P121]] my Supreme Lord who is endowed with extreme attachment to His devotees and convey to Him my disease of extreme love to Him, you have not gone and communicated my message, but have just stayed behind. As a result, I who fed you and brought you up continue to lose all my feminine beauty. Now it is time for you to look for someone other than me who will open your mouth and feed you the sweet rice inside your mouth with fondness.
+
+svAmi DeSikan describes the key guNa of BhagavAn sung in this pASuram as "sa'nga dairghyAt" - He who has extreme attachment to all the beings. (The word 'dairghyam' can be understood based on the word dIrgham - long, extended; 'sa'ngam' means attachment, love, affection). NammAzhvAr refers to BhagavAn as 'neDu mAlAr' in this pASuram - "neDumAlArkku en tUdAi-", and these words literally map to svAmi DeSikan's words - sa'nga dairghyam (neDu - long, extended, and mAl - love, affection, attachment). SrI Ve'nkaTeSAcArya gives the meaning 'ASritar iDattil migavum vyAmohattai uDaittAgaiyAlum' - He who has extreme attachment and love towards those who have surrendered to Him. SrI PBA gives the meaning - bhaktargaL pakkalil paittiyam piDittavar - When it comes to His devotees, BhagavAn is madly in love with them beyond all reason. It is this extreme attachment to His devotees that leads Him to forgive their sins - aparAdha sahatvam or kshamA. It may be noted that the word 'neDu mAlAr' has other interpretations as well; for instance, mAl also means the Supreme Being - mAl = perumai uDaiyavan, mEnmai uDaiyavan; neDu = vegu dUrattil irukkum - One who is far away; and neDu mAl could mean 'The Supreme Being who is far away from reach (for the nondevotee - yArum Or nilaimaiyanan ena aRivariya emperumAn - 1.3.4); one meaning given for the word 'neDu mAlArkku' is 'dur-labhatayA dUrabhUtanAna sarveSvaranukku - kiDaikka ariyavanAi irukkiRa emperumAnArkku - The Supreme Lord who is beyond easy access; or neDu - nINDa aiSvaryam uDaiyavanum, mAl = vyAmohattaiyum uDaiyavan - One [[P122]] who has supreme wealth and who has extreme attachment to the devotees. However, svAmi DeSikan has chosen the meaning 'sa'nga dairghyAt' - One who is extremely attached to His devotees, to capture the guNam of kshamA that is the most desirable guNam from the perspective of the devotee who has committed enormous sins, and who surrenders to Him and seeks His protection. Note that the guNam brought out in the previous pASuram was 'tiru mAlAr', and the guNam brought out in the current pASuram is 'neDu mAlAr'.
 </details>
 </details>

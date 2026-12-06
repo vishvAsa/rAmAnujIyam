@@ -1,7 +1,6 @@
 +++
 title = "०६ नीयुम् नानुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९५ - ०६</summary>
 
 नीयुम्नाऩुमिन् नेर्निऱ्किल्, मेल्मऱ्ऱोर्,  
@@ -252,5 +251,23 @@ The declaration, ‘Oh! Heart, the blackish gem hued Lord, the master protects a
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Addressing his mind, the Āḻvār says: “Our eternal Lord Who endears Himself to us like the Mother, whose love is proverbial, chastises like the Father, bent upon reforming us, revealed His resplendent form like unto a sapphire and enthralled me. If you and 1 persevere in this state, the Lord will see to it that we enjoy this perennial bliss for all time, keeping away all ills and evils”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नीयुम् नाऩुम् इन्नेर् निऱ्किल् मेल् मऱ्ऱोर्  
+नोयुम् चार्क्कॊटाऩ् नॆञ्चमे चॊऩ्ऩेऩ्  
+तायुम् तन्तैयुमाय् इव्वुलकिऩिल्  
+वायुम् ईचऩ् मणिवण्णऩ् ऎन्तैये.  
+
+nIyum nAnum in'nEr niRkil mEl maRROr nOyum SAr koDAn ne'njamE SonnEn tAyum tandaiyumAi iv-ulaginil vAyum ISan maNivaNNan endaiyE.
+
+"ne'njamE! nIyum nAnum in'nEr niRkil, mEl tAyum tandaiyumAi iv-ulaginil vAyum ISan endai maNivaNNan maRROr nOyum SAr koDAn SonnEn - Oh my mind! If you and I stand steadfast resorting to Him, then He who is our Mother and Father, retrieves us from the ocean of samsAra. He who is the Lord of all, and is blue-hued like a shining blue precious stone, will ensure that no negative attributes such as desire, anger, etc., come anywhere even close to us - and that is a promise".
+
+[[P245]] If we hold on to Him, then He will never let go of us. Even though the true devotee will have the natural disease of longing for union with Him constantly, the real diseases such as kAma and krodha - lust, anger, etc., won't come even near that devotee. He will do what is pleasing to us like a mother, and do what is good for us like a father. He takes incarnations in which He has His powers intact, just to be accessible to us. His tirumEni is beautiful like a beautiful, precious, blue diamond, just to attract us to Him. He is maNi vaNNan, beautiful and easy to handle - like a small beautiful bead.
+
+svAmi DeSikan describes the key aspect of this pASuram that reflects BhagavAn's guNam of "His magnanimity in giving Himself without constraint to His devotees" - 'sva vitaraNa audAryam' - through the words 'bandha mAtra upayAtam' - He who helps us purely based on His connection to us like the mother and father help their child - tAyum tandaiyumAi iv-ulaginil vAzhum ISan. A mother or father who see their child falling into a well will jump into the well instantly, without even thinking about their own safety. Similarly, BhagavAn will ignore all our faults, and help us just because He is our Lord and we are His possession (the Sesha-SeshI relationship, He being the Lord and we being His possessions).
+
+Again, note that AzhvAr stresses the need for our devotion to Him - nAnum nIyum in-nEr niRkil - if we continue to be steadfast in our devotion to Him, then He will not let anything happen to us. Otherwise, does He not help? Of course, He does - He gives us another opportunity through another birth and a fresh body, with its sense organs, etc., according to our karma. But what AzhvAr is talking about is the state where one's thought, word and deed are unswervingly dedicated to Him; for those, He ensures that the disease of being infected with desire and anger, and all other such diseases do not come anywhere near them.
 </details>
 </details>

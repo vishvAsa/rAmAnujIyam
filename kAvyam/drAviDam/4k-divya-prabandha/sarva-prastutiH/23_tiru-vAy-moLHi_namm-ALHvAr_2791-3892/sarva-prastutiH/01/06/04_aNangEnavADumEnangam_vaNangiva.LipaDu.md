@@ -1,7 +1,6 @@
 +++
 title = "०४ अणङ्गॆनवाडुमॆनङ्गम्, वणङ्गिवऴिपडुमीशन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४९ - ०४</summary>
 
 अणङ्गॆऩ आडुमॆ ऩङ्गम्  
@@ -218,5 +217,19 @@ To this verse, it shall be commented that, the Āḻvār, by thinking of the Lor
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As the Lord said in Bhagavad-Gītā, His lover’s thoughts are rivetted to Him, their lives are nestled in Him and their conversation is solely about Him, full of mutual enlightenment and entertainment. The debate, referred to, in this Song, could arise from the adoration of the Lord by the Celestials, from different angles, one group talking about the Lord’s transcendent glory and the other about His easy accessibility and loving condescension. The Āḻvār marvels at that even his faculties vie with the experience of that exalted band in heaven.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अणङ्कॆऩ आटुम् ऎऩङ्कम् वणङ्कि वऴिपटुम् ईचऩ्  
+पिणङ्कि अमरर् पितऱ्ऱुम् कुणङ्कॆऴु कॊळ्कैयिऩाऩे.  
+
+aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum ISan piNa'ngi amarar pidaRRum guNam kezhu koLgaiyinAnE.
+
+aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum ISan, amarar piNa'ngip pidaRRum guNam kezhu koLgaiyinAn – This Supreme Lord who is easily accessible for me to worship with my body as if it is fully intoxicated, is the same enperumAn who is endowed with so many auspicious qualities that the nitya sUri-s vie with each other to describe them. SrI PBA notes that based on PiLLAn's ARAyirappaDi vyAkhyAnam, the pATham could be 'guNam kezhu koL kalanAnE' – the reservoir of all kalyANa guNa-s.
+
+[[P175]] svAmi DeSikan describes the guNam sung in this pASuram through the phrase 'prahva Avarjya ISa bhAvAt', which has been explained as "He who has the divine nature that He becomes subservient to those who prostrate to Him with devotion". (prahva – one who is humble, one who prostrates with folded hands; Avarjya – bending down, subservient) – vaNa'ngi vazhi paDum ISan. SrI Ve'nkaTeSAcArya's explanation is: prahvI bhAvattAlE tAnE Avarjikkap paDubhavan AgaiyAlum; SrImad TirukkuDandai ANDavan explains svAmi DeSikan's guNAnubhavam as "vaNakkattAlE svAdhInap paDak kUDiyavan"; and SrI PBA gives the explanation "prahvargaLAlE AvarjanIyanAna ISvaran". Recall that the central theme for this tiruvAimozhi is the enjoyment of the guNa of sukara bhajanatvam of PerumAL – the ease with which He can be worshiped. There are two ways in which the pASuram can be placed in prose order for ease of understanding – piNa'ngi amarar pidaRRum guNam kezhu koL kalan Ana ISanaik kaNDu aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum aNa'ngu ena ADum en a'ngam vaNa'ngi vazhi paDum ISan, piNa'ngi amarar pidaRRum guNam kezhu koL kalanAn".
+
+The second prose order brings out the emphasis of 'sukara bhajanatvam' of emperumAn more directly. AzhvAr points out that just by thinking of BhagavAn's infinite kalyANa guNa-s in his mind, he derives such extreme joy that his whole body gets immersed in the enjoyment of His infinite kalyANa guNa-s, and starts dancing the 'aNa'ngu ADal' because of the flood of the thought of these kalyANa guNa-s in his mind. Thus, BhagavAn is the ISan that drives one to His worship so easily because He possesses such infinite kalyANa guNa-s – guNam kezhu koL kalanAn - this is the gist of the pASuram. One can think of svAmi DeSikan's words 'prahva Avarjya ISa bhAvAt' as "One who has the supreme attributes - kalyANa guNa-s - that make the devotee prostrate to Him with folded hands and makes them sub-servient (guNam kezhu kol kalanAn vaNa'ngi vazhi paDum ISan). This brings out the 'sukara [[P176]] bhajanatvam' directly. 'praha Avarjaika ISvara bhAvah = One who has the divinity that drives the devotee to prostrate with folded hands and to become subservient. The flood of the thought of His infinite kalyANa guNa-s that drive a devotee to worship Him in ecstasy is the same one that drives the nitya sUri-s to vie with each other in trying to outwit each other in describing and enjoying the flood of His kalyANa guNa-s one ahead of the other. BhagavAn is the Possessor of such infinite kalyANa guNa-s that attract the devotee to Him - the sukara bhajanatvam aspect of emperumAn.
 </details>
 </details>

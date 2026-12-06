@@ -1,7 +1,6 @@
 +++
 title = "०६ शेर्न्दार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२८ - ०६</summary>
 
 सेर्न्दार्दीविऩैगट् करुनञ्जैत्तिण्मदियै,  
@@ -213,5 +212,25 @@ From the earliest time this vassal is at your feet.
 When king Ambaṛṣa was doing *Tapas*, in devout contemplation of Lord Mahā Viṣṇu, the Lord appeared before him, disguised as Indra and insisted that the King should ask of him boons. As Indra was not the Deity the King was meditating upon, the latter resented the former’s intrusion and requested him to get away, his exalted position notwithstanding
 
 \(iv\) When a lustrous gem is reclaimed from the slush into which it had got sunk for long, it shines again as before, as this sheen is nothing new and the lustre always belonged to it. Similar is the case with the Āḻvār who always belonged to the Lord, but stands reclaimed only now.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+चेर्न्तार् तीविऩैकट् करुनञ्चैत् तिण्मतियै  
+तीर्न्तार् तम्मऩत्तुप् पिरियातवरुयिरै  
+चोर्न्ते पोकल् कॊटाच् चुटरै, अरक्कियै मूक्कु  
+ईर्न्तायै, अटियेऩ् अटैन्तेऩ् मुतल् मुऩ्ऩमे.  
+
+sErndAr tIvinaigaTku aru na'ncait tiN madiyai tIrndAr tam manattutp piriyAdavar uyirai sOrndE pOgal koDAc cuDarai arakkiyai mUkku IrndAyai aDiyEn aDaindEn mudal munnamE.
+
+[[P43]] From time immemorial, I have been fortunate to become the servant of One who is like destructive poison to the sins of those who have taken refuge in Him, bestows the strong will to be dedicated to Him, does not ever leave the minds of those who have realized that He is both the goal to be attained and the means to attain It, has the divine tirumEni (beautiful divine form) that ensures that they will never ever leave Him, and the One who bloodied the nose of shUrpaNakhA.
+
+SvAmi deshikan describes the guNam sung in this pAsuram as 'bhakta cittaika bhogyam' - He who becomes the only object of enjoyment in the minds of His devotees; He who does not ever leave the minds of His devotees - tIrndAr tam manattutp piriyAda avar uyirai aDiyEn aDaindEn. Once the devotee realizes His eternal servitude to BhagavAn, He occupies the mind of the devotee and gives Him the feeling that it was from time immemorial that the jIva has been the servant of the Lord, and makes him forget all the eons of suffering that the jIva had spent while being immersed in the ocean of samsAra. It is like the feeling of someone who has attained huge wealth suddenly, and will forget that he had been poor earlier. Recall that in the previous pAsuram, AzhvAr sang - 'un pAdam sErndEnE - I have attained Your feet. In the current pAsuram, he says that he had attained BhagavAn for as long as his soul has existed, not just now - aDiyEn aDaindEn mudal munnamE. In other words, the joy experienced on realizing that He is both the final Goal to be attained and the means to attain the Goal and surrendering to Him, is so great that it removes all previous suffering of not having experienced Him - such is the depth of the joy that the devotee gets.
+
+shrI UV explains this as "bhaktargaLin cittattil orE bhogyamAi vERonRum vERu samayattil idaRku mun anubhavittu tOnRAda paDi anubhavikkap paDugiravan".
+
+shrImad ANDavan gives the following quote that captures the spirit of this anubhavam: 'prAcIna duHkhamapi me sukhayanniva tvatpAdAravinda paricAra rasa pravAhaH' (svAmi deshikan's varadarAja pa'ncAsat 41) - 'The unobstructed flood of joy that results from kainkaryam performed at Your divine feet will make all my previous sufferings look like joy also (they will drown out all the previous sorrows)'.
+
+BhagavAn achieves this 'bhakta cittaika bhogyatvam' by giving the devotee the tiN madi - the strong mind to remain steadfast in his devotion, by being the 'sOrndE pOugal koDAc cuDar' - the guiding light that will keep the devotee from falling back into the ocean of samsAra, and by removing all obstacles to devotion to Him - arakkiyai mUkku IrndAyai.
 </details>
 </details>
