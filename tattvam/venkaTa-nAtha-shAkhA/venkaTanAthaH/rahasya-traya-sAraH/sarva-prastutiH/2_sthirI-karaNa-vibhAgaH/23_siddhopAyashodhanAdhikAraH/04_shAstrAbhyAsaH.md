@@ -193,4 +193,9 @@ y por **convencer** a los que están engañados por los argumentos engañosos (d
 [[P1983]]
 
 </details>
+
+<details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
+
+वेदार्त्त
+</details>
 </details>
