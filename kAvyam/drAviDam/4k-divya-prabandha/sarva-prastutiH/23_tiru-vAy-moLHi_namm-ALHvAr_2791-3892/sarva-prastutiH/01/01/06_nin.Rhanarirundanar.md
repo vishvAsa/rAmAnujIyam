@@ -33,7 +33,7 @@ and he is the mighty one:
 निन्तिरुववरु, कुळितिरुववरु, मलगिरुववरु, अलॆदाडुववरु, निन्तिरदवरु, कुळितिरदवरु, मलगिरदवरु, अलॆदाडदवरु, इवरु, यावागलू ऒन्दे रीतिय ऒप्पुवन्थ सहजस्वभावदवरु, ऎन्दु तिळियलु \(भाविसलु\) अरियदवरु. इवरु, यावागलू ऒन्दे सहजस्वभावदिन्द कूडिरुव नम्म दृढवन्तरे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ये तिष्ठन्ति य आसते चिद्-अचितो ये शेरते यान्ति ये
 तिष्ठन्त्य् आदि-निवृत्ति-भाज उभये ते ते यदीयात्मकाः ।
@@ -41,7 +41,7 @@ and he is the mighty one:
 यो ऽस्तित्वेन सदैक-रूप-विभवः श्रीमान् स नः संश्रुतः ॥ ६ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[तिष्यनॊ (७प्पुवेशिसि|तिष्ठन्तो ऽप्य् उपवेशिनो ऽपि]] शयिताश् चार-शीलाश् च ते  
 नोत्तिष्ठन्ति च [[नोवेशिन|नोपवेशिन]] इमे सुप्ता न सञ्चारिणः ।  
@@ -153,7 +153,7 @@ We have it on the firm authority of the Vedas, that it is our Supreme Lord, who 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:6. The Lord Śrīman Nārāyaṇa controls the worldly activities**
 
@@ -260,7 +260,7 @@ Moreover, if the content and treatment of this verse is accepted, then the above
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (६) निन्ननरिरुन्दनं किडिन नर्,  
 निलरिरुलर् किडलर् तिरिस्टर्,  

@@ -4,7 +4,7 @@ title = "+१० पॊरुम् नीळ्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
+<details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
 
 इत्थं तदीयानुभवैक-हेतुं  
 **निश्चित्य** चित्तं, तद् अपि **प्रशस्य** ।  
@@ -66,7 +66,7 @@ title = "+१० पॊरुम् नीळ्"
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
+<details><summary>Rangaswami - ईडु (en - प्रवेशम्) (यान्त्रिक-पाठः)</summary>
 
 [[P191]]
 

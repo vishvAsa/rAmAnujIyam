@@ -32,7 +32,7 @@ brings large precious stones and leaves them on its banks.
 सुन्दरवाद तिरुप्पेर् नगरिये
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्-वनाद्रिर् इति गाम् अवदं तदैव
 श्रीशो ममैत्य हृदि पूर्ण-तया प्रविष्टः ।

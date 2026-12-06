@@ -36,7 +36,7 @@ of the famous Nāraṇan:
 तुम्बिद तटाकगळिन्द शोभिसुव सुन्दरवाद तिरुक्कूरु हूरिन शठगोपन मातुगळु श्रेष्ठवाद पुष्पमालॆयॆनिसिद \(कवितासम्पत्तिन\) ऒन्दु साविर पाशुरगळल्लि, केळि, योचिसि, अरियतक्क ई हत्तु पाशुरगळु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 असङ्ख्य-तच्-छुभ-गुण-
 स्व-प्रकाश-स्थिरात्मनः ।
@@ -44,7 +44,7 @@ of the famous Nāraṇan:
 यणस्यैहि दृढं पदम् ॥ १० ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 अमितानन्द-सद्-वस्तु-कल्याण-गुण-वारिधेः ।  
 [[श्रीमन्नारायणन|श्रीमन्-नारायणस्यैव]] [[पादाब्बं|पादाब्जं]] दृढम् आश्रय ॥
@@ -154,7 +154,7 @@ Seek ye, the mighty feet (the sure haven of all) of Nāraṇaṉ, who is, at onc
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:10. The Tirumantra is the appropriate mantra to worship the Lord**
 
@@ -255,7 +255,7 @@ For better understanding of the commentary, the Tamiḻ phrase, ’īṟu ila’
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P23]]
 

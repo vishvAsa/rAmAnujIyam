@@ -35,7 +35,7 @@ who took away the affliction of Shiva, the father of Kumaran.
 बेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मूले चामरताम् उपेत्य चरताम् आप्ते पुरे ऽनन्त-सं-
 ज्ञे सेनेश्वर-पूजने ऽत्र दधते कैङ्कर्यम् अन्तस् सुराः ।

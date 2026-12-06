@@ -33,7 +33,7 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 म.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शैल-श्रीक-गृहान्तिके निबिडिते पुन्नाग-कुन्दैः [[स्फुरत्-|स्फुरद्-]]
 गन्धाढ्योपवने त्व् अनन्त-नगरे नामाद्भुतस्यैककम् ।

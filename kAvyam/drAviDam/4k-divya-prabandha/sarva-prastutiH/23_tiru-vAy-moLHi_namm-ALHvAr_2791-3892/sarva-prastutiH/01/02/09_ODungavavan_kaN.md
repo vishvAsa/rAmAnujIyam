@@ -29,7 +29,7 @@ when you leave your body you will join him:
 अवनल्लिये अडगिहोगु. निन्नॊळगॆ अडगिसिट्टुकॊण्डिरुवुदॆल्लवन्नू बिट्टुबिडु \(तॊलगिसु\). अनन्तर देहवन्नु नीगुव कालक्कॆ ऎदुरुनोडुत्तिरु. \(भगवन्नानस्मरणॆ माडुत्तिरु\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 तस्मिन् प्रवणतां नीते
 सर्व-सङ्कोच-मोचनम् ।
@@ -37,7 +37,7 @@ when you leave your body you will join him:
 वपुषो [[मुक्तय|मुक्त्य्]] अनेहसम् ॥ ९ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[आते च या तस्सिन्न शनि प्रतिबकाळि|आश्रिते च त्वया तस्मिन् नश्यन्ति प्रतिबन्धकाः]] ।  
 शरीर-त्याग-कालं तु [[प्रतिक्षस|प्रतीक्षस्व]] ततः परम् ॥
@@ -137,7 +137,7 @@ Once you (realise your true relationship with God, He, as the Proprietor and you
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:9. When surrender to the Lord, the hurdles will be vanished**
 
@@ -235,7 +235,7 @@ In another occasion, Embhār, the great Saint of the Śrīvaiṣṇava order gav
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (९) ऒडु वष९क-ऒडुलुमॆल्लान,  
 विडुववन्नु माक्कॆ पिडुवर प्रॊद ॥

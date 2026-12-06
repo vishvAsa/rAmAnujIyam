@@ -35,7 +35,7 @@ O heart, we will achieve what we want if we worship him.
 बेकु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सङ्कीर्त्योपगता वयं तु बहुधा नामानि नारायणं
 भू-लोके ऽधिक-सम्पद्-ऋद्धि-विलसद्-वाट्टारु-नाथो ऽधुना ।

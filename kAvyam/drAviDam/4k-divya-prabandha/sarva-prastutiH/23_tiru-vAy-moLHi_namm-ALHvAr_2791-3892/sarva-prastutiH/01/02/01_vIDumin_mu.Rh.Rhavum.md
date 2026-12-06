@@ -30,7 +30,7 @@ That will take you to moksha:
 ऎल्लवन्नू पूर्तियागि बिट्टुबिडि \(नाशगॊळिसि\), हागॆ, त्यजिसिद बळिक, निम्म आत्मनल्लि मनॆ मादिकॊण्डिरुववनल्लि नॆलॆगॊळिसिरि\(कॊनॆ माडिरि\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सर्वं त्यजत सन्त्यज्य
 स्वं च स्वामिनि मोक्षदे ।
@@ -38,7 +38,7 @@ That will take you to moksha:
 स्वाधारे ऽपीच्छतार्पणम् ॥ १ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 अन्यत् सर्वं परित्यज्य श्रीशे मोक्ष-प्रदे [[ह ।|हरौ ।]]  
 समर्पयत चात्मानं [[ययं|यूयं]] सर्वे मुमुक्षवः ॥
@@ -155,7 +155,7 @@ Give up, *in toto*, [all that militates against holding a rapport with God] and 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:1. Give up the other things and surrender to the Lord Śrīman Nārāyaṇa**
 
@@ -256,7 +256,7 @@ The word, ‘surrender’ also refers to the mode of submission. That is, the Ā
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 **[[प्रति|प्र॥]]** [[मुखवु|मुत्तवुम्]]-ऎल्ला वस्तुगळन्नू, नीडुर्मि-बिडिरि; नीडु शॆट्टु-अवुगळन्नु बिट्टु, उम् उयिर्-निम्म आत्म-तत्त्ववन्नु, नीडु उडैर्या इहै-[[सरमसदनाथन|परम-पद-नाथन]] सन्निधियल्लि, नीडुशियने-समर्पिसिरि.
 

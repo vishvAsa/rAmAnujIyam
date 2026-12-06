@@ -29,7 +29,7 @@ and her sighs are like burning fire.
 She folds her hands and worships you.”  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लङ्का-मर्दन ! हेति वक्ति च पुनः [[सत्वाढ्य|सत्त्वाढ्य]]-पक्षि-ध्वजे-
 त्य् एवं वक्ति च मानसे ऽति-शिथिला सोष्णं [[श्वसन्तो|श्वसन्ती]] [[मुहः|मुहुः]] ।

@@ -35,7 +35,7 @@ The god who is good and evil is our own:
 नानु, अवनु, इवनु, बेरॊब्ब, अवळु इवळु बेरॊब्बळु यारो ऒब्बळु, तावु, इवरु अवरु बेरॆयवरु, अदु इदु बेरॊन्दु यावुदो ऒन्दु, अळियुव \(नाशहॊन्दुव\) अदु इदु बेरॆयवु, ऒळ्ळॆयवस्तुगळु, कॆट्ट वस्तुगळु मुन्दॆ हुट्टुवुवु, गतिसि होदवु ऎल्लवू आगि इरुववनु आ सर्वेश्वरने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यो **भूत्वा** "ऽस्ति", "वयं", सु-दूर-निलयो, दूर-स्थितो, मध्य-गस्,
 दूर-स्थ+अत्क-गतान्तर-स्थिति-युताप्रष्टव्य-कोटि-स्थिताः ।
@@ -43,7 +43,7 @@ The god who is good and evil is our own:
 ते ते तद्-गुण--दुर्-गुणौ स हि गतं, भाव्यं, भवच् च **स्थितः** ॥ ४ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 सर्वं भाति स एव यद् वयम् असाव् एषो ऽप्य् अयं सा स्वयं  
 चैषेयं किल काऽपि च स्वयम् अमी ते ऽपीति चेमे तथा ।  
@@ -169,7 +169,7 @@ We, the masculine beings over here, as well as those at a distance, near at hand
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:4. The Lord Śrīman Nārāyaṇa controls the objects of the [[līlavibhūti|līlāvibhūti]]**
 
@@ -287,7 +287,7 @@ Nammāḻvār, in the first verse[^1_1_110], graciously puts forward the message
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (४) नामवनिवनुवनळिवळुवळॆवळो,  
 ताववरिवरुवरदु विदु वुदु नॆदु  

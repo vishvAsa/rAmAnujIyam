@@ -32,7 +32,7 @@ Our lord the beautiful Madhavan carries high
 his banner of a cruel eagle that destroys his enemies.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 निजारि-संसूदन-साक्षि-केतू
 रमा-धवो मङ्गल-विग्रह-श्रीः ।
@@ -40,7 +40,7 @@ his banner of a cruel eagle that destroys his enemies.
 समाश्रयत्-पाप-[[तत|ततिं]] समग्राम् ॥ १० ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 एवं महा-दुरित-वारिधि-शोषणं [[य|य-]]  
 [[श्रीर्मा|श् श्रीमान्]] करोति च स एव हरिः परात्मा ।  
@@ -147,7 +147,7 @@ Root out the fell sins (we dread).
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.6:10. The Lord Śrīman Nārāyaṇa and Śrī Lakṣmī eliminate the obstacles**
 
@@ -228,7 +228,7 @@ If asked, ‘when the Lord Śrīman Nārāyaṇa and Śrī Lakṣmī remove the 
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P71]] [[5 ॥|प्र॥]] तीयनैकळ्- [[घोरखापगळन्नु|घोरपापगळन्नु]], नॊडियारुम्-ऒन्दु [[क्षणवु|क्षणवू]] मुगियुव, अळ वैक्यण्-अष्टरल्लिये, कडिवार-छेदिसुववरु, अडु-आश्रितविरोधिगळन्नु नाशपडिसुव, पुट-गरुडनन्नु, कॊडिया- ध्वजवागि, उमर-ऎत्तिकॊण्डिरुव, वडिवु आर्-विलक्षणविग्रहयुक्तराद, माधवनार्-[[श्रीयःपतियादवरे|श्रियःपतियादवरे]].
 

@@ -36,7 +36,7 @@ This is how he loves to confuse you:
 बलगडॆयल्लिरुववनु त्रिपुरगळन्नुरिसिदवनु. हुट्टिद नाल्मुखनु पडॆद ऒळ्ळॆय लोकगळु तानू सह कण्णिगॆ काणिसुवन्तॆ स्थळवन्नु पडॆदद्दु नाभियल्लि, मेलागि, तन्न लोकदल्लि ताने अन्तर्यामियागिरुववनु. हेळहोदरॆ, इवॆल्लवू कडॆयल्लि अवन हॊट्टॆय ऒळगे\! इवॆल्ल अवन सम्मोहक व्यापारवे\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 आस्ते दग्धा पुराणां वपुषि सह-गणैर् दक्षिणे नाभि-पद्म-
 [[वृद्धयाढ्यो|वृद्ध्याढ्यो]] दिङ्-मुखस् तज्-जनित-विविध-[[वैविव्य|वैविध्य]]-युक्ताश् च लोकाः ।
@@ -44,7 +44,7 @@ This is how he loves to confuse you:
 वक्तुं कामे त्व् अनन्तास् तद्-उदर-निलया एष सर्वो ऽस्य माया ॥ ९ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 ब्रह्मा चापि [[चतुर्मुखजगता|चतुर्मुखस् स्व-जगता]] नाभी-पुटे वर्तते,  
 [[रुद्र, त्रिपुरा कः|रुद्रश् च त्रिपुरान्तकः]] किल हरेः पार्श्वं श्रितो दक्षिणम् ।  
@@ -175,7 +175,7 @@ In a manner of talking, these (great qualities of the Lord are innumerable, but)
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:9. The Lord’s avatāras are for the annihilation and the reestablishment**
 
@@ -292,7 +292,7 @@ In this context, if somebody, out of doubt stated, ‘if the meaning is describe
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (९) वलत्तर्न तिरिपुरमरित्तवॆनिडं पॆ तु  
 तलत्तु, ऎदिमुर्क पडॆ नल्लुलकमुम्  

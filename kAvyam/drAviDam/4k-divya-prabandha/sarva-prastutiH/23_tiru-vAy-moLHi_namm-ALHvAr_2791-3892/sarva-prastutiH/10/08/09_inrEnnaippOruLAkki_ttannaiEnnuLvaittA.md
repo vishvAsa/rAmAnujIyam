@@ -36,7 +36,7 @@ and I understood why I was hurt by my senses.
 उद्देशिसिद्दॆनॆ.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 कृत्वाद्य माम् अपि सद्-अर्थम् अधान् मयि स्वं
 मां बाह्य-गं खलु तदाधित किं चिकीर्षुः ।

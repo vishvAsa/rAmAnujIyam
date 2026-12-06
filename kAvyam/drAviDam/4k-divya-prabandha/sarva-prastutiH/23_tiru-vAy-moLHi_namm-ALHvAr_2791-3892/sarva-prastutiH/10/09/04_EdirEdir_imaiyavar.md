@@ -37,7 +37,7 @@ adorned with thulasi garlands dripping with honey in his hair.
 दल्लि घोष मॊळगितु.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 माध्वी-पूर्ण-प्रसव-तुलसी-मौळिमन्-माधवस्य
 स्वीयानां धुर्य् उपगत-सुरा विश्रमौकांसि तेनुः ।

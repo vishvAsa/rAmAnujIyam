@@ -30,7 +30,7 @@ If you know this, you will only think of him, the everlasting one:
 मिञ्चिन स्थितियल्लि इल्लदॆ, निलुकडॆयागिरुव आत्मदेहगळु ऎन्दु हेळुवुदन्नु नीवे स्वल्पयोचिसि \(गमनिसि\) नोडि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 शम्पा-स्थित्यापि शून्यानि
 शरीराणि स्थिरात्मनाम् ।
@@ -38,7 +38,7 @@ If you know this, you will only think of him, the everlasting one:
 भवन्तश् चिन्तयन्तु वै ॥ २ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 नित्यस्याप्यात्मनो [[देहाटितो७ष्यतिनश्वरः|देहास तडितो ऽप्य् अतिनश्वराः]] ।  
 [[आत|अत]] एव स्वयं यूयं नित्यं स्मरत माधवम् ॥
@@ -138,7 +138,7 @@ You will do well to pause for a while and discover for your selves that the bodi
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:2. Perceiving the demerits of the worldly things lead to the detachment**
 
@@ -220,7 +220,7 @@ In the first verse of this decade, Nammāḻvār advises us, ‘by leaving out t
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (२) मि९नियिल-मन्नुयिराक्कॆ कळॆ,  
 ऎन्नु विडप-उन्नु मि९नीरे ॥
