@@ -1,7 +1,6 @@
 +++
 title = "०६ कूत्तन्कोवलन् कुदऱ्ऱुवल्लशुरर्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८८ - ०६</summary>
 
 कूत्तन्कोवलन् कुदऱ्ऱुवल्लशुरर्गळ् कूऱ्ऱम्  
@@ -162,5 +161,156 @@ Unto us that extol Him and the Devas, He is sweet indeed.
 \(i\) No doubt, Śiva is famous as the great dancer (Naṭarājaṉ), full of thrills, but Lord Rāma’s very gait is said to have been entrancing—c.f. ‘Agrataḥ *prayayau* Rāmaḥ’ (Vālmīki Rāmāyaṇa) and equally majestic and enthralling was Lord Kṛṣṇa’s gait.
 
 \(ii\) While the Lord is deadly unto the Asuras who inflict miseries on the devout, He is very dear to His devotees, all alike, making no distinction between the ‘Nitya Sūrīs’ (Eternal Heroes) and the votary just admitted unto His fold. Could there be a greater friend and benefactor than the Lord Who keeps remembering His devotees, all the time, including those last moments of their lives when they remain unconscious and are no better than a piece of stone or log of wood, and conducts them to the highest state (Heaven)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no protection for us other than the divine feet of the most trustworthy emperumAn who is mercifully standing in thirumOgUr”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUththan – one who beautifully walks like an expert dancer  
+kOvalan – one who follows those who need protection, and protects them  
+kudhaRRu – those tormentors who can torture by biting  
+val – very strong  
+asurargaL – for demoniac persons such as kESi, dhEnuka et al  
+kURRam – being death personified  
+Eththum – praising as ananyaprayOjana (those who seek nothing but kainkaryam)  
+nangatkum – for us (who have no pride)  
+amararkkum – for nithyasUris who eternally enjoy him  
+munivarkkum – for sages  
+inban – being enjoyable  
+vAyththa – abundant  
+thaN – cool  
+paNai – by water bodies  
+vaLa vayal – and by beautiful fields  
+sUzh – surrounded  
+thirumOgUr – in thirumOgUr  
+Aththan – the most trustworthy emperumAn who is standing there for the devotees to surrender  
+thAmarai adi anRi – other than the ultimately enjoyable lotus like divine feet  
+maRRu araN ilam – we have no other protection.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn beautifully walks like an expert dancer; follows those who need protection, and protects them; he is death personified for very strong, demoniac persons such as kESi, dhEnuka et al who are tormentors who can torture by biting; he is enjoyable for us who praise him without any expectation other than kainkaryam, for nithyasUris who eternally enjoy him and for sages. We have no other protection than the ultimately enjoyable lotus like divine feet of the most trustworthy emperumAn who is standing for the devotees to surrender, who is residing in thirumOgUr which is surrounded by abundantly cool waterbodies and beautiful fields.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- kUththan – When he starts walking, it will resemble the dance of an
+  expert dancer. As said in SrI rAmAyaNam AraNya kANdam 11.1 “*agratha:
+  prayayau rAma:*” (SrI rAma walks first), when he walks, it will be apt
+  to hold an umbrella for him. Following him when he wallks in the front
+  would mean watching a dance while going. It is said in periyAzhwAr
+  thirumozhi “*Adal pAdal avai mARinar thAmE*” (Dancers and singers gave
+  up their dance and song) – when he played his divine flute, the
+  apsaras (celestial dancers) stopped singing on hearing that; they
+  stopped dancing when they saw his beautiful walk.
+- *kOvalan* – One who degrades himself to protect his devotees. He led a
+  piSASa \[gaNtAkarNan\] to paramapadham, being the grantor of
+  liberation.
+- *kudhaRRu val asurargaL kURRam* – He is death personified for very
+  prideful demons who torment others.
+- *Eththum …* – One who is \[equally\] enjoyable for us who surrender
+  unto him today and to those who are eternally surrendered to him as
+  said in “*vaigundhaththamararum munivarum*” (those who are amarar
+  (engaged in kainkaryam) and munivar (engaged in meditation)).
+- *vAyththa …* – The ultimate relative who is mercifully standing in
+  thirumOgUr which has beautiful water bodies and fertile fields. The
+  most trustworthy emperumAn who says in varAha charama SlOkam “*aham
+  smarAmi math bhaktham nayAmi*” (I will remember my devotee and
+  liberate him) for those who are unconscious during their last moments,
+  under whom one can place one’s burden and remain free, when one is in
+  danger.
+- *thAmarai adi anRi* – His divine feet are so enjoyable that they
+  cannot be ignored even if he is untrustworthy.
+- *maRRilam araNE* – We have no other persons as our protection. We have
+  no other refuge even if he is not enjoyable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no protection for us other than the divine feet of the most trustworthy emperumAn who is mercifully standing in thirumOgUr”.
+
+*kUththan kOvalan kudhaRRu vallasurargaL kURRam*  
+*Eththum nangatkum amararkkum munivarkkum inban*  
+*vAyththa thaN paNai vaLa vayal sUzh thirumOgUr*  
+*Aththan thAmarai adi anRi maRRilam araNE*
+
+emperumAn beautifully walks like an expert dancer; follows those who need protection, and protects them; he is death personified for very strong, demoniac persons such as kESi, dhEnuka et al who are tormentors who can torture by biting; he is enjoyable for us who praise him without any expectation other than kainkaryam, for nithyasUris who eternally enjoy him and for sages. We have no other protection than the ultimately enjoyable lotus like divine feet of the most trustworthy emperumAn who is standing for the devotees to surrender, who is residing in thirumOgUr which is surrounded by abundantly cool waterbodies and beautiful fields.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। अऩुबविप्पवर्गळुक्कु अऩुबवत्तैक् कॊडुप्पवऩाय् नम्बत्तगुन्दवऩाऩ ऎम्बॆरुमाऩ् तिरुवडिगळैत् तविर वेऱॊऩ्ऱै रक्षमाग उडैयोम् अल्लोम् ऎऩ्गिऱार्।
+
+*कूत्तऩ् कोवलऩ् कुदऱ्ऱु वल्लसुरर्गळ् कूऱ्ऱम्*  
+*एत्तुम् नङ्गट्कुम् अमरर्क्कुम् मुऩिवर्क्कुम् इऩ्बऩ्*  
+*वाय्त्त तण् पणै वळ वयल् सूऴ् तिरुमोगूर्*  
+*आत्तऩ् तामरै अडि अऩ्ऱि मऱ्ऱिलम् अरणे*
+
+तेर्न्द नाट्टियक्कारर् आडिऩाऱ्पोले नडप्पवऩाय्, काक्कप्पड वेण्डियवर्गळिऩ् पिऩ् सॆऩ्ऱु काप्पवऩाय्, तुऩ्बुऱुत्तुवर्गळाय् मिगवुम् पलम् वाय्न्द असुरर्गळुक्कु म्रुत्युवाय्, वेऱु प्रयोजऩत्तै ऎदिर्बार्क्कामल् कॊण्डाडुम् नमक्कुम्, अमरर्गळुक्कुम्, मुऩिवर्गळुक्कुम् आऩन्दत्तैक् कॊडुप्पवऩाय्, सम्रुत्तमाय् कुळिर्न्द नीर्निलैगळालुम् अऴगिय वयलालुम् सूऴप्पट्ट तिरुमोगूरिले अडियार्गळुक्कु नम्बिक्कैयुडऩ् पऱ्ऱुम्बडि निऱ्कुम् आप्तदमऩुडैय तामरैबोऩ्ऱ तिरुवडिगळै अऩ्ऱि वेऱु पुगल् उडैयोम् अल्लोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ तिरुमोगूरिनल्लि करुणॆयिंद निंतिरुव ऎंपॆरुमानरिगिंतलू नंबिकॆगॆ अर्हवाद, रक्षिसुव देवरु ऎल्लू इल्ल. आद्दरिंद अंतह दिव्य पादगळिगॆ शरणागतरागोण.”  
+  
+***कूत्तन् कोवलन् कुदऱ्ऱु वल् अशुरर्गळ् कूट्ऱम्,  
+एत्तुम् नङ्गट्कुम् अमरर्क्कुम् मुनिवर्क्कुम् इन्बन्,  
+वाय्‍त्त तण् पणै वळवयल् शूऴ् तिरुमोगूर्,  
+आत्तन्, तामरै अडियॆन्‍ऱि मऱ्ऱिलम् अरणे ॥***  
+  
+ऎंपॆरुमानरिगॆ नृत्यदल्लि परिणितरागिरुववरंतॆ सुंदरवाद नडिगॆयिदॆ. तम्म रक्षणॆय अवश्यकतॆ इरुववरन्नु हिंबालिसि, रक्षिसुत्तारॆ. अवरु केशि, धेनुक मुंताद बलशालियाद असुररिगॆ मृत्यु रूपवागिद्दारॆ. आ असुररु कडिदु ऎल्लरिगू तॊंदरॆयन्नुंटु माडिद्दरु. ऎंपॆरुमानरन्नु हॊगळि, कैंकर्‍यवन्नु बिट्टु बेरॆ एनू अपेक्षॆयिल्लद नमगॆ, नित्यसूरिगळिगॆ मत्तु मुनिगळिगॆ अवरु आनंदवन्नु कॊडुत्तारॆ. नमगॆ कॊनॆयवरॆगू आनंद कॊडबल्ल अत्यंत नंबिकॆगॆ अर्हवाद ऎंपॆरुमानर दिव्य पादगळन्नु बिट्टरॆ याव रक्षणॆयू इल्ल. अवरु तण्णगिन नीरिन ताणगळिंद मत्तु सुंदरवाद तोटगळिंद आवरिसल्पट्ट तिरुमोगूरिनल्लि भक्तरु शरणागुवुदक्कागिये नॆलॆसिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- ** “मनमु नम्म दगिन वाडु भगवानुडु. अतडि दिव्य पादालु तप्प मनकु रक्षण लेदु, आतडु मनपै कृपतो तिरुमोगूर्लो निलबडि उन्नाडु”. अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+कूत्तन्‌ कोवलन्‌ कुदऱ्ऱु वल्लशुरर्गळ्‌ कूऱ्ऱं  
+एत्तुं नंगट्कुं अमरर्कुं मुनिवर्कुं इन्बन्  
+वाय् त्त तण्‌ पणै वळ वयल्‌ शूळ् तिरुमोगूर्‌  
+आत्तन्‌ तामरै अडियन्ऱि मऱ्ऱिलं अरणे
+
+परमात्म ऒक निपुण नर्तकिला अंदंगा नडुस्तारु; रक्षण अवसरमैन वारिनि रक्षिस्तारु; मानवाळिनि हिंहपॆट्टे केशि, धेनुकासुरुल वंटि शक्ति उन्न राक्षसुलकु मरणमु वंटिवाडु; कैंकर्यमु तप्प वेरे इतर इच्छ लेकुंडा अतडिने स्तुतिंचे मनकु, आयननु नित्यमू आस्वादिंचे नित्यसूरुलकु मरियु ऋषुलकु आतडु आनंददायकुडु. अत्यंत विश्वसनीयुडु अयिन आ भगवानुडि कमलमु वंटि आ दिव्य पादालु तप्पा मनकु वेरे रक्षण लेदु. आ भगवानुडे, चुट्टू चल्लटि नीटि वनरुलु मरियु अंदमैन पॊलालु उन्न तिरुमोगूर्लो भक्तुलु शरणागति चेयुटकै कॊलुवै उन्नाडु.
+</details>
 </details>
 </details>

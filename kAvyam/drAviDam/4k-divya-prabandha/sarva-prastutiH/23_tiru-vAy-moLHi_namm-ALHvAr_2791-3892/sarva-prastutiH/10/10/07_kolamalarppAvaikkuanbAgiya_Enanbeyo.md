@@ -1,7 +1,6 @@
 +++
 title = "०७ कोलमलर्प्पावैक्कुअन्बागिय ऎन्अन्बेयो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८८ - ०७</summary>
 
 कोलमलर्प्पावैक्कुअन्बागिय ऎन्अन्बेयो  
@@ -178,5 +177,173 @@ Once having gained You, shall I now let you slip down?
 \(ii\) *The Lord’s advent as the Blissful Boar*. In Tiruviruttam, the first of the four hymnals of the Āḻvār, he banks upon the grace of ‘Varāha Mūrthi’, the Lord’s incarnation as the Blissful Boar and ends up by reinforcing this point. It is but appropriate that he should revert to this, as he concludes ‘Tiruvāymoḻi’, the last of his hymnals. The Earth having got submerged under the deep waters of the great deluge, the Lord pulled it out on His tusks; and here is a grand poetic imagery. The Lord, in the form of the magnificent Boar, with two protruding tusks gleaming white, rising from beneath the waters, picking up Mother Earth, is compared to a sapphire mountain rising up, gripping two Moons. While the Lord is compared to a Sapphire mountain and His two white protruding tusks are compared to two Moons, there is no mention of the Earth mounted on the Lord’s teeth, as it just faded out of sight in that moon-shine (the gleaming tusks).
 
 \(iii\) *Churning the blue ocean*: No doubt, it was the Milkocean that was churned but it is referred to, by the Āḻvār, as the blue ocean, due to the blue shade cast on it by the Lord of bluish hue. c.f. śloka 45 of Śrī Parāśara Bhaṭṭar’s “Śrī Raṅgarāja Sthavaṃ” (apipaṇipathi bhāvāth......) wherein the illustrious author describes the dome (vimāna), just above the Sanctum Sanctorum where Lord Raṅganātha reposes on serpent-bed. Although the dome is white, symbolising, as it does, Ādi-Śeṣa of white complexion, yet it gleams splendidly, says the author, like the blue sea, because of the upward dispersal of the rays of bluish tint from the Lord’s resplendent form of sapphire hue, down below.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You mercifully lifted me up from the ocean of samsAra and united with me since I am a servitor of periya pirAtti, just as you lifted up SrI bhUmip pirAtti who was drowned in the ocean of deluge and just as you churned the ocean and brought out periya pirAttiyAr and united with them; will I let you escape after having attained you who showed great love towards me?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOlam – physical beauty  
+malar – having enjoyability  
+pAvaikku – for pirAtti  
+anbAgiya – due to the love  
+en – towards me as well  
+anbEyO – having great love
+
+(as said in “*samuththithO neela ivAchalO mahAn*“)  
+neela varai – blue mountain  
+iraNdu piRai – two crescent moons  
+kavvi – holding  
+nimirndhadhu oppa – and as rising  
+kOlam – having distinguished physical beauty  
+onRu – a unique  
+varAgamAy – being mahAvarAha (great boar)  
+nilam – earth
+
+(immersing in the deluge and lifting it)  
+kOttidaik koNda – with the act of placing on the divine tusk  
+endhAy – being my lord (who reveals how he will lift me up from the samsAra)  
+neelam – bluish (due to your shadow falling on it)  
+kadal – ocean  
+kadaindhAy – oh one who churned and engaged in hard work to protect your devotees!  
+unnai – you (who are good to me and protect me through purushakAram \[of pirAtti\] in this manner)  
+peRRu – having attained  
+ini – after fully having you in my hand  
+pOkkuvanO – will I let you escape?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are having great love towards me as well due to your love for the beautiful and enjoyable pirAtti. Oh my lord who is having distinguished physical beauty in a unique, mahAvarAha form placing the earth on your tusk the act of which resembles a blue mountain holding two crescent moons and rising up! Oh one who churned the bluish ocean and engaged in hard work to protect your devotees! Having attained you and after having you fully in my hand, will I let you escape? “*neelak kadal*” could also mean ocean with bluish precious gems.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kOla malarp pAvaikku anbAgiya en anbEyO* – The words mercifully
+  spoken by parASara bhattar \[to nanjIyar\] during his final moments –
+  Our followers should recite this pAsuram along with dhvayam. Because
+  he is friendly towards periya pirAttiyAr, he is dear towards us who
+  are her servitors. AzhwAr is identifying the root cause for his love
+  as said in “*thirumAl ennai ALumAl*” (one who is having
+  Sriya:pathithvam, is very infatuated). Am I not the confidential
+  servitor of the private quarters?
+
+AzhwAr is asking “Isn’t there any cause for my love?”
+
+- *neela varai …* – Just as a dark mountain is rising up with two
+  crescent moons. The earth on the divine tusk resembles the mole in the
+  crescent moon.
+- *kOla varAgam* – emperumAn’s form as explained in nAchchiyAr
+  thirumozhi 11.8 “*mAsudambil nIr vArA*” (muddy water dripping from his
+  dirty body) is the cause for warding off evil eyes for AzhwAr; as the
+  beloved lady remained in dirt as said in “*pAsi thUrththuk kidandha
+  pAr magaL*” (SrI bhUmip pirAtti, who was covered with algae), had
+  emperumAn arrived in his original form, it would have been a farewell
+  for his love. The form which he assumed to reduce his glory, has made
+  AzhwAr ward off evil eye from him.
+- *onRAy* – AzhwAr is saying, emperumAn has only assumed the form of a
+  wild boar; but he is distinguished, due to having grown to cover the
+  three worlds.
+- *nilam kOttidaik koNda endhAy* – Oh one who lifted me who was consumed
+  by the ocean of samsAra just as you reached up to the wall of the
+  universe to lift the earth which was consumed by the deluge and placed
+  it on your tusk!
+- *neelak kadal kadaindhAy* – Oh one who churned the ocean to acquire
+  pirAtti!
+- *neelak kadal* – It \[milky ocean, which is usually white\] has become
+  dark due to the one who churns it; \[alternative explanation\] the
+  change in complexion due to dropping all the herbs; \[another
+  explanation\] by the blue colour, the blue precious gems are indicated
+  and hence saying rathnAkara (abode of gems) which has abundance of
+  such gems.
+- *unnaip peRRu inip pOkkuvanO* – Will I let you escape after you
+  engaged in activities similar to attaining SrI bhUmip pirAtti and
+  periya pirAtti, and attaining me? Am I going to abandon the wealth,
+  after being involved in the result acquired by your effort?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You mercifully lifted me up from the ocean of samsAra and united with me since I am a servitor of periya pirAtti, just as you lifted up SrI bhUmip pirAtti who was drowned in the ocean of deluge and just as you churned the ocean and brought out periya pirAttiyAr and united with them; will I let you escape after having attained you who showed great love towards me?”
+
+*kOla malarp pAvaikku anbAgiya en anbEyO*  
+*neela varai iraNdu piRai kavvi nimirndhadhoppa  
+kOla varAgam onRAy nilam kOttidaik koNda endhAy!  
+neelak kadal kadaindhAy! unnaip peRRu inip pOkkuvanO*
+
+You are having great love towards me as well due to your love for the beautiful and enjoyable pirAtti. Oh my lord who is having distinguished physical beauty in a unique, mahAvarAha form placing the earth on your tusk the act of which resembles a blue mountain holding two crescent moons and rising up! Oh one who churned the bluish ocean and engaged in hard work to protect your devotees! Having attained you and after having you fully in my hand, will I let you escape? “*neelak kadal*” could also mean ocean with bluish precious gems.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। अडियार्गळिऩ् रक्षगऩाऩ उऩ्ऩैप् पॆऱ्ऱुम्, इऩि विडुवेऩो ऎऩ्गिऱार्।
+
+*कोल मलर्प् पावैक्कु अऩ्बागिय ऎऩ् अऩ्बेयो*  
+*नील वरै इरण्डु पिऱै कव्वि निमिर्न्ददॊप्प*  
+*कोल वरागम् ऒऩ्ऱाय् निलम् कोट्टिडैक् कॊण्ड ऎन्दाय्!*  
+*नीलक् कडल् कडैन्दाय्! उऩ्ऩैप् पॆऱ्ऱु इऩिप् पोक्कुवऩो*
+
+वडिवऴगैयुम् इऩिमैयैयुम् उडैयवळाऩ पिराट्टिक्कु उगप्पाऩ अत्ताले ऎऩ्ऩिडत्तिलुम् मिगवुम् आसैयुडऩ् इरुप्पवऩे! नील रत्ऩगिरियाऩदु इरण्डु पिऱैयैक्कव्वि ऎऴुन्दिरुन्दाऱ्पोले सिऱन्द वडिवऴगै उडैय तऩित्तुवम् वाय्न्द महावराहमाय् पूमियै प्रळयत्तिलिरुन्दु मुऴुगि ऎडुत्तुत् तऩ् तिरु ऎयिऱ्ऱिले वैत्त सॆयलाले ऎऩक्कु स्वामियाऩवऩे! उऩ् वडिविऩ् निऴल्बट्टु नीलमाऩ कडलैक् कडैन्दु अडियार्गळै रक्षित्तवऩे! उऩ्ऩैप् पॆऱ्ऱुवैत्तु इऩि नऴुवविडुवेऩो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “नीनु नन्नन्नु संसार सागरदिंद करुणॆयिंद मेलक्कॆत्तिद्दीय मत्तु पॆरिय पिराट्टिय जॊतॆगॆ नीनु समागमवादंतॆ अवळ सेवकनाद नन्नल्लू ऒंदागिरुवॆ. नीनु श्री भूमि पिराट्टियन्नु प्रळय कालद समुद्रदिंद मेलॆत्तिरुव हागॆ मत्तु हालिन समुद्रवन्नु कडॆदु पॆरिय पिराट्टियन्नु हॊरगॆ तॆगॆदु, अवरॊंदिगॆ ऒंदाद हागॆ. नन्न मेलॆ अपरिमित प्रीतियन्नु तोरिद निन्नन्नु नानु पडॆद मेलॆ, नीनु तप्पिसिकॊंडु होगलु नानु बिडुत्तेनॆये?”  
+***कोलमलर् पावैक्कु अन्बागिय ऎन् अन्बेयो,  
+नीलवरै इरण्डु पिऱै कव्वि निमिर्न्ददॊप्प,  
+कोलवरागमॊन्‍ऱाय् निलम् कोट्टिडैक्कॊण्ड ऎन्दाय्,  
+नीलक्कडल् कडैन्दाय् उन्नै पॆऱ्ऱु इनि प्पोक्कुवनो ॥***  
+नीनु सुंदरवाद आनंदमयवाद पिराट्टिय मेलॆ इट्टिरुव प्रीतियन्ने नन्न मेलू इट्टिरुवॆ. ओह्! नन्न स्वामिये, विशिष्टवाद दैहिक अंदवन्नु हॊंदिरुव अनन्यवाद महावराह मूर्तिये! नीनु इडी भूमियन्नु निन्न कोरॆ दाडियल्लि हिडिदुकॊंडिरुवॆ. आ रूपवु ऒंदु ऎत्तरद नीलि पर्वतवु ऎरडु अर्ध चंद्रगळन्नु हिडिदुकॊंडु मेलेरुव हागिदॆ. ओह्! निन्न भक्तरन्नु सलहलु नीलिय बण्णद सागरवन्नु कडिदु कष्टद कॆलसदल्लि तॊडगिदवने! निन्नन्नु हॊंदि संपूर्णवागि नन्न कैय्यल्लि हिडिद मेलॆ , नानु निन्नन्नु तप्पिसिकॊंडु होगलु बिट्टेनॆयॆ? “नीलक्कडल्” ऎंदरॆ अमूल्य नीलि मुत्तु रत्नगळन्नॊळगॊंड कडलु ऎंदू अर्थविदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु- **“प्रळय समुद्रंलो मुनिगिपोतुन्न श्री भूमि पिराट्टिनि पैकि ऎत्तिनट्लु, सागर मथनमु चेसि पॆरिय पिराट्टिनि बयटकु तीसुकुवच्चि नीतो ऐक्यमु चेसुकुन्नट्ले, पॆरिय पिराट्टि सेवकुडनैन नन्नु ई संसारपु महासमुद्रमुलो नुंडि वॆलिकि तीसि नीतो ऐक्यमु चेसुकुन्नावु; ना पट्ल इंत गॊप्प प्रेम चूपिन निन्नु पॊंदिन तरुवात निन्नु नेनु ऎला वदुलुतानु?”, अनि आळ्वारु विवरिस्तुन्नारु.
+
+कोल मलर्‌ प्पावैक्कु अन्बागिय यॆन्‌ अन्बेयो  
+नील वरै इरंडु पिऱै कव्वि निमिर्ंददॊप्प  
+कोल वरागं ऒन्ऱाय्‌  निलं कोट्टिडै क्कॊंड ऎंदाय्‌!  
+नील क्कडल्‌ कडैंदाय्‌! उन्नै प्पॆऱ्ऱु इनै प्पोक्कुवनो
+
+आनंदिंच योग्यमैनदि, मुग्धमनोहरमैन पिराट्टि पट्ल नीकुन्न प्रेम वल्ल नीवु ना पट्ल कूडा गॊप्प प्रेमतो उन्नावु. महावराह रूपमुलो, नील पर्वतमु रॆंडु अर्धचंद्राकार चंद्रुलनु पट्टुकॊनि पैकि ऎत्तुतुन्नट्लु, भूमिनि नी रॆंडु कोरलतोपैकि ऎत्तिन सौंदर्य स्वरूपुडिगा अवतरिंचिन ओ भगवानुडा! नी भक्तुल रक्षण कोसमु नीलि महासमुद्रान्नि चिलिकि परिश्रमिंचिन ओ भगवानुडा!   निन्नु साधिंचिन तरुवात, निन्नु पूर्तिगा ना चेतिलो पॆट्टुकुन्न तरुवात, निन्नु ऎला  वदुलुतानु? “नीलक् कडल्” अंटे नीलिरंगुलो उन्न विलुवैन मणुलतो निंडि उन्न समुद्रं अनि अर्धमु.
+</details>
 </details>
 </details>

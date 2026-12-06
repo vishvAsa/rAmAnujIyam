@@ -1,7 +1,6 @@
 +++
 title = "११ विडलिल्शक्करत्तु अण्णल"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००१ - ११</summary>
 
 विडलिल्सक्करत् तण्णलै, मेवल्  
@@ -278,5 +277,143 @@ Them ardently, bestow heavenly bliss, from all ills freed.
 \(i\) These ten stanzas will confer on those who recite them heavenly bliss. It need not be questioned how these songs could, by themselves, grant Mokṣa, which is the sole prerogative of the Supreme Lord. What is intended to be conveyed by this end-song is that the recital of these ten songs will gladden the Lord and, as a consequence thereof, His gift of Mokṣa will follow. C.f. IV-5-11 where the lotus-born Lakṣmī is said to confer Mokṣa on those who recite the ten stanzas in that decad. Actually, the Lord is the sole Granter of Mokṣa but He grants it only through the instrumentality of Śrī Lakṣmī, as the Grand Intercessor between Man and God and her recommendatory role plays a very vital part in the ascent of Man to the foot-stool of God.
 
 \(ii\) In the last song, the Āḻvār had requested the Lord not to let him slip back to his old ways. The Lord assured the Āḻvār that he need have no misgivings whatsoever and added that it was not for giving up devotees like him that He was carrying in His hand the discus all the time. By implication, He could hold on to His devotee as firmly as He held the discus.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who have faith in this decad will achieve the goal explained in it”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “mOksham (liberation) is the result of this decad”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vidal – putting away  
+il – not  
+chakkaraththu – having divine chakra (disc)  
+aNNal – master/lord  
+mEval – approached  
+vidalil – one who cannot bear leaving  
+vaN – most magnanimous  
+kurugUrch chatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sol – mercifully said  
+kedal – disaster  
+il – that which will not occur  
+AyirathtuL – among the thousand pAsurams  
+ivai paththum – these 10 pAsurams  
+kiLarvArkku – for those who recite with desire  
+kedalil – not having disasters such as avidhyA etc  
+vIdu – blissful mOksham  
+seyyum – will facilitate
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The most magnanimous [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who cannot bear leaving [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), approached his lord/master emperumAn who never puts away his divine chakra; these ten pAsurams among the thousand pAsurams sung \[by such AzwAr\], ensure that those who recite them with desire will not be affected by any disaster; the pAsurams will themselves lead those persons to blissful mOksham where there are no disasters such as avidhyA etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed his divine chakra saying “Why are you doubting unnecessarily that I will leave you? See I never leave anyone”,
+
+- *vidalil chakkaraththu aNNalai* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praised
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who never puts away his divine chakra.
+- *mEval vidalil …* – The most magnanimous
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who
+  approached him due to his nature (of never putting his chakra away),
+  who cannot handle the separation from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). 
+  mercifully sang these pAsurams. Here, *vaNmai* (magnanimity) is the
+  aspect of revealing his experience in the form of these pAsurams to
+  help others.
+- *kedalil Ayiram* – These pAsurams which are giving good instructions
+  to avert the disaster for the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (self).
+- *avaRRil ippaththum* *kiLarvArkku kedalil vIdu seyyum* – for those who
+  are faithful on these pAsurams instead of being “I won’t give up if I
+  get it, but I won’t try for it hard if I don’t get it”, these pAsurams
+  will facilitate the result which is natural for the self, that has no
+  evil aspects, as prayed in “*thanakkEyAga vENum*” (should exist
+  without any ahankAram and mamakAram for the pleasure of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  exclusively) by
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) .
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prayed for
+  service to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  through his body/action.
+- In the second pAsuram, he prayed for service to emperumAn through his
+  mind.
+- In the third pAsuram, he prayed for service to emperumAn through his
+  speech/words.
+- In the fourth pAsuram, he established the goal which fits his true
+  nature.
+- In the fifth pAsuram, when emperumAn asked “who are you asking for
+  this result as”, he replied “whoever I may be, you should bless me
+  that I experience you and become blissful”.
+- In the sixth pAsuram, he asked emperumAn to bless him to experience
+  him with all three faculties (body, mind, speech) with love.
+- In the seventh pAsuram, he became upset since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did
+  not bless him like that immediately.
+- In the eighth pAsuram, he said “if you unite with me matching my
+  nature even for a moment, I won’t ask for that ever”.
+- In the ninth pAsuram,  he said “though I am qualified \[as a soul\] to
+  enjoy you, I have caused disaster to myself in not achieving that”.
+- In the tenth pAsuram, he said “Don’t ever let me fend for myself
+  saying ‘I have given him sufficient special knowledge’”
+- In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  explains the result for those who learn this decad and completes the
+  same.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ पामरुमूमलकुम्पडैत्त पर्पनाबावो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०८ - ०१</summary>
 
 पामरुमूमलकुम्पडैत्त पर्पनाबावो\!  
@@ -174,5 +173,160 @@ Oh, Lord, with lotus hands, when do I attain Your feet comely?
 \(iii\) The Āḻvār was enthralled by the Lord’s lotus eyes and thenceforward he has been subsisting on them alone. How then can the Lord withdraw from the Āḻvār his very sustenance?
 
 \(iv\) It was with His lotus hands that Śrī Kṛṣṇa embraced Akrūra and the same hands dealt a mortal blow to Kaṇṭākarṇa. And now, the Āḻvār is not asking the Lord to embrace him as He embraced Akrūra but only wants Him to say when exactly He would lift him unto His lotus feet, even as He, as Lord Rāma, assured Bharata about His return to Ayodhyā from exile at the end of fourteen years.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is calling out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “When will I reach you who are infinitely enjoyable due to your favours such as creation etc?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will I reach you who have distinguished relationship with me due to being the cause etc?”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pA – vastness  
+maru – having  
+mUvulagam – the universe which has three types of worlds such as kruthaka, akruthaka, kruthAkruthaka  
+padaiththa – created  
+paRpam – having lotus flower  
+nAbA – oh one who has divine navel!  
+pA maru mUvulagam – such universe  
+aLandha – measured to claim exclusive ownership  
+paRpam – infinitely enjoyable like lotus flower  
+pAdhA – oh one who has divine feet!
+
+(to acknowledge and protect those who are totally existing for him)  
+thAmarai – attractive like lotus  
+kaNNA – oh one who has divine eyes!
+
+(to give bliss by his touch)  
+thAmarai – distinguished like a lotus  
+kaiyA – oh one who has hands!  
+thaniyEn – due to abundance of hurdles I am helpless, my  
+thani – being unique in eliminating hurdles  
+ALA – oh master who can rule me!  
+unnai – you who are apt, enjoyable and protector, in this manner  
+enRu kol – when  
+sErvadhu – reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has divine navel which is having lotus flower, and who created the vast universe which has three types of worlds such as kruthaka, akruthaka, kruthAkruthaka! Oh one who has the infinitely enjoyable lotus flower like divine feet which measured such universe to claim exclusive ownership! Oh one who has attractive lotus like divine eyes! Oh one who has distinguished lotus like hands! Oh master who is unique in eliminating hurdles and can rule me, who is helpless due to abundance of hurdles! When will I reach you who are apt, enjoyable and protector, in this manner? The presence of “O!” at the end of each line indicates the great sorrow.
+
+Note: kruthaka \[The bottom seven layers of the universe – athala to pAthAla and the three middle layers – bhU lOka, bhuvar lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers of the universe – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift to higher layers at that time\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAmaru mUvulagum padaiththa paRpanAbAvO* – pA indicates an entity,
+  implying abundance of entities; that is – the three worlds which have
+  abundance of entities. pAmaru can be seen as a single word, and in
+  that case, it would mean the three worlds which are filled with pApa
+  (sins). (another explanation – pA indicates vast, indicating worlds
+  which have vastness). mUvulagam indicates the worlds which are in the
+  top, middle and bottom layers; alternatively, it could mean kruthaka,
+  akruthaka and kruthAkruthaka.
+- *padaiththa paRpanAbAvO* – Like calling out “oh my mother!” Does he
+  only have the aptness \[natural relationship\]? Would I not be relaxed
+  if he did not have the enjoyability? \[i.e. he has an enjoyable form
+  with beautiful lotus flower in his divine navel\] Did you create these
+  only to destroy them? Why are you destroying the existing entity
+  \[me\], while you are creating new entities \[during creation\]?
+- *pAmaru mUvulagaLandha* – Would I not be relaxed if you created them
+  and let them fend for themselves? You are carefully protecting them,
+  like a mother. While I who have great desire as said in thiruvAimozhi
+  9.2.2 “*padikkaLavAga nimirndha nin pAdha pangayamE thalaikkaNiyAy*”
+  (Your divine, lotus feet which rose matching your form are the
+  decoration on my head), you are placing your divine feet on those who
+  have no desire! Are you not the one who would redeem this earth by
+  crossing the boundary, when those persons such as  mahAbali et al
+  capture the worlds like an eagle catching its prey?
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Yes, I have done that. What do you need now?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *thAmaraik kaNNAvO* – We depend on you for our creation, nurturing and
+  life on you only; AzhwAr is saying to emperumAn that he should glance
+  with his divine eyes as said in SrIvishNu purANam 1.20.16 “*avalOkana
+  dhAnEna bhUyOmAm pAlaya*” (Oh lord! protect me with your glance). So,
+  he meditated upon the beauty of the divine eyes; but he did not see
+  his presence amidst the nithyasUris who consider the beauty of those
+  divine eyes as their life; so, he identifies himself to be *thaniyEn*
+  (lonely one).
+- *thaniyEn thani ALAvO* – Oh one who rules me by placing in a third
+  position beyond the material realm where everyone sustains himself by
+  the glance of women and the spiritual realm where everyone sustains
+  himself by your divine glance! Alternative explanation – as I am fully
+  dependent on your mercy, you made me the full (lone) target of your
+  eyes and are ruling me!
+- *thAmaraik kaiyAvO* – Would I get like akrUra? SrIvishNu purANam
+  “*sOpyEnam …*” (akrUra kept thinking about krishNa’s features
+  throughout his travel and was embraced by krishNa when they met) –
+  krishNa touched him such that all the features of his divine hands
+  were imprinted on akrUra’s body and as akrUra stood dumbfounded by
+  that touch, he himself picked up akrUra’s hand, and embraced him so
+  tightly that two persons were not seen there. As said in hari vamSam
+  275.15 “*karENa mrudhunA dhEva: pApAnni: mOchayan hari:*” (With his
+  tender hand, krishNa touched the body of gaNtAkarNan).
+- *unnai enRukol sErvadhuvE* – Would you only fix a date for your
+  younger brothers as in SrI rAmAyaNam yudhdha kANdam 127.1 “*pUrNE
+  chathurdhaSE varshE panchamyAm*” (on the panchami (fifth day) after
+  fourteen years)? Should you not specify a date for your distinguished
+  servitors saying “you will get it on this particular day”? A servitor
+  should wait for the master to grant it on the day he (master) wishes.
+  But I am unable to be patient in that manner.
+- *thaniyEn – unnai enRukol sErvadhuvE* – A nAra (sentient) cannot live
+  being separated from nArAyaNa (the lord); now, reaching/uniting means
+  – uniting with the assembly of nithyasUris as said in [thiruvAimozhi –
+  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+  “*adiyArgaL kuzhAngaLai udan kUduvadhu*“. How will we derive this
+  meaning when [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says “*unnai enRukol sErvadhu*” (when will I reach you)? Since it is
+  said in [thiruvAimozhi
+  4.9.10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-9-10-kandu-kettu/)
+  “*oNdodiyAL thirumagaLum nIyumE nilA niRpa*” (While
+  [SrImahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
+  the one who is having distinguished forearms with ornaments like
+  bangles, and you stand alone), this meaning will be naturally derived
+  \[i.e. in paramapadham, while innumerable nithyasUris (eternal
+  associates) including other consorts of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  mukthAthmAs (liberated souls) are present, in this pAsuram only
+  emperumAn and pirAtti are said to be present – this implies that
+  everyone is subservient to them. Similarly, when emperumAn is
+  mentioned, it implies the assembly of his devotees\].
+</details>
 </details>
 </details>

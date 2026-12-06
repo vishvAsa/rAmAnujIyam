@@ -1,7 +1,6 @@
 +++
 title = "०४ पावियेन्मनत्तेनिन्रीरुमालो वाडैतण्वाडैवॆव्वाडैयालो\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६४ - ०४</summary>
 
 पावियेन्मनत्तेनिन्रीरुमालो वाडैतण्वाडैवॆव्वाडैयालो\!  
@@ -174,5 +173,127 @@ My mind too, my companion of yore, is now of no avail.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It would be hardly appropriate for an young lady to give vent to expressions of this kind, openly complaining of her amorous lot. But then, the Nāyakī does not mince matters; she makes no secret of the fact that her feminity is no longer *intact*, having been thrown out of gear by her erstwhile union with the Lord. The Divine bee (Lord) has sucked the flower of her feminity and sapped it. Even the other alternative to external perception, namely, mental comprehension and rapport is not possible, the mind having also become defunct.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Instead of tormenting me by reminding him, they are individually tormenting me like fire”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pAviyEn manaththE – I am having sin (to have the all-favourable aspects to be unfavourable), in my heart  
+ninRu – staying firmly (instead of being superficial)  
+vAdai – northerly wind  
+eerum – piercing;  
+thaN vAdai – the cool, favourable northerly wind (being cool and favourable for everyone including me, during his union with me)  
+vevvAdai – being hot northerly wind (as said in “*panippiyalvellAm thavirndheri vIsum*“)  
+mEvu – that which is dense to pacify everyone  
+thaN – cool  
+madhiyam – moon  
+vem madhiyam – pouring fire;  
+men malarp paLLi – the mattress which is made of tender flowers  
+vem paLLi – unlike previously, it feels like a mattress made of fire;  
+am – attractive  
+thUvi – having wings  
+puL – periya thiruvadi (garudAzhwAr)  
+udai – having as vehicle  
+dheyvam – supreme lord  
+vaNdu – beetle  
+thudhaindha – having become devoid of essence due to being enjoyed by  
+em peNmai – my femininity  
+idhu – this  
+am pU – remained like a tender flower (which cannot handle any suffering);  
+Aviyin param alla – unable to handle by this AthmA  
+vagaigaL – his acts of union and separation and the different harmful entities
+
+(to remain peaceful)  
+yAmudai – our faculty  
+nenjamum – heart  
+thuNai anRu – not remaining as a companion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Northerly wind is staying firmly and piercing my heart , me who is having sin; the cool, favourable northerly wind is now being hot northerly wind; the cool moon which is dense to pacify everyone, is pouring fire; the mattress which is made of tender flowers, unlike previously, feels like a mattress made of fire; the beetle, that is, the supreme lord who is having periya thiruvadi who is having attractive wings, as vehicle, enjoyed me to be make me devoid of any essence, and my femininity remains like a tender flower; his acts of union and separation and the different harmful entities which are unable to be handled by this AthmA and the heart, our faculty is not remaining as a companion. thudhaigai – stomping.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAviyEn manaththE ninRu eerumAlO* – The townspeople will place this
+  beautiful form of emperumAn in their hearts and eliminate their sins!
+  It is this form which is meditated upon as SubASrayam (auspiscious
+  abode) and whatever has been desired is attained. \[The same form is
+  tormenting me in separation – this is my sin\]
+- *vAdai …* – Did I just have internal enemies and get to enjoy
+  externally? The way the cool northerly breeze feels like hot northerly
+  wind, is similar to be identified by one’s own son as said in
+  “*SukathAtham*” (vyAsa, the father of Suka). (Isn’t agni the son of
+  vAyu?) The northerly breeze which is normally cool, feels like fire
+  and is tormenting. She says “*thaNvAdai*” (cool northerly breeze)
+  based on the words of her mother; she says “*vevvAdai*” (hot northerly
+  wind) based on her own experience.
+- *mEvu thaN madhiyam vem madhiyamAlO* – As the townspeople would seek
+  moon fearing heat, she also tried to do the same; the moon felt like
+  embodiment of fire; since moon knew emperumAn’s heart, he also behaved
+  differently; purusha sUktham “*chandhramA manasO jAtha:*” (moon takes
+  birth from bhagavAn’s mind). As moon knew that krishNa’s heart is hard
+  as a stone, it became hot.
+- *men malarp paLLi* – As everything outside became harmful, she became
+  frightened and went to her mattress; that was a mattress made for a
+  couple. The mattress made of tender flowers is now tormenting her. She
+  thought that the northerly breeze and the moon are better. The
+  mattress which was used by couple, can be hurtful when used by a
+  single person.
+- *thUvi …* – The flower, which is my femininity, which was extracted of
+  all the essence by emperumAn, the beetle, which has periya thiruvadi
+  as vehicle, was tormented in this manner. As the mattress became
+  hurtful, she went outside; her femininity which is natural for her,
+  became broken. He destroyed her femininity by arriving atop the
+  beautiful periya thiruvadi who is having attractive wings. One who
+  rides garuda is the supreme lord. She is saying “idhu” (this) – since
+  the manner in which she lost her femininity is beyond words.
+- *Aviyin param alla vagaigaLAlO* – Saying that when he united, his
+  interactions were beyond her capability to handle; or saying that the
+  eagerness of the harmful entities is beyond the ability of the AthmA
+  to handle.
+- *yAm udai nenjamum thuNai anRAlO* – When the external factors become
+  harmful, one can sustain if the heart is present, by sharing the grief
+  with the heart; even my heart is not being a companion now.
+</details>
 </details>
 </details>

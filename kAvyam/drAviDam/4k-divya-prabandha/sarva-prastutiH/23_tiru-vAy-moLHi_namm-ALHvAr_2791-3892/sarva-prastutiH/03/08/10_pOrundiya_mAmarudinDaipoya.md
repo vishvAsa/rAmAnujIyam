@@ -1,7 +1,6 @@
 +++
 title = "१० पॊरुन्दिय मामरुदिन्डैपोय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०९९ - १०</summary>
 
 पॊरुन्दिय मामरु तिऩ्ऩिडै पोयवॆम्  
@@ -205,5 +204,136 @@ Eager in the extreme to behold your lovely feet!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Sage Nārada saw Nalakūpar and Maṇigrīva [Maṇigṛva], sons of Kubera, the Deity of Wealth, bathing in the river naked, and cursed them to become mere trees. Tied to a mortar by Queen Yaśodhā [Yasodha], as a punishment for His many pranks, Kṛṣṇa crawled on and hit the trees in question. The trees fell down and broke, releasing the regenerated Gandharvas from within. Sage Parāśara, who chronicled this episode in his Viṣṇupurāṇa, admired Śrī Kṛṣṇa’s lotus eyes, in this context. The Āḻvār’s mind is, however, steeped, as usual, in the feet of the crawling Lad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How long will I who is won-over by your qualities, who is suffering due to not being able to see you, have to suffer?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr says “How long will I have to call out to see the divine feet which effortlessly eliminate the hurdles?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How long will I, who is suffering in not being able to see you, have to call out for you?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+porundhiya – bushy  
+mA marudhin idai – in between two huge arjuna (terminalia arjuna) trees  
+pOya – entered and effortlessly crushed them  
+em perum thagAy – oh great entity, who gave yourself to us!  
+un – your  
+kazhal – reddish divine feet  
+kANiya – to see  
+pEdhu – attachment  
+uRRu – one who is having  
+varundhi – grieving  
+nAn – I (who cannot wait any longer)  
+vAsagam – words in praise of your glories  
+mAlai koNdu – with a garland of such words  
+unnaiyE – exclusively towards you (who is perfectly enjoyable)  
+irundhu irundhu – being weak  
+eththanai kAlam – how long  
+pulambuvan – will call out?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh great entity, who gave yourself to us by entering between the two arjuna trees and effortlessly crushing them! Being weak and having great attachment to see your reddish divine feet, feeling grieved \[due to not seeing them\], I submitted exclusively towards you, a garland of words in praise of your qualities. How long will I do this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *porundhiya mA marudhu* – marudhu (arjuna tree), mA marudhu (big
+  arjuna tree), porundhiya mA marudhu (big bushy tree). By *marudhu*,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) indicates a
+  tree; as said in thirumAlai 27 “*marangaL pOl valiya nenjam*”
+  (hardened heart like trees), for hardness, tree is usually cited as
+  example; by this – AzhwAr indicates the hardness of the heart; mA
+  indicates black color which highlights anger. Alternatively mA
+  indicates hugeness. That is, without anyone doing anything, it is
+  ready to fall \[and kill\]. porundhiya is also explained as awaiting
+  patiently to complete the particular task – the great arjuna tree
+  which is waiting to complete its task. The like mindedness of both the
+  trees \[the asuras who are standing in the form of the two trees\]  is
+  explained.  Thus, being uniformly focussed on their task, having
+  anger, and having hardened hearts which do not soften even after
+  seeing krishNa.
+- *idai pOy* – While it is fearful to even approach them, he entered
+  them casually as if it is an open hole in a single tree.
+- *pOya em perum thagAy* – Oh the great one who gave yourself who is the
+  lord by entering the trees!
+- *un kazhal* … – As said in “*thatha:
+  katakatASabdhsamAkarNanathathpara:*” (being joyful after hearing the
+  sound of the trees falling),
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\] desiring
+  to see the divine feet of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which resemble the complexion of his reddish eyes which was expanded
+  \[in amazement\] in seeing the falling trees after hearing the sound
+  of the same. The sage parASara greatly desired to see the divine
+  reddish eyes as said in SrIvishNu purANam 5.6 “… *jagAma
+  kamalEkshaNa:*” (When yaSOdhA was busy with household chores,
+  lotus-eyed krishNa went through the arjuna trees); AzhwAr desires to
+  see the divine feet of the crawling krishNa. He never leaves the
+  divine feet of emperumAn in all states. Everyone will search for their
+  lifeline; AzhwAr too searches for his lifeline \[emperumAn’s lotus
+  feet\].
+- *pEdhuRRu* – being bewildered.
+- *varundhi* – the amount of grief will match the object which was lost
+  \[since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  great, the agony in missing him is also great\].
+- *nAn* – I who sustained myself by depending on your divine feet. I who
+  will not sustain myself in separation of the same and will survive
+  when I attain them as said in thiruvAimozhi 2.9.1 “*nin semmA pAdha
+  paRputh thalai sErththu ollai*” (At once, you place your divine lotus
+  feet on my head).
+- *vAsaga mAlai koNdu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels as if
+  he is lifting and holding a mountain, by speaking a word in praise
+  \[he is so weak and tender that he cannot even do that\].
+- *unnai* – You, who cannot be comprehensively spoken about.
+  thaiththiriya upanishath Anandhavalli “*yath vAchO nivarthanthE
+  aprApya manasA saha*” (the words returned being unable to glorify
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  fully and even the mind cannot comprehend him).
+- *irundhu irundhu* – When starting to say a word, before completing it,
+  he needs to think about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for
+  long time.
+- *eththanai kAlam pulambuvanE* – He will not utter a word as means to
+  attain him; but he cannot stop speaking about him as part of the goal
+  \[kainkaryam\]; AzhwAr asks “what is the end for this?”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ शॊल्लमाट्टेनडियेन् उन्तुळङ्गु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६११ - ०५</summary>
 
 शॊल्लमाट्टेनडियेन् उन्तुळङ्गु शोदित्तिरुप्पादम्  
@@ -176,5 +175,114 @@ According to Parāśara Bhaṭṭar, the Āḻvār prays unto the Lord:
 > suggest how I can acquire it”.
 
 Ācārya Ammaṅki Ammāl would say: “With Your dazzling feet illumining my mind all the time, there is no room whatever for nescience, the distressing darkness; if such darkness could, however, be induced in me, I can safely align myself with the worldlings and run after food and raiment like them, forgetting You altogether.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Your beauty remains in my heart constantly reminding me \[about it\] and tormenting me; you should tell me a way to forget it”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – by ocean  
+sUzh – surrounded  
+malllal – big  
+gyAlam – universe  
+muzhudhu – fully  
+uNda – placing in stomach (so that it is not consumed by the deluge)  
+mA – filled  
+nIr – having water  
+koNdal – like a dark cloud  
+vaNNanE – oh one who is having the form!  
+adiyEn – I who am enslaved (by your help when needed)
+
+(for your shining in my heart)  
+solla mAttEn – I cannot express in words;  
+un – your  
+thuLangu – shining  
+sOdhi – having radiance  
+thiruppAdham – divine feet  
+ellai il – boundless  
+sIr – having beauty  
+iLa nAyiRu – youthful suns (which are seen early in the morning)  
+iraNdu pOl – like two of them  
+en – my  
+uLLa A – remained inside me;
+
+shining in this manner (and not to suffer due to not attaining and enjoying the same),  
+allal – as sorrow  
+ennum – to be said  
+iruL – darkness (of forgetfulness)  
+sErdhaRku – to attain  
+upAyam – means  
+ennE – what? (you should tell)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having a form which is like a dark cloud filled with water, who fully placed the big universe surrounded by ocean, in your stomach! I who am enslaved by you cannot express in words \[the reason why you are shining in me\]; your divine feet having shining radiance remained in me like two youthful suns having boundless beauty; what means is there to attain the darkness to be said as sorrow? While the divine feet are shining, since AzhwAr does not get to enjoy them physically, he prefers forgetting them. Since, the previous pAsurams and the subsequent pAsurams in this decad reveal his sorrow, this pAsuram should also be seen in this context only.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *solla mAttEn* – I cannot express in words the manner in which you
+  remain in my heart and torment me.
+- *adiyEn* – Due to our relationship \[you being the master and I being
+  the servitor\] I cannot avoid you.
+- *un thuLangu …* – What is that \[I cannot avoid\]? Your divine feet
+  with shining radiance.
+- *ellai …* – They are tormenting me by remaining in my heart like two
+  youthful suns with boundless beauty. Here they are said to be youthful
+  suns, since they can be seen without straining the eyes, and they are
+  in the starting stage of their tormenting.
+- *iLa nAyiRu* – As they torment me, their youthfulness keep increasing.
+- *(en uLLavA solla mAttEn* – I cannot express in words, how they do it)
+- *allal …* – bhattar would mercifully explain “When you hide yourself
+  and make it difficult for me to see you, worldly people will
+  ignorantly say ‘he is inferior’; how can I get such ignorance?”, since
+  AzhwAr would want to forget emperumAn and survive. ammAL would explain
+  it as “While the divine feet are shining in my heart, is there any
+  means to acquire ignorance which leads to sorrow?” If there is such an
+  option, I can also be engaged in worldly matters like the worldly
+  people.
+- *Azhi …* – Oh great benefactor who placed the great universe
+  surrounded by the ocean, in your stomach and protected it from the
+  deluge! AzhwAr is saying “emperumAn is having a form which resembles a
+  cloud which absorbed a huge singular ocean”.
+</details>
 </details>
 </details>

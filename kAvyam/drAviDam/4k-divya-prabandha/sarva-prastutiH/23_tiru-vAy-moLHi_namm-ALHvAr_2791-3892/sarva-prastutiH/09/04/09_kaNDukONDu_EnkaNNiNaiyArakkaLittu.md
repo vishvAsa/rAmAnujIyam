@@ -1,7 +1,6 @@
 +++
 title = "०९ कण्डुकॊण्डु ऎन्कण्णिणैयारक्कळित्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१४ - ०९</summary>
 
 कण्डुकॊण्डु ऎन्कण्णिणैयारक्कळित्तु  
@@ -157,5 +156,110 @@ Blessed am I to feed the devout with this nectarean hymnal.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Not stopping with enjoying the Lord himself, the Āḻvār extends the delight to others around and to posterity through generations. Indeed, this confers on him a greater joy than that resulting from the severance of his age-long sins and the glorious vision of the Lord. Many indeed are the poets of this world but none has declared the intention in composing the poems, in the manner the Āḻvār has done, in this song. Tiruvāymoḻi has been graciously composed by the Saint in order to nourish the Lord’s devotees with the nectarean sweetness of its contents. The opening word “Bhaktāmṛtam”, the ambrosia for God-lovers, in the opening invocatory śloka, composed by Śrīman Nāthamuni, is derived from this song, based on the Āḻvār’s intention, as set out, in this song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “I got to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and got to sing thiruvAimozhi to be enjoyed by SrIvaishNavas”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en kaNgaL – my eyes (which are with gyAnam (knowledge) and prEmam (love))  
+iNai – pair  
+Ara – to be fully satisfied  
+kaNdu koNdu kaLiththu – saw and felt joyful
+
+(due to this svarUpa gyAnam (knowledge about the true nature))  
+paNdai – ancient  
+vinai Ayina – all hurdles such as ahankAra, mamakAra etc  
+paRROdu – with the trace  
+aRuththu – eliminated  
+aNdaththu – in paramapadham  
+amarar perumAn – the apt lord who is the leader of nithyasUris  
+adiyEn – I (who am an eternal servitor)  
+thoNdarkku – for his servitors  
+amudhu uNNa – to joyfully experience  
+sol mAlaigaL – the vAchika kainkaryam (service in the form of speech), 
+in the form of a garland of words  
+sonnEn – I did.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I saw and felt joyful to have my pair of eyes to be fully satisfied; all my ancient hurdles such as ahankAra, mamakAra etc with the trace, were eliminated; I did vAchika kainkarayam in the form of a garland of words for the joyful experience of the servitors of the apt lord who is the leader of nithyasUris in paramapadham. In this pAsuram, the following aspects are explained:
+
+- the svarUpa gyAnam (knowledge about the true self) which is revealed
+  in first word of thirumanthram \[Om\]
+- the elimination of hurdles which is highlighted in the middle word
+  \[nama:\]
+- bhagavAn being the recipient of kainkaryam \[nArAyaNa\] and the way
+  kainkaryam is performed \[Aya\], both of which are explained in the
+  final word, and
+- the essence of thirumanthram which is servitude towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNdu koNdu* – Saw
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  to have all my suffering, which was said in [thiruvAimozhi
+  9.4.2](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-2-kanne-unnai/)
+  “*nAn azhaippan*” (I call out), eliminated.
+- *en kaN iNai Ara* – To have the suffering of my eyes, which was said
+  in [thiruvAimozhi
+  9.4.1](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-1-maiyar-karunganni/)
+  “*karudhum en kaNNE*” (My eyes desire), removed
+- *kaN iNai Ara – kaNdu koNdu* – Like a hungry person would say
+  “*vayiRAra uNdu*” (eating to the full satisfaction of the stomach).
+- *kaLiththu* – Bringing joy in the heart which was agitated.
+- *paNdai vinai Ayina paRROdu aRuththu* – Eliminating, along with the
+  trace, the previously accumulated karma which was the hurdle for this
+  joy.
+- *thoNdarkku amudhu uNNach chol mAlaigaL sonnEn* – Not just enjoying
+  myself, but also became a benefactor for vaishNavas, similar to those
+  who would say “I ate, my limbs lived and became capable to feed my
+  relatives as well”.
+- *sol mAlaigaL sonnEn* – I got the benefit of serving your devotees.
+  Looking at the result which is attained, this could not have been
+  achieved by my own efforts.
+- *aNdaththu amarar perumAn adiyEnE* – I was accepted by sarvESvaran.
+</details>
 </details>
 </details>

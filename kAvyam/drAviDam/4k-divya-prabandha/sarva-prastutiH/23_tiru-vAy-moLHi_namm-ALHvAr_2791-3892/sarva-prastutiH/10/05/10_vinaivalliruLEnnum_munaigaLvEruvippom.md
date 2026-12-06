@@ -1,7 +1,6 @@
 +++
 title = "१० विनैवल्लिरुळॆन्नुम्, मुनैगळ्वॆरुविप्पोम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३६ - १०</summary>
 
 विनैवल्लिरुळॆन्नुम्, मुनैगळ्वॆरुविप्पोम्  
@@ -156,5 +155,90 @@ e
 \(i\) While the first song of this decad is in elucidation of ‘Tirumantra’ and the seventh deals with ‘Dvaya’, the ‘Mantra Ratna’ the later songs of this decad have a bearing on ‘*CARAMA ŚLOKA*’ (Bhagavad Gita XVIII-66), wherein Lord Kṛṣṇa assured Arjuna of release from all sins (Sarva pāpebhyo mokṣayiṣyāmi).
 
 \(ii\) The Āḻvār calls upon people to worship the Lord with flowers, easily procured from ponds, and even if this slight effort is not possible, they will do well to just meditate on the Lord Who keeps thinking of His subjects all the time and leads them on to exalted positions (Ahaṃ smarāmi Madbhaktaṃ nayāmi paramāṃ gathiṃ).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Not just that \[elimination of sins which lead to other benefits\], the hurdles for kainkaryam will also be eliminated; hence, you surrender unto him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vinai – karmas in the form of past and future sins
+
+(the cause for those)  
+val iruL – very strong transformations in the form of anyathA gyAnam (understanding an object to be something else) and viparItha gyAnam (understanding the object’s attributes incorrectly).  
+ennum – counted in this manner  
+munaigaL – bodily relationship with hurdles, instincts such as ruchi (taste), vAsanA (impressions)  
+veruvip pOm – will leave out of fear (on their own);  
+sunai – in the pond (which is its own habitat)  
+nal malar – fresh flowers  
+ittu – offering  
+nediyAn – one who is a great benefactor for his devotees  
+ninaimin – try to think about him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those which are counted as karmas in the form of past and future sins, very strong transformations in the form of anyathA gyAnam and viparItha gyAnam, bodily relationship with hurdles, instincts such as ruchi, vAsanA will all leave out of fear; offer the fresh flowers from the pond to emperumAn, the great benefactor for his devotees, and try to think about him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vinai …* – vinai – karma.
+- *val iruL* – very strong agyAnam (ignorance); bodily relationship
+  which is the cause for such agyAnam; group of ruchi, vAsanA etc which
+  result from such relationship.
+- *munai* – group.
+- *veruvip pOm* – They will go away out of fear thinking “this is not
+  the place for us”. Alternatively, munai – face. They will lose face
+  and go away.
+- *sunai nal malar ittu* – No need to seek for divine materials.
+- *ninaimin* – [thiruvAimozhi
+  9.1.7](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-7-marronrillai/)
+  “*sindhippE amaiyum*” (mere thoughts are sufficient). When it is
+  convenient to you, think about him once as said in SrI varAha
+  charamaSlOkam “*smarthA*” (for one who thinks when he is stable).
+- *nediyAnE* – Even If you think about him once \[and forget
+  subsequently\], he will himself constantly think about you saying as
+  in SrI varAha charamaSlOkam “*aham smarAmi*” (I think about him);
+  emperumAn need not worry after thinking once unlike the jIvAthmA.
+  Being with all auspicious qualities, and being untouched by karma, he
+  will constantly think about the jIvAthmA.
+</details>
 </details>
 </details>

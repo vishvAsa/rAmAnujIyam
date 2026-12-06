@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎन्तिरुमगळ् शेर्मार्वने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७२ - ०९</summary>
 
 ऎन्तिरुमगळ् शेर्मार्वने ऎन्नुमॆन्नुडैयाविये\! ऎन्नुम्  
@@ -206,5 +205,214 @@ This way of addressing God is indeed very fascinating. Tradition has it that the
 \(ii\) The Lord can be dear to Mother Earth only if He could take care of her favourities like the Nāyakī.
 
 \(iii\) “Having slain the seven unruly bulls with thunderous voice, for winning the hand of Goddess Nīḷā, incarnated as Nappiṉṉai, the shepherdess, Oh, Lord, you are now relaxing in Tiruvaraṅkam on your serpent-bed. How indeed do you intend to put an end to my daughter’s afflictions?”, asks the gnostic mother of Parāṅkuśa Nāyakī.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother sees the state of her daughter and says “I am not seeing an end to her suffering”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently,  [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “I cannot fulfil the desire of my daughter who is captivated by the overwhelming love of you who are the divine consort of lakshmI, bhUdhEvi and nILA dhEvi”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – my lady lord  
+thirumagaL – lakshmi  
+sEr – being united, as her desirable place  
+mArbanE – Oh one who is having the divine chest!  
+ennum – says;
+
+(with that beautiful coupled state)  
+ennudai – for me  
+AviyE – Oh one who remained in my heart as the sustaining life!  
+ennum – says;
+
+(in contrasting complexion to his divine form as said in thiruvAimozhi 10.10.6 “*neela varai iraNdu piRai kavvi*“)  
+nin – your  
+thiru eyiRRAl – with the divine tusk  
+idandhu – (submerging into the deluge, from the wall of the oval shaped universe) dug it out  
+nI – you  
+koNda – kept as your beloved one  
+nila magaL – SrI bhUmip pirAtti  
+kELvanE – matching consort!  
+ennum – says;  
+anRu – when the bulls were placed as a challenge  
+uru – the bulls which roared like the thunder causing fear  
+Ezhum – seven  
+thazhuvi – (effortlessly as done with the beloved ones) embraced  
+nI – you  
+koNda – accepted like finding and keeping a treasure  
+Ay magaL – nappinnaip pirAtti who appeared in a matching clan for you  
+anbanE – Oh one who has fixed affection!  
+ennnum – says;
+
+(just as you manifested your love towards all of them, to favour my daughter)  
+then – well protected  
+thiruvarangam – SrIranga kshEthram  
+kOyil – as the abode  
+koNdAnE – Oh one who acknowledged!  
+ivaL thanakku – for her  
+mudivu – means to end her suffering  
+theLigilEn – I am unaware.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter says “Oh one who is having the divine chest which is the desirable abode of lakshmi, my lady lord, where she is united with you!” She says “Oh the matching consort of SrI bhUmip pirAtti who you dug out with your divine tusk and accepted as your beloved one!” She says “Oh one who has fixed affection for nappinnaip pirAtti who appeared in a matching clan for you and was accepted by you like finding and keeping a treasure, by embracing the seven bulls  which roared like thunder, causing fear when they were placed as a challenge!” Oh one who acknowledged the well protected SrIranga kshEthram as your abode! I am unaware of the means to end her suffering.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en thirumagaL sEr mArbanE ennum* – She is asking “Am I losing my
+  result due to lack of purushakAram \[pirAtti as the one who recommends
+  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  for us\]?” Here, the “en” (my) is not meant for viSishta (entity) but
+  on viSEshaNa (attribute); that is, it is meant for thirumagaL
+  (pirAtti) and not for mArban (one who holds her on his chest).
+  [ananthAzhwAn](http://acharyas.koyil.org/index.php/ananthazhwan/)
+  named his daughter “*en thirumagaL*“. bhattar prayed to perumAL
+  “consider me in your divine heart as one who came along with pirAtti
+  as sthrI dhanam (a servant maid who is gifted along during marriage);
+  I too will think about you as ‘he (emperumAn) is dear to our
+  nAychchiyAr’ and hence we should think that you are ‘*azhagiya
+  maNavALap perumAL*‘ (the lord who is the most beautiful bride groom)”.
+- *sEr mArbanE* – In the rahasyam \[secret [dhvaya mahA
+  manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\],
+  this indicates the nithya yOgam \[“math” which indicates their eternal
+  togetherness\]; only if she separates for a moment, is there a  reason
+  for the delay in my result? It was mercifully said
+  “[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  called [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) to
+  hear from him some pAsurams which he could recite in front of perumAL
+  subsequently; he was eating when nanjIyar starts reciting this decad;
+  while reciting this pAsuram, nanjIyar mercifully recited ‘*en
+  thirumagaL sEr mArbanE ennum ennuadai AviyE ennum’* without any break
+  in between; hearing that, bhattar stopped eating, cried out
+  ‘SrIranganAtha’ and mercifully lay down on the mattress” \[When
+  recited together, it implies that [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s life
+  sustaining entity is SrIman nArAyaNan, instead of seeing the two
+  phrases independent of each other. bhattar becomes overwhelmed in
+  emotions thinking about how nanjIyar presented the subtle truth in his
+  recital\]. nanjIyar mercifully said “I became frightened seeing
+  bhattar’s state, wondering if he attained the divine feet of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+- *ennudai AviyE ennum* – For AzhwAr, the vital air is not the
+  sustaining force but the divine couple. Oh one who remains my
+  sustaining life, being the one who is having SrI mahAlakshmi on your
+  chest!
+- *nin …* – Isn’t it natural for you to even transform your stature to
+  fulfil the desire of your beloved one? Can you gain acceptance of SrI
+  bhUmip pirAtti, only by caring for her wealth? “*thiru*” in “*thiru
+  eyiRu*” indicates the beauty of your tusk.
+- *idandhu nI koNda* – The one you dug out and accepted. Oh one who is
+  dear to SrI bhUmip pirAtti!
+- *anRu …* – Could you, who helped long ago, not help now? Here “*anRu*”
+  indicates the \[helpless and loving\] state of nappinnaip pirAtti. Not
+  one or two, but embracing all the seven bulls. Since it \[winning over
+  them\] is the means to attain her, he feels embracing the bulls to be
+  embracing her divine bosom. uru – thunder, implying that they roared
+  like thunder. uru – pride, implying that they appeared to be
+  embodiment of pride.
+- *Ay magaL anbanE ennum* – She is saying “How will you get the
+  acceptance of my lady lords if you abandon me?”
+- *then thiruvarangam kOyil koNdAnE* – Oh one who is having the SrIranga
+  kshEthram which is the best in southern direction, as your abode! Is
+  there the shortcoming of his not presenting himself during the
+  incident of killing the seven bulls? Unlike \[vibhava\] avathArams,
+  aren’t you residing eternally here to help those who are here after
+  the period of incarnations? He accepted this abode of SrIrangam not
+  have to say as in mahAbhAratham “*gathas svam sthAnam uththamam*” (He
+  reached his own ultimate abode).
+- *theLigilEn* … – When there is no shortcoming there \[i.e. eternally
+  residing in SrIrangam\], there should be clarity that “the result will
+  not be missed”, but I am unable to have that clarity. When you
+  practically demonstrate the statement in [SrI bhagavath gIthA
+  18.66](http://githa.koyil.org/index.php/18-66/) “*mA Sucha:*” (do not
+  worry) by reclining here, should I not remain as said in SrI bhagavath
+  gIthA 18.73 “*sthithO’smi gathasandhEha:*” (being freed from doubts, I
+  am standing firm, with realisation of truth)? But I am unable to do
+  so.  I am unable to give a solution for her. Shall we be satisfied
+  with the realisation, while her state is such?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “I cannot fulfil the desire of my daughter who is captivated by the overwhelming love of you who are the divine consort of lakshmI, bhUdhEvi and nILA dhEvi”.
+
+*en thirumagaL sEr mArbanE! ennum ennudai AviyE! ennum*  
+*nin thiruveyiRRAl idandhu nI koNda nilamagaL kELvanE! ennum*  
+*anRuruvEzhum thazhuvi nI koNda Ay magaL anbanE! ennum*  
+*then thiruvarangam kOyil koNdAnE! theLigilEn mudivu ivaL thanakkE*
+
+My daughter says “Oh one who is having the divine chest which is the desirable abode of lakshmi, my lady lord, where she is united with you!” She says “Oh the matching consort of SrI bhUmip pirAtti who you dug out with your divine tusk and accepted as your beloved one!” She says “Oh one who has fixed affection for nappinnaip pirAtti who appeared in a matching clan for you and was accepted by you like finding and keeping a treasure, by embracing the seven bulls  which roared like thunder, causing fear when they were placed as a challenge!” Oh one who acknowledged the well protected SrIranga kshEthram as your abode! I am unaware of the means to end her suffering.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। लक्ष्मि, पूमि, नीळा नायगऩाऩ उऩ् मिगुन्द प्रणयित्वत्तिल् (कादलिल्) अगप्पट्ट इवळुक्कु ऎऩ्ऩ मुडिवु एऱ्पडुम् ऎऩ्बदु ऎऩक्कुत् तॆरियविल्लै ऎऩ्गिऱाळ्।
+
+*ऎऩ् तिरुमगळ् सेर् मार्बऩे! ऎऩ्ऩुम् ऎऩ्ऩुडै आविये! ऎऩ्ऩुम्*  
+*निऩ् तिरुवॆयिऱ्ऱाल् इडन्दु नी कॊण्ड निलमगळ् केळ्वऩे! ऎऩ्ऩुम्*  
+*अऩ्ऱुरुवेऴुम् तऴुवि नी कॊण्ड आय् मगळ् अऩ्बऩे! ऎऩ्ऩुम्*  
+*तॆऩ् तिरुवरङ्गम् कोयिल् कॊण्डाऩे! तॆळिगिलेऩ् मुडिवु इवळ् तऩक्के*
+
+ऎऩक्कुत् तलैवियाऩ लक्ष्मि विरुम्बि उऱैयुम् तिरुमार्बै उडैयवऩे! ऎऩ्बाळ्। अदऩाले ऎऩक्कु आवियाय् इरुप्पवऩे! ऎऩ्बाळ्। उऩ्ऩुडैय तिरुवॆयिऱ्ऱाल् इडन्दु ऎडुत्तु नी कॊण्ड श्रीबूमिप्पिराट्टिक्कु नायगऩे! ऎऩ्बाळ्। रुषबङ्गळैप् पन्दयमाग वैत्त अऩ्ऱु, इडिबोले ओसै ऎऴुप्पिय एऴु रुषबङ्गळैयुम् तऴुवि, अऴित्तु, नी एऱ्ऱुक्कॊण्ड नप्पिऩ्ऩैप्पिराट्टि विषयत्तिल् अऩ्बुडैयवऩे! ऎऩ्बाळ्। कट्टळैप्पट्ट तिरुवरङ्गत्तै इरुप्पिडमागक् कॊण्डवऩे! ऎऩ्बाळ्। इवळिऩ् तुऩ्बत्तुक्कु मुडिवु ऎप्पडि एऱ्पडुम् ऎऩ्ऱु तॆरियविल्लै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 9:  
+परांकुश नायकिय तायियु हेळुत्ताळॆ “ नानु नन्न मगळ आसॆयन्नु पूरैसलागुत्तिल्ल. अवळु निन्न प्रीतियन्नु पडॆयबेकॆंदु अत्यंत मोहितळागिद्दाळॆ. लक्ष्मीदेवि , भूदेवि मत्तु नीळादेविय जॊतॆगिरुव निन्नन्नु अवळु अत्यंत मोहिसिद्दाळॆ.”  
+**ऎन् तिरुमगळ् शेर् मार्वने ऎन्नुम् ऎन्नुडै आविये ऎन्नुम्,  
+निन्‍तिरुवयित्ताल् इडन्दु नीकॊण्ड निलमगळ् केळ्वने ऎन्नुम्,  
+अन्‍ऱुरु एऴुम् तऴुवि नीकॊण्ड आय्‍मगळ् अन्बने ऎन्नुम्,  
+तॆन् तिरुवरङ्गम् कोयिल्‍कॊण्डाने तॆळिगिलेन् मुडिविवळ् तनक्के॥**  
+नन्न मगळु हेळुत्ताळॆ, “ओह्! विशालवाद दिव्य ऎदॆयन्नु हॊंदिरुववने,! आ स्थळवु लक्ष्मीदेविय वासस्थानवागिदॆ. अवळु ननगू नायकियागिद्दाळॆ. अवळु निन्नल्लि समागमवागिद्दाळॆ. ओह्! भूमि पिराट्टिय यजमानरागिरुववरे! नीनु निन्न दिव्य कॊंबुगळिंद नॆलवन्नु बगॆदु अवळन्नु मेलॆत्ति तन्नवळॆंदु स्वीकरिसिरुवॆ. ओह्! स्थिरवाद प्रीतियन्नु नप्पिन्नै पिराट्टिय मेलॆ हॊंदिरुववने! निन्न जातियल्लिये हुट्टिदवळॆंदु अत्यमूल्य निधियॆंदु संरक्षिसि निन्नल्लिये स्वीकरिसिरुवॆ. भयंकरवाद गुडुगिनंतॆ आर्भटिसुव एळु गूळिगळन्नु स्पर्धॆयल्लि सोलिसि नप्पिन्नैयन्नु गॆद्दु अवळन्नु आलंगिसिरुवॆ. ओह्! श्रीरंग क्षेत्रवन्नु तन्न वासस्थानवागि ऒप्पिकॊंडिरुव ऎंपॆरुमानरे! ननगॆ अवळ दुःखवन्नु परिहरिसलु साधनगळु (माध्यमवु) तिळिदिल्ल. ऎंदु हेळुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-**  “लक्ष्मी देवि, भुदेवि, नीळा देवि यॊक्क दिव्य पति अयिन नीकु आकर्षितुरालै अमितमैन प्रेमनु पॆंचुकुन्न आमॆ कोरिकनु, नेनॆला तीर्चगलनु” अनि परांकुश नायकि यॊक्क तल्लि तन वेदननु तॆलुपुकुंटुंदि.
+
+ऎन्‌ तिरुमगळ्‌ शेर्‌ मार्बने! ऎन्नुं ऎन्नुडै अविये! ऎन्नुं  
+निन्‌ तिरुवॆयिऱ्ऱाल् इडंदु नी कॊंड निलमगळ्‌ केळ्वने ! ऎन्नुं  
+अन्ऱुरुवेळुं तळुवि नी कॊंड आय्मगळ्‌ अन्बने ! ऎन्नुं  
+तॆन्‌ तिरुवरंगं कोयिल्‌ कॊंडाने! तॆळिगिलेन्‌ मुडिविवळ्‌ तनक्के
+
+“महा लक्ष्मि नीलो ऐक्यमै उंडालनि तन निवास स्थलमुगा एंचुकुन्न आ दिव्य वक्षस्थलमु कलिगि उन्न ओ भगवानुडा!”, “नी दिव्य कोरलतो तव्वि श्री भूमि पिराट्टिनि वेलिकि तीसि नी प्रियमैन पत्निगा स्वीकरिंचिन ओ भगवानुडा!”, अनि आर्तितो निन्नु पॊगुडुतुंदि. “नीकोसमु नीतो सरिपोलिन वंशंलो अवतरिंचिन नप्पिन्नै पिराट्टिनि स्वीकरिंचि ऒक निधिला आमॆनु नी वद्द दाचुकुन्न ओ भगवानुडा!”, अनि ना बिड्ड निन्नु वर्णिस्तुंदि. ऎंतो प्रख्याति गांचिन श्रीरंग क्षेत्रान्नि नी निवासंगा स्वीकरिंचिन ओ भगवानुडा!”. आमॆ बाधकि मंदु एदो नाकु अंतुचिक्कट्लेदु.
+</details>
 </details>
 </details>

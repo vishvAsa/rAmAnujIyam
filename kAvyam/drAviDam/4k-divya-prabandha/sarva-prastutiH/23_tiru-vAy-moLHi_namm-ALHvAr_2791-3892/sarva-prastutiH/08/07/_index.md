@@ -1,7 +1,6 @@
 +++
 title = "+०७ इरुत्तुं वियन्दॆन्नै"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -72,5 +71,66 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 The bliss enjoyed by the Āḻvār in this decad, stands on a pedestal of its own. It can even be asserted that there is no comparable decad in the whole hymnal.
 
 When one pauses and ponders which indeed is the greater of the two pulls, namely, the Lord’s effort to get at the Āḻvār and the Āḻvār’s desire to get at Him, it will be seen that the Lord exerts the greater, naturally, the stronger pull, His desire to get at the subject, His coveted belonging, being supreme. Did He not declare, in His ‘Song Celestial’, that the gnostic, who knows Him truly, is undoubtedly responsible for His very existence and that it is very hard to find a truly discerning devotee who looks upon Him as everything, the highest goal, the Sole Means, Father, Mother, Friend. Refuge, Resting place etc.? It is, therefore, abundantly clear that the Lord considers it His greatest gain to reclaim a Jīva (individual soul) and, to this end, He goes on preparing the ground, all the time. His intense longing to get at the individual Soul is virtually the copper plate, establishing His right of ownership over the subject, sought to be reclaimed. And, therefore, the Lord mingles with the Āḻvār with such an inordinate longing. Noticing this, the Āḻvār realises with a stinging sense of shame that he had tried to reverse the role by begging of the Lord for his redemption overlooking the fact that it was the Lord who was all along been the supplicant for the Āḻvār’s love unto Hirn. The Āḻvār acknowledges in this decad with great feeling the enormous love bestowed by the Lord on the individual Soul, as the indefatigable cultivator of God-love in the latter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the seventh decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) observed [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who was residing in thirukkadiththAnam, entering into his divine heart to eliminate all the hurdles and mercifully reside fully there, and highlighted the following aspects:
+
+1.  his entering as a seeker 2.  his ability to eliminate the hurdles 3.  the elimination of ignorance and darkness 4.  his very radiant divine form which is the cause for such elimination 5.  his firm presence 6.  the beauty acquired due to that 7.  the great enjoyability of such beauty 8.  his unconditional favouring 9.  the thought of such great favouring 10. his eternal enjoyability
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, and became blissful in this thinking about such [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) entering his divine heart and remaining there with great love, and started doubting “Is this hallucination? Is this a form of illusion?” and then attained clarity thinking “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) would not do this to me” and then became greatly blissful thinking “What an amazing favour done by emperumAn!”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In this decad, up to here, the efforts for the result was explained and from now on, the protection/enhancement for the result is highlighted. 
+What is being done in this decad? [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) forgets all the intentional, unfavourable acts of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) since time immemorial, ignores unintentional mistakes done by AzhwAr after becoming favourable towards him, puts efforts for his own benefit, united with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to eliminate his own suffering in separation, considers that as a favour for self instead of doing it as a favour for AzhwAr; AzhwAr thinks about all of these and feels shy thinking “What did we do by seeking emperumAn who himself became the seeker and united with me as if it is for his benefit?”; AzhwAr becomes blissful thinking “What an amazing pursuit by sarvESvaran towards a samsAri chEthana (bound soul like me)!”
+
+\[some examples are cited here\]
+
+As said in SrI rAmAyaNam yudhdha kANdam 19.1 “*rAghavENAbhayE dhaththE sannathOrAvaNAnuja:*” (as SrI rAma gave his protection, rAvaNa’s brother vibhIshaNa worshipped him), SrI vibhIshaNAzhwAn who was wondering “Will I, who am born as younger brother of rAvaNa, become a servant of the descendants of raghu vamSam?” when heard about the invitation of perumAL (SrI rAma) to come in, felt “Is SrI rAma mercifully accepting me! What happened to the inferior nature of being born as the younger brother of rAvaNa?” and fell at the divine feet of SrI rAma like an uprooted tree, along with the four rAkshasas who accompanied him and became very grateful to perumAL.
+
+thiruvadi (hanuman) entered aSOka vanam where SrI rAma’s qualities were not discussed/enjoyed, and performed rAma nAma sankIrthanam to sustain sIthAp pirAtti as said in SrI rAmAyaNam sundhara kANdam 31.1 “*samSravE madhuram vAkhyam*” (words that are sweet to hear), pirAtti thought “This is not heard in this place; is this caused by bewilderment? Is this caused by the wind? Is this the hallucination which occurs for those who are in separation? Or is it a mirage?” and doubted in many ways as said in SrI rAmAyaNam sundhara kANdam 34.23 “*kinnusyAth chiththa mOhOyam bhavAth vAtha gathithviyam \| unmAdhajO vikArOvA syAdhiyam mrugathrushNikA \|\|*“; SrI janakarAja’s divine daughter then acquired clarity thinking “he is speaking to me standing in front of me; hearing this, we are also acquiring emotions; hence, this must be true”.
+
+Similar to these incidents, AzhwAr too doubted thinking “this must be my hallucination or dream” and then acquired clarity realising “no it is not hallucination or dream; it is the truth” and became pleased thinking “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) caused adhvEsham (not having hatred), created Abhimukhyam (being favourable) in me, and made me unable to sustain without him and is mingling with me freely ignoring his own supremacy! What an obedience towards his devotees! What a simplicity!” and becomes blissful meditating upon his qualities.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-1-iruththum-viyandhu/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-2-irundhan-kandu-kondu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-3-arul-than/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-4-maya-mayakku/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-5-thigazhum-than/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-6-porul-marru/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-7-sevvay-undhi/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-8-ariyen-marrarul/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-9-vayirril-kondu/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-10-vaiththen-madhiyal/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-11-sudarp-pambanai/)
 </details>
 </details>

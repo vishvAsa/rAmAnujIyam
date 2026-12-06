@@ -1,7 +1,6 @@
 +++
 title = "०४ नॆञ्जमे\\! नल्लैनल्लै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९३ - ०४</summary>
 
 नॆञ्जमेनल्लै नल्लै,उऩ्ऩैप्पॆऱ्ऱाल्  
@@ -250,5 +249,183 @@ The heart again asked the Āḻvār, ‘if it is so, then, what I have to do?’
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār’s mind exhorted by him in the preceding stanza to worship the Lord, responded so well that he now pats it on its back and prays that it shall cling to the Lord under all circumstances. The Āḻvār apprehends the off-chance of his shrinking back from the Lord once again, when his own humility haunts him, in dire contrast to the Lord’s overwhelming superiority. Right now, the Āḻvār counsels his mind, never to get parted from the Lord, whatever might be his own vicissitudes,
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नॆञ्चमे नल्लै नल्लै उऩ्ऩैप् पॆऱ्ऱाल्  
+ऎऩ्चॆय्योम्, इऩियॆऩ्ऩकुऱैविऩम्?  
+मैन्तऩै मलराळ् मणवाळऩै,  
+तुञ्चुम्पोतुम् विटातु तॊटर् कण्टाय्.  
+
+ne'njamE nallai nallai unnaip peRRAl en SeyyOm, ini enna kuRaivinam?
+
+maindanai malarAL maNavALanait tu'njum pOdu viDAdu toDar kaNDAi.
+
+"Oh my mind! Since I possess you who were good (by seeking Him alone with full dedication) even before I asked you to be good, and since you continue to be good after I asked you also, there is nothing that is beyond my ability to accomplish. I have no unfulfilled wish whatsoever. Even when I sleep or can't worship Him for any reason, I ask you to be with the ever-youthful Consort of PirATTi."
+
+svAmi DeSikan describes the gist of this pASuram with the words 'svAntasya aikAgrya hetum' (svAnta - mind, heart; aikAgryam - intentness on one object) - BhagavAn who is the cause for our mind to be with Him without interruption (again because MalarAL or PirATTi is with Him) - ne'njamE malarAL maNavALanai tu'njum pOdum viDAdu toDar kaNDAi.
+
+The interpretations given by different AcArya-s for svAmi DeSikan's words to describe the gist of this pASuram are given below: [[P240]] Ve'nkaTeSAcArya - manas tanniDattilE tAnE aikAgRyattai aDaivadaRku hetu bhUtanAi - He who facilitates the mind of the devotee to dwell on Him with full devotion.
+
+SrImad TirukkuDandai ANDavan - manasu avaniDattil aikAgRyattai aDaivadaRkuk kAraNa bhUtan - He who is the Cause that drives our mind to meditate with full dedication on Him.
+
+PBA - manam eppOdum viDAdu toDarum paDi iruppavan - He who has the guNam that ensures that the devotee's mind is fixed on Him without interruption.
+
+tanniDattil ASritaruDaiya manassu vandu vizhum paDi Seigai - He who makes the devotee's mind get drawn to Him and fall at His feet naturally (handwritten manuscript by SrI V. K. Ramanujachariar, kindly provided by SrI SrInivasan of Delhi)
+
+Several examples of His drawing the mind towards Him come to mind. The fact that BhagavAn is a sulabhan who ensures that the mind of the devotee is directed towards Him at the time of the final parting of the soul from the body is conveyed in the VarAha carama Slokam - aham smarAmi mad-bhaktam nayAmi paramAm gatim (VarAha purA. 114.64) - where PerumAL assures BhUmi PirATTi that even if the devotee is unable to have last thoughts on Him while leaving this body, He will enter the devotee's thoughts and ensure that the devotee has the last thoughts about Him and attains His feet.
+
+While BhagavAn will ensure that the devotee attains His feet as assured to BhUmi PirATTi, note that there is a small requirement - 'madbhaktam' - to My devotee. We should be devoted to Him with ananya bhakti, with advesham, with the five a'nga-s of prapatti as instructed by svAmi DeSikan in his nyAsa daSakam etc. While NammAzhvAr's mind was totally subservient to him - as he reveals in this pASuram (ne'njamE nallai nallai), the minds of most of us are 'anything but nallai'. This pASuram should remind us of the importance of training our minds and getting them under control to think of His divine feet [[P241]] constantly.
+
+The importance of training our minds to meditate on Him while we are in good physical and mental condition is emphasized by many AzhvAr-s. PeriyAzhvAr sings "…appOdaikku ippOdE Solli vaittEn ara'ngattu aravaNaip paLLiyAnE! (4.10.1) - Oh Lord! I am seeking Your protection at the time of the final moment right now, since I won't be able to remember you at the final moment". In fact, in all ten pASuram-s of this tirumozhi, PeriyAzhvAr directs his mind to think of Him while it is in a position where it can think of Him, so that BhagavAn will ensure that the mind thinks of Him in the last moment.
+
+Similar feelings are echoed by SrI Kulasekhara AzhvAr in his Mukunda mAlA stotram:
+
+कृष्ण त्वदीय पद पङ्कज पञ्जरान्त-  
+मद्यैव मे विशतु मानस राजहंसः।  
+प्राणप्रयाणसमये कफवातपित्तैः  
+कण्ठावरोधन विधौ स्मरणं कुतस्ते॥  
+
+KRshNa tvadIya pada pa'nkaja pa'njrAntam
+
+adyaiva me viSatu mAnasa rAjahamsaH ।  
+
+prANa prayANa samaye kapha vAta pittaiH
+
+kaNThAvarodhana vidhau smaraNam kutaste ॥  
+
+'When I am in my final moment, I am sure I won't be able to think of You. Therefore, my Lord KRshNa! Let my mind dwell on your lotus feet right now.' In his PerumAL tirumozhi 4.5 - taru tuyaram, Kulaseshara AzhvAr again sings [[P242]] the need for thinking of His divine feet always - 'there is no other choice'. For those who thus make effort to think of Him constantly and who are devoted to Him with simple but unswerving devotion, He displays His 'svavitaraNa mahA audAryam' - He reveals Himself to them because He is a sulabhan when it is a devotee who is seeking Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplates his own lowly nature and mercifully instructs his heart “Even if you are unable to sustain yourself in separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), you have to hold on to him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being delighted on seeing that his heart is following his orders, tells it “You try to enjoy him incessantly”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) glorifies his heart on seeing it following his orders and worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), instructs his heart “Even if I leave him citing my lowly nature, you hold on to him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nenjamE – Oh heart (which is the abode of knowledge)!  
+nallai nallai – (what you have done is) very good.  
+unnaip peRRAl – when I have you  
+en seyyOm – what can I not accomplish?  
+ini – after having acquired your acceptance  
+enna kuRaivinam – is there anything that is impossible for us? What deficiency do we have?  
+maindhanai – (then)  one who is eternally youthful  
+malarAL – to SrI mahAlkshmi who is infinitely enjoyable  
+maNavALanai – one who is the enjoyer  
+thunjum pOdhum – even while we are finished  
+vidAdhu – without leaving  
+thodar kaNdAy – try to engage with him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! What you have done is very good. When I have you, what can I not accomplish? After having your acceptance, is there anything impossible for us? Thus, even if we are being finished (due to separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), you keep engaging with him who is the eternally youthful enjoyer of the infinitely enjoyable [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+
+Being finished means [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) suffering in separation due to considering himself lowly and shying away from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *thunjum pOdhum vidAdhu thodar kaNdAy* – Here two slOkams are quoted –
+  srI rAmAyaNam ayOdhyA kANdam 31.5 “*na cha sIthA thvayA hInA*” (sIthA
+  who is separated from you will not survive) and srI rAmAyaNam ayOdhyA
+  kANdam 27.17 “*yasthvayA saha …*” (When I am with you it is heaven and
+  when I am separated from you it is hell).
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nenjamE nallai nallai* – Just like parents embrace their children who
+  obediently completed a task,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) embraces his
+  heart and glorifies it.
+- *nenjamE nallai nallai* – Why is the repetition in appreciating his
+  heart? Just like
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sends a
+  messenger to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  it appears to him that he also needs to send a messenger to his own
+  heart which already reached
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  leaving AzhwAr behind as explained in thiruviruththam 30 “*en
+  nenjinAraik kaNdAl ennaich cholli avaridai nIr innam selleerO*” (If
+  you see my respectable heart, you ask on behalf of me why he has not
+  reached bhagavAn with my message yet?). Since it is “*mundhuRRa
+  nenju*” (the heart which headed towards emperumAn even before me),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) glorifies it
+  repeatedly.
+
+When the heart asks “Why are you praising me like this?”
+
+- *unnaip peRRAl en seyyOm* – When you are in sync with me and speak the
+  same principles, what can I not accomplish?
+  [ISwaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is there to bless the result; you are there to not push it aside;
+  thus, is there anything not possible to accomplish?
+- *ini enna kuRaivinam* – In previous phrase, it looked like I
+  mistakenly said that “**I** can accomplish anything” . But when
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is ready to unconditionally help us, what is it that we can do? When
+  he is the means eternally without any expectation, there is nothing
+  for us to independently pursue.
+
+When asked “But, is there nothing we need to do?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Yes, there is something for us to do” \[Further explaining, that when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) pursues us, we have to hold on to him instead of ignoring the great opportunity\].
+
+- *maindhanai* – can any one leave this \[eternally youthful\]
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?.
+  maindhu – sweetness, beauty, strength.
+- *malarAL maNavALanai* – I am telling you to never leave
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is inseparable from periya pirAttiyAr herself as she said in
+  thiruvAimozhi 6.10.10 “*agalagillEn iRaiyum*” (I will never leave even
+  for a moment).
+- *thunjum pOdhum vidAdhu thodar kaNdAy* – Even if I say I am
+  “unqualified” and try to leave, you have to hold on to him. vislEsham
+  (separation) is explained as vinAsam (destruction). For him thunjudhal
+  (getting destroyed) means separation as explained in srI rAmAyaNam
+  ayOdhyA kANdam 31.5 “*muhUrththamapi jIvAva:*” (we will stay alive for
+  only a moment after separating from you – said by srI lakshmaNa to srI
+  rAma). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
+  “even I  tell you leave him, you don’t leave him”.  He further says
+  “You drink
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) just
+  like drinking medicine” and “You enjoy
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) from
+  whom [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
+  is saying ‘*agalagillEn iRaiyum*‘”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नैनिहिऴ् क्किलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६४ - ०८</summary>
 
 ऎऩ्ऩै नॆगिऴ्क्किलुम् ऎऩ्ऩुडै नऩ्ऩॆञ्जन् 
@@ -245,5 +244,137 @@ The Commentator, for the proclamation, ‘My heart is so good He has not the pow
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār avers that history will not repeat itself. Even if the Almighty Lord, in His unbridled independence, tried His utmost to keep the Āḻvār away, He wouldn’t succeed in putting aside his chastened mind, inseparably steeped in Him. This robust confidence has indeed the solid backing of Piṉṉai (Goddess Nappinna) the unfailing Intercessor through whose good offices the Āḻvār courted the Lord.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऎऩ्ऩैनॆकिऴ्क्किलुम् ऎऩ्ऩुटै नऩ्ऩॆञ्चम्  
+तऩ्ऩै अकल्विक्कत् ताऩुम्किल्लाऩ् इऩि  
+पिऩ्ऩैनॆटुम्पणैत् तोळ् मकिऴ्पीटुटै  
+मुऩ्ऩै अमरर् मुऴुमुतलाऩे.  
+
+ennai negizhkkilum ennuDai nan'ne'njam tannai agalvikkat tAnum killAn inip pinnai neDum paNait tOL magizh pIDuDai [[P198]] munnai amarar muzhu mudal tAnE.
+
+"pinnai neDum paNait tOL magizh pIDu uDai, munnai amarar muzhu mudal, tAnE ennai negizhkkilum, ennuDaiya nal ne'njam tannai agalvikka ini tAnum killAn – Even if empeumAn who has the greatness attained by the joy of the embrace of the broad shoulders of Nappinnai, and who is the First Cause of all the eternal nitya sUri-s, wants to keep Himself away from me, even though He is sarva Saktan, He is Himself not capable of keeping my mind which is deeply dedicated to Him, away from Him after He has thus subjugated it to Him." svAmi DeSikan summarizes the gist of this pASuram with the words 'Srita hRdaya pRthak-kAra nitya akshamasya' (kshama – able, akshama – unable) BhagavAn Himself is never capable of separating Himself from the minds of those who have surrendered to Him) – nal ne'njam tannai agalvikkat tAnum killAn.
+
+The reason why even BhagavAn who is sarva Saktan is incapable of separating Himself from the minds of those who have surrendered to Him, is because the prapanna-s have surrendered to Him through Nappinnai's purushakAratvam, and He can't displease Nappinnai.
+
+In the previous pASuram, AzhvAr pointed that BhagavAn won't want to leave him. In the current pASuram, he points out that BhagavAn does not have the power to leave his mind even if He wants to, because that mind has surrendered to Nappinnai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, When asked “What if such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) leaves you?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Even if he wants to separate from me, he cannot separate my heart from him”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram – Why should we say “I will leave him, he will leave me”? No, even if he wants to leave me, more than me, my heart which is fully captured by his auspicious qualities, cannot be separated from him, even if he himself tried.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me (who was bestowed with gyAnam (knowledge), prEmam (love) by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself and one who cannot look at anyone else)  
+negizhkkilum – push me aside  
+nal – well-wishing (captured by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to be partial towards him)  
+ennudai nenjam thannai – my heart  
+agalvikka – to separate from him  
+thAnum – himself (who is sarvasakthi (omnipotent))  
+ini killAn – will not do it  
+pinnai – (he is) nappinnai pirAtti’s \[nappinnai is an incarnation of nILA dhEvi and is one of the foremost wives of krishNa\]  
+nedum – wide  
+paNai – well-rounded  
+thOL – being embraced with such shoulder  
+magizh – joyful  
+pIdu udai – having the greatness  
+munnai – ancient  
+amarar – nithyasUris  
+muzhu – for their sustenance etc.,  
+mudhalAnE – isn’t he the only primary person?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I can be convinced to leave him, it will be impossible for he himself to separate from my heart which has become partial towards him. Isn’t he the leader of nithyasUris, being the one who has the greatness of enjoying the embracing of the wide, well-rounded shoulder of nappinnai?
+
+This indicates – if he can leave nithyasUris (which is not possible), he can leave me and my heart as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *pinnai nedum paNaith thOL magizh pIdu udai* – Similar to srI
+  rAmAyaNam AraNya kANdam 37.38 “apramEyam hi thaththEja: yasya sA
+  janakAthmajA” (srI rAma who is with unbelievable radiance due to
+  having janaka’s daughter on his side).
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ennai negizhkkilum* – It is very difficult to separate me (who has
+  been bestowed with faultless knowledge/bhakthi by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself); even if he can do that,
+- *ennudai nal nenjam thannai agalvikka* – How can he separate my heart
+  which was immersed in him as explained in periya thiruvanthAdhi 1
+  “*nenjE! iyaRRuvAy emmodu nI kUdi*” (Oh heart! being together with me,
+  work with me) and in thiruvAimozhi 1.1.1 “*thozhudhu ezhu en mananE*”
+  (Oh mind! worship and be uplifted)?
+- *thAnum killAn* – He is sarvasakthi (omnipotent), would he not be able
+  to dispose of your heart? No, he cannot.
+
+Did he not keep you in samsAram until now? Why would not he do that again?
+
+- *ini* – No, he will not do that any more.
+
+What is the reason for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “*ini*” confidently?
+
+- *pinnai …* – How can
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  dispose of those who surrender unto him with the purushakAram
+  (recommendation) of nappinnai in the assembly of nithyasUris
+  (eternally liberated souls)?
+- *pinnai nedum paNaith thOL magizh pIdu udai* – One whose glories are
+  celebrated for embracing the wide, well-rounded and fresh bamboo like
+  shoulder.
+- *amarar muzhu mudhalAnE* – As explained in yajur vEdham achchithram
+  “*yathrarshaya: prathamajA yE purANA:*” (those nithyasUris – the
+  residents of paramapadham, ones who can visualize everything, ones who
+  have no beginning and ones who have most enjoyable fresh forms though
+  they are ancient),
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the sustenance, activities etc for nithyasUris.
+- *thAnum killAn* – srI rAmAyaNam sundhara kANdam 51.32
+  “…*haryarukhsagaNa sannidhau…*” (srI rAma vowed in the assembly of
+  vAnaras (monkeys) that he will destroy those who kidnapped sIthA).
+  When nappinnai’s purushakAram is there, why would he dispose me of?
+  \[Just like srI rAma protected sIthA per his vow, he will protect me
+  too\].
+</details>
 </details>
 </details>

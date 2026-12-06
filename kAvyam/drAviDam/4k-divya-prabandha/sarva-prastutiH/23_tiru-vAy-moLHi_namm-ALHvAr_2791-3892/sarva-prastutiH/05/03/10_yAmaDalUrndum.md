@@ -1,7 +1,6 @@
 +++
 title = "१० यामडलूर्न्दुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६४ - १०</summary>
 
 यामड लूर्न्दुम् ऎम्माऴियङ्गैप् पिराऩुडै,  
@@ -173,5 +172,184 @@ If the Nāyakī contemplates such a drastic move, totally repugnant to her essen
 प्र! या-यावविधवाद, मडम् स्त्रीगुणवू इल्लि इल्लदन्तॆ, तॆरुवुतोटु-बीदिबीदियॆल्ला हॊक्कु, आयल् तैयलार् - नॆरॆमनॆ स्त्रीयरु, ना-नालिगॆयु, मडा-निल्लदन्तॆ हेळुव, प-निन्दावचन वन्नु, तूल-हरडि, नाडु-सकललोकवू, इरैक्क-उद्वेषिसु वन्तॆ, याम्-नावु, मडल् ऊर् न्नु म् - मडलूरियादरू, आ यचक्रपाणियाद, ऎम्-नम्म, पिरानुडै - स्वामिय तू परिशुद्धवाद, मडल्- दळगळुळ्ळ, तण्-शीतळवाद, अम्- रम्यवाद, तुय्-तुळसिय, मलर् - हूविनगॊञ्चलन्नु, कॊण्णु - (अवनु बन्दु कॊडलु स्वीकरिसि, कूड वोम्- (तलॆयल्लि) धरिसोण.
 
 ता (ऎलै सखिये!) नॆरॆमनॆगळल्लिरुव स्त्रीयरॆल्ला लज्जॆयन्नु बिट्टु बीदिबीदिगळल्लि हॊक्कु अवनन्नु सन्नतवागि निन्दिसुवन्तॆयू सकललोकवू उद्वेषिसुवन्तॆयू नावु (अवनु माडिद वञ्चनॆ गागि) मडलूरियादरू, चक्रपाणियाद आ नम्म स्वामिय दिव्य तुळसीमालॆयन्नु अवन हस्तदिन्द पडॆदु धरिसोण ! (ई उपाय दिन्दलादरू नावु आ तुळसी मालॆयन्नु पडॆयोण !)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I have to engage in madal to jolt him severely, we will see that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is perfectly enjoyable”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “We will wear the garland of emperumAn who is having distinguished symbols which are perfectly enjoyable, even by engaging in madal to jolt him in this world by accusing him everywhere”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Due to overwhelming affection)
+
+yA – matching the femininity, in any manner  
+madam – shyness  
+inRi – without
+
+(not just going up to the universe)  
+theruvu thORu – in every street  
+ayal – neighbouring  
+thaiyalAr – women  
+nA – tongue  
+madangA – saying continuously  
+pazhi – accusations  
+thURRi – hurling  
+nAdum – all of the world  
+iraikka – to call out in an angry/agitated manner  
+yAm – we (who have femininity and hence cannot engage in madal)  
+madal – madal (which does not match our nature)  
+Urndhum – even by engaging in  
+Azhi am kai – one who lets us enjoy the combination of his hand and chakra  
+em – attracted us  
+pirAnudai – benefactor’s  
+thU – pure due to its freshness  
+madal – having leaf  
+thaN – invigorating  
+am – attractive  
+thuzhAy – thuLasi  
+malar – garland  
+koNdu – accepting it from him  
+sUduvOm – will wear it in our head.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Without shyness matching our femininity in any manner, we will even engage in madal by entering every street and by engaging in hurling accusations continuously with the tongue as done by the neighbouring women, to have all of the world call out in an angry/agitated manner for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the benefactor, who let us enjoy the combination of his hand and chakra and attracted us by that and will accept his invigorating and attractive thuLasi garland which is pure due to the freshness of its leaves, and will wear it in our head. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is addressing herself as “we/us” (the royal we) due to her pride in engaging in madal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yA madal Urndhum* – Even doing by what is forbidden. We who are to
+  remain fully dependent on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  said in SrI rAmAyaNam sundhara kANdam 9.30 “… *thath thasya sadhruSam
+  bhavEth*“ (SrI rAma himself destroying lankA and rescuing me is that
+  which will fit his nature – so I will wait for his arrival), even by
+  engaging in madal. Here madal is thought to be – 1) the greatness of
+  upEyam (goal), i.e.,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  who must be attained for survival 2) meditating upon the greatness of
+  the upAyam (means), i.e., bhagavAn only, which can help one attain the
+  goal 3) the confidence in “the goal is attained only through him” 4)
+  not considering any thing else as upAyam and 5) not being able to wait
+  for attaining emperumAn in due course of time. Previously, she said
+  “*madalUrdhum*” (I will engage in madal); [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend
+  tells her “you cannot say this; to start with, it is forbidden for
+  women to engage in madal; further more, you are a well-wisher for him
+  even at the cost of hurting yourself as said in sankshEpa rAmAyaNam
+  bAla kANdam ‘*nithyam prANa samhithA’* (always focussed on the
+  well-being of her beloved consort); he is more eager to attain you
+  than you desiring to attain him; you are just not patient enough to
+  attain him in due course of time; this adventurous act of yours does
+  not fit your nature” and parNaguSa nAyaki says “my love towards him is
+  so much that I cannot see these”.
+- *yA madal Urndhum* – I will not give up in pursuing him, even at the
+  cost of hurting my own nature.
+- *madal Urndhum* – Even if by engaging in this act \[of madal\]. I will
+  attain him even by engaging in forbidden acts. Even by engaging in
+  activity which does not match the meaning of “*aham*” (I). aham in
+  praNavam is explained in “yAm”. AthmA is explained with reference to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  only \[as bhagavAn’s servitor\].
+- *em Azhi* … – This is the explanation of the word “*nArAyaNa*” \[in
+  thirumanthram, ashtAksharam\]. bhagavAn is explained with reference to
+  AthmA only \[as AthmA’s master\].
+- *em* … – Just as he appears with the divine chakra in his hand, I
+  appear with the madal in my hand. When I set out with the madal in my
+  hand, if he places the ornaments in his hands, on my hands and if he
+  places the garland on his shoulder, on my shoulder, he will survive;
+  otherwise everything will be finished.
+- *thU madal* – [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells her
+  friend – You look at the garland on my shoulder, I would like to wear
+  a fresh garland.  Her garland is withered due to suffering in
+  separation, and fresh garland is available on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Her friend says “You can speak like this, but can you do anything about it? Your femininity will block you from engaging in such acts”, parAnguSa nAyaki replies,
+
+- *yA madam inRi* – Oh! let me first do what is done by those who don’t
+  have such femininity \[those who are independent\].
+- *theruvu thORu …* – Previously she said “*ulagu thORu alar thURRi*”
+  (accusing him in all worlds); when all the people of the world
+  assemble, would I just say something about him and leave him? I will
+  go to every street and make everyone aware of his defects by hurling
+  accusations about him to those who don’t know about him. \[inner
+  meaning of going to every street\] People may be thinking that “archA
+  vigrahams (deities at home) are fully at the disposal of those who
+  worship them \[it is considered as
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  ultimate simplicity\]”, and will I let them continue to think like
+  that? \[I will make everyone realise that emperumAn is not truly
+  fulfilling my desire and will drive out their attachment towards
+  archAvathAra emperumAn too\]. *ayal thaiyalAr* – women who consider
+  them to be independent \[inner meaning – SisupAla et al who consider
+  themselves to be independent from
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\];
+  I will make such accusations that \[even\] those women cannot speak
+  anything. emperumAn is going to hear those words of accusations which
+  are not even heard from SisupAla et al. Alternative explanation \[*nA
+  madangAdhE*\] – like the continuous accusations of those who cannot
+  stop their tongues. Another explanation \[*nAm adangAdhE*\] – us,
+  overstepping you, setting out to engage in madal and accusing him.
+- *nAdum iraikkavE* – If he does not eliminate the “*Uravar kavvai*”
+  (the noisy accusations of the people of the town), I will make him be
+  accused by the whole kingdom. I will ensure that the whole world is
+  tormented. I will ensure that it is known to everyone “a woman
+  tormented a man! \[since\] he did not acknowledge her”. She is setting
+  out to invalidate all the pramANams which glorify him and the means to
+  attain him; I will ensure that it is known everywhere “if
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  present, will he let a woman who desired for him suffer like this?
+  This being the case, this universe is devoid of ISvara (lord)”. Would
+  anyone disregard the words of me who united with emperumAn previously
+  and believe in the authorless words of vEdham? As I have destroyed the
+  best of pramEyams (goals) \[i.e., emperumAn\], how will the best of
+  pramANams (authentic texts) have any standing now? I will ensure that
+  the whole world becomes nAsthika (non-believers) making them say ‘when
+  this is the result for those who desired emperumAn, there is no use of
+  upAsanam \[bhakthi yOgam and other such means\]’ “.
+- *nAdum iraikkavE* *– yAmadalUrndhum* – The accusations of the people
+  are those which sustain her. She herself said in [thiruvAimozhi
+  5.3.4](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-4-uravar-kavvai/)
+  “*Uravar kavvai eru*” (the accusations of people of the town are the
+  manure), she sustains by firmly rooting in them.
+</details>
 </details>
 </details>

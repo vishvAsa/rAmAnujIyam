@@ -1,7 +1,6 @@
 +++
 title = "०९ अन्रुमण्णीरॆरिगाल् विण्मलैमुदल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९४ - ०९</summary>
 
 अन्रुमण्णीरॆरिगाल् विण्मलैमुदल्  
@@ -154,5 +153,142 @@ J
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This song could refer either to the initial creation of the worlds with their diverse contents as one of His great achievements or be treated as a follow-up of the preceding song, dealing with the subjugation of Bāṇāsura by Lord Kṛṣṇa. The Lord’s creation became worth its while, only when He subdued Bāṇāsura and quelled his hauteur galore, cropprotection does indeed form an integral part of crop-cultivation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. As srushti (creation) is also distinct for bhagavAn \[and not done by anyone else\], AzhwAr is considering it to be a victorious act. As per “*appan – mudhal ulagam seydhadhum – anRu*“, the great benefactor initially created the universe \[material realm in manifested state\] during the first srushti \[i.e. after total deluge, the creation begins once again\]. To support this concept “*maN nIr …*”  \[the creation of five great elements which is part of samashti srushti \[initial creation up to five great elements, before the variegated creation commences\]\] is highlighted here; alternative explanation – 
+as the previous pAsuram and next pAsuram talk about krishNa’s activities, we can construe that as AzhwAr is thinking that only after winning over bANa, the universe came into existence \[previously, it was as good as non-existing\], he is talking about that here; it is not sufficient to just raise the crops; only when the crops are protected, they are said to be created.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appan – the great benefactor, who is the creator of the universe  
+mudhal – initially  
+ulagam – universe  
+seydhadhum – created  
+anRu – during that initial creation  
+maN nIr eri kAl viN – the five elements starting with earth etc which are the causes  
+malai mudhal – the mountains etc which are worldly objects  
+seydhadhum – created  
+anRu – during that time  
+sudar – moon and sun  
+iraNdu – both  
+piRavum – other radiant objects  
+seydhadhum – created  
+anRu – during that time  
+pinnum – further  
+mazhai – rain  
+uyir – creatures which depend on the rain  
+dhEvum – the dhEvas who grant the rain  
+maRRum – other creatures  
+seydhadhum – created  
+anRu – during that time
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+During the initial creation, the great benefactor, who is the creator of the universe, created the universe; he created the five elements starting with earth etc which are the causes and the mountains etc which are worldly objects; he created both moon and sun and other radiant objects; further he created rain, creatures which depend on the rain, the dhEvas who grant the rain and other creatures. Implies that AzhwAr is talking about the initial creation after total deluge instead of subsequent creation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *anRu* … – He created both cause \[five great elements\] and effect
+  \[variegated creation\].
+- *sudar iraNdu* – He created the moon and sun.
+- *piRavum* – Other radiant objects such as starts etc, and further, the
+  cloud which pours rain;
+- *mazhai mEgam* – Other souls which survive based on the rain, and the
+  dhEvas who create rain, and other animals/plants.
+- *appan* – the creator of all.
+- *anRu mudhal ulagam seydhadhumE* – Do I have to identity all of these
+  individually? On the day, emperumAn punished bANa and eliminated
+  multiple kings \[and remained as a singular king for all\], he created
+  these; alternative explanation – on the day when the state was as said
+  in thaiththirIya upanishath “*sadhEva*” (only sath existed, and
+  emperumAn vowed “*bahusyAm*” (let me become many)).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. AzhwAr mercifully explains the way the universe is created.
+
+*anRu maN nIr eri kAl viN malai mudhal*  
+*anRu sudar iraNdu piRavum pinnum *  
+*anRu mazhai uyir dhEvum maRRum appan*  
+*anRu mudhal ulagam seydhadhumE*
+
+During the initial creation, the great benefactor, who is the creator of the universe, created the universe; he created the five elements starting with earth etc which are the causes and the mountains etc which are worldly objects; he created both moon and sun and other radiant objects; further he created rain, creatures which depend on the rain, the dhEvas who grant the rain and other creatures. Implies that AzhwAr is talking about the initial creation after total deluge instead of subsequent creation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। ऎम्बॆरुमाऩ् जगत्तै स्रुष्टिक्कुम् विदत्तै निऩैत्तुप् पार्क्किऱार्।
+
+*अऩ्ऱु मण् नीर् ऎरि काल् विण् मलै मुदल्*  
+*अऩ्ऱु सुडर् इरण्डु पिऱवुम् पिऩ्ऩुम् *  
+*अऩ्ऱु मऴै उयिर् तेवुम् मऱ्ऱुम् अप्पऩ्*  
+*अऩ्ऱु मुदल् उलगम् सॆय्ददुमे*
+
+उलगत्तैप् पडैत्त पॆरिय उबगारगऩ् मुदलिल् उलगत्तै उण्डाक्कियदुम् अक्कालत्तिले अदुक्कुक् कारणमाऩ पञ्जबूदङ्गळैयुम्, उलगिल् इरुक्कुम् मलै मुदलिय पॊरुळ्गळैयुम् उण्डाक्कियदुम्, अक्कालत्तिल् सन्द्रऩ् सूर्यऩ् आगिय इरुवरैयुम् मऱ्ऱ ऒळि विडुम् पॊरुळ्गळैयुम् उण्डाक्कियदुम्, अक्कालत्तिले, अदुक्कुमेले मऴैयैयुम्, मऴैयै नम्बि इरुक्कुम् प्राणिगळैयुम्, मऴैयैक् कॊडुक्कुम् तेवर्गळैयुम्, मऱ्ऱ प्राणिगळैयुम् उण्डाक्कियदुम् ऎल्लाम् ऒरे समयत्तिल् नडन्दऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 9:  
+आळ्वाररु भगवंतनु ई विश्ववन्नु सृष्टिसिद्दन्नु करुणॆयिंद हेळुत्तारॆ. (विवरिसुत्तारॆ).  
+***अन्‍ऱु मण् नीर् ऎरि काल् विण् मलै मुदल्  
+अन्‍ऱु शुडरिरण्डु पिऱवुम् , पिन्नुम्  
+अन्‍ऱु मऴै उयिर् तेवुम् मट्रुम्, अप्पन्  
+अन्‍ऱु मुदल् उलगम् शॆय्‍ददुमे ॥***  
+मॊदलु रचनॆयल्लि , श्रेष्ठ पोषकनाद सर्वेश्वरनु विश्ववन्नु रचिसिदनु. अवनु ऐदु मुख्य प्राणगळन्नु भूमियिंद मॊदलुगॊंडु , पर्वतगळन्नु मत्तु इतरॆ लौकिक वस्तुगळन्नु रूपिसिदनु. अवनु चंद्र मत्तु सूर्‍यरन्नू, मत्तु इतरॆ हॊळॆयुव वस्तुगळन्नू रचिसिदनु. मत्तु मळॆयन्नु सृष्टिसिदनु. भूमियल्लि मळॆयन्नु अवलंबिसिरुव इतरॆ जीविगळन्नु हुट्टिसिदनु. मळॆयन्नु नियंत्रिसलु देवतॆगळन्नु सृष्टिसिदनु.  
+ इदर अर्थ , आळ्वाररु प्रळयद नंतरद मॊदल सृष्टियन्नु ई रीतियागि वर्णिसिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- **विश्वमु यॊक्क सृष्टि विधानान्नि कृपतो आळ्वारु विवरिस्तुन्नारु.
+
+अन्ऱु  मण्‌ नीर्‌ ऎरि काल्‌ विण्‌ मलै मुदल्‌  
+अन्ऱु शुडर् इरंडु पिऱिवुं पिन्नुं  
+अन्ऱु मळै उयिर्‌ तेवुं मऱ्ऱुं  अप्पन्‌  
+अन्ऱु मुदल् उलगं शॆय्ददुमे
+
+सृष्टि आदिलो, संरक्षकुडु मरियु सृष्टिकर्त अयिन भगवानुडु ई विश्वान्नि सृष्टिंचाडु; अतडु भूमितो मॊदलुपॆट्टि  ऐदु तत्वालनु सृष्टिंचाडु – अवि पर्वतालु मॊदलैन प्रापंचिक सृष्टिकि कारणमुगा मारायि; अतडु सूर्य  चंद्रुलनु, नक्षत्रालनु, ग्रहालनु सृष्टिंचाडु; आपैन वर्षान्नि सृष्टिंचाडु, वर्षं मीद आधारपडे जीवुलनु, वर्षान्नि अनुग्रहिंचे देवतलनु सृष्टिंचाडु. महाप्रळयमु तरुवात प्रारंभ सृष्टि गुरिंचि आळ्वारु विवरिस्तुन्नारनि चॆप्पुकोवच्चु.
+</details>
 </details>
 </details>

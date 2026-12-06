@@ -1,7 +1,6 @@
 +++
 title = "+०१ १ वायुन्तिरैयुहळुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -18,6 +17,52 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 अन्वेष्टुं **प्रेरकत्वाद्** विलय-**वितरणात्** कार्श्य-दैन्यादि-**कृत्त्वात्** ।  
 चित्ताक्षेपाद् **विसञ्ज्ञी-करणत**, उपसंशोषणावर्जनाभ्यां  
 **दृष्टास्वादस्य** शौरेः क्षण-विरह-दशा-दुस्-सहत्वं **जगाद** ॥ (2-1) 23
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 23 tiruvAimozhi 2.1 – vAyum tirai
+
+निद्रादि(वि)च्-छेदकत्वात् अरतिजन नतोऽजस्त्रसंक्षोभकत्वात्  
+अन्वेष्टुं प्रेरकत्वात् विलयवितरणात् कार्श्य दैन्यादिकृत्त्वात्।  
+चित्ताक्षेपाद्विसंज्ञीकरणत उपसंशोषणावर्जनाभ्यां  
+दृष्टास्वादस्य शौरेः क्षणविरहदशादुस्सहत्वं जगाद॥  
+
+nidrAdi (vi)c-chedakatvAt (2.1.1) aratijana nataH (2.1.2)
+
+ajasra-saMkShobhakatvAt (2.1.3)
+
+anveShTuM prerakatvAt (2.1.4) vilaya vitaraNAt (2.1.5)
+
+kArshya dainyadi kR^ittvAt (2.1.6)
+
+cittAkShepAt (2.1.7) visaMj~nIkaraNataH (2.1.8)
+
+upasaMshoShaNa (2.1.9) AvarjanAbhyAM (2.1.10)
+
+dR^iShTAsvAdasya shaureH kShaNa viraha dashA duH-
+
+sahatvaM jagAda ॥ (2.1)  
+
+In support of BhagavAn's guNam of ati-bhogyatvam (extreme likeability and joy that results from our attaining Him), the first tiruvAimozhi of the second pattu (2.1) sings the impossibility of putting up with separation from KR^iShNa.
+
+[[P20]] Summary of tiruvAimozhi 2.1 It should be remembered that the states of unbearable suffering caused in a devotee when separated from BhagavAn described in AzhvAr's pAsuram-s and summarized below, are states of DELIGHTFUL pain caused by His thoughts, as conveyed by shrI R. Rangachari in his translations. These are the kinds of pains caused in true lovers when they are separated from each other even momentarily.
+
+BhagavAn gives so much joy in association with Him that a true devotee loses sleep by being separated from Him even for a moment, and suffers paleness of complexion etc. - nirnidratvam and vaivarNyam. (2.1.1)
+
+BhagavAn makes the devotee's mind restless beyond control when the devotee is separated from Him. (2.1.2)
+
+BhagavAn causes a state of confusion and despair in the devotee when the devotee is separated from Him. (2.1.3)
+
+BhagavAn drives the devotee to ceaselessly search for Him day and night in the oceans, mountains, and skies when they are separated from Him (confusing every body of water, any hill, or space above as kShIrabdhi, tiruve'nkaTam Hills, and shrIvaikuNTham) (2.1.4) He (His kalyANa guNa-s) causes the whole body of the devotee melt away, thinking about Him while in separation (2.1.5)
+
+BhagavAn causes a state of emaciation and a state of pitiable, sorrowful condition in the devotee if separated from Him (2.1.6), (making sure the devotee never separates from Him) He diverts the devotees' minds such that they can't concentrate on anything when they are separated from Him (2.1.7)
+
+Separation from Him causes total disorientation of the devotee's mind (2.1.8) Separation from BhagavAn scorches the devotee's soul inside out, like a flame that is dried out inside out as it burns, and the soul of the devotee loses its innate ability to even identify objects around (2.1.9)
+
+Even after all this, BhagavAn retains the devotee ever at His feet by performing divine pastimes such as the slaying of the asura keshi, the felling down of the two maruda trees even when He was but a crawling child, His trivikrama incarnation when He measured the three with His mere steps, etc. (2.1.10)
+
+AzhvAr brings out the key guNam at the tiruvAimozhi level - viraha dashA duHsahatvam - the utter impossibility for a true devotee to be able to put up with separation from Him even for a moment, and supports this guNam through different aspects of this guNam as summarized above at the pAsuram level.
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -102,5 +147,80 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 In the last stanza of the preceding decad, the Āḻvār who had already conjured up the vision of the Lord as having entered his body and gone right up to his head, referred to the Lord as the blue gem, overlord of the Celestials and a very attractive jewel, by himself. Each one of these features of the Lord was so fascinating that the Āḻvār could not resist the immediate urge to enjoy them outwardly. The enjoyment, longed for, did not, however, materialise instantly and the Āḻvār was thrown into a state of deep dejection, reduced to the abject position of a forlorn lover. The Āḻvār, thus transformed into a female lover (Parāṇkuśa Nāyakī), pining for her beloved Lord, moves into a garden on the sea-shore to bemoan her separation. It may be recalled that she was in a similar predicament earlier, when she sent the birds etc, as her emissaries to the Lord-See 1-4. But then, she is worse off now, not finding any one to carry her message to the Lord. The self-same stork which she had commissioned earlier now looms in her eyes as a comrade-in-distress. The stork’s natural complexion is white but the Āḻvār thinks that it is a case of decoloration due to the pangs of separation from the Lord, experienced by it. The Aṉṟil birds of opposite sex always stay together and even during sleep keep their bills locked in each other‘s mouth. The moment the bills get unlocked, they wake up and start crying. Unaware of this natural sequence, Parāṅkuśa Nāyakī thinks that these birds cry out their agony of separation from the Lord, like her. The wind, ever on the move, appears to the Āḻvār to go about frantically in search of the Lord; the clouds, unleashing rain-water, look like shedding tears of grief due to separation from the Lord; likewise, the waning of the Moon, the surging, up and down, of the waves, the burning of the lamp and all other natural phenomena are invested by the love-lorn Parāṅkuśa Nāyakī with her own poignancy and she bemoans their lot as well. This sets the pace and pattern of this decad, pin pointing the Lord’s quality of making his devotees mad with God-love.
 
 Here is an interesting comparison: Lakṣmaṇa, while pleading that he should be allowed to accompany Śrī Rāma into exile, cited the example of the fish failing to survive without water, thereby indicating that Śrī Rāma was unto Lakṣmaṇa what water is unto fish. But here is Parāṅkuśa Nāyakī who feels that the fish, water and all things subsist on the Lord and cannot brook separation from Him! The Āḻvār addresses these Comrades-in-distress commiserating with them in their sad plight. It is worth noting that Śloka 15 and the following few ślokas in the last chapter of the tenth Skanda of Bhāgavatam run in a similar vein.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srImath varavaramunayE nama:
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) having enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (who is unlimitedly beautiful, being complete in all auspicious qualities) within his heart just like physically enjoying him, desiring to enjoy him physically, attempting for that, sees that it is not happening and becomes greatly distressed and starts speaking as someone else about his own situation. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) assumes the mood of a  beloved girl who is of the nature of feeling joyful on union with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and feels distressed on separation from him. While in separation, she \[AzhwAr in feminine mood\] starts seeing other entities and their activities. She considers that such entities too are suffering in separation from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and tells such entities “You too are suffering like me”.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the first decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully starting to explain about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s enjoyable nature, meditates upon his qualities which reveal that enjoyable nature such as sriya:pathithvam (being the master of srI mahAalakshmi), sEshasAyithvam (resting on Adhi sEsha), anishta nivarthakthvam (having the ability to eradicate unfavourable aspects), nivarththana parikaravathvam (having the tools for such eradication), sakthiyOgathvam (having the power),  sathyavAdhithvam (being truthful), sambandha visEshavathvam (special/eternal relationship with all), kAruNikathvam (compassion), gamanIya vigraha yOgam (having bodily beauty which attracts all) and kAraNathvam (being the cause of all). On meditating so, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) reveals the heart of a beloved girl who is in separation from her beloved ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)). She sees many entities and thinks that they too are suffering in separation from bhagavAn like herself and feels sorry for them too.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s saulabhyam (easy approachability), mEnmai (supremacy) and vadivazhagu (bodily-beauty) in “[*maNiyai vAnavar kaNNAnaith thannadhOr aNiyai*](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-11-maniyai-vanavar/)“. Even one of these qualities is enough to become attracted and follow him – what to speak when all these three qualities are seen together? Desire to enjoy such aspects physically arises in [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). But since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s desire did not get fulfilled, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became distressed and in the mood of a consort of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is in separation, goes to a garden to cheer herself. Seeing the activities of the objects in the garden, she understands those to be suffering in not uniting with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and sings about their suffering too.
+
+Even in thiruvAimozhi 1.4 “*[anjiRaiya madanArAy](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) went through similar emotions. AzhwAr desired previous to that in thiruvAimozhi 1.3.10 “*[peru nilam kadandha nalladip pOdhu ayarppilan alaRRuvan](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-10-thuyakkaru-mathiyil/)*” (I will incessantly cry out to see the lotus feet which measured the worlds). At least in that case, he could console himself saying that the thrivikrama charithram happened in previous yugams and it is not possible to see the same. Here, “*ugandharuLina nilangaL”* ([dhivya dhEsams](https://koyil.org/)) are present for the benefit of those who take birth subsequent to various incarnations (in previous yugams). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is deeply distressed that his desire to unite with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in dhivya dhEsams as said in thiruvAimozhi 1.10.9 “*[nambiyaith thenkuRungudi ninRa](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-9-nambiyaith-thenkurungudi/)*” is not fructified. In “*[anjiRaiya madanArAy](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) could hold himself up even to send messengers. Here, considering that even such messengers are suffering in separation, he suffers for them too.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s distress is deep due to his own nature too. Up until thiruvAimozhi 1.3 “*paththudai adiyavarkku*” decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s distress is limited since he just experienced [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s nature and became separated. But from thiruvAimozhi 1.4 “*anjiRaiya madanArAy*” to now, AzhwAr deeply enjoyed his qualities and became separated – so his distress/sorrow is very deep now. The more we engage in bhagavath vishayam, the more tasteful it becomes.
+
+It is natural for
+
+- the crane to be white (pale)
+- an ibis to scream/call out when its beak that is connected with its
+  partner’s beak is loosened slightly
+- the ocean to make noises that has no words/meanings
+- the wind to keep moving without staying in a single place
+- the cloud to keep falling as rain (water)
+- the moon to wax and wane
+- darkness to mask the visibility of objects
+- salt works (place where sea salt is made, also known as saltern) to
+  have its water content increase/decrease based on high tide and low
+  tide of sea waves
+- an oil-lamp to shine with slight breaks
+
+But, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), not realising that it is natural for these entities to have such qualities, considers them to be suffering in separation from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and feels sorry for them as well.
+
+In this thiruvAimozhi, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s distinction from iLaiyaperumAL (lakshmaNa) is highlighted. How so? lakshmaNa established that fish sustains itself in water. But AzhwAr feels that the fish, water and himself (everything) are sustained by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s auspicious qualities. Just like when people are in distress, they  find others who are also in distress in the same matter, hug them and cry out with them to console themselves, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) too, is seeing all the entities which are visible to her and cries out with them saying “we are going through the same suffering”. Separation from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is so difficult to handle even for animals, plants etc., as stated in srI rAmAyaNam ayOdhyA kANdam 59.4 “*…api vrukshA: parimlAnA:…*” (Even the trees have dried up due to separation from srI rAma). As said in srI rAmAyaNam ayOdhyA kANdam 59.5 “*upathapthOdhakA nadhya: palvalAni sarAmsi cha…*” (even the rivers, ponds and streams became very hot and unapproachable due to the suffering in separation from srI rAma), water-bodies irrespective of being small or large, became unapproachable due their heat which was caused by separation from srI rAma. As stated in the same slOkam “*parisushkapalAsAni vanAnyupavanAni cha*“, even the forests and sub-forests became very hot due to anxiety out of separation from srI rAma.
+
+Like srI rAma did upon hearing the death of his father, chakravarththy dhaSarath, as said in srI rAmAyaNam ayOdhyA kANdam 102.4 “*sIthE mruthasthE svasura: pithrA hInOsi lakshmaNa*” (Oh sIthA! your father-in-law passed away; Oh lakshmaNa! you have lost your father), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too cries out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) \[along with the objects he sees in the garden\].
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-1-vayum-thirai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-2-kotpatta-sinthaiyaiyay/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-3-kamurra/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-4-kadalum-malaiyum/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-5-uzhithoruzhi/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-6-naivaya-emmepol/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-7-thorrom-madanenjam/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-8-irulin-thinivannam/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-9-nontharak-kathalnoy/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-10-vevara-vetkainoy/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-11-soratha-epporutkum/)
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ कैहळार् त्तॊऴुदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०९३ - ०४</summary>
 
 कैगळाल् आरत् तॊऴुदु तॊऴुदुऩ्ऩै,  
@@ -199,5 +198,144 @@ Wish to behold truly your form exquisite, with no respite.
 \(i\) The Āḻvār’s eyes pine for the experience of the hands besides their own. They long to enjoy the bliss of worshipping the Lord, thus performing the function of the hands. They also wish to truly (physically) behold His sweet Form, as distinguished from mere mental perception so that He can be touched and embraced.
 
 \(ii\) That portion of this stanza (original) which deals with the intense worship of the Lord by the hands (repeatedly), is construed by a section of Śrī Vaiṣṇavas as stressing the necessity for worshipping the Lord several times over, as against the creed of many others, to prostrate, at a time, only once. The latter avoid the overtone or semblance of self-effort for the propitiation of the Lord, which militates against the basic principle of ‘Prapatti’ or loving surrender to the Lord’s sweet grace. References to this very topic of worship elsewhere in ‘Tiruvāymoḻi’ (2-10-9 and 1X-3-9), go to reinforce the latter code of discipline.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My eyes say ‘we want the activities of hands and our own activity of seeing'”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “my eyes desire to see the ananthaSAyi (one who is lying on AdhiSEsha) root of such incarnations”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en kaNgaL – my eyes  
+kaigaLAl – with my hands  
+unnai – you  
+Ara thozhudhu thozhudhu – worship you fully many times  
+vaigalum – forever  
+Or mAththiraip pOdhum – even a moment  
+vIdu inRi – without break  
+paikoL – having expanded hoods  
+pAmbu ERi uRai – one who is permanently lying on thiruvananthAzhwAn (AdhiSEsha)  
+paranE – oh supreme lord!  
+unnai – you  
+mey koLLak kANa – to see in front of me  
+virumbum – desire
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh supreme lord who is permanently lying on thiruvananthAzhwAn (AdhiSEsha) having expanded hoods! My eyes worship you with my hands fully many times forever without a break even for a moment and desire to see you in front of me.
+
+“My eyes worship you with my hands” implies [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eyes desire to perform the activity of hands which is to worship him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaigaLAl* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s hands not
+  worshipping
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  like a lover-girl with well-developed breasts which were not touched
+  by her lover-boy. He desires to perform the natural activity of his
+  hands \[which is worshipping emperumAn\]. SrI vishNu dharmam
+  “*vichithrA dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA
+  brahman hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself
+  and other materials,
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  previously got connected to the amazing body with hands and legs).
+- *Arath thozhudhu* – Like it is said “*pasiyar vayiR **Ara** uNNa*” (a
+  hungry man ate to his **full satisfaction**), The hands that desire to
+  worship you but remain grief-stricken with that unfulfilled desire,
+  worship you to their full satisfaction.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires to
+  praise to the mouth’s satisfaction and serve to the hands’
+  satisfaction. Like it is natural for the mouth to praise, it is
+  natural for the hands to worship
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *thozhudhu thozhudhu* – \[keep worshipping\] When an act is done to
+  accomplish a particular ulterior goal, the act will stop once the goal
+  is accomplished. When an act is performed with the thought that it is
+  the means, it will stop when the goal is accomplished. Instead, this
+  is done as the main routine activity. When explaining the nature of
+  mukthAthmAs (liberated souls), nArAyaNIyam “*mukthAnAm lakshaNam
+  hyEthath*” is the same as the residents of SvEtha dhvIpam (milk ocean)
+  as said in the same SlOkam “*nithyAnjali putA:*” (having hands in
+  anjali posture always). Their state would be similar to the joyful
+  state of a hungry man eating as said in the same SlOkam “*hrushtA:*”
+  (joyful). “*nama ithyEva vAdhina:*” – they will always be saying
+  “*nama:*“.
+- *unnai* – Like the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which sustains by worshipping you, who sustains by having them worship
+  you. You who made my hands worship you. You who is apt to be
+  worshipped. manu smrithi 4.6 “*sEvA Svavruththi:*” (serving others is
+  dog’s job) is explained for serving worldly people. \[But here\] You
+  who cannot sustain yourself without the worship from me, who cannot
+  sustain without worshipping you.
+- *vaigalum* … – Daily. In every day, without a break for even a moment.
+  Instead of worshipping once a day and remaining free other times,
+  worshipping every moment. This is not like nithyAgnihOthri (one who
+  performs agnihOthram every day – but this ritual is only done at
+  specific time and not always) \[here nithya/vaigalum means every
+  moment of every day\].
+- *pai koL* … – Here the greatness and attraction to accept the worship
+  and the nature of the worshipper are explained. Due to lying on
+  thiruvananthAzhwAn (AdhiSEsha) whose hoods are expanded due to coming
+  in contact with the divine body of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  emperumAn resembles a precious stone pressed on a gold plate – as a
+  result, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  calls him “*paran*” (supreme). ananthaSAyi (one lying on AdhiSEsha) is
+  the
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  (supreme lord). AzhwAr desires for the result explained in paryanka
+  vidhyA (a type of upAsanam).
+- *unnai* – You who is apt and enjoyable.
+- *mey koLLAk kANa* – To see you truly. Unlike previous instances where
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s divine
+  internal vision is feeling as though emperumAn is right in front of
+  him and when AzhwAr seeks out to embrace him, he is not present and
+  thus cries out, here AzhwAr seeks for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  real presence.
+- *virumbum* – desired for that.
+- *en kaNgaLE* – My eyes desired to worship him and to see him. Like SrI
+  bharathAzhwAn praised iLaiya perumAL (lakshmaNa) for following SrI
+  rAma, and himself desired for lakshmaNa’s activities too.
+</details>
 </details>
 </details>

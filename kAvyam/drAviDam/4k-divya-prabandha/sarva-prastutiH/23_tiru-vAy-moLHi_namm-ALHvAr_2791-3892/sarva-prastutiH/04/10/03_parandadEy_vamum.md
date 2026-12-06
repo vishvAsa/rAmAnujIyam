@@ -1,7 +1,6 @@
 +++
 title = "०३ परन्ददॆय् वमुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२४ - ०३</summary>
 
 परन्द तॆय्वमुम् पल्लुल  
@@ -227,5 +226,236 @@ In lovely Kurukūr, bowing low their heads.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The herculean tasks performed by the Lord Who created the worlds to protect them on different occasions, should be sufficient to dispel all doubts regarding His Supremacy. And yet, the worldlings are not clear-sighted, a distressing state of affairs indeed, according to the Āḻvār, the more so, when those very deities whom these people adore, come and worship the Lord in Kurukūr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even by his divine activities related to the universe such as annihilation etc, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the supreme lord; those who do not agree with this can come and debate with me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The protection etc of the universe which is an effect \[from the cause\], is that which reveals the lord’s supremacy”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+parandha – being vast (due to being appointed by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself, and being took as supreme)  
+dheyvamum – different dhEvathAs  
+pal ulagum – many different worlds (which are their wealth)  
+padaiththu – creating  
+anRu – back then (during deluge)  
+udanE – immediately (without giving importance to the process/order)  
+vizhungi – consuming  
+karandhu – concealing (so the worlds can be protected from praLayam (deluge))  
+umizhndhu – (after the deluge, to see the outside) spitting them out  
+kadandhu – owning them up fully (to eliminate the ownership/pride of mahAbali, measuring it)  
+idandhadhu – (during avAnthara praLayam (intermediate deluge), in the form of varAha) rescuing it  
+kaNdum – even after seeing clearly (through pramANams (authentic texts))
+
+(due to being covered with rajas (passion) and thamas (ignorance))  
+theLiyagilleer – you are unable to have clarity;  
+amarar – dhEvas (starting with brahmA et al)
+
+(to attain their posts)  
+sirangaLAl – with their heads  
+vaNangum – bowing and worshipping  
+thirukkurugUr adhanuL – standing in thirunagari  
+paran – for the sarvasmAthaparan (the supreme lord of all)  
+thiRam anRi – not being the prakAra (mode/form)  
+maRRu – any other independent  
+dheyvam – dhEvathA  
+illai – not present;  
+pal – different (having different levels of intellect)  
+ulagIr – the residents of worlds  
+pEsumin – tell me (if there is any one).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even after seeing clearly [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) creating many different dhEvathAs and their many different vast worlds, back then consuming all the worlds immediately (during deluge) concealing them from the deluge, spitting them out (after the deluge), owning them up fully and rescuing them, you are unable to have clarity; there is no independent dhEvathA present that is not a prakAram (form) of the supreme lord who is standing in thirunagari and who is being bowed and worshipped by all dhEvathAs; oh the residents of different worlds! tell me if there is any such dhEvathA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+piLLAn gives an elaborate list of pramANams from SAsthram citing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy. Please refer to the original commentary for the same.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *parandha dheyvamum* – The different dhEvathAs who have grown vast and
+  covering the supreme lord, like a fruit will be covered by the
+  creeper. These dhEvathAs are highlighted \[to show their celestial
+  powers\] and then discarded \[saying that they are not the supreme
+  lord\].
+- *pal ulagum* – The vast worlds which can behold the vastness of those
+  dhEvathAs. The other controlled chEthanas (sentient beings) who make
+  these dhEvathAs controllers.
+- *padaiththu* – creating the. Having no distinction between the
+  dhEvathAs and others, when it comes to creation.
+- *anRu udanE vizhungi …* – While creating, emperumAn did that in an
+  order; svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*“
+  (first [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  created brahmA); but when there is imminent danger \[of deluge\], he
+  cannot protect in a particular order \[he immediately protects\].
+  Placing the worlds inside him during deluge, and concealing their
+  presence to protect them further from the deluge, and thinking that
+  the worlds are suffering inside and releasing them out at the
+  appropriate time, and amidst all this if the likes of mahAbali
+  snatches the worlds like an eagle catching its prey, then measuring
+  them up and recapturing them, and when the world became submerged
+  during \[intermediate\] deluge and became attached to the wall of the
+  material realm, assuming the form of varAha and rescuing it. These
+  various activities \[are\] performed by emperumAn.
+- *kaNdum* – For AzhwAr, SAsthram is more clearly visible than
+  prathyaksham (perception). Seeing these super-human abilities, while
+  it is easy to understand that emperumAn is the one to be surrendered
+  unto, you are not knowing that.
+- *theLiyagilleer* – Except for their clarity or lack of the same, there
+  is no change in the underlying principle \[of emperumAn’s supremacy\].
+  Except for your clarity or the lack of the same, no one can make
+  emperumAn the supreme lord or not \[he is always the supreme lord\].
+- *sirangaL* … – Though you remain indifferent and think that “emperumAn
+  is not the creator of all and he is not the one who helps everyone in
+  danger”, at least if you first see the activities of the dhEvathAs you
+  worship, you will acquire clarity. At least by seeing their attitude
+  of bowing to emperumAn thinking “the purpose of having a head is
+  fulfilled by bowing in front of emperumAn’, you surrender unto
+  emperumAn. mahAbhAratham rAja dharmam “*pAdhEna kamalApEna brahma
+  rudhraArchithEnA*” (emperumAn gently touched with his divine feet
+  which were worshipped by brahmA, rudhra et al); perumAL thirumozhi 4.3
+  “*pinnitta sadaiyAnum piramanum indhiranum thunnittup pugalariya*”
+  (thiruvEnkatam, the divine abode, which is difficult to enter for
+  rudhra who has matted hair, brahmA and indhra); periya thirumozhi
+  1.7.8 “*nAththazhumba nAnmuganum IsanumAy muRaiyAl Eththa*” (brahmA
+  and rudhra are emotionally praising emperumAn in an orderly manner).
+- *thirukkurugUr adhanuL paran* – This is even beyond emperumAn’s
+  manifestation of supremacy in a human form. As one approaches this
+  side \[from supremacy to simplicity\], his greatness increases
+  manifold. An entity is glorified based on its qualities; only here in
+  archAvathAram, his qualities are well present.
+- *adhanuL paran* – As said in rig vEdham “*dhvA suparNA sayujA sakhAyA
+  samAnam vruksham parishasvajAthE \| thayOranya: pippalam svAdhvaththi
+  anaSnannanyO abichAkasIthi \|\|*” (There are two related (servant and
+  master) birds
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  residing in a tree (body). One bird
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  enjoys the fruits of its actions (karma) and the other one
+  (paramAthmA) being detached is radiantly witnessing that), as the
+  chEthanas (AthmAs – souls) become dimmer the more they engage in
+  worldly activities and emperumAn’s radiance will increase due to his
+  controlling nature while residing with them, his supremacy too becomes
+  radiant the more he engages with samsAris (worldly people) \[in his
+  archA form\].
+- *thiRam anRi* – Anything which is not his prakAram (form).
+- *dheyvam maRRillai* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
+  discarding/rejecting the existence of dhEvathAs; since he desires to
+  see emperumAn’s vibhUthi (wealth/opulence) \[which the dhEvathAs are
+  also part of\]; he is simply rejecting their independence \[and
+  establishing that they are all dependent on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\].
+  There is no dhEvathA which is fully independent and exists for its own
+  self. If you consider them to be his prakAram (form) and surrender,
+  that will imply that you are surrendered unto him; but if you consider
+  them to be independent and surrender unto them, there is nothing
+  purposeful in that; “*nEhanAnAsthi*” (there is nothing independently
+  existing) etc.
+- *pEsuminE* – I said “there is no dhEvathA who is independently
+  existing without being his prakAram”; if there is anyone who is
+  capable of saying “there is a dhEvathA who is having as his prakAram,
+  such emperumAn who is not ruled over by anyone and who controls
+  everyone,”, then they can come and tell that in front of me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The protection etc of the universe which is an effect \[from the cause\], is that which reveals the lord’s supremacy”.
+
+*parandha dheyvamum pallulagum padaiththu anRudanE vizhungik*  
+*karandhumizhndhu kadandhidandhadhu kaNdum theLiyagilleer*  
+*sirangaLAl amarar vaNangum thirukkurugUr adhanuL*  
+*paran thiRam anRip pallulagIr! dheyvam maRRillai pEsuminE*
+
+Even after seeing clearly [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) creating many different dhEvathAs and their many different vast worlds, back then consuming all the worlds immediately (during deluge) concealing them from the deluge, spitting them out (after the deluge), owning them up fully and rescuing them, you are unable to have clarity; there is no independent dhEvathA present that is not a prakAram (form) of the supreme lord who is standing in thirunagari and who is being bowed to and worshipped by all dhEvathAs; oh the residents of different worlds! Tell me if there is any such dhEvathA.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+तृतीय पासुरम में, आऴ्वार् उद्घोष करते हैं— “इस संपूर्ण ब्रह्मांड की सुरक्षा आदि जो एक प्रभाव \[कारण से\] है, वह साक्षात् उस जगदीश्वर की सर्वोपरिता और सर्वोच्च सत्ता को पूर्णतः प्रकट करता है।”
+
+**तृतीय पासुरम –**
+
+*परन्द दॆय्वमुम् पल्लुलगुम् पडैत्तु अन्ऱुडने विऴुङ्गिक्  
+करन्दुमिऴ्न्दु कडन्दिडन्ददु कण्डुम् तॆळियगिल्लीर्  
+सिरङ्गळाल् अमरर् वणङ्गुम् तिरुक्कुरुगूर् अदनुळ्  
+परन् तिऱम् अन्ऱिप् पल्लुलगीर्! दॆय्वम् मट्रिल्लै पेसुमिने*
+
+हे भिन्न लोकों के निवासियों ! तुम अपनी आँखों से साक्षात् देख रहे हो कि कैसे आदि काल में भगवान ने ही इन विविध देवताओं और उनके अनंत विस्तृत लोकों की रचना की; फिर प्रलय के समय उन समस्त लोकों को तुरंत अपने भीतर समाहित कर (निगलकर) विनाश से सुरक्षित रखा; और प्रलय के पश्चात उन्हें पुनः बाहर प्रकट किया (उगाला), उन पर अपना पूर्ण अधिकार जताया और उनका उद्धार किया। यह सब देखकर भी तुम स्पष्टता को प्राप्त नहीं रख पा रहे हो ! सत्य तो यह है कि उस परमेश्वर के अतिरिक्त कोई अन्य स्वतंत्र देवता अस्तित्व में ही नहीं है। इस चराचर जगत के समस्त देव जिस परमेश्वर की वंदना और आराधना करते हैं, वे परमेश्वर स्वयं इस आऴ्वार् तिरुनगरी में विराजमान हैं और अन्य सभी देवता उन्हीं का एक प्रकार (दिव्य रूप या अंश) मात्र हैं। यदि ऐसा कोई स्वतंत्र देवता तुम्हारी दृष्टि में हो, तो मुझे भी बताओ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। इप्पॊऴुदु पडैक्कप्पट्टिरुक्कुम् जगत्तै ऎम्बॆरुमाऩ् काप्पाऱ्ऱुवदे, अवऩ् मेऩ्मैयैक् काट्टुम् ऎऩ्गिऱार्।
+
+*परन्द तॆय्वमुम् पल्लुलगुम् पडैत्तु अऩ्ऱुडऩे विऴुङ्गिक्*  
+*करन्दुमिऴ्न्दु कडन्दिडन्ददु कण्डुम् तॆळियगिल्लीर्*  
+*सिरङ्गळाल् अमरर् वणङ्गुम् तिरुक्कुरुगूर् अदऩुळ्*  
+*परऩ् तिऱम् अऩ्ऱिप् पल्लुलगीर्! तॆय्वम् मऱ्ऱिल्लै पेसुमिऩे*
+
+परन्दिरुक्कुम् तेवदैक् कूट्टङ्गळैयुम् पल् विद उलगङ्गळैयुम् पडैत्तु, प्रळयम् वन्द कालत्ते उडऩे विऴुङ्गि, अदै ऒळित्तु वैत्तु, प्रळयत्तुक्कुप् पिऱगु वॆळिये उमिऴ्न्दु, पिऩ्बु अळन्दु कॊण्डु, मीण्डुम् इडैप्पट्ट प्रळयत्तिले इडन्दु ऎडुत्त इवऱ्ऱैक् कण्डुम्, तॆळिवाऩ अऱिविल्लामल् इरुक्किऱीर्गळे। तेवर्गळ् तङ्गळदु तलैगळाल् वणङ्गुम् तिरुनगरिक्कुळ्ळे निऱ्किऱ परम्बॊरुळुक्कुच् चरीरमायल्लदु वेऱु स्वदन्द्रमाऩ तॆय्वम् इल्लै। पल विदमाऩ उलगत्तिल् उळ्ळवर्गळे, अप्पडि इरुन्दाल् सॊल्लुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**मूरनॆय पासुरम्-**  
+  
+आऴ्वाररु हेळुत्तारॆ , ई ब्रह्मांडद रक्षणॆगागि मत्तु आ रक्षणॆय मूल कारणवागिरुवुदु – इदु परमात्मन अधिपत्यक्कॆ साक्षियागिदॆ.  
+**परन्द तॆय्‍वमुम् पल् उलगुम् पडैत्तु अन्‍ऱुडने विऴुङ्गि  
+करन्दु मिऴ्‍न्दु कडन्दिडन्दु कण्डुम् तॆळियकिल्लीर्,  
+शिरङ्गळाल् अमरर् वणङ्गुम् तिरुक्कुरुगूर् अदनुळ्  
+परन् तिऱमन्‍ऱि प्पल् उलगीर् तॆय्‍वम् मट्ट्रिल्लै पेशुमिने॥  **
+  
+ऎंपॆरुमानरु अनेक विविध देवतॆगळन्नू मत्तु अवरिगागि अनेक लोकगळन्नू सृष्टिसिद्दारॆ. ऎल्ला लोकगळन्नू प्रळयद वेळॆयल्लि सकलवन्नू नुंगिबिट्टु, प्रळयद नंतर अवुगळन्नु हॊरगॆ उगुळि, प्रळयद समयदल्लि ताने अदर रक्षकनागि, इवुगळन्नु माडिद्दरिंद नावु आ समयदल्लि इल्लद्दरिंद नमगॆ सरियागि तिळिदिल्ल. ऒंदे ऒंदु देवतॆयू प्रळयद समयदल्लि उळिदिल्ल. आ तिरुनगरियल्लि निंतिरुव सर्वेश्वरन हॊरतु यारू हॆच्चवरिल्ल. ऎल्ला देवतॆगळिंदलू बागि नमस्करिसल्पडुत्तानॆ. पूजिसल्पडुत्तानॆ. ओ! ऎल्ला लोकद जनगळे! ई रीतिय इन्नॊंदु देवतॆयन्नु कंडिद्दरॆ हेळि. (इन्नॊंदु देवतॆयु इरलु साध्यविल्ल ऎंदु आऴ्वाररु समर्थिसुत्तारॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-**  “ई विश्वं यॊक्क रक्षण मॊदलैनवि ऒके कारणं यॊक्क फलितमु, इदि अत्योन्नत प्रभुवु यॊक्क आधिपत्यान्नि तॆलुपुतुंदि” अनि आळ्वारु विवरिस्तुन्नारु.
+
+परंद दॆय्वमुं पल्लुलगुं पडैत्तु अन्ऱुडने विळुंगि  
+क्करंदुमिळ्ंदु कडंदिडंददु कंडुं तॆळियगिल्लीर्‌  
+शिरंगळाल्‌ अमरर्‌ वणंगुं तिरुक्कुरुगूर्‌ अदनुळ्  
+परन् तिऱं अन्ऱि प्पल्लुलगीर्‌ ! दॆय्वम्‌ मऱ्ऱिल्लै पेशुमिने
+
+अनेक देवतलनु, वाळ्ळकि विस्तारमैन अनेक लोकालु सृष्टिंचि, प्रळय कालमुलो आ लोकालन्निंटिनी तानु म्रिंगि तनलो दाचिपॆट्टुकॊनि, प्रळयमु तरुवात वाटिनि तनलो नुंचि बयटिकि उम्मि वाटिकि स्थानमिच्चि, वाटिनि संरक्षिंचाडु सर्वेश्वरुडु अनि तॆलुसुकुन्न तरुवात कूडा मीकु स्पष्टत रालेदु. तिरुनगरि भगवानुडि प्राकारं (स्वरूपमु) लो भागमु कानि स्वतंत्र देवतलु ऎवरू लेरु;  समस्थ देवतलु नमस्करिंचि पूजिंचबडुतुन्न वाडतडु; ओ! अनेक दिव्य लोक वासुलारा! अलांटि दैवमु इंकॆवरैना उंटे चॆप्पंडि.
+</details>
 </details>
 </details>

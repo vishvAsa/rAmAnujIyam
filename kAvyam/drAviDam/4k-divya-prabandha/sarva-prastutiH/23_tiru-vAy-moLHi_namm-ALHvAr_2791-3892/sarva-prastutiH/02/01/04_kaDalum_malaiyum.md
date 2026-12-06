@@ -1,7 +1,6 @@
 +++
 title = "०४ कडलुम् मलैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०४ - ०४</summary>
 
 कडलुम्मलैयुंविसुम्बुम् तुऴायॆम्बोल्,  
@@ -239,5 +238,163 @@ Who does, in sweet array. Conch and Discuss wield.
 \(i\) If the wind is chill, the Āḻvār thinks it is due to delirium; i f the wind moves about, all over, all the time, gathering all the dust in the process, as is its wont, the Āḻvār thinks that it goes in search of the Lord with the frantic fervour of an importunate lover who dashes off, breaking all norms of feminine conduct, disfigures herself and musters public opinion for the acceleration of her union with her beloved.
 
 \(ii\) Periyāḻvār searched for the Lord in the milk ocean; Tirumaṅkai Āḻvār went roving round Tiruvēṅkaṭam, the Hill station and other pilgrim centres down below, playing the role of the importunate lover, referred to in (I) above. And here, Nammāḻvār is inclined to think that the wind is also a kindred soul, exhibiting a similar behaviour.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कटलुम् मलैयुम् विचुम्पुम् तुऴायॆम्पोल्  
+चुटर्कॊळिराप्पकल् तुञ्चायाल् तण्वाटाय्  
+अटल् कॊळ्पटै याऴियम्माऩैक् काण्पाऩ् नी  
+उटलुम् नोयिऱ्ऱायो ऊऴितोऱूऴिये.  
+
+kaDalum malaiyum visumbum tuzhAi em pOl cuDar koL irAp pagal tu'ncAyAl taN vADAi!
+
+aDal koL paDaiyAzhi ammAnaik kANbAn nI uDalum nOy uRRayO Uzhi tOr UzhiyE.
+
+taN vADAi! nI em pOl kaDalum malaiyum visumbum tuzhAi, cuDar koL irAp pagal tu'ncAyAl, aDal koL paDai Azhi ammAnaik kANbAn Uzhi Uzhi tORum uDalam nOy uRRAyO? - Oh cold breeze! Like me, you are also searching in the oceans, the mountains and the skies for the One who bears the powerful cakra in His hand, and it seems you also are afflicted with the disease that continues unabated for eons after eons. (AzhvAr's anubhavam is that the wind is shivering from cold because of its disease of separation from Him!)
+
+[[P13]] svAmi deshikan describes the gist of the current pAsuram with the words 'anveShTum prerakatvAt' (anveShaNam - searching for, seeking; preraka - urging, stimulating, impelling) - He impels His devotees to keep searching for Him day and night when they are separated from Him - cuDar koL irAp pagal tu'ncAyAl taN vADAi! 'The cold winds are blowing day and night without stopping, over the seas, mountains and skies, for several eons continuously, looking for Him all over, without winking their eyelids ever. It is as if they have made a promise to find Him one way or the other, and He has made a promise not to show Himself to them - such is the devotees' state when they feel separated from Him. BhagavAn drives His devotees to that state when they are separated from Him - one more of His guNa-s that supports His guNam of viraha dashA duHsahatvam (guNam at the dashakam level) - the utter unbearability of being separated from Him, experienced by a devotee.
+
+One is reminded of the mantra from the MahA nArAyaNa upaniShad that echoes AzhvAr's words in this pAsuram - ambhasya pAre bhuvanasya madhye nAkasya pR^iShThe mahato mahIyAn - 'The One who is greater than the great, resides in the vast ocean, in the atmospheric region, and in the celestial abode' - One who is residing in the Milky Ocean, in the Aditya maNDala, in shrI vaikuNTham, and also in the heart-cavity of all - kaDalum malaiyum visumbum tuzhAi em pOl.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, on seeing the blowing wind, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Did you also desire to see the divine hands and the disc in the hands of krishNa and become anguished?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, she tells seeing the northerly wind, “Did you go through the suffering of desiring to see the one with the weapon that will destroy the enemies?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – Wind being an entity which pervades, not being stationary due to separation from its dear ones, hiding/covering its body with dust, just like those who are in separation who send messages to their beloved, was cool like those whose fever was cured. Seeing that, she asks “Are you also going through the same suffering as I?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thaN – cool (like a body cured of fever)  
+vAdAy – Oh northerly wind!  
+kadalum – sea  
+malaiyum – and mountain  
+visumbum – and sky  
+thuzhAy – touching  
+em pOl – Like us who seek out for him in milk ocean, thirumalA and paramapadham (paramAkAsam – the ultimate sky) as stated in thaiththiriya upanishath “*ambasyapArE bhuvanasya madhyE nAgasya prushtE*”  
+sudar – radiance of moon, sun, etc  
+koL – as identity  
+irA – in the night  
+pagalum – in the day  
+thunjAy – not sleeping (being stationed in a single place)  
+Al – thus  
+adal – in the mahAbhAratha war  
+koL – took up (after saying “I won’t pick up any weapons”)  
+padai Azhi – having the divine sudharSana chakram  
+ammAnai – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+kANbAn – desiring to see (like how bhIshma wanted to see krishNa)  
+nI – you (who are helping all)  
+UzhidhORUzhi – time after time (even if the yuga cycles change), forever (thinking about him)  
+udalam – pervaded all through the body, until the body exists  
+nOy – disease  
+uRRAyO – did you have?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh cool northerly wind! Like us, you are also seeking [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the ocean (kshIrAbdhi – milk ocean), mountain (thirumalA) and sky (paramapadham which is called as the great/ultimate sky) and not sleeping in night and day which are identified with moon and sun respectively; Thus, did you also desire to see krishNa who took up the sudharsana chakram during the mahAbhAratha war and acquired the disease (of separation) in your body that will last forever even beyond the yuga cycles?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kadalum malaiyum visumbum thuzhAy* – Few explanations:
+  - As said in siRiya thirumadal “*kArAr thirumEni kANum aLavum pOy*”
+    (seeking out the blacking cloud divine form of
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)),
+    the wind is similar to those
+    \[[AzhwArs](http://acharyas.koyil.org/index.php/azhwars/)\] who seek
+    out
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+    forms in kshIrAbdhi (milk ocean), thirumalA (mountain) and
+    paramapadham (great sky). As said in siRiya thirumadal “*UrAya ellAm
+    ozhiyAmE*“, the wind is similar to such persons who seek out in all
+    towns/places.
+  - The wind is similar to the sons of dhasaratha – srI rAma and
+    lakshmaNa, who searched for sIthA everywhere as said in srI
+    rAmAyaNam AraNya kANdam 61.20 “*thau vanAni girImschaiva sarithascha
+    \| nikilEna vichinvanau sIthAm dhasarthAthmajau \|\|*” (Those sons
+    of dhasaratha – srI rAma and lakshmaNa walked around in forests,
+    mountains, rivers, ponds and everywhere searching for sIthA
+    pirAtti). sIthA pirAtti who is searched for is too great/beautiful
+    to be given up. The sons of dhasaratha (the great emperor) are not
+    born to search \[they are born as princes who are tender and to be
+    cared by others\]. From this, it is explained that the wind is
+    unable to bear the separation of
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *kadalum malaiyum* *visumbum* – unlimited ocean, endless mountain,
+  Ether/Sky which provides space or sky which causes fear.
+- *em pOl sudar koL irAp pagal  thunjAyAl thaN vAdAy* – Cool like the
+  one who cured of fever; sudar koL irAp pagal – night which consumed
+  sun and day which has the sun – irrespective of the time, you are not
+  sleeping, Oh northerly wind!
+- *adal koL* … – adal means pride – one who consumes the pride of the
+  enemy or one who is prideful. You are captivated by the one who became
+  asathya prathigyan (krishNa who did not keep up his promise) for his
+  devotee (arjuna who was severely assaulted by bhIshma) unlike srI rAma
+  who said in srI rAmAyaNam sundhara kANdam 29.10 “*…Ethath vratham
+  mama*” (this is my vow to protect those who surrender unto me). In the
+  mahAbhAratham battle, when arjuna retracted after being assaulted by
+  bhIshma, krishNa ignoring his own vow of not taking up arms, brought
+  forward his sudharSana chakram and chased bhIshma. Quoting
+  mahAbhAratham bhIshma parvam 59.98 – when krishNa approached bhIshma,
+  instead of running for his life, bhIshma stopped and said “*Ehi Ehi*”
+  (come! come!), “come and see our mother/father walking beautifully
+  towards me”. He says “*pullAmbhuja pathra nEthra*” – what is the loss
+  for him ignoring his own vow – we can still enjoy his beautiful
+  reddish eyes brimming with anger! “*prahasya mAm pAdhaya*” (you knock
+  me down). Even after your declaring that you won’t take up arms and
+  even if I had weapons in my hand, I will be defeated by your
+  supremacy. You kindly order me to drop my weapons and cut my head.
+  “*lOkanAtha*” (master of the universe) – I am not being defeated by
+  you or your valour, but by your lordship.
+- *adal koL padai Azhi* – sudharSana chakram which is a prideful weapon.
+- *Azhi ammAnai* – Did you also desire to see the
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  with the divine chakra in his hand?
+- *udalam nOyuRRAyO* – You who are helping everyone without expecting
+  anything in return, are having pain in your body. [parAnkusa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) (nammAzhwAr) 
+  is not realizing that movement of wind is a natural phenomenon but
+  considers it as an outcome of its suffering in separation from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *Uzhi thORUzhiyE* – She is saying “you are suffering kalpa after kalpa
+  continuously” \[kalpa is a day of brahmA where 1000 four-yuga cycles
+  occur\]. It is also explained as suffering which leads to perishing of
+  the body.
+</details>
 </details>
 </details>

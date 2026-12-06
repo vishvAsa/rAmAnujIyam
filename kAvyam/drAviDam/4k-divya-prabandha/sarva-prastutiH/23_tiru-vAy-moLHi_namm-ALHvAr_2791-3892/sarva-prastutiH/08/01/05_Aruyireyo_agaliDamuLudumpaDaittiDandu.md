@@ -1,7 +1,6 @@
 +++
 title = "०५ आरुयिरेयो\\! अगलिडमुळुदुम्पडैत्तिडन्दुण्डुमिळ्न्दळन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६७ - ०५</summary>
 
 आरुयिरेयो\! अगलिडमुळुदुम्पडैत्तिडन्दुण्डुमिळ्न्दळन्द  
@@ -186,5 +185,134 @@ You, the unique Soul of all the worlds, where shall I attain?
 \(i\) In the preceding song, the Āḻvār would appear to have provoked the Lord into questioning him, how one, so ill-equipped as he, could think of attaining Him and on the top of that, doubt His greatness and bonafides. The Āḻvār’s answer is that he is but the body and the Lord, the life within, whose bounden duty it is to take care of him. There was hardly any question of the body pursuing a path of its own, by way of practising austerity, discipline etc. Actually, it was He who did, from time to time, all that had to be done, by way of creating the worlds, sustaining them within His stomach during the deluge, refunding them later on to their former sistuations [situations?], rescuing the worlds from Mahā Bali, the usurper, by spanning them all, in just three strides, so on and so forth. And then, He lay on the ocean where came the Divine Mother through His churning; He also bunded the ocean to cross over to Laṇkā, to get at the Mother and later demolished the bund, so as to prevent the entry of the Rākṣasas into the mainland.
 
 \(ii\) The humans could subsist on mere food and water while the Devas need ‘Amrut [Amṛta]’ (ambrosia) for their subsistence. If this marks the distance between the mortals and the immortal Devas, well, there is not only that much distance but very much more between the Devas and the Supreme Lord, the ‘Devādi Deva’ and the comparison is thus not on all fours. While the ratio between Man and Deva is a definite quantum, that between the Deva and the Lord would baffle even the wildest imagination and cannot be put in finite terms.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “you perform the necessary sAdhanAnushtAnam (means) and come and see me”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “there is no such thing that I put in some effort to reach you and see you; you, who are the controller of all, should show me yourself”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “As the result is for you as said in pUrva mImAmsA ‘*SAsthrapalam prayOkthari* (When [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) becomes karthA (doer), SAsthram is of use), should the effort also be in you?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “There is nothing which can be seen and attained by my effort”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as said in “*prANasya: prANa:*“, since you sustain vital air which sustains everything)  
+AruyirE – being my perfect life  
+agal – expansive  
+idam – world  
+muzhudhum – all  
+padaiththu – created  
+idandhu – dug it out (without getting destroyed in deluge)  
+uNdu – protected it by placing it in stomach  
+umizhndhu – spit it out (to let it see outside)  
+aLandha – measured and accepted (to eliminate the claim of ownership by others)  
+pEruyirE – being the lord who is greater than all
+
+(to uplift the world)  
+periya nIr – the singular \[causal\] ocean which is a huge water body  
+padaiththu – created  
+angu – there  
+uRaindhu – mercifully rested  
+adhu – kshIrArNavam (milk ocean, which is a transformed state of that causal ocean)  
+kadaindhu – churned  
+adaiththu – built a bridge (across another ocean which is of the same kind)  
+udaiththa – broke (to provide fresh water for samsAris (worldly people) by his dhanushkOti (edge of his bow))  
+sIriyarE – being the best (like the soul, in protecting his devotees)  
+manisarkku – for humans et al  
+thEvarpOla – like dhEvas who are desirable \[object of worship\]  
+thEvarkkum – for dhEvas  
+dhEvA – being the (desirable) refuge  
+ulagangatkellAm – for all the creatures (which are sustained by prANa)  
+OruyirE – Oh singular AthmA!  
+unnai – Other than you (who are the singular AthmA \[paramAthmA\] unlike the jIvAthmAs who are many in count and who remain the dhAraka (one who sustains), SEshi (lord), parivan (caretaker), udhdhESya (desirable) for their bodies)  
+nAn – I (who am dhArya (sustained), SEShabhUtha (servitor), rakshya (protected), ASraya (depend on), niyAmya (controlled) by/for you only)  
+engu – where  
+vandhu – come  
+uRugO – will attain you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being my life and being the lord who is greater than all, you created all the expansive world, dug it out, protected it by placing it in stomach, spat it out, measured and accepted it; you being the best, created the singular \[causal\] ocean which is a huge water body and mercifully rested there; you churned kshIrArNavam, built a bridge and broke the ocean; just like dhEvas are desirable for humans et al, you are desirable for dhEvas; oh singular AthmA who is being the refuge for all the creatures! Where else other than you, will I come and attain? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is implying “While you who are supremely independent can put in some effort and that will lead to the result, if I who am fully dependent on you put in some effort, there is no possibility of getting the result”. “O” in the end of the worlds reveals AzhwAr’s anguish thinking “how can paramAthmA suggest the AthmA to put in some effort!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *AruyirEyO* – When you are my life, what sAdhanAnushtAnam can I
+  perform to reach you? Isn’t the protection of the SarIram (body), the
+  responsibility of the AthmA (soul)? Will the body protect itself?
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Is it just the relationship? Have you also not demonstrated?”
+
+- *agal idam muzhudhum padaiththu* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  created the expansive world through his sankalpam as stated in
+  thaiththirIya upanishath “*bahusyAm*” (let me become many), dug it out
+  as mahAvarAha when it was tormenting in deluge, protected it by
+  placing it in his stomach during the subsequent deluge, spat it out so
+  that it does not suffocate inside for a longtime, walked up and
+  measured it when it was snatched by mahAbali. Should you who help
+  others in difficult times without them calling out for you, not help
+  me as well?
+- *pEruyirEyO* – Oh great lord!
+- *periya nIr …* – He is indifferent towards all kinds of help
+  irrespective of whether it is done for all or his own dear consort,
+  SrI mahAlakshmi.
+- *periya nIr padaiththu angu uRaindhu* – Created the causal ocean and
+  rested there for the purpose of creation.
+- *adhu kadaindhu …* – He churned the ocean to acquire her \[SrI
+  mahAlakshmi\]; he then built a bridge to unite with her and
+  subsequently broke it so that the rAkshasas from there will not be
+  able to cross over the ocean to trouble the devotees.
+- *sIriyarEyO* – Oh one who has the greatness of equally accepting
+  pirAtti who is eternally united with you and others!
+- *manisar …* – Just as dhEvas are with respect to manushyas with
+  respect to their wealth/opulence and greatness, sarvESvaran is
+  superior with respect to those dhEvas.
+- *Or uyirEyO ulagangatkellAm* – Will the body or the AthmA think about
+  the well-being? \[Or – distinguished\] If there is any other entity
+  like you, I can engage in sAdhanAnushtAnam to attain you. What will I
+  who am a body for you who are my soul, do as means, to attain you?
+  While the AthmA can care for the well-being of the body, can the body
+  itself care for it? How can I, who am supported by you, controlled by
+  you and servitor to you, protect while you, who are the support,
+  controller and lord, exist? As AthmA has the identity of being SarIra
+  (body) for bhagavAn due to AdhAra – AdhEya (support – supported) and
+  niyanthru – niyAmya (controller – controlled) relationships, the
+  consciousness in the AthmA is only present to accept that “You are the
+  means” and not to individually engage in sAdhanAnushtAnam.
+</details>
 </details>
 </details>

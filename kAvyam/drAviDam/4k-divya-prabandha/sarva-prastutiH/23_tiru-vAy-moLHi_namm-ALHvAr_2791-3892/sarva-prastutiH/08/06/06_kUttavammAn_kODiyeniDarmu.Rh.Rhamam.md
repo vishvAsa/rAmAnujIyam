@@ -1,7 +1,6 @@
 +++
 title = "०६ कूत्तवम्मान् कॊडियेनिडर्मुऱ्ऱमम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२३ - ०६</summary>
 
 कूत्तवम्मान् कॊडियेनिडर्मुऱ्ऱमम्  
@@ -162,5 +161,93 @@ The moment we adore it, with love supreme.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Lest the preceding song should give some the impression that the pilgrim centre, known as Tirukkaṭittāṉam, has ceased to exist as such, having entered the Āḻvār’s heart, *en masse* the Āḻvār now calls upon his fellow-beings to worship the holy centre. As already elaborated upon in the notes below the second song of this decad, the pilgrim centres acquire importance, firstly, as places adored by the Lord’s devotees and hence loved by the Lord as well, and secondly, as the centres of attraction helping the Lord to reclaim His subjects, by making them God-bent and hence gratefully loved by the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) joyfully tells others “Praise thirukkadiththAnam which is the eternal abode of sarvESvara who eliminated my suffering of not seeing him, just as he eliminated madhu, kaitaba et al; all your sorrows will be gone; keep this in your mind”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUththa – with heart-captivating activities  
+ammAn – being the lord (of the universe)  
+kodiyEn – me who is having cruelty (of calling him repeatedly saying “*kANa vENum*“)  
+idar – sorrow in heart  
+mAyththa – eliminated  
+ammAn – one who enslaved
+
+(enemies of devotees)  
+madhusUdhan – eliminated just as he eliminated madhu \[demon\]  
+ammAn – lord  
+uRai – abode where he resides  
+pUththa – with abundance of flowers  
+pozhil – having garden  
+thaN – cool  
+thirukkadiththAnaththai – thirukkadiththAnam  
+Eththa – as we praise  
+idar – sorrows  
+muRRavum – fully  
+nillA – destroyed;  
+kuRik koNmin – keep (this) in your mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran, being the lord with heart-captivating activities eliminated the sorrow in my heart and enslaved me who is having cruelty; he is the lord who eliminated the sorrows just as he eliminated madhu and who resides in cool thirukkadiththAnam having garden with abundance of flowers; as we praise that abode, our sorrows will be fully destroyed; keep this in your mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kUththa ammAn* – sarvESvaran, who has heart-captivating activities.
+- kodiyEn – my; me who is a great sinner.
+- *idar muRRavum mAyththa ammAn* – my lord who eliminated all the
+  sorrows in separation of him, along with the trace.
+- *madhusUdhan …* – the abode where sarvESvara who has the quality of
+  eliminating enemies, resides.
+- *pUththa pozhil* – Due to his eternal presence, the garden remains
+  with blossomed flowers always. Only if his merciful glance stops, will
+  the flowers stop blossoming.
+- *thaN thirukkadiththAnaththai* – Invigorating thirukkadiththAnam.
+- *Eththa nillA idar* – As one engages in praising emperumAn, the
+  sorrows will think “this is not the place for us” and will flee
+  without making any noise.
+- *kuRik koNmin* – Keep this in your mind, instead of thinking that this
+  is just said for the assembly.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "+०७ शॆञ्जॊर्कविगाळ्\\!"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -85,5 +84,89 @@ We saw the Āḻvār bursting with joy in the last decad. The Lord, Who stuck fa
 In the case of the Āḻvār, the Lord bore unlimited love for him and He was even thinking in terms of lifting him up to heaven, with this very body. The Āḻvār, who got scent of this extraordinary thinking on the part of the Lord, even apprehended that the prolongation of his stay in this abode, in his material body, might be due to the misplaced affection of the Lord for his physical frame. The Āḻvār, therefore, realised the imperative need of his disabusing the Lord of his notions, in this regard. As a matter of fact, the Āḻvār is now free to dictate terms to the Lord in accordance with the latter’s ardent desire to serve the former. The Āḻvār could, therefore, advise the Lord to do certain things and desist from doing certain other things. In the latter category would fall the Lord’s contemplated move to lift the Āḻvār bodily to Heaven. Cornered thus, the Lord abandoned His over-ambitious project, submitting to the Āḻvār’s will. That the Sovereign Lord should desist from putting through His cherished desires, purely in deference to the Āḻvār’s mandatory injunction, excites the Āḻvār’s admiration of the Lord’s amazing simplicity and tender solicitude, ail the more. Literally lost in contemplation of these extraordinary traits of the Lord, the Āḻvār could regain his normal composure only after quite some length of time. Therefore it is, he puts others on their guard in this decad, lest they should also fare likewise, meditating on the Lord’s amazing simplicity and loving condescension. This is just like men who have struggled through deep waters and got ashore, cautioning others wading through the waters against the treacherous pit-falls which they would do well to avoid, thus placing before others the benefit of their own experience. Actually, the Āḻvār is warning likeminded poets, steeped in the selfless enjoyment of the Lord’s auspicious traits, not to get involved in these enthralling traits of the Lord but just skip over them, lest they should also be ensnared and get bogged down, as he did.
 
 The Lord, who exhibited such a great predilection for the Āḻvār’s physical frame, is depicted, in this decad, as the One enshrined in Tirumāliruñcōlai (in Tamil Nāḍu). Omniscient though, the Lord’s love for the Jñāni is so deep and intense that He dotes on the physical frame of the Jñāni, which the latter detests, as foul and despicable. The Lord has to be weaned away from His misplaced blandishment of the Jñāni’s body by the latter’s stern advice to desist from it, seeing that it is made up of the elements and is full of dirt and stench and the Lord shall not, therefore, defile and desecrate the exalted Heaven by introducing therein his physical body, vide aphorism 185 of ‘Ācārya Hṛdayam’, characterising the Lord at Tirumāliruñcōlai as the one doting on the the Jñāni’s despicable body.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the seventh decad, previously sarvESvaran who set out to grant paramapadham to AzhwAr, placed his divine feet on AzhwAr’s head and fully entered AzhwAr’s divine heart and remained there; as said in [thiruvAimozhi 10.6.7](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-7-kurai-kazhalgal/) “*virai kuzhuvu naRundhuLavam meynninRu kamazhum*” (nicely smelling thiruththuzhAy with well gathered flower buds which are on such emperumAn’s divine feet, which are ultimately enjoyable like blossomed lotus, is firmly remaining on my body and emanating from my body), to make AzhwAr’s divine form fully fragrant with the nice fragrance of thiruththuzhAy,  he desired for \[and embraced\] AzhwAr’s divine form, internal senses and all the limbs , with great eagerness; seeing this, AzhwAr highlights the following aspects:
+
+1.  his attachment towards his devotees, which is the cause for his
+    great eagerness towards AzhwAr 2.  his great enjoyability 3.  his attachment towards the bodies of his devotees 4.  his great desire for that \[bodies of his devotees\] 5.  his fondness 6.  his supremacy over all 7.  his presence in dhivyadhESams for the sake of his devotees 8.  his union \[with his devotees\] in all manner 9.  his being the cause for creation etc of the universe 10. his being under the control of others \[his devotees\] based on
+    their request
+
+Meditating upon these aspects, AzhwAr thought “Due to such sarvESvaran’s great eagerness, it appears that he is planning to carry us along with this body which we despised saying in thiruviruththam 1 ‘*ini yAm uRAmai*‘ (I cannot tolerate anymore); due to his love towards me, he is also desiring for my body which is apurushArtham (not the apt goal), anabhimatham (undesirable) since it is anubhava virOdhi (hurdle for enjoyment) due to its being asthiram (temporary) and dhOsha bhUyishtam (filled with defects); we will announce this to him and will pray to him, to make him leave it” and prayed to emperumAn in thirumalai in southern direction (thirumAlirunjOlai), and becomes blissful seeing him engaged in relieving AzhwAr from his body.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+AzhwAr meditated upon emperumAn being subservient towards him as said in [thiruvAimozhi 10.6.1](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-1-arul-peruvar/) “*vidhi vagaiyE*” (as per my command). Through that, he spoke about emperumAn coming and uniting with him along with the divine form, as said in [thiruvAimozhi 10.6.7](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-7-kurai-kazhalgal/) “*virai kuzhuvu naRundhuLavam meynninRu kamazhum*” and in [thiruvAimozhi 10.6.6](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-6-thalaimela-thalinaigal/) “*thalai mEla thALiNaigaL*” (he placed his divine feet on my head).
+
+On seeing emperumAn uniting with him and becoming subservient to him, and showing great desire in his divine form, AzhwAr thought “we thought that emperumAn placed us in this world for a particular task even after our prayers in thiruviruththam 1 ‘*inninRa nIrmai ini yAm uRAmai*‘ (I cannot tolerate this lowliness); that is – to complete this prabandham; but it appears that, that is not the only goal as he is not leaving his attachment on my body; he is only attached towards my body. Making me sing his praises in this prabandham is only an external reason; that is an incidental benefit only; this \[enjoying my body\] is his true intent” and saw that; he then thought “emperumAn is enjoying our body in this manner due to his attachment towards me; when he is in this mood of liking towards us, let us get our desires fulfilled” and asked emperumAn “Your highness! What are you pondering in your divine heart now?” emperumAn said “I am focussed on your body and am tormenting due to not knowing anything else, is there anything else?” AzhwAr humbly said “You cannot say like that; your highness should give up the attachment on this”; AzhwAr’s request to give up the attachment made emperumAn feel more attached on AzhwAr’s body; some will refuse to present themselves to develop attachment in others towards them; it happened like that here. Seeing emperumAn’s attachment towards his body, AzhwAr thought “Looking at his desire, it appears that he is planning to take me to paramapadham with this body; if he did that, this samsAram (connection with material body) will become perpetual for us; we will lose the opportunity to find an end to this body; we should be free from this body”; AzhwAr said “even if your liking towards my body is due to your desire for me, this \[my body\] is not to my liking: your highness should also stop liking it”; emperumAn said “Just as you cannot give up your desirable goal, how can I give up my desirable goal?”; AzhwAr thought “he likes my body because he is not seeing its faults; let me show its defects to him”, and said “this body is prone to growth and decay, and is not in a singular form and distinguished like AthmA which is desirable; hence you should mercifully give it up”; but that became the reason for his liking, just as one would like the dirt and sweat of one’s beloved partner. AzhwAr thought “totally, he is not giving up; let us surrender unto his divine feet and break this shackle \[of body\]” and surrendered unto emperumAn saying “your highness should mercifully give up the desire for my body”; emperumAn being ready to follow AzhwAr’s command, though he had increasing desire for AzhwAr’s body, thought “since it is disliked by AzhwAr himself, we should also try hard and dislike it”. Due to emperumAn’s subservience towards AzhwAr, he set out to carry AzhwAr to paramapadham without AzhwAr’s body. Thus, AzhwAr concluded to talk about the pArathanthriyam which was spoken about originally, by blissfully saying “sarvESvaran, who is the controller of all and is greater than all, though had liking towards my body, has given up the liking as we requested ‘please give up’! What an amazing simplicity! I request everyone not to immerse in this \[bhagavAn and his qualities\]; if you did, you will also go through the same torment as I did” to others and concludes the decad.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-1-senjorkavigal/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-2-thaneyagi-niraindhu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-3-ennai-murrum/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-4-enkol-amman/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-5-nanna-asurar/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-6-thirumalirunjolaiyane-agi/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-7-arulai-i-ennammane/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-8-thirumalirunjolai-malaiye/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-9-uzhi-mudhalvan/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-10-mangavottu/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-11-manangara-manam/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr desired to reach paramapadham quickly. emperumAn too agreed to that. But he wanted to carry AzhwAr to paramapadham along with AzhwAr’s divine form and enjoy it there as well. Seeing that, AzhwAr advised emperumAn not to do so and emperumAn finally agreed to that. Seeing that, AzhwAr becomes very pleased with emperumAn’s Seela guNam (simplicity) and reveals that in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऴ्वार् परमबदत्तै विरैन्दु सॆऩ्ऱु अडैयवेण्डुम् ऎऩ्ऱु आसैप्पड, ऎम्बॆरुमाऩुम् अदऱ्कु इसैन्दाऩ्। आऩाल् अवऩो आऴ्वारैत् तिरुमेऩियुडऩ् परमबदत्तुक्कु अऴैत्तुच् चॆऩ्ऱु अऩुबविक्क वेण्डुम् ऎऩ्ऱु आसैप्पट्टाऩ्। अदैक् कण्ड आऴ्वार् अवऩुक्कु अव्वाऱु सॆय्यलागादु ऎऩ्ऱु उबदेसिक्क, ऎम्बॆरुमाऩुम् इऱुदियिल् आऴ्वारिऩ् विरुप्पत्तुक्कु इसैन्दाऩ्। अदैक् कण्ड आऴ्वार्, ऎम्बॆरुमाऩिऩ् सील कुणत्तैक् कण्डु मिगवुम् प्रीदियै अडैन्दु, अदै इन्दप् पदिगत्तिल् वॆळियिडुगिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+  
+आळ्वाररु परमपदवन्नु शीघ्रवागि तलुपलु बयसुत्तारॆ. ऎंपॆरुमानरू अदक्कॆ ऒप्पिकॊळ्ळुत्तारॆ. आदरॆ ऎंपॆरुमानरु आळ्वाररन्नु अवर दिव्य लौकिक रूपदल्लिये करॆदुकॊंडु होगि अल्लियू आ दिव्य रूपवन्नु आनंदिसलु बयसुत्तारॆ. अदन्नु तिळिद आळ्वाररु ऎंपॆरुमानरिगॆ हागॆ माडदिरलु सलहॆ कॊडुत्तारॆ मत्तु ऎंपॆरुमानरु कडॆगॆ ऒप्पिकॊळ्ळुत्तारॆ. अदन्नु नोडिद आळ्वाररु ऎंपॆरुमानर शीलगुणवन्नु(सरळतॆयन्नु) नोडि अतीव संतोषगॊळ्ळुत्तारॆ मत्तु अदन्नु ई पदिगॆयल्लि करुणॆयिंद ऎल्लरिगागि विवरिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+आळ्वारु त्वरगा परमपदानिकि चेरुकोवालनुकुन्नारु. भगवानुडु कूडा दानिकि अंगीकरिंचारु. कानी आळ्वारु यॊक्क दिव्य तिरुमेनितो पाटु वारिनि परमपदानिकि तीसुकुवॆळ्ळि अक्कड कूडा आनंदिंचालनि अनुकुन्नाडु भगवानुडु. अदि गमनिंचिन आळ्वारु भगवानुडिकि अला चेयवद्दनि सलहा इव्वगा चिवरकु आतडु दानिकि अंगीकरिंचारु. भगवानुडि शील गुणान्नि (सरळत) चूसि ऎंतो संतृप्ति पडि, आ भावान्नि ई पदिगमुलो आळ्वारु वॆल्लडि चेस्तुन्नारु.
+</details>
 </details>
 </details>

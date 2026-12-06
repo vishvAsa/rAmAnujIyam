@@ -1,7 +1,6 @@
 +++
 title = "०८ आळियैक्काण्परियाय् अरिकाणरियाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१५ - ०८</summary>
 
 आळियैक्काण्परियाय् अरिकाणरियाय् अरक्कर्  
@@ -177,5 +176,130 @@ The incidents, set out in chapters 5 to 8 of Rāmāyaṇa, Uttara Kāṇḍa, ar
 Mālyavān, Māli and Sumāli, the three sons of Śukeśa, a Rākṣasa, acquired enormous strength through terrific penance, settled in Laṅka and raised a huge population giving endless trouble to the Devas. The Devas, who sought the help of Lord Śrīman Nārāyaṇa, were vouchsafed by Him, protection. This enraged the Asuras who invaded the upper worlds, surrounded the Lord who appeared there, mounted on Garuḍa and engaged Him in a pitched battle. When Mali was slain by the Lord, his brothers Mālyavān and Sumāli encountered Him and were also beaten off. The two Asura chiefs then retreated, along with the remaining followers, into the Pāthāla (underworld) and hid themselves there. Sumāli’s daughter, named, Kaikaśi gave birth to Rāvaṇa and others.
 
 The Āḻvār would want to know when he can enjoy the supreme bliss of beholding the Lord who can undoubtedly cut out all his foes (impediments) even as He destroyed these formidable demons. In the first two songs of this decad, the Lord has been set out as the goal, the next five songs reveal that He is also the ‘Means’ for attaining Him while in this and the next two songs, He is shown as the great Redeemer, vanquishing the forces of evil and thus cutting out all our sins.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am not able to see sarvESvaran who killed enemies such as mAli et al”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Eighth pAsuram. In the first two pAsurams, AzhwAr explained that emperumAn is the goal; in the next five pAsurams, AzhwAr explained that emperumAn is the means to reach him; in this pAsuram and the next pAsuram, his quality of eliminating enemies is explained, and that he will himself remove all the hurdles, is explained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ALi – yALi (a historical lion-faced beast, with four feet and a trunk)  
+kAN – seen  
+pariyAy – like a horse  
+ari – lion  
+kAN – seen  
+nari – like a jackal  
+arakkar – rAkshasas  
+anRu – when the war started  
+ULaiyittu – screaming out of great fear
+
+(like bees will leave their hive)  
+ilangai – lankA  
+kadandhu – fleeing  
+pilam – holes in ground  
+pukku – entering  
+oLippa – to hide (in pAthALa (netherworld))  
+mILi – being very prideful  
+am – attractive  
+puLLai – periya thiruvadi (garudAzhwAr)  
+kadAy – riding  
+viRal – well-known  
+mAliyai konRu – killing mAli  
+pinnum – further  
+AL – brave warriors
+
+(konRu – killing them)  
+uyar – tall  
+kunRangaL –  as mountains  
+seydhu – created  
+adarththAnaiyum – upEndhra (vishNu, who appeared as brother of indhra) who killed them  
+kANdungol – will I see?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Will I see upEndhra (vishNu) who rode very prideful, attractive garudAzhwAr, and killed the well-known demoniac people such as mAli et al who were screaming out of fear when the war started and fleeing lankA, entering the holes in the ground to hide in pAthALam, like a horse which saw a yALi and a jackal which saw a lion, and created tall mountains \[of their dead bodies\]?
+
+Implies “As he destroyed mAli, sumAli and others, would he also destroy our rAga (likes), dhvEsha (dislikes) etc and would we see him after that?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+\[This incident is narrated in SrI rAmAyaNam uththara kANdam, where vishNu kills many demons in lankA, long before the birth of rAvaNa\]
+
+- *Aliyaik kAN pariyAy* – Like a horse which saw a yALi.
+- *ari kAN nariyAy* – Like a jackal which saw a lion. In SrIrAmAyaNam,
+  how the rAkshasas feared is explained through various examples; AzhwAr
+  is highlighting a couple of them here.
+- *arakkar ULaiyittu* – As AzhwAr said “nari” (jackal) previously, he is
+  saying “*ULaiyittu*” (howling of a jackal) in that context.
+- *anRu …* – Being unable to fight the war directly in the battlefield,
+  they left lankA and hid in the pAthALam (netherworld). Just as an
+  anthill (where snakes live) will never be free from snakes, lankA is
+  always filled with rAkshasas, and hence the likes of mAli, sumAli,
+  mAlyavAn were residing there; it is explained that emperumAn arrived
+  there riding the garudAzhwAr and destroyed them. AzhwAr is speaking
+  about that here.
+- *pilam pukku oLippa* – It is not ethical to kill those who dropped
+  their weapons and those who fled the battlefield; hence, those who
+  fled from there and hid in the pAthALam, eventually perished there.
+- *mILiyam puLLaik kadAy* – *miLiyam* is considered as a single word,
+  where it means, powerful; saying “one who rides the powerful
+  garudAzhwAr”; it could be considered as “*mILi am puL*“, as said in
+  [thiruvAimozhi
+  3.10.2](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-2-kuraivil-thadam-kadal/)
+  “*kaRai aNi mUkkudaip puLLaik kadAvi*” (riding garudAzhwAr who is
+  having a stain as ornamental decoration on its divine beak), one who
+  rides garudAzhwAr who is having an attractive form for the favourable
+  ones and who remains as mruthyu (death) for the unfavourable ones, as
+  said in periya thirumozhi 6.8.3 “*thUvAya puL Urndhu*” (riding the
+  bird with wings). AzhwArs seek for the beautiful sight of emperumAn
+  riding on garudAzhwAr and appearing in front of them. mILi means vali
+  (strength), mruthyu (death) and the leader of a desert kingdom.
+- *viRal mAliyaik konRu* – Thus, one of the prominent ones is
+  highlighted here.
+- *pinnum …* – Further, killed many brave men and created a mountain of
+  dead bodies. Increasing the height of the mountains with the dead
+  bodies on top of them.
+- *adarththAnaiyum kANdungolO* – Just as he destroyed the demoniac
+  forces, would we see him after he eliminates our hurdles, and will we
+  end up seeing him?
+</details>
 </details>
 </details>

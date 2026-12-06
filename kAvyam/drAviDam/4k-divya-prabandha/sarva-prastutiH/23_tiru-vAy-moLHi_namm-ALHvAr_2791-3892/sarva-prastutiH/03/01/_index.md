@@ -1,7 +1,6 @@
 +++
 title = "+०१ मुडिच्चोडियाय् उनदु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -95,5 +94,69 @@ title = "+०१ मुडिच्चोडियाय् उनदु"
 In the end-stanza of the preceding decad, the Āḻvār had referred to himself as one possessed of a clear vision, absolutely free from doubt and despair, discrepancies and deviations. But in the very next song, that is, the first song of this decad, he seeks clarification of certain doubts and thus betrays his ignorance. Well, ignorance is of four different kinds, namely (1) *Non-comprehension*. (2) *comprehension, halfway beset with doubts*, (3) *miscomprehension and* (4) *lapse of memory resulting in not remembering a thing previously known*. In the present case, the Āḻvār is assailed by doubts and yet, it transcends the above types of ignorance to which those still relatively unevolved and in the grip of nescience resulting from Karma, are susceptible. Here it is the bewitching splendour of Lord Aḻakar which defies description and baffles correct and complete comprehension. Enthralled by the charming personality of the Lord, the Āḻvār enquires of the Lord, “Sire, has the effulgence of your face expanded itself upwards into the dazzling crown and Your dazzling feet likewise expanded into the lotus seat on which they are poised?” It is the exuberance of their God-love, too deep for words, that throws the Āḻvārs into an ecstatic state of mental imbalance and this only redounds to their glory.
 
 The Āḻvār who expounded the glory of Mount ‘Māliruñcōlai’ in the last decad, now proceeds to drink deep of the nectarean charm and enthralling beauty of Lord Aḻakar (The Beautiful), enshrined there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) after experiencing thirumalai’s relishable nature in this manner \[as in the previous decad\], he experiences the unlimited auspicious qualities such as saundharyam (beauty) etc., of [azhagar emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and becomes delighted. emperumAn who resembles a kalpaka tharu (wish-fulfilling tree) on top of thirumalai as mentioned in periya thirumozhi 7.10.3 “*vadamAmalai uchchi*” (the top of the great northern mountain) is beyond the glorification of vaidhika purushas (those who pursue vEdham), brahmA, rudhra, et al but is fully under the control of his devotees.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the first decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to explain the nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the supreme lord in all manners which is the cause for the servitude \[of [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s towards him\], visualised the divine beauty of [azhagar emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who manifested himself in south thirumalai (thirumAlirunjOlai) to accept the kainkaryam (service) \[from his devotees\] and highlights the following aspects:
+
+1.  the perfect fit between [azhagar
+    emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thirumEni’s
+    (physical body) divine limbs and the divine ornaments which are worn 2.  that there is no fitting example for his radiant beauty 3.  the lordship acquired over everyone due to his all radiant aspects 4.  the greatly enjoyable nature of his lordship 5.  the nature of such distinct greatness which is beyond the abilities
+    of speech 6.  that his glories cannot be spoken even by all of vEdham 7.  even if the greatly wise brahmA, rudhra et al try to praise such
+    radiance, it will only cause insult \[since they cannot adequately
+    glorify him\] 8.  even if the unique, greatly knowledgeable brahmA tries, it will only
+    lead to dullness \[because he cannot fittingly glorify him\] 9.  his great motherly forbearance towards his devotees is greater than
+    the supremacy with which he can protect the devotees just by his
+    divine will. 10. those who consider themselves to be lords, once they realise his
+    such supremacy, will surrender unto him – but that is nothing
+    unusual \[neither will it add any new glories to him\].
+
+Explaining these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the intrinsic nature of such servitude towards [ISwara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the lord of all.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, AzhwAr explained that there is no ignorance in the auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as said in [thiruvAimozhi 2.10.11](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-11-porul-enru/) “*poruL enRu ivvulagam padaiththavan pugazhmEl maruLil vaNkurugUr vaN SatakOpan*“; here, in this decad, AzhwAr says that there is an ignorance \[about the various beautiful aspects of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\] in the matters of such bhagavAn who is filled with auspicious qualities. The reason for ignorance identified previously is karma \[one;s own virtues/vices in material realm\]. But the ignorance here is due to greatness of bhagavAn. Even nithysUris have this type of doubts. Since this doubt is fitting with the true nature of the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), this will remain as long as the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) exists.
+
+AzhwAr, while enjoying thirumalai, as mentioned in periya thirumozhi 7.10.3 “*vadamAmalai uchchi*” (the top of the great northern mountain), experienced the divine beauty of [azhagar emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who looks like a part of the divine hill, like a kalpaka tree which has many branches; AzhwAr becomes delighted thinking about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who cannot be seen by the self-effort of vEdham, vaidhika purushas \[sages such as vyAsa et al\], brahmA, rudhra et al, but can be seen by everyone irrespective of his/her birth, activity etc when shown by bhagavAn himself.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-1-mudichchodhiyay/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-2-katturaikkil/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-3-paranjodhi/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-4-mattadhe-agilum/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-5-varundhadha/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-6-odhuvar-oththellam/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-7-vazhththuvar-palaraga/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-8-masuna/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-9-mazhungadha/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-10-maraiyaya/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-11-viyappaya-viyappilla/)
 </details>
 </details>

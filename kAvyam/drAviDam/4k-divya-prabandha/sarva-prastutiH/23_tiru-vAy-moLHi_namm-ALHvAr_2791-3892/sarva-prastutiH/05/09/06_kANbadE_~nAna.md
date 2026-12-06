@@ -1,7 +1,6 @@
 +++
 title = "०६ काण्बदॆ ञान"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२६ - ०६</summary>
 
 काण्बदॆञ् ञाऩ्ऱुगॊलॊ विऩैयेऩ्कऩि वाय्मडवीर्,  
@@ -168,5 +167,132 @@ Although the Lord stays in this holy place as Vāmana of bewitching beauty, with
 ता॥ ऎलै सखियरे? गानमाडुव भ्रमरगळिन्दलू, मन मारुत दिन्दलू कूडिद उन्नतवाद वृक्षगळुळ्ळ उद्यानगळिन्द परिवृतवाद श्री संवृद्धिपुरदल्लि वामनब्रह्मचारियाद सुन्दरमूर्तिय पादार विन्दगळन्नु वापिनियाद नानु ऎन्दिगॆ काणुवॆनो ? 
 610 
 पञ्चम शतक
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will I see the very attractive divine feet of SrI vAmana who is mercifully standing in thiruvallavAzh?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pAN – in the form of song  
+kural – having rhythmic sound from the throat  
+vaNdinodu – with the beetles  
+pasum thenRalum – fresh southerly breeze  
+Agi – be  
+engum – in all places  
+sEN – tall  
+sinai – having branches  
+Ongu – rising  
+maram – having trees  
+sezhu – attractive  
+kAnal – having seaside gardens  
+thiruvallavAzh – in thiruvallavAzh  
+mAN – celibacy (which highlights his seeking aspect)  
+kuRaL – and having dwarfness  
+kOlam – having attractive form  
+pirAn – great benefactor’s  
+malar – blossomed  
+thAmarai – enjoyable like lotus  
+pAdhangaL – divine feet  
+kani – ripened like a fruit  
+vAy – having bright face with beautiful lips  
+madavIr – Oh friends who are obedient towards me!  
+vinaiyEn – having sin (to not interact with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as much as I desired)  
+kANbadhu – seeing him  
+engyAnRu kolO – when will the day be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvallavAzh is having attractive seaside gardens which are having rising trees with tall branches and is having the rhythmic sound of beetles in the form of song and fresh southerly breeze filled everywhere. Oh friends who are obedient towards me and are having bright face with beautiful lips which are ripened like a fruit! When will the day, I who am having sin, will see the enjoyable lotus like divine feet of the great benefactor  who is practising celibacy, having dwarflike and attractive form?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kANbadhu engyAnRu kolO vinaiyEn* – Let my faculties be, when will my
+  hunger be gone.
+- *vinaiyEn* – I have committed a sin which is distinct from everyone
+  else’s in the world.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is seen by even those who have committed the sin for not seeing him,
+  is not seen by me who is having the qualification – I have committed
+  such \[overwhelming\] sin. He is “*mAN kuRaL kOlap pirAn*” (celibate,
+  dwarflike beautiful lord) \[that is, even being an asura, mahAbali saw
+  him and even being a devotee I am not seeing him\].
+- *kANbadhu engyAnRu kolO vinaiyEn* – Previously you were all in a hurry
+  to show him to me, but today I am sinned to say “when will I see him”.
+- *kanivAy madavIr* – When will I see you like before \[that is, with
+  reddish lips\]? Her friends are  as said in [SrI bhagavath gIthA
+  7.17](http://githa.koyil.org/index.php/7-17/) “*priyOhi
+  gyAninOthyartham*” (gyAni is most dear to me), to her. When she is as
+  described in nAchchiyAr thirumozhi 1.8 “*mAsudai udambodu thalai ulaRi
+  vAyppuRam veLuththu*” (having dust covered body, with dry hair and
+  pale mouth/lips), they would not decorate themselves well. She is
+  praying to have them appear \[hale and healthy\] as previously \[when
+  she was with emperumAn\].
+- *pAN kural vaNdinodu* – Their sound is never discarded due to being
+  out of tune, and everywhere we hear their singing. That is, they are
+  born with this melodious tune instead of learning to speak first and
+  adding music later. Instead of saying “sweet song like honey”, if the
+  song itself is an embodiment of honey, that will be very sweet. pAN
+  kural – the voice is in the form of music.
+- *pasum thenRalum Agi engum* – Unpolluted breeze. Instead of touching
+  many \[unwanted\] regions, arriving directly here.
+- *pasum thenRal* – Also explained as fresh \[young\] breeze.
+- *sEN sinai* … – Having the gardens looking beautiful due to the
+  branches of the trees having grown sideways and trees themselves
+  standing tall.
+- *sezhum kAnal* – Attractive garden. kAnal means seaside garden or
+  seaside land.  sEn –  being tall; sinai – branch. Growth for the
+  branches in sideways and for the tree, upwards.
+- *mAN kuRaL kOlap pirAn* – When will I see the most enjoyable divine
+  feet of the
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is standing in thiruvallavAzh? He is standing there as vAmana who
+  begged to get his own belongings, making his greatly valuable form
+  appear in a dwarf form, and letting his devotees enjoy his saulabhyam
+  (simplicity) and beauty.
+- *malarth thAmaraip pAdhangaL* – The divine feet which are most
+  enjoyable like freshly blossomed lotus flowers. He himself created the
+  taste for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) at
+  first, and at his divine feet. The enjoyability of his divine feet is
+  such that it will make one recite “adigaL, adigaL” constantly.
+</details>
 </details>
 </details>

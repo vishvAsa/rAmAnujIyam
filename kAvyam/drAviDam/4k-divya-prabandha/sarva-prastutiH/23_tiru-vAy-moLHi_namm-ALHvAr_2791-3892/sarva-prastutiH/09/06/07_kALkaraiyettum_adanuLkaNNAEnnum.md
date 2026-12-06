@@ -1,7 +1,6 @@
 +++
 title = "०७ काळ्करैयेत्तुम् अदनुळ्कण्णा‚ऎन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३४ - ०७</summary>
 
 काळ्करैयेत्तुम् अदनुळ्कण्णा‚ऎन्नुम्  
@@ -156,5 +155,106 @@ Recounting His ravishing love during our erstwhile union.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Consumed by God-love, the Āḻvār feels that he has been fully consumed by God. Still, he keeps pining for Him and the pilgrim centre where He stands enshrined and this shows that a little bit of his partly eaten-up soul is still lingering. Wonder-struck and overwhelmed indeed is the Āḻvār, that the Omniscient Lord should dote on a frail being, like him, in this manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) entered me as if accepting my service, consumed my soul fully and still remained hungry”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AtkoLvAn oththu – entering in as if accepting my service  
+en uyir – my AthmA (soul)  
+uNda – consumed inside him  
+mAyanAl – by the amazing personality  
+kOL uNdE – even after being consumed  
+kOL – enjoyment  
+kuRaipattadhu – said to be remainder  
+en Ar uyir – my soul  
+kAtkarai – thirukkAtkarai (where he is residing)  
+Eththum – will praise;  
+adhanuL – standing in there  
+kaNNA ennum – will call him who is obedient, as “kaNNA”;
+
+(not stopping with that)  
+vEtkai nOy – desire to enjoy  
+kUra – to increase  
+ninaindhu – thought (about his interactions)  
+karaindhu – becoming broken  
+ugum – will melt to become fluid;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the amazing personality, entered me as if accepting my service and consumed my AthmA and kept me inside; even after doing that, my AthmA which appears to have some enjoyment remaining in it, will praise thirukkAtkarai; it will stand in there and call him who is obedient, as “kaNNA”; it will think about increasing the desire to enjoy, become broken and will melt to become fluid.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAtkarai Eththum* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) will praise
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  abode even more than praising emperumAn himself.
+- *adhanuL kaNNA ennum* – The greatness acquired after entering this
+  town, which is greater than his parathvam (supremacy). As he says “en
+  kaNNA”, he will praise kAtkarai; as he praises the town, he will then
+  praise emperumAn; he does not go anywhere beyond him and his town.
+- *vEtkai nOy kura ninaindhu* – Meditating to increase the desire to
+  enjoy.
+- *karaindhugum* – Will become broken, and melt to make others think
+  that there is no form.
+- *AtkoLvAn oththu en uyir uNda mAyanAl* – By the amazing personality
+  who entered me as if accepting my service and flattened me;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  explicitly revealing what he concealed previously saying
+  “*thiruvaruL*” (divine mercy). The amazing aspect is – when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
+  together with Azhwar, he remained humble and interacted blissfully
+  with AzhwAr.
+- *en Ar uyir kOL uNdE – kOL kuRaipattadhu* – Even after consuming my
+  AthmA fully (there was some remainder in me);
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
+  that there is still some enjoyment left in self, since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  still pursuing AzhwAr; since AzhwAr remains in anguish still, he
+  thinks that there is still something left in self. AzhwAr is thinking
+  that a sarvagya (omniscient) \[lord\] will not show so much love in
+  something which does not exist.
+</details>
 </details>
 </details>

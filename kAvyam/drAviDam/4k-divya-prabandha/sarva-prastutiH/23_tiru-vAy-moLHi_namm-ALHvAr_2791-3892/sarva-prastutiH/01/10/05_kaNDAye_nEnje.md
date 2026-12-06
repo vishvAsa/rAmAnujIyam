@@ -1,7 +1,6 @@
 +++
 title = "०५ कण्डाये नॆञ्जे\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८९४ - ०५</summary>
 
 कण्डायेनॆञ्जे करुमङ्गळ्वाय्क्किऩ्ऱु, ओर्  
@@ -237,5 +236,125 @@ Nammāḻvār in this stanza conveyed his heart as, ‘the previous statement, �
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord extends His grace out of His own sweet will, unasked and un-premeditated by us. It is this spontaneous grace of the Lord that Bhaṭṭar has emphasised all along in this decad.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कण्टाये नॆञ्चे! करुमङ्कळ् वाय्क्किऩ्ऱु, ओर्  
+ऎन्ताऩुमिऩ्ऱिये वन्तियलुमाऱु  
+उण्टाऩै उलकेऴुम् ओर् मुमूवटि  
+कॊण्टाऩैक् कण्टु कॊण्टऩैनीयुमे.  
+
+kaNDAyE ne'njE! karuma'ngaL vAikkinRu, Or eN tAnum inRiyE vandu iyalumARu unDAnai ulagu Ezhum Or mUvaDi koNDAnaik kaNDu koNDanai nIyumE.
+
+"ne'njE! ulagu Ezhum uNDAnai, Or mUvaDi Ezh ulagum koNDAnai, nIyum kaNDu koNDanai. karuma'ngaL vAikkinRu Or eN tAnum inRiyE vandu iyalumARu kaNDAyE - Oh my mind! You are enjoying along with me the empirAn who swallowed all the seven worlds and kept them in His stomach during the praLaya, and took over all the seven worlds by measuring them with His three strides. Now you have seen for yourself the way by which untold benefits are bestowed on us without our even thinking about them".
+
+svAmi DeSikan describes BhagavAn's guNam sung in this pASuram with the words - svayam udaya jusham - He who chooses to appear of His own choice (svayam - By Himself; udayam - appearance; jush - to choose) - Or eN tAnuminRiyE vandu iyalumARu. AzhvAr tells his mind: I was not expecting or [[P243]] counting on having His darSanam, nor were you. But both of us saw Him in person. This is just like His keeping all things in His stomach during praLaya, which no one was expecting; and also similar to His extending the purification extended to all the jIva-s by the touch of His feet during His Trivikrama incarnation, which nobody knowingly sought or expected. These are proofs that He is One who offers His protection of His own choice without our least expecting it.
+
+ulagu Ezhum Or mUvaDi koNDa Aayanar at Thiruvahindrapuram Indra Vimanam [[P244]] It should be kept in mind that the benefits that one derives certainly are related to one's karma-s, and not independent of it - karuma'ngaL vAikkinRu. The time when they bear fruit is purely up to Him - they will come when we least expect it - Or eN tAnum inRiyE vandu iyalum. It is not independent of our karma-s or actions. So one should strive for good karma-s all along. Also, it is not worthwhile contemplating and worrying about all our karma-s in our countless previous births, but instead, we should dedicate ourselves to devotion to Him uninterruptedly here and now. He will give the benefits without any constraints at the most unexpected time, and they will exceed all our expectations.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that though he did not even think about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), emperumAn pursued him without any reason.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his mind “Seeing us getting the results without even desiring for that, you too, can see us approaching him”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains to his heart – What we said previously “eNNilum varum” (mere contemplation will bring him) is even too much! His nature is such \[that he will appear to us even without our contemplation\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nenjE – Oh mind!  
+karumangaL – actions (such as adhvEsham (not having enmity), Abhimukyam (friendliness), AsrayaNam (surrendering), aRivu (knowledge), nalam (bhakthi/devotion) etc)  
+vAykkinRu – fructifying  
+Or – a  
+eNdhAnum inRiyE – even without contemplation  
+vandhiyalum – happening for us  
+ARu – way/means  
+kaNdAyE – have you seen?  
+(How so? Without any desire)  
+ulagu Ezhum – all universes  
+uNdAnai – safely placed in his stomach (during praLayam (annihilation))  
+Or – unique/distinct  
+mUvadi koNdAnai – established them as subservient to him by assuming the form of thrivikrama  
+nIyum – you too (who don’t have Abhimukyam (friendliness) towards him)  
+kaNdu koNdanai – received it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mind! Did you see how the results are fructified for us even without contemplating on actions (such as adhvEsham, Abimukhyam, AsrayaNam etc)? Like he consumed and safely placed all the universes in his stomach (without their expecting him to do so) and how he established their subservience by measuring the worlds marking his victory over them, you too received his benevolence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNdAyE nenjE* – See that what I have said about fructified results
+  is true \[In arumpadham, it is highlighted that one of the
+  explanations for “*[eNNilum
+  varum](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-2-kannulle-nirkum/)*”
+  – “even without our effort
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will come” is the focus here\].
+- *nenjE* – Oh heart/mind! I don’t need to explicitly tell you since you
+  are the origin of knowledge.
+- *karumangaL vAykkinRu* – While the actions fructify.
+- *Or eN thAnum inRiyE vandhiyalumARu kaNdAyE* – You see that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  appeared even without our thinking about him, where he considers
+  “eNNilum varum” (when contemplated, he will appear) is even too much
+  to expect. His supremacy can be explained, but his simplicity is
+  beyond the expression of words.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is showing examples to establish that results fructify even without desire in us.
+
+- *uNdAnai …* – Does the universe
+  ([achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  – insentient) have the ability to think that
+  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will protect by placing me in his stomach”? “*ulagEzhum*” is to be
+  applied for both in “*uNdAnai*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  consuming all universes) and “*Or mUvadi koNdAnai*” (measuring all
+  universes). Similarly, when he was measuring the universe, would the
+  universe realise that emperumAn is placing his lotus feet on my head?
+- *kaNdu koNdAnai nIyumE* – You, who have the ability to reject his
+  favour, are seeing it now. During praLayam (annihilation), the
+  universe does not have the ability to reject his favour. But here, we
+  have no reason to reject his favours. Since in those cases (measuring
+  worlds etc), they received his mercy unexpectedly, they could not
+  reject \[But you (heart/mind) having knowledge, could have rejected
+  his favour, but you did not – so you are to be appreciated\].
+</details>
 </details>
 </details>

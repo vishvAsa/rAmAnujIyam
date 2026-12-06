@@ -1,7 +1,6 @@
 +++
 title = "०९ कुलम् ताङ्गु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०८७ - ०९</summary>
 
 कुवलन्दाङ्गु सादिगळ् नालिलुम्  
@@ -212,5 +211,118 @@ Worse than the Caṇṭāḷa with little or no repute.
 \(i\) The servants of the servants of those devotees, enthralled by the bewitching beauty of the Lord holding the charming discus in hand, are said to be the Āḻvār’s masters, even though the said devotees are otherwise terribly depraved, and worse than the ‘Caṇṭāḷa’, outside the Ken of the four prescribed, time-honoured castes. While devotion to the Lord’s devotees is the Key-note of this song, there is an unfortunate tendency on the part of the superficial modern critics, with a degree of perversion, to go by the letter of the song rather than the underlying spirit. These unrelenting critics question the bonafides of those who reverently chant ‘Tiruvāymoḻi’ and yet do not put into practice the principles, the Ālvār stood for and expounded in his works, e.g. this crucial song.
 
 \(ii\) Stanzas, such as this one, would, however, appear to spot-light the greatness of such highly evolved spiritual personalities as Tirumaḻicai Āḻvār, Tiruppāṇāḻvār, Nampāṭuvāṉ, either born as outcastes or brought up by outcastes, who yet belong to a world of their own and a new denomination known as ‘The clan of God’s servants’, which has nothing to do with the conventional caste-system and classification. Of course, devotion has to be appreciated and adored wherever it is discerned, irrespective of considerations of caste and things of that sort. This love and reference for devotees cannot, however, override the prescribed norms of conduct, appropriate to one’s caste and station in life. This song should not, therefore, be misconstrued as conferring unbridled authority for hammering down and brushing aside the mandates of the Śāstras, as restated by Lord Kṛṣṇa in His ‘Song Celestial’—(Bhagavad Gītā, XVĪ-24).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are servitors of the SrIvaishNavas who serve [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) seeing the divine combination of his hand and the sudharSana chakra in the hand, are our masters”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the utmost purity to eliminate the defects that arise out of their birth etc; those who enjoy such emperumAn as ananyaprayOjanar (those who are without any expectation) are my lords for 3 levels \[i.e., we will serve the servitors of servitors of servitors of emperumAn\]”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kulam – (by anulOma vivAham (brAhmaNa man marrying khsathriya/vaiSya/SUdhra woman, kshathriya man marrying vaiSya/SUdhra woman, vaiSya man marrying SUdhra woman) and prathilOma vivAham (SUdhra man marrying vaiSya/kshathriya/brAhmaNa woman, vaiSya man marrying kshathriya/brAhmaNa woman, kshathriya man marrying brAmaNa woman)) for all clans  
+thAngu – being the anchor  
+sAdhigaL – varNams (classes)  
+nAlilum – in four of them  
+kIzh izhindhu – below them  
+eththanai nalam thAn ilAdha – being totally ignorant (that “we are very low by birth”)  
+saNdALar – chaNdALa (considering this first chaNdALa to be brAhmaNa)  
+saNdALargaL Agilum – those who are abandoned by (even such chaNdALa highlighted in previous word)  
+valam thAngu – being carried on the right side  
+sakkaraththu – (As said in “SaraNam pavithram” (pure refuge)) very pure/sacred \[sudharSana\] AzhwAn’s  
+aNNal – being the lord  
+maNi – pure like a precious gem (which will purify others who come into contact with it)  
+vaNNaRku – for the who is having (radiant) form  
+AL – (we are) SEshabhUthar (servitors)  
+enRu – thinking that  
+uL kalandhAr – united with him as ananyaprayOjanar  
+adiyAr tham – for their servitors  
+adiyAr – those who are servitors  
+em – for us  
+adigaL – lords
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the lord of very pure/sacred \[sudharSana\] AzhwAn who is carried on the right side \[by emperumAn\]; he is having a (radiant) form which is pure like a precious gem (which will purify others who come into contact with it); even for those chaNdALas who are abandoned by some chaNdALas (who are considered better among them), who are totally ignorant (that “we are very low by birth”), who descended below the four varNams due to anulOma, prathilOma marriages. if they think themselves as the SEshabhUthar (servitors) of such emperumAn and unite with him as ananyaprayOjanar, those who are servitors for their servitors, are our lords.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- kulam … – when we keep going below the various clans that are of krama
+  vivAham (intra-class marriage within brAmaNa, kshathriya, vaiSya,
+  Sudhra), anulOma vivAham (brAhmaNa man marrying
+  khsathriya/vaiSya/SUdhra woman, kshathriya man marrying vaiSya/SUdhra
+  woman, vaiSya man marrying SUdhra woman) and prathilOma vivAham
+  (SUdhra man marrying vaiSya/kshathriya/brAhmaNa woman, vaiSya man
+  marrying kshathriya/brAhmaNa woman, kshathriya man marrying brAmaNa
+  woman) \[rushyaSrunga and yayAthi are the ones who are examples for
+  anulOma and prathilOma marriages\] and are anchored by the four
+  varNams;
+- eththanai … – Among the chaNdALa clan, there are those who don’t even
+  have the knowledge and follow the principles of that clan, like we
+  don’t see chaNdALas, they are not even seen by their own community and
+  are even considered as out-caste by the chaNdALas themselves. Such
+  lowly people.
+
+What strength/identity they have which makes them also desirable \[for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\]? AzhwAr explains further saying they have such conduct and also they have the mark of sudharSana chakra and explains it clearly to us.
+
+- valam thAngu sakkaram – Like
+  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) said
+  in [thiruppallANdu
+  2](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-2-adiyomodum/)
+  “*vadivAy nin vala mArbinil vAzhginRa mangaiyum pallANdu*” (long live
+  SrI mahAlakshmi who resides in your divine chest) followed by
+  “*vadivAr sOdhi valaththuRaiyum sudar Azhiyum pallANdu*” (long live
+  the radiant sudharSana chakra which resides in your radiant right
+  side), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too
+  said “*thirumArbanai*” (one who has [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) in
+  his chest) in previous pAsuram and here he says “*valam thAngu
+  sakkaram*“. For the sarvESvara who is having the divine sudharSana
+  chakra on his right side and the invigorating blue-gem like beautiful
+  form which is the abode for that chakra.
+- AL enRu – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says that the servitors of those who consider “serving him with true
+  knowledge is the goal” are my lords. Taking shelter under the one who
+  has the best conduct (of being the servitor) is the only aspect that
+  is required. They are even more desirable than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself.
+</details>
 </details>
 </details>

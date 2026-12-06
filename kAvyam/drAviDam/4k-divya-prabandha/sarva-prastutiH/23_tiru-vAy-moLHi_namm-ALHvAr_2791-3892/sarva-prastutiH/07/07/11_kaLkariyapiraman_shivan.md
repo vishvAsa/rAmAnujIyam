@@ -1,7 +1,6 @@
 +++
 title = "११ कळ्करियपिरमन् शिवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२९ - ११</summary>
 
 कळ्करियपिरमन् शिवन् इन्दिरनॆन्रु इवर्क्कुम्  
@@ -200,5 +199,110 @@ Will for ever remain in the company of ardent Celestials in Heaven.
 Those that chant these ten songs don’t have to languish without enjoying Lord Kṛṣṇa’s Divine presence. They will remain in Heaven partaking of the eternal bliss of divine Service, along with the holy band of ‘Nitya Sūrīs’ inseparably. The entire hymnal of Tiruvāymoḻi depicts the Lord’s Form, attributes and wealth faithfully. There lies its merit, its great strength.
 
 It is noteworthy that the Lord, whom even the exalted Devas like Brahmā, Śiva, Indra and others cannot easily behold, made Himself visible to the Saint wherever he turned.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who know this decad, will not go through the sufferings which I endured in this decad, and will eternally associate with ayarvaRum amarargaL (nithyasUris)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+katku – for the eyes (of humans et al)  
+ariya – difficult to see  
+piraman sivan indhiran – brahmA, rudhra, indhra et al  
+enRu – as told  
+ivarkkum katku – for their eyes  
+ariya – difficult to see  
+kaNNanai – krishNa  
+kurugUrch chatakOpan – AzhwAr (who experienced through visualisation)  
+sonna – mercifully spoke  
+utku – strength (to reveal bhagavAn’s svarUpa (true nature), rUpa (forms), guNa (qualities) etc)  
+udai – having  
+AyiuraththuL – among the thousand pAsurams  
+oru – distinguished (due to revealing bhagavAn’s great beauty)  
+ivaiyum paththum – this decad  
+vallAr – those who can practice  
+utku udai – those with strength (to eternally experience bhagavAn)  
+vAnavarOdu – with the residents of paramapadham  
+enRum – always  
+udanAy – to be known as equals  
+mAyAr – will live (without destruction in nature of self which is in the form of bondage in samsAram).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr mercifully spoke this distinguished decad among the thousand pAsurams which are having strength \[to reveal bhagavAn’s true nature, forms, qualities etc\] and which are on krishNa who is difficult to be seen by the eyes of brahmA, rudhra, indhra et al who are told to be difficult to be seen by the eyes of humans et al. Those who can practice this decad will be always known as equals to the residents of paramapadham who have the strength to eternally experience bhagavAn and will live with them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *katkariya …* – krishNa who cannot be seen by the eyes of dhEvathAs
+  such as brahmA et al who cannot be seen by the eyes of humans.
+  krishNa, who cannot be seen by brahmA et al, revealed himself to
+  AzhwAr through visualisation so that AzhwAr cannot forget him and
+  krishNa chased and surrounded AzhwAr wherever he went. Just as he made
+  it difficult for the eyes of brahmA et al to see him, he manifested
+  himself to AzhwAr, as said in “*sUzhavum thAmarai nANmalarmEl vandhu
+  thOnRum*” (he came and appeared like fresh lotus flower).
+- *kurugUrch chatakOpan sonna* – Mercifully spoken by AzhwAr.
+- *utkudai AyiraththuL …* – Among the thousand pAsurams which have the
+  strength to reveal the subject matter as it is, those who can practice
+  this decad, will become united with the nithyasUris who have the
+  qualification to keep enjoying bhagavAn while eternally experiencing
+  him.
+- *enRum mAyArE* – AzhwAr is considering uruveLippAdu (visualisation)
+  and mAygai (separation) as synonyms. mAyAr – will not separate. They
+  will become part of the assembly of devotees as said in [thiruvAimozhi
+  –
+  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+  “*adiyArgaL kuzhAngaLai – udan kUduvadhu*“. Unlike sufferings
+  inflicted by bhagavath apachAram (offenses committed towards bhagavAn)
+  and bhAgavatha apachAram (offenses committed towards bhAgavathas),
+  this suffering \[of AzhwAr\] is caused after getting acceptance of
+  bhagavAn and not having that joy perpetually. As in deluge, AzhwAr’s
+  eyes is directly covered by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  eyes \[not letting him see anything else and hence suffering. Such
+  suffering will not be there for those who practice this decad\].
+- *sUzhavum* – \[trick\] All of these are done by him over his neck
+  \[i.e – suffering inflicted by his facial beauty; this would also mean
+  that he inflicted this suffering just from his mouth and not from his
+  heart\].
+</details>
 </details>
 </details>

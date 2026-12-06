@@ -1,7 +1,6 @@
 +++
 title = "०९ यादुमिल्लैमिक्कदनिल् ऎन्रॆन्रदुकरुदि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८१ - ०९</summary>
 
 यादुमिल्लैमिक्कदनिल् ऎन्रॆन्रदुकरुदि  
@@ -164,5 +163,122 @@ Who, in North Maturai, with banners atop the castles, was born.
 \(i\) The Saint warns those seeking protection in any one other than the Supreme Lord, that they are in for deterioration, instead of going up the scale and that they would, in the bargain, get dislodged even from the old order of things. These men will, therefore, do well to seek refuge in the Supreme Lord, the unfailing Protector. This position is brought home vividly by citing the example of those, with charming ear-lobes, disfiguring them in the name of decorating themselves with gold ear-rings by piercing therein elongated holes. In his unique diction, Nampiḷḷai, the great glossator, puts it that even the so-called enjoyment of family life, bristling with progeny and the resultant din and tussle, will decline, when people seek the protection of any other than the Supreme Lord who, as Lord Kṛṣṇa, was born in North Mathura; they will thus be in an unenviable position, neither here nor there.
 
 \(ii\) Yet another interpretation of this song, given in the commentary of Tirukkurukaippirāṉ Piḷḷāṉ, is as follows: Those that endeavour to attain ‘Kaivalya mokṣa ‘(i.e.) enjoyment of the Self, in its disembodied state, freed from the cycle of birth and death, treating it as the Supreme goal, instead of God-enjoyment, stand to lose even the ḷittḻe enjoyment they had in family life. The analogy of disfiguring the ear-lobes, in the name of decorating them, holds good here also.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who considered something other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as rakshaka (protector) and surrendered unto that entity, will become a disaster losing their previous position too; hence, there is no refuge other than him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adhanil – more than that  
+mikku – greater benefit  
+yAdhum – any thing  
+illai – not there;  
+enRu enRu – repeatedly  
+adhu – the other benefits in the form of aiSvaryam (worldly wealth) and kaivalyam (self enjoyment)  
+karudhi – considered  
+kAdhu seyvAn – trying to pierce the ear  
+kUdhai seydhu – (even the base getting affected) becoming damaged  
+kadai muRai vAzhkkaiyum – the lowly benefits which are already present  
+pOm – will perish;
+
+(hence)  
+mA – huge  
+thugilin – made of cloth  
+kodi – flags  
+koL – having  
+mAdam – having mansions  
+vada madhurai – in northern mathurA  
+piRandha – one who incarnated  
+thAdhu sEr – decorated with garlands of thuLasi, vaijayanthi etc   
+thOL – having shoulders  
+kaNNan – krishNa  
+allAl – other than  
+saraN – refuge for the goal  
+illai – not there;  
+kaNdIr – this can be seen by those who understand it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+There is no other benefit greater than that \[kainkaryam\]; those who are repeatedly considering the other benefits in the form of aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) will perish just as one who tries to pierce his ear will end up damaging the ear itself; hence, there is no refuge for the goal other than krishNa who incarnated in northern mathurA having mansions with flags made of huge clothes and is having  shoulders decorated with garlands of thuLasi, vaijayanthi etc; this can be seen by those who understand it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam. 
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yAdhum …* – Holding on to something other than bhagavAn, saying
+  “there is no refuge other than this” and considering it as the refuge.
+  Having the faith which is explained in “*samarthO dhruSya thE
+  kaSchith*” (only
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  capable of removing dangers and granting wealth), in worldly aspects.
+- *kAdhu seyvAn kUdhai seydhu* – Just as someone tries to pierce the
+  ear, but ends up mutilating the whole ear.
+- *kadai muRai vAzhakkaiyum pOm* – There is a lowly life – this is the
+  life with children, with lots of ups and downs in this samsAram; even
+  that will be spoilt. During dangerous times, other dhEvathathAs will
+  not be of any help; having placed the burden on those dhEvathAs, the
+  individual will lose everything, even those aspects which could have
+  been fulfilled by self.
+- *mA thugil …* – While kamsa is living \[a rich life\],
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  considering the flags which are hoisted by kamsa as those which are
+  hoisted to celebrate krishNa’s birth. While SiSupAla performed all
+  rituals meant for pANigrahaNam (marriage with rukmiNi pirAtti),
+  krishNa considered those rituals to be for his own sake and married
+  \[rukmiNi pirAtti\].
+- *thAdhu …* – One whose divine shoulders are decorated with garlands
+  such as vaijayanthi etc. No other benefit is required \[this divine
+  sight itself is sufficient\].
+- *allAl illai kaNdIr saraNE* – There is no other entity who can be our
+  refuge.
+
+When explained in context of *kaivalya* (self enjoyment),
+
+- *yAdhum …* – Thinking “there is nothing greater than this self
+  enjoyment”, though there is the joy of enjoying bhagavAn, the
+  individual focusses on self enjoyment; just as a person who tries to
+  pierce the ear, trying many times and ends up even losing the ear, the
+  individual who is in samsAram where there is scope for surrendering
+  unto bhagavAn, ends up even losing the option to enjoy in worldly
+  pleasures \[by attaining kaivalyam\]; hence, krishNa, who is greater
+  than everyone, is the ultimate goal.
+</details>
 </details>
 </details>

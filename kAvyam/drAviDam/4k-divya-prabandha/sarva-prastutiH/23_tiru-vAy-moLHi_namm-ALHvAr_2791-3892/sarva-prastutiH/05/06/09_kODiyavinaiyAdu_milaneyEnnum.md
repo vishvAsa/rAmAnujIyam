@@ -1,7 +1,6 @@
 +++
 title = "०९ कॊडियविनैयादु मिलनेयॆन्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९६ - ०९</summary>
 
 कॊडिय विऩैयादु मिलऩे ऎऩ्ऩुम्  
@@ -184,5 +183,143 @@ The sentient and non-sentient beings are the Lord’s bodies. He is thus the ‘
 ता॥ नानु करदोष रहितनॆन्दू, नाने सर्वकर स्वरूप नॆन्दू, दुष्करराशियन्नु ण्टुमाडिदवनु नाने ऎन्दू, सर्व कनाश कनू नाने ऎन्दू, क्रूरकृत्यनाद रावणन लङ्कावुरियन्नु नाश पडिसिदवनु नाने ऎन्दू ई नन्न मगळु हेळुत्ताळॆ. गरुडवाहन नाद स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ ! ई लोकवासिगळाद निमगॆ नानु ई लताङ्गिय अद्भुतव्यापारगळन्नु एनॆन्दु वर्णिसलि 
 374 
 पञ्चम शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter speaks [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s words starting with his not being affected by any karma, as her own words”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter said that all cruel karmas are at my disposal”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodiya – having cruelty (to torture the badhdha chEthanas (bound souls) who are bound by their karma)  
+vinai – karma (action – virtue/vice)  
+yAdhum – any  
+ilan – I don’t have  
+ennum – she said;
+
+(since those cruel karmas are nothing but my anger)  
+kodiya vinai – that  
+AvEnum – one who becomes  
+yAnE – I am  
+ennum – she said;
+
+(those unfavourable persons)  
+kodiya vinai – engaging them in those karmas  
+seyvEnum – make them perform  
+yAnE – I am  
+ennum – she said;  
+kodiya vinai – that karma  
+thIrppEnum – one who removes for the devotees  
+yAnE – I am  
+ennum – she said;  
+kodiyAn – the cruel person, rAvaNa – his  
+ilangai – lankA  
+seRREn – I destroyed  
+ennum – she said;  
+kodiya – cruel like death (for the enemies of devotees)  
+puL – periya thiruvadi (garudAzhwAr)  
+udaiyavan – one who has as vehicle  
+ERak kolO – is this how he entered her?  
+kodiya – having cruelty (of very much forcing instead of remaining “this cannot be understood by us”)  
+ulagaththIrkku – people of this world  
+kodiyEn – experiencing cruelty (of the sins which made me witness my disturbed daughter)  
+en – my  
+kodi – creeper like very slim girl  
+magaL – daughter’s  
+kOlangaL – attractive pastimes  
+ivai – these  
+en – what  
+sollugEn – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “I don’t have any cruel karma \[which affects me\]”; she said “I am the one who becomes those cruel karmas”; she said “I engage them in those karmas and make them perform the same”; she said “I am the one who removes that karma from the devotees”; she said “I destroyed lankA of cruel rAvaNa”; is this how emperumAn who has death-like cruel garudAzhwAr as his vehicle, entered her?”; Oh people of this cruel world! What shall I who am experiencing cruelty, say about the attractive pastimes of my creeper-like very slim daughter?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kodiya vinai yAdhum ilanE ennum* – My daughter said – I do not have
+  karmas which mercilessly torture bound souls. She is reciting the same
+  which is explained as
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  nature in rig vEdham “*anaSnannanyO abhiSAkaSIthi*” (paramAthmA who is
+  different from jIvAthmA is shining radiantly due to not experiencing
+  the results of actions) and in [SrI bhagavath gIthA
+  4.14](http://githa.koyil.org/index.php/4-14/) “*na mAm karmANi
+  limpanthi*” (I am neither affected by the results of karma nor I am
+  attached to them). Whatever is explained in thiruvAimozhi 7.5.2
+  “*nAttil piRandhu padAdhan pattu*” (being born in this material realm
+  and going through sufferings), is based on his voluntary pursuit.
+- *AvEnum …* – She said – Not that I am unaffected by these, am I
+  separate from them \[sinful acts\]? Those sins are nothing but my
+  anger/displeasure.
+- *seyvEnum* … – She said – I am the one who creates these sins in those
+  who are inimical towards devotees. seygai indicates his engaging the
+  enemies of his devotees into sinful acts \[to facilitate their
+  downfall\]. SrI bhagavath gIthA 16.19 “*thAnaham dhvishtha: krUrAn*”
+  (I push those evil persons into demoniac births).
+- *thIrppEnum* – She said – I am the one who declares as in SrI
+  bhagavath gIthA 18.66 “*sarvapApEbhyO mOkshayishyAmi*” (I will relieve
+  you from all sins), to have them not affect those who are surrendered
+  to me.
+- *kodiyAn ilangai seRREnE ennum* – nanjIyar mercifully explained the
+  usage of the word “*kodiyAn*” (the cruel person) as done by the divine
+  mother of [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/), since
+  emperumAn himself did not consider him as a worthy enemy \[so he did
+  not describe him as cruel\]; since parAnguSa nAyaki is possessed by
+  him, she too would not say like that. periya thirumozhi 5.7.7
+  “*surikuzhal kanivAyth thiruvinaip piriththa kodumaiyil kaduvisai
+  arakkan*” (the evil minded demon who separated pirAtti who has
+  beautiful hairs and reddish lips).
+- *kodiya puL* … – Did
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who has periya thiruvadi (garudAzhwAr) who is like death personified
+  for the enemies of emperumAn’s devotees, enter her?
+  - *kodiya ulagaththIrkku …* – Two explanations – 1) the people of this
+    world who have gathered around to hear \[about her daughter\]; 2)
+    those who are self-centered in asking her to explain without
+    understanding whether the situation can be explained or not.  What
+    shall I tell you?
+- *kodiyEn …* – I who have committed sins to hear words said by my
+  daughter who is imitating emperumAn. \[kOlangaLE\] the actions of my
+  daughter; the efforts of my daughter.
+</details>
 </details>
 </details>

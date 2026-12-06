@@ -1,7 +1,6 @@
 +++
 title = "+०८ मुडियाने मूवुलहुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला</summary>
@@ -66,5 +65,75 @@ title = "+०८ मुडियाने मूवुलहुम्"
 While trying to sustain himself by recounting the glory of the Bhāgavatas (Lord’s devotees), as in the last decad, the Lord’s glorious traits and wondrous deeds were also dwelt upon, side by side, in each stanza of that decad, in view of the irresistible appeal of the latter. It may also be recalled that, in III-6-10 we could notice the Āḻvār’s deep anxiety to behold the Lord’s pair of legs dangling down the chariot on the battlefield at Kurukṣetra. And now, the other sense-organs of the Āḻvār compete with the eyes in the enjoyment of God. Each one of the Āḻvār’s senses, limbs and faculties, would appear to have acquired intelligence, the stature of sentient beings, on a par with the Āḻvār’s soul, with the result that there is the competitive exuberance on the part of the Āḻvār and his anatomical parts, come to life and capacitated for independent action, to get at the Lord individually and in the quickest possible manner and time. And, what is even more exciting is, each faculty aspires to transcend its functional limitations, resulting in an overlapping of functions as well. The hands would want to praise the Lord, the ears would long to drink deep of His nectarcan charm, the eyes would like to offer Him fruits and flowers, so on and so forth. Each sense yearning for the delight experienced by the other senses, is a very extraordinary state of affairs indeed! Does not the snake which does not have ears, as such, see and hear through the eyes only, the eyes performing the dual function of seeing and hearing, though not simultaneously? Again, the up-grading of the senses and limbs to the stature of sentient beings can only be compared to the Āḻvār being described, now and then, as melting down or getting dried up or cut into pieces, although the soul is beyond the mischief of the elements, cannot be burnt out by fire or drenched by water, or dried up by air or cleaved by weapons—vide Bhagavad Gītā 11-23 and 24.
 
 The Āḻvār’s plight, in this decad, is like that of the members of a family in a famine-stricken area, who try to snatch the little food that is available from each other’s mouth, each one of them, driven to extreme hunger, being mindful of his or her own appeasement. And here, the Āḻvār’s senses, limbs and other faculties are vying with him, like unto the members of the famished family in question, for the appeasement of their own God-hunger and Godthirst. The Saint’s yearning for the Lord’s beatific vision is of such great depth that every moment of separation from the Beloved seems an age. His cry of anguish in this decad, melting even stony hearts has to be appreciated against this background.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-payilum/)
+
+**Highlights from [thirukkurukaip pirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+*mudiyAnE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) acquired the desire to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as said in [thiruvAimozhi 3.6.10](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-6-10-kadal-vannan/) “*thEr kadaviya perumAn kanai kazhal kANbadhenRu kol kaNgaL*” (when will my eyes see the divine feet of krishNa who rode the chariot) and that desire increased rapidly. But he was unable to see emperumAn and have his desires fulfilled. Due to that grief, becoming unhappy, he cries out saying that he wants to enjoy emperumAn through all his sense organs in all manner.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) acquired the desire to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as said in thiruvAimozhi 3.6.10 “*thEr kadaviya perumAn kanai kazhal kANbadhenRu kol kaNgaL*” (when will my eyes see the divine feet of krishNa who rode the chariot) in “*seyya thAmaraik kaNNan*” and that desire grew like a tree with hundreds of branches due to his meditation upon the same aspect in “*payilum sudaroLi*” \[which explains servitude towards devotees\] which is a support \[for such desire towards emperumAn\]. As his desire was not fulfilled, he became very unhappy, and his sense organs too wanted to enjoy emperumAn in all manner \[every organ wanting to see, hear, touch, smell and speak\]. Like a poor man with many hungry children during famine situation would cry out for food for both himself and his children, AzhwAr cries out to see emperumAn who has divine ornaments, divine weapons, spiritual distinguished divine form, all auspicious qualities and activities which are done for his devotees. AzhwAr’s endless desire \[towards emperumAn\] is explained by these pAsurams which highlight that his sense organs desired for emperumAn, and even in that, each sense organ desired for the experience of all other sense organs.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In eighth decad – After the distinguished qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which is the foundation for the servitude towards bhAgavathas which he enjoyed in previous decad, created great desire to experience such qualities in [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s divine heart, having the association with bhAgavathas as a support during the hard times of separation, having agonised by the lack of experience of such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for himself and his faculties such as his heart, sense organs etc, highlights the following aspects:
+
+1.  the lordship of emperumAn who is the target of enjoyment 2.  how he eliminates the unfavourable aspects and makes us fully exist
+    for him 3.  his great love towards his devotees 4.  his resting on AdhiSEsha \[in kshIrAbdhi (milk ocean)\] which is the
+    root for all his incarnations 5.  his having the vehicle (garuda) to visit his devotees 6.  the divine combination of his hand and sudharSana chakra, both of
+    which exist for his devotees to enjoy 7.  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    with such vAhana (vehicle), Ayudha (weapons) etc being his dhAraka
+    (that which sustains), pOshaka (that which nourishes) and bhOgya
+    (that which gives pleasure) 8.  his beauty which makes us enjoy him 9.  how he eliminates the hurdles of such enjoyment 10. his effortless way of eliminating such hurdles
+
+Meditating upon these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cries out greatly in grief due to not having acquired this experience.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In [thiruvAimozhi 3.6](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-6-seyya-thamarai/) “*seyya thAmaraik kaNNan*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the craving of his eyes to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thiruvAimozhi 3.6.10 “*thEr kadaviya perumAn kanai kazhal kANbadhenRu kol kaNgaL*“; emperumAn showed his devotees who are like his shadow or lines in his feet, to AzhwAr; but the subsequent association with such devotees reminded the qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) more for AzhwAr instead of helping him in sustaining the separation by mutual discussions, thus leading to more such craving.
+
+In the previous decad, as part of explaining the true nature of bhAgavathas, bhagavAn was also explained; bhagavAn is of the nature that, even if one approaches him for a different purpose \[in this case, to enjoy his devotees\], he will ensure that they are fully consumed by him. Due to that remembrance also, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s attachment towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) started over flowing. Not only AzhwAr’s eyes desired to see emperumAn’s divine feet, his other sense organs too started craving, each sense organ desired for the activity of other organs and so on, AzhwAr himself craved for the activities of all such organs, the sense organs which are craving more than and him craving more than his sense organs, like a man with many children during famine who can neither feed himself nor his children, would grab the food of his children and the children would grab his food and say “How am I going to feed myself? How am I going to feed my children?”, AzhwAr and his sense organs are suffering in anguish.
+
+As said in SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiSSOkAbhikarSithai:*” (sIthA pirAtti said “you bless me so that I who is greatly attached to SrI rAma, can touch the tiger among men SrI rAma, with my body parts which are very weak), sIthA pirAtti requested hanuman that to facilitate her reunion with SrI rAma so that she can enjoy him in this life itself, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too becoming anguished, wanting to see his weapons, ornaments, the divine form which adorns them, his auspicious qualities and activities, thinking “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) cannot remove my craving for him by simply presenting his qualities like before”, cried out in high pitch \[*mudiyAnE! thanjanE! vanjanE!* etc in this decad\], to melt those who hear his cry.
+
+nampiLLai explains the aspect of association with devotees causing more remembrance of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) using SrI rAmAyaNam ayOdhyA kANdam 59.3. “*guhEna sArdham thathraiva sthithOsmi dhivaAn bahUn*” – sumanthra (dhaSaratha’s minister) remained with SrI guhap perumAL, where SrI rAma left them and went away; though he stayed there only for a couple of days, the term “*bahUn*” (many days) is used; due to the separation, it felt very long. When miLagAzhwAn was asked “Why did it feel so long when he was with SrI guhap perumAL?”, he mercifully replied “When we stay with those who remind us of the object of separation, the anguish will double”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself said in thiruvAimozhi 9.5.7 “*mEgak kuzhAngaLkAL kAttEn min nummuru ennuyirkkadhu kAlan*” (Oh clouds! don’t come in front of me; since you remind me of emperumAn (when I am in separation), you are death personified for me”.
+
+How can the sense organs which are the gates for knowledge gathering/disposal, crave? That explains the great attachment of AzhwAr towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). Alternatively, it is also explained as, even the sense organs became like sentient objects and started craving due to AzhwAr’s taste towards bhagavAn. If taste towards worldly matters will create craving in them, what to speak of matters relating to bhagavAn? Those who have developed taste in bhagavath vishayam do not do it as a means to attain anything else, but to simply enjoy bhagavAn; SrI prahlAdhAzhwAn towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in SrIvishNu purANam 12.20.19 “*yA prIthiravivEkAnAm*” (Like ignorant people are engrossed in worldly matters, I should be engrossed in matters related to your highness).
+
+Alright. Can one sense organ desire for the activity of another organ? chakshuSSravA: – a snake would both see and hear with it’s eyes; that ability is also given by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) only; if he can bestow that ability, what is wrong with that? He gives this ability in paramapadham to those who enjoy him, since he is bound to give sAmyApaththi mOksham (when liberated, the souls also acquire some of his qualities) as explained by [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) in periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyyum ammAn*” (emperumAn will bless his devotees to become like him \[in some aspects\]). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) also explained emperumAn’s nature in thiruvAimozhi 9.9.9 “*thUdhu sey kaNgaL koNdu onRu pEsi thUmozhi isaigaL koNdu onRi nOkki*” (speaking through the eyes which sends messages and seeing through his mouth which sings beautiful songs). \[If his sense organs too start sharing his craving, would his craving not reduce? No.\] Like a river which is flooded will greatly flow through various branches, yet will not give up it’s own force while reaching the ocean, though AzhwAr’s craving is released through his sense organs, his own craving will never decrease.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-1-mudiyane/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-2-nenjame/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-3-vasagame-eththa/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-4-kaigalal-ara/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-5-kangalal-kana/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-6-sevigalal-ara/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-7-aviye-aramudhe/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-8-kolame/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-9-kolvan-nan/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-10-porundhiya-ma-marudhu/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-11-pulambu-sir/)
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ पुण्णियम् पावम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६८ - ०४</summary>
 
 पुण्णियम् पावम्  
@@ -179,5 +178,111 @@ To all these unattached; should this solid truth are one-question?
 श्रीदिव्य पुरियल्लि, शेर् -नित्यवासमाडुव, पिर्रा-सर्वॆश्वरनागिरुव, कर्ण - श्रीकृष्णन, इन्नरुळे - भोग्यतमवाद कृपॆयन्नॆ, कण्णु कॊर्णिकळ् – उत्तारकवॆन्दु ऎणिसिरि. कैतवमे-इदु कपटवो ? (इदे परमार्थवॆन्दु तिळियिरि.)
 
 ता॥ पुण्यपापगळू, संश्लेषविश्लेषगळू, स्मरणविस्मरणगळू, सद्भावासद्भावगळू, ताने आगि अकवश्यनागिरुव श्रीदिव्य पुरीश्वर नाद श्रीकृष्णन कृपातिशयवन्ने उत्तारकवॆन्दु ऎणिसिरि! इदु कपटवे ? (इदे परमार्थवॆन्दु तात्पर)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All his wealth/forms which appear in the form of puNyam (virtues), pApam (vices) etc, were created due to his mercy; you can analyze and understand that none of those is false “.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The radiant glories which were explained previously are all krishNa’s nirhEthuka krupai (causeless mercy) who is having all objects which have puNyam and pApam as his wealth”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puNNiyam pAvam – puNyam and pApam which lead to desirable and undesirable results respectively  
+puNarchchi pirivu – the union and separation with such results  
+enRu – that  
+ivai Ay – being these  
+eNNam – thoughts about such union and separation  
+Ay – being  
+maRappAu Ay – being the forgetful state about the same  
+uNmai Ay inmai Ay – being the existence and non-existence of those aspects  
+allan Ay – being free from bondage of such aspects  
+thiNNam – firm  
+mAdangaL – mansions  
+sUzh – surrounded  
+thiruviNNagar – in thiruviNNagar  
+sErndha – reached \[descended\]  
+pirAn – supreme lord  
+kaNNan – krishNa’s  
+in – greatly enjoyable, without any expectation  
+aruLE – mercy only  
+kaNdu koNmingaL – know that this is the glorious means which was explained previously.  
+kaithavamE – is there any mischief in this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The supreme lord krishNa, who is residing in thiruviNNagar which is surrounded by firm mansions, is puNyam and pApam which lead to desirable and undesirable results respectively, the union and separation with such results, the thoughts about such union and separation, the existence and non-existence of those aspects, and is free from bondage of such aspects; know that, such emperumAn’s greatly enjoyable mercy only which does not expect anything, is the glorious means which was explained previously. Is there any mischief in this? Implied that, this is the highest truth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *puNNiyam pAvam* – puNyam which is means to joy and pApam which is
+  means to sorrow,
+- *puNarchchi pirivu* – union which is result of puNyam and separation
+  which is result of pApam.
+- *eNNamAy maRappAy* – Remembrance in desired aspects and forgetfulness
+  in undesired aspects.
+- *uNmaiyAy inmaiyAy* – Being what is explained by the words “asthi”
+  (exists) and “nAsthi” (does not exist). Also explained as existence
+  and non-existence. Also explained as chEthanas (sentient beings) and
+  achEthanas (insentient objects).
+- *allanAy* – Being the controller of puNyam and pApam, and not being
+  bound by them.
+- *thiNNam …* – krishNa, the benefactor who has descended to
+  thiruviNNagar which is surrounded by firm mansions which will not be
+  destroyed even during deluge as said in SrIvishNu purANam 5.38.9
+  “*vAsudhEva gruham dhvEkam naplAvayathi sAgara:*” (the ocean \[which
+  breached its shores\] did not destroy krishNa’s palace alone).
+- *innaruLE* – Everything which appears as his wealth/forms in the form
+  of puNyam and pApam, occurs due to his mercy. Is pApam too his mercy?
+  Yes – since it occurs based on chEthana’s previous karma, that is also
+  his mercy only. Irrespective of what he does, can bad things happen
+  due to his mercy? As he shows the bad effects to reform the individual
+  and lead him into good path, that can also be considered as part of
+  his mercy.
+- *in aruL* – Causeless pursuit \[merciful act towards the jIvAthmA to
+  accept it\].
+- *kaithavamE* – There is no exaggeration in what I explain here.
+- *kaNdu koNmingaL* – You all can see for yourself.
+
+Alternatively,
+
+- *kaithavamE* – all that are kruthaka (this world which is recreated
+  during partial deluge), are created due to his causeless pursuit.
+</details>
 </details>
 </details>

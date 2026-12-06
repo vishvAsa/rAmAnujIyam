@@ -1,7 +1,6 @@
 +++
 title = "०७ कूट्टुण्डुनीङ्गिय कोलत्तामरैक्कण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२३ - ०७</summary>
 
 कूट्टुण्डुनीङ्गिय कोलत्तामरैक्कण् शॆव्वाय्  
@@ -169,5 +168,108 @@ Are, however, in my thoughts for ever.
 \(i\) When the silvery lightning cleaves the bosom of the dark clouds, one cannot but recollect the exquisite form of Lord Kṛṣṇa of Sapphire hue, bedecked with dazzling ornaments. The Nāyakī, therefore, asks the clouds not to present themselves to her, as it would prove fatal to her.
 
 \(ii\) During their erstwhile union, when the Nāyakī and the Lord were locked in tight embrace, it looked as if they would never get parted. But then, the Lord deserted her and, in the process, He stood to gain. Already known for His exquisite charm, each one of His limbs, shone with even greater lustre after His union with the Nāyakī. On the other hand, the Nāyakī fared miserably. The Lord’s desertion has affected her mind and body so much, that the bangles would not rest on her wrists, grown terribly thin, and her natural complexion has faded out alarmingly, decoloration having set in.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sees the gathering of clouds which have the same complexion as he has and being unable to bear it, says “don’t show your form to me and finish me off”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUttuNdu – united with me to make us look like a single entity  
+nIngiya – in the state of separation  
+kOlam – attractive  
+thAmarai – lotus like  
+kaN – eyes  
+sem – reddish  
+vAy – having lips  
+vAttamil en karu mANikkam – having blue carbuncle like form which is in my memory always
+
+(for me)  
+kaNNan – (obedient) krishNa  
+mAyanpOl – who is like an amazing personality  
+kOttiya – bent  
+villodu – with rainbow/lightning  
+minnum – shining  
+mEgak kuzhAngaLgAL – oh groups of clouds!  
+en – my  
+uyirkku – for prANa  
+adhu kAlan – that is like death;  
+num uru – your form  
+kAttEnmin – don’t show.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh shining groups of clouds which have bent rainbows/lightning which resemble krishNa who is like an amazing personality who is having attractive lotus like eyes, reddish lips and is with a blue carbuncle like form which is in my memory always, who separated from me after uniting with me to make us look like a single entity! Your form looks like death for my prANa; don’t show it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kUttuNdu …* – After uniting to be said as a single entity, and
+  separated, this is how his limbs are shining; alternative explanation
+  – this is the shine he acquired after uniting with her.
+- *kOlath thAmaraik kaN sevvAy* – One who has beautiful lotus like
+  divine eyes and reddish lips.
+- *vAttam …* – The freshness \[in him\] which was there during the
+  union, will not disappear even in separation; it only doubled after
+  flattening me.
+- *en karu mANikkam* – Having the complexion of a blue carbuncle which
+  cannot be forgotten even after getting separated from it. While he
+  remains as said in SrI rAmAyaNam sundhara kANdam 36.42 “*naivadhamSAn
+  na maSakAn*” (He will not drive away the flies and mosquitoes), she is
+  saying this word just for his momentary delay!
+- *kaNNan mAyan pOl* – Like the amazing krishNa; while uniting, he was
+  obedient in massaging the hands and feet.
+- *kOttiya vil* – Oh groups of clouds which are shining with
+  rainbow/lightning! Just  as kausthuba jewel adds lustre to his divine
+  form, the rainbow/lightning is adding luster to the groups of clouds.
+- *kAttEnmin num uru* – Don’t show your form which resembles death!
+  There is no difference between emperumAn who tries to abandon me with
+  such form and you!
+
+When asked “How is that?” She says,
+
+- *en uyirkku adhu kAlanE* – It is like death for my prANa which is
+  consumed by separation and has become weak. After saying
+  “*kuzhAngaLgAL kAttEnmin num uru*” (in first person), she is saying
+  “*adhu*” (in third person), since she has turned her face away not
+  desiring to see them.
+</details>
 </details>
 </details>

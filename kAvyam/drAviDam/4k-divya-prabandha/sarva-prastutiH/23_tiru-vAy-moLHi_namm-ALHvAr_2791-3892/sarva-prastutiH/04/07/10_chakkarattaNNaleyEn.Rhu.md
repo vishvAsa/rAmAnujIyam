@@ -1,7 +1,6 @@
 +++
 title = "१० चक्करत्तण्णलेयॆन्ऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९८ - १०</summary>
 
 सक्क रत्तण् णलेयॆऩ्ऱु  
@@ -204,5 +203,108 @@ The One who is supreme knowledge personified, by Vedas illumined.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If, in spite of all the efforts of the Āḻvār to see the Lord outwardly, He abstained from the Āḻvār the other alternative would be for him to forget all about the Lord and carry on as before. But then, the Lord has endowed the Āḻvār with the appropriate knowledge and is perpetually in front of his mind’s eye. Forgetting the Lord is, therefore, out of the question. And so, there are two distinct facets in the Āḻvār, namely, God-love (Prema) and knowledge (Jñāna); the former makes him intensely long for external perception of the Lord, formal worship with flowers etc, as distinguished from a mere mental rapport with the Lord, which always subsists by virtue of the Alvar’s profound knowledge (Jñāna)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes distressed thinking “How is this internal vision occurring which affects my joy of being forgetful of him when he is not seen physically?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When I desired to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is known from vEdham, with his divine hand and chakra, and did not get that physical vision, should he shine in my internal vision, making it impossible for me to forget him and sustain myself?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+chakkaram – manifesting the beautiful combination of your divine hand and the chakra  
+aNNalE – Oh my lord who enslaved me!  
+enRu – saying this  
+thAzhndhu – falling down on the ground (due to not being able to enjoy him)  
+kaN nIr thadhumba – having overflowing tears  
+pakkam nOkki – looking around  
+ninRu – remained  
+alandhEn – anguished;  
+pAviyEn – I who am a sinner (sins, which stop me from seeing him)  
+kANginRilEn – unable to see him;
+
+(but to not forget him, at this stage)  
+mikka gyAna mUrththiyAya – being natural embodiment of boundless knowledge  
+vEdham viLakkinai – one who is seen through the lamp of vEdham  
+en – for me (who desires to see him physically and anguishing due to that)  
+thakka – matching  
+gyAnam – gyAnam (wisdom)  
+kaNgaLAlE – eyes  
+kaNdu – see  
+thazhuvuvan – will embrace him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Saying “Oh my lord who enslaved me by manifesting the beautiful combination of your divine hand and the chakra!”, falling down on the ground and having overflowing tears, I remained anguished; I who am a sinner, was unable to see him; with my matching gyAnam as the \[internal\] eyes, I will embrace [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the natural embodiment of boundless knowledge and is seen through the lamp of vEdham. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom also became the cause for anguish.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *chakkaraththaNNalE enRu thAzhndhu* – Falling on the ground saying “Oh
+  lord who enslaved me showing your divine chakra!”.
+- *kaN nIr thadhumba* – To have overflowing tears in the eyes. The limit
+  of AzhwAr’s sorrow is known from his tears.
+- *pakkam nOkki ninRu alandhEn* – Looked eagerly at the direction from
+  where he is likely to come and became vexed \[due to his not coming\].
+  As described in vishNu dharmam 68 “*paramApadhamApanna:*” (fell in
+  great danger).
+- *pAviyEn kANginRilEn* – Though in great danger \[deserving to be
+  helped by him\], since I was a great sinner, I did not get to see him.
+
+Though I am unable to see him, did I at least become saved by forgetting him due to his not shining in my heart?
+
+- *mikka gyAna mUrththiyAya* – one who is the embodiment of complete
+  knowledge.
+- *vEdha viLakkinai* – One who is seen through the lamp of vEdham; also
+  explained as – one who is revealed in vEdham.
+- *en thakka* … – Matching my nature, I will have an internal vision and
+  through that I will see
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  enjoy him. As the love became the cause for anguish due to not being
+  able to see him, the internal shining wisdom in the heart also became
+  the cause for anguish. The gyAnam (knowledge) and bhakthi (devotion)
+  explained in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*mayarvaRa madhi nalam aruLinan*” (emperumAn blessed faultless gyAnam
+  and bhakthi), became the hurdles themselves.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do I
+  even need this knowledge which matches my stature, which stops me from
+  forgetting him and sustaining myself?”.
+</details>
 </details>
 </details>

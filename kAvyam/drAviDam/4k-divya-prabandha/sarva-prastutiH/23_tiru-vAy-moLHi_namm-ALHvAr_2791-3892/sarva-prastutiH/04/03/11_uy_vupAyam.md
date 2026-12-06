@@ -1,7 +1,6 @@
 +++
 title = "११ उय् वुपायम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५५ - ११</summary>
 
 उय्वु पायम् मऱ्ऱिऩ्मै  
@@ -304,5 +303,136 @@ The truthfulness, claimed for the Sanskrit Vedas, equally holds good, in respect
 \(iii\) Prior to his being brought into the Śrī Vaiṣṇava fold, the illustrious Preceptor, Nañcīyar (formerly known as Vedānti) was a staunch exponent of Advaita philosophy. Śrī Parāśara Bhaṭṭar conquered Vedānti in a religious disquisition, held at the latter’s home town (Melkōt in Karnataka State) and thereafter, Vedānti, turned into the ascetic Nañcīyar, got himself inducted by Bhaṭṭārya into the rapturous realm of the ‘Divya Prabhandas’. Little wonder, an intellectual giant that Nañcīyar was, he soon mastered the four thousand hymns of the Āḻvārs and imparted special lustre to the commentaries thereon. He longed to Listen to the discourses at the feet of Bhaṭṭārya but the latter passed away at the tender age of 32. Whenever Nañcīyar recited this Song, he suffered the pangs of separation from the Master, all the more.
 
 \(iv\) Verily, the chanters of this decad would be able to grant passport to heaven, to the people of their choice, right from here, betokening their sway over heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who recite this decad will have the ubhaya vibhUthi (spiritual realm and material realm) of ISvara, under their disposal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyvu upAyam – means for uplifting  
+maRRu inmai – nothing else existing  
+thERi – established  
+kaNNan – (the one who is so attached towards his devotees,) krishNa’s  
+oL – most enjoyable  
+kazhalgaL mEl – on the divine feet  
+seyya – reddish  
+thAmarai – having lotus flower  
+pazhanam – having water bodies  
+then – in south direction  
+nal – praiseworthy  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+poy il – without any falsehood (in his love towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+pAdal – sung  
+AyiraththuL – in the thousand pAsurams  
+ivai paththum – this decad  
+vallArgaL – those who can recite (along with meditating upon their meanings)  
+vaiyam – in this world  
+manni – firmly for a long time  
+vIRRirundhu – remain (in a distinguished manner)  
+maNNOdE – with this world (material realm)  
+viNNum – paramapadham also (spiritual realm)  
+ALvar – will rule over (under their control).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of praiseworthy [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is located in south direction with water bodies having reddish lotus flowers, established that there is no other means for uplifting and among the thousand pAsurams, sang this decad without any falsehood, on the most enjoyable divine feet of krishNa; those who can recite this decad (along with meditating upon its meanings), will firmly remain for a long time in this world in a distinguished manner and will rule over this world and paramapadham too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+*poyyil pAdal* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The manner in which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) united with me with unlimited desire and with such pleasant interactions between us, is all true”.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uyvu upAyam maRRinmai thERi* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not
+  speak about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  praNayithvam (love) thinking that he can fully speak about it; he
+  spoke about it knowing that he has no other means than speaking about
+  it to sustain himself.
+- *kaNNan oL kazhalgaL mEl* – At the lotus feet of krishNa who
+  incarnated to manifest such great love.
+- *seyya* … – As
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sustained
+  himself by meditating upon his praNayithva, the town
+  (AzhwArthirunagari) too flourished as said in SrI rAmAyaNam yudhdha
+  kANdam 127.17 “*akAla palinO vrukshA:*” (let the trees blossom even
+  during non-season). Mercifully sung by
+  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) of
+  praiseworthy [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
+  of the southern direction, which is having water bodies with reddish
+  lotus flowers.
+- *poyyil pAdal* … – there is no falsehood in the whole thiruvAimozhi as
+  said in SrI rAmAyaNam bAla kANdam 2.37 “*na thE vAk anruthA kAvyE
+  kAchith athra bhavishyathi*” (brahmA tells vAlmIkI – Your words in
+  this epic will never be false); Alternative explanation – the decad
+  highlights that there is no falsehood in the praNayithva (love) of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who
+  is avAptha samasthakAma (one without any unfulfilled desires) and
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  (lord of all), as he eagerly descended and united with
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who was a
+  nithyasamsAri (bound soul, before), making AzhwAr’s sustenance as a
+  means of his enjoyment. When it is said as “*poyyillAdha Ayiram*” (the
+  thousand pAsurams without falsehood), it includes this decad too.
+- *vaiyam manni* … – In this world, like
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) who
+  lived a long/complete life with SrIvaishNavaSrI (wealth of kainkaryam,
+  gyAnam, bhakthi, vairAgyam etc).
+- *viNNum ALvar maNNUdE* – While being in this world itself, they will
+  rule over paramapadham; not only when they go to parampadham as said
+  in thiruvAimozhi 10.9.6 “*ANmingaL vAnagam AzhiyAn thamar*” (Oh
+  servants of the one who is holding sudharSana chakra! you rule over
+  the heavenly abodes), but while being right here, they will rule over
+  there.
+
+While explaining “*vaiyam manni vIRRirundhu*” everytime, [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) would say “Unlike us who were like those who lost the food which was so close to their mouth, those who recite this decad will remain in this world with SrIvaishNavaSrI, manifesting their distinction as said in thiruvAimozhi 10.6.2 ‘*nAttArOdiyalvozhinhu*‘ (cutting off ties from worldly people)”. He lost \[his AchArya\] [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) at a very young age \[which is why he said “Unlike us who were like those who lost the food which was so close to their mouth”\].
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

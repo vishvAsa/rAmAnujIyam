@@ -1,7 +1,6 @@
 +++
 title = "०७ पूवैहळ् पोल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२६ - ०७</summary>
 
 पूवैगळ् पोल्निऱत्तऩ्  
@@ -188,5 +187,162 @@ The Nāyakī’s plight is such that she is obliged to seek the assistance of ev
 ता॥ अतसीगुच्छ सच्चाय कायनागियू, पुण्ण रीकाक्षनागियू, मायाचेष्टितनागियू चिदचिच्च रीरकनागियू, चक्रपाणियागि यागियू, केशिज्ञनागियू इरुव मधुसूदननन्नु कुरितु नन मातन्नु हेळि -ऎ बॊम्बॆगळिरा ! नीवादरू नन्न शरीर काय क्षीणतॆयन्नु परिहरिसि ननगॆ उपकारमाडुविरा ? 
 94 
 षष्ठ शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) thinks “if we sent [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) \[sentient – birds etc\] as messengers, it is not helping the cause and they are abandoning me like [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) due to their having knowledge” and prays to her dolls “can you eliminate my sorrow?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) our of her great sorrow tells some dolls ignoring that they are achEthanas (insentient) “Can you remedy my pale complexion by informing my words to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is very beautiful, indwelling soul of all and the one who eliminates the hurdles of his devotees?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. She has become so desperate and helpless that she thinks even a doll can help her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pUvaigaL pOl – (beautiful) like pUvaippU (blue coloured flower)  
+niRaththan – having complexion
+
+(contrasting that)  
+puNdarIgangaL pOlum – like lotus flowers  
+kaNNan – having eyes
+
+(not just this distinguished form)  
+yAvaiyum – all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentient objects)  
+yAvarum – all [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentient beings)  
+Ay – having as body/form, in those forms  
+ninRa – being untouched by their defects  
+mAyan – (while being amazingly present everywhere) being able to be aloof  
+en Azhip pirAn – the great benefactor who let me enjoy his beautiful combination of hand and divine chakra (disc), earlier  
+mAvai – kESi, the horse (who was a hurdle for the gOpikAs who were enjoying him)  
+val – very strong  
+vAy – mouth  
+piLandha – one who tore  
+madhusUdhaRku – for madhusUdhana (who is naturally the eliminator of enemies)  
+en mARRam – the words I taught to the parrots and mynAs  
+solli – telling  
+pAvaigaL – Oh dolls (who remain here unable to bear my sorrow, unlike the birds who flew away)!  
+vinaiyAttiyEn – me who is sinful to be forced to get my desire fulfilled through you  
+pAsaRavu – loss of fresh complexion  
+thIrkkiRRirE – can you remedy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having complexion like pUvaip pU and eyes like lotus;  he is able to remain aloof while having all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) as body/form, and remaining untouched by their defects in those forms; he is the great benefactor who let me enjoy his beautiful combination of hand and divine chakra (disc), earlier; he is madhusUdhana who tore the very strong mouth of kESi, the horse; oh dolls! I am sinful to be forced to get my desire fulfilled through you. Telling him the words I taught to the parrots and mynAs, can you remedy my loss of fresh complexion?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pUvaigaL pOl niRaththan* – He has such beautiful complexion which
+  makes a man become woman to pursue him. As said in SrI rAmAyaNam
+  ayOdhyA kANdam 3.29 “*pumsAm dhrushti chiththApahAriNam*” (SrI rAma’s
+  beauty will attract the eyes and mind of even men). He has such beauty
+  that one will even fall at the feet of a doll to attain him. One who
+  has the complexion of pUvaippU.
+- *puNdarIgangaL pOlum kaNNan* – His body and eyes appear to be a flower
+  growing out of another flower \[as his divine body is compared to a
+  flower too\]; it appears that a lotus flower grew out of kAyAmpU
+  (pUvaippU). He has such beautiful eyes which make every
+  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  fall at his feet.
+- *yAvaiyum yAvarumAy ninRa mAyan* – When he pervades some \[all\], he
+  becomes them. The one who remains the in-dwelling soul of chEthanas
+  and achEthanas. thaiththirIya upanishath “*thathsrushtvA
+  thadhEvAnuprAviSath thadhanupraviSya sachchathyachchAbhavath*” (He
+  created everything and entered in them; by pervading them, he became
+  the sentient and insentient entities); one who becomes
+  indistinguishable when uniting \[with his dear ones\].
+- *mAyan* – While mingling in such manner, he remains without acquiring
+  any blemish; while being the antharyAmi (in-dwelling soul) of all,
+  being untouched by their blemishes as said in rig vEdham
+  “*anaSnannanyO abhiSAkaSIthi*” (paramAthmA who is different from
+  jIvAthmA is shining radiantly due to not experiencing the results of
+  actions). While having the whole jagath (universe) as his body and
+  being inseparable from them, he is untouched by the transformational
+  quality of achith (matter) and the aspect of going through joy/sorrow
+  by chith (soul). Here she is saying *“yAvaiyum yAvarumAy ninRa mAyan*”
+  to indicate that just as he united with her and still remained aloof,
+  he is present in all
+  [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  yet being untouched by their blemishes; otherwise this is not required
+  for the current context \[of explaining her separation\].
+
+Now she is explaining the difference between “*azhukkup padhiththa udambu*” (his material body – i.e., all chEthanas and achEthanas) and “*paranjudar udambu*” (spiritual body, the divine form) \[as indicated in [thiruvAimozhi 6.3.7](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-7-paranjudar-udambay/) \].
+
+- *en Azhip pirAn* – One who presented his distinguished form to me.
+  After saying “*yAvaiyum yAvarumAy ninRu*“, she is saying “*en Azhip
+  pirAn*“; this is how she became involved in his divine form.
+  \[Similarly\] He himself said in thiruvAimozhi 6.9.1 “*nIrAy nilanAy*”
+  (one who became water, earth etc) and then said “*kUrAr Azhi veN
+  sangEndhi adiyEn pAl vArAy*” (you come to me carrying your sharp
+  chakra (disc) and white Sanka (conch)). Except for the fact that
+  everything is pervaded by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and so he is called us “jagath SarIra” (one who has the universe as
+  his body), would the samsAram be as desirable as his divine form? That
+  is why his divine form is praised as  being opposite of all blemishes
+  as in “*paranjudar udambu*” (spiritual body, the divine form) and the
+  universe is explained as mixed with blemishes as in “*azhukkup
+  padhiththa udambu*” (his material body – i.e., all
+  [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/))
+  .
+- *mAvai …* – Whatever comes as a hurdle to enjoy his beauty, he
+  eliminates them; and that does not happen just occasionally \[but
+  always\].
+- *madhusUdhaRku* – His eliminating of enemies is perpetual and not
+  accidental like alphabets being formed as a worm crawls.
+- *en mARRam solli* – Whatever I have taught you.
+- *pAvaigaL thIrkiRRirE* – The [paramachEthanan (supreme
+  sentient)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  has abandoned me; these birds who have chaithanyam (consciousness)
+  have not done the job; now, can you eradicate my sorrow? She is trying
+  to get her task done considering their inseparable nature only.
+- *vinaiyAttiyEn* – I have attained the sorrow of getting you to fulfil
+  my desire instead of praising you; I have become greatly sinful to try
+  and eliminate my sorrow which was caused by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  said in [SrI bhagavath
+  gIthA](http://githa.koyil.org/index.php/contents/) 18.66 “*mA Sucha:”*
+  (do not grieve), with the help of
+  [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  (insentient entities). pAsaRavu – sorrow.
+</details>
 </details>
 </details>

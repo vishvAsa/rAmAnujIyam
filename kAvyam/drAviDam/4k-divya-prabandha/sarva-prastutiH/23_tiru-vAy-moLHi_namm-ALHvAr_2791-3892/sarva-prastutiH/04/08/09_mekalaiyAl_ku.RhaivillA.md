@@ -1,7 +1,6 @@
 +++
 title = "०९ मेकलैयाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०८ - ०९</summary>
 
 मेगलैयाल् कुऱैविल्ला  
@@ -204,5 +203,117 @@ And ravishing beauty, with plenty of garments nice.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 If Bāṇāsura’s life was spared by the Lord, it was only out of consideration for Uṣā, that she shall not be orphaned. The Nāyakī naturally feels that the Lord does not extend a similar care in her case and if her body holds out no charm for Him, it hardly deserves to be relished by her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no use of my body which is not liked by emperumAn who is meditating upon the ways to uplift all beings as he eliminated the many shoulders of the enemy of his devotees, bANAsura, and reclined on thiruvananthAzhwAn (AdhiSEshan)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “What is the use of my body which is not liked by krishNa who eliminated the hands of bANAsura who is an enemy of his devotees?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “What is the use of my body which is not liked by krishNa who eliminated the hands of bANAsura who is an enemy of his devotees, and who contemplates the means to uplift everyone?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEgalaiyAl – her beautiful clothes  
+kuRaivu illA – perfect  
+melivu uRRa – having shrinkages (due to the union with anirudhdha)  
+agal algul – having wide distinguished waist region  
+bOgam magaL – for ushA who is having enjoyable femininity  
+thandhai – father  
+pugazh – having fame  
+viRal – without any shortcoming in valour, bravery etc  
+vANan – bANAsura’s  
+buyam – shoulders (which have the itch to fight)  
+thuNiththu – severed
+
+(after fulfilling the purpose of his avathAram)  
+nAgamisai – reclining on the ancient serpent bed  
+thuyilvAnpOl – pretending to sleep  
+ulagellAm – all worlds  
+nangu odunga – to give shelter in the goodness (of attaining him)  
+yOgu aNivAn – one who contemplates the means  
+kavarAdha – not liked  
+udambinAl – body  
+kuRaivilam – what is the use?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[kaNNan emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) severed the shoulders of bANAsura who has no shortcoming in his valour, bravery etc and is having the fame of being the father of ushA who is having enjoyable femininity, who is having wide distinguished waist region and is having shrinkages in her perfectly beautiful clothes; \[such emperumAn, after fulfilling the purpose of his avathAram\] reclined on the ancient serpent bed, pretending to sleep and contemplates the means to give shelter in the goodness (of attaining him) for all worlds; what is use of my body which is not liked by such emperumAn? yOgu – upAyam (means).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mEgalaiyAl kuRaivillA* – [vangip puraththu
+  nambi](http://acharyas.koyil.org/index.php/vangi-puraththu-nambi/) \[a
+  disciple of bhagavadh rAmAnuja\] said “ushA’s dress makes her look
+  very beautiful”.
+- *melivuRRa* – Having a tender nature. One cannot bear the loneliness
+  during separation \[from perumAL\]”.
+- *agal algul* – having wide waist.
+- *bOga magaL* – Girl who is qualified to be enjoyed.
+- *pugazhth thandhai* – bANAsura, who is famous to be known as the
+  father of ushA. Or he is famous for his valour, bravery etc.
+- *viRal vANan* – majestic/prideful bANAsura. While one should have his
+  sathva guNam (mode of goodness) prominently visible in the presence of
+  a dhEvathA
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)),
+  even that time, itching to fight, bANAsura is quite prideful that he
+  was seeking for a matching enemy for him – he is such a majestic
+  person.
+- *buyam thuNiththu* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  eliminated his hands thinking that he has crossed all the boundaries.
+  Even though bANAsuram has committed enough mistakes and deserved to
+  have his head cut off, krishNa did not kill him thinking that “ushA
+  cannot become fatherless”.
+- *nAgam* … – Only after eliminating the very many hands of bANAsura,
+  emperumAn reclined or enjoyed.
+
+Why is it said “*thuyilvAnpOl*” (pretending to be sleeping)? Is he not really sleeping?
+
+- *ulagellAm nangodunga yOgaNaivAn* – After intending to eliminate
+  others like bANAsura who could oppose him,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will remain in yOga nidhrA (meditation) thinking “What is the means
+  for these worldly people to reach me by being surrendered to me?”.
+- *kavarAdha* – While emperumAn cares for everyone else but me, what
+  will I do with my body? Her body is meant for him. She also likes her
+  own body because it belongs to him. Just as emperumAn himself remains
+  as said in jithanthE sthOthram “*bhakthAnAm*” (my forms etc are for
+  the sake of my devotees), her body is meant for the lord.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ इन्नुयिर्क्कुएळैयर्मेल् वळैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२२ - ०४</summary>
 
 इन्नुयिर्क्कुएळैयर्मेल् वळैयुम् इणैनीलविर्कॊल्?  
@@ -169,5 +168,131 @@ At my life, standing quite firm?
 \(i\) And now, it is the turn of the Lord’s brows, well bent like a pair of bows, to torment the Nāyakī and sap her life. The proverbial bows of ‘Manmata’ (Cupid) are known to attack their natural targets, the women.
 
 \(ii\) Lord Kṛṣṇa could be regarded as the Father of Manmata, the deity of exquisite charm, inasmuch as He begot upon Rukmiṇī, Pradyumna, extremely charming, as it were, a re-incarnation of Manmata. Kaṇṇaṉ’s brows bore such a perfect resemblance to the bows that they could be easily mistaken for each other.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His distinguished, divine eye brows are tormenting so much that it makes me think that previous torments are pleasures”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “The divine eye brows of krishNa who is the real cupid and the cause for kAma (cupid) are tormenting my soul”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining how the divine brows are tormenting him asking “What! Have the divine lips become great now?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+in – good  
+uyirkku – life (to steal)  
+Ezhaiyar mEl – on girls (who are desirous)  
+vaLaiyum – (themselves) bend and torment  
+neelam – having dark complexion  
+iNai – pair  
+viRkol – are these bows
+
+(otherwise)  
+manniya sIr – having qualities such as firmness, beauty etc  
+madhanan – cupid’s  
+karuppuch chilai kol – is this the sugarcane bow (which torments those who are in love)?  
+madhanan than – for that cupid  
+uyir – being the life giver  
+thAdhai – being the father  
+kaNNan – krishNa  
+perumAn – greater than all  
+puruvam avaiyE – divine eye brows (like the bow in his hand);  
+en – my  
+uyir mElanavAy – (being desirous) on my soul  
+enRum – always  
+ninRE – remaining firm  
+aduginRana – tormenting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Are they two bows which are having dark complexion when themselves bend and torment the good life of girls? Is this the sugarcane bow of cupid who is having qualities such as firmness, beauty etc? They are the divine eye brows of krishNa who is life giver and the father for cupid, and is greater than all; they are always remaining firm in tormenting my soul.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *in uyirkku* – to take away my good soul.
+- *Ezhaiyar mEl vaLaiyum* – While there is none to bend and no reason to
+  bend – it bent due to no reason and no one to bend. As it says
+  “*Ezhaiyar*” (helpless), there is no reason to bend, as there is none
+  set out to bend, there is no karthA (doer). Are these two bows which
+  are bending (to hurt) helpless girls? As said in SrI rAmAyaNam
+  kishkindhA kANdam 3.9 “*SakrachApa nibEchApE gruhIthvA Sathru nASanE*”
+  (Holding on to bows similar to indhra’s bow which can destroy
+  enemies). For indhra’s bow, there is no restriction that it should
+  only torment helpless girls.
+- *manniya sIr …* – Is it the bow of cupid which only torments girls?
+  That too, this must be the bow in his hand, before he lost his form at
+  the hands of rudhra.
+- *karuppuch chilai kol* – Being unreal to the eyes and the harm is
+  firmly placed in the heart. The bow in the hand of cupid who has royal
+  heritage of having
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  his father, will not do such harm. These must be the divine eye brows
+  of krishNa who is the father of such cupid.
+- *madhanan …* – As ANdAL says in nAchchiyAr thirumozhi 14.6 “*than
+  kaich chArngam adhuvE pOl puruva vattam azhagiya*” \[wife knows
+  better\], these must be the divine eye brows of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which resemble his own SArnga bow. \[Explaining the meaning of this
+  pAsuram\] “*dharumam aRiyAk kuRumbanai*” – Should he not be born as
+  the son of a crowned king, to know dharmam? yAdhavas are not direct
+  rulers. krishNa does not know mercy at all. SrI nandhagOpar begot a
+  son who would roam around as he pleased \[without any rules\]. “*than
+  kai …*” – when one saw the bow in the hand, he would say “what was in
+  his face \[eye brows\] is now present in his hand!” Similarly on
+  seeing the eye brows in the face, “what was in his hand is now present
+  in his face!” Saying “*adhuvE pOl*” indicates the equivalence between
+  the eye brows and the bow. His divine form is so beautiful that even
+  if he does not know any dharmam, we have to hold on to him.
+  “*poruththamiliyai*” – some objects, when the complexion is nice, will
+  still be unusable; similarly, he \[and his eye brows\] have such
+  beautiful form, he will not let us enjoy him. “*kaNdIrE*” – though he
+  does not want to unite with us, can we give up, if we don’t want to
+  unite with him? His dislike makes us follow him more.
+- *puruvam avaiyE* – The suffering inflicted by the eye brows is such
+  that it makes us think that the previous torments are pleasures.
+- *en uyir mElanavAy* – While they are present in his face, their target
+  is me. They remain as said in thiruvAimozhi 2.6.2 “*engum pakkam
+  nOkkaRiyA*” (they don’t look at anything else).
+- *aduginRana* – they are killing us.
+- *enRu ninRE* – While some objects are harmful, they are temporary too.
+  Unlike those, these (the eye brows) are constantly tormenting me. They
+  have assumed permanence to torment me; that which is said as “*nithyam
+  nithyA kruthitharam*” (that which is permanent and assumed permanence)
+  is tormenting me.
+</details>
 </details>
 </details>

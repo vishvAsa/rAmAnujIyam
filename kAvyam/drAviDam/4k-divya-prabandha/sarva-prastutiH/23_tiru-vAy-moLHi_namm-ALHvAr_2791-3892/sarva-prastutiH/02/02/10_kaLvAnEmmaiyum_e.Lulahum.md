@@ -1,7 +1,6 @@
 +++
 title = "१० कळ्वानॆम्मैयुम् एऴुलहुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२१ - १०</summary>
 
 कळ्वा ऎम्मैयु मेऴुलगुम्, निऩ्  
@@ -225,5 +224,147 @@ Like a thief, your greatness and to us for favours resort”.
 \(i\) The Celestials, including Rudra, with the white bull as bis mount, the four-headed Brahmā, Indra and others of that exalted band, seek various boons from Mahā Viṣṇu, the Supreme Lord, and their power to grant, in turn, the wishes of their votaries is thus derived from Him alone. And yet, they wish to tickle their vanity by making it appear that even the Supreme Lord seeks favour from them. It is noteworthy, Lord Kṛiṣṇa just tickled the vanity of Rudra when He sought from the latter that He be blessed with a son through His consort, Rukmiṇi. It is for this that the Lord has been referred to, in this stanza, as a thief.
 
 \(ii\) Divya Kavi (The poet, *par excellence*), Piḷḷai Perumāḻ Ayyangār exclaims: “Oh, Lord, what a paradox that you, from whom all things emanate, are dubbed a thief for having stolen butter! Actually, we are the thieves, who think and act as if we are our own, not realising that we belong to you, the rightful owner”.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+‘कळ्वा ऎम्मैयुम् एऴुलकुम्, निऩ्  
+ऩुळ्ळे तोऱ्ऱिय इऱैवा!’ ऎऩ्ऱु  
+वॆळ्ळेऱऩ् नाऩ्मुकऩिन्तिरऩ् वाऩवर्  
+पुळ्ळूर्तिकऴल् पणिन्तेत्तु वरे.  
+
+'kaLvA! emmaiyum Ezh ulagum, nin uLLE tORRiya iRaiva!' enRu veL ERan nAnmugan indiran vAnavar puL Urdi kazhal paNindu EttuvarE.
+
+veL ERan nAnmugan indiran puL Urdi kazhal paNindu 'kaLvA! emmaiyum Ezh ulagum nin uLLE tORRiya iRaivA!' enRu Ettuvar – The one who has the white bull as his vehicle (rudra), the fourfaced brahmA (nAnmugan), indra the Chief of deva-s, and all other gods prostrate at the feet of the One who has garuDan as His vehicle (ViShNu), and praise Him by saying: "You are the Supreme Lord who created all of us as well as the worlds we live in, and You are the Cheat who goes around in Your incarnations, acting as if You are subservient to us, and thus cheat us of our position of servitude to You!"
+
+There are stories in purANa-s that we encounter, where BhagavAn in His incarnations, goes and prays to rudra and 'gets His wishes fulfilled'. He indeed puts on that show in His incarnations, as revealed by the likes of rudra in instances such as the bANAsura incident, the ghaNTAkarNa incident, etc. For those who still have doubt as to who the Supreme Deity is, AzhvAr reveals in this pAsuram that the same deities - rudra, brahmA, etc., whom some people mistakenly consider the supreme deities - declare loudly and clearly that they are not the supreme deities, and that Lord ViShNu is their Lord and the Supreme Deity. At least that should convince the otherwise mistaken folks, says AzhvAr.
+
+SvAmi deshikan captures the gist of this pAsuram with the words 'rudrAdi stutya lIlam' - He who puts on the leelA-s where He ends up being worshipped by rudra, brahmA, indra, etc., - veL ERan nAnmugan indiran vAnavar puL Urdi kazhal paNindu EttuvarE. The words 'nin uL tORRiya' reveal [[P35]] that He is the Cause of all including brahmA and rudra; 'iRaivA!' reveals that He is their Lord and the Supreme Deity, and 'Ettuvar' reveals that these are the very words of these deities themselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram – AzhwAr says “The proof for what was said previously, that is, ‘only emperumAn is supreme, others are not’,  is their own words”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, Azhwar says “Since  emperumAn is greater than all, he is the worshippable person for all dhEvathAs”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaLvA – Oh cheat (who hides your supremacy/dominance in the guise of an incarnation)  
+emmaiyum – me and  
+Ezhulagum – all worlds  
+nin uLLE – in your thoughts/will  
+thORRiya – created  
+iRaiva – my lord!  
+enRu – saying so  
+veL – pristine white  
+ERan – rudhra who is having (such white) bull  
+nAnmugan – chathurmukha (four-headed) brahmA  
+indhiran – indhra  
+vAnavar – the residents of heaven  
+puL Urdhi – one who rides garuda, his  
+kazhal – divine feet  
+paNindhu – offering obeisances  
+Eththuvar – and offer prayers
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rudhra who rides white bull, four-headed brahmA, indhra and the residents of heaven would offer obeisances to the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the rider of gaurda and offer him prayers saying “Oh mischievous lord (who hide your dominance in the name of being in an incarnation) who created us and all worlds through your will!”
+
+From this – rudhra’s bondage in this material realm due to his riding a bull which relates to righteousness of this realm and ISwara being the lord of vEdhAntham due to his riding garuda who is embodiment of vEdham are reflected.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaLvA* – Once when rudhra was asking for a boon from
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
+  asked “Your highness! You need to give me another special boon, that
+  is, you have to come and request me to grant you a boon which will be
+  remembered by everyone” \[In arumpadham, it is explained that, rudhra
+  was performing a great yagya, and he was about to cut his head and
+  place it as an offering. At that time
+  [vishNu](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  appears and gives him many boons and rudhra finally asks one more boon
+  in the end\];
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  agrees to that and during his krishNAvathAram, he goes to kailAsa,
+  glorifies rudhra as \[he\] said in SrIharivamSam “*namO gaNtAya
+  karNAya*“, asks him to bless his wife rukmiNi to give birth to nice
+  offsprings; rudhra arrives there and says “kaLvA (Oh mischeivous
+  lord)! When you come and do this during your incarnations which hide
+  your supremacy, do you think that people will believe this?” Hiding
+  his svAthanthriyam (independence) and standing as a parathanthran
+  (dependent seeking a boon) is called mischief here. When a brAhmaNa
+  heard
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  prayers to rudhra, he said “since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  not used to glorifying others, he does not even praise rudhra properly
+  and his lips are stuttering like fish’s mouth due to his
+  inexperience”. Unlike others, his tongue is not used to praising
+  others as stated in periya thirumozhi 1.7.8 “*nAththazhumba nAnmuganum
+  ISanumAy muRaiyAl Eththa*” (With great emotions, brahmA and rudhra
+  praised \[emperumAn\] properly).
+
+The mischief here is  – His taking a dependent position and praising others – this is explained further.
+
+- *emmaiyum … thORRiya* – During creation, did you not create these
+  dhEvathAs and then only created animals etc?
+- *iRaiva* – they will call him “Oh lord!”.
+
+Who are those persons who call him “lord”?
+
+- *veLLERan nAnmugan indhiran vAnavar* – Just like a king’s servants
+  will come with their unique identities (uniform, stick etc) to serve
+  the king, these dhEvathAs too, come with their unique identities
+  (riding the bull, having four heads etc). This is also explained in
+  [thiruppaLLiyezhuchchi 6 “*iraviyar maNinedum
+  thErodum*“](https://divyaprabandham.koyil.org/index.php/2015/01/thiruppalliyezhuchchi-6-iraviyar/).
+- *puL Urdhi kazhal paNindhu EththuvarE* – Since these people cannot
+  enter the quarters of
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  where he enjoys with [periya
+  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), to
+  bestow his presence when these dhEvathAs call out from this side of
+  milk ocean, he will appear in his playground where he takes a stroll
+  on his garuda’s shoulders.  dhEvathAs will wait for  him to appear and
+  then praise his glories there.
+</details>
 </details>
 </details>

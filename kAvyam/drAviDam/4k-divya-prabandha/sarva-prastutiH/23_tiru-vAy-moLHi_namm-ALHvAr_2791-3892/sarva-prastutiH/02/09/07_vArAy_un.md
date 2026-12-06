@@ -1,7 +1,6 @@
 +++
 title = "०७ वाराय् उन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९७ - ०७</summary>
 
 वारायुऩ् तिरुप्पादमलर्क्कीऴ्,  
@@ -182,5 +181,98 @@ Pray appear before me, for my eyes to feast for ever.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār feels that, having whetted his God-thirst and God-hunger, it was but meet that the Lord should appear before him for his eyes to continually drink deep of His nectarean beauty.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) out of overflowing affection “you should come here to engage me in your service at all times”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is sorrowfully desiring for external experience \[with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\] after not being fulfilled with the internal experience.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), feeling sad for not seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s arrival even after calling out for him (“*vArAy*“), again out of affection says “You come so that I can reach you”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unnai – you (who are to be enjoyed always)  
+en uL – in my heart  
+enRum – eternally  
+vaippil – while placing  
+enakku ArAdhAy – having not satisfied me  
+enRum – all days  
+ekkAl – all times  
+un – (the apt) your  
+thiru – laudable  
+malar – enjoyable  
+pAdham – in the lotus feet  
+kIzh – being fully dependent  
+pErAdhE – being inseparable  
+yAn – I  
+vandhu – come  
+adaiyum padi – to reach  
+thArAdhAy – Oh one who is not giving opportunity!  
+un thiruppAdha malark kIzh pErAdhE yAn vandhu adaiyum padi – to make me reach as explained  
+vArAy – you come
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+After my not feeling satisfied while placing (the apt)  you in my heart eternally, oh one who is not giving opportunity for me to reach your laudable enjoyable lotus feet and be fully dependent and inseparable for all days and at all times!  You come to me to make me reach you as explained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vArAy … thArAdhAy!* – Oh one who is not blessing me the opportunity
+  to reach your unlimitedly enjoyable exalted feet and stay there
+  without ever returning \[to previous state\]! Due to feeling upset for
+  the non-arrival of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “*thArAdhAy*” (one who is not giving the opportunity) as emperumAn’s
+  identity. AzhwAr is establishing his desire (that is, reaching
+  emperumAn’s lotus feet) using a round-about way. If he is not planning
+  to give that opportunity, at least he can remove the desire from my
+  heart. My heart is thinking about this as it happens during *periya
+  thirunAL* \[adhyayana uthsavam or panguni uthsavam – where there used
+  to be 24 hour activities at SrIrangam; AzhwAr’s heart is also longing
+  for this throughout the day without any break\].
+- *unnai ennuL vaippil enRum* *ArAdhAy* – Oh
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)!
+  you are so enjoyable and I am unable to bear the thought of not having
+  external experience with you; how can I be satisfied just with
+  internal experience with you being in my heart?
+- *enakku enRum ekkAlE* – For me on all days and in all situations,
+  “*vArAy*” – please come.
+</details>
 </details>
 </details>

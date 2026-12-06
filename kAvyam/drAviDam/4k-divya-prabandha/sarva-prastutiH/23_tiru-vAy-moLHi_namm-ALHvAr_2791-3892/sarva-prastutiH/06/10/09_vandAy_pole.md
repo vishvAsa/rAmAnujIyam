@@ -1,7 +1,6 @@
 +++
 title = "०९ वन्दाय् पोले"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५० - ०९</summary>
 
 वन्दाय् पोले वारादाय्।  
@@ -187,5 +186,178 @@ Alas! this humble lover cannot, for a moment, be apart.
 प्र। वनाय वोले - (अनाश्रितरिगॆ) समीपक्कॆ बन्दवनन्तॆ, नारादाय्- बारदॆ इरुववनागियू, वारादाय वोले-(आश्रितरिगॆ) समापक्कॆ बरदॆ इरुववनन्तॆ वरुवाने बरुववनागियू इरुववने!, कॆन्सामरैक्कण्- कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळवनागियू, शॆम् कनिवाय् -कॆम्पाद बिम्बसलदन्तॆ वस्त्रवुळ्ळवनागियू, नाल्गळ् - नाल्कु तोळुगळुळ्ळ, अवुदे - अमृतदन्तॆ भोग्यनादवने!, ऎनदु उयिरे - नन्न प्राणधारकने, शिक्षामणिकळ - चित्रा मणिगळॆम्ब ( सर्वमनोरथवूर्तिमाडुव) महारत्नगळ, पकर् - कायु अ-रात्रियन्नु, पकल्शॆ-हगलागि माडुव, तिरुवेडाने -श्री वेटाद्रिय स्वामिये!, अन्नो-अय्यो!, उनपाद- निन्न पादगळन्नु, अडिर्ये - दासनाद नानु, इयु ऒन्दु क्षणवू, अकलकिल्ले अगलि इरलारॆनु.
 
 ता॥ अनाश्रितरिगॆ दुर्लभनागियू, आश्रितरिगॆ सुलभनागियू इरुववने ! पुण्यकाक्षनागियू बिम्बाधरवुळ्ळवनागियू, चतु र्भुजवुळ्ळवनागियू अमृतप्रायनादवने ! नन्न प्राणधारकने ! चिन्नामणिगळिन्द शोभितवागि रात्रियू हगलिनन्तॆ प्रकाशिसुत्तिरुव श्री वेटाद्रिय स्वामिये ! अय्यो ! निन्न पादगळन्नु दासनाद नानु ऒन्दु क्षणमात्रवू अगलि इरलारॆनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as soon as he desired, he says “If I don’t see you immediately, I will not survive even for a moment”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I will never leave your divine feet which are having most enjoyable beauty”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(For those who are not surrendered unto him)  
+vandhAy pOlE – as if arrived and being within reach  
+vArAdhAy – being unreachable
+
+(For those who are surrenderd unto him)  
+vArAdhAy pOl – due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”  
+varuvAnE – arriving and being fully subservient  
+sem – reddish  
+thAmarai – attractive like lotus (will make one say “jitham” (victory))  
+kaN – divine eyes  
+sem – reddish  
+kani – enjoyable like fruit  
+vAy – the divine lips which say “*mAmEkam SaraNam vraja*”
+
+embracing devotees saying “*sugAdam parishasvajE*”  
+nAl – four  
+thOL – having divine shoulders  
+amudhE – being eternally enjoyable for the devotees  
+enadhu – manifesting to me  
+uyirE – became my sustaining force  
+sindhA – \[chinthA\] wish fulfilling  
+maNigaL – valuable gemstones  
+pagar – radiance
+
+(to become normal daylight)  
+allai – night  
+pagal – day  
+sey – making  
+thiruvEngadaththAnE – Oh one who resides in thirumalA!  
+andhO – alas!
+
+(infinitely enjoyable)  
+una – your  
+pAdham – divine feet  
+adiyEn – the totally subservient me, who has no other refuge  
+iRaiyum – not even a moment  
+agala – to leave  
+killEn – unable to do.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are unreachable while appearing to have arrived and being within reach; due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”, you will arrive and be fully subservient. You are manifesting to me your beautiful form with reddish, attractive, lotus-like divine eyes, divine lips which are enjoyable like reddish fruit and which say “*mAmEkam SaraNam vraja*“, four divine shoulders which embrace devotees saying “*sugAdam parishasvajE*” and are eternally enjoyable for the devotees, and have become my sustaining force; Oh one who is residing on thirumalA where the radiance of valuable, wish fulfilling gemstones make night to be like day! Alas! I, who am totally subservient to you, without any other refuge, am unable to leave your divine feet even for a moment. andhO implies [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wondering “Even after having so much sorrow in separation, I have to even manifest my desire separately!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vandhAypOlE vArAdhAy* – Due to the overwhelming internal experience,
+  one would feel “we have got external experience” and be satisfied, and
+  would consider that to be real and stretch his/her hand to embrace him
+  – at that time
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  would be unreachable.
+- *vArAdhAypOl varuvAnE* – When one thinks “he will never be reachable”,
+  he quickly arrives and is at one’s disposal. Alternative explanation –
+  In the case of those who are not surrendered, when they think “he is
+  within our reach”, he will remain outside their reach, and in the case
+  of those who are surrendered, when they think “he is unreachable”, he
+  would arrive and be at their disposal.
+- *sem thAmarai …* – Oh one who is enjoyable due to having cool, divine
+  eyes which will remove all sufferings, reddish, ripened, divine lips,
+  and divine shoulders which appear like branched out kalpa tharu
+  (wish-fulfilling, celestial tree)!
+- *enadhuyirE* – Oh one who let me enjoy this beautiful form and made me
+  to not sustain myself in separation from you!
+- *sindhA maNigaL …* – The radiance of distinguished gemstones which
+  turned night into day; eliminating the difference between day and
+  night. periya thirumozhi 4.10.8 “*maNigaLin oLiyAl vidi pagal
+  iravenRARivaridhAya*” (due to the radiance of the gemstones, unable to
+  differentiate between day and night). With this,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
+  about experiencing the bliss of paramapadham which is described as
+  “*na kAla: thathravai prabhu:*” (Time is not the controller in
+  paramapadham), right here in thirumalA itself.
+- *andhO* – While there is infinite enjoyment, he is also present here
+  and I am also having great desire, I am unable to reach him and enjoy
+  him! \[What a pity!\]
+- *adiyEn una pAdham agalagillEn iRaiyumE* – You are not realising my
+  state on seeing my true nature; while seeing your divine feet, I
+  cannot even take my eyes off for a moment, where such act will enhance
+  the experience, while seeing again.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I will never leave your divine feet which are having most enjoyable beauty”.
+
+*vandhAy pOlE vArAdhAy vArAdhAy pOl varuvAnE*  
+*sendhAmaraik kaN sengani vAy nARROLamudhE enadhuyirE*  
+*sindhAmaNigaL pagarallaip pagal sey thiruvEngadaththAnE*  
+*andhO adiyEn una pAdham agalagillEn iRaiyumE*
+
+You are unreachable while appearing to have arrived and being within reach; due to Akinchanyam (lack of anything) in self, while thinking “there is no possibility of his arrival”, you will arrive and be fully subservient. You are manifesting to me your beautiful form with reddish, attractive, lotus-like divine eyes, divine lips which are enjoyable like reddish fruit and which say “*mAmEkam SaraNam vraja*“, four divine shoulders which embrace devotees saying “*sugAdam parishasvajE*” and are eternally enjoyable for the devotees, and have become my sustaining force. Oh one who is residing on thirumalA where the radiance of valuable, wish fulfilling gemstones make night to be like day! Alas! I, who am totally subservient to you, without any other refuge, am unable to leave your divine feet even for a moment. andhO implies [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wondering “Even after having so much sorrow in separation, I have to even manifest my desire separately!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। मिगवुम् इऩिमैयाऩ मऱ्ऱुम् अऴगाऩ उऩ् तिरुवडिगळै ऒरु क्षणमुम् पिरिय माट्टेऩ् ऎऩ्गिऱार्।
+
+*वन्दाय् पोले वारादाय् वारादाय् पोल् वरुवाऩे*  
+*सॆन्दामरैक् कण् सॆङ्गऩि वाय् नाऱ्ऱोळमुदे ऎऩदुयिरे*  
+*सिन्दामणिगळ् पगरल्लैप् पगल् सॆय् तिरुवेङ्गडत्ताऩे*  
+*अन्दो अडियेऩ् उऩ पादम् अगलगिल्लेऩ् इऱैयुमे*
+
+उऩ्ऩै विरुम्बादवर्गळ् विषयत्तिल् वरुवदैप्पोले इरुन्दु वारामल् इरुप्पाय्। अडियार्गळ् विषयत्तिल् वरुवदऱ्कु वाय्प्पिल्लै ऎऩ्ऱु निऩैत्तिरुक्कुम्बोदु अवर्गळ् आसैप्पडि अऩुबवत्तैक्कॊडुक्क वरुवाय्। सिवन्द तामरैबोले अऴगाय् इरुक्कुम् तिरुक्कण्गळैयुम्, सिवन्द कऩि पोले इऩिमैयाय् इरुक्कुम् तिरुवदरङ्गळैयुम्, अडियार्गळै ऎडुत्तणैक्कुम् नाऩ्गु तिरुत्तोळ्गळैयुम् उडैयवऩे! अडियार्गळुक्कु अमुदम्बोऩ्ऱु इरुक्कुम् निलैयै ऎऩक्कुक् काट्टिक्कॊडुत्तु ऎऩक्कु उयिराय् इरुप्पवऩे! निऩैत्तदॆल्लाम् कॊडुक्कक्कूडिय विलैयुयर्न्द रत्ऩङ्गळिऩुडैय ऒळियाऩदु इरवैप् पगलाग आक्कुम् तिरुमलैयिल् वाऴ्बवऩे! ऐयो! उऩ् तिरुवडिगळै अडियेऩ् सिऱिदुम् अगल मुडियादवऩाग इरुक्किऱेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंभत्तनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ नानु निन्न अत्यंतवागि आनंदिसल्पडुव सुंदर दिव्य पादगळन्नु ऎंदॆंदिगू बिडलारॆ.”  
+***वन्दाय् पोले वारादाय् वारादाय् पोल् वरुवाने,  
+शॆन्दामरैक्कण् शॆङ्गनिवाय् नाल् तोळ् अमुदे ऎनदुयिरे,  
+शिन्दामणिगळ् पगर् अल्लै प्पगल्‍शॆय् तिरुवेङ्गडत्ताने,  
+अन्दो अडियेन् उनपादम् अगल किल्लेन् इऱैयुमे ॥***  
+नीनु बंद हागॆ कंडरू कैगॆ सिक्क हागॆ कंडरू सिगुवुदिल्ल. तन्नॊळगॆ आकिंचन्यम् निंद (एनेनू इल्लदॆ) , ‘अवनु बरलु साध्यवे इल्ल ‘ ऎंदु योचिसुवाग नीनु बरुवॆ मत्तु संपूर्ण अधीननागुवॆ. नीनु निन्न बहु सुंदरवाद कमलद हूगळ हागिरुव कॆंपाद दिव्य कण्णुगळिंद ,मत्तु कॆंपाद मागिद हण्णिनंतिरुव दिव्य तुटिगळिंद हेळुवॆ “ मामेकम् शरणम् व्रज” . भक्तरन्नु आलंगिसुत्ता नाल्कु भुजगळु हेळुत्तवॆ “सुगाधम् परिषस्वजे” अवुगळु निरंतरवागि भक्तरिगॆ आनंदवन्नु नीडुत्तवॆ मत्तु ननगॆ जीवांशवागिदॆ. रात्रियन्नु हगलिन हागॆ प्रकाशिसुव , केळिद्दन्नु कॊडुव अमूल्य रत्नद हरळुगळु तुंबिरुव तिरुमलदल्लि नीनु नॆलॆसिरुवॆ. अय्यो! निन्न संपूर्ण सेवकनागिरुव , बेरॆ यार आश्रयविल्लद नानु निन्न दिव्य पादगळन्नु बिट्टु ऒंदु निमिषवू अगलिरलारॆनु.  
+अन्दो =\> इदर अर्थ , अगलिकॆयिंद नन्नॊळगॆ इष्टॊंदु व्यथॆयन्नु दुःखवन्नू तुंबिकॊंडिद्दरू, नानु नन्न मनोकांक्षॆयन्नु बिडिसि प्रत्येकवागि हेळबेकॆ ऎंदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** “अति सुंदरमैन आकर्षण कलिगि उन्न नी दिव्य पादालनु नेनॆप्पटिकी वदिलिपॆट्टनु” अनि आळ्वारु चॆबुतुन्नारु.
+
+वंदाय्‌ पोले वारादाय्‌ वारादाय्‌ पोल्‌ वरुवाने  
+शॆन्‌ तामरै क्कण्‌ शॆंगनि वाय्‌ नाऱ्ऱोळमुदे ऎनदुयिरे  
+शिंदामणिगळ्‌ पगरल्लॆप्पगल्‌ शॆय्‌  तिरुवेंगडत्ताने  
+अंदो अडियेन्‌ उन पादं अगलगिल्लेन्‌ इऱैयुमे
+
+नीवु दग्गरकु वच्चिनट्टे वच्चि मायमौतावु, ना अकिंचन्यं (ए सामर्थ्यं लेकुंडुट) तो “नीवु इक रावु, साध्यं कादु” अनि भाविंचिन वॆंटने वच्चि विनयंगा मुंदु निलुचुंटावु. नी दिव्य आकर्षणतो ऎर्रटि दिव्य कमल नेत्रालतो, निंडुगा पंडिन ऎर्रटि पंडुला आनंदपरचे नी पॆदवुलतो “मामेकं शरणं व्रज” अनि पलुकुतुन्न नी दिव्य अदरमुलु, “सुगाडं परिषस्वजे” अनि नी भक्तुलनु आलिंगनं चेसुकुने नी दिव्य चतुर्भुजमुलतो नाकिप्पुडु स्पष्टमुगा व्यक्तमगुतुन्नावु, निरंतरमु नाकु शक्तिनिच्चि नन्नु निलबॆट्टावु. कोरिकलनु फलिंपजेसि तम मॆरुपुतो रात्रिनि पगलुगा मार्चे मणि माणिक्य रासुलतो सुसंप्पन्नमुगा वॆलुगुतुन्न तिरुमललो निवासुडै उन्न ओ ना भगवानुडा!  अय्यो! वेरे ए आश्रयान्नि अशिंचनि नेनु, नीकु संपूर्ण शरणागति चेसि, नी दिव्य पादालनु ऒक्क क्षणं कूडा वदललेकपोतुन्नानु. ‘अंधो’ अनगा आळ्वारु आश्चर्यपोतुन्नट्लु सूचन “विरह वेदनलो इंत तपिस्तुन्ना कानी, ना कोरिकनु नीकु इंत विडमरचि चॆप्पाल्सि वस्तुंदि!”
+</details>
 </details>
 </details>

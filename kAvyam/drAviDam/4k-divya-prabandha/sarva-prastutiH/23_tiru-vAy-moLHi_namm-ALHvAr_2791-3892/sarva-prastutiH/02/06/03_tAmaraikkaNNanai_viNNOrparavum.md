@@ -1,7 +1,6 @@
 +++
 title = "०३ तामरैक्कण्णनै विण्णॊर्परवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५८ - ०३</summary>
 
 तामरैक्कण्णऩैविण्णोर् परवुम्दलैमगऩै, तुऴाय्विरैप्  
@@ -216,5 +215,155 @@ And dancing in ecstasy, meditate and worship, how generous of Him indeed!.
 \(i\) Entranced by the sweet glances from His lotus eyes, the celestials keep singing His glory, all the time. It was indeed very generous of the Lord, as the Āḻvār would put it, that He could likewise enable even him, so low, to meditate on Him and compose songs in His praise and sing besides revealing to him, out of His own free will and grace, His exquisite beauty, bedecked with tulacī garland, ever cool, ever lovely and ever fragrant.
 
 \(ii\) Reference to the Lord, as a mountain of gold, shows that He is firmly established inside the Āḻvār, firm as a rock.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted thinking “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has blessed me with the ability to describe his saundharyam (beauty) etc like nithyasUris (who have great ability);  how generous he is!”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the most generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who made me experience him through his three types of senses (mind, speech, body) does not know (focus on) anyone but me”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is! He is so generous that he made me a dhESika (highly capable leader) to enjoy him who is even beyond the abilities of nithyasUris”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAmarai – like a lotus flower  
+kaNNanai – having eyes
+
+with that beauty,  
+viNNOr – nithyasUris  
+paravum – being eternally glorified  
+thalai maganai – having greatness  
+virai – buds  
+pU – flowers  
+maruvu – filled  
+thuzhAyk kaNNi – being the one who is decorated with thuLasi garland  
+em – for us  
+pirAnai – being the lord  
+ponmalaiyai – (due to that togetherness) one who is shining like a golden mountain  
+nAm – we (without leaving, seeing our own lowly nature)  
+maruvi – approached  
+nangu – (like nithyasUris, to be qualified for paramapadham) in a fine manner  
+Eththi – glorifying  
+uLLi – meditating like them (nithyasUris) in our mind  
+vaNangi – falling at his lotus feet
+
+due to the engagement of all three senses as such,  
+nAm – we  
+magizhndhu – being joyful  
+Ada – to dance  
+nA – in the tongue  
+alar – born  
+pA – in the poem  
+maruvi – being attached  
+niRka – to be singing thiruvAimozhi  
+thandha – one who bestowed  
+pAnmai – svabhAvam (nature/quality)  
+Ey – fitting  
+vaLLal – one who is with generosity
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having lotus like eyes; (due to that beauty) he is eternally glorified by nithyasUris and is wearing thuLasi garland that is filled with buds and flowers; he is being our lord and (due to the togetherness with us) is shining like a golden mountain; we (instead of leaving him, seeing our lowly nature) approached him and in proper manner (engaged all our three senses) glorified him, meditated upon him and fell at his lotus feet; (due to this experience in all three senses) the most generous emperumAn having such svabhAvam (quality) of magnanimity, bestowed us to have beautiful poems arising from our tongue, that led us to joy and dancing – Such generous emperumAn would be single-focused on me ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thAmaraik kaNNanai …* – nithyasUris are of such nature that when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  glances at them once, they would feel totally defeated and start
+  glorifying emperumAn like someone  blabbering while being affected
+  with fever. This is as explained in mOksha dharmam “*SruthOyamarthO
+  rAmasya jAmadhagnyasya jalpatha: …*” (This meaning is heard from
+  paraSurAma and vyAsa in a disorderly manner).
+- *thalai maganai* – Though they glorify him, as said in SrIvishNu
+  purANam 5.1.48 “*niravadhya: para: prApthE:*” (excellent and
+  unreachable), he remains supreme.
+- *thuzhAy …* – He won over the nithyasUris by showing his beautiful
+  eyes; he caught
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) through his
+  garland. He got AzhwAr to become bewildered by showing his garland.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is having a garland which has abundance of fragrance and flowers.
+- *ponmalaiayai* – he who has become beautiful after uniting with me and
+  who keeps growing. He grew in stature by my glorification. Thus – it
+  is established that 
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  became radiant after acquiring
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- nAm maruvi – we, who said “*aruvinaiyEn*” (very sinful) and shied
+  away, are now approaching him.
+- *nangu Eththi* – Glorifying such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is glorified by nithyasUris;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) previously
+  said in [thiruvAimozhi
+  1.10.7](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-7-enthaiye-enrum/)
+  “*vAnavar sindhaiyuL vaiththuch chollum selvanai, endhaiyE enban*” (I
+  call him my father – he is the wealthy one who is meditated upon and
+  glorified by nithyasUris) and shied away. Even when vEdham itself gave
+  up on glorifying
+  [bhagavAn](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-7-enthaiye-enrum/)
+  as said in thaiththiriya upanishath “*yathO vAchO nivarthanthE*” (the
+  words are returning from glorifying that brahmam), AzhwAr followed him
+  and glorified him.
+- *uLLi* – meditating upon; instead of trying to leave
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thought
+  about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *vaNangi* – worshiped him without any ego, after being forced by
+  bhagavAn’s auspicious qualities.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who said in
+  [thiruvAimozhi
+  1.5.2](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-2-ninainthu-nainthu/)
+  “*vaNanginAl un perumai mAsUNAdhO*” (If I worship you, would that be
+  an insult), fell at
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  lotus feet now.
+- *nAm magizhndhAda* – we who did not have any idea about this divine
+  joy derived from experience with bhagavAn, are now dancing out of
+  great joy.
+- *nAvalar …* – Like a fresh flower arising, the pAsuram which arises
+  out of my tongue and stayed firm in me – Oh such generous
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is having such generosity as a natural quality!
+- *nA alar pA* – simply arising out of the tongue – even without the
+  help of mind.
+
+It is also explained as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “Oh lotus eyed lord! Oh you who resemble golden mountain! You have such quality which made us approach you and sing your glories! What a beautiful quality this is! Oh generous one!”.
+</details>
 </details>
 </details>

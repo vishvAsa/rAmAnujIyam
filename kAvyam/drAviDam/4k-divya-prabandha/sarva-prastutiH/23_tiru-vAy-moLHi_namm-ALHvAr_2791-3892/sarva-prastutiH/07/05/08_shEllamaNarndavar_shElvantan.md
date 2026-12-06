@@ -1,7 +1,6 @@
 +++
 title = "०८ शॆल्लमणर्न्दवर् शॆल्वन्तन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०४ - ०८</summary>
 
 शॆल्लमणर्न्दवर् शॆल्वन्तन् शीरन्रिक्कर्परो?  
@@ -162,5 +161,113 @@ Acquired enormous strength and did the Devas tease and torment?
 \(i\) The knowledgeable persons, whose thoughts can reach the farthest lengths, will not stop short of revelling in the Supreme Lord’s glory, His auspicious traits and wondrous deeds.
 
 \(ii\) Hiraṇya (Iraṇiyaṉ) was very formidable indeed, armed with many a boon acquired by Him, by dint of the severest penance imaginable. But he paled into insignificance before the mighty Ari (Narasiṃha) of enormous size like unto the water collected in the hoof-mark of the cow (the shallow depression on the ground caused by the hoof of the animal) vis-a-vis the oceanic waters. Could one’s mind be turned away from a Lord shedding such astounding grace on His devotees?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s assuming of a form which is part-human and part-lion, at once, due to the urge in protecting of his devotee which is greater than the quality of accepting the one who worshipped another dhEvathA.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ellai ilAdha – boundless  
+perum thavaththAl – with great thapasyAs (penances)  
+pala – various ways  
+sey – made  
+miRai – causing trouble to the world  
+amararai – for dhEvas who grant results
+
+(to become eternally sorrowful losing their residences as said in “*bibrANam mAnushim thanum*“)  
+allal – sorrow  
+seyyum – giving  
+iraNiyan – hiraNya’s  
+Agaththai – body  
+mallal – huge as said in “*mahAvishNum*”  
+ari uruvAy – assuming narasimha form  
+seydha – effortlessly tore  
+mAyam – amazing act  
+aRindhum – even after learning from pramANams (authentic texts)  
+sella – to go up to the boundary of his partiality towards his followers which is the essence of that incarnation  
+uNarndhavar – those who realise  
+selvan than – the SrImAn who has narasimha form  
+sIr – the glorious, valorous history  
+anRi – other than
+
+(anything else)  
+kaRparO – will they learn?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), assuming the huge narasimha form as said in “*mahAvishNum*“, effortlessly tore the body of hiraNya who was giving sorrow to dhEvas who grant results and was causing trouble to the world in various ways due to his boundless, great thapasya; even after hearing this amazing act of emperumAn from pramANams, will those who realise to go up to the boundary of his partiality towards his followers which is the essence of that incarnation, learn anything other than the glorious, valorous history of the SrImAn who has narasimha form?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sella uNarndhavar* – Those who realised to go up to the ultimate
+  result of serving bhagavAn instead of stopping at the superficial
+  results like worldly wealth and Athma prApthi (kaivalyam). Those who
+  desire to enjoy eternally with him. Instead of stopping at the initial
+  stage such as bodily matters, those who go up to serving bhagavAn,
+  with true realisation of the true nature of the self.
+- *selvan than sIr anRik kaRparO* – Will they learn anything other than
+  the auspicious qualities of SrImAn (the opulently beautiful
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))?
+  It is said “*innam sollAy sImAnai*” (Tell more about SrImAn).
+- *ellai ilAdha perum thavaththAl* – By boundless, great thapasyA.  The
+  boons were so powerful that the dhEvas were driven out from their own
+  residences.
+- *pala sey miRai allal amararaich cheyyum* – the body of hiraNya who is
+  troubling them in many ways, not to let the dhEvas stay in their
+  residences, and giving them sorrow. The effect of his troubles is
+  sorrow.
+- *mallal ari uruvAy* – mallal – greatness. As said in narasimha
+  manthram “*mahAvishNum*” (The great vishNu), assuming a huge form, to
+  make hiraNya’s form look very small. \[Alternative explanation\]
+  mallal – wealth, implying “*lakshmi narasimha*” (narasimha with SrI
+  mahAlakshmi); as said in “*nArayaNO nrusimhas thu Sakthis thvam
+  amarESvari*” (nArAyaNa is narasimha and you are his power), he can not
+  remain without her ever.
+- *seydha mAyam aRindhumE* – Knowing well the amazing acts of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  appeared on the vow of the child \[prahlAdhAzhwAn\] instantaneously
+  and tearing apart hiraNya’s body into two.
+
+What is so great about protecting someone who approaches emperumAn with purushakAram (recommendation) of another person? \[the reference here is to the previous pAsuram where mArkkaNdEyA’s narrative was mentioned\] Is it comparable to the quality of narasimhan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s protection with lion’s head and human’s body, when one’s own father \[prahlAdha’s father\] has become inimical? This is the quality of protecting as said in periya thirumozhi “*peRRAr peRRozhindhAr pinnu ninRadiyEnukku uRRAnAy vaLarththu*” (after my parents abandoned me, you remained my relative and raised me).
+</details>
 </details>
 </details>

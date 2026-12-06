@@ -1,7 +1,6 @@
 +++
 title = "०८ ऒळिमणिवण्णनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५३ - ०८</summary>
 
 ऒळिमणि वण्णऩ् ऎऩ्को।  
@@ -211,5 +210,110 @@ The cool crescent Moon on matted locks and stands revered
 \(i\) The Āḻvār points out here that Śiva, sporting the cool, crescent Moon on his matted locks, mistakenly revered by some as the Supreme and Brahmā, the four-headed Demi-urge, also form part of Lord Viṣṇu’s possessions.
 
 \(ii\) ‘*Liege-Lord*’: Viṣṇu, who put the Āḻvār on the right track and thereby made him solely worship Him, without straying into the domain of worship of the lesser deities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having primary personalities such as brahmA, rudhra etc, as his wealth.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aLi – for the favour of protecting  
+magizhndhu – having joy  
+ulagam ellAm – all the worlds  
+padaiththu – created
+
+(out of gratefulness)  
+avai – those \[worlds\]  
+Eththa – praise  
+ninRa – standing (feeling accomplished)  
+kaLi – with flowing honey  
+malar – blossomed flower  
+thuLavan – due to the beauty of the thuLasi garland  
+emmAn – one who completely won over me  
+mAyanai – one who carried out amazing activities such as stealing butter etc  
+kaNNanai – krishNa
+
+as said in thiruvAimozhi 1.7.1 “*Ayar kozhundhAy avarAl pudaiyuNNum mAyappirAnai en mANikkach chOdhiyai*” (my amazing ruby like radiant lord who was born in the cowherd clan and was beaten by them),  
+maNi – like a ruby (which is polished well)  
+oLi – best due to its radiance  
+vaNNan – having complexion
+
+as said in yajur vEdham “*Eka Eva rudhra:*” (he is the only supreme) by his dependents,  
+oruvan enRu – that he is the one  
+Eththa – being praised  
+ninRa – one who is standing  
+thaLir – cool  
+madhi – due to having crescent moon  
+sadaiyan – due to having matted hair, rudhra who is engaged in enjoyment (having cool crescent moon) as well as penance (having matted hair)  
+nAnmugan – four headed brahmA (who is worshipped by all dhEvathAs)  
+enkO – Should I call him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What should I call krishNa who completely won over me by his beauty of wearing blossomed thuLasi flower garland that has flowing honey, who carried out amazing activities such as stealing butter etc and who is standing (feeling accomplished) being joyfully praised by all worlds which he created to do the favour of protecting them? As said in thiruvAimozhi 1.7.1 “*Ayar kozhundhAy avarAl pudaiyuNNum mAyappirAnai en mANikkach chOdhiyai*” (my amazing ruby like radiant lord who was born in the cowherd clan and was beaten by them), should I call him as the one who is having the complexion like the ruby (which is polished well) which is the best due to its radiance? Should I call him as rudhra who is standing being praised as the one (as said in yajur vEdham “*Eka Eva rudhra:*” (he is the only supreme) by his dependents), who is engaged in in enjoyment due to having cool crescent moon as well as in penance due to having matted hair? Should I call him as four headed brahmA (who is worshipped by all dhEvathAs)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *oLi maNi vaNNan enkO* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  recollecting the beauty of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which he described in previous pAsuram.
+- *oruvan* … – Should I call him as rudhra who is considered as the
+  primordial lord by ignorant people, who is having cool crescent moon
+  \[on his head\] and matted hair?
+- *naLir madhich chadaiyan enkO …* – Should I call him as the one who is
+  having the best knowledge? \[Double meaning – Here, madhi is explained
+  as knowledge (thalaiyAna madhi – best knowledge); thalaiyAna madhi
+  also means crescent moon on his head\]. If ignorance of his followers
+  were removed, he would have nothing great.  Should I call him as
+  brahmA who is the father of such rudhra?
+- *aLi magizhndhu* – He created the worlds only to protect them and in
+  turn they praise him. He stood satisfied after the purpose of his
+  creation got fulfilled.
+- *kaLi malar* … – kaLi – honey; malar – flower.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is wearing a thuLasi garland which has both honey and flowers, and
+  capturing me fully by manifesting that beautiful garland, being easily
+  approachable by me and having amazing qualities and activities.
+</details>
 </details>
 </details>

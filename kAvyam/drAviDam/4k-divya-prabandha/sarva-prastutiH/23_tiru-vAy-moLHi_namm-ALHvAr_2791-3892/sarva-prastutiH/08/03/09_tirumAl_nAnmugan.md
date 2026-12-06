@@ -1,7 +1,6 @@
 +++
 title = "०९ तिरुमाल्\\! नान्मुगन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९३ - ०९</summary>
 
 तिरुमाल्\! नान्मुगन् शॆञ्जडैयानॆन्रिवर्गळ् ऎम्  
@@ -161,5 +160,117 @@ And so on, by Your exquisite Form of bluish tint enthralled.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 On the Āḻvār being told by the Lord that there is hardly any room for the fears entertained by him regarding His safety, when the four-headed Brahmā and a host of other Devas were there to attend on Him, the Āḻvār rebuts this position. He points out that they are not the persons to appreciate Him, in terms of His remarkable tenderness and bewitching Form, being mere self-centred boon-seekers. Even he (Āḻvār), soaked in God-love, could only touch a fringe of the Lord's tenderness of Form and keep on uttering a few things over and over again, in the exuberance of love for Him and do nothing more. Neither the self-seeking Devas nor the love-intoxicated Āḻvār is, therefore, up to the mark in the matter of expressing solicitude for the Lord’s well-being.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully says “When brahmA et al, dhaksha et al are all present, why are you fearing” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “They don’t know about your saukumAryam (tenderness) etc; due to my affection towards you, I have become bewildered and am crying out”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiru – for periya pirAttiyAr (SrI mahAlakshmi)  
+mAl – Oh lord who is distinguished to be loved!  
+nAnmugan – brahmA (who is engaged in multifaceted creation)  
+sem sadaiyAn – rudhra (who is engaged in penance)  
+enRu – well known in this manner  
+ivaragaL – these personalities  
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) – you who are my lord and greater than all  
+thanmaiyai – distinguished aspects such as beauty, tenderness etc  
+aRigiRpAr – those who are capable of knowing  
+Ar – who?  
+en – my  
+kAdhal – love  
+kalakka – bewilder (my heart)  
+oru – distinguished  
+mA mudhalvA – Oh supreme cause!
+
+(for the AthmAs who are created \[given names and forms\])  
+Uzhi – as per the time  
+pirAn – oh benefactor!  
+ennai – me  
+ALudai – engaged in service  
+karu – dark  
+mA mEniyan – Oh one with distinguished form!  
+enban – I keep saying;
+
+(I fear for your tenderness since you, without considering your tenderness, engage in creation to cause fear in pirAtti to make her think “mAdhuryamE!” (oh tender lord!), engage in protecting those created AthmAs whenever they are in danger, descend with beautiful form to accept persons like me; for this tenderness which is inconceivable by mind and speech)  
+pEsi en – How can I explain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I keep saying “Oh lord who is distinguished to be loved by periya pirAttiyAr! Who among the well-known, great personalities such as brahmA, rudhra et al know the distinguished aspects of you, who are my lord and greater than all? Oh distinguished, supreme cause! I am bewildered by the love towards you. Oh benefactor as per the occasion! Oh one with a distinguished dark form who engaged me in service!” How can I explain your tenderness!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thirumAl* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  is calling out with determination \[that SrIman nArAyaNan is the
+  supreme\] saying “thirumAl”. Would they perform mangaLASAsanam
+  \[wishing well\] for your togetherness with pirAtti?
+- *nAnmugan* – One who has multiple faces to engage in creation, and is
+  fully focussed on creation.
+- *sem sadaiyAn* – rudhra who has the form of one who is pursuing some
+  means; he too is focussed on getting what he desires.
+- *emperumAn thanmaiyai* – Tenderness of you who is
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *Ar aRigiRpAr* – Can it be known by some people? Will those who are
+  focussed on other aspects know your tenderness? Can your tenderness be
+  known by those who are focussed on other aspects?
+- *pEsi en* –  What is the use of speaking about this? Can we make them
+  care for you? \[No\] Can we make your tenderness to be limited? \[No\]
+  When asked “If they are focussed elsewhere and do not know about me,
+  why don’t you speak about me?”
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Am I
+  able to do it now?” \[No\]
+- *oru mA mudhalvA* – Oh distinguished supreme cause!
+- *Uzhip pirAn* – Oh one who is the lord of all entities including time!
+- *ennai …* – Oh one who is having the form which made me exclusively
+  exist for you, while I was focussed on other aspects previously!
+- *enban* – I too can only say this. You being the controller of all and
+  accepting me by manifesting your physical beauty, have bewildered me.
+- *en kAdhal kalakkavE* – My love makes me worry and fear for you, and I
+  spoke out of such bewilderment caused by your beauty and greatness; I
+  did not speak, having seen the ultimate level of your tenderness. I
+  have spoken being blinded by love and not with heart’s intent. Neither
+  the care of prayajOnAntharaparas (those who seek other benefits) such
+  as brahmA et al, is a match for you nor the care of me who is blinded
+  by love.
+</details>
 </details>
 </details>

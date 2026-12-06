@@ -1,7 +1,6 @@
 +++
 title = "+०६ ऎल्लियुङ्कालैयुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -63,5 +62,60 @@ title = "+०६ ऎल्लियुङ्कालैयुम्"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The Āḻvār’s yearning, in the last decad, was indeed too deep for words. At the same time, it has to be stressed that, if the Jñāni loves God dearly, He loves the Jñāni even more. And so, the Lord’s love for the Āḻvār also defies description. Stung by a deep sense of remorse over His laxity in not responding to the Āḻvār’s invitation, the Lord pondered over the step to be taken by Him to placate the Āḻvār. But then, if He straightaway presented Himself before the Āḻvār, in his present state of mind, he would just collapse, due to excessive joy. It was, therefore, expedient that the Āḻvār’s enjoyment of the Lord should be induced by stages, so as to be stable, without anything untoward happening. This was precisely the reason why Śrī Rāma despatched Hanumān first to meet Bharata and convey to him the news of His return from exile soon. It was only a day later, after availing of Sage Bharadvāja’s hospitality en route, that Rama met Bharata who was meanwhile getting ready to receive the elder, back home from His long exile. Lord Kṛṣṇa likewise adopted the ‘go-slow’ tactics by making a night-halt outside Hastināpur and going to the citadel, only the next day. Meanwhile, news had reached the ardent devotees like Vidhura, of the impending visit of the Lord on His famous errand to Dhṛtarāṣṭra’s court. But for this phased programme, excessive joy due to the sudden arrival of Lord Kṛṣṇa would have upset those devotees and thrown them into a state of mental imbalance. In this particular case, the Lord who wished the Āḻvār to come and mingle with Him freely, stationed Himself at the pilgrim centre, known as Tirukkaṭittāṉam (in Kerala State). The Āḻvār, who got scent of it, felt greatly elated over the Lord’s overwhelming love for him. He gives vent to his resultant joy, in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the sixth decad, in this manner, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) with great eagerness to enjoy [emperumAn,](http://acharyas.koyil.org/index.php/sriman-narayanan/) being inflicted with sorrow and urge, called out for emperumAn; [ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) decided to manifest his presence in close proximity in thirukkadiththAnam dhivya dhESam to eliminate AzhwAr’s sorrow thinking “let us eliminate all his hurdles and unite with AzhwAr”; AzhwAr enjoyed the same and highlighted the following aspects:
+
+1.  his lordship which is the reason for his fondness \[towards
+    devotees\] 2.  his ability to eliminate all hurdles 3.  his having vIraSrI (wealth of valour) due to his opulent bravery 4.  his being the antharyAmi (in-dweller) to eliminate internal hurdles 5.  his presence in paramapadham which is the reason for his fondness
+    \[towards devotees\] 6.  his abode is more capable than he to eliminate the hurdles 7.  just thinking about his abode itself will eliminate the sorrow 8.  the greatness of the nearby dhivya dhESam (thirukkadiththAnam) 9.  he is present in many other dhivya dhESams 10. the purpose of his presence in thirukkadiththAnam is to enter into
+    AzhwAr’s heart
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, and highlights the bliss he acquired in seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s close presence with great eagerness which is meant to enter his heart and to eliminate his hurdles and enjoy him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad “*mAyakkUththA*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) expressed his suffering which is within the boundary of speech; but he did not speak about [ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s suffering since it is beyond words. AzhwAr’s suffering is as said in SrI rAmAyaNam sundhara kANdam 40.10 “*mAsAdhUrdhvam na jIvishyE*” (I will not be able to survive for more than a month if I don’t see SrI rAma); but [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s suffering is as said in SrI rAmAyaNam sundhara kANdam 66.10 “*najIvEyam kshaNamapi*” (I will not survive even for a moment if I don’t see sIthA). Suffering and worried thinking “I have not helped him for the suffering AzhwAr went through in mAyakkUththA”, and feeling ashamed as said in SrI rAmAyaNam AraNya kANdam 10.10 “*hrIrEshA hi mamAthulA*” (this is a great shame for me), emperumAn thought “if we don’t quickly manifest ourselves in front of him, he will become broken out of great love; hence I should go and pacify him, make him survive and interact with him”; SrI bharathAzhwAn was suffering in separation from SrI rAma; to pacify him and sustain him, SrI rAma sent thiruvadi (hanuman) first while he remained in SrI bharathwAja bhagavAn’s ASramam; while going as a messenger for pANdavas, to increase the love of his dear devotees such as vidhura et al and present himself in front of them, as said in mahAbhAratham udhyOga parvam “… *kuSasthalE nivasathi sa cha prAtharihEshyathi*” (Oh vidhura! krishNa who came from upaplAvya, is now staying in kuSasthalam. In the morning, he will arrive here) he first remained in kuSasthala and arrived in hasthinApuram the next day; similarly, sarvESvaran who was intent on uniting with AzhwAr, to pacify AzhwAr’s love and unite with AzhwAr, mercifully descended to thirukkadiththAnam; AzhwAr became pleased thinking about how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is so attached to him and is enjoying by speaking about it. emperumAn turned the same thought which caused suffering for AzhwAr in previous decad, to sustain him now. AzhwAr himself says in thiruviruththam 27 “*sengOn aruLE seRuvArum natpAguvar*” (emperumAn’s grace is our protection; even enemies would become friends).
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-6-1-elliyum-kalaiyum/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-2-thirukkadiththanamum/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-3-oruvar-iruvar/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-4-mayap-piran/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-5-koyil-kondan/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-6-kuththa-amman/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-7-konmin-idar-keda/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-8-thana-nagargal/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-9-thayap-padhigal/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-10-arpudhan-narayanan/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-6-11-solaith-thirukkadiththanaththu/)
 </details>
 </details>

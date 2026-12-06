@@ -1,7 +1,6 @@
 +++
 title = "०१ ऊनिल् वाऴुयिरे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९२३ - ०१</summary>
 
 ऊऩिल्वाऴुयिरे नल्लैबोउऩ्ऩैप्पॆऱ्ऱु,  
@@ -247,5 +246,193 @@ And into Him dissolve like honey, milk, nectar and candy.
 \(i\) In this decad, where the Āḻvār gives vent to his joy of communion with the Lord, the one he was pining for, praise is first bestowed on his forward mind which had overtaken him in its flight to God, seeking the bliss of union with Him. This is like a prince, restored back to his lost kingdom by some one, thanking that person first. The word ‘Uyir’ (soul) in the original text, by implication, refers to the mind, the principal adjunct, stirring up one’s thoughts either way.
 
 \(ii\) The last line refers to the blend of all that is delicious and it can either be an admixture of all these delicacies or the mixture of like things only, (i.e.) honey with honey, milk with milk, nectar with nectar and so on.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ऊऩिल् वाऴियिरे नल्लै पो उऩ्ऩैप्पॆऱ्ऱु  
+वाऩुळार् पॆरुमाऩ् मतुचूतऩॆऩ्ऩम्माऩ्  
+ताऩुम् याऩुमॆल्लाम् तऩ्ऩुळ्ळे कलन्तॊऴिन्तोम्  
+तेऩुम् पालुम् नॆय्युम् कऩ्ऩलुम् अमुतुमॊत्ते.  
+
+Unil vAzh uyirE! nallai pO unnaip peRRu vAnuLAr perumAn madhusUdan en ammAn tAnum yAnum ellAm tan uLLE kalandu ozhindOm tEnum pAlum neyyum kannalum amudum ottE.
+
+O my mind who has to live in this body of flesh! You have done very well; because of your help, I who was suffering from separation from my Lord who is the Destroyer of the asura by name maddu and who is the Lord of all nitya-s and mukta-s in shrI vaikuNTham, have now united with Him inseparably with the resultant sweetness reflecting that of honey, milk, ghee, sugar, nectar, and everything else all at once.
+
+SvAmi deshikan describes the anubhavam from this pAsuram with the words 'citra AsvAda anubhUtim' - (citra - variegated, diversified; AsvAdaH - taste; anubhUti = anubhavam, experience) - One who gives all the diverse pleasant tastes through His union. AzhvAr is describing that this experience of his is the same as what the nitya-sUris and muktajIva-s have of Him - by his reference to BhagavAn as vAn uLAr perumAn; he also points out that BhagavAn also removes all the impediments that the jIva in this world may encounter in having such an experience - by his reference to BhagavAn as 'madhusUdan en ammAn' - Destroyer of the asura or evils. 'en ammAn tAnum yAnum' brings out the sheSha-sheShI bhAvam or the eternal Master-servant relationship between emperumAn and ourselves. Also to be enjoyed is the idea that because union with Him gives all the rasam-s without exception, there is nothing more left to be desired in this world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praises his heart saying “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and I united and as a result we enjoyed continuous bliss; this abundance of bliss is because of you”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the first pAsuram – When a prince lost his kingdom and someone helps him regain it, the prince will praise that person who helped saying “I got this because of you”; Similarly, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praises his divine heart thinking “AthmA (Self) who is rightfully qualified for kainkarya sAmrAjyam (the kingdom of servitude) had lost it for so long, it was this heart which got it now”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Unil – body which is made of flesh  
+vAzh – living (gloriously with bhagavath anubhvam in this body which is rare like a lotus blooming on a stove)  
+uyirE – Oh mind/heart!  
+nallai pO – this is good!
+
+How so?  
+unnai – you  
+peRRu – getting (as subservient to me)  
+vAnuLAr – more than the nithyasUris who are residents of paramapadham  
+perumAn – having greater glory  
+madhusUdhan – one who finished my hurdles (since I have the desire to enjoy him) like he finished the demon madhu  
+en ammAn thAnum – he who has the quality of being my master, accepting my services  
+yAnum – I (who desired to enjoy him and surrendered to him for that)  
+than uLLE – within himself  
+ellAm – being all sweet  
+thEnum – like honey and honey  
+pAlum – like milk and milk  
+neyyum – like ghee and ghee  
+kannalum – like sugar and sugar  
+amudhum oththu – like nectar and nectar  
+kalandhu ozhindhOm – we have mixed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mind/heart which lives in this body! This is good! Due to having you (as subservient to me), 
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than nithyasUris, finished my hurdles in enjoying him like he finished the demon madhu. Such emperumAn who is my master and I, who am desirous of serving him, mixed like honey and honey, milk and milk, ghee and ghee, sugar and sugar and nectar and nectar.
+
+With this, it is explained that [perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mixed like same species (seamlessly). Reason for having many examples (honey, milk etc)  is to show that emperumAn is the source of all tastes/flavours. uyir (vital air) is indicative of heart which is the abode of prANa (vital air).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Unil vAzh uyirE* – Un – SarIram (body); vAzh – living/residing; uyir
+  (AthmA) that resides in body; Also explained as, living in the body
+  without knowing anything else. vAzh – explained as living gloriously
+  now; living gloriously in this body itself which is made of flesh. You
+  have favoured me to reach paramapadham and enjoy variegated
+  experiences. In this body which is made of flesh, blood, bones, stool,
+  urine etc., you have helped me achieve great bliss. From this, vAzh is
+  explained as living gloriously – since time immemorial you enjoyed
+  material/worldly pleasures, you have now favoured me to acquire divine
+  bliss. manas (mind) is indicated with the term “*uyir*” (vital air –
+  life) since even though AthmA’s dharmabhUtha gyAnam (knowledge) is
+  eternal, the importance of mind is explained in SrIvishNu purANam
+  6.7.28 “*mana Eva manushyANAm kAraNam bandha mOkshayO*” (mind is the
+  main cause for bondage to and liberation from \[samsAram\] for
+  people). He is calling out for his own mind as “*uyirE!*“.
+- *nallaipO* – pO generally indicates go. Here
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  addressing his mind, saying “come, good mind!” (pO (go) is to be
+  treated as vA (come) – viparItha lakshaNai – Opposite meaning). bO! is
+  also *sambOdhana* (addressing). nallaipO can also be treated as a
+  single world indicating “nallai nallai” (good good).
+
+Why are you praising me in between (while enjoying divine union with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))?
+
+- *unnaip perRRu* – You, who are generally the cause for bondage, are
+  now the cause for liberation.
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is eternal (always existing); relationship with him is also anAdhi
+  (without a beginning). Even though he tried to help you in many ways,
+  you did not turn towards him until now and lost the great opportunity
+  to serve him. Since you have turned towards him today, you have got
+  this great result.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explaining further, the great result he got.
+
+- *vAnuLAr perumAn madhusUdhan ennammAn thAnum yAnum* – multiple
+  explanations:
+  - Though being the leader of nithyasUris, just like he incarnated and
+    finished the demon named madhu, he finished the hurdles which were
+    stopping my divine union with him, overwhelmed me and engaged me in
+    his service; *thAnum* – I who am the performer of kainkaryam.
+  - I who suffered in seeing all visible entities to be suffering in
+    pain of separation in “[vAyum thiruayugaL (thiruvAimozhi
+    2.1)](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)”
+    and
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    who removed my suffering through his many efforts.
+  - [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    who put in efforts (to get me); me who became the target of his
+    efforts.
+- *ellAm than uLLE kalandhu ozhindhOm* – Just like one \[the numeral\]
+  is contained in thousand and a puddle of water is contained in sea, we
+  had divine union in which all different tastes/flavours manifested.
+- *ozhindhOm* – to the maximum – eternal experience. Even when I enter
+  nithya vibhUthi (paramapadham – spiritual realm), I will be ruminating
+  this experience. There is nothing separate (for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) in
+  paramapadham; it is the continuation of his blissful experience from
+  here (here it happens with break, there it happens without any break).
+  So, even after having such divine union, the reasons for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to seek out
+  to reach paramapadham are – to have proper companionship (with
+  like-minded persons) and to have this experience without any break.
+
+How did they mix?
+
+- *thEnum pAlum kannalum …* – For this, [thirumAlai
+  ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan) explains
+  it saying he heard it this way from
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) – Like
+  two objects of the same species mixed (seamlessly); that is, honey and
+  honey mixing, milk and milk mixing, ghee and ghee mixing, sugar and
+  sugar mixing, necatar and nectar mixing”. But
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) gives
+  a different explanation –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) takes these
+  sweet objects as samples for all different flavours and says “we
+  enjoyed all such flavours in our union”. As explained in chAndhOgya
+  upanishath “*sarvagndhas sarvarasa:*” 
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the source of all fragrances and flavours),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mixed with
+  such (tasteful)
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  When two entities
+  ([paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  who have gyAnam (knowledge), Anandham (bliss) unite, they unite in
+  such a way that all flavours are manifested. Even in
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s
+  explanation, when two objects of the same species mix, the quantity
+  increases – so , here AzhwAr is not talking about merging (eliminating
+  of individual identity of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)/[paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  as explained in adhvaitha philosophy) – he is only highlighting the
+  seamless union.
+</details>
 </details>
 </details>

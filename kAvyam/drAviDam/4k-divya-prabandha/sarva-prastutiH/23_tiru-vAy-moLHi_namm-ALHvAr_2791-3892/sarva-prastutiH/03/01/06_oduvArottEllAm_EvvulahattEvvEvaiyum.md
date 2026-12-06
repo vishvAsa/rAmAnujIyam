@@ -1,7 +1,6 @@
 +++
 title = "०६ ओदुवारोत्तॆल्लाम् ऎव्वुलहत्तॆव्वॆवैयुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१८ - ०६</summary>
 
 ओदुवार् ओत्तॆल्लाम् ऎव्वुलगत् तॆव्वॆवैयुम्,  
@@ -204,5 +203,125 @@ How indeed I can praise you occurs not to my mind.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 All the scriptures and sacred texts can only make an attempt to sing the Lord’s praise; none of these can, however, sing His glory, *in toto*. These praises are like unto the rain drops falling on the surface of the oceanic waters without, however, swelling them up. The faculty of speech dowered on us by the Lord is indeed put to proper use when we sing His glory, however poor our capacity may be. If the tongue is, however, put to any other use, it gets defiled like rain drops falling on mud becoming muddy, unlike those falling into the ocean remaining in tact.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) tells [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “Like the vEdhams which praise  me, you too can do it” and AzhwAr says “Even vEdhams tried to praise you, but after beginning to do so, they withdrew from doing the same. Is there any way for me, who is totally unworthy, to glorify you who are having such unlimited greatness?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “What will I sing in glorification of you, who cannot be glorified by all of vEdhams?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+OdhuvAr – having classification such as rig, yajur, sAma etc to be pursued by the qualified persons belonging to such branches of vEdham  
+Oththu ellAm – all of vEdhams  
+evvulagaththu – in all worlds  
+evvevaiyum – having all branches  
+sAdhuvAy – having the goodness (of teaching the meanings as it is)  
+nin – your  
+pugazhin – qualities’  
+thagai allAl – will stop with a little engagement  
+piRidhu – explaining completely or beyond  
+illai – not there;  
+pOdhu – having flower  
+punam vAzh thuzhAy – being decorated with divine thuLasi which is fresh as if it is staying in its natural base  
+mudiyinAy – having the divine crown
+
+(to enjoy such decoration)  
+pUvin mEl – eternally residing on top of the lotus flower  
+mAdhu – SrI mahAlakshmi  
+vAzh – (leaving that) eternally residing  
+mArbinAy – Oh one who is having the divine chest!  
+en solli – saying what (can I sing your sweetness? can I sing your attachment towards SrI mahAlakshmi?)  
+yAn – I  
+vAzhththuvan – will praise?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+vEdhams are having classification such as rig, yajur, sAma etc to be pursued by the qualified persons belonging to such branches of vEdham; even such vEdhams which are present in all worlds having all branches, having the goodness of teaching the meanings as they are, will stop with a little engagement in explaining your qualities and cannot explain them completely or beyond that; you are decorated with a divine crown that has fresh divine thuLasi with flowers; Oh one who is having the divine chest which is the eternal abode of SrI mahAlakshmi, who was eternally residing in the lotus flower! What will I say and how will I praise you (Can I sing your sweetness? Can I sing your attachment towards SrI mahAlakshmi)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *OdhuvAr Oththu ellAm* – By saying OdhuvAr, the diversity of qualified
+  individuals is highlighted.
+- *Oththu + ellAm* – rig, yajur, sAma and atharva vEdhams. Thus, all of
+  vEdhams which are classified into multiple branches based on the
+  diversity of students.
+- *evvulagaththu evvevaiyum* – All manifestations in all worlds. Even in
+  svarga lOkam (heaven – abode of indhra) and brahma lOkam (abode of
+  brahmA), vEdham would exist based on the intellect of the residents of
+  those places. For example, SrI rAmAyaNam in brahma lOkam contains
+  unlimited SlOkams, while in our earthly abode, it has 24000 SlOkams.
+- *sAdhuvAy* – being good. goodness for Sabdham (vEdham, word) means
+  revealing the meaning as it is. Alternatively, sAdhuvAy (goodness)
+  could be seen as adjective for pugazh (qualities of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
+- *sAdhuvAy nin pugazhin thagai allAl piRidhu illai* – neither does it
+  go beyond your auspicious qualities nor can it experience
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  fully. \[Another explanation\] As said in SrIrangarAja sthavam 1.20
+  “*… varshabindhOrivAbdhau sabandhAth svAthmalAbha: …*” (when rain-drop
+  falls into the ocean, it becomes worthy), when a rain-drop falls into
+  the ocean, it does not pervade all of the ocean! It does not become
+  extinct either \[By reaching the ocean, the rain-drop’s goal is
+  reached; similarly by praising
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  one’s true nature is established\].
+- *pOdhu …* – Even while the vEdhams are trying and giving up, how can I
+  praise this togetherness \[of the divine couple\]? Oh the one who is
+  having flower and divine thuLasi, which is fresh as if it is staying
+  in its natural base \[when flowers are attached to the tree/plant,
+  they would remain fresh\], on your divine crown! The thuLasi flower is
+  living gloriously being crowned! Is this divinely decorated appearance
+  within the limits of my praise?
+- *pUvin mEl …* – Only when pirAtti (SrI mahAlakshmi) is separated, the
+  decorated flowers would be dried. Her togetherness with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which is a decoration on top of the decoration (that was explained
+  previously) – is that within the limits of my praise? Oh one who has
+  the divine chest which is the abode of SrI mahAlakshmi who felt the
+  lotus flower to be too hot (in comparison to your divine chest)! If
+  only sIthA pirAtti had ever returned to mithilA after marrying SrI
+  rAma \[which never happened\], SrI mahAlakshmi would consider leaving
+  his divine chest and returning to the lotus flower which was her birth
+  place.
+- *en solli yAn vAzhththuvanE* – Is this decoration and togetherness
+  singable in praise by me?
+</details>
 </details>
 </details>

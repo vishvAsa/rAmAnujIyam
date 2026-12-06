@@ -1,7 +1,6 @@
 +++
 title = "०३ तॊण्डर्नुन्दं तुयर्पोग"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७४ - ०३</summary>
 
 तॊण्डर्नुन्दं तुयर्पोग नीरेगमाय्  
@@ -155,5 +154,155 @@ And thus all your ills and evils dispel.
 \(ii\) The bees allude to the knowledgeable savants, with a keen sense of discrimination, capable of picking up the essentials (honey) and discarding the otherwise.
 
 \(iii\) The Sovereign Master of the Universe, the overlord of the Celestials has condescended to come down to our midst, taking up abode in Tirukkaṇṇapuram where His dispensation operates both ways. The Lord not only dispels our age-long sins but also confers on us heavenly bliss, right here, in His immediate presence. Unlike the infirmary for the blind, where the sighted do not have to go for treatment, even the Celestials, well beyond the mischief of dark necescience, have to come to this dark land, to taste the Lord’s amazing simplicity (Saulabhya) which is far more pronounced here than in heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh you who are desirous! Being ananyaprayOjana (without any expectation other than kainkaryam) surrender unto emperumAn who is the lord of spiritual and material realm and who is mercifully standing in thirukkaNNapuram,  to have your sorrows eliminated”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu – beetles  
+pAdum – joyfully humming  
+pozhil – garden  
+sUzh – surrounded  
+thirukkaNNapuraththu – in thirukkaNNapuram  
+aNda vANan – being the resident of paramapadham  
+amarar perumAnai – one who remained there being enjoyed by nithyasUris  
+thoNdar – Oh you who are all desirous for all kainkaryams!  
+num tham thuyar – your sorrow of not enjoying him  
+pOga – to be eliminated  
+nIr – all of you  
+Ekam Ay – having a common focus  
+viNdu – looking to blossom  
+vAdA – remaining fresh  
+malar ittu – offering flowers  
+nIr iRainjumin – worship him matching your SEshathvam (servitude).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, the resident of paramapadham who remained there being enjoyed by nithyasUris, is now in thirukkaNNapuram surrounded by garden which is having joyfully humming beetles. Oh you who are all desirous for all kainkaryams! To have your sorrow of not enjoying him eliminated, all of you, having a common focus, worship him matching your SEshathvam, offering fresh flowers which are set to blossom.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thoNdar* – You who have a little bit of desire; you who are born for
+  service as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam
+  karishyAmi*” (I will serve you both (perumAL and pirAtti) in all the
+  ways).
+- *num tham thuyar pOga* – Even their sorrows can be different; it could
+  be sorrows due to not getting worldly desires fulfilled; or the sorrow
+  due to not praying to emperumAn.
+- *nIr EkamAy* – Being ananyaprayOyana; being like-minded. As “thoNdar”
+  (servitor) they could be having single voice/desire.
+- *viNdu vAdA malar* – The flowers which are starting to blossom and not
+  the flowers which are dried. Saying that  you should approach
+  emperumAn with fresh flowers.
+- *vaNdu pAdum …* – The abode which is surrounded by garden having
+  beetles being drunk with honey, and humming as said in thaiththirIya
+  upanishath “*Ethath sAma gAyannAsthE*” (The liberated soul is singing
+  sAma gAnam). Ultimately enjoyable abode.
+- *thirukkaNNapuraththu aNda vANan amarar perumAnaiyE* – The one who is
+  easily approachable in thirukkaNNapuram is the lord of spiritual and
+  material realms; saying – one who is resident of paramapadham, being
+  as said in thiruvAimozhi 1.1.1 “*ayarvaRum amarargaL adhipathi*” (the
+  lord of unblemished nithyasUris); also saying – one who is the leader
+  of leelA vibhUthi (aNda vAnan) and nithyasUris (amarar). One need not
+  surrender here and reach a special abode after having the hurdles
+  removed, to enjoy fully; he is manifesting qualities such as Seelam
+  (simplicity) etc here in thirukkaNNapuram so that even nithyasUris
+  come and enjoy him here. In a place meant for blind persons, there is
+  no use for people with good vision. That is not the case here.
+  “*prathimAsu aprabudhdhAnAm*” (emperumAn remains in deity form for the
+  sake of the less intelligent). For this, ALavandhAr mercifully
+  explains – If emperumAn can attract the less intelligent ones in his
+  deity form, what to speak of those who have clear knowledge about him?
+  \[They will obviously enjoy him lot more in deity form\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh you who are desirous! Being ananyaprayOjana (without any expectation other than kainkaryam) surrender unto emperumAn who is the lord of spiritual and material realms and who is mercifully standing in thirukkaNNapuram,  to have your sorrows eliminated”.
+
+*thoNdar nundham thuyar pOga nIr EkamAy*  
+*viNdu vAdA malar ittu nIr iRainjumin*  
+*vaNdu pAdum pozhil sUzh thirukkaNNapuraththu*  
+*aNda vANan amarar perumAnaiyE*
+
+emperumAn, the resident of paramapadham who remained there being enjoyed by nithyasUris, is now in thirukkaNNapuram surrounded by garden which is having joyfully humming beetles. Oh you who are all desirous for all kainkaryams! To have your sorrow of not enjoying him eliminated, all of you, having a common focus, worship him matching your SEshathvam, offering fresh flowers which are set to blossom.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। उयर्न्द विबूदिगळै उडैयवऩाय्क् कॊण्डु ऎळिमैयाग इरुक्कुम् सर्वेच्वरऩै मुऴुवदुमाय् आरादियुङ्गळ् ऎऩ्गिऱार्।
+
+*तॊण्डर् नुन्दम् तुयर् पोग नीर् एगमाय्*  
+*विण्डु वाडा मलर् इट्टु नीर् इऱैञ्जुमिऩ्*  
+*वण्डु पाडुम् पॊऴिल् सूऴ् तिरुक्कण्णबुरत्तु*  
+*अण्ड वाणऩ् अमरर् पॆरुमाऩैये*
+
+वण्डुगळ् कळित्तुप् पाडुम् सोलैयाले सूऴप्पट्ट तिरुक्कण्णबुरत्तिले परमबदनादऩाय् नित्यसूरिगळाले अऩुबविक्कप्पडुबवऩाय् इरुप्पवऩुक्कुक् कैङ्गर्यम् सॆय्य आसैप्पडुबवर्गळे! उङ्गळिऩ् तुऩ्बमाऩदु तीरुम्बडि नीङ्गळ् मुऴुमऩदुडऩ् मलर्न्द पुदुमै माऱाद पूक्कळै इट्टु उङ्गळ् अडिमैत्तऩत्तुक्केऱ्प आरादियुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ ओह्! आसॆयुळ्ळवरे! अनन्यप्रयोजनरागि (कैंकर्‍यक्कॆ हॊरतागि एनन्नू अपेक्षॆ पडदॆ), आध्यात्मद मत्तु लौकिक विषयगळिगॆ नायकनाद, मत्तु करुणॆयिंद तिरुक्कण्णपुरदल्लि निंतिरुव ऎंपॆरुमानरिगॆ शरणागतरागि , निम्म दुःखगळन्नु दूरमाडिकॊळ्ळि. “  
+  
+***तॊण्डर् नुम् तम् तुयर् पोग नीर् एकमाय्,  
+विण्डु वाडा मलरिट्टु नीरिऱैञ्जुमिन्,  
+वण्डु पाडुम् , पॊऴिल् शूऴ् तिरुक्कण्णपुरत्तु,  
+अण्ड वाणन्, अमरर् पॆरुमानैये ॥***  
+  
+ऎंपॆरुमानरु नित्यसूरिगळिंद दिनवू आनंदिसल्पडुववरु मत्तु अवरु परमपददल्लि वासवागिरुवरु. अवरु ईग आनंददिंद झेंकरिसुव दुंबिगळिंद तुंबिरुव तोटगळिंद आवृत्तवाद तिरुक्कण्णपुरदल्लि वासवागिरुवरु. ओह्! नीवु ऎल्ला कैंकर्‍य पररागिरुववरु, ईग ताने अरळबेकागिरुव पुष्पगळिंद पूजिसि , अवनन्नु आनंदिसलारद दुःखदिंद परिहार हॊंदि , ऎल्लरू ऒंदे गुरियन्नु हॊंदि, निम्म निम्म ‘शेषत्वम्‍’ गॆ सरिहॊंदुवंतॆ अवनन्नु पूजिसि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- ** “ओ कोरिक उन्न वाळ्ळारा!  मी दुःखालनु तॊलगिंचडानिकि  तिरुक्कण्णपुरंलो निलबडि उन्न आध्यात्मिक मरियु भौतिक जगत्तुलकु अधिपति अयिन आ भगवानुडिकि अनन्यप्रयोजनुलै (कैंकार्यं तप्प वेरे अपेक्ष लेकुंडा) शरणागति चेयंडि”, अनि आळ्वारु तॆलुपुतुन्नारु.
+
+तॊंडर्‌ नुंदं तुयर्‌ पोग नीरेकमाय्  
+विंडु वाडा मलरिट्टु नीर्‌ इऱैंजुमिन्  
+वंडु पाडुं पॊळिल्‌ शूळ् तिरुक्कण्णपुरत्तु  
+अंड वाणन् अमरर्‌ पॆरुमानैये
+
+नित्य सूरुलचे आनंदिंचि अनुभविंपबडे परमपद निवासि अयिन भगवानुडु, इप्पुड चुट्टू तोटलतो तुम्मॆदलु आह्लादमुगा विहरिंचे तिरुक्कण्णपुरंलो निवासुडै उन्नाडु. कैंकर्यालनु कोरे वाळ्ळारा! अतडिनि अनुभविंचलेकपोतुन्नामे अन्न बाधनि तॊलगिंचुकोडानिकि, एक दृष्टितो मीरंदरू मी स्वभावानिकि सरितूगे शेषत्वमुतो अप्पुडे विच्चुकुन्न लेतनैन पुष्पालतो अतडिनि आराधिंचंडि.
+</details>
 </details>
 </details>

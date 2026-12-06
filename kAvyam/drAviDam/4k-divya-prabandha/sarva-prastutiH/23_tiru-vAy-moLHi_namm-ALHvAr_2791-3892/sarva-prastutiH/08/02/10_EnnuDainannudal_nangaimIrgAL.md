@@ -1,7 +1,6 @@
 +++
 title = "१० ऎन्नुडैनन्नुदल् नङ्गैमीर्गाळ्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८३ - १०</summary>
 
 ऎन्नुडैनन्नुदल् नङ्गैमीर्गाळ्\! यानिनिच्चॆय्वदॆन्? ऎन्नॆञ्जॆन्नै  
@@ -175,5 +174,132 @@ What then can I do, thus dispossessed of my mind?
 \(i\) The elders coaxed the Nāyakī, saying that they are the persons really interested in her well-being and she was, therefore, bound to listen to their advice. But the Nāyakī felt helpless, having become totally unreceptive and impervious to advice of any kind, in the absence of her mind, which has already crossed over to the Lord and taken shelter at His lovely feet, much beyond her reach, at the moment.
 
 \(ii\) The hefty Lord of bluish tint is like unto a gigantic blue emerald mountain, tall and lovely; His holding the radiant discus and the white conch looks like the Sun and the Moon rising on the crest of a blue mountain simultaneously, a phenomenon which can hardly be noticed, except in the person of the Lord and is thus as unique as the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends say “Can you behave like this? Why don’t you sustain yourself?” and she says “My heart left me and became captivated by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beauty. Now, I can’t do anything”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – obedient towards me  
+nenju – heart  
+nin – for you (who separated from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+idaiyEn allEn – will not be your limb  
+enRu – saying  
+ennai – me (who is the abode of such limbs)  
+nIngi – leaving  
+nEmiyum – divine chakra  
+sangum – SrI pAnchajanya, conch  
+irukai – in two divine hands  
+koNdu – holding  
+pal – manifold  
+nedum – expansive  
+sUzh – surrounded  
+sudar – having radiance  
+gyAyiRROdu – with the sun  
+pAl – having milky white colour  
+madhi – moon  
+Endhi – holding on the peaks  
+Or – unique  
+kOlam – with attractive form  
+neelam – having blue colour  
+nal – being distinguished due to having minerals etc  
+nedu – tall  
+kunRam – mountain  
+varuvadhu – walking  
+oppAna – like
+
+(one who appears in front of his devotees)  
+nAL – fresh  
+malar – lotus like  
+pAdham – divine feet  
+adaindhadhu – reached;  
+ennudai – being related to me
+
+(still, not knowing my interest)  
+nal nudhal – by physical beauty and noble qualities  
+nangaimIrgAL – oh those who are complete!  
+yAn – I (interested in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), unlike all of you)  
+ini – after losing my heart and having become helpless
+
+(for your orders)  
+en – what  
+seyvadhu – shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My heart which was obedient to me indicated that it will no longer be my limb and left me and reached the fresh lotus like divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is holding divine chakra and conch in his two hands, and walking towards me like a unique, attractive, tall, bluish, distinguished mountain with special minerals, herbs etc, having expansive sun surrounded with manifold radiance and moon having milky white colour, on its peaks. Oh those who are related to me, who are complete in having physical beauty and noble qualities! What shall I do after losing my heart and having become helpless? Implies, only those who have heart can sustain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ennudai nannudhal nangaimIrgAL* – You are free from sorrows since you
+  are complete in physical beauty and femininity, though you are related
+  to me.
+- *yAn* – I am suffering, having lost everything.
+- *inich cheyvadhen* – This being the case, what can I do! Can I redeem
+  my belongings or control him?
+
+When asked “Don’t you at least need to sustain yourself in all manner?” she says “Do I not need my heart for that?”
+
+- *en nenju* – My heart which is obedient in all situations.
+- *ennai* – me who sustains with its help.
+- *nin idaiyEn allEn enRu nIngi* – Leaving me saying that it is not
+  fitting with me. As said in SrI rAmAyaNam yudhdha kANdam 17.1
+  “*ithyukthvA parusham*” (saying harsh words in this manner), it left.
+  It left me saying “*sanyastham mayA*” (I have given you up completely)
+  so that I cannot redeem it highlighting our apt relationship. Just as
+  I am treating you now, my heart treated me in the same manner and left
+  far away from me.
+- *nEmiyum …* – It reached the ocean \[of bhagavAn’s divine feet\] so
+  that I cannot follow it.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  holding the AzhwArs (Sanka and chakra) in his hands which are on their
+  own so attractive that one would ward off evil eyes from them. He is
+  walking around with those Sanka and chakra AzhwArs, like a boundless
+  mountain with sun which is having manifold radiance which permeates
+  everywhere and moon which has milk like radiance, having cool physical
+  form in blue colour which contrasts such bright radiance and having
+  many untold beauty.
+- *nAL malarp pAdham adaindhadhuvE* – It reached like a beetle reaching
+  a fresh flower – what can I do now?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ तीर्त्तनुक्कऱ्ऱपिन् मऱ्ऱोर्शरणिल्लै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६२ - ११</summary>
 
 तीर्त्तनुक्कऱ्ऱपिन् मऱ्ऱोर्शरणिल्लै यॆन्रॆण्णि तीर्त्तनुक्के  
@@ -278,5 +277,166 @@ e
 (7-9): Perplexed over the prolongation of his stay in this cussed land with its sordid surroundings, the Āḻvār elicits from the Lord his intention tn this regard. The Āḻvār is informed that he has been kept in this abode in order to get from him, the soul-stirring hymns of unparalleled sweetness, for the edification and enjoyment of Himself and His devotees. Overawed by the Lord’s tender solicitude and loving condescension, in choosing him for this assignment, in preference to the eminent sages like Vyāsa, Parāśara and Vālmīki and the sweet singing divine bards, *par excellence*, the first three Āḻvārs, the Āḻvār gratefully acknowledges *in the ninth decad* the Lord’s great gesture, perplexed a great deal over his inability to recompense the Lord, A there was hardly anything he could call his own;
 
 (7-10): The Lord has indeed chosen an enchanting place, namely, Tiruvāṟaṉviḷai (Kerala State) from where He and His dear Consort (Mahālakṣmī) could enjoy listening to Tiruvāymoḻi recital by Saint Nammāḻvār. The Āḻvār, whom we saw, in the ninth decad, remaining perplexed over his inability to recompense the Lord for the extraordinary grace shed by Him, was, therefore, given a chance to fulfil his heart’s desire, by singing this great hymnal unto Him and His Consort, in that holy centre, much to Their dictation.—And so, *in the concluding decad of this Centum*, the Āḻvār attempts to render the service graciously assigned to him by the Lord. So great is his desire to reach this fascinating pilgrim centre, looking upon it as his ultimate destination, relegating even the high Heaven to the background.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad will be celebrated by ayarvaRum amarargaL (nithyasUris)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIrththanukku – for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (who is the one who instructs the means)  
+aRRa pin – after becoming an exclusive servitor  
+maRRu – other  
+Or – any  
+saraN – means  
+illai – not having  
+enRu eNNi – determined  
+thIrththanukkE – for emperumAn (who has the supreme purity to free us from all our sins)  
+thIrththa – fully submitted  
+manaththananAgi – with the heart  
+sezhum – beautiful  
+kurugUr – leader of thirunagari ([AzhwArthirunagari](http://azhwarthirunagari.koyil.org))  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sonna – mercifully spoke  
+thIrththangaL – individually being the abode of knowledge  
+AyiraththuL – among the thousand pAsurams  
+ivai paththum – this decad  
+vallArgaLai – those who can practice  
+dhEvar – nithyasUris  
+vaigal – always  
+tham – their  
+dhEviyarkku – divine consorts  
+pUsiththu – offering gifts  
+nalgi – friendship  
+thIrththangaLE – as purifying personalities (who remove the sins of samsAram)  
+enRu – as  
+uraippar – will hail.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of beautiful [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), after becoming an exclusive servitor for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), determined that there is no means other than emperumAn, with fully submitted heart for him, mercifully spoke the thousand pAsurams which are individually abodes of knowledge; among those thousand pAsurams, those who can practice this decad, will always be hailed as purifying personalities by nithyasUris to their divine consorts in a friendly manner, offering gifts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thIrththan …* – Instead of specifically saying
+  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  pure for certain persons”, he is the pure one for everyone other than
+  him \[as there is no adjectives for the first “*thIrththan*“\].
+  thIrththam means one who is pure himself, and also will purify those
+  who come in contact with him. As brahmA washed the divine feet of
+  emperumAn who measured the world as said in [thiruvAimozhi
+  2.8.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-6-thirththan/)
+  “*thIrththan ulagaLandha sEvadi*“, that holy water was held by rudhra
+  in his matted hair, to purify himself. rudhra is known as in
+  [thiruvezhukURRirukkai](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvezhukurrirukkai-7/)
+  “*ARupodhi sadaiyOn*” (one with matted hair, which has a river in it).
+  He is known as gangAdharan. Now, all we need to do is to find the
+  origin for that gangA; when analysed, one will find it to be connected
+  to the divine feet \[of emperumAn\]; periya thirumozhi 4.2.6 “*gangai
+  pOdharak kAl nimirththaruLiya kaNNan*” (krishNa who raised his foot to
+  emanate gangA from it).
+- *thIrththanukku aRRa pin* – Also said as “after becoming an exclusive
+  servitor for the one who manifested his great enjoyability and
+  eliminated the taste for everything other than him”.
+- *maRRu Or saraN illai enRu eNNi* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became clear
+  that there is no other saviour than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *thIrththanukkE thIrththa manaththanan Agi* – Having the heart which
+  is fully handed over to emperumAn who eliminated the taste in worldly
+  pleasures. He himself said previously in [thiruvAimozhi
+  2.6.4](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-4-vallale-madhusudhana/)
+  “*unai ninaindhu eLgal thandha endhAy*” (Oh lord! meditating upon you,
+  you bestowed on me detachment from worldly pleasures). Once the heart
+  is placed on emperumAn, it will not go anywhere as said in [mUnRAm
+  thiruvandhAdhi
+  14](https://divyaprabandham.koyil.org/index.php/2018/03/munram-thiruvandhadhi-14/)
+  “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as one’s heart
+  becomes attached to SrIman nArAyaNa, his worldly desires will
+  disappear) and in bhArhaspathya smruthi “*paramAthmani yO raktha:
+  virakthOparamAthmani*” (as one becomes attached to paramAthmA, he
+  becomes detached from everything else). His beauty will not let us
+  enjoy worldly pleasures as said in [iraNdAm thiruvandhAdhi
+  42](https://divyaprabandham.koyil.org/index.php/2017/11/irandam-thiruvandhadhi-42/)
+  “*manaippAl* *piRandhAr pirAndhu eydhum pErinbam ellAm* *thuRandhAr
+  thozhudhArath thOL*” (those who worship
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine shoulders will detest the small pleasures which are attained by
+  those who are born in samsAram).
+- *sezhum kurugUrch chatakOpan sonna* – Mercifully spoken by
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who has the
+  apt birth place \[for becoming such servitor of emperumAn\].
+- *thIrththangaL Ayiram* – The thousand pAsurams are thousand pure
+  objects. Those who can practice this decad will be hailed as “always
+  purest persons” by dhEvar, i.e. nithyasUris like thiruvadi
+  (garudAzhwAr), thiruvananthAzhwAn (AdhiSEsha), sEnai mudhaliyAr
+  (vishvaksEna) et al, while they enjoy with their dear consorts.
+- *nalgi uraippAr tham dhEviyarkku* – When the nithyasUris serve along
+  with their dear consorts, to SrIvaikuNtanAtha, and when they reach an
+  ecstatic state out of great bliss, which is explained as “*Odam ERRik
+  kUli koLLum dhaSai*” (Some boatmen will allow passengers to board the
+  boat without discussing the fare, and will negotiate the same when the
+  boat reaches midway, where the passenger will not have an option to
+  bargain), they will reveal everything to their consorts and explain
+  the greatness of such SrIvaishNavas. Here, “*Odam ERRik kUli koLLum
+  dhaSai*” means, assisting in kainkaryam \[consorts will assist in the
+  kainkaryam of nithyasUris and become joyful\]. That is, as seen in how
+  [charamaSlOkam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)
+  was protected and carefully taught \[In thirukkOshtiyUr,
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
+  revealed the principles of the most confidential charama SlOkam (which
+  was given to him by [thirukkOshtiyUr
+  nambi](http://acharyas.koyil.org/index.php/thirukkoshtiyur-nambi/)
+  after severe tests), for those who assisted him to serve emperumAn
+  with great joy, being satisfied with their service\].
+- *vaigalum pUsiththu* – As in “one cannot touch the ocean during aparva
+  \[days other than mAsa pravESam, amAvAsyai, paurNami, prathamai and
+  EkAdhaSi\]”, there is no such rule. vaigal also means time. Just as
+  AzhwAr prayed as in [thiruvAimozhi
+  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
+  “*ozhivil kAlam ellAm udanAy manni*” (being together at all times) in
+  bhagavAn related matters, nithyasUris who are well learned in this
+  principle, will engage in the matters of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  devotees.
+</details>
 </details>
 </details>

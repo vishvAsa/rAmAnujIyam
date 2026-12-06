@@ -1,7 +1,6 @@
 +++
 title = "०३ तक्किलमेकेळीर्गळ् तडम्पुनल्वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४१ - ०३</summary>
 
 तक्किलमेकेळीर्गळ् तडम्पुनल्वाय् इरैतेरुम्  
@@ -163,5 +162,122 @@ The lotus leaf, whether unto Him I won’t be a match.
 \(ii\) The Nāyakī, according to Nampiḷḷai, wants these birds to ascertain from the Lord whether He has at all any fascination for her. If the reply be in the affirmative, she would try her best to hold on to her life; if otherwise, she would seek some means to put an end to her life, even as Sītā, in captivity, made a desperate bid to strangle herself with her long locks.
 
 \(iii\) The Lord’s complexion is compared to the lotus leaf. See also the Śloka in Rāmāyaṇa which affirms this: ‘tam padmadala patrākṣam’. The word ‘akṣa [akṣam]’. refers both to the eye and the body, the former is comparable to the lotus petals and the latter to the lotus leaf.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some cranes and herons “Ask him if we are not qualified to see his beauty?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thada – vast  
+punalvAy – in the pond  
+iraithErum – seeking your prey
+
+(as per their interest, being in individual groups)  
+kokku inangAL kurugu inangAL – Oh groups of cranes and herons!  
+kuLir – invigorating  
+mUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – eternally residing  
+sem – reddish  
+kamalaththu – lotus’  
+alarpOlum – like a blossomed flower  
+kaN – eyes (which make one say “*jithanthE*“)  
+kai – hands (which embrace as prayed by “*apyEsha prushtE mama hasthapadhmam karishyathi*“)  
+kAl – divine feet (which are surrendered unto as said in “*charaNadhvandhvam vrajAmi*“)  
+sem kani vAy – divine lips (which pacify by saying “*mASucha*:”) which are like reddish fruit  
+akkamalaththu – contrasting \[the complexion of\] such lotus flower  
+ilai pOlum – dark like a dense leaf  
+thirumEni – having divine form  
+adiugaLukku – the one who became my lord by showing such beautiful form  
+thakkilamE – are we not qualified (to enjoy that beauty)  
+kELIrgaL – you ask.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of cranes and herons who are seeking your prey in the vast pond! You ask [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is eternally residing in the invigorating thirumUzhikkaLam having eyes, hands, divine feet and divine lips which are like reddish blossomed lotus flower, and a contrasting divine dark form like a dense leaf, and who became my lord by showing such beautiful form, if we are not qualified to enjoy that beauty.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thakkilamE kELIrgaL* – You ask him so that we can fully make up our
+  mind in our decision. You ask him and find out from him so that if he
+  is inclined to accept us, we will look after ourselves with anguish
+  and if he is inclined to reject us, we will decide to finish
+  ourselves.
+- *thadam punalvAy irai thErum* – Your situation is such that you are
+  searching for prey in the water in the pond which is having abundance
+  of water. Unlike me who is as said in SrI rAmAyaNam sundhara kANdam
+  15.18 “*thathO manlinasamvIthAm rAkshasIbhis samAvruthAm \| 
+  upavAsakruSAm dhInAm ni:SvasanthIm puna: puna: \|\|*” (Thereafter,
+  (hanuman saw) sIthA pirAtti who is wearing ragged clothes, surrounded
+  well by rAkshasis, looking lean due to abstaining from eating, fearful
+  and frequently breathing heavily), you are well-built to push the prey
+  down your throat!
+- *kokku inangAL kurugu inangAL* – kurugu – a type of stork. Just as it
+  is mentioned in SrI rAmAyaNam sundhara kANdam 30.3 “*yAm kapINAm
+  sahasrANi*” (sIthAp pirAtti who is searched by thousands of monkeys),
+  she is sending everything she sees, as messengers.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  not of the nature that one can remain satisfied after sending some
+  messengers thinking that one’s desire will be fulfilled.
+- *kuLir mUzhikkaLaththuRaiyum* – For me who is suffering in separation,
+  reaching this cool town is difficult!
+- *sekkamalam …* – The fragrant pond inside \[the town\] which is the
+  root cause for the coolness there;
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is having divine limbs such as eyes which resemble blossomed red
+  lotus; his eyes which establish the first relationship; the eyes which
+  embrace those who are won over by that glance; the divine feet one
+  falls at, after being won over by the embrace; the smile which will
+  pacify those who fall at the divine feet.
+- *akkamalaththu ilaipOlum thirumEni* – the form which uplifts them. The
+  divine form is having a complexion which is contrasting to the
+  complexion of the limbs. Here she is saying “*akkamalam*” (that lotus)
+  to signify that it is a distinguished red lotus and not a regular
+  white lotus.
+- *adigaLukku* – One who enslaved me by showing the beauty of the
+  individual limbs and the wholesome beauty of the divine form. You ask
+  him “Is the one who became pale after being won over by your physical
+  beauty, not qualified to be there \[with you\]?” When he is
+  purushOththama (best among men), she should be *nArINAmuththamA* (best
+  among women).
+</details>
 </details>
 </details>

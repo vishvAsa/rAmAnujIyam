@@ -1,7 +1,6 @@
 +++
 title = "०६ वाळ्न्दार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१२८ - ०६</summary>
 
 वाऴ्न्दार्गळ् वाऴ्न्ददु मामऴै मॊक्कुळिऩ् माय्न्दुमाय्न्दु,  
@@ -199,5 +198,178 @@ Become the vassal of the Sire Who on the deep ocean rests.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The earthly opulence goes on dwindling with the passage of time; from the beginning of creation up till now, it has been seen that the so-called earthly magnates, said to have flourished in this world with all that show of affluence, did not last long. They had their cups of sorrow duly served, while the riches of the mundane world buried them deep into the earth and they could thus never get off the ground to which they got themselves consigned. The Lord’s lotus feet alone can lift us up to eternal existence in its true sense. The Lord reposing on the milk-ocean is concerting ways and means of reclaiming us and it behoves us to co-operate with Him and make His task easier.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “From the time of srushti (creation) till date, I have not seen anyone who has survived being a wealthy person”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. While asked “Like doctors would count those who survived, why are you counting \[speaking about\] those who died? Is there no one who lived for long?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  says “You should hear about those”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAzhndhArgaL – those who think that they are living  
+vAzhndhadhu – their life  
+mA mazhai – in heavy rain  
+mokkuLin – like a bubble  
+mAyndhu mAyndhu – crushed again and again  
+AzhndhAr – became very fallen  
+enRu allAl – other than this  
+anRu mudhal – from the time of creation  
+inRu aRudhiyA – until today  
+vAzhndhArgaL – those who lived  
+vAzhndhE niRpar – will live in the same manner  
+enbadhu – the principle  
+illai – is not present;  
+niRkuRil – to have an eternal life  
+Azhndhu – deep  
+Ar – abundance  
+kadal – ocean  
+paLLi – having as bed  
+aNNal – to the lord  
+adiyavar – devotee/servitor  
+Amin – become.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those who think that they are living, are like a bubble in the heavy rain which gets crushed again and again and becomes fallen; other than this, the principle of any one who had lived in the same manner \[forever\] is not present from the time of creation until today; to have an eternal life, \[you\] become a devotee/servitor to the lord who is having the deep, abundant ocean as his bed. Ar also indicates vastness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAzhndhArgaL* … – The life of those who think that they lived. They
+  think that they lived a great life;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that
+  their lives were disastrous. Whatever they think as glorious life,
+  AzhwAr thinks about them as disastrous as said in thiruvAimozhi 6.9.8
+  “*innam keduppAyO*” (would you spoil me further?).
+- *mA mazhai mokkuLil* – In a bubble in a heavy rain;
+  *jalabudhbudhavathsamam* (Like a water bubble which appears and
+  disappears very quickly). AzhwAr is saying “*mA mazhai*” (heavy rain)
+  to imply that the droplet will be crushed very quickly.
+- *mAyndhu mAyndhu* – crushed again and again.
+- *AzhndhAr enRallAl* – For the sins committed during their life,
+  falling to the lowest state – there is no other option.
+- *anRu* … – There is no question of any one surviving/living in the
+  same manner continuously from the time of srushti (creation) until
+  today.
+- *niRkuRil* – if you desire for the eternal goal.
+- *AzhndhAr* … – sarvESvara who has the deep/vast ocean as his bed.
+  Having depth which ensures that there is no trouble for his divine
+  tender body and having vastness which allows him to spread his divine
+  limbs and rest comfortably.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  descends to thiruppARkadal (milk ocean) and rests there to provide
+  refuge to others, not being bound by karma (virtues/vices); this being
+  the case, to fulfil his desire, you pursue the goal which is apt for
+  your true nature.
+- *adiyavar AminO* – When he is being the SEshi (lord), you try to
+  accept your servitude towards him \[Become a servitor, is an order\].
+  Alternative explanation –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking
+  based on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  opinion of accepting the AthmA who was not a servitor before, as a
+  servitor now.
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  is considering that the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  has become a servitor, by showing the inclination to do so\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “From the time of srushti (creation) till date, I have not seen anyone who has survived being a wealthy person. Hence become a servitor of the lord of kshIrAbdhi”.
+
+*vAzhndhArgaL vAzhndhadhu mA mazhai mokkuLin mAyndhu mAyndhu*  
+*AzhndhAr enRallAl anRu mudhal inRaRudhiyA*  
+*vAzhndhArgaL vAzhndhE niRpar enbadhillai niRkuRil*  
+*AzhndhAr kadal paLLi aNNal adiyavarAminO*
+
+Those who think that they are living, are like a bubble in the heavy rain which gets crushed again and again and gets destroyed; other than this, the principle of any one who had lived in the same manner \[forever\] is not present from the time of creation until today; to have an eternal life, \[you\] become a devotee/servitor to the lord who is having the deep, abundant ocean as his bed. Ar also indicates vastness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+छठवे पाशुरम में आऴ्वार् कहते हैं कि “सृष्टि (संसार के निर्माण) के समय से लेकर आज तक, मैंने किसी भी ऐसे व्यक्ति को नहीं देखा जो सदैव एक धनी व्यक्ति के रूप में जीवित रहा हो (अर्थात धन सदा किसी के पास नहीं रहता)। इसलिए, आप सभी क्षीरसागर के स्वामी (भगवान विष्णु) के सेवक (दास) बन जाएँ।”
+
+**छठा पाशुरम** ** –**
+
+*वाऴ्न्दार्गळ् वाऴ्न्ददु मा मऴै मॊक्कुळिन् माय्न्दु माय्न्दु  
+आऴ्न्दार् ऎन्ऱल्लाल् अन्ऱु मुदल् इन्ऱऱुदिया  
+वाऴ्न्दार्गळ् वाऴ्न्दे निऱ्-पर् ऎन्बदिल्लै निऱ्-कुऱिल्  
+आऴ्न्दाऱ कडल् पळ्ळि अण्णल् अडियवरामिनो।*
+
+जो लोग यह सोचते हैं कि वे (ऐश्वर्य का) जीवन जी रहे हैं, वे भारी वर्षा में पानी के उस बुलबुले के समान हैं जो बार-बार बनता है और तुरंत नष्ट हो जाता है; इतना ही नहीं, सृष्टि के आदि काल से लेकर आज तक ऐसा कोई नियम या उदाहरण नहीं है कि जिसने जैसा ठाठ-बाट का जीवन जिया हो, वह सदा वैसा ही जीता रहा हो। इसलिए, यदि आप एक शाश्वत (अमर) जीवन पाना चाहते हैं, तो उस स्वामी (भगवान श्रीमन नारायण्) के अनन्य भक्त और सेवक बन जाएँ, जिसका गहरा और विशाल महासागर शय्या है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्॥ इव्वुलगिल् निलैनिऩ्ऱ वाऴ्क्कै इल्लाददाल् अप्पडि इरुक्क आसैप्पडुबवर्गळ् तिरुप्पाऱ्कडल्नादऩुक्कुत् तॊण्डरागुङ्गळ् ऎऩ्गिऱार्।
+
+*वाऴ्न्दार्गळ् वाऴ्न्ददु मा मऴै मॊक्कुळिऩ् माय्न्दु माय्न्दु*  
+*आऴ्न्दार् ऎऩ्ऱल्लाल् अऩ्ऱु मुदल् इऩ्ऱऱुदिया*  
+*वाऴ्न्दार्गळ् वाऴ्न्दे निऱ्पर् ऎऩ्बदिल्लै निऱ्कुऱिल्*  
+*आऴ्न्दार् कडल् पळ्ळि अण्णल् अडियवरामिऩो*
+
+वाऴ्न्दार्गळागत् तङ्गळै निऩैत्तिरुप्पवर्गळ् वाऴ्न्ददु पॆरुमऴैयिल् नीर्क्कुमिऴिबोले नसित्तु नसित्तुक् कीऴे पोऩार्गळ् ऎऩ्बदैत् तविर, उऱ्पत्ति मुदल् इऩ्ऱु वरै ओरे निलैयिल् वाऴ्न्दार्गळ् ऎऩ्बदु इल्लै। निलैनिऩ्ऱ वाऴ्वु वेण्डुमागिल् आऴ्न्दु निऱैन्द कडलैप् पडुक्कैयागवुडैय सर्वस्वामिक्कु अडियार् आगुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+६.पासुरम्- ई पासुरदल्लि आऴ्वार्, सृष्टि शुरुवादागलिंद ई दिनद वरॆगू यारू ऐश्वर्यदिंद उळिदिरुवुदन्नु नानु कंडिल्ल. आदुदरिंद, क्षीराब्धिय नाथनिगॆ सेवकरागि ऎंदु हेळुत्तारॆ.
+
+वाऴ्न्दार्गळ् वाऴ्न्ददु मा मऴै मॊक्कुळिन् माय्नदु माय्नदु  
+आऴ्नदार् ऎन्रल्लाल् अन्रु मुदल् इन्ररुदिय  
+वाऴ्न्दार्गळ् वाऴ्नदे निर्पर् ऎन्बदिल्लै निर्कुरिल्  
+आऴ्नदार् कडर् पळ्ळि अण्णल् अडियवरामिनो॥
+
+नावु शाश्वतवागि बाळुत्तेवॆ ऎंदु हेळुववरॆल्ला भारियागि सुरियुव मळॆयल्लि जज्जि नाशवागुव नीरिन बुग्गॆगळ हागॆ तात्कालिक! शाश्वतवागि बाळि बंदिरुवुदु ऎन्नुव तत्व सृष्टि शुरुवागि ई दिनद वरॆगू  
+अस्तित्वदल्लिल्ल. आदुदरिंद, आळवाद, हेरळवाद सागरवन्नु तन्न सुप्पत्तिगॆयागि हॊंदिरुव नायकनिगॆ सेवकरागिरि !
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  “सृष्टि कालं नुंडि ई रोजु वरकु, नेनु ए चिरकालमु श्रीमंतुनिगा उन्न ऎवरिनि चूडलेदु. अंदुवल्ल क्षीराब्दि नाथुडिकि दासुनिगा मारंडि” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+वाळ्ंदार्गळ् वाळ्ंददु मा मळै मॊक्कुळिन् माय्‌ंदु माय्‌ंदु  
+आळ्ंदार्  ऎन्ऱल्लल्‌  अन्ऱु मुदल्‌ इन्ऱऱुदिया  
+वाळ्ंदार्गळ्‌ वाळ्ंदे निन्ऱर् ऎन्बदिल्लै निऱ्कुऱिल्‌  
+आळ्ंदार्‌ कडल् पळ्ळि अण्णल् ‌ अडियवरामिनो
+
+तामु जीविस्तुन्नामनि भाविंचे वारु वर्षंलो ऒक बुडग लांटि वारु. अदि मळ्ली मळ्ली पगिलि नाशनं अवुतुंदि; इदि काकुंडा, नित्यमु जीविंचिन वारु सृष्टि आदि नुंडि इप्पटि वरकु ऎव्वरू लेरु; मीरु नित्यजीवनमु पॊंदटानिकि महासमुद्रमु लांटि शय्यपै शयनिंचि उन्न स्वामिकि भक्तुडिगा मारंडि.
+</details>
 </details>
 </details>

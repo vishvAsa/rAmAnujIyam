@@ -1,7 +1,6 @@
 +++
 title = "०३ तिरियुम् कलियुहम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४६ - ०३</summary>
 
 तिरियुम् कलियुगम् नीङ्गित्  
@@ -190,5 +189,131 @@ The glory of the Lord of oceanic hue, like unto water-laden cloud.
 ता॥ चेतनर शीलवन्नॆल्ला व्यत्यासपडिसुव दुष्टवाद कलियुगवु नष्टवागि, दिव्यसूरिगळू कूड ई लोकदल्लि प्रवेशिसि अविच्छिन्नवाद कृतयुगवु बॆळॆयुवन्तॆ माडि, भगवदनुभवदिन्द अपरिच्छिन्नवाद आनन्न समुद्रवु अत्युत्कटवागि प्रवहिसुवन्तॆ-नीलमेघश्यामनाद (सकल कल्याणगुणनिधिताद) नम्म स्वानिय-दासभूतराद भागव तरु ई भूमियमेलॆ अत्यन कोलाहलदिन्द गानमाडुत्त सर्व दिक्कुगळल्लू सञ्चरिसुत्तिदारॆ. आदुदरिन्द नीवॆल्लरू शीघ्रवागि बन्निरि ऎन्दु तात्प 
 512 
 पञ्चम शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the whole samsAram is filled with vaishNavas so that even *ayaravaRum amarargaL* (nithyasUris who are without any shortcoming), can enter and mingle here”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “bhAgavathas who became immersed in the saundharyam (beauty) etc of sarvESvaran who is having a divine form to satisfy his devotees, became well established in all regions to facilitate the engagement of great personalities of this material realm”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiriyum – which changes the qualities of chEthanas upside down  
+kali yugam – kali yugam  
+nIngi – to pass  
+dhEvargaL – sUris (great personalities who have unfailing knowledge etc)  
+thAmum – themselves  
+pugundhu – enter  
+periya – growing/appearing to be a single yugam (so that the yuga sandhi (break) between different yugams is not observable)  
+kidha yugam – krutha yugam  
+paRRi – arrive  
+pErinba veLLam – unlimited ocean of joy which is caused by experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+peruga – to increase more and more  
+kariya – blackish  
+mugil – enjoyable like a cloud  
+vaNNan – having a form  
+emmAn – being my lord  
+kadal vaNNan – in the ocean of infinite qualities of sarvEsvaran’s  
+bUdhangaL – bhAgavathas who are immersed in qualities of such bhagavAn  
+maN mEl – in this earth  
+iriya – to initiate the joyful celebrations  
+pugundhu – enter
+
+(due to such joy)  
+isai – songs  
+pAdi – singing  
+engum – all regions  
+idam koNdana – took over as their residences.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kali yugam, which changes the qualities of chEthanas upside down, passed and krutha yugam arrived without even the yuga sandhi, appearing to be a single yugam, when sUris \[dwellers of SrIvaikuNtam\] themselves enter; in such times, to increase more and more the unlimited ocean of joy which is caused by experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), bhAgavathas who are immersed in  the qualities of sarvESvaran who is having an enjoyable cloud-like blackish form, who is my lord and who is an ocean of infinite qualities, entered in this earth to initiate the joyful celebrations, singing songs and took over all regions as their residences.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thiriyum kali yugam nIngi* – As said in mahAbhAratham mOksha dharmam
+  “*na SruNvanthi pithu: puthrA na snushA na sahOdharA: na bruthyA na
+  kaLathrANi bhavishyathi adharOththaram*” (In kali yugam, son will not
+  obey father’s words, daughter-in-law will not obey mother-in-law’s
+  words, younger brothers will not obey elder brother’s words, servants
+  will not obey the master’s words), kali yugam, where the
+  characteristics of the entities will turn around, ended. Alternative
+  explanation – kali yugam where everything just goes and comes, ended.
+- *dhEvargaL thAmum pugundhu* – indhra et al who are the dhEvathAs of
+  this realm; alternative explanation – nithyasUris who cannot tolerate
+  the odour of even such dhEvas \[like indhra et al\] and would vomit
+  \[on seeing them\]. All such sUris would enter this realm without
+  thinking that “this is samsAram \[material realm\]”.
+- *periya kidha yugam paRRi* – As if there is one long krutha yugam
+  only, without the impact of other yugams such as kali yugam \[In this
+  case, dhEvas are in focus. That is, the dhEvas who are attached to
+  this long kruth yugam\]. Alternative explanation – AppAn explains
+  “This is talking about the krutha yugam at the beginning of
+  \[brahmA’s\] creation \[where sUris can enter\]”.
+- *pErinba veLLam peruga* – To have the flood of joy, which is explained
+  in thiruvAimozhi 10.9.11 “*andhamil pERinba*” (endless great joy),
+  right here.
+- *periya kidha yugam paRRip pErinba veLLam peruga* – The flood of great
+  joy increased starting with the first krutha yugam concealing the
+  defects of the periods \[other yugams\] in between.
+- *paRRi* – \[The period\] arrived to end kali yugam. Or, to say that,
+  \[the period\] arrived to start krutha yugam. \[Overall, paRRi is
+  explained in three ways – “those who hold on to”, “starting” and
+  “arriving”\]
+- *kariya* … – Like
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  captivated me with his form which is explained in SrI rAmAyaNam
+  ayOdhyA kANdam 83.8 “*mEgaSyAmam*” (blackish cloud), those
+  SrIvaishNavas who are captivated by his invigorating form.
+- *maN mEl iriyap pugundhu* – In nithya vibhUthi (paramapadham –
+  spiritual realm), they \[nithyasUris\] roam around with great
+  celebrations. \[Similarly\] entered in this samsAram with great
+  celebrations.
+- *isai pAdi* – Singing due to the joy which came about after enjoying
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *engum idam koNdanavE* – Had all regions as their abodes. The
+  disciples and subsequent disciples \[of such bhAgavathas\] pervaded
+  everywhere so that there is no space for bAhyas (those who reject
+  vEdhas) and kudhrushtis (those who misinterpret vEdhas). As said in
+  SrI rAmAyaNam yudhdha kANdam 41.97 “*prakAram vAnarIkrutham*” (The
+  rAkshasas saw the fort which was surrendered by monkeys, to be made of
+  monkeys).
+</details>
 </details>
 </details>

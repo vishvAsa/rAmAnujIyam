@@ -1,7 +1,6 @@
 +++
 title = "०७ तिडविशुम्बॆरिवळि नीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२७९७ - ०७</summary>
 
 तिड+++(=दृढ)+++-विशुम्ब्+++(=ख)+++-ऎरि-वळि+++(=वायु)+++-नीर्-निलम्+++(=भू)+++ इवैमिशै,  
@@ -286,5 +285,250 @@ Nammāḻvār, by cheerfully thinking to deal with the śarīrātmabhāva at lat
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The preceding stanzas, which declare that God is all-in-all, might smack of monistic philosophy, making it out that God is the one and only entity from whom all things emanated, which are thus merely His manifestations. Now it is clarified that the Lord is apart from the non-sentient things and sentient beings and enters them all as ‘Antaryāmin’ (Internal Controller), like unto the soul inside the body, an enunciation based on no less than the authority of the scintillating Vedas. (*Herein lies the key to the Viśiṣṭādvaita philosophy*).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तिटविचुम्पॆरिवळि नीर्निलम् इवैमिचै  
+पटर्पॊरुळ् मुऴुवतुमाय् अवै अवैतॊऱुम्  
+उटल्मिचै उयिरॆऩक् करन्तॆङ्कुम् परन्तुळऩ्  
+चुटर्मिकु चुरुतियुळ् इवैयुण्ट चुरऩे.  
+
+tiDa viSumbu eri vaLi nIr nilam ivai miSaip paDar poruL muzhuvadumAi avai avai toRum uDal misai uyir enak karandu e'ngum paranduLan SuDar migu SurutiyuL ivai uNDa SuranE.
+
+SuDar migu SurutiyuL uLan, tiDa viSumbu, eri, vaLi, nIr, nilam ivai misai paDar poruL muzhuvadumAi, avai avai toRum uDal misai uyir ena e'ngum karandu, ivai uNDa SuranE.
+
+vaiSva rUpyAt - One who has the whole Universe as His body. viSvam refers to 'world', and rUpam means 'body'. In this pASuram, AzhvAr points out that the relationship between BhagavAn and everything else is that of SarIri-SarIra bhAvam - the Soul-body relationship, with Him being the Controller. It is not one of aikyatvam or identity between Him and the rest, as the ku-dRshTi-s would like us to believe.
+
+Some people try to interpret AzhvAr's words in the previous three pASuram-s as declaring identity between Him and the jIva-s. For instance, pASuram 1.1.4 states: "nAm avan ivan uvan- Ay ninRa avarE" - All the things in this Universe are none but Him". Even though antaryAmitvam is what is indicated here, some [[P69]] ill-informed people argue that the world and BhagavAn are identical. AzhvAr clarifies in the current pASuram that all things have a body-soul relationship to Him, with BhagavAn being the soul of everything, and everything being part of His body - avai avai toRum uDal miSai uyir enak karandu e'ngum paranduLan - He is hidden as the soul in the bodies of everything, and exists everywhere inside and out. Just as the jIva-s have their own bodies, BhagavAn has everything as His body, and He is the Soul of everything.
+
+The soul controls the body, and the body is purely at the command and service of the soul. Thus, the guNa of His being viSva-rUpan and everything else being His body, goes to support His paratvam over everything.
+
+tirukkurugaip pirAn piLLAn in his ARAyirappaDi vyAkhyAnam gives close to 60 supports from the Sruti, smRti-s, purANa-s, itihAsa-s etc., that echo the thought conveyed in this pASuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+Note: In this pAsuram, pancha bhUthams (five elements – AkAsam/ether, vAyu/air, agni/fire, jalam/water, bhUmi/earth) are explained as the raw-material for the variegated material manifestation. As part of srushti (creation), [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) creates up to pancha bhUthams himself and subsequently gives control to brahmA and others to proceed with the variegated creation. Similarly as part of praLayam (annihilation), he lets rudhran, agni et al to do the initial annihilation and he finally consumes them as well.
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+In the previous 3 pAsurams, it is established that the svarUpam (true nature), sthithi (existence) and pravruththi (actions) of jagath (material realm) are all under the full control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) through [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan"). In this pAsuram, it is explained that this [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan") is bound by the sarIra-[Athma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bhAvam of jagath and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) – that the entire realm (consisting of [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)) is the body and 
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the [antharyAmi](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) of everything.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+After explaining the total control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) over the nature, existence and actions through [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan") and [vaiyadhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.5 – avaravar thamathamathu") in the previous pAsurams, the sarIra-sarIri bhAva sambandham (the body – soul relationship) between the material realm and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is explained here. It is also explained that “since the material realm is totally under the control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), it is his body” as the body is fully controlled by the in-dwelling soul.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+Next, this [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan") is explained as bound by the body-soul relationship between the material realm and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+Previously [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explained [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan") to explain it further in this pAsuram. The result of such [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan") is sarIra-[Athma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bhAvam (body-soul aspect of the material realm and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)). It can also be said that the [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan") is bound by the sarIra-[Athma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bhAvam principle.
+
+It is explained in chAndhOgya upanishath “*anEna jIvEna AthmanAnupravisya nAmarUpE vyAkaravANi*”  (I enter into all matter through [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s to give them distinct names/forms which signify creation). Instead of being like a clay pot which is just made of clay, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) stays as the [antharyAmi](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) of all entities and controls those entities fully just like an [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul) stays as the dhAraka (protector), niyAmaka (one who controls) and sEshi (the master). It is explained that this sarIra-[Athma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bhAvam is the driving force for the previously explained [sAmAnAdhikaraNyam](https://granthams.koyil.org/readers-guide-english/ "thiruvAimozhi – 1.1.4 – nAm avan"). When it is is said that “dhEvadhaththa is standing on a tree”, there is no sarIra-[Athma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bhAvam (but when it is said that “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is everything”, there is sarIra-[Athma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bhAvam – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and everything is his body).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thidam – dhruda (more established – long lasting) – since AkAsa stays for a little longer than other elements in manifested state, it is explained as “established”  
+visumbu – AkAsam – ether  
+eri – agni – fire  
+vaLi – vAyu – air  
+nIr – jalam – water  
+nilam – bhUmi – earth  
+ivai misai – having them as the source  
+padar – pervaded  
+poruL muzhuvadhum – all worldly elements (matter)  
+Ay – being the upAdhAnam (raw-material)  
+udal-misai – in the body  
+uyir ena – like an [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) pervading the body  
+karandhu – hidden/concealed  
+engum parandhu – thus being pervaded everywhere  
+sudar – radiant due to being svatha:prAmANyam (self-evident)  
+migu – abundant  
+surudhiyuL – in sruthi (which is heard)  
+uLan – being the essence  
+ivai uNda – one who consumed everything during samhAram as explained in brahma sUthram 1.2.9 “*aththA charAchara grahaNAth*”  
+suran – One who is identified by the word “dhEva” (lord) as explained in subhAla upanishath “*thama: parE dhEva EkI bhavathi*” (thamas (mUla prakruthi-matter) merges into [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the supreme lord who becomes (creates) all of the material realm having first created the strong ether, fire, air, water and earth as the source and pervades all of them. He is pervading in everything similar to [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is pervading in the body. Not only that, he is present inside and outside of everything. He is the main object of the most radiant vEdham, Such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) consumes everything during praLayam and is glorified as “sura” (God).
+
+After AkAsam, agni is listed instead of vAyu (as done normally) by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). This is because in thathriya upanishath AkAsam is given importance in “*Athmana AkAsa sambhUtha:*” (From brahmam, ether came into existence) and in chAndhOgya upanishath agni is given importance in “*thaththEjOsrujatha*” (in the beginning, being alone, brahmam created fire). From this it is clear that srushti (creation), samhAram (annihilation) and antharAthmathvam (being antharAthmA) are all under the full control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) pervades everywhere and controls all entities just like the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) controls the body. Thus being totally distinct from achit and three types of [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (nithya – eternally free, muktha – liberated, badhdha – bound), being free from all blemishes and full of all auspiciousness, being the one who creates, sustains and annihilates the whole of material realm as a sport, being the antharAthmA of everything (other than him), being not affected by the defects of [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) since he is not bound by any karmA is explained as the supreme lord in detail through vEdham. vEdham is blemishless due to its not being created by any individual, is understood through smruthi, ithihAsams and purANams and is unrefuted, radiant and authentic pramANam (source of knowledge). piLLAn lists over 30 pramANams from vEdham, upanishath, bhagavath gIthA etc to establish this principle. With this, philosophies of lOkAyatha (chAruvAka), mAyAvAdha, bhAskarIya, yAdhava prakAsa etc, which are contrary to vEdham, are refuted.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *thida visumbu* – thidam (dhrudam) indicates long lasting. This
+  adjective can be given to all five elements, since they remain a
+  little longer than the variegated material manifestation. Otherwise,
+  it can be said only of AkAsam – which is created first even among the
+  five elements and consumed in the end – so even among the five
+  elements, AkAsam is more long lasting. This is also indicated to
+  refute lOkAyatha philosophy which accepts only 4 elements (except
+  ether).
+- *ivaimisai padar poruL muzhuvadhumAy* – Having these five elements as
+  cause and the variegated manifestation as the effect. Here “*Ay*” 
+  (become) should be understood as “*Akki*” (created).
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  uses the term “*Ay*” due to his familiarity in vEdham (thaiththirIya
+  upanishath) which says “bahusyAm” (he became many). This is how
+  vaidhikas establish their philosophy through vEdham.
+- *avai avai thoRum* – Unlike many pillars which support a ceiling
+  (where the pillars are separate from the ceiling),
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  pervades all entities like its said in “*jAthi vyakthithORum
+  parisamApya varthikkumApOlE*” (the category of an entity pervades all
+  through the entity – here jAthi indicates – dhEva (godly), manushya
+  (human), thiryak (animal), sthAvara (plant). If there is a human,
+  humanness will pervade each human fully in all the parts of the human
+  as well. Similarly,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  pervades all entities everywhere).
+- *udalmisai uyirena* – Similar to
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  being the protector, controller, master of the body,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the protector, controller, master of everything. (Note: Its
+  important to also understand the distinction between AthmA pervading
+  body which happens through gyAnam (knowledge) and bhagavAn pervading
+  everything through svarUpam (himself existing in every thing)).
+- *engum karandhu* – Even though he is all pervading, the pervaded
+  entities may not know him since he is hidden inside them. He is spread
+  inside and outside – everywhere.
+- *uLan sudarmigu surudhiyuL* – Such
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  is explained in detail in vEdham which is apaurushEyam (not created by
+  an individual) and nirdhOsham (flawless).
+- *sudarmigu* – It is so radiant and cannot be discarded through
+  arguments as in the case of prathyaksham (perception) and anumAnam
+  (inference).
+- *suruthi* – sruthi – that which is continually taught orally through
+  generations. With this, all principles which are explained starting
+  with the [first
+  pAsuram](https://divyaprabandham.koyil.org/?p=1877 "thiruvAimozhi – 1.1 – uyarvaRa")
+  until now, are based on the flawless vEdham.
+- *ivaiyuNda suran* – one who consumed (annihilated) everything (in the
+  material realm). Previously creation was attributed to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  If annihilation were attributed to some one else, that will minimize
+  the glory of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  So,
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  establishes that samhAram is also under the control of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- Important aspects in this pAsuram
+  - Through “*ivayiyuNda suran*“,
+    [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+    refutes the kudhrushtis (ones who misinterpret vEdham) who say
+    srushti/samhAram are conducted (independently) by other dhEvathAs.
+  - Through “*thida visumbu*“,
+    [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+    refutes lOkAyathas (chAruvAka who dont accept vEdham as pramANam)
+    who do not accept AkAsam as an element and only accept 4 elements.
+  - Through “*udal misai uyir*“,
+    [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+    refutes adhvaithis who consider everything is one (as it is
+    established that
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    controls all different entities).
+  - Through “*sudarmigu surudhiyuL*“,
+    [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+    acknowledges [srIman
+    nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
+    parathvam (supremacy), lakshmIsambandham (relationship with [srI
+    mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))
+    etc which are explained in purusha sUktham etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. This sAmAnAdhikaraNyam is explained as bound by the body-soul relationship between the material realm and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+*thidavisumbu eri vaLi nIr nilam ivai misai*  
+*padarporuL muzhuvadhumAy avai avai thoRum*  
+*udanmisai uyir enak karandhengum parandhuLan*  
+*sudarmigu surudhiyuL ivai uNda suranE*
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the supreme lord who becomes (creates) all of the material realm having first created the strong ether, fire, air, water and earth as the source and pervades all of them. He pervades everything similar to [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) 
+pervading the body. Not only that, he is present inside and outside of everything. He is the main object of the most radiant vEdham. Such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) consumes everything during praLayam and is glorified as “sura” (God).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सातवाँ पासुरम :  प्रकृति और भगवान के बीच शरीर और आत्मा के रिश्ते के रूप में यह सामानाधिकरण्यम समझाया गया है।  
+
+*तिडविसुंबु एरि वळि नीर निलम इवै मिसै *
+
+*पडरपोरुळ मुळुवदुमाय अवै अवै तोरुम *
+
+*उडनमिसै उयिर एनक् करंदेंगुम परंदुळन *
+
+*सुडर्मिगु सुरुदियुळ इवै उंड सुरने *
+
+भगवान परमात्मा हैं जो प्रकृति मंडल (सृष्टिकर्ता) बन जातें हैं ; पहले अग्नि, जल, आकाश , वायु, पृथ्वी को आधार के रूप में सृष्टि कर, उन्मे व्याप्त हो जाते हैं। भगवान सर्वत्र व्याप्त होते हैं जैसे आत्मा शरीर में व्याप्त होती हैं। वें सर्वत्र के भीतर और बाहर उपस्थित हैं। वें उज्जवल वेदों के लक्ष्य हैं। ये एम्पेरुमान प्रळय काल में सर्वत्र की भोग करतें हैं, और “सुरा” (भगवान) कहलातें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। इन्द सामाऩादिगरण्यम्, सरीरात्मबाव सम्बन्दत्तै अडिप्पडैयागक् कॊण्डदु ऎऩ्गिऱार्।
+
+*तिडविसुम्बु ऎरि वळि नीर् निलम्  इवै मिसै*  
+*पडर्बॊरुळ् मुऴुवदुमाय् अवैयवै तॊऱुम्*  
+*उडल्मिसै उयिर् ऎऩक् करन्दॆङ्गुम् परन्दुळऩ्*  
+*सुडर्मिगु सुरुदियुळ्  इवै उण्ड सुरऩे*
+
+निलैयाग निऱ्कुम् आगासमुम् अक्ऩियुम् वायुवुम् नीरुम् पूमियुम्, इवैगळै इरुप्पिडमागक् कॊण्डु परन्द ऎल्लाप् पॊरुळ्गळुम् ताऩ् ऎऩ्ऱु सॊल्लुम्बडि अवैगळुक्कु उबादाऩ कारणमाय्, अवै ऎल्लावऱ्ऱिलुम् सरीरत्तिल् आत्मा व्याबित्तु इरुप्पदैप् पोले, मऱैन्दु व्याबित्तु इरुक्किऱाऩ्। ऒळि मिगुन्दु इरुक्कुम् वेदत्तिऩ् उट्पॊरुळागत् तोऱ्ऱुबवऩ् प्रळयम् वरुम्बॊऴुदु इवै ऎल्लावऱ्ऱैयुम् विऴुङ्गिय “सुरऩ्” (तेवऩ्).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**७.पासुरम्- **ई पासुरदल्लि आऴ्वार् भगवंतनिगॆ वस्तु लोकक्कू इरुव शरीरात्म संबंधदल्लि सामानाधिकरण्य बद्धवागिदॆ ऎंदु विवरिसुत्तारॆ.  
+  
+**तिड विसुंबॆरि वळि नीर् निलम् इवै मिसै  
+पडर् पॊरुळ् मुऴुवदुमाय् अवै अवै दॊरुम्  
+उडन् मिसै उयिर् ऎन करंदॆंगुम् परंदुळन्  
+सुडर् मिगु सुरुदियुळ् इवै उंड सुरने!  **
+  
+बलवाद अग्नि, वायु, जल, पृथ्वि मत्तु निर्मलवाद आकाशवन्नु सृष्टिसि ई वस्तु लोकवन्नु सृष्टिसि, आत्म हेगॆ शरीरवन्नु प्रवेशिसुत्तदॆयो, हागॆ ऎल्ला अस्तित्वगळन्नू प्रवेशिसिद्दानॆ आ सर्वोच्च नायकनाद ऎंपॆरुमान्. अवनु ऎल्ला अस्तित्वगळ ऒळगू हागु हॊरगू व्यापिसिद्दानॆ.प्रकाशमानवाद वेदगळ मूल अस्तित्व अवने! प्रळय कालदल्लि सकलवन्नू तन्नॊळगॆ कॊंडु ‘सुर’ ऎंदु वैभवीकरिसल्पडुत्तानॆ ऎंपॆरुमान्!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** भौतिक प्रपंचमु मरियु भगवान् मध्य शरीर – आत्म संबंध बंधननु सामानाधिकरण्यं अनि विवरिस्तारु.  
+
+तिड विशुम्बॆरि वळि नीर्‌ निलं इवै मिशै  
+पडर्‌ पॊरुळ्‌ मुळुवदुमाय् अवै आवै दॊऱुं  
+उडल्मिशै उयिर्‌ ऎन क्करंदॆंगुं परंदुळन्  
+शुडर्‌ मिगु शुरुदियुळ् इवै युंड शुरने
+
+महोन्नतुडैन भगवानुडु सृष्थि आरंभमुलो मूल तत्वालुगा मॊदट भूमि, आकाशमु, अग्नि, वायुवु, नीरुनि  सृष्टिंचि अंतटा व्यापिंचाडु. आत्म ई शरीरान्नि व्यापिंचि नट्लुगा अतडु अंतटा व्यापिस्तारु. अंते कादु, अतडु अन्निंटि लोपल वॆलुपल कूडा उंटाडु. अतडु दिव्य तेजोमयमैन वेदमुकि मूलाधारमु. इटुवंटि ऎंबॆरुमान् प्रळय कालमुलो अन्निंटिनी तनलोकि तीसुकॊनि “सुर” (देवुडु) गा कीर्तिंपबड्डाडु.
+</details>
 </details>
 </details>

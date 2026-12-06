@@ -1,7 +1,6 @@
 +++
 title = "०५ वेण्डित्तेवरिरक्क वन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८० - ०५</summary>
 
 वेण्डि तेव रिरक्क वन्दु  
@@ -194,5 +193,147 @@ Is there for me any want that needs to be allayed?
 
 ता॥ देवतॆगळु प्रार्थिसलु तन्न इच्छॆयिन्द बन्दु अवतरिसि दुदू, आगले देवकियु ऎत्तिकॊण्डु मॊरॆयिडलु आ रात्रियल्ले गोकुलदॊळु प्रवेशिसिदुदू, अल्लि कंसन दृष्टियिल्लदन्तॆ बॆळॆदु, कंसनु नाशहॊन्दुवन्तॆ वञ्चनॆ माडिदुदू इवुगळन्नॆल्ला नानु 
 बायिन्द हेळुवष्टु भाग्यशालियादॆनु. ननगॆ यावुदु विरोधि यागिरुवुदु ? (यावुदू इल्लवष्टॆ !)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After mercifully incarnating as krishNa, he grew up without the knowledge of kamsa and killed him; for me who got to enjoy this today, is there any poverty? Also explained as “is there any match for me?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+dhEvar – dhEvas (celestial beings)  
+irakka – prayed  
+vENdi – out of own desire  
+vandhu – descended (from kshIrArNavam (milk ocean))  
+piRandhadhum – the way he incarnated;  
+anRu – on that same day  
+annai – mother dhEvaki who gave birth to him  
+pUNdu – (out of fear towards kamsa) lifted him up and embraced him  
+pulamba – cried out  
+vIngu – abundance  
+iruLvAy – in darkness  
+pOy – went  
+angu – in a place which was under the reign of kamsa  
+Or – distinguished (to hide him and raise him, without fear towards kamsa)  
+Ayk kulam – in cowherd clan  
+pukkadhum – the way he entered;  
+kANdal – the sight of such kamsa  
+inRi – not to have  
+vaLarndhu – grow up  
+kanjan – kamsa  
+thunja – to finish  
+vanjam – mischief  
+seydhadhum – did  
+INdu – from here  
+nAn – I  
+alaRRa – to speak out  
+peRREn – got;  
+enakku – for me  
+enna – what  
+igal – hurdle  
+uLadhu – is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+dhEvas prayed and [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) descended out of his own desire and incarnated; on that same day, when mother dhEvaki who gave birth to him, cried out, lifted him up and embraced him,  he went into abundant darkness and entered into the distinguished cowherd clan, in a place which was under the reign of kamsa; he grew up hiding from the sight of kamsa to finish him through mischief; I got to speak out about all these from here; what hurdle is there from me? If there is any hurdle, it will meet the same end as that of kamsa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vENdith thEvar irakka vandhu piRandhadhum* – It should be read as
+  “*dhEvar irakka vENdi vandhu piRandhadhum*” (As the dhEvas prayed, he
+  incarnated willingly). dhEvas with great anguish went and prayed to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  “Without understanding our own strengths and weaknesses, we gave boons
+  to a person to uplift him; but now our residences have been attacked”.
+  And he became desirous to be fathered by some one and took birth as
+  said in SrI rAmAyaNam bAla kANdam 15.30.1 and 15.30.2 “*pitharam
+  rOchayAmAsa*” (he desired to have dhaSaratha as his father). It is as
+  said in [SrI bhagavath gIthA
+  4.6](http://githa.koyil.org/index.php/4-6/) “*Athma mAyayA*” (by my
+  will); this means “*AthmEchchayA*” (by my own desire); nigaNdu
+  (dictionary) “*mAyA vayunam gyAnam*” (mAyA, vayunam, gyAnam are
+  synonyms and they all mean emperumAn’s amazing ability).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is anguished
+  by the act of emperumAn taking birth, without considering the
+  \[inferior\] state of those who pray for his incarnation and without
+  considering his own \[superior\] state. He would fulfil the desire of
+  his devotee by assuming the form of a mendicant, would not hesitate to
+  do anything for such devotees when he takes birth.
+- *piRandhum vIngiruLvAy* – As said in SrIvishNu purANam 5.3.7 “*madhya
+  rAthrE akilAdhArE jAyamAnE janArdhanE*” (the supporter of all worlds,
+  appeared at midnight), piLLai uRangA villi dhAsar used to say “krishNa
+  was caught without knowing the dangers, fear for kamsa was well
+  present, and it was due to the darkness, we all survived \[krishNa
+  survived, so, we his dependents also survived\]! So, let us surrender
+  to this darkness”. The same fear which was like death for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) \[due to
+  separation from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
+  is now relishable \[as it was the darkness which saved krishNa\]. This
+  can also be read as “*vIngiruLvAy pUNdu anRannai pulambap pOy*“; as
+  said in periyAzhwAr thirumozhi 5.3.1 “*makkaL aRuvaraik kallidai mOdha
+  izhandhavaL*” (One who lost her six children by kamsa’s hitting them
+  on rock), she lost her children one after other, as soon as giving
+  birth to them, thinking “I may lose this child as well” and started
+  crying, holding on to his feet. While out of motherly love she cried
+  like that, since he was not nursed by her until then, he left her
+  \[and went to gOkulam\]. *vIngiruL* – growing darkness.
+- *angu Or Aykkulam pukkadhum* – In that situation, there he found a
+  place to grow up, which gives refuge to the fearful!
+- *Aykkulam* – Those who don’t fear thinking “kamsa is harmful”. They
+  will say “if he lives along peacefully with the citizens, we will let
+  him live, otherwise we will kill him with the plough”.
+- *kANdal inRi vaLarndhu* – How amazing that he grew up hiding from
+  kamsa and his harmful associates!
+- *kanjanaith thunja vanjam seydhadhum* – As soon as SrI nAradha
+  bhagavAn informed, krishNa went immediately without any delay and
+  finished kamsa and his mischievous thoughts. Unlike SrI rAmAvathAram
+  where SrI rAma fought righteous war only, krishNa killed kamsa through
+  mischievous ways.
+- *INdu nAn alaRRap peRREn* – Unlike mother dhEvaki who suffered being
+  present at the same time as that of kamsa, now I am able to enjoy
+  without any fear.
+- *enakku enna igal uLadhE* – After kamsa is destroyed, do I have any
+  other enemies? igal – enemy. Also said as
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “for
+  me who enjoyed today how he killed kamsa, there is no grief”.
+</details>
 </details>
 </details>

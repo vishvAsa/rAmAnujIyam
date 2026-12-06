@@ -1,7 +1,6 @@
 +++
 title = "०९ नाडाद मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३२ - ०९</summary>
 
 नाडाद मलर्नाडि नाळ्दोऱुम् नारणन्दऩ्,  
@@ -297,5 +296,138 @@ As pointed out in the previous stanza, when the Parāṅkuśa Nāyakī of Nammā
 > an end to this insipid and futile existence”.
 
 \(ii\) The wind is the chief sustainer of life and appropriately symbolises the Ācārya (Preceptor).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+नाटात मलर्नाटि नाळ्तोऱुम् नारणऩ् तऩ्  
+वाटात मलरटिक्कीऴ् वैक्कवे वकुक्किऩ्ऱु  
+वीटाटि वीऱ्ऱिरुत्तल् विऩैयऱ्ऱतु ऎऩ् चॆय्वतो  
+ऊटाटु पऩिवाटाय्! उरैत्तीराय् ऎऩतुटले.  
+
+nADAda malar nADi nAL torum nAraNan tan vADAda malar aDik-kIzh vaikkavE vagukkinRu vIDADi vIRRirundu vinai aRRadu en SeivadO- UDADu pani vADAi! Uraittu IrAi en uDalE.
+
+UDu ADu pani vADAi! nAL tORum nADAda malar nADi nAraNan tan vADAda malar aDik kIzh vaikkavE vagukkiRu, vIDu Adi vIRRiruttal vinai aRRadu en SeivadO- uraittu en uDal IrAi - Oh cool breeze with a sweet fragrance who keeps roaming the space between me and my Lord! Instead of using my body and mind to worship Him through flowers such as j~nAnam, tapas, etc., I have ascended the throne of non-performance of devoted kai'nkaryam to Him because I am separated from Him; I do not know where else this sin of mine will lead me to. If your informing Him of my plight does not evoke His forgiveness for me, then you might as well shatter this body of mine into pieces. [[P123]] svAmi DeSikan stresses BhagavAn's relationship to us in multiple ways as another cause for His kshamA - nAnA bandhaih - nAraNan tan - mAtA pitA bhrAtA ityAdigaLin paDiyE sarva vidha sambandhattai uDaittAgaiyAlum - Because He is associated with us as our Mother, Father, Brother, and all else. In subAlopanishad, we have - mAtA pitA bhrAtA nivAsah SaraNam suhRt gatih nArAyaNah (subAlopanishad 6) - NArAyaNa is the Mother, Father, Brother, Abode, Refuge, Friend, and the Final goal. He puts up with our excesses just as our own father and mother put up with our mistakes. SrI UV explains this through the words - "kAraNattva, svAmittva, AdhArattva, niyantRttva, upAyattva AdigaLAna pala bandha'ngaLAl pizhai porukkum" - He who forgives our sins because He is our Cause, our Lord, our Support, our Controller, the means to attain Him, etc. SrI PBA refers us to tiruma'ngai AzhvAr's pASuram, describing the various relationships we have with the Lord - "empirAn entai ennuDai SuRRam, enakku araSu, ennuDai vANAL" (periya tirumozhi 1.1.6) - "My Lord, my Father, my relative, my king, my entire life".
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requests the cool wind: after informing emperumAn “Can you let your subservient person die down like this?” if he still ignores me, you should surely put me to my end.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) looks at the cool wind which returns from emperumAn to finish her unlike previous occasions and tells it “After informing him who is naturally related to me, you can come and harm me”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+Similar to [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram – When [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) was thinking as in (the [previous pAsuram](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-8-niyalaiye-sirupuvay/ "thiruvAimozhi – 1.4.8 – nIyalaiyE siRupUvAy")) “*sAyalodu maNi mAmai thaLarnthEn nAn*” (I have become tired losing my colour, lustre etc), a cool wind touches her body. Seeing its nature, she thought that there is something to it, just like thArai said “sugrIva was struggling till a little while ago being beaten up by vAli – but the same sugrIva has returned with a great roar – there must be something to it (i.e., having the support of srI rAma))”. When a king sends his servants to torture those who disobey (or defame) the king, those persons may try to give some wealth etc to the servants to avoid the torture. In the same way [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) tells the cool wind “you go and inform him about my plight and if he does not care about my offerings, then you can return to put me to my end”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Udu – In between (emperumAn and me)  
+Adu – occurring/travelling  
+pani vAdAy – Oh cool wind!  
+nAdAdha – rare (difficult to find)  
+malar – flowers  
+nAdi – seek out  
+nAL thORum – daily  
+nAraNan than – unto nArAyaNa (who has eternal relationship with everyone as master)  
+vAdAdha malar adik kIzh – unto the fresh lotus feet of emperumAn  
+vaikkavE – on offering  
+vagukkinRu – engaging (the senses)  
+vIdu – in separation  
+Adi – occurring  
+vIRRiruththal – being alone  
+vinai aRRadhu – unfortunate situation  
+en seyvadhO – what is the result of it?  
+uraiththu – telling him (and if he gives unfavourable answer)  
+enadhu udal – my body  
+IrAy – kill it so it does not exist
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh cool wind which is travelling in between emperumAn and me! While I should be offering rare flowers unto his lotus feet daily and engaging my senses in the same, my unfortunate situation is such that I am living alone in separation from him. After informing this to him and if you do not get positive feedback, please  finish my body. *vIdu* here means separation. From this, we can understand that if the AchArya is harmful to us due to some reason, he is still worshippable by us since he is the one who will deliver us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nAdAdha malar nAdi* – Some say this (flower) relates to “*Athma
+  pushpam*” (the flower of
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which has certain auspicious qualities). Instead of that, nanjIyar
+  explains this as highlighted in thiruvAimozhi 4.7.8 “*eNdhisaiyum uLLa
+  pUk koNdu*” (bringing flowers from eight directions) – bringing
+  flowers which are rare to find.
+- *nAL thORum* – Without any break. For the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  whose true nature (of servitude) is established by kinchithkAram (a
+  little service), break in such service is an obstacle.
+- *nAraNan* – One who is
+  [sarvaswAmy](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  (master of all) who deserves to be served always
+- *vAdAdha malar adik kIzh* – unto the lotus feet which look like fresh
+  flowers. Even while being separated (in suffering), the lotus feet are
+  so relishable and thus cannot be given up.
+- *vaikkavE* – to keep*  *
+- *vagukkinRu* – present for that only. Just as it is explained in srI
+  rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (sumithrai
+  says to lakshmaNa – “you are created to accompany (and serve) srI rAma
+  in the forest”. Similarly, the purpose of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
+  existence is to serve the most appropriate/deserving, easily
+  approachable and ever relishable lotus feet of emperumAn.
+- *vIdu Adi vIRRiruththal vinai aRRadhu en seyvadhO* – Just like
+  sEshabhUtha’s
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)/servitor)
+  true nature is established by rendering service, sEshi’s
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)/master)
+  true nature is established by accepting such service. *vIdu* –
+  leaving/separating. *vIRRiruththal* – being seated comfortably (in
+  separation). *vinai aRukkai* – terminating my good fortunes.  Two
+  explanations are given:
+  - Instead of accepting my service, he is enjoying in separation from
+    me. What can I do seeing this act of his?
+  - Being separated from him and also being given up by my relatives
+    (and thus separated from them too), what can I do?
+- *UdAdu pani vAdAy* – Just like a servant/messenger will convey
+  messages between two persons, the cool wind is travelling back and
+  forth between me and emperumAn. Also explained as: *Udu* – inside,
+  *Adugai* – travelling. Reaching up to the inner quarters of emperumAn
+  or you who were near us during the times we were together.
+- *uraiththu* – When you tell him “this [parAngusa
+  nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/)
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  is born only to serve you eternally”, if he says “I don’t even want
+  the kainkaryam from her”, you return and put an end to my body which
+  cannot bear the separation from him.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ मारिमऱाद तण्णम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७७ - ११</summary>
 
 मारि माऱाद तण्णम्मलै  
@@ -314,5 +313,142 @@ Cool and lovely, with continual rain, to get rid of all sins.
 \(ii\) The text, as in the original, is misconstrued by some as placing the Divine Mother on a par with the Lord, in regard to the grant of ‘Mokṣa’. Hers is only a recommendatory role and she can only be instrumental in our attaining Mokṣa at the hands of the Lord whose indivisible and inalienable prerogative is ‘*Mokṣa pradatva*’ (grant of Mokṣa). The following is the elucidation of Śrīmān Nigamānta Deśika, in his commentary on Saint Yāmuna’s Catuś Ślokī’ in regard to this point. “It is the sole prerogative of the Lord to reward or punish the subjects, in the light of their ‘Karma’, the good and bad deeds. The Merciful Mother, however, makes admirable use of her position and privilege and gets the reward magnified and the punishment minimised through her good offices.”
 
 The chanters of this decad are thus quite safe under the apron of the Divine Mother, the sure deliverer of the goods.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is engrossed in this great quality “*namakkum pUvin misai nangaikkum*” (for us and [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), feels joyful that she got the company of nammAzhwAr who understood and mercifully explained this quality \[to others\], removes all the sufferings of those who learned this decad which reveals this quality considering such act as her responsibility and protects them.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr explains as the result of this decad – just by engaging in this decad, lakshmi will eliminate all sins that are hurdles, by her merciful glance.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the end – AzhwAr says ” [periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) will consider those who learned this decad as her dependents and eliminate all their sufferings”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAri mARAdha – due to non-stop rains  
+thaN – cool  
+am – attractive  
+vEnkatam – having the divine name thiruvEnkatam  
+malai – in thirumalai
+
+(Having Seela guNam (simplicity) to present himself to inferior people)  
+aNNalai – natural lord  
+vAri mARAdha – having abundance of water (for services at his divine feet etc)  
+paim pUm pozhil – attractive gardens with abundance of flowers  
+sUzh – surrounded by  
+kurugUr nagar – in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+kAri – having the relationship with kAri (who is his father)  
+mARan – having the family name of mARan  
+satakOpan – nammAzhwAr  
+sol – mercifully spoke  
+Ayiraththu – in the thousand pAsurams  
+ippaththAl – through this decad  
+vEri mARAdha – having continuous flow of honey  
+pU mEl – in the lotus flower  
+iruppAL – [lakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who eternally resides  
+vinai – all sins (which are hurdles for enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+thIrkkum – eliminate (by her divine glance)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is in thirumalai which has the divine name thiruvEnkatam, which is attractive and cool due to non-stop rains; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is having relationship with kAri (his father) and has the family name “mARan”, residing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), which is surrounded by attractive gardens with abundance of flowers and water, mercifully spoke about such emperumAn in this decad among the thousand pAsurams; through \[learning/practicing\] this decad, lakshmi who eternally resides in the lotus flower which has continuous flow of honey, will eliminate all sins.
+
+Implies that – when she kindly glances at some one, emperumAn’s aparAdha sahathvam (tolerating the faults in such person) is inevitable.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAri* … – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  praised
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is having thirumalai which is cool and attractive since it is
+  always raining. As it is said in thiruviruththam 50 “*viNmudhal
+  nAyagan nILmudi veNmuththa vAsigaiththAy maN mudhal sErvuRRu aruvi
+  seyyA niRkum malai*” (The thirumalai which has waterfalls starting
+  from the peak regions flowing down to the foothills which resemble
+  white pearl garland decorating the divine crown of paramapadhanAthan),
+  it appears attractive with flowing water. Since AzhwAr glorified
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  Seelam (simplicity) of showing preferential treatment towards nithya
+  samsAris (eternally bound souls) even ahead of the ever inseparable
+  [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), he
+  is glorifying thiruvEnkatamudaiyAn (SrInivAsan) who is the ultimate
+  manifestation of such simplicity.
+- *vAri* … – As the rain never stops in thirumalai, thirunagari is also
+  always with water, since thirumalai is the origin for thirunagari
+  (like rain water in the mountain being the source of flowing water).
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is
+  surrounded by beautiful attractive garden.
+- *kARimARan* … – To avoid any doubts/misgivings in the explained
+  principles, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  is explaining the trustworthy nature of himself.
+- *vEri* … – It is explained that [periya
+  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) will
+  bestow the benefits for those who learn this decad. Since rain never
+  stops in thirumalai, water never recedes in thirunagari. Since it is a
+  perennial pond, honey never stops flowing in
+  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
+  seat, that is the lotus flower. Why should pirAtti give the benefits
+  for those who learned this decad? This decad explains the Seela guNam
+  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which facilitates him like the samsAri (bound soul) who was
+  recommended by pirAtti; this Seela guNam is incomprehensible for
+  anyone; only she can comprehend it and those who were divinely blessed
+  with knowledge/devotion by emperumAn (like
+  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/)) can
+  comprehend it; out of great mercy thinking
+  “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) understood
+  this quality and revealed it”, when emperumAn sets out to give the
+  benefits, pirAtti pushes him aside and takes up such bestowing of the
+  benefit as her responsibility saying “Only I should bestow the
+  benefits”.
+- *vinai thIrkkumE* – She will remove the hurdles for the bhagavath
+  anubhavam of those who learned this decad. Also explains that – those
+  who learn this decad can enter the private quarters of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ अळैक्किन्र अडिनायेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०८ - ०३</summary>
 
 अळैक्किन्र अडिनायेन् नाय्कूळैवालाल्  
@@ -160,5 +159,110 @@ Me Your grace evades and this my mind does pain.
 \(i\) The Āḻvār feels agitated why the Lord, who sheds His grace on all yearning votaries, should withhold it from him alone, in spite of his inordinate longing for incessant communion with Him.
 
 \(ii\) The Āḻvār submits that he is fully aware of his humble stature and yet, devoured by inordinate God-love, he keeps calling Him, like unto a dog trying hard to express its feelings to its master by twisting its tail. Pity unto the dog, with a short tail, which cannot function in this regard as effectively as a tail of better length! The Āḻvār feels that he too is in the same predicament as the dog with a dwarf tail, unable to express adequately his pangs of separation from the Lord. To a question, supposed to have been put to him by the Lord, as to why he aspires for Him without the requisite means and equipment, the Āḻvār rejoins that He has to shed on him His redemptive grace, in the same way as He shielded the cattle and shepherds from the terrific rains, unleashed by Indra, by holding aloft Mount Govardhan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, after [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) called out to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he was with great distress and still emperumAn did not arrive; he feels pained thinking “is he not having the quality of protecting those who are without means and anguished?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+azhaikkinRa – calling out (out of great desire)  
+adi – being without refuge and having such relationship with you  
+nAyEn – me who is inferior to cause disrepute to you, my  
+en uLLam – my heart which is filled with sorrow
+
+(in your presence)  
+nAy – dog
+
+(its thought)  
+kUzhai – small  
+vAlAl – wagging its tail  
+kuzhaikkinRadhupOla – as it will reveal  
+kuzhaiyum – breaking;
+
+(indhra)  
+anRu – that day (when he caused distress through hail)  
+mazhaikku – as a remedy for that rain  
+kunRam – hill  
+eduththu – lifted  
+A – cows (which don’t even know to pray for protection)  
+nirai – herds  
+kAththAy – oh one who protected!
+
+(your)  
+aruL – boundless mercy
+
+(on me)  
+pizhaikkinRadhu – ignoring  
+enRu pEdhuRuvan – I am worried.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am calling out for you, being without refuge and having such relationship with you; I am inferior to cause disrepute to you and my heart is filled with sorrow; as a dog will reveal its thoughts by wagging its small tail, my heart is breaking; oh one who protected the herds of cows by lifting the hill as a remedy for the rain on that day! I am worried to see that your boundless mercy is ignoring me. Also implies that you are missing your mercy \[towards me\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *azhaikkinRa adi nAyEn …* – Being unqualified and inferior, I am still
+  calling out for you due to my distress. He cannot avoid calling out
+  for him, due to the taste towards him. But if he attains, he thinks he
+  will cause disrepute to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). A
+  dog will reveal its desire to its owner by its tail only; if the tail
+  is small, it will be difficult to inform its thoughts; similarly, my
+  heart is paining here. With this,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that his sorrow is beyond words. Also implies that though AzhwAr is
+  not having any means, he is still desiring for emperumAn.
+- *mazhaikku …* – Oh one who protected the cowherds and the cows by
+  seeing their distress as the reason, when indhra rained hail!
+- *pizhaikkinRadhu aruL enRu pEdhuRuvanE* –
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
+  mercifully explains “I am worried ‘you are going to lose your great
+  quality of protecting everyone by not help me’ “.
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
+  mercifully heard that and said – the meaning is nice; but, it does not
+  fit [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  current state of mind; hence AzhwAr is saying “I am worried thinking
+  ‘Am I outside this great quality of lifting the hill to protect the
+  cows and cowherds from getting affected by the rain?’ “
+</details>
 </details>
 </details>

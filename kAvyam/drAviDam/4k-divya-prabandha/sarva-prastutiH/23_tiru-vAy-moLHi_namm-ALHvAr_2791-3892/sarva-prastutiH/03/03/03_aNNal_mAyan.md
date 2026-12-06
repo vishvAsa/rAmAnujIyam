@@ -1,7 +1,6 @@
 +++
 title = "०३ अण्णल् मायन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३७ - ०३</summary>
 
 अण्णल् मायऩ् अणिगॊळ्सॆन् दामरैक्  
@@ -208,5 +207,186 @@ He, His sway over the Celestials, is holding.
 \(ii\) *Of wondrous beauty*
 
 The radiant eyes, red like lotus flower, staṇd out foremost and what else is required to beautify Him? The Lord sheds His grace through His eyes and it is but proper that the eyes are mentioned first and next in order, the lips from which He utters words, full of affection for His devotees. Again, it is the bewitching smile on these coral lips, that attracts one and all to Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram – When asked “Would he give us this abundant experience of him?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies – Isn’t [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) the most merciful in giving his perfect beauty and countless auspicious qualities for the enjoyment of countless exalted personalities? Hence, he would let us also enjoy him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinguished forms, qualities etc is served by nithyasUris (eternally free souls of paramapadham)”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. When asked “Would we only have the desire to serve him like this? Would he himself bestow us this abundance of joy in experiencing him?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “When he is giving himself to those who are desireless \[since nithyasUris’ desires are already fulfilled, they are not particularly desirous of anything specific\], why would he not give himself to us who are desirous \[to achieve him\]?” .
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aNNal – manifesting his supremacy in his divine form  
+mAyan – having amazing qualities (matching such supremacy)  
+aNi – the beauty (which reveals such wealth/control)  
+koL – having  
+sem thAmaraik kaNNan – being puNdarikAksha (reddish lotus like eyes)
+
+(to comfort those who are won over by such sight)  
+sem – reddish  
+kani – fruit like  
+vAy – having lips
+
+(to bestow experience for those who are caught by these beautiful divine parts)  
+karu mANikkam – having a radiant form which shines like blackish blue gem stone  
+theL – with pristine shine (like his own complexion)  
+niRam (niRai) – having complexion  
+sunai nIr – having water in ponds  
+thiruvEnkataththu – due to standing in thirumalai  
+eNNil – countless  
+thol – natural  
+pugazh – having auspicious qualities  
+vAnavar – of the nithyasUris (who came there to enjoy such qualities)  
+Isan – is the lord (having greatness of giving them joy)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is manifesting his supremacy in his divine form, having amazing qualities (matching such supremacy) and the beauty (which reveals such wealth/control), being puNdarikAksha, having reddish fruit like lips (to comfort those who are won over by such sight), having a radiant form which shines like blackish blue gem stone (to bestow experience for those who are caught by these beautiful divine parts). Due to standing in thirumalai that is having water with pristine shine (like his own complexion) in the ponds, such emperumAn, is having countless naturally auspicious qualities and is the lord (having greatness of giving joy to nithyasUris) of the nithyasUris (who came there to enjoy such qualities), ,
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aNNal* – aNNal means leader of kurinji (hill/mountains) region. It
+  also means sarvaswAmi – lord of all.
+- *mAyan* – Amazing person due to having beauty, simplicity etc.
+
+When asked “Identify an ammAnpodi (powder that will mesmerize others) in him”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *aNi koL sem thAmaraik kaNNan* – His eyes are such that “For one who
+  has such beautiful eyes, no need for any other makeup or decoration”.
+  It is an ornament by itself, and can somehow (not perfectly) be
+  explained by a lotus with broadness/full blossom, freshness, coolness
+  and fragrance – having such beautiful eyes.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
+  about the eyes that establish the initial contact \[with those who are
+  liked by him\].
+- *sem kani vAy* – His smile will imprison even those who escape his
+  glance. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was
+  also won over by his gentle smile only.
+- *karu mANikkam* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
+  about his physical beauty that will deeply immerse those who are
+  caught by his smile, in him.
+- *theL niRaich chunai nIrth thiruvEnkatam* – In thirumalai which has
+  ponds that have abundance of pristine water. For
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), not just
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  form, even thirumalai itself is soothing. For him, “*aNikoL
+  sendhAmaraik kaNNan*” (one with beautiful reddish lotus like eyes),
+  “*senganivAy*” (beautiful reddish lips), “*karumANikkam*” (blackish
+  blue gem like physical form) and “*theNNiRaich chunainIr*” (ponds with
+  pristine, abundant water) are all the same. Because, all of these are
+  seen in thirumalai.
+- *eNNil thol pugazh* – One who is having countless and natural
+  qualities as said in mathsya purANam 20 “*yathA rathnAni jaladhE:
+  asankyEyAni puthraka! …*” (Oh child! like how the ocean contains
+  countless gems and precious stones,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  has countless auspicious qualities).
+- *vAnavar IsanE* – One who sustains the nithyasUris by giving his
+  joyful experience of his auspicious qualities.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains
+  that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  would give his joyful experience to those nithyasUris who are always
+  attached to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinguished forms, qualities etc is served by nithyasUris (eternally free souls of paramapadham)”.
+
+*aNNal mAyan aNi koL sendhAmaraik   
+kaNNan sengani vAyk karumANikkam  
+theNNiRaich chunai nIrth thiruvEngadaththu  
+eNNil thol pugazh vAnavar IsanE*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is manifesting his supremacy in his divine form, having amazing qualities (matching such supremacy) and the beauty (which reveals such wealth/control), being puNdarikAksha, having reddish fruit like lips (to comfort those who are won over by such sight), having a radiant form which shines like blackish blue gem stone (to bestow experience for those who are caught by these beautiful divine limbs). Due to standing in thirumalai that is having water with pristine shine (like his own complexion) in the ponds, such emperumAn is having countless naturally auspicious qualities and is the lord (having greatness of giving joy to nithyasUris) of the nithyasUris (who came there to enjoy such qualities).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+तीसरा पासुरं : ऐसे सौंदर्य और दिव्य रूपों एवं गुणों वाले एम्पेरुमान नित्यसूरियों द्वारा पूजनीय हैं।  
+
+*अण्णल मायन अणि कोल् सेंदामरैक्क*  
+कण्णन *सेंगनि वाइक्करुमाणिक्कम *  
+*तेंणिरै चुनै नीर तिरुवेंगडत्तु*  
+*एंणिल तोल पुगळ् वानवर ईसने *
+
+एम्पेरुमान सर्वोत्तम स्वामी होने के लक्षण अपने दिव्य रूप मे विभिन्न गुणों के संग दर्शा रहें हैं। पुंडरीकाक्ष ( जिनके सुंदर नेत्र कमल के फूल समान हो ), लाल फल जैसे होंठ ( सौंदर्य से जीता जा सके जीवों के आनंद एवं आश्वासन हेतु ), नीलेरत्न (मणि) जैसा तेजस्वी और सौंदर्यपूर्ण दिव्य रूप (जो एम्पेरुमान के सौंदर्य मे मुग्ध हों, उन्हें अनुभव प्रदान करने हेतु) इत्यादि से यह महसूस हो जाता है कि अत्याश्चर्यपूर्वक कल्याण गुणों और सम्पत्तियों वाले यह स्वामी सर्वोत्तम हैं। ये निष्कलंक और प्रकाशित झरनों वाले दिव्य गिरि (तिरुमला) में खड़े हैं और अगणित प्राचीन वैभवों के और परमपद वासियों के स्वामी हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। इप्पडि अऴगिय तिरुमेऩियै उडैयवऩ् नित्यसूरिगळाल् वणङ्गप्पडुबवऩ् ऎऩ्गिऱार्।
+
+*अण्णल् मायऩ् अणि कॊळ् सॆन्दामरैक् *  
+*कण्णऩ् सॆङ्गऩि वाय्क् करुमाणिक्कम्*  
+*तॆण्णिऱैच् चुऩै नीर्त् तिरुवेङ्गडत्तु*  
+*ऎण्णिल् तॊल् पुगऴ् वाऩवर् ईसऩे*
+
+तिरुमेऩियैप् पार्त्ताले स्वामि ऎऩ्ऱु तोऱ्ऱुम्बडियाय्, आच्चर्यमाऩ कुणङ्गळ् मऱ्ऱुम् सॊत्तुक्कळै उडैयवऩाय्, अऴगै उडैय पुण्डरीगाक्षऩाय्, सिवन्द कऩि पोऩ्ऱ तिरुप्पवळत्तै उडैयवऩाय् नील रत्ऩम् पोले ऒळिविडुम् तिरुमेऩियै उडैयवऩ्। तॆळिन्दु प्रगासमाऩ निऱत्तैयुडैय सुऩैनीरैक् कॊण्ड तिरुमलैयिले निऱ्पदाले कणक्कऱ्ऱ इयऱ्कैयाऩ कुणत्तै उडैयवऩाय् परमबदत्तिले वसिप्पवर्गळुक्कु स्वामियाऩवऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ३-  
+अंतह विशिष्टवाद रूप, गुणगळुळ्ळ ऎंपॆरुमानरिगॆ नित्यसूरिगळु सेवॆ सल्लिसुत्तारॆ. ऎंदु आऴ्वाररु हेळुत्तारॆ.
+
+अण्णल् मायन् अणिकॊळ् सॆन्दामरैक्कण्णन्  
+शॆङ्गनिवाय्शॆङ्गनिवाय्क् करुमाणिक्कम्  
+तॆण्णिऱै च्चुनैनीर् त्तिरुवेंगडत्तु  
+ऎण्णिल् तॊल् पुगऴ् वानवर् ईशने॥
+
+ऎंपॆरुमानर आधिपत्यवन्नु स्थापिसिद अवर दिव्यवाद रूप, आश्चर्‍य पडुवंतह अवर श्रेष्ठवाद गुणगळु, (अवर आधिपत्यक्कॆ समनाद गुणगळु) मत्तु अवर सौंदर्‍य (अवर ऐश्वर्‍यवन्नू अवर अधिकारवन्नू बहिरंगपडिसुव सौंदर्‍य) , कॆंपु हण्णिनंतह (सेबिनंतह) तुटिगळन्नु हॊंदिरुव पुण्डरीकाक्षरु, इंतह अवर सौंदर्‍यवन्नु नोडि , अदरिंद हृदयवन्ने सोतवरिगॆ समाधानपडिसुवंतह , प्रकाशवागि हॊळॆयुव रूपवन्नु हॊंदिरुव मत्तु नील मिश्रितवाद कप्पु माणिक्यदंतिरुव तिरुमेनियन्नु हॊंदिरुव ऎंपॆरुमानरु, अवर दिव्यवाद अवयवगळन्नु नोडि , अदरिंद हॊरबरलारदॆ इरुववरिगॆ अवरु तम्म अपूर्ववाद रूपद आशीर्वादवन्ने सुरिसुत्तारॆ.  
+अवरदे मैबण्णदल्लि हॊळॆयुव पुष्करणिय नीरन्नु हॊंदिरुव , तिरुमलै पर्वतदल्लि, निंतिरुव भंगियल्लिरुव तिरुवेंगडमुडैयानरु असंख्येय कल्याण गुणगळन्नु हॊंदिद्दु, अंतह ऎंपॆरुमानरु नित्यसूरिगळिंद दिनवू आराधिसल्पडुववरागि , नित्यसूरिगळिगे ऒडॆयनाद तिरुवेंगडमुडैयानरु, नित्यसूरिगळिगॆल्ला सेवॆ सल्लिसुव आनंदवन्नू, भाग्यवन्नू नीडुव ऎंपॆरुमानरु इल्लि स्थापनगॊंडिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** अटुवंटि श्रेष्ट स्वरूप गुणालतो उन्न ऎंबॆरुमानुडिनि नित्यसूरुलु सेविंचॆदरु” अनि आळ्वारु तॆलुपुचुन्नारु.
+
+अण्णल्‌ मायन् अणि कॊळ्‌ शॆंदामरै  
+कण्णन् शॆंगनि वाय् क्करुमाणिक्कं  
+तॆण्णिऱै च्चुवैनीर् त्तिरुवेंगडत्तु  
+ऎण्णिल्‌ तॊल्‌ पुगळ् वानवर्‌ ईशने
+
+ऎर्रटि दॊंडपंडु वंटि पॆदवुलतो, आकर्षनीयमैन नल्लनि नील रत्नमुला मॆरिसे दिव्य सौंदर्यमुतो, अद्भुत लक्षणालतो, पुण्डरीकाक्षुनिगा ऎंबॆरुमान् तन आधिपत्य गुणान्नि व्यक्तं चेस्तुन्नारु. तेटनैन  तॆल्लनि जलालतो निंडिन कॊलनुलु उन्न तिरुमललो कॊलुवै उंडुटचेत ई भगवान् अनंत कोटि मंगळ गुणालकु अधिपति अयिनाडु, नित्यसूरुलकु प्रभुवुवैनाडु.
+</details>
 </details>
 </details>

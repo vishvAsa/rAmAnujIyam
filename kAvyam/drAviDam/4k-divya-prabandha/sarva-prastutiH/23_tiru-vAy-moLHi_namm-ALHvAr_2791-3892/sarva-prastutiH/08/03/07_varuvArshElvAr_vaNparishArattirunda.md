@@ -1,7 +1,6 @@
 +++
 title = "०७ वरुवार्शॆल्वार् वण्परिशारत्तिरुन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९१ - ०७</summary>
 
 वरुवार्शॆल्वार् वण्परिशारत्तिरुन्द ऎन्  
@@ -172,5 +171,123 @@ Carrying His discus and conch lovely, keeping one end.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, seated inside of the hollow of the sacred tamarind tree in Tirunakari, pines for the service of the Lord in nearby Tiruvaṇparicāram. He fancies that the passersby are all moving to and from Tiruvaṇparicāram, only to tell the Lord over there about him and his ardour to serve Him, looking upon Him as his all (Vāsudevassarvamiti), and bring him back the message from that end. But, unfortunately, none goes near him and he concludes, with a galling sense of disappointment, that none of these persons has functioned in the manner he expected. By offering to keep up one end, the Āḻvār is only filling up a gap, the other end being always kept up by Lakṣmaṇa, ever in the Lord’s service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am unable to help him there \[in his incarnations\] and becoming anguished due to that; further there is no one like me who travels along with emperumAn, to inform the presence  of me, the servitor, in the presence of periya pirAttiyAr, my female lord (*swAmini*) in thirupparisAram (thiruvaNparisAram) and help me attain emperumAn”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+varuvAr – those who come (from there)  
+selvAr – those who go (from here)  
+vaN – having distinguished wealth  
+parisAraththu – in thirupparisAram  
+en – to accept my service  
+irundha – mercifully present  
+thiruvAzhmArvaRku – for SrImAn (the lord of SrI mahAlakshmi)  
+uru – by physical beauty  
+Ar – matching  
+chakkaram – thiruvAzhi (divine chakra)  
+sangum – thiruchchangu (divine conch)  
+sumandhu – carrying  
+ingu – in this material realm  
+ummOdu – with you  
+orupAdu – remaining in close proximity to you  
+uzhalvAn – travel along  
+Or – (unparalleled) one  
+adiyAnum – servitor  
+uLan – is available  
+enRu – as  
+en – my  
+thiRam – matters  
+sollAr – not informing.
+
+Since those who come do not bring him and those who go do not hear any response, AzhwAr thinks that they come and go for his own sake and hence says that they are not informing.
+
+(when they don’t inform, for his acceptance)  
+seyvadhu – can be done  
+en – (becoming upset) how?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To accept my service, SrImAn (the lord of SrI mahAlakshmi) is mercifully present in thirupparisAram which has distinguished wealth; though many devotees come and go, there is no one present to inform my matters to such emperumAn that there is a servitor (me) who is available to carry your divine chakra and divine conch which match your physical beauty and travel along with you in this material realm, remaining in close proximity to you. Since those who come do not bring him and those who go do not hear any response, AzhwAr thinks that they come and go for their own sake and hence says that they are not informing. AzhwAr is becoming upset thinking “what can be done?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *varuvAr selvAr* – People walk from AzhwArthirunagari to
+  thirupparisAram considering it to be a lengthy/great route. AzhwAr
+  thinks about those who are going there for their own purpose to be
+  going there to inform his state and those who are arriving from there
+  to be coming to invite him. He is not remaining inactive \[instead he
+  is waiting for them\]. \[AzhwAr thinks\] We should care for
+  thirupparisAram; further, we should care for emperumAn’s togetherness
+  with pirAtti there. AzhwAr’s state of mind here is that he desires to
+  serve both emperumAn and pirAtti, following them everywhere as iLaiya
+  perumAL (lakshmaNa) said/did in SrI rAmAyaNam ayOdhyA kANdam 31.25 
+  “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE*” (While you enjoy
+  with sIthA in the foothills of the mountain, I will serve you both in
+  all ways).
+- *en thiRam sollAr* – They are not informing my state due to the
+  absence of the one \[pirAtti\] who makes him listen to our requests!
+  \[there is some other reason\]
+- *en thiruvAzh mArvaRku* – Because it is the abode where my female lord
+  (*swAmini*) is present, whatever is informed will have value.
+- *seyvadhu en* – What shall I do in this situation?
+
+When asked “If they are going for their own sake, what would they say there?” AzhwAr says
+
+- *uru Ar chakkaram …* – They are saying 1) One who is desirously
+  carrying the beautiful AzhwArs (Sanka and chakra), 2) One who is
+  carrying the AzhwArs who appear like ornaments and who negate the need
+  for any other ornament.
+- *ingu* – In this samsAram where there is none to care for you.
+- *ummOdu oru pAdu uzhalvAn* – Following you on one side without ever
+  leaving you. There is already iLaiya perumAL for one side.
+- *Or adiyAnum uLan enRE* – Saying that there is a person (me) who is
+  ananyaprayOjana (one who does not expect anything but kainkaryam).
+  They would remain resigned thinking that there is none as said in [SrI
+  bhagavath gIthA 7.19](http://githa.koyil.org/index.php/7-19/) “*sa
+  mahAthmA sa dhurlabha:*” (Such large-hearted souls are rare to
+  attain); there is no one to inform my matters saying “don’t think like
+  that, there is one person (AzhwAr)”; what shall I do?
+</details>
 </details>
 </details>

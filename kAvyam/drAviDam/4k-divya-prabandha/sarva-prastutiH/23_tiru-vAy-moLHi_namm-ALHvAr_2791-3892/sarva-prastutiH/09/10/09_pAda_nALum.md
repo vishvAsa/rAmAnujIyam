@@ -1,7 +1,6 @@
 +++
 title = "०९ पाद नाळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८० - ०९</summary>
 
 पाद नाळुम् पणियत्तणियुम्पिणि  
@@ -159,5 +158,144 @@ Is there now indeed anything I lack?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Saint preaches unto the world, voicing forth his own experience which they can very well share, if only they would adore, likewise, the feet of the Supreme Lord. The age-long accumulation of sins has been wiped off, in full, and the dreadful contingency of sins accruing hereafter has also been ruled out. If this is the case with the Āḻvār, there’s no reason why others should not achieve what he did, if only they would likewise pin all their faith in the Supreme Lord, the first and foremost, and lovingly adore His feet. Is there indeed any care or anxiety for the young one that reposes on the complacent lap of the Mother?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “without anyone instructing me, I surrendered unto emperumAn and became joyful”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pAdham – his divine feet  
+nALum – always  
+paNiya – to enjoy  
+piNi – previous sorrows  
+thaNiyum – will go;  
+Edham – any other sorrow  
+sArA – will not occur;  
+ini – hence  
+enakku en kuRai – what worry do I have?  
+vEdha nAvar – those who have reciting vEdham as the hallmark for their tongues  
+virumbum – desired (due to residing as per “*vEdha vEdhyE*“)  
+thirukkaNNapuraththu – in thirukkaNNapuram  
+AdhiyAnai – the primordial cause who is known only through vEdham  
+adaindhArkku – for those who attained  
+allal – sorrow  
+illaiyE – will not be there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As his divine feet are enjoyed always, previous sorrows will go; further sorrows will not occur; hence, what worry do I have? For those who attained emperumAn, the primordial cause who is known only through vEdham, residing in thirukkaNNApuram which is desired by those for whom reciting vEdham is the hallmark for their tongues, there will not be any sorrow. piNi and Edham could also imply pUrvAgam (sins before SaraNAgathi) and uththarAgam (sins after SaraNAgathi).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAdha nALum paNiyath thaNiyum piNi* – As one surrenders to
+  emperumAn’s divine feet, the previous sins which were accumulated
+  since time immemorial will be eliminated. As the pleasing aspect is
+  done, the sins which are the hurdles will be eliminated.
+- *Edham sArA* – The future sins \[after SaraNAgathi\] will not remain.
+- *enakkEl ini en kuRai* – Is there any worry for me, as all my
+  sufferings will be eliminated on bowing at his divine feet?
+- *vEdha nAvar …* – The primordial cause of the universe who is present
+  in thirukkaNNapuram which is the beloved abode of those who are
+  experts in the principles of vEdham. vEdha nAvar indicates the likes
+  of thirumangai AzhwAr et al. virumbugai (desiring) means as said in
+  periya thirumozhi 8.9.3 “*kaNNapuram onRu udaiyAnukku adiyEn oruvarkku
+  uriyEnO*” (Do I, the servitor of the lord of thirukkaNNapuram, belong
+  to anyone else?) pramANam (authentic source of knowledge) is vEdham
+  and pramEyam (ultiamte goal) is jagath kAraNam (the primordial cause
+  of the universe). The entity to be meditated upon is as said in
+  chAndhOgya upanishath “*kAraNam thu dhyEya:*” (meditate upon the
+  origin/cause).
+- *AdhiyAnai adaindhArkku allAl illaiyE* – It is certain that there is
+  no sorrow for the one who reclined on the lap of the mother.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “without anyone instructing me, I surrendered unto emperumAn and became joyful”.
+
+*pAdham nALum paNiyath thaNiyum piNi*  
+*Edham sArA enakkEl ini en kuRai?*  
+*vEdha nAvar virumbum thirukkaNNapuraththu*  
+*AdhiyAnai adaindhArkku allal illaiyE*
+
+As his divine feet are enjoyed always, previous sorrows will go; further sorrows will not occur; hence, what worry do I have? For those who attained emperumAn, the primordial cause, who is known only through vEdham, residing in thirukkaNNApuram which is desired by those for whom reciting vEdham is the hallmark for their tongues, there will not be any sorrow. piNi and Edham could also imply pUrvAgam (sins before SaraNAgathi) and uththarAgam (sins after SaraNAgathi).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। नाऩ् अवऩै अडैन्दु ऎऩ्ऩुडैय ऎल्ला तुक्कङ्गळुम् तीरप्पॆऱ्ऱेऩ्। आदि कारणऩाऩवऩैक् किट्टिऩार्क्कुत् तुऩ्बम् उण्डो ऎऩ्गिऱार्।
+
+*पादम् नाळुम् पणियत् तणियुम् पिणि*  
+*एदम् सारा ऎऩक्केल् इऩि ऎऩ् कुऱै?*  
+*वेद नावर् विरुम्बुम् तिरुक्कण्णबुरत्तु*  
+*आदियाऩै अडैन्दार्क्कु अल्लल् इल्लैये*
+
+अवऩ् तिरुवडिगळै ऎप्पॊऴुदुम् अऩुबविक्क मुऩ्बुण्डाऩ तुक्कङ्गळ् ऎल्लाम् पोय्विडुम्। मेलुम् ऎन्द तुक्कङ्गळुम् वन्दु सेरादु। आदलाल्, ऎऩक्कु ऎऩ्ऩ कुऱै उण्डु? वेदत्तैच् चॊल्लुवदैये नाक्कुक्कु अडैयाळमागक् कॊण्डवर्गळ् विरुम्बुम्बडियाऩ तिरुक्कण्णबुरत्तिले इरुक्कुम् परमगारणबूदऩै अडैन्दवर्गळुक्कु तुक्कम् इल्लैये।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम् :  
+आळ्वाररु आनंदवन्नु हॊंदि हेळुत्तारॆ, “ ननगॆ यारू आदेशवन्नु कॊडदॆ, नानु ऎंपॆरुमानरिगॆ शरणागतियादॆ मत्तु आनंदवन्नु हॊंदिदॆ.”  
+***पादम् नाळुम् पणिय त्तणियुम् पिणि,  
+एदम् शारा ऎनक्केल् इनि ऎन्‍कुऱै,  
+वेदनावर् विरुम्बुम् तिरुक्कण्णपुरत्तु  
+आदियानै, अडैन्दार्क्कु अल्लर् इल्लैये ॥***  
+  
+अवन दिव्य पादगळन्नु यावागलू आनंदिसुत्तिद्दरॆ, मॊदलिन दुःखगळॆल्लवू दूरवागुवुदु. नंतर संकट दुःखगळु बरुवुदे इल्ल. आद्दरिंद ननगॆ याव योचनॆयू इल्ल. वेदगळे तम्म जिह्वॆगॆ चिह्नॆयागिरुव जनगळिंद बयसल्पडुव तिरुक्कण्णपुरदल्लि वासवागिरुव , ऎल्लदक्कू मूलकारणवागिरुव, वेदगळल्लि मात्र तिळियबहुदाद ऎंपॆरुमानरन्नु यारु पडॆयुत्तारो, अवरिगॆ दुःखगळिरुवुदिल्ल.  
+पिणि मत्तु ईदम् ऎंदरॆ पूर्वागम् (शरणागतिय मॊदलु माडिद पापगळु) उत्तरागम् (शरणागतिय नंतर माडिद पापगळु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** “ऎवरु निर्देषिंचकुंडाने, नेनु आ भगवानुडिकि शरणागतुडैनानु, आनंदंगा उन्नानु” अनि आळ्वारु संतोषपडुतुन्नारु.
+
+पादं नाळुं पणिय त्तणियुं पिणि  
+एदं शारा ऎनक्केलिनियॆन्‌ कुऱै?  
+वेद नावर्‌ विरुंबुं  तिरुक्कण्णपुरत्तु  
+आदियानै अडैन्दार्कु अल्लल्‌ इल्लैये
+
+अतडि दिव्य पादालु ऎल्लप्पुडू आनंदान्नि प्रसादिस्तायि, मुनुपटि मन दुःखालनु तॊलगिस्तायि; आपै मळ्ळी
+ दुःखालु कलुगकुंडा चेस्तायि; अंदुवल्ल, नाकु ए चिंता लेदु? केवलमु वेदमु द्वारा मात्रमे तॆलियगल आदि मूलमैन भगवानुडु तिरुक्कण्णपुरंलो निवासुडै उन्नाडु. अटुवंटि भगवानुडिनि नित्यमु वेद उपासनमु चेयुवारु कोरुकुंटारु, वारिकि ऎटुवंटि दुःखमु कलुगदु. ‘पिणि’, ‘एदम्’ पूर्वागं (शराणागतिकि मुंदु चेसिन पापालु) मरियु उत्तरागं (शराणागतिकि तरुवात चेसिन पापालु) अन्न अर्थमुलनु सूचिस्तायि.
+</details>
 </details>
 </details>

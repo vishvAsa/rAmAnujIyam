@@ -1,7 +1,6 @@
 +++
 title = "०३ शॆय्येल् तीविनैयॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९३ - ०३</summary>
 
 सॆय्येल्दीविऩैयॆऩ् ऱरुळ्सॆय्युम्, ऎऩ्  
@@ -208,5 +207,111 @@ Which means:
 
 > “Whatever calamities might befall me, let not my mind be apart from
 > you; this would be enough to salve me”. (2-9-4)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “You should bless me that I praise your divine feet even during the most difficult times in my death bed”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should bless me to praise you even in the most dangerous situations that could subdue the knowledge \[that was prayed for in the previous pAsuram\]”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prayed for service through his body in the first pAsuram; then, he prayed for service through his mind; in this pAsuram, he is praying for service through his speech.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. Here, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is praying for the result of praising through his speech.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIvinai – sins (those which are forbidden in SAsthram etc)  
+seyyEl – ensure that I don’t do  
+enRu – saying so  
+en – towards me  
+aruL – mercy in the form of an order  
+seyyum – to do  
+kai – with the divine hand  
+Ar – well fitting  
+chakkaram – having sudharSana chakra (divine disc)  
+kaNNan – with his simplicity in the form of krishNa  
+pirAnE – oh one who favoured!  
+ai – mucus  
+Ar – filled  
+kaNdam – throat  
+adaikkilum – even if it becomes speechless  
+nin – your (you who are the eliminator of hurdles, who are simple and apt)  
+kazhal – divine feet  
+eyyAdhu – being tireless  
+Eththa – to praise  
+enakkE – for me exclusively  
+aruL sey – mercifully you should bless
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who appeared as krishNa with saulabhyam (simplicity) and having well-fitting sudharSana chakra in your hand to show your mercy in the form of an order saying “don’t engage in sins which are forbidden in SAsthram”! Even when my throat is filled with mucus and I become speechless, you should mercifully bless me exclusively to praise your divine feet, without getting tired.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *seyyEl* … –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  says “You have seen my beauty of well-fitting sudharSana chakra in my
+  hand; you have seen my bhavaythA (suitableness – as krishNa being very
+  easily approachable); is it good to engage in me or is it good to go
+  astray by engaging in worldly pleasures \[*thIvinai* – sins\]?” and
+  eliminated [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  attachment to worldly pleasures by showing his divine beauty and
+  easily approachable nature; AzhwAr’s attachment to worldly pleasures
+  were not  eliminated through the teachings of SAsthram etc.
+- *aiyAr* … – I am not asking to eliminate the sorrows; As explained in
+  jithanthE sthOthram “*dhurgathAvapi …*” (Even when great danger occurs
+  if my attachment towards you is not reduced, I will be grateful to you
+  forever) – even in my death-bed, you should bless me that I praise
+  your lotus feet without getting tired. Even when my throat is filled
+  with mucus, you should bless me that I praise your ever-charming
+  divine feet continuously.  “*aiyAr kaNdam adaikkilum*” can also be
+  explained sarcastically as “Even if that cruel boy named ‘mucus’ comes
+  and gets hold of my throat while I am in my death-bed \[when I am too
+  weak to defend myself\]”.
+
+When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “that \[thinking me always\] is the result of a good deed”,
+
+- *aruL sey* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says – you show your compassion and mercifully vow that “Let him have
+  it”.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “But should I not bless everyone like that?”
+
+- *enakkE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says – you bestow this on me only, who is standing in front of you and
+  praying for that.
+</details>
 </details>
 </details>

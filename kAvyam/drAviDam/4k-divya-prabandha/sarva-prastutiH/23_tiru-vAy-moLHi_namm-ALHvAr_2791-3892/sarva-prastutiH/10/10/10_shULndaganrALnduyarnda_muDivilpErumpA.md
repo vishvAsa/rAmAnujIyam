@@ -1,7 +1,6 @@
 +++
 title = "१० शूळ्न्दगन्राळ्न्दुयर्न्द मुडिविल्पॆरुम्पाळेयो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८९१ - १०</summary>
 
 शूळ्न्दगन्राळ्न्दुयर्न्द मुडिविल्पॆरुम्पाळेयो  
@@ -178,5 +177,157 @@ It was the exuberance of the Āḻvār’s love unto God that egged him on to th
 It is quite an ordinary principle, amply borne out by our everyday experience, that our longing for a particular object, however intense, ceases simultaneously with its fulfilment. In other words, the moment the object of our heart is achieved, the yearning therefor is set at naught—“Iccāyā viṣaya siddhyā nāśah”. For example, the thirst is quenched by drinking water and hunger vanishes when one is fed. And so, one way of interpreting this song would be, that the Āḻvār’s longing for the Lord, deep and intense beyond words though, ceased when he attained Him. There is yet another interpretation, far more interesting, rather, edifying. It is not as if the Āḻvār’s love, which had gathered momentum down the years, had been set at naught altogether but it dwindled down to negligible proportions, when compared with the Lord’s astounding love for him, as revealed in the finale of this great saga of Divine Love.
 
 The Āḻvār’s love, which was fast encompassing all the three Principles like the forest fire of menacing proportions, pales into insignificance, having regard to the magnitude and intensity of the love now exhibited to him by the Lord, which is comparable to Śrī Rāma’s patronising and parental love to Bharata, on their reunion at the end of ṭhe long exile. Bharata was lifted by Rama unto his lap and held in sweet embrace, like unto the fond father fondling the child, restored to him after years of separation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vowed on periya pirAttiyAr to not allow emperumAn to remain satisfied without fulfilling AzhwAr’s desire and cried out with great sorrow; emperumAn arrived as prayed by AzhwAr, being complete, and mercifully united with AzhwAr; seeing that AzhwAr says “you came and united with me to eliminate my craving which was greater than the immeasurable prakruthi (matter), AthmAs and your knowledge in the form of your sankalpam (vow); my desire has now been fulfilled”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+Also explained as – You caused so much craving in me for you but had more craving for me in you, and had your craving eliminated by uniting with me; as said in SrI rAmAyaNam 130.89 “*angE bharatham ArOpya mudhitha: parishasvajE*” (SrI rAma placed bharathAzhwAn on the lap and embraced him) \[Only after meeting bharathAzhwAn again, SrI rAma’s sorrow came to an end\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sUzhndhu – surrounding (all of the effectual entities)  
+aganRu – vastly pervading  
+Azhndhu uyarndha – being present in all directions, being present in lower and higher regions  
+mudivil – being eternal (due to not being subject to creation and annihilation)  
+perum – being immeasurable (due to being beyond all the effectual entities)  
+pAzhE – having the prakruthi (primordial matter) which is a level playing field for bhOgam (worldly enjoyment) and mOksham (liberation), as prakAra (attribute)
+
+(beyond that prakruthi)  
+sUzhndhu – pervading with their gyAnam  
+adhanil – more than that  
+periya – being big  
+param – being superior (due to being in singular form)  
+nal – having greatness such as svayam prakASathvam (self-illuminating)  
+malar – blossoming  
+sOdhI – having AthmAs which have rays of knowledge, as prakAra  
+sUzhndhu – pervading this prakruthi (matter) and purushas (AthmAs)  
+adhanil periya – bigger than them  
+sudar – radiant due to auspicious qualities  
+gyAna inbamE – Oh controller who is having the true nature identified by gyAnam (knowledge) and Anandham (bliss)!  
+sUzhndhu – Surrounding (these three thathvams viz achith, chith, ISvara)  
+adhanil periya – bigger than them  
+en avA – my deep affection  
+aRa – to be satisfied  
+sUzhndhAyE – You granted me sAyujya bhOgam of fully and joyfully remaining in you who have  svarUpa (true nature), guNa (qualities), vigraha (form), bhUshaNa (ornaments), Ayudha (weapons), mahishI (divine consorts), parijana (servitors) and sthAna  (abode)  
+O! – AzhwAr becomes blissful in every line saying “Wow! How amazing!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you who are having prakruthi which is surrounding, vastly pervading, present in all directions being present in lower and higher regions, immeasurable and is a level playing field for bhOgam and mOksham, as prakAra! Oh you who are having AthmAs which are pervading with gyAnam, bigger than prakruthi, superior and having greatness such as svayam prakASathvam, blossoming and are having rays of knowledge, as prakAra! Oh controller who is pervading this matter and AthmAs, bigger than them, radiant due to auspicious qualities and having the true nature identified by gyAnam and Anandham! You granted me sAyujya bhOgam of fully and joyfully remaining in you, who have true nature, qualities, form, ornaments, weapons, divine consorts, servitors and abode, to satisfy my deep affection which is surrounding those three thathvams and is bigger than them. In saying “O” in every line, AzhwAr reveals his bliss saying “Wow! How amazing!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sUzhndhu … pAzhEyO* – Now AzhwAr is speaking about prakruthi and
+  pursushas to highlight that his affection is greater than those big
+  entities. ISvara is also spoken about since prakruthi and purusha
+  cannot sustain separately from ISvara. Oh you who are the AthmA for
+  prakruthi which is vastly pervading mahath etc which are its effects,
+  present in all ten directions, eternal, immeasurable and is a level
+  playing field for bhOgam and mOksham for chEthanas!
+- *sUzhndhu … sOdhIyO* – Oh you who are the AthmA for AthmAs who are
+  pervading the matter, being bigger than it, being superior due to
+  being the controller, being distinguished due to not undergoing
+  transformation etc, being blossomed in a radiant form!
+- *sUzhndhu … inbamEyO* – Indicating the gyAnam in the form of sankalpam
+  (vow) – Oh you who are pervading both of them (matter and AthmAs),
+  being their controller and are having gyAnam which is in the form of
+  sankalpam and sukham (bliss)!  Alternative explanation – directly
+  saying emperumAn as one who  is in the form of radiance of bliss.
+- *sUzhndhu …* – You united with me to fulfil my deep affection which is
+  bigger than the three thathvams to make them appear very small in
+  front of my affection, by showing your even bigger affection towards
+  me! You finally brought an end to my crying out! As said in SrI
+  rAmAyaNam 130.89 “*angE bharatham ArOpya mudhitha: parishasvajE*” (SrI
+  rAma placed bharathAzhwAn on the lap and embraced him), just as SrI
+  rAma returned to SrI ayOdhyA, placed SrI bharathAzhwAn on his lap and
+  lovingly smelt the head and embraced him, emperumAn united with AzhwAr
+  to eliminate AzhwAr’s craving.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vowed on periya pirAttiyAr to not allow emperumAn to remain satisfied without fulfilling AzhwAr’s desire and cried out with great sorrow; emperumAn arrived as prayed by AzhwAr, being complete, and mercifully united with AzhwAr; seeing that AzhwAr says “you came and united with me to eliminate my craving which was greater than the immeasurable prakruthi (matter), AthmAs and your knowledge in the form of your sankalpam (vow); my desire has now been fulfilled”.
+
+*sUzhndhaganRAzhndhuyarndha mudivil perum pAzhEyO*  
+*sUzhndhadhanil periya para nanmalarch chOdhIyO  
+sUzhndhadhanil periya sudar gyAna inbamEyO  
+sUzhndhadhanil periya en avA aRach chUzhndhAyE*
+
+Oh you who are having prakruthi which is surrounding, vastly pervading, present in all directions being present in lower and higher regions, immeasurable and is a level playing field for bhOgam and mOksham, as prakAra! Oh you who are having AthmAs which are pervading with gyAnam, bigger than prakruthi, superior and having greatness such as svayam prakASathvam, blossoming and are having rays of knowledge, as prakAra! Oh controller who is pervading this matter and AthmAs, bigger than them, radiant due to auspicious qualities and having the true nature identified by gyAnam and Anandham! You granted me sAyujya bhOgam of fully and joyfully remaining in you, who have true nature, qualities, form, ornaments, weapons, divine consorts, servitors and abode, to satisfy my deep affection which is surrounding those three thathvams and is bigger than them. In saying “O” in every line, AzhwAr reveals his bliss saying “Wow! How amazing!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मूऩ्ऱु तत्वङ्गळैयुंविडप् पॆरियदाऩ तऩ् आसै तीरुम्बडि ऎल्लाविदत्तिलुम् परिबूर्णऩाय्क्कॊण्डु कूडिऩाय् ऎऩ्ऱु तऩक्कु सायुज्य मोक्षत्तै अळित्तु ऎल्लै इल्लाद आऩन्दत्तै अळित्तबडियै अरुळिच्चॆय्गिऱार्।
+
+*सूऴ्न्दगऩ्ऱाऴ्न्दुयर्न्द मुडिविल् पॆरुम् पाऴेयो*  
+*सूऴ्न्ददऩिल् पॆरिय पर नऩ्मलर्च् चोदीयो*  
+*सूऴ्न्ददऩिल् पॆरिय सुडर् ञाऩ इऩ्बमेयो*  
+*सूऴ्न्ददऩिल् पॆरिय ऎऩ् अवा अऱच् चूऴ्न्दाये*
+
+कार्य निलैयिल् इरुक्कुम् ऎल्लाप् पॊरुळ्गळैयुम् सूऴ्न्दु व्याबित्तु कीऴुम् मेलुम् इरुप्पदाल् पत्तुत्तिक्किलुम् इरुक्कुम् नित्यमाऩ पॆरिय मूल प्रक्रुदियैच् चरीरमाग उडैयवऩाय्, तऩ्ऩुडैय ञाऩत्ताले व्याबित्तु अन्द प्रक्रुदियैविडप् पॆरुत्तु मेलाऩदाय् सिऱप्पै उडैय मलर्न्दिरुक्कुम् ञाऩत्तैयुडैय आत्मावैच् चरीरमाग उडैयवऩाय्, इन्द प्रक्रुदि मऱ्ऱुम् आत्माक्कळै व्याबित्तु अदऱ्कुम् मेले कल्याण कुणङ्गळाल् ञाऩम् आऩन्दम् मुदलिय कुणङ्गळै उडैय नियन्दा आऩवऩे! वळैत्तुक्कॊण्डु इवऱ्ऱै विडप् पॆरिदाय् इरुक्कुम् ऎऩ् आसैयाऩदु तीरुम्बडि नाऩ् उऩक्कु उळ्ळे अडङ्गुम्बडि सायुज्य मोक्षत्तैक् कॊडुत्ताये!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हत्तनॆय पासुरम् :  
+आळ्वाररु पॆरिय पिराट्टिगॆ हेळुत्तारॆ, ऎंपॆरुमानरु अवर आसॆयन्नु नॆरवेरिसदॆ, तृप्तियागि इरलु बिडदिरुवंतॆ माडलु बहळ शोकदिंद कूगि करॆयुत्तारॆ. परिपूर्णनाद ऎंपॆरुमानरु आळ्वारर करॆगॆ ओगॊट्टु अवरिरुवल्लिगॆ बरुत्तारॆ मत्तु आळ्वारर जॊतॆगॆ ऒंदागि कूडिकॊळ्ळुत्तारॆ. अदन्नु कंड आळ्वाररु हेळुत्तारॆ, “नीनु बंदु अळतॆगॆ मीरिद प्रकृति, आत्मगळु, मत्तु निन्न संकल्पद रूपदल्लिरुव ज्ञानक्किंतलू हॆच्चागिरुव नन्न कातुरद हंबलवन्नु दूरमाडिदॆ. नन्न आसॆयु ईग नॆरवेरितु.”  
+***शूऴ्‍न्दगन्‍ऱाऴ्‍न्दु उयर्न्द मुडिविल् पॆरुम् पाऴेयो,  
+शूऴ्‍न्ददनिल् पॆरिय परनन्मलर् च्चोदीयो,  
+शूऴ्‍न्ददनिल् पॆरिय शुडर् ञानिन्बमेयो,  
+शूऴ्‍न्ददनिल् पॆरिय ऎन्नवावऱच्चूऴ्‍न्दाये ॥***  
+सुत्तमुत्तलू हरडिरुव, दूरदूरदवरॆगू व्यापिसिरुव, ऎल्ला दिक्किनल्लू कॆळमट्टद मत्तु मेल्मट्टद प्रदेशगळल्लियू हरडिकॊंडिरुव, अळतॆगॆ सिगद, भोगम् मत्तु मोक्षम् इवॆरडर नडुविन आटद मैदानवागिरुव, प्रकारवागिरुव, प्रकृतियन्नु नीनु हॊंदिरुवॆ. ज्ञानदिंद हब्बुत्तिरुव , प्रकृतिगिंतलू दॊड्डदागिरुव आत्मगळिगॆ नीनु नियंत्रकनागिरुवॆ. श्रेष्ठनागि मत्तु स्वयम् प्रकाशत्वम् मुंताद श्रेष्ठ प्रवृत्तिगळन्नु हॊंदिरुव प्रकारम् आगि ज्ञानद किरणगळिंद हॊळॆयुत्तिरुवॆ. वस्तुगळल्लि मत्तु आत्मगळल्लि व्यापिसिरुव , अवुगळिगिंतलू बहळ दॊड्डवनागिरुव, कल्याण गुणगळिंद स्वप्रकाशमानवागिरुव, ज्ञान मत्तु आनंददिंद गुरुतिसल्पडुव निज सहज स्वभाववन्नु हॊंदिरुवॆ. निन्नल्ले संपूर्णवागि आनंदवागि मुळुगिरुवंतॆ सायुज्य भोगम् नन्नु ननगॆ करुणिसिरुवॆ. निजवाद स्वभाव, अनेक कल्याण गुणगळु , रूप, आभरणगळु, आयुधगळु, दिव्य मडदियरु, सेवकरु मत्तु दिव्य वासस्थानगळन्नु हॊंदिरुवॆ. नन्न आळवाद प्रीतियन्नु तृप्तिगॊळिसि , अवुगळिंद सुत्तुवरिद मूरु तत्वगळन्नु मत्तु अदक्किंता नीनु हॆच्चागिरुवॆ. इल्लि ऎल्ला वाक्यगळल्लिरुव ‘ओ’ कारवु आळ्वारर महदानंदवन्नु तिळियपडिसुत्तदॆ, “वाह्! ऎंतह अद्भुतवागिदॆ” ऎंदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-**  भगवानुडु तन कोरिकनु नॆरवेर्चकुंडा तृप्तिगा उंडवद्दनि पॆरिय पिराट्टिपै आन चेशारु आळ्वारु; आळ्वारु प्रार्थननु मन्निंचि भगवानुडु वच्चि ऎंतो दयतो आळ्वारुतो ऐक्यमैनाडु; अदि चूसि आळ्वारु “अपरिमितमैन प्रकृति, आत्मलु मरियु ज्ञान रूपमुलो उन्न नी संकल्पमु कंटे गॊप्पदैन ना कोरिकनु तीर्चडानिकि वच्चि नातो ऐक्यमय्यारु” अनि आळ्वारु चॆबुतू, “ना कोरिक इप्पुडु नॆरवेरिंदि”, अनि आळ्वारु संतृप्ति चॆंदुतुन्नारु.
+
+शूळ्ंदगन्ऱळ्ंदुयर्ंद मुडिविल्‌ पॆरुं पाळेयो  
+शूळ्ंददनिल् पॆरिय पर नन्मलर्‌ च्चोदीयो  
+शूळ्ंददनिल् पॆरिय शुडर्‌ ज्ञान इन्बमेयो  
+शूळ्ंददनिल्‌ पॆरिय ऎन आवाऱ च्चूळ्ंदाये
+
+ओ भगवानुडा! अपरिमितमैन नी प्रकृति, ई क्रिंदि लोकाललो मरियु आ पै लोकाललो अन्नि दिशललो विस्तरिंचि, ‘प्रकार’ रूपमुलो भोगमुनकु मरियु मॊक्षमुनकु क्रीड स्थलमुगा नी यंदु उन्नदि! प्रकृति कंटे गॊप्पदैनदि, उन्नतमैनदि,  स्वयं प्रकाशात्वमु वंटि गुणमु, ज्ञानमुतो निंडि उन्न लॆक्किंचलेनि आत्मलु नी यंदु उन्न ओ भगवानुडा! समस्थ तत्वमुलु मरियु आत्मललो व्यापिंचि,  ज्ञानमु मरियु आनंदमुलतो गुर्तिंचे मंगळ गुणमुलु उन्न ओ सर्वज्ञुडा! ई मूडु तत्वमुलतो चुट्टु मुट्टबडिन ना अगाढ प्रेमनु संतृप्ति परचडानिकि नी असलु स्वरूपमु, गुणालु, स्वभावमु, आभरणालु, आयुधालु, दिव्य पत्नुलु, सेवकुलु मरियु निवासमुलतो नीलो संपूर्णमुगा मरियु परमानंदंगा स्थिरमैपोये सायुज्य भोगान्नि नाकु प्रसादिंचावु. प्रति पंक्तिलो “ओ” अनि चॆप्पडंलो, “ओह्! ऎंत अद्भुतंगा उंदि!” अनि आळ्वारु तन आनंदान्नि व्यक्तपरचुचुन्नारु.
+</details>
 </details>
 </details>

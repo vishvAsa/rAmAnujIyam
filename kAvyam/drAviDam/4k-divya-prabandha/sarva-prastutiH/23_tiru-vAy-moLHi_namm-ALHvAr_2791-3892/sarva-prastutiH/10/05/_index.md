@@ -1,7 +1,6 @@
 +++
 title = "+०५ कण्णन् कळलिनै,"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -58,5 +57,78 @@ title = "+०५ कण्णन् कळलिनै,"
 It was out of deep compassion of unique dimensions that Saint Nammāḻvār did, in the midst of his mystic experience, *par excellence*, turn his attention on the people around, from time to time, in order to turn them God-ward. No doubt, he found them distressingly unresponsive and at one stage (*vide* stanza 25 of “Periya Tiruvantāti”, the third of Nammāḻvār’s four hymnals), he observed that it would be next to impossible to wean away the worldlings, the incorrigibles and make them God-bent. And yet, so great was his tender solicitude that he went on exhorting them to realise the utter futility of worldly possessions and sensual pleasures and take refuge at the lovely feet of the Supreme Lord, Śrīman Nārāyaṇa, the surest and the easiest way of securing release from the bondage of ‘Saṃsāra We could see this great gesture of the Āḻvār, in every centum of this grand hymnal, from I-2 onwards. This is, however, the last decad in which he tenders advice to the world around and a little hence, we will see him marching to heaven through the exalted and exhilarating route, known as the ‘Arcirādhi mārga’, the route of great distinction, earmarked for the released souls, heaven-bound. It is characteristic of the magnanimous elders of great eminence to say a few golden words, on the eve of their exit from this world, by way of parting advice to the near and dear ones around. The Āḻvār, who is overwhelmingly conscious of the Lord’s eagerness to lift him up to His Heavenly abode and the almost immediate prospect of his ascent to Heaven, tenders such parting advice in this decad, the very last of the series of lectures, delivered by him, for the edification and elevation of the earth-bound, sense-buried men of the world, c.f. Vibhīṣaṇa’s advice to Rāvaṇa, even while leaving Laṅkā, bound for Lord Rāma’s Camp—“na naśyanthaṃ upekṣeyam pradīptam śaraṇam yadhā” (Vālmīki Rāmāyaṇa, VI.16.22).
 
 The advice conveyed, in this swan-song of the Āḻvār, is short and sweet, the quintessence of ‘Tirumantra’ and ‘Dvaya’, calling upon the worldly men to chant Lord Nārāyaṇa’s holy name and serve Him, in conjunction with Mahālakṣmī, the Divine Mother, by word (singing), deed (offering choice flowers) and thought (loving meditation), vide aphorism 228 of Ācārya Hṛdayam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the fifth decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the nature of bhakthi \[yOgam\] which is a tool for enjoyment, and to explain further about the qualities of such bhakthi, highlights the following aspects about the worshippable sarvESvaran:
+
+1.  his distinguished name, which is the identity for the
+    \[distinguished ashtAkshara\] manthram 2.  his having qualities which are revealed in the meanings of the name 3.  his activities such as creation 4.  his reclining on the ocean as a refuge for others 5.  he being the grantor of liberation 6.  his easy approachability for the sake of protecting others 7.  he being the means and goal, 8.  he being enjoyable for great personalities 9.  he being easily approachable for those who fully seek nothing but
+    him 10. his greatness in protecting his devotees
+
+Meditating upon these aspects, AzhwAr says “If one enjoys such sarvESvara, meditating upon the principles highlighted in the aforementioned manthra, worshipping him with materials such as flowers, with all the three faculties (mind, body and speech), all the hurdles will go away on their own; ultimate goal will also be attained” and briefly concludes the process of bhakthi yOgam which leads to the goal, to be understood clearly.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, AzhwAr explained how bhakthi \[yOgam\] led to its goal; AzhwAr sees that emperumAn is not patient to let the process work and is eager to take AzhwAr to paramapadham; that is – what is said in thiruvAimozhi 9.10.5 “*maraNamAnAl*” (on death) is considered to be too long by emperumAn, and does not wait till that time and desires to take AzhwAr to paramapadham – thinking about this, AzhwAr thinks further “as it is inevitable for me to leave, as the residents of this world should know the mood and activities of bhakthimAns (devotees practicing bhakthi yOgam), let us advice them”. AzhwAr is as merciful as emperumAnAr \[Though emperumAnAr is after AzhwAr, since AchAryas have closer proximity with emperumAnAr, they can relate to AzhwAr by comparing him with emperumAnAr\]. AzhwAr thinks “Why should they be missing out on this?” and started giving advice on the nature of such bhakthi; since emperumAn is eagerly waiting to take AzhwAr to paramapadham, and since those who listen to this should become faithful, AzhwAr made the pAsurams brief and started instructing the following aspects:
+
+- the divine name to hold on for such bhakthi
+- the manthra which is to be meditated/uttered for those who engage in
+  this
+- the means for mOksham is meditation upon the meaning of the manthram
+- perform bhakthi in the aforementioned manner
+- surrender unto him with all the three faculties (mind, speech and
+  body)
+- he is easily approachable for those who surrender unto him in this
+  manner
+- he is easily worshippable since he is Sriya:pathi
+- the one (SrI mahAlakshmi) who facilitates such surrender and presents
+  AthmA’s efforts in grand manner to emperumAn is with him
+- while surrendering one need not have any specific qualification, one
+  who has ruchi (taste) is qualified to surrender unto him
+- serve him with materials such as flowers etc
+- as you surrender unto him, all your hurdles will be gone
+
+Explaining in this manner, AzhwAr advises saying “we (I) will not remain here even a few more days, and as my leaving this world is inevitable, everyone listen to this and accept the same” and with this, concludes with advice to others, which was started by him \[in the beginning\].
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-1-kannan-kazhalinai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-2-naranan-emman/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-3-thane-ulagellam/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-4-alvan-azhinir/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-5-nadir-naldhorum/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-6-meyan-vengadam/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-7-madhavan-enrenru/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-8-sara-edhangal/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-9-amararkku-ariyanai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-10-vinai-vallirul/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-11-nediyan-arul/)
 </details>
 </details>

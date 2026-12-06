@@ -1,7 +1,6 @@
 +++
 title = "०५ तिगळुन्तन्रिरुवरुळ् शॆय्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३३ - ०५</summary>
 
 तिगळुन्तन्रिरुवरुळ् शॆय्दु उलगत्तार्  
@@ -162,5 +161,105 @@ Of the worlds, heaped on Him, on this account.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “Is there indeed anything more praise-worthy than this superabundant grace of the Lord in standing within me firmly, gleaming like an emerald mount?”, asks the Āḻvār, Again, this grace is twice-blest, in that the Lord feels exultant over the bestowal of His grace on the Āḻvār and the latter is also bubbling with jubilation over his being the object of the Lord’s extra-ordinary love. And yet another phase, the third one is the chorus of praise sung by all the worlds for this act of grace galore on the part of the Lord and what is even more impressive is the revelation of this fact to the Āḻvār by the Lord Himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn mercifully stood inside me to make everyone praise me saying ‘what a benefit he has got’; for such emperumAn, I will not consider any glory other than the glory acquired by this act, as worthy”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thigazhum – radiant (for both emperumAn and AzhwAr, being nirhEthuka (unconditional) and niravadhika (infinite))  
+than – his  
+thiruvaruL – divine mercy  
+seydhu – showering  
+ulagaththAr – people of the world  
+pugazhum – praising (seeing this)  
+adhu – that  
+pugazh – (popular) glory  
+thAn – he  
+kAttith thandhu – revealing to me  
+en uL – inside me  
+thigazhum – shining  
+onRu – a  
+maNik kunRam oththu – like a ruby hill  
+ninRAn – he stood;  
+enakku – for me
+
+(other than this state)  
+maRRu – other  
+pugazhum – praising (him)  
+pugazhum – glory  
+Or – a  
+poruLE – is it worthy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is standing inside me as a shining ruby hill, revealing to me his radiant, divine mercy which is praised by the people of the world; 
+is there any other glory such as praising him, worthy for me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thigazhum than thiruvaruL seydhu* – Unlike limited mercy of others,
+  he showered his \[unlimited\] mercy which brings glory to both him and
+  me.
+- *ulagaththAr …* – emperumAn showed how the people of world are
+  praising the benefit I got. emperumAn is making the whole world to
+  praise as said in [thiruvAimozhi
+  1.5.11](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-11-male-maya/)
+  “*pAlEy thamizhar isaikArar paththar paravum Ayiram*” (sweet milk like
+  pAsurams which are celebrated by those who are well-versed in thamizh,
+  those who are well-versed in music and can sing this and those
+  devotees who understand the meaning). As said in SrI rAmAyaNam bAla
+  kANdam 4.32 “*imau munI pArthiva lakshaNAnvithau kuSeelavau chApi
+  mahAthapasvinau …*” (SrI rAma says – the narration by these saintly
+  kuSa and lava, who are having kingly feature and are great hermits, is
+  bringing good fortune to me; listent to this greatly virtuous legend),
+  the whole world is praising.
+- *en uL …* – Entering in me, considering to have attained the
+  impossible benefit, remaining firmly without leaving and with great
+  glow, stood like a shining ruby hill.
+- *pugazhum pugazh* – Other than this great quality of standing in me, I
+  will not consider any other glory as worthy. I will not even consider
+  his elimination of my attachment towards my senses as something worthy
+  \[in comparison to being inside me\].
+</details>
 </details>
 </details>

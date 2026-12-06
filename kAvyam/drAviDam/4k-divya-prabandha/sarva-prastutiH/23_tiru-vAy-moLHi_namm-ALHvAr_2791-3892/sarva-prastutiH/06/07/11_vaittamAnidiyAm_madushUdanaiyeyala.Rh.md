@@ -1,7 +1,6 @@
 +++
 title = "११ वैत्तमानिदियाम् मदुशूदनैयेयलऱ्ऱि,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१९ - ११</summary>
 
 वैत्त मानिदि याम्मदु  
@@ -217,5 +216,143 @@ The Lord, as the Treasure supreme, can be freely drawn upon, by one and all, wit
 (ई सप्तमदशकद सारांश) - 
 
 ई एळनॆय दशकदल्लि श्री शतारियॆ०ब नायकियु तनगॆ धारक- पोषक - भोग्यवादुदॆल्ला श्रीकृष्णने-ऎन्दु अवनन्ने स्मरिसि कण्णु नीरु तुम्बिकॊण्डु अवनु वास माडुव तिरुक्कोळूरिगे होगि बिट्टिदाळॆन्दु इवळ तायियु अत्यन चिन्नाक्रानॆयागि हेळुवन्तॆ वर्णिसल्पट्टिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “thirunAdu (spiritual realm) will be at the disposal of those who are experts in this decad”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaiththa – preserved  
+mA nidhiyAm – like great wealth
+
+(being the perfectly fit attainable lord)  
+madhusUdhanai – one who eliminates the hurdles of enjoyment  
+alaRRi – blabbering due to sorrow (of not attaining)  
+koththu – flower bunch  
+alar – blossoming  
+pozhil – by garden  
+sUzh – surrounded  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sonna – mercifully spoken  
+paththu – (revealing different meanings) ten  
+nURRuL – centums  
+ippaththu – this decad which highlights the great urge to attain the goal  
+avan – he  
+sEr – residing  
+thirukkOLUrkkE – to thirukkOLUr  
+chiththam – heart  
+vaiththu – placing  
+uraippAr – those who can recite  
+thigazh – having the radiance of bhagavath anubhavam  
+pon – laudable  
+ulagu – paramapadham (spiritual realm)  
+ALvAr – will rule over to their full desire.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is surrounded by garden having blossoming bunches of flower, out of sorrow, blabbered about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who eliminates the hurdles of enjoyment and is the great wealth which is preserved; he mercifully spoke in this decad which highlights the great urge to attain the goal, amongst the ten centums, about emperumAn who is residing in thirukkOLUr; those who can recite this decad placing their heart into it, will rule over to their full desire, the laudable paramapadham which is having the radiance of bhagavath anubhavam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaiththa mA nidhiyAm* – This is the reason for her lone journey and
+  leaving the mother behind. While the accumulated wealth is already
+  present, who would let it perish and not enjoy it!
+- *vaiththa mA nidhi* – Here
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  said as nidhi (wealth) due to the following reasons – being the
+  preserved wealth as said in periya thirumozhi 7.10.4 “*eyppinil
+  vaippinaik kAsinai maNiyai*” (the wealth when one is helpless, the
+  gold and gems), that which makes one hold onto their life when heard
+  about its presence \[just as one would get their life back when one
+  accepts the existence of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\],
+  that which makes everyone fall at the feet of the owner \[even the
+  dhEvathAs will fall at the feet of bhAgavathas who have bhagavath
+  bhakthi\], that which lets one live off it \[when an AchArya teaches
+  about bhagavAn to a Sishya, the Sishya would give offerings\], where
+  no one would blame the owner for living off the wealth \[no one would
+  blame for accepting such offerings\] and would bring great honour
+  \[such AchAryas who have great knowledge about bhagavAn are praised
+  greatly\], such possessor need not worry about anything \[one who has
+  bhagavAn in his heart, need not worry about anything\], one can get
+  anything with that \[one can get anything with bhagavAn’s presence\],
+  and one can enjoy all types of enjoyment with its presence. mAnidhi
+  means highly valued wealth. That is, even after getting everything
+  with it, it remains the same – imperishable. The worldly wealth will
+  perish over time.
+- *madhusUdhanaiyE alaRRi* – madhusUdhana implies he protects himself.
+  The goal itself can eliminate the hurdles and let us enjoy it.
+- *koththalar pozhil* – As said in SrI rAmAyaNam yudhdha kANdam 127.5
+  “*sarvancha kuSalam gruhE*” (everyone is well at home). Just as SrI
+  bharathAzhwAn was having his heart getting closer to perumAL (SrI
+  rAma), the whole of SrI ayOdhyA became green with blossomed flowers
+  realising that he is arriving soon,
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) too became
+  green with blossomed flowers due to
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mind
+  acquiring clarity due to his being fully focussed on
+  [emperumAn,](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  not having the time to think about the separation anymore. When there
+  is so much urge in here
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/),
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\],
+  would there be any shortcoming in facilitating the goal there
+  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]?
+  It changed from the state as said in SrI rAmAyaNam ayOdhyA kANdam 59.5
+  “*apivrukshA:*” (the trees withered) to the state as said in SrI
+  rAmAyaNam yudhdha kANdam 127.19 “*akAla palinO vrukshA:*” (the trees
+  blossomed in non-season).
+- *paththu nURRuL ippaththu* – Like nectar in the ocean, this decad
+  among the thousand pAsurams.
+- *avan sEr …* – Placing their heart on thirukkOLUr where he firmly
+  resides.
+- *uraippAr* – those who recite.
+- *thigazh pon ulagu ALvArE* – Instead of having one person (mother)
+  calling out and another person (daughter) going alone, they would
+  enter the abode where they can eternally enjoy. Instead of having to
+  travel alone, they would travel towards the distinguished abode, being
+  witnessed by the residents of archirAdhi gathi (the multi layered path
+  which leads to paramapadham).
+</details>
 </details>
 </details>

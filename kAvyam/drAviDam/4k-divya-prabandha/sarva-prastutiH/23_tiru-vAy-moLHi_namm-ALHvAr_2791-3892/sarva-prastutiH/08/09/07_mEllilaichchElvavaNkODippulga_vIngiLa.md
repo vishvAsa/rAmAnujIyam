@@ -1,7 +1,6 @@
 +++
 title = "०७ मॆल्लिलैच्चॆल्ववण्कॊडिप्पुल्ग वीङ्गिळन्ताळ्कमुगिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५७ - ०७</summary>
 
 मॆल्लिलैच्चॆल्ववण्कॊडिप्पुल्ग वीङ्गिळन्ताळ्कमुगिन्  
@@ -167,5 +166,128 @@ And lovely betel creepers nestle the mature, sturdy arecanut trees.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “Even the inanimate things of Tiruppuliyūr live in close amity, moving hand in gloves; in such a glorious setting, the Nāyakī would appear to have mingled with the presiding Deity of the place and got on very well with Him,” says the mate unto the elders.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Even the plants of thiruppuliyUr are affectionate towards each other and sustain themselves by union, due to his love and she became drowned in it”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mel – tender  
+ilai – rich leaves  
+selvam – having wealth of beauty  
+vaN – having generosity (by supporting those which needs support)  
+kodi – betel creeper  
+pulga – as it embraces  
+vIngu – being well-grown (due to the union)  
+iLam – very soft  
+thAL – having the bottom portion  
+kamugin – being close to the areca tree
+
+(like those who serve this couple of betel creeper and areca tree)  
+mal – dense  
+ilai – leaf  
+madal – having flower petal (which appears to be a tool for service)  
+vAzhai – plantain trees  
+In – charming, infinitely enjoyable  
+kani – ripened fruits  
+sUzhndhu – due to being in contact with  
+maNam kamazhndhu – greatly fragrant
+
+(being closely located in this manner)  
+pul – dense  
+ilai – having leaf  
+thengin – (tall) coconut trees  
+Udu – in between  
+kAl – southerly wind (which travels as per its desire)  
+ulavum – to roam around  
+thaN – invigorating  
+thiruppuliyUr – in thiruppuliyUr  
+mallalam selvam – having great wealth of love  
+kaNNan – [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thAL – divine feet  
+im madavaral – this young-hearted [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)  
+adaindhAL – reached and enjoyed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In invigorating thiruppuliyUr, as the betel creeper which has rich, tender leaves and wealth of beauty and generosity, embraces the well-grown areca tree which has very soft bottom portion, \[which appears to be served by\] the plantain tree which is having dense leaves and flower petal, with charming, infinitely enjoyable, ripened fruits, being in contact with the greatly fragrant coconut trees with dense leaves, and southerly wind roams around between these trees; this young-hearted [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) reached and enjoyed the divine feet of [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having great wealth of love, in such thiruppuliyUr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mellilai …* – There is generous creeper which is having tender
+  leaves; it appears that this creeper will fully present itself to its
+  bharthA (husband), the areca tree.
+- *vIngu iLam thAL kamugin* – As the creeper embraces the tree, it keeps
+  growing and having its bottom portion loosening. As said in SrI
+  rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi
+  thaththEja:*” (One cannot measure the greatness of the one who is
+  married to the daughter of SrI janaka). As said in SrIvishNu purANam
+  5.13.54 “*dhadhau bAhulathAm skandhE gOpI madhu nighAthina:*” (A
+  cowherd girl placed her creeper like hand on the shoulders of
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is the killer of madhu, the demon).
+- *kamugin mallilai madal vAzhai* – Adjacent to the areca tree, there
+  exists a plantain tree which has huge leaves and flower petals. The
+  plantain tree will provide shade for the betel creeper and areca tree,
+  protecting them from sun.
+- *In kani sUzhndhu* –  Many bunches of banana fruit will be present
+  around the tree.
+- *maNam kamazhndhu* – The wind, without realising the result, with the
+  desire to grasp the fragrance, entered inside, picked up the
+  fragrance, got stuck in the dense presence of plantain trees,
+  subsequently entered in the garden of coconut trees where there is
+  some gap between trees, and roamed around.
+- *pul ilai* – \[three explanations\] 1) leaves which are close to each
+  other; coconut trees which have leaves which are embraced by one
+  another; 2) the coconut trees which have their leaves touching the
+  plantain trees; 3) the leaves which became straightened out due to the
+  dense nature of the garden.
+- *mallalam selvak kaNNan* –
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has wealth of infinite beauty.
+- *thAL adaindhAL* – She reached his divine feet being captivated by his
+  loving quality.
+- *im madavaral* – She who was obedient towards me previously, is now
+  saying she cannot be rescued by anyone.
+</details>
 </details>
 </details>

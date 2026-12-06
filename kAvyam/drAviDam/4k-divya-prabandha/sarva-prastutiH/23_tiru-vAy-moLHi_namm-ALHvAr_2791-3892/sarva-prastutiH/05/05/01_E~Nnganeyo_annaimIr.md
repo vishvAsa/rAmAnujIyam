@@ -1,7 +1,6 @@
 +++
 title = "०१ ऎङ्ङ्गनेयो अन्नैमीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७७ - ०१</summary>
 
 ऎङ्ङऩेयो अऩ्ऩै मीर्गाळ्।  
@@ -192,5 +191,275 @@ With me how can you, elders, find fault?
 548
 
 ता॥ ऎलै जननियरे ! नीवु नन्नन्नु कुरितु कोपमाडोणवु उचितवल्ल ! नीवे परिशीलिसिनोडिरि. नम्म तिरुक्कु ब्बुडि नम्बियॆम्ब सुन्दरमूर्तियन्नु नानु कण्डमेलॆ, अवन शङ्ख चक्र गळॊडनॆयू, पद्मसदृशवाद नेत्रगळॊडनॆयू, बिम्बफलसदृशवाद अधरदॊडनॆयू नन्न मनस्सु यावागलू सञ्चरिसुत्तिदॆ. (अवुगळन्नु बिट्टु इरलारदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “On meditating upon the beauty of your divine face which is together with the AzhwArs (nithyasUris in the form of Sankam, chakram etc), my internal sense (heart/mind) becomes very attached towards it”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annimIrgAL – Oh mothers!  
+nIr – You all  
+O – instead of showing your love  
+ennai – me (who became attached to apt matter)  
+O – when you are supposed to be joyful  
+munivadhu – showing anger  
+enganE – why?  
+nangaL – a distinguished person, matching the greatness of our clan  
+kOlam – attractive  
+thirukkuRungudi – of thirukkuRungudi  
+nambiyai – nambi who is complete with all auspicious qualities  
+nAn – I  
+kaNda pin – after enjoying
+
+(the distinguished symbols which highlight his being the goal)  
+sanginOdum – with SrI pAnchajanyam (conch)  
+nEmiyOdum – with the divine chakra (disc)  
+thAmarai – lotus like attractive  
+kaNgaLOdum – with divine eyes  
+sem – reddish  
+kani – fruit like  
+onRu – unique  
+vAyinOdum – divine lips  
+en – my  
+nenjam – heart  
+selginRadhu – becoming attached
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! Why are you all showing anger towards me instead of showing your love when you are supposed to be joyful? After having enjoyed the attractive nambi of thirukkuRungudi, who is a distinguished person matching the greatness of our clan and who is complete with all auspicious qualities, along with SrI pAnchajanyam, the divine chakram, lotus like attractive divine eyes and reddish fruit like unique divine lips, my heart has become attached \[to him\]. kOlam (attractive) is also explained as an adjective for thirukkuRungudi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enganEyO* … – When some one starts advising others they will forget
+  their own situation. Should one not understand the nature of something
+  which they are trying to eliminate? If you are trying to eliminate my
+  attachment, should you not be angry at the beauty of nambi which
+  caused such attachment in me? What is the match between my current
+  condition and your good advice? Why are you all who have enjoyed the
+  physical beauty of nambi, trying to withdraw me who is engrossed in
+  it?
+- *annaimIrgAL* – Have I ever caused disgrace to our family heritage?
+  Did I not grow up hearing your good words as said in periya thirumozhi
+  7.4.4 “*pErALan pErOdhum periyOr*” (the noble devotees who recite the
+  names of the great lord) and in thiruvAimozhi 3.7.1 “*yavarElum avar*”
+  (anyone who is a devotee)? The same activity which was done by you, if
+  performed by your children, does it become a mistake? Whether it is
+  children or disciples, if they pursue a few steps in bhagavath
+  vishayam, should they not be celebrated? When the wife of
+  kUraththAzhwAr \[the father of
+  [kUraththAzhwAn/kUrESa](http://acharyas.koyil.org/index.php/kuraththazhwan/)\]
+  shed her body and left for the divine abode, some one asked him “Shall
+  we arrange to have you married again?”, he replied “that will end up
+  being a hurdle for
+  [AzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/); now,
+  SAsthram says ‘*anASrami na thishtEth’* (one should not be devoid of a
+  proper ASramam \[brahmcharyra (celibate bachelorhood), gruhastha
+  (married life), vAnaprastha (retired life in seclusion) and sanyAsa
+  (mendicant life) are the four ASramams. One should be situated in a
+  proper ASrama. Once having entered gruhastha life, being without wife
+  is considered as inappropriate\]); analysing the situation ‘shall I
+  follow SAsthram or shall I engage in caring for a bhAgavatha \[AzhwAn
+  here\]’, he decided, instead of focussing on sAmAnya dharmam (normal
+  rules of SAsthram), this viSEsha dharmam (special situation) is
+  stronger \[and hence, is given more importance\]” and avoids second
+  marriage.
+- *ennai munivadhu nIr* – Should you not show your anger on nambi, who
+  made me not listen to your advice?
+- *ennai* – Why are all of you who are fully engaged in nambi
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  beauty yourselves, showing your anger on me who is fully engrossed in
+  the beauty of nambi?
+- *nangaL …* – If you don’t know your own nature, should you also not
+  know about nambi too?
+- *nangaL* – nambi’s beauty is like a complete diet for this clan \[of
+  this\]. Unlike those who engaged in countless austerities towards
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was begotten
+  by surrendering unto nambi. It is well known that “udaiyanangaiyAr
+  (mother of AzhwAr) surrendered to nambi \[prayed him\] and became
+  divinely pregnant with AzhwAr in her womb”. AzhwAr too himself says in
+  thiruviruththam 37 “*nedungAlamum kaNNan nIL malarp pAdham paravip
+  peRRa*” (AzhwAr was begotten by praying to krishNa’s long lotus like
+  divine feet). kOlam (attractive) is an adjective to explain how the
+  thirukkuRungudi town is decorated well in all aspects; or it can be
+  considered as an adjective for nambi’s beauty.
+- *nambiyai* – Why are you trying to withdraw me who is captivated by
+  nambi who is complete with auspicious qualities?
+- *nambiyai nAn* – Just as there is no shortcoming in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  his beauty etc to captivate others, I have no shortcoming in desire to
+  be captivated.
+- *kaNda pin –* You too are advising after seeing emperumAn.*  *
+- *kaNda pin* – You are doing “*gathE jalE sEthu bandhanam*” (building a
+  bridge/dam after the floods have passed). You should have stopped me
+  before I saw him, is it possible to do so now?
+
+When asked “What has happened that will not allow us to withdraw you from him?”, she explains how she is captivated by what is on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s hand and his face.
+
+- *sangu* … – Your advice will work only for those who have a heart.
+- *sanginOdum* – As said in nAchchiyAr thirumozhi 7.7 “*sengamala
+  nANmalarmEl thEnugarum annam pOl*” (like a swan sucking the honey from
+  red lotus flower), \[nambi\] has a white SrI pAnchajanyam (divine
+  conch) which is contrasting the dark complexion of his divine form; if
+  this is an ornament for this hand, the nEmi (divine chakra, the
+  weapon) appears as the ornament for the other hand, without the need
+  for any other decoration.
+- *thAmaraik kaNgaLOdum* – On seeing the eyes, she lost focus from the
+  hands. The eyes which resembled lotus flower due to their expanded
+  state etc.
+- *sem kani vAy* – With the smile which says “*thavAsmi*” (I am yours)
+  and makes one think “he is ours”.
+- *onRinOdum* – \[Explaining collectively, how
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart is
+  reaching out to all aspects of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  With the divine lips which will make one forget everything as the
+  [mukthAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  will forget the material experience. Alternative explanation – the
+  heart reaches out to all beautiful aspects of nambi, as jAthi
+  (species) pervades the whole vyakthi (entity). It appears that
+  AzhwAr’s heart has become equivalent to
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  When he pervades, he does so fully unlike the normally pervasive
+  nature of AkASam (ether). Similarly, AzhwAr’s heart too has reached
+  all different beautiful aspects of nambi.
+- *selginRadhu* – It is still going and has not reached the end. When
+  they (the mothers) say “We have also enjoyed nambi’s beauty fully; you
+  cannot refuse our advice”, she replies “I can refuse your advice, but
+  I cannot refuse nambi’s divine face”.
+
+They ask “Why are we not having such feelings?”, she says,
+
+- *en nenjamE* – Unlike you all, my heart has enjoyed him, as he himself
+  revealed about his nature to my heart.
+
+\[It appears that a SrIvaishNava may have entered the assembly, and hence nampiLLai is explaining the pAsuram again\]
+
+- *enganEyO* … – Why are they showing their anger towards me instead of
+  showing it towards nambi, whose beauty is the cause for my attachment
+  towards him? How come they raised me so that I have natural attachment
+  towards nambi, but now showing anger towards me \[for having such
+  attafhment\]? While you yourself have taught these previously, when I
+  set out to enjoy him, why are you condemning me?
+- *kOlam* – He is having such beauty that it will stop me from
+  withdrawing from him.
+- *thirukkuRungudi nambiyai* – Did I get captivated in the supremacy, to
+  be withdrawn? \[No, I am captivated in his saulabhyam (simplicity)\].
+- *nambiyai* – Can I withdraw citing lack of qualities in him? \[No, he
+  is nambi, filled with auspicious qualities\].
+- *nAn kaNda pin* – Can I withdraw citing lack of desire in me? \[No\].
+- *sanginOdum* – She has special association with SrI pAnchajanyam, the
+  divine conch \[which is why she is highlighting it first\], since both
+  \[the conch and [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)\] understand
+  the taste of his lips; like those who consume from the same container.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
+
+*enganEyO annaimIrgAL! ennai munivadhu nIr*  
+*nangaL kOlath thirukkuRungudi nambiyai nAn kaNda pin*  
+*sanginOdum nEmiyOdum thAmaraik kaNgaLOdum*  
+*senganivAy onRinOdum selginRadhen nenjamE*
+
+Oh mothers! Why are you all showing anger towards me instead of showing your love when you are supposed to be joyful? After having enjoyed the attractive nambi of thirukkuRungudi, who is a distinguished person matching the greatness of our clan and who is complete with all auspicious qualities, along with SrI pAnchajanyam, the divine chakram, lotus like attractive divine eyes and reddish fruit like unique divine lips, my heart has become attached \[to him\]. kOlam (attractive) is also explained as an adjective for thirukkuRungudi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+प्रथम पासुरम् में, पराङ्कुश नायिका (प्रेमिका/नायिका भाव में निमग्न श्री नम्माऴ्वार्/पराङ्कुश) कहती है —’मेरा यह व्याकुल हृदय साक्षात उन आऴ्वारों (शंख, चक्र आदि के रूप में अवतरित हुए नित्यसूरियों) के प्रति पूर्णतः अनुरक्त हो चुका है, जो हमारे दिव्य प्रभु ‘नम्बि’ के विशिष्ट, अलौकिक प्रतीक हैं और जो उनकी अनुपम एवं सर्वोपरि शारीरिक छवि की परम शोभा हैं।’
+
+**प्रथम पासुरम –**
+
+*ऎङ्गनेयो अन्नैमीर्गाळ्! ऎन्नै मुनिवदु नीर्  
+नङ्गळ् कोलत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+सङ्गिनोडुम् नेमियोडुम् तामरैक् कण्गळोडुम्  
+सॆङ्गनिवाय् ऒन्ऱिनोडुम् सॆल्गिन्ऱदॆन् नॆञ्जमे*
+
+हे मेरी स्नेहमयी माताओं! इस मंगलमय समय पर जब आप सभी को हर्षित और प्रफुल्लित होना चाहिए, तब आप उत्सव मनाने के स्थान पर मुझ पर ऐसा कोप और क्रोध क्यों प्रदर्शित कर रही हैं?
+
+जब से मैंने हमारे पावन कुल की महिमा और गरिमा के सर्वथा अनुकूल, समस्त दिव्य कल्याणकारी गुणों से परिपूर्ण, परम दिव्य धाम ‘तिरुक्कुऱुङ्गुडि’ के उस अत्यंत मनमोहक *(कोलम्)* प्रभु ‘नम्बि’ के सौंदर्य् का रसपान किया है, तब से मेरा यह चंचल हृदय पूर्णतः उन्हीं के अनुराग में बंध गया है। मेरा यह मन अब पूरे रूप से उनके पावन ‘श्री पाञ्चजन्य’ शंख, उनके तेजस्वी दिव्य चक्र, उनके कमल-समान सम्मोहक एवं विशाल नयनों और पके हुए रक्त-वर्ण (लाल) फल के समान अद्वितीय एवं रसीले अधरों की अनुपम छवि में ही जाकर रम गया है। 
+
+अनुवादक टिप्पणी – *कोलम्* (मनमोहक), जिसे नम्बि भगवान के लिए विशेषण के रूप में समझाया है, यह विशेषण तिरुक्कुऱुङ्गुडि क्षेत्र के साथ भी व्याख्या में स्पष्ट किया जाता है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। नम्बियिऩ् तऩित्तुवम् वाय्न्द अडैयाळमाऩ तिरुवाऴि तिरुच्चङ्गत्ताऴ्वार्गळिलुम्, प्रदाऩमाऩ अवयव अऴगिलुम् ऎऩ् नॆञ्जु ईडुबडुगिऱदु ऎऩ्गिऱाळ्।
+
+*ऎङ्ङऩेयो अऩ्ऩैमीर्गाळ्! ऎऩ्ऩै मुऩिवदु नीर्*  
+*नङ्गळ् कोलत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*सङ्गिऩोडुम् नेमियोडुम् तामरैक् कण्गळोडुम्*  
+*सॆङ्गऩिवाय् ऒऩ्ऱिऩोडुम् सॆल्गिऩ्ऱदॆऩ् नॆञ्जमे*
+
+अऩ्ऩैमीर्गाळ्! ऎऩ्ऩैप् पॆऱ्ऱ नीङ्गळ् ऎऩक्कु विरुप्पमाऩदैच् चॆय्यामल्, ऎऩ्ऩै निऩैत्तु उगक्क वेण्डियिरुक्क इप्पडिक् कोबप्पडुवदु एऩ्? नम् कुडिक्कुत् तऩित्तुवम् वाय्न्दवराय्, अऴगिय तिरुमेऩियुडैयवराय्, तिरुक्कुऱुङ्गुडियिल् कल्याणगुण पूर्त्तियैयुडैय नम्बियै नाऩ् अऩुबवित्तबिऩ् अवरुडैय सङ्गिऩोडुम्, तिरुवाऴियोडुम्, तामरैबोले अऴगाय् इरुक्कुम् तिरुक्कण्गळोडुम् सिवन्द कऩिबोले तऩित्तुवमाय् इरुक्कुम् तिरुवदरत्तोडुम् ऎऩ् नॆञ्जु आसैयुडऩ् सॆल्गिऱदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 1:**  
+  
+परांकुश नायकि हेळुत्ताळॆ “ नन्न हृदयक्कॆ शंखु, चक्र मुंताद आळ्वाररुगळ जॊतगॆ लगत्तु एर्पट्टिदॆ. अवुगळॆल्ला नंबिय विशिष्ट संकेतगळु मत्तु अवर सौंदर्‍यक्कॆ मॆरगु तंदंतहवु.  
+  
+***ऎङ्गनेयो अन्नैमीर्गाळ् ऎन्नै मुनिवदु नीर्  
+नङ्गळ् कोलत्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+शङ्गिनोडुम् नेमियोडुम् तामरैक्कण्‍गळोडुम्  
+शॆङ्गनिवायॊन्‍ऱिनोडुम् शॆल्‍हिन्‍ऱदु ऎन्नॆञ्जमे॥  ***
+  
+ओ! तायंदिरे नन्न मेलॆ एतक्कागि कोपगॊंडिद्दीरि? इदर बदलागि नीवु प्रीतियन्नु तोरि आनंददिंद इरबेकु. तिरुक्कुरुंगुडिय आकर्षक नंबियन्नु आनंदिसिद मेलॆ , अवरु विशिष्टवाद नम्म संततिगॆ सरि हॊंदुववरु. अवरु ऎल्ला कल्याण गुणगळिंद परिपूर्णरादवरु. अवर श्री पांचजन्यम्, दिव्यचक्रम्, तावरॆय दळदंतह आकर्षक कण्णुगळु , कॆंपाद हण्णिनंतह दिव्य तुटिगळु , नन्न हृदयक्कॆ लगत्तु एर्पट्टिदॆ. (कोलम् – आकर्षक ऎंब गुणवाचकवन्नु तिरुक्कुरुंगुडिगॆ इल्लि बळसिद्दारॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “नंबि विशेष अलंकरण चिह्नालैन शंख चक्र स्वरूपालुगा उन्न आळ्वार्ल कॊरकै, ना हृदयं आराटपडुतुंदि”. अनि परांगुश नायकि तॆलुपुतुंदि.
+
+ऎंगनेयो अन्नै मीर्गाल् !  ऎन्नै मुनिवदु नीर्  
+नंगळ्‌ कोल त्तिरुक्कुऱुंगुडि नम्बियै नान्‌ कण्ड पिन्  
+शंगिनोडुं नेमियोडुं तामरै क्कण्गळोडुं  
+शॆंगनि वाय्‌ ऒन्ऱिनोडुं शॆल्गिन्ऱदॆन् नॆंजमे
+
+ओ तल्लुलारा! मीरु संतोषमुगा उंडि, नापै प्रेम वॊलकबोयकुंडा कोपं चूपुतुन्नारु ऎंदुकु? गुण संपूर्णुडु, शंख चक्रमुलनु धरिंचि लेत कमलमु वंटि आकर्षणीयमैन नेत्रालतो, दॊंडपंडु वंटि अधर सौंदर्यमुतो तिरुक्कुरुंगुडिलो उन्न अति मनोहरुडैन नंबिनि आस्वादिंचिन तरुवात, ना हृदयं अतडिकि आकर्षितमैपोयिनदि. ‘कोलं’ (आकर्षणीयमैन) कूडा तिरुक्कुरुंगुडिकि ऒक विशेषणंगा इक्कड विवरिंचबडिंदि.
+</details>
 </details>
 </details>

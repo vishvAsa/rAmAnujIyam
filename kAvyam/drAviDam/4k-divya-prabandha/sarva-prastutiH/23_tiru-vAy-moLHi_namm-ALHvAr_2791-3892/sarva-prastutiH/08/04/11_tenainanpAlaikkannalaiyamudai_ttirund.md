@@ -1,7 +1,6 @@
 +++
 title = "११ तेनैनन्पालैक्कन्नलैयमुदै त्तिरुन्दुलगुण्डवम्मानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०६ - ११</summary>
 
 तेनैनन्पालैक्कन्नलैयमुदै त्तिरुन्दुलगुण्डवम्मानै  
@@ -219,5 +218,114 @@ The mysterious cycle of birth and rebirth, no more to dread.
 \(i\) Release from family bondage, that is, end of the great saga of worldly life and attainment of the final bliss of eternal service unto the Lord in Heaven are the benefits of chanting this decad. Attainment of the heavenly bliss automatically results in the severance of worldly ties, like unto the prince, languishing in prison, being crowned as soon as the king dies, (so as to avoid the land going without a monarch even for a while), followed by the removal of his fetters.
 
 \(ii\) The Āḻvār grew apprehensive of the Lord’s safety because of His extra-ordinary sweetness, like unto honey, milk and cane-juice and this fear got dispelled by the recollection of the Lord’s unique prowess in sustaining all the worlds, during the deluge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the creation etc which are the key principle of sAmAnAdhikaraNyam ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the subtratum of all), which is explained in this decad and highlights the results for those who learn this prabandham.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “for those who practice this decad, this decad itself will take them to paramapaham first and will eliminate this great drama of samsAra (material realm)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEnai – being honey (which has a combination of all tastes)  
+nan – naturally tasty  
+pAlai – being milk  
+kannalai – sugarcane (which is sweet in every part)  
+amudhai – being nectar (amrutham which brings one’s life back from death)
+
+(being relishable in all manner in this way)  
+thirundhu ulagu – distinguished great world  
+uNda – protected by consuming (so that it does not get destroyed in deluge)  
+ammAnai – being the lord  
+vAnam – resident of higher world  
+nAnmuganai – brahmA  
+malarndha – blossomed  
+thaN – fresh  
+koppUzh malar misai – in the lotus flower in the divine navel  
+padaiththa – created  
+mAyOnai – amazing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+kOnai – (due to that) being the natural lord  
+vaN – having unsurpassed wealth  
+kurugUr – being the leader of thirukkurugUr ([AzhwArthirunagari](http://azhwarthirunagari.koyil.org))  
+vaN – greatly magnanimous  
+satakOpan – AzhwAr  
+sonna – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+vAnin mIdhu – on paramapadham  
+ERRi – will help those practice it to reach  
+aruL – acceptance by bhagavAn (of kainkarya sAmrAjyam (engaging in constant service))  
+seydhu – facilitate  
+piRavi – in the form of this bondage in material realm  
+mA mAyak kUththinai – amazing drama  
+mudikkum – will finish
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like honey, naturally tasty milk, sugarcane and nectar; being the lord, he protected the distinguished great world by consuming it; such amazing emperumAn created brahmA in the blossomed, fresh lotus flower in his divine navel and is hence the natural lord; the greatly magnanimous [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) of thirukkurugUr which is having unsurpassed wealth mercifully spoke about such emperumAn in this decad among the thousand pAsurams; this decad will will help those who practice it to reach paramapadham and facilitate acceptance by bhagavAn and will finish this amazing drama in the form of this bondage in material realm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- thEnai … – The reasons for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s fear are
+  highlighted;
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  relishable nature is that which causes fear in AzhwAr. emperumAn who
+  is relishable for me in all manner. He is said as “*sarvarasa:*” (root
+  of all taste).
+- *thirundhulaguNda …* – The reasons for the removal of fear are
+  explained. The great lord who consumed the organised world to be not
+  destroyed in deluge by placing it in his stomach and protecting it.
+- *vAnam …* – The amazing lord who created brahmA who is in the sky
+  \[higher world\] in the lotus flower in his \[emperumAn’s\] divine
+  navel, which has freshness which is necessary for creation.
+- *kOnai* – The natural lord. It is clear that the oneness of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with brahmA et al which was highlighted previously are not in direct
+  entity itself, but in a cause-effect relationship \[bhagavAn being the
+  cause and everyone else being effect\]. Being the companion when
+  needed during dangerous times, being capable of re-creating those whch
+  were annihilated and being the apt lord.
+- *vaN kurugUr …* – When a country become leaderless, the prince \[who
+  was previously prisoned for some reason\] will be crowned first and
+  then his shackles will be cut off; similarly, this decad will first
+  grant paramapadham and then eliminate this great drama of samsAra.
+</details>
 </details>
 </details>

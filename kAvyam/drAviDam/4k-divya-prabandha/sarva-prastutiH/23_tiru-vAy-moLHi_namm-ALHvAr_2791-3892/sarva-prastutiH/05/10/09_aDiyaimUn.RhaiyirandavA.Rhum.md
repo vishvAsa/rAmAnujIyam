@@ -1,7 +1,6 @@
 +++
 title = "०९ अडियैमून्ऱैयिरन्दवाऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४० - ०९</summary>
 
 अडियै मूऩ्ऱै यिरन्द वाऱुम् अङ्गेनिऩ्ऱाम्  
@@ -185,5 +184,123 @@ That I am, when will ḷ on You meditate, calm and steady?
 केळुम् तोम्-केळुवागलॆल्ला, ऎ९ नॆ र्नि तनक्के निन्न सौशील्यातिशयक्कॆ, करैनु - द्रवीभूतवागि, उकुम्- प्रविसुत्तिदॆ वल्- प्रबलवाद, कॊडिय - क्रूरवाद, विनैर्ये महा पापवुळ्ळ नानु, उन्नै-निन्नन्नु, ऎनुकॊल् यावागलो, कूडुवदु-सेरुवुदु ?
 
 ता॥ मूरु हॆज्जॆ भूमियन्नु नीनु याचिसिद प्रकारवू, अल्लि निन्ते समुद्रगळन्नू भूमियन्नू आकाशवन्नू समग्रवागि निन्न ऎरडु पादगळिन्द आक्रमिसि निन्न मनोरधसिद्धियं पडॆद प्राधान्यवू इवुगळन्नॆल्ला केळुव समयदल्लॆल्ला नन्न मनस्सु निन्न सौशील्यादि गुणक्कॆ वशवागि द्रवीभूतवागि स्रविसुत्तिदॆ. इन्तह प्रबलवाद महा पापवुळ्ळ नानु निन्नन्नु सेरि अनुभविसुवुदु यावागलो ? (ऎन्दु चिन्नाकान्यरागुत्तारॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have become very weak thinking about your incarnation of thrivikrama. When will I sustain myself and enjoy you?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Instead of asking for the three worlds)  
+mUnRu – three  
+adiyai – feet  
+irandha – humbly requested so that he \[mahAbali\] cannot refuse  
+ARum – way  
+angu – in that yagyavAtam (the place of fire sacrifice) where he agreed and promised on water  
+ninRE – standing  
+Azh – deep  
+kadalum – oceans  
+maNNum – the earth which has seven islands  
+viNNum – the sky going up to brahma lOkam (the abode of brahmA)  
+IradiyAl – with two feet  
+mudiya – to cover  
+mudiththuk koNda – fulfilled his desire  
+mukkiyamum – predominance  
+avai – those  
+nodiyum – to say  
+ARu – way  
+kEtkum thORum – every time I hear  
+en – my  
+nenjam – heart  
+nin thanakkE – Being avAptha samastha kAma (one how is having no unfulfilled desires), you became a seeker for the sake of your devotee – your qualities such as simplicity  
+karaindhu – melt  
+ugum – flowing away;  
+val – too strong to be atoned  
+kodiya – which cannot be wished away other than by experiencing  
+vinaiyEn – me who am having sin in the form of love (to not become broken), to steady myself and enjoy you  
+unnai – you  
+enRu kol – when  
+kUduvadhu – will I reach?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) humbly requested three feet \[of land\] so that he \[mahAbali\] cannot refuse; his predominance of standing right in that yagyavAtam and fulfilling his desire by covering with two feet the deep oceans, the earth which has seven islands and the sky going up to brahma lOkam; every time I hear anyone telling those aspects, my heart is melting and flowing away towards the qualities such as simplicity of yours, who are avAptha samastha kAma yet became a seeker for the sake of your devotee. When will I, who am having very strong unatonable sin in the form of love (to not become broken), reach you to steady myself and enjoy you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *adiyai mUnRai irandha ARum* – Though these (worldly entities) do not
+  pray for your mercy, not only you show your care towards them, you
+  also ensure that the strong do not trouble the weak.
+- *adiyai mUnRai irandha ARum* – Instead of directly attacking mahAbali,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  prayed for three feet. Had emperumAn only prayed for two feet, he
+  could not have imprisoned mahAbali \[The third step was placed on the
+  head of mahAbali to imprison him\].
+- *angE ninRu* – If he stepped away from the hermitage where the fire
+  sacrifice was happening, some one could blame him “he cheated”
+  \[hence, he scaled the worlds from right there\].
+- *Azh kadal …* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  started taking the first step to melt
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart. He
+  scaled the earth and the sky in his two steps and covered them all.
+- *mukkiyamum* – Greatness (predominance). The greatness acquired due to
+  cheating \[others\] for the sake of his devotees. Alternative
+  explanation – the greatness of having everything other than himself
+  under his divine feet.
+- *nodiyumARu …* – nodidhal – solludhal (speaking). The great incident
+  of thrivikrama incarnation is narrated by great sages such as vyAsa et
+  al – everytime I hear the way they explain it. I don’t need to speak
+  about it \[just hearing is sufficient to melt me\].
+- *en nenjam nin thanakkE karaindhugum* – I am neither having generosity
+  like mahAbali nor ruling the worlds like indhra; but my mind is
+  becoming very weak towards you.
+- *kodiya val vinaiyEn* – As said in SrIvishNu dharmam mangalyasthavam
+  “*yannAma sankIrthanathO mahAbayAth vimOkshamApnOthi*” (On reciting
+  whose names, one becomes freed from great fear), while it is said that
+  chanting of the divine names will relieve one from great sins, I am
+  such a great sinner that, the same \[chanting of the divine names\] is
+  causing my weakness.
+- *unnai enRu kol kUduvadhE* – When will I sustain myself and enjoy you?
+  When I reach you to enjoy you?
+</details>
 </details>
 </details>

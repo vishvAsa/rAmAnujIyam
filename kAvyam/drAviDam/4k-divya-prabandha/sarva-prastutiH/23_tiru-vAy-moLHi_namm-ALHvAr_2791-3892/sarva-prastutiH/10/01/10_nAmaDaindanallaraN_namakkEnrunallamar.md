@@ -1,7 +1,6 @@
 +++
 title = "१० नामडैन्दनल्लरण् नमक्कॆन्रुनल्लमरर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७९२ - १०</summary>
 
 नामडैन्दनल्लरण् नमक्कॆन्रुनल्लमरर्  
@@ -159,5 +158,140 @@ Seeing in Him, the Refuge, safe and sound.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār invites those that are inclined to listen to him to utter the name of Tirumōkūr and adore that holy centre where stays the great Benefactor, ever ready to extend protection to His devotees, assuming the appropriate Form, at His sweet volition. Well, this is the place where even the Devas come and take refuge, frightened by the formidable Asuras, hell-bent to land them in miseries.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says \[to people at large\] “Oh you who are related to me! Have attachment towards thirumOgUr where sarvarakshakan (protector of all) is mercifully residing, think about it and praise it”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+“namakku – exclusively for us  
+nAm adaindha – one we surrendered unto  
+nal araN – distinguished protection”  
+enRu – considering this way  
+nal amarar – dhEvas (celestial beings) who know the noble aspects  
+thImai seyyum – those who engage in evil deeds  
+val – very strong  
+asurarai – towards the asuras (demoniac persons)  
+anjich chenRu adaindhAl – when taken shelter, out of fear  
+kAma rUpam koNdu – assuming apt, desirable form  
+ezhundhu – tumultuously  
+aLippAn – one who protects  
+thirumOgUr – thirumOgUr’s  
+nAmamE – glorious fame  
+namargAL – all of you who are related to us  
+navinRu – speak  
+eNNumin – and think;
+
+(not stopping with that)  
+Eththumin – praise out of love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When dhEvas who know the noble aspects, become fearful of the very strong asuras who engage in evil deeds and take shelter of emperumAn considering “he is our exclusive, distinguished protector whom we surrendered unto”, he tumultuously protects us assuming an apt, desirable form. Oh all of you who are related to us! Speak and think about the glorious fame of thirumOgUr which is such emperumAn’s abode; praise it out of love. kAma rUpam also indicates emperumAn’s feminine form in mOhini avathAram to give nectar to dhEvas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nAm adaindha …* – The dhEvas sing saying “Our good protection, which
+  we have taken shelter unto”.
+- *nal amarar* – AzhwAr is praising them as “nal amarar” (good dhEvas)
+  since they know that he is the means when they are faced with
+  dangerous situations. This is the distinguishing factor from the
+  asuras \[asuras won’t depend on bhagavAn ever\].
+- *thImai seyyum …* – When they fear for asuras who are always engaged
+  in harming others, and surrender unto emperumAn.
+- *kAmam …* – thirumOgUr, which is the abode of emperumAn who assumes a
+  form which is apt for the protection.
+- *nAmamE navinRu* – Oh those who are related to me! Recite the name of
+  the town, think about it and praise it, out of overwhelming love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says \[to people at large\] “Oh you who are related to me! Have attachment towards thirumOgUr where sarvarakshakan (protector of all) is mercifully residing, think about it and praise it”.
+
+*nAm adaindha nal araN namakkenRu nallamarar*  
+*thImai seyyum vallasurarai anjich chenRadaindhAl*  
+*kAma rUpangoNdu ezhundhaLippAn thirumOgUr*  
+*nAmamE navinRu eNNumin Eththumin namargAL!*
+
+When dhEvas who know the noble aspects, become fearful of the very strong asuras who engage in evil deeds and take shelter of emperumAn considering “he is our exclusive, distinguished protector whom we surrendered unto”, he tumultuously protects us assuming an apt, desirable form. Oh all of you who are related to us! Speak and think about the glorious fame of thirumOgUr which is such emperumAn’s abode; praise it out of love. kAma rUpam also indicates emperumAn’s feminine form in mOhini avathAram to give nectar to dhEvas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। अडियार्गळ् आसैप्पट्ट तिरुमेऩियै ऎडुत्तुक्कॊण्डु रक्षिप्पवऩुडैय तिरुमोगूरिऩ् तिरुनामत्तै नम्मोडु अन्वयमुडैयवर्गळ् निऩैत्तुक् कॊण्डाडुङ्गळ् ऎऩ्गिऱार्।
+
+*नाम् अडैन्द नल् अरण् नमक्कॆऩ्ऱु नल्लमरर्*  
+*तीमै सॆय्युम् वल्लसुररै अञ्जिच् चॆऩ्ऱडैन्दाल्*  
+*काम रूबङ्गॊण्डु ऎऴुन्दळिप्पाऩ् तिरुमोगूर्*  
+*नाममे नविऩ्ऱु ऎण्णुमिऩ् एत्तुमिऩ् नमर्गाळ्!*
+
+“नमक्कु नाम् पाऱ्ऱिऩ अरण् सिऱन्द ऒऩ्ऱु” ऎऩ्ऱुगॊण्डु नल्लदऱियुम् तेवर्गळ्, पॊल्लाङ्गैच् चॆय्युम् मिगवुम् वलिमै वाय्न्द असुरर्गळैप् पार्त्तु अञ्जिच्चॆऩ्ऱु अडैन्दाल्, अवर्गळ् विरुम्बिऩ तिरुमेऩियैक्कॊण्डु किळर्न्दु रक्षिप्पवऩुडैय तिरुमोगूरिऩ् पुगऴैये, नम्मुडऩ् तॊडर्बुडैयवर्गळाऩ नीङ्गळ् पयिऩ्ऱु निऩैयुङ्गळ्। अवऱ्ऱै प्रेमत्तुडऩ् कॊण्डाडुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हत्तनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ (अगाध जनसमूहक्कॆ) “ओह्! ननगॆ संबंधिसिरुव जनगळे! सर्वरक्षकनु करुणॆयिंद नॆलॆसिरुव तिरुमोगूरिन मेलॆ प्रीतियन्नु बॆळॆसिकॊळ्ळि. अदन्नु हॊगळि, ज्ञापिसिकॊळ्ळि.”  
+  
+***नाम् अडैन्द नल्लरण् नमक्कॆन्‍ऱु नल्‍ अमरर्,  
+तीमै शॆय्युम् वल् अशुररै अञ्जि च्चॆन्‍ऱडैन्दाल्,  
+कामरूपम्‍कॊण्डु ऎऴुन्दळिप्पान् तिरुमोगूर्,  
+नाममे नविन्‍ऱॆण्णुमिन् एत्तुमिन् नमर्गाळ् ॥***  
+  
+तिरुमोगूरिन महत्वद बग्गॆ तिळिद देवतॆगळु, असुररिंद भयभीतरादरु. असुररु कॆट्ट कृत्यदल्लि पाल्गॊंडु , नंतर ऎंपॆरुमानरल्लि आश्रय पडॆदरॆ, ‘ऎंपॆरुमानरु नमगागि प्रत्येक मत्तु विशिष्ट रक्षक , अवनिगॆ नावु शरणु हॊंदुत्तेवॆ’ ऎंदु हेळिदरॆ, अवनु सडगरदिंद , अवरिगॆ सरियाद , अवरु आसॆपट्ट रीतियल्लि अवरन्नु कापाडुत्तानॆ. ओह् जनगळे! प्रसिद्धवाद तिरुमोगूरिन बग्गॆ मातनाडि मत्तु योचिसि.. अदु अंतह विशिष्टवाद ऎंपॆरुमानर वासस्थळवागिदॆ. अदन्नु प्रीतियिंद हॊगळि.  
+काम रूपम् ऎंबुदु देवतॆगळिगॆ अमृतवन्नु कॊडलु ऎंपॆरुमानरु धरिसिद स्त्री रूपवाद मोहिनि अवतारवॆंदू आगुत्तदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-**  “ओ ना बंदुवुलारा! सर्वरक्षकुडु अयिन भगवानुडु निवासुडै उन्न तिरुमोगूर् पट्ल आसक्ति पॆंचुकोडि, दानि गुरिंचि ध्यानिंचंडि, कीर्तिचंडि”, अनि आळ्वारु समस्थ जनावळि कि तॆलियजेस्तुन्नारु.
+
+नां अडैंद नल्लरण्‌ नमक्कॆन्ऱु नल्लमरर्‌  
+तीमै शॆय्युं वल्लशुररै  अंजि च्चॆन्ऱडैंदाल्‌  
+काम रूपं कॊंडु ऎळुदळिप्पान्‌ तिरुमोगूर्‌  
+नाममे नविन्ऱु ऎण्णुमिन्‌  एत्तुमिन्‌ नमर्गाळ्‌
+
+गॊप्प गॊप्प विषयालु तॆलिसिन देवतलु कूडा अति बलशालुलैन असुरुलकु भयपडि, “अतडु आश्रित वत्सलुडु, सर्व रक्षकुडु” अनि भाविंचि भगवानुडिनि आश्रयिंचिनप्पुडु, अतडु आया समय कालमुल बट्टि समुचित स्वरूपान्नि दाल्चि मनलनु रक्षिस्ताडु. मनतो संबंधं उन्न मीरंदरू! अटुवंटि भगवानुडि निवासमैन तिरुमोगूर् यॊक्क अद्भुतमैन कीर्ति गुरिंचि ध्यानिंचंडि मरियु स्तुतिंचंडि; प्रेमतो प्रशंसिंचंडि. ‘काम रूपमु’ अनगा देवतलकि अमृतान्नि इव्वडानिकि मोहिनि अवतारांलो वच्चिन भगवानुडि यॊक्क स्त्री स्वरूपान्नि सूचिस्तुंदि.
+</details>
 </details>
 </details>

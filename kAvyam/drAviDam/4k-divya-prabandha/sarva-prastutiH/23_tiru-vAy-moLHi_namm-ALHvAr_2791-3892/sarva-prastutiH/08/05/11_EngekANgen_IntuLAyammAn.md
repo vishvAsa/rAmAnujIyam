@@ -1,7 +1,6 @@
 +++
 title = "११ ऎङ्गेकाण्गेन्\\! ईन्तुळायम्मान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१७ - ११</summary>
 
 ऎङ्गेकाण्गेन्\! ईन्तुळायम्मान् तन्नैयान्? ऎन्रॆन्रु  
@@ -213,5 +212,113 @@ Will, right here and now, enjoy with no intermission bliss supreme.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The end-song avers that those that learn this decad will Me steeped in God-enjoyment, day and night, right in this word and, in this very birth, without undergoing the hardships and the vicissitudes which the Āḻvār had to pass through. The Lord will, on His part, make amends for His remissness in not responding to the Āḻvār’s invitation, as in the opening song of this decad, to come and take service from him, by duly requiting the chanters of this decad. Unto these persons, He will rush up and shower on them divine bliss without intermission.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who are expert in this decad, without going through the suffering of AzhwAr, will attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in this world, in this birth itself and will remain eternally joyful.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+“In – ultimately enjoyable  
+thuzhAy – wearing thiruththuzhAy (thuLasi) garland  
+ammAn thannai – [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+yAn – I (who have great urge/sorrow)  
+engE – where  
+kANgEn – will see”  
+enRu enRu – saying this repeatedly  
+angE – towards his enjoyability and lordship  
+thAzhndha – loving  
+soRkaLAl – with the words  
+am – attractive  
+thaN – invigorating  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – AzhwAr
+
+(while explaining bhagavAn’s nature)  
+sengEzh – with honesty  
+sonna – mercifully spoke  
+AyiraththuL – among the thousand pAsurams  
+ivaiyum paththum – this decad  
+vallArgaL – those who can recite with true emotions  
+ingE – in this world itself  
+kANa – to be seen (by all)  
+ippiRappE – in this birth itself  
+elliyum kAlai – without a break, in night and day  
+magizhvar – will acquire the joy caused by experiencing bhagavAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of attractive, invigorating [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) was repeatedly saying “where will I see [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is wearing ultimately enjoyable thuLasi garland?” mercifully spoke with loving words towards his enjoyability and lordship, with honesty, this decad among the thousand pAsurams. Those who can recite it with true emotions will acquire the joy caused by experiencing bhagavAn, without a break, in night and day, in this world itself to be seen by all, in this birth itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *In thuzhAy ammAn thannai engE kANgEn* – Where will I who cannot
+  sustain without seeing him who is wearing the divine thuLasi garland
+  which highlights his opulence, see him?
+- *enRu enRu* – I who did not attain your various forms such as parathva
+  \[in paramapadham\] etc, saying repeatedly.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not of
+  the nature to say once and remain satisfied feeling “I have stated my
+  desire”; he will repeat until his desire is fulfilled.
+- *angE thAzhndha soRkaLAl* – The words which were engrossed in his
+  shoulders and the garland on his shoulders, and his lordship.
+- *am thaN kurugUrch chatakOpan* – As said by bhIshma in mahAbhAratham
+  “*upathishtanthumAm sarvE vyAdhaya: …*” (let all diseases inflict me;
+  let me reach vishNu’s paramapadham having cleared all my debts),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who
+  tolerated such suffering – this is ALavandhAr’s explanation.
+- *sengEzh sonna …* – This decad among the thousand pAsurams which were
+  spoken with mind, speech and body in harmony.
+- *vallArgaL* – those who can recite.
+- *ingE …* – In this world itself, in this current birth itself, they
+  will become joyful due to experiencing bhagavAn continuously in day
+  and night without any break; ISvara who did not present himself for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) when AzhwAr
+  called him saying in [thiruvAimozhi
+  8.5.6](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-6-kondal-vanna/)
+  “*ALak kUppittazhaiththakkAl*” (when I call out for you to enslave me)
+  and was blamed for that, eliminated that blame by quickly presenting
+  himself for those who recite this decad; this is similar to a husband
+  who had a fight with his wife, would praise the children to get her
+  attention.
+</details>
 </details>
 </details>

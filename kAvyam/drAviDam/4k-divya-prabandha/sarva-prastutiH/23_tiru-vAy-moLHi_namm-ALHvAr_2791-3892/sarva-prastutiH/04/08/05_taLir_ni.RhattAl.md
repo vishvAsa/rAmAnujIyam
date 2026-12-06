@@ -1,7 +1,6 @@
 +++
 title = "०५ तळिर् निऱत्ताल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०४ - ०५</summary>
 
 तळिर्निऱत्ताल् कुऱैविल्लात्  
@@ -223,5 +222,139 @@ And exquisite complexion from her captivity unique.
 \(ii\) *Sweet-tongued Sītā*: On return from his pioneering visit to Laṅkā, Hanuman narrated to Śrī Rāma, the dialogue between him and Sītā. This sent Śrī Rāma musing over the sweet speech of Sītā and he exclaimed: ‘Madhurā Madhurālāpā.’
 
 \(iii\) True knowledge is that which keeps one’s mind wetted to the Supreme Lord. The so-called knowledge of mundane affairs, divorced from divine consciousness, however perfect in its own right, is hardly worth its while; it is not knowledge in the real sense.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no use of my knowledge which is not desired by my greatly beloved SrI rAma, the son of dhaSaratha”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “What is the use of my knowledge when it is not desired by chakravarthi thirumagan (the son of emperor dhaSaratha) SrI rAma, who killed rAvaNa et al who committed needless offenses towards sIthA, the divine daughter of king janaka”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thaLir niRaththAl – with the attractive tender sprout like complexion  
+kuRaivillA – being complete  
+thanich chiRaiyil – (like the rays which were separated from the sun) alone (amidst the rAkshasis) in a confined manner  
+viLappuRRa – being famous (to be glorified all over the world as the one who became imprisoned to protect others)  
+kiLi mozhiyAL – [sIthAp pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who has a sweet voice like that of a parrot  
+kAraNamA – for her sake  
+kiLar – being tumultuous out of being unjust  
+arrakkan – rAvaNa’s  
+kiLar nagar – wealthy city  
+eriththa – one who burnt it down
+
+(ascending the throne after returning to ayOdhyA)  
+kaLi malar – having honey, well blossomed  
+thuzhAy alangal – by the thiruththuzhAy (thuLasi) garland  
+kamazh – best fragrance  
+mudiyan – wearing the crown  
+kadal gyAlaththu – the earth which is surrounded by ocean  
+aLi mikkAn – mercifully lived manifesting his cool mercy  
+kavarAdha – not liked  
+aRivinAl – knowledge  
+kuRaivilam – we have no use.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) burnt down the unjust tumultuous rAvana’s wealthy city for the sake of [sIthAp pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is complete with the attractive tender sprout like complexion, who remained alone in a confined manner, was famous \[for her mercy to being imprisoned to protect others\] and who has a sweet voice like that of a parrot. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), after ascending the throne in ayOdhyA, who was wearing the crown which is given best fragrance by the well blossomed thuLasi garland on it which is having honey, mercifully lived manifesting his cool mercy in the earth which is surrounded by ocean. We have no use of our knowledge which is not liked by such emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thaLir niRaththAl kuRaivillA* – As said in SrI rAmAyaNam sundhara
+  kANdam 15.28 “*kurvanthIm prabhayAdhEvIm sarvAvithimirAdhiSa:*” (One
+  who drives away the darkness in all directions by her bodily radiance)
+  – due to not bathing for ten months of separation from SrI rAma, the
+  radiance in her body got reduced, still was enough to drive away the
+  darkness of all ten directions; raghuvamsam 10.2 “*SOkathamOpaham*”
+  (radiance which drives darkness away).
+- *thanich chiRaiyil* – Her constrained stay amidst the rAkshasis
+  (demoniac women) is like the separation of sun and his rays.
+- *viLappuRRa* – As said in SrI rAmAyaNam sundhara kANdam 15.23
+  “*kruSAmanaSanEnacha*” (she was with tearful eyes, in a pitiable
+  state, due to not having food), as explained by hanumAn to SrI rAma
+  “she was not caring for herself”; another explanation – she remained
+  famous in the world for having imprisoned herself in rAvaNa’s city by
+  taking up the shackles on her own without caring for herself, to
+  remove the shackles from the legs of dhEva sthrIs (celestial damsels).
+- *kiLi mozhiyAL kAraNamA* – Reminded by her words through hanumAn’s
+  words, SrI rama said in sundhara kANdam 64.15 “*madhurA madhurA
+  lAbhA*” (the sweet person, with sweet words); for the sake of the one
+  who has such sweet voice.
+- *kiLar arakkan* – His anger is so tumultuous that he cannot bear the
+  togetherness of the mother and father
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  and [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
+  are the real divine parents for every living entity\]; as said in SrI
+  rAmAyaNam ayOdhyA kANdam 1.7 “*udhIrNasya rAvaNasya*” (well nourished
+  rAvaNa).
+- *nagar eriththa* – Destroying the residence of rAvaNa and flattening
+  the city \[so that one can easily cross from one end to another
+  without any hurdle\]. Burning down rAvaNa’s well groomed city.
+- *kaLi malar* … – kaLi – honey. One who is having divine crown which
+  has the fragrance of thirruththuzhAy (thuLasi) garland with flowers
+  having honey. When he descends like a mortal being, his divine
+  servitors would also appear as part of his entourage; thus, even if he
+  is decorated with kalambagam (collection of flowers), they
+  ([AzhwArs](http://acharyas.koyil.org/index.php/azhwars/),
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  devotees) will praise him as being decorated with thiruththuzhAy only;
+  \[giving a worldly example for this\] even when pANdiya and other
+  (chEra, chOLa) kings are decorated with karumugai flower, the poets
+  will praise them with their appropriate \[favourite\] flowers such as
+  vEmbu etc only.
+- *kadal gyAlaththu aLi mikkAn* – Having cool mercy in this samsAram
+  itself. Looking at the sufferings of the samsAris (worldly people),
+  his divine heart became fixated here; he then had to be sent off to
+  paramapdham by separating pirAtti from him \[[sIthAp
+  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) first
+  ascended to paramapadham\], separating iLaiya perumAL from him
+  \[lakshmaNa also ascended to paramapadham citing the violation SrI
+  rAma’s order as a reason\] and by informing “the purpose of your
+  avathAram (incarnation) is complete; you have to ascend to
+  paramapadham now”.
+- *kavarAdha* … – There is no use of my knowledge which is not liked by
+  such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  What is the use of this knowledge which is similar to the vanvAsa
+  gyAnam \[knowledge/thoughts of sIthAp pirAtti, where she desired to
+  stay under the guidance of rishis (sages) in their hermitage, during
+  her pregnancy\], which led to her second separation from SrI rAma?
+  Such knowledge only leads to separation \[from him\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ अमुदममरर् कट्कीन्द,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५१ - ०६</summary>
 
 अमुदम् अमरगट् कीन्द  
@@ -235,5 +234,131 @@ So, the Āḻvār praises the Lord, ‘glowing radiant discus’. ‘He, the Ne�
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār has nothing but contemptuous pity for the Devas who sought the ‘amṛt’ obtained by churning the Milk-Ocean, instead of the far more delicious Lord holding the effulgent discus, enchanting beyond words. Although the Āḻvār’s contempt for the Devas is not explicit from the text of the song, the episode of delivering the “amṛt” to the Devas, referred to, in the first line of the song, pales into insignificance before the Lord’s own nectarean presence and exquisite charm enjoyed by the Āḻvār in the second line of the song and thus indirectly exhibits the Devas at a disadvantage. The Āḻvār has given yet another name to the Lord, namely, ‘*One who is more appetising than ambrosia* Nampi Tiruvaḻutināṭu Tācar remarked that the Devas were no better than the bovine species, not looking up and beholding the exquisite charm of the Lord churning and moving around with His thousand sinewy shoulders and the beautiful garlands adorning them. Instead, they were gazing at the ocean, with their heads bent down, content with a mere extract from the salt-water, what a pity!
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+अमुतम् अमरर्कट्कीन्त निमिर्चुटराऴि नॆटुमाल्  
+अमुतिलुम् आऱ्ऱ इऩियऩ् निमिर्तिरै नीळ्कटलाऩे.  
+
+amudam amararkku Inda nimir SuDar Azhi neDumAl amudilum ARRa iniyan nimir tirai nIL kaDalAnE.
+
+He gave the nectar to the dEva-s [[P179]] "amararkku amudam Inda nimir SuDar Azhi neDumAl nimir tirai nIL kaDalAn amudilum ARRa iniyan – He who gave the nectar to the deva-s, and holds the cakra that glows with shooting flame, is the Supreme Lord with glory beyond words, and is sweeter than the nectar that came out of the churning of the broad Milk Ocean with rising waves, in which He is reclining". svAmi DeSikan captures the gist of this pASuram with the words 'svAdu bhUmnA' – Because He is sweet as a result of the abundance of auspicious qualities (svAdu – sweet, pleasant to taste; bhUman – a great quantity, abundance, plenty, large number) – bhUmnA rasAnam gahanAh prayogAh - the term bhUmA is used to denote the depth and abundance of His auspicious qualities.
+
+SrI N. S. ananta ra'ngAcArya translates from SrI Ra'nga RAmAnuja muni's vyAkhyAnam for the chAndogya Upanishad mantram – yo vai bhUmA tat sukham (7.23.1) – He who has plentitude is Infinite Bliss, and points out that bhUmA means abundance, plentitude. It is of the form of the celebrity of auspicious qualities. Thus, the phrase 'svAdu bhUmnA' by svAmi DeSikan should be understood as: One who is sweet because of the abundance of auspicious qualities. There is nothing sweeter than Him, and His sweetness is beyond measure. If it is asked why the deva-s asked for just the nectar rather than ask for Him, it is because they just were not capable of realizing His greatness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) derides those who pursue the infinitely enjoyable [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as means but leave him after having their ulterior goals fulfilled.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) fulfils the ulterior motives of those who seek him out and presents himself as most enjoyable for those who are fully seeking him out.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)**
+
+**[piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When he is like this (being most enjoyable), these people are getting ulterior benefits and leaving him!” and derides dhEvas who are prayOjanAntharapara (those who seek out ulterior benefits from him).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amarargatku – for the dhEvas (who desired immortality)  
+amudham – amrutham (nectar which is the medicine that bestows immortality)  
+Indha – one who bestowed it  
+nimir sudar – glowing (growing) radiance  
+Azhi – one who beholds sudharsana chakram  
+nedumAl – one who is always with unlimited glories  
+nimir – raising (due to his touch)  
+thirai – having the waves  
+nIL – broad (matching his glories)  
+kadalAn – one who lies down in kshIrAbdhi (milk ocean)  
+amudhilum – more than amrutham (which was retrieved from the milk ocean)  
+ARRa iniyan – very sweet
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who bestowed the nectar (which in-turn bestows immortality) to dhEvas (celestial beings who desired immortality) has sudharsana chakram (disc) which has glowing radiance. Such emperumAn has infinite glories, lies down in kshIrAbdhi (milk ocean) which is very broad (matching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s glories) and having raising waves (due to his touch).  He is sweeter than the amrutham which was retrieved from the milk ocean.
+
+Though both [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and amrutham are found in milk ocean, the distinction between the amrutham (nectar) that came out of the churning of the ocean and the amrutham (emperumAn) that lies down in the ocean is clearly evident.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation. piLLAn also says that [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes distressed seeing the loss of those prayOjanAntharaparars who were highlighted in previous pAsuram.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *amudham amaragatku Indha* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is wondering
+  “How generous
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  is?” Even when dhEvas ask “We don’t want you. Just arrange for our
+  immortality”,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  still fulfils their desires.
+
+Deriding their motives, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the distinction between their goal and his own.
+
+- *nimir sudarAzhi nedumAl* – This is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nectar.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nectar is
+  “*nAlthOLamudhu*” (the nectar with 4 shoulders) \[thiruvAimozhi
+  6.10.9\]; iraNdAm thiruvanthAdhi 85 “*amudhenRum thEnenRum
+  AzhiyAnenRum*” (He is relished as nectar, honey, the one who beholds
+  sudharsana chakram). The sudharsana chakram is glowing with radiance
+  due to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  fulfilling their desires.
+- *nedumAl* – the who is greatly mesmerised – due to the fact that even
+  if the dhEvas were seeking out for ulterior motives, they got them
+  accomplished with the help of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself \[instead of going to someone else\].
+- *amudhilum ARRa iniyan* –  sweeter than nectar. If they knew the
+  distinction between
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  the nectar, they would have not desired for ulterior motives. It is
+  said that nambi thiruvazhuthinAdu dhAsar said “Are these dhEvas like
+  deer/foolhardy? They are so focussed on seeing this salt-water
+  \[sarcastically saying about the amutham/nectar\] coming out of the
+  ocean?”
+- *nimir thirai nIL kadalAnE* – Are they giving him up due to lack of
+  proximity? He is lying down in the same ocean where the nectar is
+  found. Even for those who don’t understand his glories, he is readily
+  available to be woken up and engaged in resolving their issues. The
+  ocean is broad as explained in thiruvAimozhi 8.10.8 “*thALum thOLum
+  mudigaLum samanilAtha pala parappi*” (spread out his feet, shoulders
+  and heads which are incomparable) and with high tides (due to his
+  touch). It is said in mudhal thiruvandhAdhi 19 “*mAlum karungadalE en
+  nORRAy*” (Oh dark ocean! what penance did you do to have
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  lying in such a mesmerized state in you?).
+</details>
 </details>
 </details>

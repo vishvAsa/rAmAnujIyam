@@ -1,7 +1,6 @@
 +++
 title = "११ कण्डलङ्गळ् शॆय्यकरुमेनियम्मानै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९० - ११</summary>
 
 कण्डलङ्गळ्सॆय्य करुमेऩियम्माऩै,  
@@ -272,5 +271,148 @@ Will in high Heaven flourish and partake of bliss supreme.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The chanters of this decad will shoot up from the harrowing depths of worldly existence to an exalted position in heaven, keeping at their beck and call, the denizens over there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end – AzhwAr says “Those who learn this decad, will achieve the most distinct wealth of the liberated individuals, as explained in this decad”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr mercifully explains sovereign control over all as the result of this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaN – in the eye  
+thalangaL – fully  
+seyya – reddish  
+karu – (contrasting it) blackish  
+mEni – having divine form  
+ammAnai – lord of all  
+vaNdu – beetles  
+alambum – moving around in the flood of honey  
+sOlai – having gardens  
+vazhudhi vaLa nAdan – AzhwAr who owns thiruvazhudhi vaLanAdu  
+paN thalaiyil – keeping the tune as the foundation  
+sonna – mercifully sang  
+thamizh Ayiraththu – thousand pAsurams of thiruvAimozhi  
+ippaththum – this decad  
+vallAr – those who are well-versed  
+viN thalaiyil – on top of the paramAkASam (spiritual sky)  
+vIRRu irundhu – As said in “*sa svarAtbhavathi*” (he has become the emperor), being seated distinctly  
+e (em) – being together in all manner  
+mA – having unlimited joy  
+vIdu – the bliss of mOksham (liberation)  
+ALvar – will experience with full control
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr who owns thiruvazhudhi vaLanAdu which has gardens, having beetles moving around in flood of honey, mercifully sang this decad in the thousand pAsurams having tune as the foundation, about emperumAn who is the lord of all, who has blackish divine body contrasting his fully reddish eyes; those who are well-versed in this decad, will be seated distinctly as said in “*sa svarAtbhavathi*” (he has become the emperor) on top of the paramAkASam (spiritual sky) and will experience the bliss of mOksham being together in all manner having unlimited joy with full control. *emmA vIdu* is also explained as the great abode (parampadham) which he has decided to bestow to me and those who are related to me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaN thalangaL* … – Like it is said in “*bhUthalangaL*” (the vast
+  lands), here “*thalangaL*” explains the vastness of “*kaN*” (eye).
+  AzhwAr praised sarvESvaran who has vast reddish eyes and a contrasting
+  divine blackish body, through his poetry.
+- *vaNdu …* – Like one is tossed around in a flood,  beetles are tossed
+  around in the flood in the gardens which are present in thiruvazhudhi
+  vaLanAdu (AzhwArthirunagari and its surroundings) which is owned by
+  nammAzhwAr. pAsurams sung by such AzhwAr. This prabandham is sung in
+  thalaiyAna paN (top-most tune). Alternatively, it is explained as
+  pAsuram sung with a tune. Among the thousand pAsurams, those who are
+  well-versed in this decad, as said in thaiththiriya upanishadh
+  “*nAgasya prushtE*” (seated on Adhi SEsha in SrIvaikuNtam), will be
+  seated in paramapadham in a distinct manner having mOksham fully under
+  their disposal.
+- *viN thalai* – explained as *thalaiyAna viN* (top-most sky), *viNNin
+  mElE* (on top of the sky). They will achieve a stature where the
+  residents of paramapadham will follow their orders. They will achieve
+  not just AthmalAbham (self-realization), but will achieve
+  *paramapurushArthalakshaNa mOksham* (ultimate goal of engaging at
+  emperumAn’s kainkaryam forever).
+- *vIRRu irundhu* – Staying relaxed, being freed from all the turmoils
+  of the material realm.
+- *ALvar emmA vIdE* – As explained in [thiruvAimozhi
+  1.5.10](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-10-sarntha-iru/)
+  “*than pAl manam vaikkath thiruththi vIdu thiruththuvAn*” (reform the
+  jIvAthmA to be fully engaged with him and freshen up paramapadham
+  too), they will rule the paramapadham (spiritual realm) which is
+  prepared for the pleasure of me (AzhwAr) and those who are related to
+  me.
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) started
+  explaining the principles of the decad briefly by saying “emperumAn
+  would help cross-over this ocean of material world for those who
+  desire to do so”.
+- In the second pAsuram, he said “He is not needed to that; relationship
+  with him will itself do that”.
+- In the third pAsuram, he said “bhagavAn’s immortal activities are
+  visibly seen”.
+- In the fourth pAsuram, he said “Oh those who want to enjoy boundless
+  bliss! Take shelter of him”.
+- In the fifth pAsuram, he elaborated thiruvAimozhi 2.8.1 “*iNaivanAm
+  epporutkum*” (he will be born among all species) phrase.
+- In the sixth pAsuram, when asked “Does he have all these greatness?”,
+  he said “arjuna already analysed and established so that we don’t have
+  to do that again”.
+- In the seventh pAsuram, he said “Is this something we need to know by
+  someone’s words? We can see that the whole universe exists for his
+  sport”.
+- In the eighth pAsuram, he said “his omnipresence etc cannot be
+  comprehended by any one”.
+- In the ninth pAsuram,  he said “those who do not agree with his
+  omnipresence will suffer like hiraNya kaSipu”.
+- In the tenth pAsuram, he said “I have seen/known such emperumAn”.
+- In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  explains the result for those who learnt this decad and completes the
+  same.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

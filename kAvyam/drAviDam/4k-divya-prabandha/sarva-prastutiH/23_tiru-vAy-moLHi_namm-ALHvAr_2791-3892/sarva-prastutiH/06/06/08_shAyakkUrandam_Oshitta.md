@@ -1,7 +1,6 @@
 +++
 title = "०८ शायक्कूरन्दम् ऒशित्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०५ - ०८</summary>
 
 सायक् गुरुन्दम् ऒचित्त तमियऱ्कु,  
@@ -163,5 +162,100 @@ The mother regretfully watches the present miserable condition of her love-smitt
 
 ता॥ कान्नवृक्ष शकटासुर- पूतनादि राक्षस राक्षसीगणगळन्नु ध्वंसमाडि लोकोपकारनं माडिद महास्वामिगॆ वश्चियाद ई नन्न सुगकेशियाद कनैयु तन्न स्त्रीत्वद सौन्दय्यादि वैलक्षण्यवन्ने (अर्पिसि) सोतुबिट्टु इदाळॆ, 
 مدل
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter lost her femininity for krishNa who has the history of destroying enemies”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kurundham – the kurundhu tree which is possessed by a demon  
+sAya – to be uprooted  
+osiththa – broke  
+thamiyaRku – being independently valourous  
+sakadam – wheel  
+mAya – to be finished  
+udhaiththa – kicked  
+maNALaRku – one who made me exist exclusively for him and became my enjoyer by such act  
+pEyai – pUthanA, the demoniac lady  
+piNam – dead body  
+pada – to fall down as  
+pAl – breast milk  
+uN – consumed  
+pirAnukku – for the great benefactor  
+en vAsak kuzhali – my daughter who has ultimate fragrant hair  
+izhandhadhu – lost  
+mANbu – her femininity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who has ultimate fragrant hair lost her femininity to the great benefactor krishNa who independently broke and uprooted the kurundhu tree which was possessed by a demon, who kicked the wheel to finish it and made me exist exclusively for him and became my enjoyer by such act, who consumed the breast milk of pUthanA, the demoniac lady to make her fall down as a dead body. mAyach chakadam also means mischievous wheel.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sAyak kurundham osiththa thamiyaRku* – The one who on his own
+  uprooted and felled the kurundhu tree which had well grown branches
+  due to being possessed by a demon. For the one who demonstrated his
+  valour, in the absence of nambi mUththapirAn (balarAma). parAnguSa
+  nAyaki thinks
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will help her too in her loneliness.
+- *mAyach chakadam udhaiththa maNALaRku* – \[mAya has two meanings –
+  mischievous, to finish\] Implies mischievous wheel; to completely
+  destroy the wheel as said in thiruvAimozhi 6.9.4 “*thaLarndhum
+  muRindhum sagadavasurar udal vERAp piLandhu*” (the body of demon in
+  the wheel, became tired and broke into pieces).
+- *maNALaRku* – Just as SrI rAma broke the bow and captivated the divine
+  daughter of SrI janaka, he manifested this activity to [parANguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and made her
+  exist exclusively for himself.
+- *pEyaip piNam pada pAl uN pirAnukku* – The great benefactor krishNa
+  who consumed the milk of pUthanA and killed her, unlike SrI rAma who
+  let sUrpaNakA go free to cause harm in future.
+- *en vAsak kuzhali* – For my daughter who has naturally fragrant hair.
+  This is the cause for calling emperumAn as “*sarvagandha:*” (root of
+  all fragrances). thiruvAimozhi 10.10.2 “*vAsam sey pUnguzhalAL*” (One
+  who has very fragrant hair).
+- *izhandhadhu mANbE* – He manifested his masculine aspects \[valourous
+  acts\] and captured her femininity. mANbu also implies beauty.
+</details>
 </details>
 </details>

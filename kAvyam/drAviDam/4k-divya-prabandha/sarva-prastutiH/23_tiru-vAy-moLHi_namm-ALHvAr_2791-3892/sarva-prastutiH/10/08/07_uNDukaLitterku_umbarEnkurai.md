@@ -1,7 +1,6 @@
 +++
 title = "०७ उण्डुकळित्तेर्कु उम्बरॆन्कुरै?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६६ - ०७</summary>
 
 उण्डुकळित्तेर्कु उम्बरॆन्कुरै? मेलै  
@@ -167,5 +166,155 @@ Uttering the word ‘namaḥ’ to show that unto Him I belong.
 \(i\) Having tasted the supreme bliss of service unto the Lord, right here, by singing these love-laden songs, (Tiruvāymoḻi), the Āḻvār is led to pause and think what more could there be for him to enjoy on the yonder side of Heaven. Uttering the word ‘namaḥ’ or worship of the Lord, betokening one’s realisation of the true nature of the soul that one is the exclusive vassal of the Lord, totally dependent on and belonging to Him, is the logical culmination of the enjoyment of the bliss of Divine Service (kaiṅkarya rasa) “Nama ityeva vādhinaḥ”, Such a realisation having also dawned on the Āḻvār, what more does he need?
 
 \(ii\) The Lord is now feasted upon continually, by the Āḻvār’s eyes which languished before, for want of this glorious vision. What is even more astounding is His firm hold on the heart of the Āḻvār. It is but natural that the Āḻvār rejoices, recounting all this felicity heaped on him by the Lord, madly in love with him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) merciful explains his blessedness.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu kaLikkum – beetles which enjoy (drinking nectar)  
+pozhil sUzh – surrounded by garden  
+thiruppErAn – emperumAn residing in thiruppEr nagar  
+kaNdu kaLippa – to be blissful by constantly seeing (him)  
+kaN uL ninRu – being the object of my sight  
+agalAn – is not leaving;  
+uNdu kaLiththERku – (in this manner) for me who enjoyed him eternally  
+umbar – enjoyment in going further to a special abode (paramapadham)  
+en kuRai – what worry is there?  
+mElaith thoNdu – great servitude  
+ugaLiththu – acquiring great joy  
+andhi – in the end  
+thozhum – (as said in “*nama ithyEva vAdhina:*“) words indicating worship/surrender  
+sollu – to say the word “nama:”  
+peRREn – got.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is residing in thiruppEr nagar surrounded by garden having joyful beetles, who is the object of my sight to cause bliss in me by constantly seeing him, is not leaving. What worry is there for me who enjoyed him eternally about the enjoyment in going further to a special abode of paramapadham? In the end, I got to say the word “nama:” which indicates worship/surrender, after acquiring great joy by the great servitude. ugaLiththal – being in abundance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uNdu kaLiththERku umbar en kuRai* – Is there any worry for me who has
+  enjoyed and become blissful in this manner? AzhwAr thinks that there
+  is nothing more needed for him after enjoying emperumAn’s qualities
+  and being blessed by emperumAn as said in thiruvAimozhi 1.1.1
+  “*mayarvaRa madhinalam aruLinan*” (emperumAn bestowed unblemished
+  knowledge and devotion). After attaining true knowledge, would one
+  have the worry of having not reached the goal in paramapadham? umbar –
+  further.
+- *mElaith thoNdu …* – Having abundance of great servitude. Enjoying the
+  feeling as said in parama samhithA “*yEna yEna dhAthA gachchathi thEna
+  thEna saha gachchathi*” (wherever the lord goes, the servitor
+  follows). Unlike as said in manu smrithi 4.6 “*sEvA Svavruththi:*”
+  (serving others is dog’s job) , this servitude is matching the true
+  nature of the self.
+- *thoNdu ugaLiththu* – Due to the service rendered, the joy reached its
+  peak. In that ultimate stage, one will knowingly utter the words as
+  said in mahAbhAratham SAnthi parvam 344.45 “*nama ithyEva vAdhina:*”
+  (The definition of the residents of SvEtha dhvIpa applies to the
+  mukthAthmAs (liberated souls) as well. They are always performing
+  anjali (joined palms out of reverence); they are blissful as a result
+  of that; they constantly recite “*nama:*“). I got to recite those
+  words. That is, getting to serve by rendering thiruvAimozhi which is a
+  result of words drenched in overflowing bhakthi.
+- *vaNdu …* – One who resides in thiruppEr which is surrounded by the
+  garden where beetles enjoy by drinking honey. The divine abode where
+  the most wise and animals/insects enjoy without any difference.
+- *kaNdu kaLippa* – To the joy of my eyes which craved as said in
+  [thiruvAimozhi
+  3.8.4](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-4-kaigalal-ara/)
+  “*mey koLLak kANa virumbum en kaNgaLE*” (My eyes desire to see you in
+  front of me).
+- *kaN uL ninRu agalAnE* – Even if I ask him to leave, he is not leaving
+  my sight; just as those who are desirous to enjoy their beloved ones
+  will not leave the place, holding on to a pillar. For me who got to
+  enjoy him and became blissful, is there any further worry?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains his blessedness.
+
+*uNdu kaLiththERku umbar en kuRai? mElaith*  
+*thoNdu ugaLiththu andhi thozhum sollup peRREn  
+vaNdu kaLikkum pozhil sUzh thiruppErAn  
+kaNdu kaLippak kaNNuL ninRu agalAnE*
+
+emperumAn who is residing in thiruppEr nagar surrounded by garden having joyful beetles, who is the object of my sight to cause bliss in me by constantly seeing him, is not leaving. What worry is there for me who enjoyed him eternally about the enjoyment in going further to a special abode of paramapadham? In the end, I got to say the word “nama:” which indicates worship/surrender, after acquiring great joy by the great servitude. ugaLiththal – being in abundance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। इप्पडि ऎऩ् नॆञ्जिल् निरन्दरमाग इरुप्पवऩै अऩुबवित्तुक् कळिक्किऱ ऎऩक्कु ऎऩ्ऩ कुऱै उण्डु ऎऩ्गिऱार्।
+
+*उण्डु कळित्तेऱ्कु उम्बर् ऎऩ् कुऱै? मेलैत्*  
+*तॊण्डु उगळित्तु अन्दि तॊऴुम् सॊल्लुप् पॆऱ्ऱेऩ्*  
+*वण्डु कळिक्कुम् पॊऴिल् सूऴ् तिरुप्पेराऩ्*  
+*कण्डु कळिप्पक् कण्णुळ् निऩ्ऱु अगलाऩे*
+
+वण्डुगळ् कळिक्कुम् पॊऴिल् सूऴ्न्द तिरुप्पेर्नगराऩ् तऩ्ऩै ऎप्पॊऴुदुम् कण्डु अऩुबविक्कुम्बडि ऎऩ् कण्णुक्कुळ्ळे निऩ्ऱु पोगामल् इरुक्किऱाऩ्। इप्पडि अऩुबवित्तु आऩन्दित्त ऎऩक्कु मेले परमबदत्तिले पोय् अऩुबविक्क ऎऩ्ऩ कुऱै इरुन्ददु? अदिगमाऩ तॊण्डु मेलॆऴुन्दु मुडिविले तॊऴुगैक्कु वासगमाऩ “नम: ऎऩ्ऩुम् वार्त्तैयैच् चॊऩ्ऩेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम्-  
+आळ्वाररु तमगॆ सिक्किद दैव कृपॆयन्नु करुणॆयिंद विवरिसिद्दारॆ.  
+***उण्डु कळित्तेऱ्कु उम्बर् ऎन् कुऱै? मेलै  
+त्तॊण्डुगळित्तु अन्दि तॊऴुम् शॊल्लु पॆत्तेन्,  
+वण्डु कळिक्कुम् पॊऴिल् शूऴ् तिरुप्पेरान्,  
+कण्डु कळिप्प कण्णुळ् निन्‍ऱु अगलाने ॥***  
+संतोषदिंद जिगियुत्तिरुव जीरुंडॆगळिंद तुंबिद तोटगळिंद कूडिद तिरुप्पेर् नगरदल्लि वासवागिरुव ऎंपॆरुमानरु पदे पदे नानु नोडुवंतॆ नन्न दृष्टिगॆ आनंदवन्नु उंटुमाडुत्तिरुवरु. अवरु नन्नन्नु बिट्टु होगुवुदिल्ल. ईग नन्नन्नु काडुत्तिरुव प्रश्नॆयॆंदरॆ, नानु निरंतरवागि अवनन्नु अनुभविसि , आनंदिसुत्तिरुवंतॆ, विशिष्टवागिरुव परमपददल्लू ई आनंदवु मुंदुवरॆयुवुदे? नानु कॊनॆयल्लि ‘नमः’ ऎंदु हेळुत्तिद्देनॆ. अदु आराधनॆ, शरणागति मुंतादुवुगळन्नु सूचिसुत्तवॆ. अनंतवाद श्रेष्ठ आनंदवन्नु पडॆद मेलॆ श्रेष्ठ सेवकत्ववन्नु हॊंदिद्देनॆ. ‘उगळित्ताल्’ ऎंदरॆ समृद्धियल्लिरुवुदु ऎंदु अर्थ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु- **तानु पॊंदिन अनुग्रहमु गुरिंचि आळ्वारु दयतो विवरिस्तुन्नारु.
+
+उंडु कळित्तेऱ्कु उंबर्‌ ऎन्‌ कुऱै? मेलै  
+त्तॊंडु उगळित्तु अंदि तॊळुं शॊल्लु प्पॆऱ्ऱेन्‌  
+वंडु कळिक्कुं पॊळिल्‌ शूळ् तिरुप्पेरान्‌  
+कंडु कळिप्प कण्णुळ्‌ निन्ऱु अगलाने
+
+प्रसन्नमैन तुम्मॆदलु विहरिंचे उद्यानवनमुलु चुट्टू विस्तरिंचि उन्न तिरुप्पेर् नगर्लो कॊलुवै उन्न भगवानुडु, नाकु आनंदान्नि कलिगिंचालने उद्देश्यमुतो निरंतरं नन्नु चूस्तू ना दृष्टि यॊक्क केंद्र बिंदुवुगा मारि  नन्नु विडिचि वॆळ्ळडं लेदु. परमपदान्नि अधिरोहिंचालने कोरिकतो अतडिनि नित्यमू अनुभविस्तू  आस्वादिंचे नाकु ए भयं लेदु. ई गॊप्प सेव द्वारा आनंदान्नि पॊंदिन तरुवात आखरिलो, आराधन/शरणागतिनि सूचिस्तुन्न “नमः” अनि नेनु पलकालि. उगळित्तल् – समृद्धिगा उंडटं.
+</details>
 </details>
 </details>

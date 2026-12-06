@@ -1,7 +1,6 @@
 +++
 title = "०२ पॆरुमैयने वानत्तिमैयोर्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८१७ - ०२</summary>
 
 पॆरुमैयने वानत्तिमैयोर्कुं काण्डर्  
@@ -171,5 +170,102 @@ Enlisted me in His service, day in and day out.
 \(ii\) “*Inaccessible to those who do not inhere in His heart*”
 
 The Lord is inaccessible to those who do not bear any love for Him and are, therefore, not eager to envision Him and commune with Him. As a matter of fact, it is only to those on whom His spontaneous grace alights (Paragata svīkāra), that He becomes accessible.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about his own benefit saying “sarvESvaran who is the lord of SrI mahAlakshmi eliminated my hurdles and is accepting my service in this world, everyday”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is having greatness beyond brahmA et al who are the residents of higher worlds; he is difficult to be seen by those who don’t think about him in their heart; since lakshmi is eternally residing in his divine form, he is the great lord who is always having reddish divine eyes which highlight ultimate wealth; every day, such emperumAn is accepting my service in this material realm, after eliminating my karma in the form of puNya and pApa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *perumaiyanE vAnaththu imaiyOrkkum* – AzhwAr is reiterating what was
+  explained in [thiruvAimozhi
+  1.3.3](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-3-amaivudai-araneri/)
+  “*amaivudai mudhalkedal odividai aRanilam adhuvAm* *amaivudai amarar*”
+  (dhEvas such as brahmA et al have dharmam (virtuous path) that leads
+  to proper result, have attained high position to be engaged in
+  creation, annihilation etc and are very capable/intelligent). While
+  others are present in lower worlds, they are residing in distinguished
+  worlds; they think highly of themselves as being responsible for
+  creation etc; emperumAn is so great that even such brahmA et al need
+  to surrender unto him and retain their true nature.
+- *vAnaththu* – This \[being in higher world\] is the only distinction
+  they have; when compared with him, there is no difference between us
+  and them. They are more heavily immersed in samsAram than we are. For
+  us, we need to give up only what we hold on to, but for them, they
+  need to give up the whole worlds which are under their control.
+- *kANdaRku …* – When he himself pursues us, for those who reject him,
+  it will not be possible to see him. No need to search for the
+  sambandham (relationship \[between us and him\]) today; the difference
+  lies in whether one desires to attain him or not. AzhwAr is
+  reiterating what is said in [thiruvAimozhi
+  1.3.1](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/)
+  “*piRargaLukku ariya viththagan*” (difficult to attain for those
+  others who are not interested in him).
+- *enRum thirumey uRaiginRa* – AzhwAr is explaining the nithya yOgam
+  (eternal togetherness indicated in “*math*“) in rahasyam (dhvaya mahA
+  manthram). [thiruvAimozhi
+  6.10.10](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-10-agalagillen-part-1/)
+  “*agalagillEn*” (I will not leave his chest even for a moment). AzhwAr
+  is reiterating what is said in [thiruvAimozhi
+  1.3.1](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/)
+  “*malar magaL virumbum*” (one who is dear to SrI mahAlakshmi). One who
+  is always having periya pirAttiyAr residing in his divine form.
+- *sem kaN* – Due to eternal togetherness with her, his divine eyes are
+  always fresh like watered green field.
+- *mAl* – The greatness acquired by having her as said in SrI rAmAyaNam
+  AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi
+  thaththEja:*” (One cannot measure the greatness of the one who is
+  married to the daughter of SrI janaka); AzhwAr is reiterating what is
+  said in [thiruvAimozhi
+  1.3.1](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/)
+  “*arum peRal adigaL*” (our great lord, who is difficult to attain).
+- *nALum …* – Eliminating my karmas which are in the form of puNya and
+  pApa, he accepted the kainkaryam which will be done after leaving this
+  samsAra and reaching paramapadham, in this samsAra, everyday. There he
+  will conduct the sustenance of the AthmAs by letting them experience
+  his qualities; here we will sustain with the knowledge about his
+  qualities.
+</details>
 </details>
 </details>

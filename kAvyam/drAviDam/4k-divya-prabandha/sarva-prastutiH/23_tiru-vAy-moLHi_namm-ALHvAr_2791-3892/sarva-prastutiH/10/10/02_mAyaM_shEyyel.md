@@ -1,7 +1,6 @@
 +++
 title = "०२ मायं शॆय्येल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८३ - ०२</summary>
 
 मायं शॆय्येल् ऎन्नैउन्तिरुमार्वत्तुमालैनङ्गै  
@@ -169,5 +168,247 @@ But call me up to Your lovely feet, delaying no more.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There was no immediate response to the Āḻvār’s call, as in the last song. And so, he repeats that the Lord should not side-track him and keep him in bondage, as hitherto, on one pretext or another. The Āḻvār’s yearning is so deep that he even binds the Lord and His consort, the Divine Mother, irresistibly upon oath, to fulfil his longing, too deep for words. When the Lord turned round and called the Āḻvār’s attention to the impropriety of his binding Him on oath, cutting at the root his essential nature of total dependence on Him as His exclusive vassal, the Āḻvār justifies his stance quite well: The Lord mingled freely with him and loved him even more than His Consort, Mahā-lakṣmī, completely identifying Himself with him. The up-surge of love unto Him, thus generated in the Āḻvār, grew intense beyond words and it was the exuberance of this love that induced the Āḻvār to move to such incredible lengths for sheer survival through speedy restoration to Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vows on periya pirAttiyAr to emperumAn so that emperumAn cannot avoid fulfilling AzhwAr’s desires.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(As he manifested his qualities and pacified me previously whenever I called with great sorrow and remained away)  
+ennai – me (who is in the state of perishing even in a moment of separation)  
+mAyam seyyEl – do not continue to deceive;
+
+(If you are set to manifest your independence saying “I will do as I please”)  
+un – for you  
+thiru – due to being your natural wealth, being the identity of your supreme nature over all  
+mArvaththu – having a contrasting complexion to your divine chest (which is desired by her as said in thiruvAimozhi 6.10.10 “*agalagillEn*“)  
+mAlai – like a golden garland
+
+(being the identity for your divine form)  
+nangai – (due to her being complete in all qualities just as you are as said in “*dharpaNa iva prachuram svadhanthE*“, just as the shadow will appear in a mirror, these qualities) because of whose presence your qualities acquire more shine  
+vAsam sey – brings great fragrance (even to you who is hailed as “*sarvagandha:*“)  
+pU – distinguished  
+kuzhalAL – having divine hair  
+thiru – (due to being an enjoyable entity, being the controller of wealth) lakshmi’s  
+ANai – (honourable) order  
+nin – your (you who conduct the whole world by your order)  
+ANai – your order  
+kaNdAy – see;
+
+(thinking that this forceful ordering is out of my craving)  
+nEsam seydhu – showing friendship (without any reason)  
+unnOdu – with you (who are opposite of all defects)  
+ennai – me (who is full of defects)  
+uyir vERu inRi – (as said in [thiruvAimozhi 4.3.8](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-8-ennadhavi/) “*unnadhu ennadhAviyum ennadhu unnadhAviyum*“) to have no difference between AthmAs (jIvAthmA and paramAthmA)  
+onRu AgavE – (by the inseparable nature) to consider both to be one  
+kUsam seyyAdhu – without feeling disgusted (seeing my defects)  
+koNdAy – (from the beginning) mercifully acknowledged me;  
+ennai – me (who knows your acts in this manner)  
+vandhu – arriving (in front of me)  
+kUvik koLLAy – mercifully invite me (with your divine voice saying “AzhwIr! Let us go”).  
+andhO! – Alas! I have to order for what you are craving already!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Do not continue to deceive me; let the order of lakshmi, due to being your natural wealth, being the identity of your supreme nature over all, having a contrasting complexion to your divine chest like a golden garland, because of whose presence your qualities acquire more shine, who is having distinguished, divine hair which brings great fragrance, become your order; showing friendship, you mercifully acknowledged me without being disgusted with me, and to make it appear that both you and I have no difference between each other; arriving here, mercifully invite me. Alas! I have to order for what you are craving already!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAyam seyyEl* – What a sorrow AzhwAr has to repeat the same words
+  “*mAyam seyyEl*” as in the previous pAsuram! Even after AzhwAr
+  forcefully pleaded, emperumAn does not say “Alright! I won’t deceive
+  you any further”; as emperumAn did not say as in SrI bhagavath gIthA
+  18.66 “*mA Sucha:*” (do not grieve), AzhwAr again pleads saying “don’t
+  deceive me”.
+- *ennai* – Just by delivering me, your leelA vibhUthi (material realm)
+  will not meet its end.
+- *mAyam seyyEl ennai* – Do not deceive me who believed your vow in [SrI
+  bhagavath gIthA 7.14](http://githa.koyil.org/index.php/7-14/) “*mAmEva
+  yE prapadhyanthE mAyAm EthAm tharanthi thE*” (Only those who are
+  surrendered to me, can cross over) and surrendered unto you saying as
+  in thiruvAimozhi 6.10.10 “*alarmEl mangai uRai mArbA – un adikkIzh
+  amarndhu pugundhEnE*” (Oh one who has SrI mahAlakshmi on your chest! I
+  surrendered unto your divine feet and remained there)!
+
+As emperumAn does not say “mA Sucha:”  even after AzhwAr forcefully pleaded to him, AzhwAr vows on periya pirAttiyAr, which even he cannot refuse.
+
+- *un thiru* – As said in SrI vishNu purANam 1.8.17 “*vishNOSrI:*”
+  (Wealth of vishNu), for the whole world, he is the wealth and for him,
+  she is the wealth. Alternatively, it can also be said as in
+  “*vishNO:*” (vishNu’s belonging). \[Explanation for 1st view\] As said
+  in periya thirumozhi 7.7.1 “*thiruvukkum thiruvAgiya selvA*” (one who
+  is the wealth for pirAtti who is embodiment of wealth), [sthOthra
+  rathnam
+  45](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-45/)
+  “*Sriya:Sriyam*” (one who is the wealth for pirAtti who is embodiment
+  of wealth) and SrIvaikuNta sthavam 29 “*thvAmhi Sriya: Sriyam udhAhu:
+  udhAravAcha:*” (You are hailed by great devotees who have benevolent
+  speech). \[Explanation for second view\] As per second view, being
+  AdhAra pradhAnam (being primary for bhagavAn, the AdhAram
+  (substratum)) and AdhEya pradhAnam (being primary among the supported
+  aspects, like fragrance of flower) as said in vEdham “*SradhdhayA
+  dhEvO dhEvathvamaSnuthE* ” (due to pirAtti, the supreme entity attains
+  radiance) and SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA
+  – apramEyam hi thaththEja:*” (One cannot measure the greatness of the
+  one who is married to the daughter of SrI janaka); the AdhEya
+  (supported object/aspect) cannot exist without the AdhAra
+  (substratum); the nirUpyam (AdhAra which is identified) cannot sustain
+  its true nature without the nirUpaka (identity, AdhEya); both cannot
+  exist without each other; nAchchiyAr thirumozhi 8.4 “*thannAgath
+  thirumangai thangiya sIr mArvaRku*” (to emperumAn in whose divine
+  chest, SrI mahAlakshmi has taken residence), SrI rAmAyaNam sundhara
+  kANdam 66.10 “*najIvEyam kshaNamapi*” (I will not survive even for a
+  moment if I don’t see sIthA).
+- *mArvaththu mAlai* – Not just the wealth but she is also the
+  decorative garland for his divine chest. For the divine chest, she is
+  the decoration and for her, the divine chest is the decoration;
+  jithanthE sthOthram “*bhakthAnAm*” (everything is for your devotees).
+- *nangai* – She is not just a decoration for his form, but his svarUpam
+  (true nature), guNa (qualities) and vibhUthi (wealth) are also because
+  of her. She is as good as bhagavAn with respect to gyAnam (knowledge).
+- *nangai* – Even for the one who is hailed in nArAyaNa sUktham “*pathim
+  viSvasya*” (lord of universe), her completeness brings in value. This
+  is the main difference between him and others \[dhEvathAs like brahmA,
+  rudhra et al\]; those \[dhEvathAs\] who are without SrI cannot be a
+  match for SrImAn \[bhagavAn\].
+- *vAsam sey pUnguzhalAL* – The hair which gives fragrance to the entity
+  ‘fragrance’. The hair which adds fragrance to the one who is hailed as
+  “*sarvagandha:*” (root of all fragrance). He got that fame of being
+  known as “*sarvagandha:*” due to her only.
+- *thiruvANai nin ANai kaNdAy* – Since you are sarvAdhika (greater than
+  all), for everyone, your order works for everyone; for you, your
+  beloved one needs to order. Also explained as periya pirAttiyAr’s
+  order will be your order as said in SrI rAmAyaNam ayOdhyA kANdam
+  112.27 “*mayA cha sIthayAchaiva SapthOsi raghunandhana*” (SrI rAma
+  said “Protect your mother without getting angry with her. You are
+  taken this vow thus by me and sIthA).
+
+emperumAn said “Your order is contradictory to your true nature; if you are a SEshabhUtha (servitor), you should remain as per my desire”; AzhwAr proves that it is not contradictory in the rest of this decad. That is, he remedies it by explaining the magnitude of his sorrow. When emperumAn said “If your nature is pArathanthriyam (to be totally subservient to me), you should remain as per the desire of the SEshi (lord, me)”, AzhwAr’s helplessness is explained in the rest of the decad where AzhwAr says “the servitor should exist for that in first place”. AzhwAr asks “If pArathanthriyam is the nature, are existing separately and appearing to be separate applicable?”
+
+- *nEsam seydhu* – You showed the affection towards me which was not
+  even shown towards periya pirAttiyAr. Did you do it based on my
+  affection? \[No\] Isn’t my craving towards you, based on your initial
+  craving towards me? \[Unlike in my case\] You showed great affection
+  towards her due to her saying in thiruvAimozhi 6.10.10 “*agalagillEn
+  iRaiyum*” (I cannot leave even for a moment).
+- *unnOdu ennai* – Did you understand about you? Did you understand
+  about me? You are as said in [thiruvAimozhi
+  3.6.7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-6-7-ezhumaikkum/)
+  “*vizhumiya amarar munivar vizhungum kannaRkani*” (One who is consumed
+  by the best immortal personalities and sages of SrIvaikuNtam, who is
+  perfectly sweet like a fruit mixed with sugar) and I am exact opposite
+  to that; did you see “he is atomic, controlled; we are great,
+  controller”?
+- *uyir vERinRi onRAgavE* – Did you not accept me to not have any
+  difference between yourself and myself? As said in [thiruvAimozhi
+  4.3.8](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-8-ennadhavi/)
+  “*unnadhu ennadhAviyum ennadhu unnadhAviyum*” (My AthmA’s nature is
+  enjoyable for you and your divine AthmA’s nature is enjoyable for me),
+  you held me in your head so that I cannot be seen separate from you.
+  He enjoyed with me in the manner that even what is said in SrI
+  rAmAyaNam sundhara kANdam 21.15 “*bhAskarENa prabhAyathA*” (as sun is
+  with the rays), cannot be compared here \[since sun and rays are still
+  different\].
+- *kUsam seyyAdhu koNdAy* – You who are sarvagya (omniscient), did not
+  differentiate me while uniting with me. You accepted me without seeing
+  my inferiority. At first you blessed me unblemished knowledge and
+  devotion, without seeing my previous acts; in thiruvAimozhi 1.5
+  “*vaLavEzhulagu*” when I moved away from saying “I am unqualified”,
+  you did not let me leave and accepted me by showing your sorrow in
+  separation from me.  Had you not done it then, I would not be
+  suffering now.
+- *ennaik kUvik koLLAy vandhu* – Now, try to come to me quickly. It is
+  not sufficient to announce through SAsthram; it is not sufficient to
+  just manifest your qualities; it is not sufficient to have
+  visualisation; you should ensure that I reach you and enjoy you.
+- *andhO* – You created this state of being unable to live without you
+  in me, but now you are not showing your physical presence!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) vows on periya pirAttiyAr to emperumAn so that emperumAn cannot avoid fulfilling AzhwAr’s desires.
+
+*mAyanjeyyEl ennai un thirumArvaththu mAlai nangai*  
+*vAsanjey pUnguzhalAL thiruvANai ninnANai kaNdAy  
+nEsanjeydhu unnOdu ennai uyir vERinRi onRAgavE  
+kUsanjeyyAdhu koNdAy ennaik kUvik koLLAy vandhandhO*
+
+Do not continue to deceive me; let the order of lakshmi, due to being your natural wealth, being the identity of your supreme nature over all, having a contrasting complexion to your divine chest like a golden garland, because of whose presence your qualities acquire more shine, who is having distinguished, divine hair which brings great fragrance, become your order; showing friendship, you mercifully acknowledged me without being disgusted with me, and to make it appear that both you and I have no difference between each other; arriving here, mercifully invite me. Alas! I have to order for what you are craving already!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। तम्मुडैय कार्यत्तै ऎम्बॆरुमाऩ् सॆय्गैक्काग अवऩुक्कुम् विरुम्बत्तक्कवळाऩ पिराट्टियुडैय तिरुवाणै ऎऩ्गिऱार्।
+
+*मायञ्जॆय्येल् ऎऩ्ऩै उऩ् तिरुवार्वत्तु मालै नङ्गै*  
+*वासञ्जॆय् पूङ्गुऴलाळ् तिरुवाणै निऩ्ऩाणै कण्डाय्*  
+*नेसञ्जॆय्दु उऩ्ऩोडु ऎऩ्ऩै उयिर् वेऱिऩ्ऱि ऒऩ्ऱागवे*  
+*कूसञ्जॆय्यादु कॊण्डाय् ऎऩ्ऩैक् कूविक् कॊळ्ळाय् वन्दन्दो*
+
+ऎऩ्ऩै इऩि वञ्जिक्कामल् इरुक्क वेण्डुम्। उऩ् सॆल्वत्तिऩ् अडैयाळमाय्, तिरुमार्बुक्कु परबागमाय् (ऎदिर् निऱम्) ऒरु तङ्ग मालै पोऩ्ऱवळाय् कुण पूर्त्तियै उडैयवळाय् सिऱन्द कून्दलैयुडैय लक्ष्मियिऩ् आणैयाऩदु उऩक्कु आणैयाग इरुक्कुम्। अऩ्बु सॆय्दु उऩ्ऩोडु ऎऩ्ऩै आत्मबेदम् इल्लादवाऱु ऒऩ्ऱाग निऩैक्कुम्बडिक्कु ऎऩ्ऩैक् कूसामल् अङ्गीगरित्तु अरुळिऩाय्। ऎऩ्ऩै वन्दु “आऴ्वीर् वारुम्” ऎऩ्ऱु अऴैत्तुक्कॊण्डरुळ वेण्डुम्। ऐयो! उऩ् आसैयै निऱैवेऱ्ऱ नाऩ् आणैयिड वेण्डियिरुक्किऱदे ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम्-  
+आळ्वाररु पॆरिय पिराट्टिय मेलॆ आणॆ माडि , ऎंपॆरुमानरु तम्म आसॆयन्नु नॆरवेरिसुवुदरिंद तप्पिसिकॊळ्ळदंतॆ माडुत्तारॆ.  
+**मायम् सॆय्येल् ऎन्नै उन्‍तिरु मार्वत्तुमालैनङ्गै,  
+वाशम् शॆय् पूङ्कुऴलाळ् तिरुवाणै निन्नाणै कण्डाय्,  
+नेशम् शॆय्‍दु उन्नोडु ऎन्नै उयिर् वेऱिन्‍ऱि ऒन्‍ऱागवे,  
+कूशम् शॆय्यादु कॊण्डाय् ऎन्नै क्कूविक्कॊळ्ळाय् वन्दन्दो ॥**  
+नन्नन्नु मायॆय परिधिगॆ इन्नू हाकबेड, निन्न सहजवाद ऐश्वर्‍यक्कॆ , निन्न श्रेष्ठत्वक्कॆ कारणवागिरुवुदु श्रीलक्ष्मि. निन्न दिव्य वक्षस्थलदल्लि निन्न बण्णक्कॆ व्यत्यासवागिरुव चिन्नद हारदंतिरुव बण्णवन्नु हॊंदिरुव, यार उपस्थितियिंद निन्न गुणगळिगॆ इन्नू हॊळपु बंदिरुव, अवळ विशिष्टवाद दिव्य तलॆगूदलिनिंद निनगॆ श्रेष्ठ परिमळ बंदिरुव आकॆये निन्न अप्पणॆ. नीनु नन्नन्नु कंडु असह्य पडलिल्ल , बदलागि परम स्नेहगॊंडु करुणॆयिंद नन्नन्नु परिगणिसिदॆ. निन्नल्लि नन्न जीववु ऒंदागिदॆ. निनगू ननगू व्यत्यासविल्लदागिदॆ. इल्लिगॆ बंदु करुणॆयिंदलि नन्नन्नु अल्लिगॆ आमंत्रिसु. अय्यो! नीनु कातुर पडुत्तिरुव वस्तुविगॆ नानु अप्पणॆ कॊट्टागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-** भगवानुडु तन कोरिकनु नॆरवेर्चकुंडा उंडलेडनि आळ्वारु पॆरिय पिराट्टिपै प्रतिज्ञ चेस्तारु.
+
+मायं शॆय्येल्‌ ऎन्नै उन्‌ तिरुमार्वत्तु मालै नंगै  
+वाशंशॆय्‌ पूंगुळलाळ्‌ तिरुवाणै निन्नाणै कंडाय्‌  
+नेशंशॆय्दु उन्नोडु ऎन्नै उयिर्‌ वेऱिन्ऱि ऒन्ऱागवे  
+कूशंशॆय्यादु कॊंडाय्‌ ऎन्नैक्कूवि क्कॊळ्ळाय्‌ वंदंदो
+
+नन्नु इंका येमार्च वद्दु; श्रीमहालक्ष्मि नीकु सहज संपदगा, नी अत्युत्तम स्वभावानिकि गुर्तिंपुगा उन्न आ तल्लि, नी वर्णानिकि भिन्नमैन वर्णमुतो नी दिव्य वक्षलो मेलिमि बंगारपु दंडला उंडि, आ तल्लि उन्न कारणंगा नी गूणालु मरिंत प्रकाशान्नि पॊंदुतुन्नायि, गॊप्प दिव्य सुवासनलु विरजिम्मे शिरोजालु कलिगि उन्न आ तल्लि यॊक्क संकल्पमे नी संकल्पमु कावलॆनु; नन्नु निराशपरचकुंडा मी इद्दरु मरियु ना मध्य ऎटुवंटि बेधमु लेनट्लु स्नेहपूर्वकमुगा दयतो नन्नु स्वीकरिंचारु; इक्कडकु दिगि वच्चि, दयतो नन्नु आह्वानिंचारु.
+</details>
 </details>
 </details>

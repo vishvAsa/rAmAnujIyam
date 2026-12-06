@@ -1,7 +1,6 @@
 +++
 title = "+०३ पत्तुडैयडि यवर्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,36 @@ title = "+०३ पत्तुडैयडि यवर्"
 सर्वेष्व् आसक्तिमत्त्वात्, नत-**सुगमतया** स्व-**प्रबोध-प्रदत्वात्** ।  
 ख्याताभिख्यादि-चिह्नात् स्व-रुचि-**वितरणात्** सर्व-कालाश्रयत्वात्  
 शर्वादेः स्वाङ्ग-**दानात्**, **प्रहित**-पदतया ऽनन्त-**सौलभ्यम् आह** ॥ (1-3) 13
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P91]] TiruvAimozhi 1.3 - pattuDai
+
+बन्धार्हत्वात् स्व-भक्तैः (1.3.1) अधिकतर गुण अनन्त दिव्य अवतारात् (1.3.2)  
+सर्वेषु आसक्तिमत्वात् (1.3.3) नत सुगमतया (1.3.4) स्व-प्रबोध-प्रदत्वात् (1.3.5)।  
+ख्याताभिख्यादि-चिह्नात् (1.3.6) स्व-रुचि-वितरणात् (1.37)  
+सर्व-काल-आश्रयत्वात् (1.3.8)  
+शर्वादेः-स्व-अङ्ग-दानात् (1.3.9) प्रहित-पदतया (1.3,10)  
+अनन्त-सौलभ्यम् (1.3) आह॥  
+
+bandhArhatvAt sva-bhaktaih (1.3.1) adhikatara guNa ananta divya - avatArAt (1.3.2)
+
+sarveshu AsaktimatvAt (1.3.3) nata sugamatayA (1.3.4)
+
+sva-prabodha-pradatvAt (1.3.5) ।  
+
+khyAtAbhikhyAdi-cihnAt (1.3.6) sva-ruci-vitaraNAt (1.3.7)
+
+sarva-kAla-ASrayatvAt (1.3.8)
+
+SarvAdeh-sva-a'nga-dAnAt (1.3.9) prahita-padatayA (1.3.10)
+
+ananta-saulabhyam (1.3) Aha ॥  
+
+The guNam that is being emphasized in this tiruvAimozhi is captured by svAmi [[P92]] DeSikan as "ananta-saulabhyam" - Infinite Ease of access". (svAmi DeSikan has included the guNa emphasized at the daSakam level at the end of the corresponding Slokam for each tiruvAimozhi, as is indicated above by highlighting). We will notice that the guNa chosen for each pASuram of tiruvAimozhi 1.3 by svAmi DeSikan stands out to support this guNa of anantasaulabhyam at the daSakam level.
+
+As noted earlier, svAmi DeSikan concludes Sloka 13, identifying the 10 key guNa-s of the ten pASuram-s of tiruvAimozhi 1.3, with the summary for this tiruvAimozhi - ananta saulabhyam Aha - AzhvAr is revealing the infinite saulabhyam (infinite ease of access to the true devotee), through the ten pASuram-s of tiruvAimozhi 1.3 (pattuDai aDiyavarkku eLiyavan).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -178,5 +207,161 @@ The Commentator, after elaborately delineated the above said truth, by criticall
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the first decad of this centum, the Āḻvār spoke of the Super-eminent glory of the Lord and, in the very next decad, he exhorted the worldlings to turn their minds God-ward and get absorbed in Him, with whole-hearted devotion. But then, they felt that they were no better than the man, lame of both hands, being required to mount an elephant. Now, in this decad, the Āḻvār puts them at ease by depicting the disarming simplicity of the Lord, like unto an elephant making itself so pliable as to enable even such a lame man to mount it easily. Speaking about the Supreme Lord’s easy accessibility (saulabhya), the Aḻvār at once conjures up the vision of His being tied down to a mere pounder, when He, as Kṛṣṇa, the cowherd boy, got caught in the act of stealing butter—the very antithesis of His transcendent glory as the consort of Śrī Mahā Lakṣmī, residing on His winsome chest. Oh, what a contrast and what an amazing simplicity, which literally struck the poet dumb, nay, sent him into a deep trance, lasting six months! Here is an episode of episodes, melting down the hearts of the true devotees into running rivulets. As Śrī Vedānta Dēśika says, in his rapturous composition ‘Yādavābhyudaya mere contemplation of this episode leads to our release from bondage.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-2-vidumin/ "thiruvAimozhi – 1.2 – vIdumin")
+
+[![Nammazhwar-krishna](https://divyaprabandham.koyil.org/wp-content/uploads/2015/05/Nammazhwar-krishna.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/05/Nammazhwar-krishna.jpg)[krishNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+
+**Highlights from [thirukkurugaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+No specific introduction for the decad.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+In this world, one can be seen through the eyes and served through the hands. But how can we who are most insignificant worship [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is beyond our senses? When someone develops desire to worship [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) hearing his glories, [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) would himself manifest as rAma, krishNa et al avathArams yuga after yuga to fulfil their desires and accept their worship. Though he is born in human form, he descends with his most auspicious qualities, divine spiritual body etc, out of his unlimited mercy, to protect his devotees and to annihilate the enemies of such devotees. His auspicious qualities shine in his avathArams even more than parathva state (in paramapadham). No one can understand the greatness of his avathArams and the purpose of the same. When some kind-hearted persons dig a lake/pond, it will be beneficial for some and tragic for others. Similarly, these avathArams of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) are uplifting for the devotees and destructive for their enemies. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) starts with these principles which are explained in srI bhagavath gIthA 4th adhyAyam and tells “since he is so easily approachable, he can be approached and you approach him now”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+In the [first decad 10th pAsuram](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-1-10-parantha-than-paravai/ "thiruvAimozhi – 1.1.10 – parantha thaN paravai"), meaning of nArAyaNa sabdham (word) is hinted in “*nIrdhoRum parandhuLan*” (pervaded in every drop of water) and in the [second decad 10th pAsuram](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-10-en-perukku/ "thiruvAimozhi – 1.2.10 – eN perukku") “*nArAyaNa*” word itself is revealed in “*vaNpugazh nAraNan*” ([nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who has great qualities). So, in line with all of sAsthram which declares in “*thathvam nArAyaNa: para:*” ([nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is ultimate truth) and “*dhyEyO nArAyaNas sadhA*” (always meditate upon nArAyaNa), it is established firmly that [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the thathva (truth) and hitha (process/means). [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) starts enjoying the glories of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s avathArams in this decad.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction**
+
+- In the first decad,
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  said
+  “[emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  is the supreme lord”. In the second decad, he said “worship him
+  because he is supreme”. Can a person who does not have both hands
+  climb an elephant? Similarly, can the most insignificant
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  who is bound in this world approach
+  [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who has no unfulfilled desires? If the elephant itself facilitates the
+  person who does not have hands, then he can climb on the elephant.
+  Similarly, if
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  facilitates himself to accept the worship of the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  then the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  can worship him.
+- avathArams (incarnations) are common for both unfortunate and most
+  fortunate ones – the unfortunate ones treat him like a normal human
+  being and become losers; the most fortunate ones being amazed at him
+  (for being born as a human being out of great compassion even though
+  he is supreme), areuplifted.
+  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
+  told [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/)
+  “If we say ‘sarvEsvaran is supreme’ many people shy away from him out
+  of fear, so we explained his easy approachability. Some gave up on him
+  considering ‘he is so simple’. But you are the only one who greatly
+  appreciates his simplicity”.
+- When a kind-hearted person digs a lake/pond, some may drown and kill
+  themselves while  others may quench their thirst and be fulfilled.
+  When a lamp is lit, some fire-flies fall in it and kill themselves
+  while others benefit from the light given by the lamp. emperumAn too
+  is glorified as light (knowledge) giving lamp in many pAsurams such as
+  periya thirumozhi 4.3.8 “*vEdha nal viLakku*” (the auspicious lamp
+  revealed in vEdham), [thiruppAvai
+  5](https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-05-mayanai/ "thiruppAvai – 05 – mAyanai")
+  “*Ayar kulaththinil thOnRum aNi viLakku*” (the shining lamp of the
+  cow-herd clan), perumAL thirumozhi 10.1 “*venkadhirOn kulaththukkOr
+  viLakku*” (the shining lamp of solar dynasty). Even in these
+  avathArams (where he presents himself in such a simple manner),
+  sisupAla, pUthanA et al fought with him and were destroyed. But many
+  were uplifted by him in his avathArams.
+- Someone asks
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/),
+  “you told us to worship him many times”. But we cannot see him unless
+  we worship him and we cannot worship him unless we see him. What is
+  the solution for this? Here,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  is not talking about sAdhana bhakthi which is explained in muNdaka
+  upanishath “…*thasmin dhrushtE parAvarE*”  (When that supreme lord who
+  is well-known from vEdham is seen, the attachments for worldly
+  pleasures in our heart will be removed and all our doubts will be
+  cleared. The karmA of such
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  who has seen
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  will be removed) and srI bhagavath gIthA 18.55 *“…visathE
+  thadhanantharam*” (One who fully understands my nature and qualities
+  through parabhakthi (full devotion),  he realizes me through such
+  devotion and reaches me subsequently). This sAdhana bhakthi is very
+  difficult to practice. Here
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  is talking about having the minimum desire to worship
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  and
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  being available for them to accept their devotion.
+- When he descends into the material world as human et al he is not
+  bound by karmA. Instead he descends out of his own desire/will. He
+  himself explains that he descends in many many forms in srI bhagavath
+  gIthA 4.5 “*bahUni mE vyathIthAni…*” (Oh destroyer of enemies
+  (arjuna)! I have also taken many births and you have too. I remember
+  all my births but you do not). He further explains his avathAra
+  rahasyam (the purpose of his incarnations) in gIthA 4.9 “*janma karma
+  cha mE dhivyam …*” (My birth and activities are divine) – my births
+  are not out of karmA but out of my desire. Even when I am born I am
+  unborn. Even when I am born in these simple forms, my supremacy
+  remains with me. I  have imposed my divine body in these material
+  forms. One who knows any of these will not be born again in this
+  material realm. Do they have to be born even after my birth (my birth
+  is to eradicate their birth)? Are there two supreme persons (i.e., can
+  others override my desire/will)?” – It is highlighted in arumpadham
+  that nampiLLai explains this sequence keeping gIthA slOkam 4.6
+  “*ajOpisan*“) Thus, depending upon the principles explained by kaNNan
+  emperumAn in 4th adhyAyam of srI bhagavath gIthA,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  explains that emperumAn descends in avathArams such as srI rAma,
+  krishNa et al and is most easily approachable. So, you all, approach
+  him.
+- Even amongst the avathArams, krishNAvathAram is the pinnacle of
+  nIrmai/saulabhyam (simplicity – easy approachability). Even in that,
+  skipping those aspects which reveal his supremacy,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  is focussing fully on nagarakshOba (disturbances in the town) due to
+  his navanIthachaurya (his habit of stealing butter). Though
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  was focussed on instructing others, due to having a tender heart, he
+  became mesmerized in krishNa’s act of stealing butter and became
+  speechless.
+- After meditating on his parathvam (supremacy) in the first padhigam,
+  AzhwAr was clear (about the philosophy etc) and instructed others in
+  the second padhigam. But starting to think about his saulabhyam
+  (simplicity), AzhwAr became bewildered and fainted immediately.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/ "thiruvAimozhi – 1.3.1 – paththudai adiyavar")
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-2-elivarum-iyalvinan/ "thiruvAimozhi – 1.3.2 – eLivarum iyalvinan")
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-3-amaivudai-araneri/ "thiruvAimozhi – 1.3.3 – amaivudai aRaneRi")
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-4-yarumor-nilaimaiyan/ "thiruvAimozhi – 1.3.4 – yArumOr nilaimaiyan")
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-5-pinakkara-aruvagai/ "thiruvAimozhi – 1.3.5 – piNakkaRa aRuvagai")
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-6-unarnthu-unarnthu/ "thiruvAimozhi – 1.3.6 – uNarnthu uNarnthu")
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-7-onrenap-palavena/ "thiruvAimozhi – 1.3.7 – onRenap palavena")
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-8-nalum-ninradu/ "thiruvAimozhi – 1.3.8 – nALum ninRadu")
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-9-valaththanan-thiripuram/ "thiruvAimozhi – 1.3.9 – valaththanan thiripuram")
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-10-thuyakkaru-mathiyil/ "thiruvAimozhi – 1.3.10 – thuyakkaRu mathiyil")
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-11-amarargal-thozhuthu/ "thiruvAimozhi – 1.3.11 – amarargaL thozhuthu")
 </details>
 </details>

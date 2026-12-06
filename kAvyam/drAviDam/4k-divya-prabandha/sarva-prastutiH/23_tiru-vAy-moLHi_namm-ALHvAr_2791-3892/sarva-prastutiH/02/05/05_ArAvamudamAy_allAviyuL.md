@@ -1,7 +1,6 @@
 +++
 title = "०५ आरावमुदमाय् अल्लावियुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९४९ - ०५</summary>
 
 आरावमुदमा यल्लावियुळ्गलन्द,  
@@ -196,5 +195,157 @@ The necklace huge, waist band and all that.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār who was hitherto comparing the Lord’s lips to red, fruits and His eyes, hands and feet to the red lotus flower, has now a closer look at the Lord inside him and finds that the Lord is of matchless beauty and incomparable excellence and that the things hitherto compared with Him, stand nowhere. Then the Āḻvār beholds the vast array of jewels on the Lord’s person and starts enumerating them, only to give it up as impossible. The Lord’s crown, tall and majestic, proclaims His sovereignty over the entire Universe, comprising the two Vibhū is ‘Nitya Vibhūtī’ (Eternal Land) and the ‘Līlā Vibhūti’ (Sportive Universe).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+आरावमुतमाय् अल्लावियुळ् कलन्त  
+कारार् करुमुकिल् पोल् ऎऩ्ऩम्माऩ् कण्णऩुक्कु  
+नेरावाय् चॆम्पवळम् कण्पातम् कै कमलम्  
+पेरार नीण्मुटि नाण् पिऩ्ऩुम् इऴैपलवे.  
+
+ArAvamudamAi al-AviyuL kalanda kArAr karu mugil pOl en ammAn kaNNanukku nErA vAi sempavaLam kaN pAdam kai kamalam pErAra nIN muDi nAN pinnum izhai palavE.
+
+The dark blue water-laden clouds don’t really stand anywhere in comparison to the divine darkblue tirumEni of My Lord KaNNan, nor do the deep red corals stand any comparison to His beautiful red lips; so also, the freshly blossomed red lotus does not stand any comparison to His beautiful eyes, hand and feet. Decorated with big and beautiful necklaces, the huge crown, the [[P70]] waistband, and other innumerable ornaments, my Lord is the Insatiable Nectar who still blessed me by intermingling with a lowly person like me.
+
+AzhvAr has been singing the beauty of BhagavAn’s beautiful red lips, His hands and His feet by comparing them to the freshly blossomed lotus flower in previous pAsuram-s. In the current pAsuram, he says that they are only poor comparisons to the beauty of His lips etc. - en ammAn kaNNanukku nErA.
+
+SvAmi deshikan describes the guNam revealed in this pAsuram as ‘nava ghana surasam’ – He who is like the fresh water-laden cloud ready to shower His blessings on all – kArAr karu mugil pOl en ammAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no comparison for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beauty which was acquired after uniting with me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was explaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beauty by citing lotus flower as an example until now; but as he started experiencing emperumAn, he realised that lotus flower is no comparison for emperumAn; so he now skips the examples and directly explains emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ArA amudhamAy – being unsurpassed sweet person  
+al – having nothing (useless)  
+Avi uL – in my heart  
+kalandhu – mingled/united
+
+due to that,  
+kAr – in rainy season  
+Ar – full  
+karu mugil pOl – like a dark cloud  
+en ammAn – one who is my lord  
+kaNNanukku – for krishNa  
+sem – reddish  
+pavaLam – coral  
+vAy – lips  
+nErAdhu – incomparable  
+kamalam – lotus flowers  
+kaN pAdham kai – eyes, feet and hands  
+nErA – incomparable
+
+further,  
+pEr – huge  
+Aram – garland  
+nIL – tall  
+mudi – crown  
+nAN – waist string etc.  
+pinnum – and other  
+izhai – ornaments  
+pala – countless
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) entered into my heart and mingled with useless me as an unsurpassed sweet person; because of that, my lord krishNa is shining like laden dark cloud in the rainy season; reddish corals are no match for his lips; lotus flowers are no match for his eyes, feet and hands; further, he is wearing countless ornaments such as huge garland, tall crown, waist string and many more.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ArA amudhamAy* – Even if consumed eternally, it will only increase
+  our desire to consume more –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is like such sweet nectar.
+- *al AviyuL kalandha* – If he is so enjoyable, are those, who enjoy
+  him, equally qualified? \[No\].
+- *al Avi* – non-existing entity – You united with me who cannot even be
+  considered as an entity! He neither knows himself \[his greatness\]
+  nor does he know about me \[my lowly nature\].
+- *al Avi* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  is considering himself lower than [achith
+  (insentient)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/).
+  Since insentient objects don’t have knowledge, they would not know
+  even if they are separated from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
+  but being a
+  [sentient](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  which has knowledge, and not achieving the true goal of having that
+  knowledge (true goal being realisation about
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
+  himself as even lower than insentient.
+- *uL kalandha* – Did he unite with me like uniting with nithyasUris who
+  are best among people? Another explanation – he considered me to be
+  the sweetest nectar and himself as lowly and hence united with me!
+- *uL kalandha* – united with me so deep that, both of us have merged in
+  each other and looked like a single entity.
+
+When [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was asked “How did you know that he united with you like this?” AzhwAr says that he found that out by observing the divine form of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+- *kAr Ar karu mugil pOl* – He manifested great joy highlighting that
+  uniting with me is his goal. This is explained as “laden dark cloud in
+  rainy season”. kAr – black, it means blackish cloud.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with such beautiful form came and united with me.
+- *en ammAn kaNNanukku* – krishNa who acquired me by showing such
+  beautiful form.
+- *nErA vAy sem pavaLam* – Isn’t pavaLam (pravALam – coral) red in
+  complexion? Yes – but to understand the real reddish complexion of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  lips – emperumAn’s lips are so red that if we compare his lips’ color
+  with pavaLam’s color, pavaLam will look like white. So, no pavaLam can
+  match emperumAn’s lips in complexion.
+- *kaN pAdham kai kamalam nErA* – eyes which gave cool glance, the lotus
+  feet at which one will fall being defeated by such glance, the hands
+  which would lift up and embrace those who fall at his divine feet –
+  for all these, no lotus flower will be a match.
+- *pEr Aram* – As said in mUnRAm thiruvandhAdhi 55 “*periya varai mArvil
+  pErAram*” (huge garland in mountain-like big chest), the garland which
+  needs to be folded into two to be placed on his divine neck.
+- *nIL mudi* – his divine crown which is as said in varadharAja sthavam
+  25 “*AdhirAjya sUchakam” *(that which highlights his supremacy).
+- *nAN* – a type of gadi sUthram (waist string).
+- *pinnum izhai palavE* – I can only experience these – How can I
+  complete explaining about these?
+</details>
 </details>
 </details>

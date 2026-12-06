@@ -1,7 +1,6 @@
 +++
 title = "०५ वैहुलुम् वॆण्णॆय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७२ - ०५</summary>
 
 वैग लुंवॆण्णॆय्, कैग लन्दुण्डाऩ्,  
@@ -219,5 +218,109 @@ If asked Nammāḻvār, ‘if you enjoy the religious nobilities of the Lord Śr
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 On the one hand, the Āḻvār goes into raptures in contemplation of the Lord’s auspicious attributes and, on the other, the Lord covets the Āḻvār’s body with the same avidity with which He swallowed butter in Gokula.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वैकलुम्वॆण्णॆय् कैकलन्तुण्टाऩ्  
+पॊय्कलवातु ऎऩ् मॆय् कलन्ताऩे.  
+
+vaigalum veNNai kai kalandu uNDAn poi kalavAdu en mei kalandAnE.
+
+"Vaigalum veNNai poi kalavAdu kai kalandu uNDAn, poi kalavAdu en mei kalandAnE – He ate the butter every day without hiding the fact that He was stealing the butter – by dipping His hands deep inside the containers; similarly, He mingled with my imperfect body also without any hesitation. What a great wonder He is!"
+
+[[P211]] svAmi DeSikan describes the gist of this pASuram through the words 'Srita tanu rasike' – He who mingles with the bodies of His devotees with sincere desire. Just as AzhvAr has interest only in BhagavAn's kalyANa guNa-s, BhagavAn has only interest in His devotee's body. Just as He enjoyed the butter in tiruvAippADi, He enjoys intermingling with His devotee. Even though this devotee has a body that is afflicted by the flaws of association with the three guNa-s, He still sincerely mingles with the devotee's body because of His Arjavam. Just as the vaikuNTha nAthan dived into the pot of butter with both His hands with great love of butter, He mingled with AzhvAr's body truly with the same love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) persevered with him seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) starting to sing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities and glories.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how such (glorious) krishNa bonded with him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram – when asked “if you meditate upon his qualities, what does he do?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Just like I focussed on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities more than him, he too is liking my body more than me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaigalum – always  
+veNNey – butter  
+kai kalandhu – stretching the hand fully  
+uNdAn – one who ate  
+poy kalavAdhu – being truthful (without deceit)  
+en – my  
+mey – body (which is to be rejected)  
+kalandhAn – became immersed in me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+One who stretched his hands fully (to fetch the butter) and ate the butter, without any deceit, immersed in my body (that is to be rejected). *kai kalandhu* – also explained as eating butter with both hands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaigalum* – Just like his qualities are the ones which sustain me as
+  I mentioned in “*kaRpan vaigalE*” in previous pAsuram, he sustains
+  himself by accepting those things which have been touched by his
+  devotees.
+- *veNNey kai kalandhu uNdAn* – 3 explanations given:
+  - Out of great desire for the butter, he accepted the butter in both
+    his hands and consumed that.
+  - As explained in siRiya thirumadal “*thArAr thadanthOLgaL uLLaLavum
+    kai nItti*” (put his hand fully up to his shoulder in the pot to dig
+    out as much butter as possible),
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    due to being a small child, considered that his stomach will be
+    filled by fetching as much butter in his hands as possible and ate
+    the same.
+  - When he was blamed for stealing butter, he mingled with those who
+    were searching for the thief and at the same time consumed the
+    butter smartly.
+
+Does it make sense to say that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is sarvAdhikan (greater than all) desired for the body of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who was eternally in samsAram (material realm) just as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) desired for the butter in AyarpAdi (gOkulam)?
+
+- *poy kalavAdhu en mey kalandhAnE* – Just like he had true desire for
+  that butter, his bonding with my body is also most truthful – says
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *en mey* – my body – this shows that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  showing great interest in AzhwAr but
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is shying
+  away from him.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying –
+  that which I reject as “*azhukkudambu*” (dirty body –
+  thiruviruththam 1) is desired greatly by him.
+</details>
 </details>
 </details>

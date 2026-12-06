@@ -1,7 +1,6 @@
 +++
 title = "११ कण्णित्तण्णन्तुऴाय् मुडिक्कमलत्तडम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६६ - ११</summary>
 
 कण्णित्तण्णन्दुऴाय्मुडिक् कमलत्तडम्बॆरुङ्  
@@ -282,5 +281,162 @@ Will join the rank and file of Kēcavaṉ’s (the Lord’s) devotees.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The glory of the Lord, referred to here, in particular, is His boundless love (vyāmoha) for His devotees, like that shown unto the Āḻvār. To become His devotee, one has only to sing these ten songs, tunefully. Caste, creed and colour shall not stand in his/her way.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who joyfully recite or meditate upon this decad will be accepted by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains becoming a servitor of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the result of this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who practice this decad, whoever they may be, their kula (family tree), charaNa (SAkA – subdivision – the vEdha they belong to), gOthram (clan) etc will become irrelevant; due to their being engaged in singing these pAsurams, they will be identified as servitors of bhagavAn”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNi – in the form of a garland  
+thaN – cool  
+am thuzhAy – being decorated with thuLasi  
+mudi – crown  
+kamalam – delight to watch like a lotus flower  
+thadam – broad  
+perum – wide  
+kaNNanai – one who is having divine eyes  
+pugazh – qualities (which make him unite with his devotees)  
+naNNi – reach  
+then – beautiful  
+kurugUr – being the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/?p=951)  
+mARan – having “mARan” as his family name  
+satakOpan – nammAzhwAr  
+sonna – mercifully compiled  
+eNNil – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s wishes  
+sOrvil – without missing  
+andhAdhi – in the form of anthAdhi (last word of one pAsuram, being connected to the first word of next pAsuram)  
+AyiraththuL – in the thousand pAsurams  
+Or – distinct/unique  
+ivai paththum – these ten pAsurams  
+isaiyodum – with music  
+paNNil – with proper tune  
+pAda vallAr avar – those who can sing  
+kESavan thamar – will become inseparably related to sarvESvaran who is greater than all
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is wearing a crown which is decorated with cool and beautiful thuLasi in the form of a garland and he has broad and wide divine eyes; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), who has the family name “mARan”, approached such emperumAn’s qualities (which make him unite with his devotees); those who can sing these distinct/unique ten pAsurams, which are revealing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s wishes and are part of the thousand pAsurams which are mercifully compiled by such AzhwAr, with music in a proper tune, will be inseparably related to sarvESvaran who is greater than all.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNNi* … – Only now (after hearing
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying that
+  he will not leave
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)),
+  emperumAn’s garlands became fresh, crown became well decorated and
+  eyes became broad and shining.
+- *pugazh naNNi* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being
+  drenched in the love that was shown by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  towards himself
+- *then kurugUrch chatakOpan mARan* – one is his divine name (mARan);
+  another explains him as being a terror for the enemies.
+- *eNNil sOrvil andhAdhi* – after contemplating upon the love
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  shown towards him, this decad which is part of the thousand pAsurams
+  that reveals without missing any of such aspects that were enjoyed by
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+- *isaiyodum paNNil pAda vallAr* – those who are able to lovingly sing
+  these pAsurams with music and tune. paN – music; isai – pitch
+  variation – high pitch, low pitch etc, matching nicely.
+- *avar kESavan thamarE* – Whoever they are, their kula, charaNa, gOthra
+  etc become irrelevant; just as it is said in “*viNNappam seyvArgaL*”
+  (aRaiyars who sing pAsurams with tune, i.e., without specifically
+  identifying their name, surname etc., as they are simply identified by
+  their title), due to this reason of singing these pAsurams, they will
+  become
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  servitors.
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) eliminated
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  doubt “what if AzhwAr leaves me?”
+- In the second pAsuram, he explained the freshness acquired by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  after having such doubt eliminated.
+- In the third pAsuram, he became delighted thinking about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  generosity towards him.
+- In the fourth pAsuram, when asked “what was his generosity towards
+  you?”, he replies “he created detachment for matters other than
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+- In the fifth pAsuram, he said “after having detachment towards matters
+  other than
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  having engaged in ultimate servitorship towards bhagavAn, I will never
+  leave you”.
+- In the sixth pAsuram, he said “You being the helper of your devotees,
+  is there any worry for me?”.
+- In the seventh pAsuram, he said “there is no worry for my relatives
+  and their relatives”.
+- In the eighth pAsuram, he explained the means that got him this
+  result.
+- In the ninth pAsuram, 
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) desiring
+  to know his heart, moves away a little bit and AzhwAr says “you cannot
+  leave me”.
+- In the tenth pAsuram,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  says “I won’t leave you; but you need to ensure that you don’t leave
+  me” and AzhwAr replies “there is no reason to leave you, who are
+  related to me in all times (past, present and future) and in all
+  manners”.
+- In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  explains the result for those who learnt this decad and completes the
+  same.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

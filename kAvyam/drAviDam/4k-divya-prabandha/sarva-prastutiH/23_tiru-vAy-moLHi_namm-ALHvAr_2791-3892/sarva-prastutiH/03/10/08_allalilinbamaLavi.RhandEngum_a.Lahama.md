@@ -1,7 +1,6 @@
 +++
 title = "०८ अल्ललिलिन्बमळविऱन्दॆङ्गुम् अऴहमर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३११९ - ०८</summary>
 
 अल्ललिल् इऩ्पम् अळविऱन् दॆङ्गुम्  
@@ -209,5 +208,153 @@ Who did as wondrous Kaṇṇaṉ of glory unlimited incarnate.
 \(i\) *Bliss unalloyed*: This obtains only in Heaven. Even Svarga, the seat of enjoyment of the reward for one’s good acts, known to be pleasurable, does not provide unalloyed happiness, as the inmates are haunted by the fear of being thrown out at the end of the prescribed tenure of their stay there. This fear gathers momentum every time a fellow-being is hurled down.
 
 \(ii\) The Lord is, no doubt, the natural embodiment of bliss (Ānanda) but it is only His conjunction with Lakṣmī of ravishing beauty that confers on Him, the bliss supreme (Paramānanda). It is this blissful conjunction, *par excellence*, that provides the necessary incentive for His creation of the Sportive Universe (Līlā Vibhūti). Although He could create the entire Universe by a mere resolve (Saṅkalpa), He came down as Kṛṣṇa, and enthralled every one by His entrancing beauty. As an ardent worshipper of Lord Kṛṣṇa, the Āḻvār confidently asserts that he has absolutely nothing to worry about.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys speaking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s experience in nithya vibhUthi (paramapadham – spiritual realm).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr says “I who have taken refuge at the divine feet of emperumAn who is greater than all, divine master of SrI mahAlakshmi and who controls everything just by his divine will, have no sorrow”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction. Also explained as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “I who have taken refuge of krishNa who said ‘*mAmEkam*‘ (me only) with pirAtti’s purushakAram (recommendation), have no sorrow”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. AzhwAr says “I who enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s quality (simplicity) of protecting everyone in the world even after having the supremacy of enjoying the nithya vibhUthi (paramapadham), have no sorrow”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+allal – without any sorrow  
+inbam – quality of bliss  
+aLavu iRandhu – without end  
+engum amar – pervaded everywhere  
+azhagu – with beauty in all parts \[of his divine body\]  
+sUzh – with  
+oLiyan – being with overall beauty
+
+(with this bliss and beauty)  
+alli malar magaL – with SrI mahAlakshmi, the best among women, who is infinitely enjoyable due to having lotus flower as her abode  
+bOgam – due to the union  
+mayakkukkaLAgiyum – (unable to distinguish between the two) being with blissful joyful form  
+niRkum – standing  
+ammAn – greater than all  
+ellai il – (like previously explained bliss, beauty and joy) boundless  
+gyAnaththan – having great knowledge  
+ahdhu – that (which does not expect anything else)  
+gyAnamE – knowledge  
+koNdu – having  
+ellAk karumangaLum – all worlds which are part of the effect  
+sey – (just with his divine will) being the controller  
+ellai il – boundless  
+mAyanai – having amazing activities  
+kaNNanai – krishNa  
+thAL paRRi – holding on to his divine feet tightly  
+yAn – I  
+Or dhukkam – any sorrow  
+ilan – not having.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is with the overall physical beauty with the quality of bliss without a trace of sorrow and endless beauty which is pervaded in all his \[divine body\] parts; he is greater than all, standing with blissful joyful form due to union with SrI mahAlakshmi, the best among women,  who is infinitely enjoyable due to having lotus flower as her abode; he is having boundless great knowledge with which he controls all of the worlds (which are part of effect); for me who is holding on tightly to the divine feet of krishNa who is having boundless amazing activities, there is no sorrow.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *allal* … – Unlike svarga where there is joy mixed with sorrow and
+  there is a limit to the enjoyment,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  sorrow-less joy, complete happiness and unlimited bliss.
+- *engum azhagamar* – his lustre spreads all over the thripAdh vibhUthi
+  (paramapadham  – spiritual realm).
+- *sUzhoLiyan* – azhagu explains avayava SObhA (individual part-by-part
+  beauty) and sUzhoLi explains samudhAya SObhA (collective beauty).
+
+Alternative explanation,
+
+- *engum azhagamar* – If we analyse from his divine feet to head
+  individually, each part will be without any defect as one would say
+  “Oh this part is nice! Oh this other part is nice!” and so on.
+- *sUzhoLiyan* – the whole of thripAdh vibhUthi is flooded with his
+  lustre. lAvaNyam means pervading everywhere and visible everywhere.
+- *alli malar magaL* … – Instead of this beauty being wasted like moon
+  shining in forest,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how
+  his beauty is deeply enjoyed by SrI mahAlakshmi who remains right in
+  his chest.
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is having amazing bliss due to union with infinitely enjoyable
+  [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
+  like flower and its fragrance together. mayakku – Anandham – bliss.
+  mayakku also means union.
+- *Agiyum niRkum* – On top of the self-evident bliss, he would also have
+  the bliss that is acquired due to being SrIya:pathi (the master of
+  [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)).
+- *ammAn* – sarvESvaran is embodiment of bliss and the master of SrI
+  mahAlakshmi.
+- *ellaiyil gyAnaththan* – As said in SrI rAmAyaNam bAla kANdam
+  “*manasvI*” (One who has his heart on her), in romantic aspects, his
+  knowledge is much greater than her knowledge as a horse is much faster
+  when compared to an elephant.
+- *gyAnam ahdhE koNdu …* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will create these worlds in the material realm having gyAnam
+  (knowledge) that arises out of the union with SrI mahAlakshmi as the
+  only means without expecting anything else.
+  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kurathazhwan/)
+  too explained this in SrI sthavam 1 “*yasyA vIkshya mukham
+  thadhingitha parAdhInO vidhaththE’kilam*” (emperumAn who looks at the
+  facial reactions of SrI mahAlakshmi and engages in creation based on
+  such reactions). It is by this, thaiththirIya upanishath’s “*bahu
+  syAm*” (let me be many) happens. For everyone else, union with worldly
+  matters will lead to loss of knowledge, strength and form. But the
+  union of emperumAn and pirAtti leads to the opposite \[i.e., leads to
+  the well-being of entire creation\].
+- *ellaiyil mAyanai* – The amazing person who can perform srushti
+  (creation) etc just by his knowledge in the form of divine will.
+
+Who is such person?
+
+- *kaNNanai* – krishNa. mahAbhAratham rAjasUya parvam “*krishNa Evahi
+  lOkAnAm*” (krishNa is the cause for creation etc).
+- *kaNNanaith thAL paRRi yAn Or dhukkam ilanE* – With pirAtti’s
+  presence,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  would take care off our requirements with her recommendation and
+  without assistance of anyone else, one who is filled with bliss as
+  said in thaiththirIya upanishath “*Esha hyEvAnandhayAthi*” (this
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  bestows bliss) – for me who is surrendered to such emperumAn, there is
+  no sorrow.
+</details>
 </details>
 </details>

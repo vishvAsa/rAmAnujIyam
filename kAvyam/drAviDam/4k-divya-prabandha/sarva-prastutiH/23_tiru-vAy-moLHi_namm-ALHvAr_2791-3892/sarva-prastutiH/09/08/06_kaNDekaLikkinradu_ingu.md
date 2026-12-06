@@ -1,7 +1,6 @@
 +++
 title = "०६ कण्डेकळिक्किन्रदु इङ्गु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५५ - ०६</summary>
 
 कण्डेकळिक्किन्रदु इङ्गु ऎन्रुगॊल्कण्गळ्  
@@ -155,5 +154,92 @@ On Your Form exquisite, here, in this holy land?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “Let the hunger of my eyes be appeased even if mine is not”, says the Āḻvār, who longs for the Lord’s presence, with such great intensity. The Āḻvār is the blemishless vassal of the Lord, catering solely to His delight, without the slightest tinge of selfishness and he is thus a legitimate aspirant, the worthy recipient of the bliss in question.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thirunAvAy “When will my eyes see you and become blissful?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu Ar – filled with beetles  
+malarch chOlaigaL – gardens with flowers  
+sUzh – surrounded  
+thirunAvAy – thirunAvAy  
+koNdu – having (in his divine heart, as residence)  
+uRaiginRa – one who is eternally residing  
+em kOvalr kOvE – Oh krishNa who manifested your simplicity to cowherd boys and me, and became our lord!  
+thurisu inRi – without deception  
+unakkE – for you only  
+thoNdE ozhindhEn – became desirous;  
+kaNgaL – my eyes  
+ingu – here  
+kaNdE kazhikkinRadhu – eternally enjoying by seeing  
+enRukol – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who manifested your simplicity to cowherd boys and me, and became our lord, who are having in your divine heart and eternally residing in thirunAvAy which is surrounded with gardens with flowers filled with beetles! I became desirous for you only, without deception; when will my eyes eternally enjoy by seeing you here?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNdE kaLikkinRadhu ingu enRukol kaNgaL* – Let me do whatever I can;
+  when will the fatigue of my eyes end?
+
+When asked “Certainly [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) will see him one day; now, what is the reason to force him?” AzhwAr says,
+
+- *thoNdE unakkAy ozhindhEn …* – Without any diversion, I have become
+  fully desirous on your divine feet. My desire is so much that I cannot
+  lose this even for a fraction of a moment. thurisu – contact with
+  undesirable aspects for the mind.
+- *vaNdu …* – Just as the buds/fragrance, even the beetles are present
+  in the flowers. The town which is having such gardens with
+  beetle-filled flowers. Greatly enjoyable town which would not let
+  those who entered it, leave it, as said in chAndhOgya upanishath 8.15
+  “*na cha punarAvarthathE*” (there is no return).
+- *koNdE uRaiginRa* – The town which is celebrated in his divine heart
+  thinking “This is the apt abode where my devotees and I can interact
+  as desired” and where he is residing.
+- *em kOvalar kOvE* – Just as you incarnated as krishNa and became
+  easily approachable for the cowherd clan, you arrived in thirunAvAy
+  and became easily approachable for me!
+</details>
 </details>
 </details>

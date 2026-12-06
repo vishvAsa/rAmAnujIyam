@@ -1,7 +1,6 @@
 +++
 title = "११ उरैयावॆन्नोय्तविर अरुळ्नीळ्मुडियानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९५ - ११</summary>
 
 उरैयावॆन्नोय्तविर अरुळ्नीळ्मुडियानै  
@@ -201,5 +200,112 @@ Will never in this sprawling world be reborn.
 The benefit accruing from learning well this decad as set out above, is self-explanatory. It is, of course, not mere freedom from rebirth in this wretched land where there is none who would feel concerned about the Lord’s safety and well-being but also eternal enjoyment in Heaven where the whole lot of them are dedicated to the Lord’s well-being. As regards the reference in this song to the tall crown of the Sovereign Lord, here is a juicy interpretation furnished by a preceptor, named, Ammaṅki Ammāl:
 
 “The Lord would appear to have nodded His crowned head, by way of assuring the Āḻvār about fulfilling his desire.” The fulfilment of the Āḻvār’s desire in this context, would mean exhibiting unto him the band of devotees who would attend on the Lord and do His behest, such as following Him, carrying His bow and arrows etc., thereby curing him of his erstwhile fears regarding the Lord’s loneliness, unaided and unattended.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are expert in this decad, will not take birth in this samsAram where emperumAn’s loneliness is feared”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uraiyA – to be beyond speech
+
+(causing unnecessary doubt to think “what will happen to his saukumAryam (tenderness)?”)  
+vem – causing heat/suffering  
+nOy – disease (of bewilderment)  
+thavira – to eradicate  
+aruL – showing his completeness of wealth and ability  
+nIL mudiyAnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord who is greater than all  
+varai – mountain  
+Ar – like densely present  
+mAdam – mansions  
+mannu – being firmly present  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+urai – in the manner of speech  
+Ey – dense  
+sol thodai – having string of words  
+Or – distinguished  
+AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+niraiyE – in proper sequence  
+vallAr – those who can recite  
+nIdu – vast  
+ulagaththu – in this samsAra (where there is none who cares for bhagavAn)  
+piRavAr – will not take birth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord who is greater than all, showed his completeness of wealth and ability to eradicate the disease which is causing suffering which is beyond speech; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which has firmly present mansions which resemble densely present mountains, composed this decad among the distinguished thousand pAsurams, which have string of words in the manner of dense speech, on such emperumAn; those who can recite this decad in proper sequence, will not take birth in this vast samsAra.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uraiyA vennOy* – Very cruel disease which is beyond words. Not only
+  it caused suffering for us, it also made us wonder “what will happen
+  to bhagavAn who is the lord of ubhaya vibhUthi (spiritual and material
+  realms)?”
+- *thavira aruL nIL mudiyAnai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  who is ubhaya vibhUthi nAthan, who showered his grace to eradicate
+  such disease. ammangi ammAL says “emperumAn nodded his head in
+  agreement saying ‘we will fulfil your desire’, to eradicate
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s fear”.
+  Only after eradicating AzhwAr’s fear, emperumAn’s crown which
+  highlights his protection for both realms, became firmly seated on his
+  head.
+- *varai Ar …* – Once his fear was removed, AzhwArthirunagari too became
+  abundantly rich and stable.
+- *urai Ey …* – The distinguished thousand pAsurams which are having
+  string of words of
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s\]
+  speech.
+- *ippaththum niraiyE vallAr* – Those who can recite this decad in
+  proper sequence; due to the bewilderment he acquired, AzhwAr is
+  thinking, those who recite this decad will also be unable to recite it
+  in proper sequence.
+- *nIdulagaththup piRavArE* – They will not be born in this realm where
+  if one looks around the vast earth, one will not find anyone to care
+  for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
+  they will get to reach paramapadham where the whole realm performs
+  mangaLASAsanam for emperumAn and enjoys him eternally.
+</details>
 </details>
 </details>

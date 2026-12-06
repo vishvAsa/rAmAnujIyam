@@ -1,7 +1,6 @@
 +++
 title = "०३ पयनल्ल शॆय्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००४ - ०३</summary>
 
 पयऩल्लसॆय्दु पयऩिल्लैनॆञ्जे,  
@@ -193,5 +192,184 @@ The favourite resort of the cloud-hued Lord.
 \(i\) In the last two stanzas, the Āḻvār expatiated on the glory of the Pilgrim centre, Known as ‘Māliruñ cōlai’, treating one’s visit to that place or mere meditation of the station as an end in itself. And now, the Āḻvār extends the same treatment even to another mount in its vicinity, by virtue of its associaton with ‘Māliruñcōlai Malai’.
 
 \(ii\) The futile deeds, referred to, are rites and rituals performed for attaining swarga etc, or even contemplation of the Lord’s transcendent glory and the by-gone Avatāras. The emphasis thus rests on this pilgrim centre which is now getting broad-based so as to include the neighbouring mountain, as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “one should consider ayan malai (nearby hill) which is part of thirumalai as the goal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To desire for the hill nearby thirumalai where the most generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) resides, is the goal”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do we need all these goals? The hill nearby thirumalai itself can be considered as the goal”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nenjE – Oh my heart!  
+payanalla – useless actions  
+seydhu – performing  
+payan – use  
+illai – no  
+puyal – drizzles and drops  
+mazhai – like a black cloud  
+vaNNar – one who is like cloud that showers rain without discriminating between land and water (sea)  
+purindhu – being friendly  
+uRai – residing eternally  
+kOyil – abode  
+mayal migu – that place which captivates the one who sees  
+pozhil – garden  
+sUzh – surrounded by  
+mAlirunjOlai – in thirumalai  
+ayal – nearby  
+malai – mountain  
+adaivadhu adhuvE – reaching it alone exclusively  
+karumam – it is natural activity – must be done.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! There is no use in performing useless activities. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like a black cloud that  holds drizzles and droplets of water and showers rain without discriminating between land and water (sea); being friendly, he is residing eternally in the beautiful abode of mAlirunjOlai surrounded by garden that captivates; reaching a mountain near thirumalai is a natural activity \[for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\] and must be done.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *payanalla …* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  presence in paramapadham (spiritual realm) and incarnations as useless
+  \[since they are unreachable due to the place (too distant) and time
+  (past);  he considers azhagar
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  presence here and now as the most worthy aspect\]. Alternatively, this
+  is explained as engaging in activities which are of no use. In
+  AzhwAr’s case \[i.e., emperumAn’s presence here\], both the process
+  and the result are of real use; this is what is explained in
+  [bhagavath gIthA](http://githa.koyil.org) 9.2 “*susukam karthum*”
+  (joyful to perform);
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is really
+  thinking here about ascending to heaven (where there is joy that is
+  still mixed with sorrow) and the process for that is difficult too.
+- *nenjE* – Oh heart! You understand well, the difference between
+  vishayAntharam (worldly pleasures) and bhagavath vishayam
+  (transcendental pleasures). Alternative explanation – mind/heart is
+  the common aspect that leads one to bondage and liberation; knowing
+  well about this, you only tried to shy away from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *puyal mazhai vaNNar purindhuRai kOyil* – Now, describing the nature
+  of the result. Two explanations – 1) the temple that is the residence
+  of the one who is as beautiful as a laden cloud, who fully manifests
+  such beauty for the sake of others; 2) the temple that is the
+  residence of the one who is as merciful as a laden cloud which showers
+  the rain irrespective of land or water and who fully manifests such
+  mercy for the sake of others. From these two explanations, we can
+  understand that both the means \[his mercy\] and end \[his beauty\]
+  are bhagavAn only.
+- *mayal migu pozhil sUzh* – the dark place due to the coverings of the
+  gardens; alternatively – due to its abundantly beautiful/enjoyable
+  scenery, it will mesmerise those who see it.
+- *mAlirunjOlai ayan malai* – the hill that is glorified, only due to
+  its proximity to thirumalai. Just as it is said in samkshEpa rAmAyaNam
+  “*agasthya bhrAthA*” (brother of sage agasthya – is a
+  well-recognizable identity for his brother even over his own name),
+  this hill is known as the neighbouring hill of thirumalai.
+- *adaivadhu adhu karumamE* – this is the only action that is to be
+  done; all other actions are to be given up.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To desire for the hill nearby thirumalai where the most generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) resides, is the goal”.
+
+*payan alla seydhu payanillai nenjE*  
+*puyal mazhai vaNNar purindhuRai kOyil*  
+*mayal migu pozhil sUzh mAlirunjOlai*  
+*ayan malai adaivadhu adhu karumamE*
+
+Oh heart! There is no use in performing useless activities. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like a black cloud that  holds drizzles and droplets of water and showers rain without discriminating between land and water (sea); being friendly, he is residing eternally in the beautiful abode of mAlirunjOlai surrounded by garden that captivates; reaching a mountain near thirumalai is a natural activity \[for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\] and must be done.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+तीसरे पासुरम में आळ्वार कहतें हैं, “जिस दिव्य पर्वत में एम्पेरुमान निवास करतें हैं उसके समीप स्थित पर्वत उद्देश्य हैं।  
+
+पयन अल्ल सैदु पयनिल्लै नेंजे 
+
+पुयल मळै वँणर पुरिंदुरै कोयिल 
+
+मयल मिगु पोळिल सूळ मालिरुन्चोलै 
+
+अयल मलै अड़ैवदु अदु करुममे 
+
+हे मन! बेकार कार्रवाईयों में कोई प्रयोजन नहीं हैं।  काले मेघ के समान स्वाभाविक अळगर एम्पेरुमान के मनपसंद निरंतर निवास स्थान यहीं है, और देखने वालों के मन भाने वाले सुन्दर वाटिका से घेरे दिव्य पर्वत के निकट उपस्थित पर्वत तक पहुँचना ही आवश्यक कार्रवाई है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। पॆरिय वळ्ळल् तऩ्मैयै उडैय ऎम्बॆरुमाऩ् वाऴ्गिऱ तिरुमलैयोडु सेर्न्द अरुगामै मलैयै अडैवदे कुऱिक्कोळ् ऎऩ्गिऱार्।
+
+*पयऩ् अल्ल सॆय्दु पयऩिल्लै नॆञ्जे*  
+*पुयल् मऴै वण्णर् पुरिन्दुऱै कोयिल्*  
+*मयल् मिगु पॊऴिल् सूऴ् मालिरुञ्जोलै*  
+*अयल् मलै  अडैवदु अदु करुममे*
+
+नॆञ्जे! पयऩऱ्ऱ सॆयलैच् चॆय्दु ऒरु प्रयोजऩमुम् इल्लै। तूऱलुम् तुळियुमाऩ काळमेगम्बोले स्वबावत्तैयुडैय अऴगर् ऎम्बॆरुमाऩ् ईडुबाडु कॊण्डु निरन्दरमाग वाऴ्गिऱ स्ताऩमाय्, कण्डार् नॆञ्जु कलङ्गुम्बडि अऴगाऩ पॊऴिल् सूऴ्न्द तिरुमलैक्कु अरुगिल् इरुक्कुम् मलैयै अडैवदुवे सॆय्य वेण्डियदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**३.पासुरम्-** ई पासुरवन्नु आऴ्वार् तन्न मनस्सु/हृदयक्कॆ हेळुत्तारॆ. ई पासुरदल्लि आऴ्वार्, उदारवागिरुव ऎंपॆरुमान् वासिसुव स्थळवाद तिरुमलैयन्नु बयसुवुदे नम्म गुरियागिरबेकु ऎंदु हेळुत्तारॆ.  
+  
+**पयनल्ल सैदु पयनिल्लै नॆंजे  
+पुयल् मऴै वण्णर् पुरिंदुरै कोयिल्  
+मयल् मिगु पॊऴिल् सूऴ् मालिरुन्जोलै  
+अयन् मलै अडैवदु अदु करुममे॥  **
+  
+ओ हृदयवे! उपयोगविल्लद कार्यगळन्नु माडि एनू प्रयोजनविल्ल.  
+हेगॆ करि मोडगळु नीरिन हनिगळन्नु हॊत्तु ( ताळिकॊंडु) भूमि मत्तु समुद्र, ऎरडक्कू तारतम्य(भेद) विल्लदॆ मळॆ सुरिसुत्तदॆयो, आ करि मोडदंतॆ इरुववनु ऎंपॆरुमान्.  
+आकर्षिसुव सुंदरवाद वनगळिंद आवरिसल्पट्टिरुव वासस्थळ तिरुमालिरुन्जोलैयल्लि स्नेहपूर्वकवागि, निरंतरवागि नॆलॆसिद्दानॆ ऎंपॆरुमान्. अंतह तिरुमलैय समीपदल्लिरुव मलॆगळन्नु तलुपुवुदे जीवात्मर नैसर्गिक कार्यवागिरबेकु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-**  “चाला उदारमैन ऎंबॆरुमान् निवासमुन्न ई तिरुमल दग्गरलो उन्न कॊंडनि 
+कोरुकोवडमे लक्ष्यं” अनि आळ्वार् चॆप्पारु.
+
+पयनल्ल शॆय् दु पयनिल्लै नॆंजे  
+पुयल् मळै वण्णर्‌  पुरिंदुऱै कोयिल्  
+मयल्‌ मिगु पॊळिल्‌ शूळ् मालिरुंजोलै  
+अयन्मलै अडैवदु अदु करुममे
+
+ओ हृदयमा! पनिकिरानि पनुलनु चेयडंलो ऎटुवंटि उपयोगं लेदु. नल्लनि मेघमु लांटि भगवानुडु, नीटि बिंदुवुलनु तनलो दाचुकॊनि, नेल नीरु (समुद्रं) अनि तेडा चूपिंचकुंडा समानंगा वाटिपैन वर्षान्नि कुरिपिस्ताडु; अति सुलभुडु, आकर्षणीयमैन तोटलतो चुट्टुमुट्टि उन्न तिरुमालिरुंजोलैलो अतडु नित्य निवासमुंटुन्नाडु. आ तिरुमल पर्वतान्नि चेरुकोवालनुकोवडं,  तापत्रेय पडटं ई आत्मकि सहजमु.
+</details>
 </details>
 </details>

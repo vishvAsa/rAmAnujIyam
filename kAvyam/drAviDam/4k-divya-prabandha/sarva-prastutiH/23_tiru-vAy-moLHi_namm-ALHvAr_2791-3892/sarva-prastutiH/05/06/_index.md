@@ -1,7 +1,6 @@
 +++
 title = "+०६ कडल् ञालम्"
 +++
-
 कडल् ञालम् शॆय् देनुम्
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -75,5 +74,67 @@ Another asserted that she was Kṛṣṇa and started playing on the flute; yet 
 > “You, deadly snake, stay, or I will kill you”.
 
 That other Gopī deigned to play the role of Kāliyaṉ, the snake, so that she could be smeared with the dust from the feet of Kṛṣṇa (the Gopī simulating Kṛṣṇa). With appropriate gesticulations and a great deal of gusto, a Gopī feigning as Kṛṣṇa, performed feats such as holding Mount Govardhan aloft, slaying of Dhenukāsura and so on. By such means, these Gopis managed to sustain themselves without succumbing to the pangs of separation from Śrī Kṛṣṇa. There is also the example set by Śrī Āṇṭāḷ through her immortal “Tiruppāvai”, the daughter of a high class Brahmin (Viṣṇucitta) adopting, by inclination, the pastoral life of the shepherds and becoming one of them. This provides, therefore, the key to this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[![](https://divyaprabandham.koyil.org/wp-content/uploads/2017/07/parangusa-nayaki-sriman-narayanan-antharyami.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2017/07/parangusa-nayaki-sriman-narayanan-antharyami.jpg)nammAzhwAr as parAnguSa nAyaki – SrIrangam
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the sixth decad – previously, while [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was joyful due to the internal experience, he was also having anguish due to lack of physical experience; this led to great desire which brings out the great sorrow due to the lack of physical experience and her emotions took shape into making him think about himself to be [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/); he then highlights the following aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+
+1.  the activities of the controller of all,
+    the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+    such as the creation of universe etc 2.  the knowledge sources which reveal such nature of sarvESvaran 3.  the great elements which are the main causes for the universe 4.  all activities 5.  his acts of protection of the universe 6.  his incarnations and activities 7.  all types of relationships in this universe 8.  the types of celestial species such as brahmA, celestial sages et al 9.  karmas in the form of puNya (virtues) and pApa (vices) 10. the results such as svarga (heaven), naraka (hell) etc
+
+Highlighting these aspects to be fully under her ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)in the feminine form of parAnkuSanAyaki) own disposal, AzhwAr speaks imitating [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); those who care for AzhwAr (i.e. mothers) observing her state, explain that to the curious ones who are in close proximity; this is explained as a mother would explain to those who enquired about the state of her daughter who imitates the aspects of ISwara, her divine consort, as the gOpikAs (cowherd girls) imitated krishNa \[in separation\].
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had equal joy and sorrow; when both were together, joy should became prominent, but due to her \[AzhwAr in feminine form\] misfortune, sorrow became prominent; her sustenance by meditating upon emperumAn also became lost, and she only remained weakened due to non-attainment of physical experience; [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is weakened as a result of separation in this manner, tries to sustain herself by imitating bhagavAn. Like those who set out to advice others, she sat in a posture with gyAna mudhrA (instructing posture) like gIthOpanishath AchAryan \[krishNa, the speaker of SrI bhagavath gIthA\]; seeing that, her mother doubted “is this change due to some mystic gem, manthra or medication?”, but since she did not find any such evidence, she comes to know that it is not the case; now, due to her own bewilderment, the mother cannot understand “she is sustaining herself by imitating him to overcome the suffering in separation”; at this time, her relatives arrive there and enquire “what is going on here?”; as the mother does not realise the truth, on observing her words which resemble [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s and on seeing her gyAna mudhrA posture, she says “emperumAn must have possessed her body”.
+
+When there is suffering in separation, it is common to see them sustain by imitating their beloved person. In thiruvAyppAdi (SrI gOkulam), the gOpikAs sustained themselves by imitating (enacting the activities of) krishNa; SrIvishNu purANam 5.13.26 and 5.13.27 “*… krishNOham Esha lalitham vrajAmi AlOkyathAmgathi: …*” – she \[one gOpikA\] said “I am krishNa; look how amazingly I walk; whoever has eyes, please see”. “*dhushta kALIya thisthAththara*” – one gOpikA pretended to be kALiyan and another one climbed upon her and danced on her. The gOpikA who enacted the role of the inimical kALiya thought “at least this way, krishNa’s feet will touch my head”; the gOpikA who enacted the role of krishNa became too immersed in her role and hence stomped on the other gOpikA thinking her to be kALiyan. Since they are immersed in krishNAvathAram only, they enacted those pastimes, but since [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) was divinely blessed with faultless knowledge and devotion by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), she is imitating the lord of ubhaya vibhUthi (spiritual and material realms). As she is incapable of taking even a single step, it is not physical enacting, but is visual enacting through her speech. Thus, the divine mother of parAnguSa nAyaki thinking “my girl who is born in parathanthra janmam \[subservient birth – female\], could recite the words of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is supremely independent by birth \[i.e., naturally\], she who is the epitome of femininity could recite the worlds of the lord who is the epitome of masculinity; while she has the knowledge to know \[who is the supreme\], she spoke the words of sarvagyan (omniscient lord)”, replies to those who enquired about her.
+
+\[Explanation of svApadhESam (inner meaning)\]
+
+In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s distinguished physical form through visualisation, and that divine physical form is SubASrayam (auspicious target of meditation). \[Now she is \] experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s svarUpam \[true nature\]. Due to such overwhelming experience, AzhwAr starts thinking himself as bhagavAn as seen in SrIvishNu purANam 6.7.95 “*thadhbhAva bhAvamApannas thathA sau paramAthmanA – bhavathyabhEdhI*” (A [chEthana (AthmA)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who attained the qualities of sarvESvara, in liberated state becomes non-different from [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), and in bruhadhAraNyaka upanishath 3.4 “*aham manurabhavam sUryaScha*” (vAma dhEva rishi who realised brahmam said “I have become manu, I have become sUrya” and in SrIvishNu purANam 1.19.85 “*maththas sarvam aham sarvam mayi sarvam sanAthanE*” (prahlAdha said “Everything originated from me and everything subdued into me, who is eternal) – as one thinks about self as [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself, he/she will speak like bhagavAn; in that manner, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) elaborately enacts emperumAn’s speech in vibhUthi adhyAyam ([SrI bhagavath gIthA 10th chapter](http://githa.koyil.org/index.php/10/)). In atharva Siras, rudhra elaborately spoke about his own glories; Sruthi (vEdham) itself wondered “while he is not in control of this world, what is the reason for his speech?” and itself concluded that he spoke like that due to being possessed by paramAthmA as in “*sOntharAth antharam prAviSath*“. When one acquires such emotion \[of deep meditation on bhagavAn\], one will speak like that. Thus, the divine mother of parAnguSa nAyaki, without realising “parAnguSa nAyaki is imitating and sustaining herself during separation from emperumAn”, replies “it looks like she is possessed by [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)” to those who enquired about her.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-1-kadal-gyalam/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-2-karkum-kalvikku/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-3-kanginra-nilam/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-4-seyginra-kidhi/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-5-thirambamal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-6-inavey-malai/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-6-7-urrargal-enakku/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-6-8-uraikkinra/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-6-9-kodiya-vinai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-6-10-kolam-kol/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-6-11-kundhal-malar-mangaikkum/)
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ अच्चुतनमलनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५० - ०५</summary>
 
 अच्चुदऩ् अमलऩ् ऎऩ्को,  
@@ -232,5 +231,135 @@ Or the honey as tasty as ghee or fruit or milk?
 \(ii\) *Cutting out the devotees’ ills and evils*: The expression ‘Ills and evils’ is used in a comprehensive sense, covering the effective operation of both ‘Puṇya’ and ‘Pāpa’, as the former is a golden fetter and the latter, an iron fetter and thus both are impediments, seeing that a golden fetter is, all the same, a fetter. The Lord, on His part, will not confine Himself to a life of ease and peace, in the high heavens, but come down post-haste to the rescue of His devotees, as He did in the case of Gajendra, the elephant. Again, the ills He cures are not the ordinary bodily ailments but the much worse malady of the soul. The Lord is, therefore, referred to as the delectable medicine, easy to take and absolutely harmless even if the directions for its use are given the go-by or not closely adhered to.
 
 \(iii\) The Lord is indeed far superior to the nectar that was obtained by churning the milk ocean. The Lord, the non-satiate nectar, will make Himself available to His beloved devotees without undergoing the rigours of churning the ocean.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All tasty objects are his wealth”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+achchudhan – one who is having sweetness that never lets go of those who enjoy him  
+amalan – having purity (of letting us enjoy him, as a fortune for him)  
+adiyavar – those who are related to him  
+vinai – suffering of not attaining the desired results  
+kedukkum – that which eliminates  
+nachchum – that which is desired (due to its taste)  
+mA marundham – medicine acquired from cow  
+nal – (due to the connection of milk) being distinguished  
+am – (due to connection with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) being pleasant to the eyes  
+kadal – in the ocean  
+amudham – nectar (which was churned and fetched by him)  
+a – that nectar’s  
+suvai – having taste  
+katti – sugar (cane) block  
+aRusuvai – having six types of tastes (madhura (sweet), amla (sour), lavaNa (salty), katu (pungent), kashAya (astringent), thiktha (bitter))  
+adisil – rice  
+ney – of ghee  
+suvai – having taste  
+thERal – honey  
+kani – fruit (which cannot be left unconsumed due to its ripened state)  
+pAl – milk (which has natural taste)  
+enkO (enkEnO) – should I say/call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Should I call [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as the one who is having sweetness that never lets go of those who enjoy him? Should I call him as having purity (of letting us enjoy him, as a fortune for him)? Should I call him as the medicine acquired from cow which is desired (due to its taste) and which eliminates the suffering of not attaining the desired results for those who are related to him? Should I call him as the nectar (which was churned and fetched by him) that was found in the (due to the connection of milk) distinguished ocean that is (due to connection with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) pleasant to the eyes? Should I call him as sugar (cane) block that is having the taste of that nectar \[found in the milk ocean\]? Should I call him as rice having six types of tastes (madhura (sweet), amla (sour), lavaNa (salty), katu (pungent), kashAya (astringent), thiktha (bitter))? Should I call him as honey having the taste of ghee? Should I call him fruit (which cannot be left unconsumed due to its ripened state)? Should I call him milk (which has natural taste)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *achchudhan amalan enkO* – Should I call him as the one who never
+  loses his state of being with nithya vibhUthi (spiritual realm)? Or as
+  the one who is the opposite of all inauspicious qualities and the
+  abode of all auspicious qualities?
+- *adiyavar …* – For his devotees, not having to grieve that he is too
+  far away (in a distant abode named SrIvaikuNtam), he is of the nature
+  that he will jump right at the banks of the pond when the elephant was
+  in trouble.
+- *adiyavar vinai kedukkum* – one who protects by eliminating the
+  troubles of those who are fully dependent on him.
+- *nachchu mA marundham* – We can be faithful that he will come and
+  protect us when we are in danger, instead of having to go and search
+  for a solution at the time of danger \[like how hanumAn had to go and
+  search for herbs in the mountains when indhrajith downed SrI rAma and
+  lakshmaNa into an unconscious state using brahmAsthram\].
+- *nachchu mA marundham* – the medicine that is desired.
+- *mA marundham* – Great medicine. Three explanations:
+  - The medicine is far more powerful than the disease. That is, just by
+    smelling the medicine, the disease will be cured.
+  - Being a single medicine that needs to be fed only once to cure the
+    disease.
+  - The medicine which does not demand any strict diet from the patient.
+    That is,
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    would ignore those sins that were committed by his devotees
+    unknowingly. If a devotee \[surrendered person\] knowingly commits a
+    sin, it will contradict the knowledge he acquired \[about his own
+    nature,
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+    nature etc\]. After knowing the true nature of
+    [self](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+    one will not engage in such \[sinful, worldly\] activities; still,
+    since the  body, that is a hurdle to one’s spirituality, continues
+    to exist, being bewildered by ignorance, he may engage in such
+    activities \[like sugrIva who ignored his promise to help SrI rAma,
+    but
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    forgave him at that time since he realized his mistake
+    subsequently\]; subsequently, if he realizes his mistake, he will
+    atone and withdraw from such activities; instead, if he continues to
+    commit mistakes knowingly, it can be concluded that he has not
+    acquired the true knowledge.
+  - *nalam kadal amudham enkO* – Should I call him as the nectar that
+    came out without churning the ocean?
+  - *achchuvaik katti enkO* – Since this “*katti*” (block) is indicated
+    after nectar, this should be a sugar block. Should I call him as a
+    sweet sugar block?
+  - *aRusuvai* – The six tastes are sweet, sour, salty, pungent,
+    astringent and bitter. Should I call him as the rice porridge that
+    has all these six tastes?
+  - *neychchuvaith thERal enkO* – *ney* – abundance. Abundantly tasty
+    honey. Should I call him as tasty ghee \[here *ney* is considered
+    directly as ghee\]?  Should I call him abundantly tasty honey?
+  - *kani* *enkO pAl enkEnO* – Should I call him a fruit that is very
+    sweet? Should I call him milk?
+</details>
 </details>
 </details>

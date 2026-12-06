@@ -1,7 +1,6 @@
 +++
 title = "१० कलक्कमिल्ला नल्तवमुनिवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९४ - १०</summary>
 
 कलक्कमिल्ला नल्तवमुनिवर् करैकण्डोर्  
@@ -160,5 +159,102 @@ His glory great, seeing that unto it there is no end.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It was only when the Lord finally brought home the fact, quite reassuring, that He was carefully attended upon by the most eminent sages like Sanaka, Nandana and others, the ‘Muktas’, released from the bondage of samsāra and the ‘Nityas’, the Eternal Heroes in Heaven, and, above all, His own prowess unlimited, the Āḻvār’s fears were set at naught. But then, it might be asked whether this was not already known to the Āḻvār, endowed by the Lord with perfect knowledge. The love-intoxicated Āḻvār just didn’t know when and what could be the source of his anxiety about the Lord’s well-being and when and how such anxiety would get cleared, as the illustrious Nampiḷḷai would put it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully says “There are many who think about my tenderness etc and care for me; I am also too strong to be cared by anyone”; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about it and becomes joyful being relieved from his fear.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Whatever was causing fear in AzhwAr previously, now becomes the reason for the removal of fear and hence AzhwAr becomes joyful. We cannot understand what will cause fear in AzhwAr at a particular time and what will remove the fear at that time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being brahma bhAva nishta (foccussed on brahmam, the supreme being))  
+kalakkam – bewilderment (which is natural in this samsAram (material realm))  
+illA – not having  
+nal thavam – having thapas (penance) in the form of gyAnam (knowledge)  
+munivar – sages sanaka et al  
+karai kaNdOr – (as said in “*sOdhvana: pAram ApnOthi*“) mukthAthmAs (liberated souls) who have reached the other shore (after crossing samsAra)
+
+(due to being untouched by samsAra ever)  
+thuLakkam – wavering \[thoughts\]  
+illA – not having  
+vAnavar – nithyasUris (eternally free souls)  
+ellAm – all  
+thozhuvArgaL – worship and perform mangaLASAsanam (wishing well with care)  
+mA – boundless  
+kadal thannai – ocean  
+malakkam eydha – to agitate  
+kadaindhAnai – omnipotent [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who churned  
+nAm – us  
+ulakka – to see fully  
+pugazhgiRpadhu – and this ability to praise him  
+en seyvadhu – how to do?  
+uraiyIr – Please tell – AzhwAr asks the worldly people.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Sages such as sanaka et al who are not having any bewilderment and are having thapas in the form of gyAnam, mukthAthmAs who have reached the other shore \[liberated\] and all of the unwavering nithyasUris worship and perform mangaLASAsanam to the omnipotent [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who churned the boundless ocean to agitate it; how can we fully see and praise him? Please tell – AzhwAr asks the worldly people.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kalakkam illA nal thava munivar* – Sages such as sanaka et al who are
+  meditators having great penance, and not having any bewilderment which
+  are acquired by worldly pleasures.
+- *karai kaNdOr* – mukthAthmAs.
+- *thuLakkam illA vAnavar* – thuLakkam – shivering. The nithyasUris who
+  have no connection with samsAram. thuLakkam – wavering. That is,
+  contraction \[in their knowledge\].
+- *ellAm thozhuvArgaL* – mumukshus (liberation seekers), mukthAthmAs and
+  nithyasUris are those who serve
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). As
+  service means bringing glories to the lord, it is mangaLASAsanam only.
+- *malakkam …* – The greatly capable lord due to churning the great
+  ocean to agitate it. He is so capable that even those who care for
+  him, are protected by him only.
+- *ulakka …* – While we cannot understand his nature fully, how can we
+  care for him and speak about him fully? Please tell. While
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  manifested the same valour previously, AzhwAr did not believe that and
+  feared for it, but why is he feeling satisfied seeing the same now?
+  This is because AzhwAr should complete this prabandham or it can be
+  due to ISvara not sustaining himself \[by AzhwAr being satisfied,
+  emperumAn will sustain himself\].
+</details>
 </details>
 </details>

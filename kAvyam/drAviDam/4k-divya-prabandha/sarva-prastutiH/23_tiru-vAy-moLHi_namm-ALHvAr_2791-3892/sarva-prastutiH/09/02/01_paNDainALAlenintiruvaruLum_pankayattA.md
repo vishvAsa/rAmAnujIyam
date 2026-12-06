@@ -1,7 +1,6 @@
 +++
 title = "०१ पण्डैनाळालेनिन्तिरुवरुळुम् पङ्कयत्ताळ्तिरुवरुळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८४ - ०१</summary>
 
 पण्डैनाळालेनिन्तिरुवरुळुम् पङ्कयत्ताळ्तिरुवरुळुम्  
@@ -177,5 +176,177 @@ Casting glances sweet from Your lotus eyes.
 \(i\) The Āḻvār, who seeks refuge in none but the Lord, beseeches Him to quench his God-thirst by addressing nice words unto him and cast His sweet glances on him. While making this prayer, the Saint gratefully acknowledges the influx of the combined grace of the Divine Couple on him, through successive generations, unremittingly engaged in Divine Service. Actually, in strict chronological sequence, it was the benevolent grace of the Divine Mother that was first shed on the Āḻvār, which, in turn, led to the bestowal on him of the Lord’s grace, as well. It is by dint of such grace that the votaries render the appropriate kinds of service in the temples at holy pilgrim centres. Of the various kinds of service one can render, sweeping and cleansing the temple premises, ensuring their tidiness, secure the pride of place. Even Tirukkaṇṇamaṅkai Āṇṭāṉ, about whom there is a striking anecdote, in the esoteric treatise known as ‘Śrīvacana Bhūṣaṇaṃ’, who had given up all bodily activities, persisted in rendering such service. He had, no doubt, entrusted himself to the Lord’s sole keeping and yet, he deemed cleaning the temple premises as an end in itself, for the simple reason that one can easily perceive the difference between an area already cleaned and one yet to be cleaned, purely from an aesthetic point of view.
 
 \(ii\) *Glances from the Lord's lotus eyes*: When Piḷḷai Tevapperumāl Arayar, the temple bard, sang this song in the august assembly in front of Lord Raṅganātha, he went on repeating the phrase, “Turn on me the glances sweet from your lotus eyes”. Pat came the admonition from his father, Āḻvār Tiruvaraṅka Perumāḻ Arayar, as follows: “Why do you, my son, plague the Lord with such plaintive appeals? Has He not blessed you with a sweet voice to chant the sweet canticles of the Āḻvārs? Has He not also bestowed on you enough, by way of riches and children? What more do you want from the Lord so as to pester Him with such meltingly plaintive appeals? Go ahead witty your recital”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to mercifully say a few words to people like him who have nowhere else to go and to mercifully look at them with his divine eyes to get rid of their longing.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theN – clear  
+thirai – having tides  
+porunal – having thirupporunal (thAmirabharaNi river)  
+thaN – cool  
+paNai – waterbodies  
+sUzhndha – surrounded  
+thiruppuLingudi – in thiruppuLingudi  
+kidandhAnE – oh one who is mercifully resting!  
+nin – (natural relative) your  
+thiruvaruLum – divine mercy  
+pangayaththAL – SrI mahAlakshmi who is in lotus flower (who makes you shower your mercy)  
+thiruvaruLum – divine mercy
+
+(as said in “*jAyamAnam hi purusham*“)  
+paNdai nALAlE – from the time of creation  
+koNdu – having (as ours)  
+nin – where you are joyfully present  
+kOyil – in dhivyadhESam  
+sIyththu – doing apt services  
+pal padigAl – since long ago  
+kudi kudi vazhi – coming as per family traditions (without deviating from the path of SAsthram forever along with son, grandson et al)  
+vandhu AL seyyum – those who come and serve  
+thoNdarOrkku – for us, servitors  
+aruLi – showing his mercy fully  
+sOdhi – radiant  
+vAy – divine lips  
+thiRandhu – open
+
+(consoling us)  
+un – your distinguished  
+thAmarai – lotus like  
+kaNgaLAl – with divine eyes  
+nOkkAy – should mercifully glance at us fully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is mercifully resting in thiruppuLingudi which is having thirupporunal with clear tides and is surrounded by cool waterbodies! In this dhivyadhESam, where you are joyfully present, we are having the divine mercy of both yours and SrI mahAlakshmi’s, who is in lotus flower, from the time of creation, and are doing apt services since long ago as per family traditions; you should show your mercfy fully to us, open your radiant, divine lips \[to speak a few words\] and should mercifully glance at us fully with your distinguished, lotus like, divine eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *paNdai nALAlE nin thiruvaruLum* – The merciful glance that you have
+  been showering for a long time. Is this \[our state\] the result of
+  your recent efforts? Is this not the result of your hardwork for many
+  days as said in [thiruvAimozhi
+  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
+  “*edhir sUzhal pukku*” (comes across from the opposite side and
+  catches)? Did you try for so long to give up when it is bearing fruit?
+- *pangayaththAL thiruvaruLum* – With the merciful glance of periya
+  pirAttiyAr which is the cause for your mercy. The mercy which will
+  eliminate the independence in his mercy. It is the pArathanthriyam
+  (dependence) out of love which will eliminate the independence in his
+  mercy. Acquiring your mercy as said in periyAzhwAr thirumozhi 4.9.2
+  “*ennadiyAr adhu seyyAr*” (My devotees would not do anything wrong)
+  and her mercy as said in SrI rAmAyaNam yudhdha kANdam 116-44 “*na
+  kaSchinnAparAdhyathi*” (There is none who has not committed a sin).
+  Also explained as, the mercy of yours who are subservient to your own
+  mercy as said in SrI rAmAyaNa SlOkam sundhara kANdam 38.34 “*krupayA
+  paryapAlayath*” (protected out of his mercy), and her mercy which is
+  the cause of your dependence.
+- *pangayaththAL thiruvaruLum* – Her mercy is the one which eliminates
+  the binding of your mercy with your independence. Her mercy will
+  ensure that he does not follow his independence. One need not fear
+  thinking “Is his dependence on her not based on his love? Would it
+  remain always? Is he not naturally independent?” When she is present
+  next to him, his independence will not remain. This is why, in the
+  first part \[of dhvaya mahA manthram\] we pursue him with her
+  purushakAram (recommendation/support).
+- *nin kOyil sIyththu* – Doing distinguished services in dhivyadhESams
+  where he mercifully resides with great joy. Those who acquired
+  bhagavAn’s mercy through their own pious deeds will care for their
+  family; those who acquired bhagavAn’s mercy through pirAtti’s
+  purushakAram, will care for dhivyadhESams. SrIvishNu dharmam
+  “*nakinchith api kurvANa: vishNO: AyathanE vasEth*” (One should remain
+  in vishNu’s temples without engaging in any \[other\] activity) – even
+  for those who should not cut a piece of grass, should remain attached
+  to a dhivyadhESam. One who realises that the service which he desires
+  to get after shedding the body can be done with this body itself, will
+  never leave it. thiruvAimozhi 10.2.7 “*vayal aNi ananthapuram
+  kadaiththalai sIykkap peRRAl kadu vinai kaLaiyalAmE*” (when one gets
+  to clean the floors of thiruvananthapuram temple surrounded by fertile
+  fields, one’s hurdles will be removed) – as one attains the goal, the
+  hurdles will naturally be removed. When [thirukkaNNamangai
+  ANdAn](http://acharyas.koyil.org/index.php/thirukkannamangai-andan/)
+  swept the floor under a thirumagizham tree which had leaves, an
+  atheist who studied with him asked him “\[your view is\] bhagavAn is
+  the means; we have no other expectation; now, what is the benefit of
+  your effort?” ANdAn showed the side of the floor which had leaves and
+  other side which did not have leaves and said “after seeing the two
+  places, do you still think that there is no benefit?” \[Implies that
+  the cleaning of the floor is a service and hence it must be done\].
+- *palpadigAl* – Did it start happening today? Did it not start on the
+  day you started showering your mercy \[long ago\]?
+- *kudi kudi* – with family members.
+- *vazhi vandhu* – As per the ways explained in SAsthram properly.
+- *AL seyyum thoNdarOrkku aruLi* – Showering your mercy upon us who are
+  serving.
+- *sOdhi vAy thiRandhu* – The freshness which appears on your face when
+  your open your mouth and speak, resembles a blossoming flower. akrUra
+  only enjoyed
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  speech as said in SrIvishNu purANam 5.17.12 “*mAmakrUrEthi
+  vakshyathi*” (krishNa will call me “*Oh akrUra!*“). The freshness in
+  the divine face at that time is also desirable for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *un thAmaraik kaNgaLAl nOkkAy* – You should shower your cool merciful
+  glance so that I can understand our bondage which was not understood
+  by your words; as said in SrIvishNu purANam 1.20.16 “*avalOkana
+  dhAnEna bhUyOmAm pAlaya*” (Oh lord! protect me with your glance). If
+  you get hiccups while trying to speak, you should manifest the
+  feelings through your divine eyes. When piLLai dhEvap perumAL araiyar
+  repeated multiple times saying “*un thAmaraik kaNgaLAl nOkkAy*,
+  *nOkkAy*“, [AzhwAr thiruvarangap perumAL
+  araiyar](http://acharyas.koyil.org/index.php/thiruvarangapperumal-araiyar)
+  stood up and mercifully told him “Son! Why are you forcing emperumAn
+  like this hurting emperumAn’s divine heart? He has given you sweet
+  voice, good pAsurams, children, wealth and so on; why are you feeling
+  sorrowful as if he has not given something to you?”
+- *theN thirai …* – You got to mercifully rest in thiruppuLingudi which
+  has abundance of water, matching the tender nature of your divine
+  form. What you have done – you are mercifully resting in
+  thiruppuLingudi which is close to thirupporunal which has clear tides
+  and is surrounded by waterbodies.
+- *un thAmaraik kaNgaLAl nOkkAy* – It is apt for a qualified devotee to
+  be grateful for what is already done by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  to pray for what is to be done by emperumAn.
+</details>
 </details>
 </details>

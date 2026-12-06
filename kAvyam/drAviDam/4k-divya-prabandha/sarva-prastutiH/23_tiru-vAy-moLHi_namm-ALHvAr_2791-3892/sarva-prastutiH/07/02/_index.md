@@ -1,7 +1,6 @@
 +++
 title = "+०२ कङ्गुलुम्पगलुम्कण्तुयिलरियाळ्"
 +++
-
 पीठिकॆ-सङ्गति--आऴ्वाररु तिरुमलॆय श्रीवेङ्कटेश्वरनल्लि आचार्यर मूलकवे शरणा गति माडिद्दारॆ. श्रीमहालक्ष्मी देविये अवरिगॆ आचार्यळु. अन्था आचार्यळ मूलक माडिद शरणागतिये तनगॆ फलिसलिल्लवल्ल ऎन्दु हिन्दिन पद्यगळल्लि गोळाडिद्दारॆ. फलिसलिल्ल ऎन्दरॆ शर णागति व्यर्थवायितु ऎन्दल्ल. भगवन्त अवरन्नु ऒडनॆये ई प्रकृतियिन्द बिडिसि, मोक्षवन्नीय लिल्लवॆन्दु अवर कॊरगु अदक्कुत्तर इष्टे. भगवन्तनिगॆ, श्रीनिवासनिगॆ, आऴ्वाररु, ईगले संसार दिन्द बिडुगडॆ हॊन्दुमदु इष्टविल्ल. तिरुवाय्मॊऴियॆम्ब घनकार्यवन्नु अवरु आरम्भिसिद्दारॆ. अवरे मुगिस बेकल्लवे? इदु अवन इच्छॆ. आऴ्वाररो अय्यो\! ई मुट्ठाळ संसारवन्नु नन्नॊब्बनिन्द तिद्दलादीते\! इन्नू ऎष्टो जनरु ई कैङ्कर्यदल्लि तॊडगिसिकॊण्डिद्दारल्लवे? अवरु माडलि, ननगॆ इल्लिन्द बिडुगडॆ माडु” ऎन्नुत्तारॆ श्रीनिवास इदक्कॆ एनुताने उत्तर नीडियानु? आऴ्वाररु श्रीरङ्गदल्लि मलगिरुव रङ्गनाथनन्नु ननॆयुत्तारॆ. श्रीनिवासनन्नु इन्नु नम्बि प्रयोजनविल्ल? ऎन्दु मनदल्ले ऎणिसुत्तारॆ. हेगादरू, ई संसारदिन्द आदष्टु बेग हॊरटु, भगवन्तन पादगळन्नु सेरिबिडबेकु ऎन्दु चडपडिसुत्ता रङ्गनाथनल्लि मॊरॆयिडुत्तारॆ. ई हत्तु पाशुरगळलि आऴ्वाररु तम्मन्ने ताम मरॆतु, तानु, “पराङ्कुश नायकि, रङ्गनाथन प्रेयसि” ऎम्ब भाववन्नु ताळुत्तारॆ. तन्न विरहवन्नु अनुभविसुत्ता कष्टपडुव ई मगळन्नु नोडि, सहिसलारदॆ, स्वामियन्नु अङ्गलाचुव, आक्षेपिसुव, दूरुव तायियागियू, तम्मन्ने भाविसिकॊळ्ळत्तारॆ आऴ्वाररु ई पाशुरगळल्लि तन्न मगळु अळुमदु, गोळाडुमदु, स्वामियन्नु मोहिसुमदु, प्रलापिसुमदु, हुच्चळन्तॆ बडबडिसुमदु, इल्लदिद्दरॆ मूकियन्तॆ माताडदे इरुमदु मुन्ताद ऎल्ला अवस्थॆगळन्नू पडुत्तिरुव तन्नमगळ बगॆ रङ्गनाथन बळि हेळिकॊण्डु अळुत्तारॆ. ईग नाम ई पद्यगळ अर्थगळबग्गॆ हेगॆल्ला योचिसिदरू, अन्दु आऴ्वाररु अनुभविसिदसङ्कट नम्मन्थ सामान्यरिगॆ हेगॆ अर्थवादीतु? ऎन्नुत्तारॆ. श्री कूरत्ताऴ्वाररपुत्रराद श्री पराशरभट्टरु आद्दरिन्द आऴ्वारर ई पाशुरगळ अर्थवन्नु अनुसं धान माडोण. इमगळिगॆ ताय् पाशुरगळु ऎन्दु करॆयुमदु वाडिकॆ. शॆङ्कयल् पाय् नीर् तिरुअरङ्गत्ताय्
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -69,5 +68,120 @@ Towards the end of the sixth centum, we saw the Āḻvār surrendering himself a
 But then, the Āḻvār, in deep anguish, is once again (figuratively) transformed as the Nāyakī (Mistress), weighed down by melancholy too deep for words. The critical condition of the speechless Nāyakī and her various moods are narrated in this decad by the (Imagined) mother to Lord Raṅganātha, enshrined in Śrīraṅgam (Tamilnadu), bending over her daughter, right in the Sanctum. The mother enquires of Lord Raṅganātha, the Sole Saviour, as to what His intentions are and how exactly He would like to deal with her lovetom daughter.
 
 Whenever Śrī Parāśara Bhaṭṭar discoursed on this decad, he would place both his palms over his head, charged with emotion, and cry, “How can we, hard-hearted people, incapable of feeling the pulse of Parāṅkuśa Nāyakī, her sentiments and yearning do justice to the words of deep love uttered by her in this decad?” How can any one indeed enter into the spirit of the Nayakī whose torrential tears were bailed out by her palms? It was like attempting to drain off the oceanic waters with a tiny leaf. c.f. Hanumān’s enquiry as soon as he met Sītā in Aśoka vana how it was that tears kept flowing from her lovely eyes like a cascade.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[![](https://divyaprabandham.koyil.org/wp-content/uploads/2018/07/parangusa-nayaki-sri-ranganathan.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2018/07/parangusa-nayaki-sri-ranganathan.jpg)[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and [SrI ranganAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the second decad – previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) called out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with anguish on meditating the cruel acts of the worldly pleasures and senses; due to the previously experienced enjoyability in “*kannalE amudhE*“, he undergoes anguish along with great attachment, and as he did not attain the expected experience, he thinks that it is due to the hurdles and highlights the following aspects about emperumAn who can eliminate those hurdles and bestow that experience:
+
+1.  his being with enjoyable symbols 2.  his specific acts for the protection of all 3.  his eliminating the hurdles which stop his protection from taking
+    effect 4.  his infinite greatness 5.  his being desired by his devotees 6.  his completeness with the weapons which are used to protect his
+    devotees 7.  his reclining on the \[milk\] ocean for the protection of his
+    devotees 8.  his suprahuman activities during his incarnations 9.  his great love 10. his great lordship of being the antharyAmi of even those who
+    consider themselves to be the lords
+
+Meditating upon these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks “emperumAn who is the protector and is enjoyable as mentioned here, has not eliminated my hurdles and let me enjoy him” and due to great sorrow, performed many acts in discontent and became unhappy. Seeing his state, those who care for him, inform [periya perumAL,](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is in the easily approachable archAvathAram (deity form), about AzhwAr’s unconscious state due to overwhelming affection. AzhwAr explains this scenario through the words of the mother of the nAyaki ([parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/), AzhwAr in feminine mood) who is separated from periya perumAL (the lord), being unable to bear her daughter’s great sorrow, out of her helpless situation, visualising periya perumAL’s presence and informing him the same.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) observed the meaning of the term “*nama:*” in thiruvAimozhi 7.1 “*uNNilAviya*” stretching it up to servitude towards devotees as said in thiruvAimozhi 7.1.11 “*thoNdar thoNdar thoNdar thoNdan satakOpan*” (AzhwAr, who is the servitor of the chain of devotees of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)). In thiruvAimozhi 6.10 “*ulagumuNda peruvAyA*“, he surrendered at the divine feet of thiruvEngadamudaiyAn in the presence of [periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) as purushakAram (mediation, recommendation); since emperumAn still placed AzhwAr in this world where sensual pleasures and senses are in vogue, he thought emperumAn may be trying to abandon him and hence cried out in “*uNNilAviya*“. If one does not attain the result even after pursuing the sAdhana \[means, emperumAn\] which has no vyabichAra (invisibility of result) and vyavadhAna (delay), one would become upset and call out for emperumAn only. But why is he still not attaining the result? While the result is on its way, AzhwAr is suffering due to his impatience; he is so tender that his tenderness even defeats ISvara’s omniscience. He does not remain patient as pirAtti as said in SrI rAmAyaNam sundhara kANdam 39.40 “*thath thasya sadhruSam bhavEth*” (it will be fitting if SrI rAma could come on his own and take me), due to his overwhelming taste \[towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]. One cannot remain patient if one meditates upon the faults of samsAram (material realm) and emperumAn’s great qualities.
+
+samsAris (worldly people) who don’t know about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) are not companions for him; nithyasUris (eternal residents of paramapadham) who don’t need to know about not being with bhagavAn \[since they never separate from him\], are not companions for him as well; to suffer in separation, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is the lone person. Whenever [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) set out to explain this decad, he would place his hand on his head \[highlighting one’s own ignorance\] and say “How can we speak about this decad, when we do not understand AzhwAr’s state and when we do not have his emotions?”
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too remained thinking “as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has declared that his everything is in my responsibility, and as I have decided to take care of him, would I not fulfil his desires? Whatever experience he would get in paramapadham, while he enjoys the same right here in samsAram, and if he unnecessarily doubts ‘the hurdles are not removed’, I will eliminate his doubts as well; would there not be few days delay here and there? What is the issue here?”. Now, can he keep AzhwAr in this samsAram while he cannot tolerate it? As a \[righteous\] person would make his own children starve to care for the guests, emperumAn is thinking “Let him suffer for a few days if necessary; let us uplift the world with his prabandham”. emperumAn kept [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in this world thinking that AzhwAr’s presence here even for a muhUrtham (48 minutes) would be sufficient to reform the world which could not be reformed even by emperumAn himself; AzhwAr was thinking “if he knows my state, and if he is not lacking in ability, why should he use me in his purpose? Why can’t he use someone who can tolerate the suffering here, to reform the world?”. And emperumAn remains thinking “I should reform the world only with the one who cannot tolerate to be in this world”. One should fulfil his/her purpose with the help of a dhESika (AchArya, preceptor). The prapaththi (surrender) which was performed by AzhwAr did not lead to immediate result. This is like brahmAsthram \[the best weapon\] becoming ineffective.
+
+\[SrI bharathAzhwAn is cited as an example for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s svAthanthriyam (freewill) in placing someone in a situation which is undesirable for that person, to fulfil his own purpose\]
+
+Now, SrI bharathAzhwAn returned from his uncle’s place and offered his obeisances to his mother; she calls him “rAjan” (Oh king). Unable to bear the anguish of hearing that word, he straightaway runs to SrI rAma \[who was in the forest\] and surrenders at his divine feet. He prays to SrI rAma “your highness should return to ayOdhyA”; perumAL (SrI rAma) cites many reasons for not returning at the moment and tells him “Dear brother! You should not force me; you spoke as if you are independent; realise your dependence upon me and return to ayOdhyA now”. Similarly, emperumAn is supremely independent to bestow something other than what is prayed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and abandon him; this is why, he is able to do whatever and whenever he desires. AzhwAr’s state is so special that even [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is sarvagya (omniscient) who can understand AzhwAr’s state cannot do anything for him.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) called him saying [thiruvAimozhi 7.1.5](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-1-5-thir-marundhu/) “*viNNuLAr perumAnEyO*“, [thiruvAimozhi 7.1.10](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-1-10-en-paranjudare/) “*mun paravai kadaindhu amudham koNda mUrththiyO*” and [thiruvAimozhi 7.1.9](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-1-9-kula-mudhal/) “*pala mudhal padaiththAy*“, highlighting his parathvam (supremacy in paramapadham), avathAram (incarnations) and jagath kAraNathvam (vyUha state of being the cause of the world); among those, as parathvam is outside this material realm, AzhwAr could pacify himself saying that it is difficult to attain him; as avathAram is in previous ages, he could pacify himself saying that emperumAn did not help me back then; jagath kAraNathvam is done during srushti (creation) when one is in an unconscious state to realise [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s help and hence he could pacify himself saying that he could not have done anything in that state; now, to make for all those losses, if emperumAn eternally resides in kOyil (SrIrangam) as [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/), and if one surrenders to such periya perumAL and still does not get his desire fulfilled, one cannot tolerate that. One can tolerate if emperumAn is not present or if there is something lacking in emperumAn’s knowledge (ability etc), one can sustain oneself. AzhwAr is not losing due to lack of simplicity or supremacy in emperumAn. Even in this state, as AzhwAr did not attain the interactions he desired at the divine feet of emperumAn, he loses his own mood and acquires a feminine mood; that too, unable to speak about the state of self, AzhwAr acquires the mood of the divine mother of a nAyaki ([parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) and calls out for emperumAn.
+
+Due to the gain/loss in union/separation, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) acquires feminine mood; why did he acquire the nature of a mother? When a river floods, it could spill over the banks and separately run as rivers, yet, the amount of water reaching the ocean will not reduce. Similarly AzhwAr’s love is so great as said in thiruvAimozhi 10.10.9 “*adhaniRperiya avA*” (the love which is greater than [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself); hence he could assume any mood. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is unconscious and all her relatives are unconscious; though iLaiya perumAL (lakshamaNa) was more tired than perumAL (SrI rAma), still as he is focussed on protecting perumAL, he would be more alert; in the same say, the  divine mother would become conscious for the protection of her daughter, as they have the family heritage of always depending on the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) even in dire situations. She places her daughter at the divine feet of [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and tells him “she is crying, offering obeisances, becomes unconscious, blabbering, speaking incohesively, breathing heavily, stopping even that, being stunned and having great sorrow in this manner; what are you going to do for her?” and keeps calling out for him.
+
+This clan will always looks towards [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) only.
+
+\[Two examples are cited\]
+
+ANdAL (dharmapathni of [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/)) said to AzhwAn “Our children have reached the suitable age for marriage; why are you not doing anything about it?” and AzhwAn responds “Why should I start worrying from today for [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s family? You send them to [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) sannidhi around the time when I finish my recital”. ANdAL sends [parASara bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) and [SrIrAmap piLLai (vEdha vyAsa bhattar)](http://acharyas.koyil.org/index.php/vedha-vyasa-bhattar/) when AzhwAn completes the recital and stands at the divine feet of periya perumAL. periya perumAL enquires AzhwAn “It appears that you want to say something!” and AzhwAn submits to him saying “Everyone is saying that these children are ready for marriage”. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “I will take care”; the subsequent day, suitable brides arrived for them.
+
+agaLanga brahmarAyar \[a king and disciple of parASara bhattar\], was building the fort in the adaiyavaLandhAn \[the outer fort around the SrIrangam temple\], and was planning to demolish the house of iLaiyAzhwAn to build the fort. bhattar mercifully heard this and said to the king “Dear son! Don’t think that the fort you build is the protection for [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/); the devoted families who live here are the protection for him; so, what you are doing is fine; but don’t think \[pridefully\] that you are doing all of this and instead think that periya perumAL is getting it done through you; this way, you will be walking the noble path”.
+
+In this manner, this divine mother of [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) too, placing all responsibilities on him, and placing her daughter in between the two auspicious pillars (in front of [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/)), humbly reciting his qualities such as aSaraNya SaraNyathva (being the refuge for those without a refuge), and meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the refuge for all irrespective of time, place and qualification, highlights the state of her daughter in the divine heart of periya perumAL.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-1-kangulum-pagalum/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-2-en-seyginray/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-3-vatkilal/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-4-itta-kal/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-5-sindhikkum-thisaikkum/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-6-maiyal-seydhu/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-7-pala-thunbangal/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-2-8-kozhundhu-vanavargatku/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-2-9-en-thirumagal/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-2-10-mudivu-ival/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2018/08/thiruvaimozhi-7-2-11-mugil-vannan/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+[![](https://divyaprabandham.koyil.org/wp-content/uploads/2018/07/parangusa-nayaki-sri-ranganathan.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2018/07/parangusa-nayaki-sri-ranganathan.jpg)[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and [SrI ranganAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+
+nammAzhwAr having reached the peak state of sorrow in separation from emperumAn, acquired feminine mood. As parAnguSa nAyaki, due to great love towards SrIranganAtha, reached a state where she could not longer speak, further assumed the state of parAnguSa nAyaki’s divine mother. The mother took her daughter and placed her in between the divine pillars in front of periya perumAL, informed her pathetic state to him and prayed to him saying “You should protect her in all ways”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+[![](https://divyaprabandham.koyil.org/wp-content/uploads/2018/07/parangusa-nayaki-sri-ranganathan.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2018/07/parangusa-nayaki-sri-ranganathan.jpg)parāṅgusa नायगियुम् श्रीरङ्गनादऩुम्
+
+ऎम्बॆरुमाऩैत् तुऱन्दु तुयरत्तिऩ् उच्चियै अडैन्द नम्माऴ्वार् तऩ्ऩिलै माऱिप् पॆण्णिलैयै अडैन्दार्। पराङ्गुस नायगियाग श्रीरङ्गनादऩिडत्तिल् मिगवुम् ईडुबट्टु पेस मुडियाद निलैयै अडैन्दु, पराङ्गुस नायगियिऩ् तिरुत्तायारागत् तऩ् मगळैक् कॊण्डु पोय् पॆरिय पॆरुमाळ् तिरुमुऩ्बे इरुक्कुम् तिरुमणत्तूण्गळुक्कु नडुवे किडत्तित् तऩ् मगळिऩ् अवल निलैयै अवऩिडत्तिल् मुऱैयिट्टु “इवळ् विषयत्तिल् नी ताऩ् ऎल्ला रक्षणङ्गळैयुम् सॆय्यवेण्डुम्” ऎऩ्ऱु प्रार्त्तित्तु निऱ्किऱाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+**परांकुश नायकि मत्तु श्रीरंगनाथर्**
+
+नम्माळ्वाररु अती खिन्नरागि दुःखदिंद परवशगॊंडु , ऎंपॆरुमानरिंद अगलिकॆ हॊंदि, दुःखदिंद स्त्रीय भावनॆयन्नु हॊंदिदरु. परांकुश नायकियु , श्रीरंगनाथर मेलॆ अप्रतिमवाद प्रेमवन्नु हॊंदि, मातु हॊरबारदे प्रज्ञॆ तप्पिदळु. मत्तू मुंदॆ होगि, परांकुश नायकिय दिव्य तायिय रूपवन्नु हॊंदिदरु. आ तायियु तन्न मगळन्नु करॆदुकॊंडु होगि, पॆरिय पॆरुमाळिन मुंदॆ इरुव दिव्य कंभद नडुवॆ कूडिसिदरु. अवळ अत्यंत दीन स्थितियन्नु पॆरिय पॆरुमाळिन मुंदॆ विवरिसि, ‘नीनु अवळन्नु ऎल्ला रीतियल्लियू कापाडबेकु’ ऎंदु प्रार्थिसिदरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+- परांकुश नायकि, श्री रंगनाथुडु
+
+भगवानुडितो  नम्माळ्वार्ल विरह वेदन शिखरानिकि चेरि वारु स्त्री यॊक्क मानसिक भावननु पॊंदुतारु. परांकुश नायकिगा  श्रीरंगनाधुनि पट्ल अंतुलेनि प्रेम कारणंगा, इक माट्लाडलेनि स्थितिकि चेरि विरह वेदनलो ऒक अडुगु मुंदुकु वेसि परांकुश नायकि यॊक्क दिव्य मात (तल्लि) पात्रनु वहिस्तारु. आ तल्लि तन कुमार्तॆनु तीसुकॊनि पॆरिय पॆरुमाळ्ळ मुंदु उन्न दिव्य स्थंभाल मध्य उंचि, आमॆ दयनीय स्थितिनि अतडिकि तॆलियजेस्तू, “नीवु सर्व विधालुगा आमॆकु रक्षणनिव्वालि” अनि प्रार्थिस्तुंदि.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "+०२ तिण्णन् वीडु"
 +++
-
 तिण्णन् वीडु
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -25,6 +24,44 @@ title = "+०२ तिण्णन् वीडु"
 नाभी-**पद्मोत्थ**-विश्वं तद्-अनुगुण-दृशं, कल्प-तल्पी-कृताब्धिम् ।  
 **सुप्तं** न्यग्रोध-पत्रे, जगद्-अवनधियं रक्षणायावतीर्णं  
 रुद्रादि-स्तुत्य-लीलं **व्यवृणुत** ललितोत्तुङ्ग-भावेन नाथम् ॥ (2-2) 24
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 24 tiruvAimozhi 2.2 - tiNNan vIDu
+
+पूर्णैश्वर्यावतारं भवदुरितहरं वामनत्वे महान्तं  
+नाभीपद्मोत्थविश्वं तदनुगुणदृशं कल्पतल्पीकृताब्धिम्।  
+सुप्तं न्यग्रोधपत्रे जगदवनधियं रक्षणायावतीर्णं  
+रुद्रादिस्तुल्यलीलं व्यवृणुत ललितोत्तुङ्गभावेन नाथम्॥  
+
+pUrNa aishvarya avatAraM (2.2.1) bhava durita haraM (2.2.2) vAmanatve mahAntaM (2.2.3)
+
+nAbhI padmottha vishvaM (2.2.4) tad-anuguNa-dR^ishaM (2.2.5)
+
+kalpa talpI kR^itAbdhim ।(2.2.6)  
+
+suptaM nyagrodha patre (2.2.7) jagad-avana-dhiyaM (2.2.8)
+
+rakShaNAya avatIrNaM (2.2.9)
+
+rudrAdis-tutya lIlam (2.2.10) vyavR^iNuta lalita uttu'nga
+
+bhAvena (2.2) nAtham ॥  
+
+shrI UV notes that the guNam sung in this tiruvAimozhi is sarveshvaratvam or paratvam. SvAmi deshikan identifies the guNam sung in this tiruvAimozhi as 'lalita uttu'nga bhAvam' (uttu'nga - lofty, high, tall; lalita – beautiful) - BhagavAn who presents Himself as simple, easily accessible, etc., in His incarnations amongst us, is also simultaneously the Supreme Being with all His infinite kalyANa guNa-s. BhagavAn's Supremacy was the topic of the very first (1.1) tiruvAimozhi as well. sAkShAt svAmi points out that there, the emphasis was His upAyatvam - His being the means for the final Goal of Salvation; here it is to bring out that this Supreme Being fully deserves to be enjoyed - as described in the preceding tiruvAimozhi 2.1. There, he enjoyed BhagavAn's Supremacy, and here, he is instructing the rest of us on His Supremacy; there, he described the Supremacy supported by shruti-s, and here, he describes it based on itihAsa-s and purANa-s; there, he sang that BhagavAn alone is Supreme; here, he will point out that no other deity even remotely qualifies as the supreme deity. The stress of the current tiruvAimozhi is that His full Supremacy resides in Him in His incarnations in this world amongst us, where He assumes human and other forms also. sAkShAt svAmi makes the point that while in the very first tiruvAimozhi, nammAzhvAr's enjoyment of BhagavAn's Supremacy was based on His being the ParamAtmA, here the enjoyment is much more intense, because this sings His 'manuShyatve paratvam' - His Supremacy which is equally present to the same full extent in His human incarnations as well. [[P22]] The Supreme Lord - namperumAL - shrIrangam (Thanks:www.thiruvarangam.com) [[P23]] The current tiruvAimozhi is interpreted as one in which AzhvAr is instructing us on BhagavAn's unquestioned Supremacy over all, and to correct the incorrect understanding of some to the contrary, and to lead them back in the right path.
+
+Summary of tiruvAimozhi 2.2 Thus, AzhvAr reveals that BhagavAn's incarnations in this world, among us, in human forms, are endowed with all His Glory undiminished, just as in shrI VaikuNTham. BhagavAn's 'lalita uttu'nga bhAvam' - His guNam of presenting Himself as simple, easily accessible, etc., in His incarnations amongst us - even though He is the Supreme Being with all His infinite kalyANa guNa-s in these incarnations - is revealed by AzhvAr through the following ten examples in this tiruvAimozhi: He took incarnation amongst us with all His Glory as KaNNan (2.2.1). He is the One who protects the other deities such as rudra whenever they get into difficulties and need His protection - such as removing the curse of the brahmahatti doSham on rudran (2.2.2).
+
+He took the vAmana incarnation in which, while short in form to start with, He grew to take the trivikrama incarnation where He measured all the three worlds with His foot, and blessed brahmA and rudra by the touch of His feet just as He blessed all the other jIva-s without exception (2.2.3).
+
+BhagavAn created brahmA first, and then give Him the knowledge and the power to create rudra and the other great deities; He is the only Supreme Deity, and fit to be worshipped (2.2.4).
+
+Our Lord is the One who has all the knowledge and the power to create all the great gods and everything else by His mere will and without any other accessories, as evidenced by the beautiful lotus-like reddish eyes that befit His Supreme Lordship, and that can remove the sins of all by His mere sight (2.2.5).
+
+BhagavAn is sarveshvaran - the Only Supreme Deity, because He is the only One who has the absolute and infinite knowledge to contain all the worlds in Himself at the time of the deluge and then recreate them in His next cycle of creation (2.2.6). He is also sarveshvaran because He is deep as an ocean - samudra iva gAmbhIrye - in His divine acts that are beyond the comprehension of anyone (2.2.7).
+
+BhagavAn alone is sarveshvaran because He, having created everything in all the three worlds, has His mind constantly set on protecting all His creation, just as a mother who gives birth to a child considers it her duty to protect the child that she gave birth to (2.2.8). He alone is sarveshvaran, who takes incarnations amongst us for the sole function of Protection, though He is also responsible for the other two functions - Creation and [[P36]] Destruction, as aids to His main purpose of protection (2.2.9). If none of the above is sufficient to convince some doubters, these deities - rudra, brahmA, and all the other gods - whom some people mistake as supreme deities, themselves praise Him as the Only Supreme Deity, their Lord, and their Cause and Creator; at least the words of rudra and brahmA themselves should convince anyone that BhagavAn is the Only Supreme Deity (2.2.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -83,5 +120,96 @@ title = "+०२ तिण्णन् वीडु"
 In the last decad, the Āḻvār was confined to the bottom-most depth of dejection and his yearning for the Lord baffled description. It was but meet that the Lord came and presented Himself before such an ardent devotee and saved him from collapsing altogether. It goes without saying that, when the Āḻvār came, face to face, with the Lord, all his erstwhile dejection and the resultant fatigue vanished altogether. The Āḻvār then made up his mind not to allow himself to be swept off once again, by contemplating the Lord’s trait of ‘Saulabhya’ (easy accessibility). He would rather tackle the other plank, safe and steady, namely, the Lord’s overlordship and transcendent glory and sustain himself.
 
 No doubt, in the opening decad of the first centum also, the Āḻvār spoke about the Lord’s Supremacy and transcendent glory. But that was in a different key altogether. There it was direct postulation, as such, running parallel to the Vedic texts. Here, the Āḻvār establishes the Lord’s Supremacy through an elimination of the claims of the possible contenders for this position of Supereminence, citing the relevant anecdotes from the ‘Itihāsas’ and ‘Purāṇas.’ There it was confined solely to the ‘Para’ or transcendent state of the Lord in the High Heavens whereas here, the Supremacy of the Lord is brought out in His ‘Vibhava’ or incarnate state. Speaking about the Avatāras (Incarnations), the Lord’s wondrous deeds can bear endless repetitions, without satiety. Every time the same trait or deed is repeated, there is a freshness about it, with a new aroma.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) out of great love towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy, explains that with examples.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the second decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains about following aspects of bhagavAn’s incarnations which reveal his supremacy and simplicity which lead to him being most enjoyable (as indicated previously):
+
+- he being the controller of all (not just in parama padham but even in
+  his incarnations – applicable for all aspects)
+- he being the cause to remove unwanted aspects and bestow desired
+  aspects (for his devotees)
+- he being greater than all
+- he being worshippable by all
+- his lotus-eyed nature that reveals his supremacy
+- his resting in the milk-ocean to protect his devotees
+- his ability to connect disconnected aspects (i.e., making impossible
+  things work)
+- he being the protector in all manners
+- he being the cause for the creation, sustenance and annihilation of
+  the universe(s)
+- he being approachable by all dhEvathAs
+
+Thus, AzhwAr explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy over all, his easily approachable nature and his charming nature which increase the sweetness of him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In previous decad, the distress which [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) experienced (in separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is beyond explanation. When the ocean is burning, is it possible to cool it down by pouring water? He was thinking that he would die in distress. But subsequently, 
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) manifests in front of him and AzhwAr’s distress completely disappears. On analysing the reason for that (such disappearance of the distress), 
+the bliss of seeing bhagavAn is unlike any material joy. bhagavAn’s greatness is such that, just like one cannot think about anything else in separation, even in union, one cannot think about anything else than him.
+
+AzhwAr analyses the reason for such greatness and finds out that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being filled with all auspicious qualities is the reason. And for that (having all auspicious qualities), his being the supreme lord is the reason. AzhwAr said “*uyaravaRa uyarnalamudaiyavan*” (filled with auspicious qualities) first and immediately realized “*ayarvaRum amarargaLadhipathi*” (leader of nithyasUris). So, AzhwAr mercifully explains such supremacy of bhagavAn which he realized.
+
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) says – since previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) realized kAraNthvam (being the cause) in thiruvAimozhi 2.1.10 “[mUvA muthalvA](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-10-vevara-vetkainoy/)” (youthful cause of all), here he is further explaining that attribute.
+
+A question arises here – “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy is explained [previously](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/) by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). Why is he repeating it?”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cannot stop speaking about emperumAn (and his qualities). [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too is so great that he cannot be explained just once. And in matters related to bhagavAn, repetition is not a defect. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) can simply enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s single quality. emperumAn too is capable of giving blissful experience (to AzhwAr) on the same quality again and again and make [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feel as if he is enjoying a new quality. [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) too said in periya thirumozhi 8.1.9 “*paNdivaraik kaNdaRivadhu evvUril yAm*” (where did I see him before?) and [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself says in thiruvAimozhi 2.5.4 “*eppozhudhum nAL thingaL ANdu Uzhi UzhidhoRum appozhudhaikku appozhudhu en ArAvamudham*” (every day, year, time after time, he feels nectarean every such moment).
+
+Still, there are differences.
+
+- Previously, in the [first decad (of first
+  centum)](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/),
+  when AzhwAr explained
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  supremacy, it is svAnubhavam (self-experience); here, he experiences
+  emperumAn’s supremacy while trying to explain that to others to
+  establish the principle clearly in others’ minds.
+- There, he explained in affirmative terms; here, he is explaining it in
+  both affirmative and negative terms.
+- There, he explained it following Sruthi (vEdham, upanishath); here he
+  explains it following ithihAsa and purANas.
+- There, his supremacy in parama padham is explained; here, his
+  supremacy in incarnations is explained.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-1-thinnan-vidu/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-2-epavam-parame/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-3-eranaip-puvanai/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-4-thevum-epporulum/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-5-thagum-sir/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-6-yavarum-yavaiyum/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-2-7-palli-alilai/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-2-8-karuththil-thevum/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-2-9-kakkum-iyalvinan/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-2-10-kalva-emmaiyum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-2-11-eththa-ezhulagum/)
 </details>
 </details>

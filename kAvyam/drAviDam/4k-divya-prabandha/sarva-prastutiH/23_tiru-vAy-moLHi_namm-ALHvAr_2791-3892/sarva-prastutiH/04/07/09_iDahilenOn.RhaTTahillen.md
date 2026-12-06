@@ -1,7 +1,6 @@
 +++
 title = "०९ इडहिलेनॊन्ऱट्टहिल्लेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९७ - ०९</summary>
 
 इडगि लेऩोऩ् ऱट्ट  
@@ -221,5 +220,133 @@ Of the Lord, wielding the discus; Him where shall I behold?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār puts himself the question whether he, who did not pursue the disciplines of ‘Karma-yoga’ etc, had at all the ‘Means’ to get at the Lord. All the above-mentioned omissions and transgressions notwithstanding, the Āḻvār fondly hopes to get hold of the Lord, gripping the discus even as Queen Yaśodhā caught hold of Śrī Kṛṣṇa red handed while gripping (stealing) butter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If I who don’t have the means such as karma yOga etc to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), desire to see him, is there any means to see him?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How will I being empty handed, yet desirous of seeing my lord who is carrying the enjoyable divine chakra, see him?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Having nothing in me, if I desirously call him out to see him, is there any means for me to see him?”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+onRu idagilEn onRu attagillEn – I will not give a handful of food or a glass of water for some one who is hungry or thirsty, respectively;
+
+(since I am devoid of karma yOgam in the absence of dhAnam (charity), I am, as part of gyAna yOgam)  
+aimpulan – the five senses  
+vellagillEn – unable to control them (from straying away into worldly pleasures);  
+kadavanAgi – (based on these, to be engaged in bhakthi yOgam) being an obedient person \[devotee\]  
+kAlam thORum – at appropriate times (suitable for worship)  
+pUppaRiththu – gathering flowers  
+EththagillEn – not worshipping and praising \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\];
+
+(even while being empty-handed like these)  
+madam – being desirous (of the goal)  
+val – very firm attachment which cannot be shaken by any one  
+nenjam – heart  
+kAdhal kUra – with overflowing affection  
+val vinaiyEn – I who am having strong sins (which stop me from having enjoyment which matches such desire)  
+ayarppAy – being ignorant  
+chakkaram – having enjoyable divine chakra  
+aNNalai – lord  
+thadavuginREn – searched (to see him);  
+enguk kANban – where will I see him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I will not give a handful of food or a glass of water for some one who is hungry or thirsty, respectively; I am unable to control my five senses; I am not being an obedient person who gathers flowers at appropriate times for worshipping and praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); \[Still\]  having a heart with desire, very firm attachment which cannot be shaken by any one and with overflowing affection, I who am having strong sins, being ignorant, searched to see the lord who is having enjoyable divine chakra; where will I see him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *idagilEn* – When one sees a person who is suffering and offers him
+  something after feeling bad for his state, that will very much please
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  divine heart; I have not done anything like that.
+- *onRu attagillEn* – Even if one does not desire to spend any wealth
+  for others, at least one can physically work by carrying water and
+  offer that \[to a thirsty person\]; I did not do that as well.
+- *aimpulan vellagillEn* – Even if one does not engage in helping
+  others, should not one at least avoid what is hazardous for one’s own
+  self? I did not restrain my senses from engaging in worldly pleasures.
+- *kadavanAgi* … – I did not gather flowers and other materials matching
+  the times, and worshipped the divine feet of your highness, as
+  ordained in SAsthram. But, has
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) not engaged
+  in worshipping
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)? He
+  has never engaged in sAdhana bhakthi (bhakthi yOga as a means to
+  attain emperumAn) which is explained in SASthram; but he is only
+  engaged in bhakthi which is the only way for him to spend his life. If
+  these were present, they can be counted as part of bhakthi yOga; but
+  AzhwAr is saying, he has none of these. Here, AzhwAr is not rejecting
+  the activity itself \[like karma, gyAna, bhakthi\], but the upAyathva
+  (considering those acts as means) \[It is explained in mumukshuppadi
+  sUthram 271 that, for a prapanna (surrendered person), karma becomes
+  part of kainkaryam, gyAna becomes part of svarUpa prakASa (realising
+  the true nature clearly), bhakthi becomes part of prApya ruchi (taste
+  for attaining the goal) and prapaththi (surrender) becomes part of
+  svarUpa yAdhAthmya gyAna (knowing the ultimate nature of the self)\].
+- *mada val nenjam* – madappam indicates the tender nature of the heart
+  – that is, when hearing “*bhagavath vishayam*” (matters about
+  bhagavAn), becoming engrossed in it at once. vanmai indicates that
+  once a person becomes engrossed, it is difficult to take the heart
+  away from it.
+- kAdhalkUra – with such a heart, full of love
+- *valvinaiyEn* … – I have sins which stop me from seeing him befitting
+  my eagerness. I did not have my love fulfilled. Neither am I able to
+  control my love towards him nor have I totally lost him since he will
+  manifest himself to even those who slightly desire for him.
+
+What was the nature of my sins?
+
+- *ayarppAy* – Me who is foolish, ignorant.
+- *thadavuginREn* – I am searching for him even if he appears in front
+  of me. As said in SrI rAmAyaNam ayOdhyA kANdam 42.24 “… *na thvA
+  paSyAmi kausalyE! …*” (my eyes went behind rAma and have not returned
+  till now. Oh kausalyE! Touch me with your hands).
+- *enguk kANban* – How can I who is empty handed, see him?
+- *chakkaraththaNNalaiyE* – How can I see
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is holding the divine chakra in his hand? Like mother yaSOdhA held
+  krishNa with butter in his hands,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires to
+  see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with the sharp chakra in his hands.
+</details>
 </details>
 </details>

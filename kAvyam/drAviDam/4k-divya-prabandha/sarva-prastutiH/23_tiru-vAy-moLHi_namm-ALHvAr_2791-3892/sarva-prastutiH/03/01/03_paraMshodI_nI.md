@@ -1,7 +1,6 @@
 +++
 title = "०३ परंशोदी नी"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१५ - ०३</summary>
 
 परञ्जोदि। नीबरमाय् निऩ्ऩिगऴ्न्दु पिऩ्, मऱ्ऱोर्  
@@ -206,5 +205,115 @@ Oh, Kōvintā of rare brilliance, describe I can’t Your attributes.
 *Lord to the Alvār*: “Āḻvār, I agree that the worldlings cannot praise Me adequately. But you should be able to do full justice, having been endowed by Me with knowledge, full and flooding”.
 
 *Alvār to the Lord*: “My Lord, none in any clime can make pretensions to your unrivalled splendour. Having, by a mere resolve, created the entire Universe, you are beyond the ken of comprehension of any one. At the same time, your *Saulabhya* (easy accessibility) is astounding. Even if one could find the summit of your transcendent glory, it is well nigh impossible to sound the depth of your amazing simplicity as Govinda (Kōvinta, in Tamil) and touch the floor space. The former can be talked about while it is pretty difficult even to ponder in one’s mind about the latter and much less talk about it”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction  **
+
+In the third pAsuram – when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asked [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “if you say that my glories cannot be explained by certain others, can you do it?” AzhwAr says “It is not possible for me too”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “your nature which is radiant from all aspects cannot be explained by me too”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Leave those worldly people who have not started approaching me; but can you, who are different from them, speak about my glories?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even I cannot speak about your glories”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paramAy – being supreme  
+paranjOdhi – one who is having unlimited radiant form  
+nI – you;  
+nin – you  
+igazhndhu – except  
+pin maRRu – any other  
+Or paranjOdhi – a radiant entity who is supreme  
+inmaiyil – due to non-existence  
+padi Ovi – not having example  
+nigazhginRa – present  
+paranjOdhi – being glorified as “paranjyOthi”  
+nin uLLE – in your will  
+padar – vast  
+ulagam – world  
+padaiththa – created  
+em paranjOdhi – one who manifested to me the unsurpassed radiance of not being touched by the qualities of the created world  
+gOvindhA – Oh one who is having radiance of tending to cows which is even greater than your supremacy!  
+paNbu – your radiant nature that is due to your supreme unique forms, you having no example, your supreme nature of being the cause for this world and your unlimited simplicity  
+uraikka – to sing/glorify  
+mAttEn – I am incapable
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the supreme one who is having unlimited radiant form; you are glorified as “paranjyOthi” due to non-existence of any other supreme radiant entity except you; you created this vast world by your will, still remain untouched by the qualities of the created world and manifested to me this aspect which is of unsurpassed radiance; oh one who is having radiance of tending to cows, which is even greater than your supremacy! I am incapable of singing/ glorifying your radiant nature that is due to your supreme unique forms, you having no example, your supreme nature of being the cause for this world and your unlimited simplicity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *paranjOdhi nI paramAy* – Being supreme – you are the supreme light.
+  \[The reason for paramAy – being supreme\] When someone has a little
+  bit of beauty and wealth, others will glorify saying “there is none
+  more beautiful than you; there is none wealthier than you”; but in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  case it is so complete that there is no other entity which has such
+  beauty, wealth etc – thus you are the supreme light in the true sense
+  of supremacy as said in katOpanishath “*thasya bhAsA sarvamidham
+  vibhAthi*” (Due to the radiance of that
+  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  all other radiant objects are shining).
+- *nin …* – In this world, even though one may have beauty and wealth as
+  comparable or greater, still he may be glorified saying “is there any
+  one equal or greater than you?” Unlike that, since there is no supreme
+  radiance like you, you cannot be compared to any one else and none can
+  be cited as example for you. You are such a supremely radiant person
+  \[who cannot be explained by any other example\].
+- *nin uLLE …* – Though one may not even have full control over oneself,
+  he may be glorified saying “you are the controller of all” Unlike
+  that, it is your minute will that resulted in the creation of this
+  vast world – you are my radiant lord. As said in “*puthrasthE jAtha:*”
+  (you have given birth to a son), this radiance is acquired after
+  creating this world \[like the radiance acquired by a woman who gives
+  birth to a child\]. The initial “paranjOdhi” (supreme radiance) is the
+  natural radiance of bhagavAn. Here, it is the radiance acquired due to
+  being the cause.
+
+Even if the radiance of his supremacy can be understood/comprehended,
+
+- *gOvindhA* – the radiance of your simplicity is beyond comprehension.
+- *paNbu* – your attributes. While I can experience it, I cannot explain
+  it.
+- *gOVindhA paNburaikka mAttEnE* – As said in thiruviruththam 98
+  “*nenjAl ninaipparidhAl veNNey UNennum Inach chol*” (That he was
+  insulted saying that he stole and ate butter, cannot be comprehended
+  in the heart), if it cannot be comprehended in the heart, how can it
+  be explained?
+</details>
 </details>
 </details>

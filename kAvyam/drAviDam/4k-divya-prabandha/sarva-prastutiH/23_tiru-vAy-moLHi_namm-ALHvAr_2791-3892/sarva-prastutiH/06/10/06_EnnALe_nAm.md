@@ -1,7 +1,6 @@
 +++
 title = "०६ ऎन्नाळे नाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४७ - ०६</summary>
 
 ऎन्ना ळेनाम् मण्णळन्द  
@@ -169,6 +168,170 @@ There was indeed no need for the Lord to set a date for His union with the Āḻ
   
 सिऱिदुम् ञाऩसङ्गोसमिल्लामल् इमैयोर् ऎऩ्ऱु पेर् पॆऱ्ऱ नित्यसूरिगळ् तिरळ् तिरळाग इङ्गुक् कुविगिऩ्ऱऩर्। ऎऩ्ऩ सॊल्लिक् कॊण्डु? परमबदत्तिले इरुक्कुम् नमक्कुप् पररूबत्तिऩ् तिरुवडि सेर्क्कै ऎन्नाळुमुळ्ळदु। इम् मण् अळन्द तिरुवडियैक् किट्टुवदु अरिदु। इदऩैप् पॆऱवेण्डुम्। अदु ऎऩ्ऱु कूडुमो ऎऩ्ऱु। इप्पडि ऒरु नाळ् इरु नाळ् ऎऩ्ऩामे ऎल्ला नाळुम् निऩ्ऱु कात्तिरुक्किऱार्गळ्। अवर्गळ् उडऩे इडम् पॆऱामै इङ्गुळ्ळारुक्कु नी मुऩ्ऩम् इडमळिप्पदाल् पोलुम्। आयिऩुम् अवर्गळ् तरुणम् पार्त्तु नॆरुङ्गि इऱैञ्जि मऩोवाक्कायङ्गळाल् वऴिबट्टु क्रुदार्दर्गळागिऱार्गळ्। अवर्गळैप् पोले नाऩुम् सर्वसाक्षत्कारम् पॆऱ्ऱवऩागिप् परमबदत्तिऩिऩ्ऱु अप्राक्रुद तिव्य सरीरत्तुडऩ् इङ्गु वन्दु, नाऩ् ऎऩ्ऱ ऎण्णम् इप्पोदिरुप्पदु विलग, अडियेऩॆऩ्ऱ ऎण्णत्तिऱ्कु अऴिविऩ्ऱि उऩक्कॆऩ्ऱे उऩ्ऩडिक् कीऴ् मेवुम् नाळ् ऎदुवो? प्रारप्तम् मुडियुम् वरै पॊऱुत्तिरुक्क माट्टिलेऩॆऩ्ऱबडि।  
 ऎन्नाळ् ऎन्द नाळ्। नामॆऩ्बदु काण्बदऱ्कॆऩ्बदोडु सेरुम्। ऎन्नाळॆऩ्बदोडु सेर्वदागिल् ऎन्नाळ् ऎऩ्बदु पहुव्रीहियाय् ऎन्नाळैयुडैयवर्गळ् ऎऩ्ऱदाम्। उरैगारर् इदु स्पष्टमागैक्काग ऎन्नाळेम् ऎऩ्ऱे पदप्पिरिवु सॆय्दऩर्। ऎन्द नाळ् उडैयोम् ऎऩ्ऱबडि। तऩ्मै पऩ्मै विऩैमुऱ्ऱु। नित्यसूरिगळ् ऎप्पोदुम् कण्डेयिरुक्किऩ्ऱऩरे। 'सर्वं ह पश्यः पश्यति' 'सर्वम् ह पच्य: पच्यदि' ऎऩ्ऱऩ्ऱो ओदप्पडुगिऱदु। अङ्ङऩमिरुक्क ऎन्नाळॆऩ्बदॆऩ्? ऒरु नाळ् कण्ड पिऱगु, ऎऩ्ऱु ऎन्नाळुम् निऩ्ऱु ऎऩ्बदुम् सेरादे ऎऩ्ऩिल् - नित्य सूरिगळ् विषयमॆऩ्ऱ योजऩैयै मुदलिले कॊण्डु, पिऱगु प्राक्रुद तेवदैगळ् विषयमाग उरैत्तऩर् नञ्जीयर्। इ - पडियिल्, तेवदैगळैप् पऱ्ऱि मेले (ऎट्टाम्बडियिले) सॊल्वदाल् अदु इङ्गुच् चेरादॆऩ्ऱु विडप्पट्टदु। आगैयाल् इङ्गे काण्बदऱ्कु ऎऩ्ऱ सॊल्लुक्कु स्पर्सित्तुक् काण्बदऱ्कु अल्लदु वॆळिक् कण्गळ् सेर्वदऱ्कु ऎऩ्ऱ पॊरुळ् कॊळ्वदाम्। इदु तॆरिविक्कवे इमैयोर् ऎऩ्ऱुम्, इऩमिऩमाय् ऎऩ्ऱुम् अरुळिऩदाम्। इमैयोरायिरुन्दु, ऎल्लोरुम् प्रत्यक्षमाय्क् कण्डवर्गळे तङ्गळ् करुविगळैक् कॊण्डु तिरुमेऩि, स्पर्सत्तिऱ्कुत् तिरळ् तिरळाग वन्दु निऱ्किऩ्ऱऩर्। वन्दवर्गळैच् चिऱु तिरळ्गळाक्कि विष्वक्सेनर् प्राक्रुद जऩङ्गळुक्कुप् पोग मिगुदियाऩ कालत्तिले उळ्ळे विडुगिऱार्। अदऩाल् वॆगु नाळ् कात्तिरुन्दु उळ्ळे पुग वेण्डुवदागिऱदु। इप्पडिये ऎल्ला - नाळुम्, ऎवरेऩुम् इमैयोर् तिरण्डबडिये इरुक्किऩ्ऱऩर् ऎऩ्ऱदायिऱ्ऱु। मण् अळन्द। त्रिविक्रमावदारत्तिल् काट्टिय सर्वसमत्वत्तिल् ईडुबट्टु इन्द विसेषणम्। तिरुवेङ्गडमुडैयाऩिऩ् इन्दत् तिरुवडि मण् अळक्कविल्लैये यॆऩ्ऩिल्, मण्णिऩ् मेल् निऱ्पदाल् इदुवे अळन्ददागक् कॊळ्गिऩ्ऱऩर्। मण्णिलुळ्ळारै ऎल्लाम् तऩ्ऩुळ् वरुवित्तुच् चेर्त्तुप् पलऩळिक्किऱ तिरुवडि इदुवागैयाले मण्णळन्दु ऎऩ्बदाम्। इणै। त्रिविक्रमावदारत्तिल् अळप्पदिल् पोट्टियिट्ट इरु तिरुवडिगळुम् ऒत्तेयिरुन्दऩवॆऩ्ऱु करुदुगिऩ्ऱऩर्। मॆय्नामऩत्ताल् ऎऩ्ऱ एगवसऩम् मूऩ्ऱिऩ् ऒऱ्ऱुमैयैक् काट्टुम्। मॆय्याऩ - उण्मैयाऩ ऎऩवुम् उरैप्पर्। मॆय्न्नाऩॆय्दि, मॆय्यागक् किट्टि, माऩसाऩुबवमागविऩ्ऱि मॆय्ये कण्डु ऎऩ्बर्। 'पॊय्न् निऩ्ऱ ञाऩमुम् पॊल्ला वॊऴुक्कुम् अऴुक्कुडम्बुम् पॆऱ्ऱिरुप्पदाले नाऩ् ऎऩ्ऱ अहङ्गारम् विडामलिरुक्कुम् नाऩ् मॆय्याऩ अहन् दऩ्मैयै अडैन्दु आत्मस्वरूबत्तिऩ् आविर्बावम् पॆऱ्ऱु, मॆय्याय् ऎऩ्ऱुम् स्तिरमाय्, मॆय्याऩ ञाऩत्तिऱ्के इडमाऩ अप्राक्रूद रूबत्तैयुम् ऎय्दि ऎऩ्ऩलाम्। इदऩाल् परमबदम् सॆऩ्ऱु इमैयोरैप् पोलागि इङ्गु वरुवदै इवर् अबेक्षिक्किऱार्। इल्लैयेल्, इत्तिरुमेऩियोडु तिरुवेङ्गडम् सेर्प्पित्तु इवर् पिरबत्तिक्कु इव्वळवे पलऩोडु निऱुत्तुवदाम्। आऱाम् पाट्टिऩ् करुत्तै साक्षात् स्वामियुरैयिल् इत्तिरुवाय् मॊऴियिऩ् मुदलिल् काण्ग। अदऱ्कु इणङ्ग अवदारिगैयुम् कूऱिऩम्। प्रारप्तमुम् पोक्क वल्ल उबायम् तमक्कु वेण्डुमॆऩ्बदिले इप् पासुरत्तिऱ्कु नोक्कु: मुऩ् पासुरत्तिऱ्कु महा विच्वासमुळ्ळदैत् तॆरिविप्पदले नोक्कॆऩ्गै तगुम्। स्वानां विश्वासदानात् स्वाऩाम् विश्वासदानात् ऎऩ्ऱु अदऩ् पॊरुळ् सारावळियिल् अरुळप् पॆऱ्ऱदु। मुऩ् पाट्टिऱ्के नाळैयऱिवदिलुम् नोक्कु ऎऩ्बर् मऱ्ऱवुरैगळिल्। (६)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Isn’t performing kainkaryam to me in SrIvaikuNtam the goal for all?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Aren’t those from SrIvaikuNtam descending to thirumalA with great desire and serving you? When will I get to serve you in thirumalA completely?”. Also explained as AzhwAr asking “When will I truly attain your divine feet which are attractive to be served even by dhEvas who are not exclusively devoted to you?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(without any restriction)  
+maN – all worlds indicated by earth  
+aLandha – measured and mingled with everyone, having overwhelming simplicity  
+thAmaraigaL – divine lotus feet  
+iNai – both  
+nAm – we (who enjoy his supremacy)  
+kANbadhaRku – to see  
+e – that  
+nALEm – having the day  
+enRu – that  
+imaiyOrgaL – nithyasUris who have unfailing knowledge  
+en nALum – always  
+ninRu – standing  
+Eththi – praising in this manner  
+iRainji – worshipping  
+inam inamAy – in groups  
+meyn nA manaththAl – with the body, speech and mind  
+vazhipAdu – serve  
+seyyum – to perform  
+thiruvEngadaththAnE – Oh one who is present in thirumalA!  
+adiyEn – being an exclusive servitor  
+nAn – I (who am desirous)  
+mey – seen in dream
+
+(seeing truly instead of just in the heart)  
+eydhi – attain  
+un – your  
+adikkaN – at the divine feet  
+mEvuvadhu – fit properly  
+en nAL – when!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Groups of nithyasUris are always standing and praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “when will we get to see both of your divine feet which measured all worlds indicated by earth and mingled with everyone,  and are having overwhelming simplicity”. Oh one who is present in thirumalA to be worshipped in this manner and to be served by them! When will I, being an exclusive servitor, attain your divine feet like seeing \[clearly\] in a dream, and fit there properly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en nALE nAm maN aLandha iNaith thAmaraigaL kANbadhaRku enRu* – Just
+  as those who are here
+  \[[AzhwArs/AchAryas](http://acharyas.koyil.org)\] desire to go to
+  paramapadham to serve him as said in [thiruvAimozhi
+  3.2.1](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-1-munnir-gyalam/)
+  “*ennAL yAn unnai ini vandhu kUduvanE*” (When will I reach you
+  there?), those who are there (nithyasUris) desire to see his
+  saulabhyam (simplicity) here in thirumalA. When will I get to see the
+  most easily accessible
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine feet? The divine feet which effortlessly measured the earth and
+  seeing such act, one would desire to keep those feet on his/her head
+  due to their enjoyability.
+- *en nALum* – They \[AzhwArs\] would never have anything else to do at
+  any time.
+- *imaiyOrgaL …* – nithyasUris, would praise him forever and then fall
+  at his divine feet, and like those who venture as groups into flooded
+  river ….
+- *meyn nA …* – … surrender unto him \[in groups\] with their mind,
+  speech and body. Alternative explanation – they would worship with
+  their mind, speech and body. That is, they will surrender unto him
+  with their faculties which are exclusively devoted to him. When
+  “*imaiyOrgaL*” implies nithyasUris, their acts are considered as
+  kainkaryam (service); when it is said in the context of dhEvas such as
+  brahmA et al, their acts are considered as upAsanA (worship \[to get
+  something other than
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]).
+- *meyn nAn eydhi …* – I will not be satisfied by just meditating upon
+  your qualities and enjoying you in my heart/mind; When will I fully
+  reach your divine feet, and not be ever separated? Even if
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) loses grip
+  of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  one divine foot, his existence will become doubtful.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Isn’t performing kainkaryam to me in SrIvaikuNtam the goal for all?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Aren’t those from SrIvaikuNtam descending to thirumalA with great desire and serving you? When will I get to serve you in thirumalA completely?” Also explained as AzhwAr asking “When will I truly attain your divine feet which are attractive to be served even by dhEvas who are not exclusively devoted to you?”
+
+*en nALE nAm maN aLandha iNaith thAmaraigaL kANbadhaRkenRu*  
+*en nALum ninRu imaiyOrgaL Eththi iRainji inam inamAy*  
+*mey nA manaththAl vazhipAdu seyyum thiruvEngadaththAnE!*  
+*mey nAn eydhi en nAL un adikkaN adiyEn mEvuvadhE?*
+
+Groups of nithyasUris are always standing and praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “When will we get to see both of your divine feet which measured all worlds indicated by earth and mingled with everyone,  and are having overwhelming simplicity?” Oh one who is present in thirumalA to be worshipped in this manner and to be served by them! When will I, being an exclusive servitor, attain your divine feet like seeing \[clearly\] in a dream, and fit there properly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। मिगुन्द ञाऩत्तैयुडैय सूरिगळुम् अडिमै सॆय्युम् तिरुमलैयिले उऩ् तिरुवडिगळैक्किट्टि नाऩ् अडिमै सॆय्वदु ऎन्नाळ् ऎऩ्गिऱार्।
+
+*ऎन्नाळे नाम् मण् अळन्द इणैत् तामरैगळ् काण्बदऱ्कॆऩ्ऱु*  
+*ऎन्नाळुम् निऩ्ऱु इमैयोर्गळ् एत्ति इऱैञ्जि इऩम् इऩमाय्*  
+*मॆय्न्नामऩत्ताल् वऴिबाडु सॆय्युम् तिरुवेङ्गडत्ताऩे!*  
+*मॆय्न्नाऩ् ऎय्दि ऎन्नाळ् उऩ् अडिक्कण् अडियेऩ् मेवुवदे?*
+
+ऎल्ला लोगङ्गळैयुम् अळन्द तिरुवडित्तामरैगळ् इरण्डैयुम् नाम् काण्बदऱ्कु ऎन्द नाळै उडैयोम् ऎऩ्ऱु सूरिगळ् ऎल्लाक्कालत्तिलुम् निऩ्ऱु इप्पडिच् चॊल्लि तुदित्तु वणङ्गि कूट्टम् कूट्टमाग सरीरम्, वाक्कु मऱ्ऱुम् मऩदाले अडिमै सॆय्युम्बडियाऩ तिरुवेङ्गमुडैयाऩे! उऩक्के आट्पट्टवऩाऩ नाऩ् उण्मैयागक् किट्टि, उऩ् तिरुवडिगळिले पॊरुन्दुवदु ऎन्नाळ्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+ऎंपॆरुमानरु केळुत्तारॆ “ श्रीवैकुंठदल्लि ननगॆ कैंकर्‍यगळन्नु समर्पिसुवुदु परम गुरि ऎल्लरिगू अल्लवे?” अदक्कॆ आळ्वाररु हेळुत्तारॆ, “ श्रीवैकुंठदिंदले देवतॆगळु बहु आसॆयिंद तिरुमलक्कॆ इळिदिद्दारल्लवे निनगॆ सेवॆ सल्लिसलु? ननगॆ तिरुमलदल्लि यावाग निन्न संपूर्ण सेवॆ सल्लिसलु साध्यवागुत्तदॆ? “ इदन्नु ई रीति विवरिसलागिदॆ, “ देवतॆगळिगू अत्यंत आकर्षकवाद निन्न (दिव्यपादगळु) तिरुवडिगळिगॆ सेवॆ सल्लिसलु ननगॆ ऎंदु अवकाश दॊरकुत्तदॆ? नानु ऎंदु निन्न पादगळन्नु सेरुवॆ?” ऎंदू हेळुत्तारॆ.  
+***ऎन्नाळे नाम् मण् अळन्द इणै त्तामरैगळ् काण्बदऱ्कॆन्‍ऱु,  
+ऎन्नाळुम् निन्‍ऱु इमैयोर्गळ् एत्ति इऱैञ्जि इनमिनमाय्,  
+मॆय् ना मनत्ताल् वऴिपाडु शॆय्युम् तिरुवेङ्गडत्ताने,  
+मॆय् ना ऎय्‍दि ऎन्नाळ् उन् अडिक्कळ् अडियेन् मेवुवदे॥***  
+नित्यसूरिगळ गुंपु ऎंपॆरुमानरन्नु यावागलू हॊगळि केळुत्तिरुत्तवॆ “ ऎल्ला लोकगळन्नु अळॆद मत्तु भूमिय मण्णिनिंद कूडिद मत्तु अत्यंत सरळवागिरुव निन्न दिव्य पादगळन्नु जॊतॆयागि यावाग नोडुवुदु? “ ओह्! तिरुमलदल्लि अस्तित्वदल्लिरुव निन्नन्नु ई रीतियागि पूजिसलु मत्तु सेवॆ सल्लिसलु इवरॆल्लरू कादिरुवरु. निन्नन्नु मात्र स्वामियॆंदु नंबिरुव नानु यावाग निन्न दिव्य पादगळन्नु नन्न कनसिनल्लि कंड हागॆ सेरुवॆ मत्तु अल्लि सेरलु योग्यवागुवॆ?” ऎंदु आळ्वाररु हाडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- ** “श्रीवैकुंठमुलो नाकु कैंकर्यमु चेयालनुकोवडं अंदरिकी लक्ष्यमे, कादा?” अनि भगवानुडु अडुगुतुन्नारु. दानिकि आळ्वारु स्पंदिस्तू “ऎंतो कोरिकतो कॊंदरु श्रीवैकुंठमु नुंडि तिरुमलकु दिगि वच्चि नीकु सेवलंदिस्तुन्नारु कदा? तिरुमललो निन्नु सेविंचे भाग्यमु नाकॆप्पुडु कलुगुतुंदि?” अनि अभ्यर्थिस्तुन्नारु. “नीपै भक्तिलेनि देवतलु कूडा सेविंचालनुकुने आकर्षणीयमैन नी दिव्य चरणालनु नेनु ऎप्पुडु पॊंदुतानु?”, अनि कूडा आळ्वारु प्रार्थिंचिनट्लु विवरिंचबडिंदि.
+
+ऎन्नाळे नां मण्णळंद  इणै त्तामरैगळ्‌ काण्बदऱ्कॆन्ऱु  
+ऎन्नाळुं निन्टिमैयोर्गळ्‌ एत्ति इऱैंजि इनमिनमाय्  
+मॆय्न्ना मनत्ताल्‌ वळिपाडु शॆय्युं तिरुवेंगडत्ताने!  
+मॆय् न्ना ऎय्दि ऎन्नाळ् उन्‌ अडिक्कण्‌ अडियेन्‌ मेवुवदे?
+
+“अति सुलभुडिवि, समस्थ लोकालनु कॊलिचिन नी दिव्य पादयुगळिनि मेमु ऎप्पुडु चूस्तामो? अनि नित्यासूरुल समूहालु नित्यमू भक्तितो निलबडि भगवानुडिनि स्तुतिस्तू उंटारु. तिरुमललो उंडि  वारिचे ई विधिगा आराधिंचबडुतू  सेविंचबडुतुन्न ओ भगवानुडा! नी विशेष सेवकुडिनैन नेनु नी दिव्य पादालनु ऎप्पुडु चेरुकुंटानो?
 </details>
 </details>
 </details>

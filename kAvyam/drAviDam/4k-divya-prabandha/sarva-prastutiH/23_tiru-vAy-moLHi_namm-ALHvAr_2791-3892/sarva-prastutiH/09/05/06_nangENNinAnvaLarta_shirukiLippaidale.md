@@ -1,7 +1,6 @@
 +++
 title = "०६ नन्गॆण्णिनान्वळर्त शिरुकिळिप्पैदले"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२२ - ०६</summary>
 
 नन्गॆण्णिनान्वळर्त शिरुकिळिप्पैदले  
@@ -157,5 +156,112 @@ But has now from me fled, oh, how wicked!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The young parrot, lovingly tended by the Nāyakī and taught by her to spell out the Lord’s names, prattles the Lord’s names in the Nāyakī’s hearing. Poor little thing, it does not know that it hardly suits her, in her present state of mental agony due to her separation from the Lord. Actually, the Lord’s names, mouthed by the faithful parrot, just pierce the Nāyakī, like sharp spears, as Nampiḷḷai would put it. The Nāyakī chicks the parrot for inflicting such agony on her, like unto the young one attempting to kill the mother. It would, of course, be a different story altogether if the parrot performed likewise when the saint is in the blessed state of communion with the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) stops her pet parrot which tells the divine names without understanding her state saying “I raised you to please me by reciting the divine names, when I am in stable condition. Don’t tell the divine names, when I am in this unmanageable state!”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en Ar uyir – being my prANa (life) who cannot be sustained in separation  
+kAguththan – chakravarthith thirumagan (SrI rAma, son of the emperor) who is said as “*maRRilEn thanjamAgavE*” (cannot sustain without your refuge)  
+nin – your  
+seyya – reddish  
+vAy – mouth  
+okkum vAyan – having matching mouth  
+kaNNan – having matching eyes  
+kai kAlinan – having matching hands and feet  
+nin – your  
+pasum sAmam – fresh black colour like  
+niRaththan – having dark complexion  
+kUttuNdu – united (with me)  
+nInginAn – separated;  
+nangu – having goodness (of helping me during dangers)  
+eNNi – thinking  
+nAn vaLarththa – I raised  
+siRu – having small form  
+paidhal – young  
+kiLiyE – oh parrot!  
+in – attracting me with the sweetness  
+kural – voice  
+nI – you (who are tormenting me by reminding me of his form)  
+mizhaRREl – don’t make beautiful sounds with deep meanings!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+chakravarthith thirumagan (SrI rAma, son of the emperor) who is said as “*maRRilEn thanjamAgavE*“, who is my prANa, who cannot be sustained in separation, who is having fresh black colour like dark complexion, and having reddish mouth, eyes hands and feet, matching yours, united with me and separated; oh young parrot with a small form whom I raised to have the goodness of helping me during dangers! Don’t make beautiful sounds with deep meanings, with your attractive sweet voice!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nangeNNi* – Did I not raise you to recite the divine names when I can
+  handle them and refrain while I cannot handle them?
+- *nAn vaLarththa* – I raised you as a mother, who raises a single
+  child, would care so much for that child; it seems that if I show love
+  towards something, it will move away from me! Even he is obedient to
+  me like the parrot \[only to leave me\].
+- *siRu kiLip paidhalE* – siRumai – age. paidhal – not having the right
+  growth for that age as well. It is due to your childish nature that
+  you are tormenting me.
+- *in kural* – It is like saying “*kUriya vEl*” (sharp spear).
+- *nI mizhaRREl* – Don’t finish me off with your soft words with deep
+  meanings! Is there any one who tries to kill one’s own mother?
+- *en Ar uyirk kAguththan* – He united with me so intimately that I am
+  unable to sustain myself in separation. He remains thinking as said in
+  [thiruvAimozhi
+  3.6.8](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-6-8-thuyarame-tharu/)
+  “*thayarathaRku magan thannai anRi maRRilEn*” (I won’t exist for any
+  one other than the son of dhaSaratha).
+- *nin seyya vAy okkum vAyan* – He has a mouth similar to that of yours.
+  We can highlight a simile to his limbs but cannot fully comprehend the
+  greatness of his limbs.
+- *kaNNan kai kAlinan* – One who has reddish eyes, hands and divine
+  feet.
+- *nin pasum sAma niRaththan* – He has your cool blackish complexion.
+- *pasum sAmam* – Instead of being very dark (hard on the eyes), it is
+  cool black complexion. Why is he having so many enemies for me in his
+  divine form \[every limb is tormenting her\]?
+- *kUttuNdu nInginAn* – He united with me, and separated knowing my
+  nature quite well; aren’t your ways/acts enjoyable only when he is
+  with me? Wouldn’t only rAvaNa et al torment those who are separated?
+  Would the favourable ones torment too?
+</details>
 </details>
 </details>

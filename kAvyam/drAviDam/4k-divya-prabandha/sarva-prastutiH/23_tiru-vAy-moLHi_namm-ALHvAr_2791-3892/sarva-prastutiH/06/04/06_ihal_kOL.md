@@ -1,7 +1,6 @@
 +++
 title = "०६ इहल् कॊळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८१ - ०६</summary>
 
 इगल्गॊळ् पुळ्ळै पिळन्द तुम्इ मिल्  
@@ -183,5 +182,108 @@ Could there for me be mental affliction any longer?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 A demon, set upon child Kṛṣṇa by Kaṃsa, stood on the bank of the river Yamuna, in the form of a gigantic stork and swallowed the Divine Child Who, however, blistered the stomach of the bird. Unable to bear the torture inside, the devil spat the child out and was about to peck at Him with its beak, when the latter took time by the forelock and split the bird’s beak into two and killed it. In his ‘Yādavābhyudhayam Śrī Vedānta Deśika says that the bird was of formidable proportions, looking like a winged Kailās mountin, creeping slowly and that, after it was slain, its plumes were tied up, here and there, by the shepherd boys, as a warning signal for evil-doers, with sinister designs on the Divine child.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no mental grief for me who got to enjoy krishNa’s activities of killing the enemies”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no mental grief for me who got to enjoy krishNa’s activities of killing the enemies and won over the three worlds in his previous incarnation, to eliminate the ego of mahAbali”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+igal – in the battle  
+koL – came with focus  
+puLLai – bakAsura (the demon in the form of a crane)  
+piLandhadhum – tore his beak;  
+imil – having (prideful) hump  
+ERugaL – bulls  
+seRRadhuvum – angrily killed;  
+uyar – tallness  
+koL – having  
+sOlai – well grown  
+kurundhu – kurundhu (a type of tree)  
+osiththadhum – broke  
+utpada – including  
+maRRum – other  
+pala – many activities relating to killing the enemies  
+agal – expansiveness  
+koL – having  
+vaiyam – earth  
+aLandha – measured and eliminated the ego of mahAbali  
+mAyan – amazing as thrivikrama  
+en – manifesting the similarity between that thrivikrama avathAram and krishNavathAram for me  
+appan than – the great benefactor, krishNa’s  
+mAyangaL – amazing activities  
+pagal irA – day and night, without any difference  
+parava – to praise  
+peRREn – got;  
+enakku – for me  
+enna – what  
+manapparippu – grief is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn tore the beak of bakAsura who came focussed in battle; he angrily killed the bulls which were having humps; he broke the tall and well grown kurundhu tree; including these and many other activities relating to killing of enemies were manifested to me by the great benefactor, krishNa who measured the expansive earth as thrivikrama to eliminate the ego of mahAbali; having got to praise these amazing activities day and night, without any difference, what grief is there? Implies that only when bhagavath anubhavam is absent, grief will be present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *igal koL puLLaip piLandhadhum* – (igal – battle) It just did not
+  appear as a bird, but also was fiercely focussed to fight with
+  krishNa, and krishNa killed it. Though the demon came to kill krishNa,
+  he assumed a bird’s form which will not threaten anyone so that others
+  would not mistake him to be coming to harm krishNa, as said in
+  periyAzhwAr thirumozhi 2.5.4 “*paLLaththil mEyum paRavai uruk koNdu*”
+  (assuming the form of a bird which is gazing in the shallow area).
+- *imil ERugaL seRRadhuvum* – how he killed the bulls with the humps.
+- *uyar koL sOlaik kurundhu osiththadhum* – Breaking the kurundhu tree
+  which was tall and bushy. It grew out nicely thinking “this will be
+  attractive for children”; krishNa broke it into pieces thinking “let
+  me break it”.
+- *utpada maRRum pala* – There are many such destroying of enemies by
+  him in this manner.
+- *agal koL vaiyam …* – Many such amazing activities only of such
+  emperumAn who effortlessly measured the expansive earth.
+- *pagal irAp paravap peRREn* – Wordly people have divided the time into
+  day and night, to engage in worldly pleasures; for me who got to enjoy
+  emperumAn’s activities during both day and night, is there the same
+  mental grief of those who enjoy worldly pleasures? parivu \[paribu\] –
+  grief; even if paribu is read as parippu, it has the same meaning.
+</details>
 </details>
 </details>

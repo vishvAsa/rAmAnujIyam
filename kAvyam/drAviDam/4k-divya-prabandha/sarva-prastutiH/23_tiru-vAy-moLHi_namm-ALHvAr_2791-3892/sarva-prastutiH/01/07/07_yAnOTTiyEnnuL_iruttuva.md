@@ -1,7 +1,6 @@
 +++
 title = "०७ यानॊट्टियॆन्नुळ् इरुत्तुव"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६३ - ०७</summary>
 
 याऩॊट्टियॆऩ्ऩुळ् इरुत्तुव मॆऩ्ऱिलऩ्,  
@@ -254,5 +253,147 @@ To the above said context, if asked, ‘after making the Āḻvār’s heart as 
 \(i\) The Lord entered the Āḻvār’s mind, pledged, as it were, to do so. This would show that the Āḻvār took no initiative in the matter. On the other hand, self-reliant and imperious that he was, he stood aloof, very much away from Him. But once a determined Lord took possession of the Āḻvār, the latter came under His magic spell, just like the miser who yielded to the resolute beggar, in the anecdote cited below.
 
 \(ii\) There was a Brāhman who was an abject miser; another was on his way to this man’s house to get a breakfast. People on the way told the latter that the man he was going to, was the most sordid wretch who would not give food to any one. Undaunted, the beggar sought out the miser and begged for food, showing his great need. The miser was adamant in refusing food but ṭhe beggar would not leave him. The miser had to yield at last and when he asked the beggar to produce his eating plate, the latter opened his garment and showed it. The miser grumbled and exclaimed “He who intends cutting another’s throat, certainly brings ṭhe sword with him”. So saying, he couldn’t help handing over to the persevering, rather provoking beggar, a little bit of rice and sauce to get rid of him.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+याऩॊट्टियॆऩ्ऩुळ् इरुत्तुवमॆऩ्ऱिलऩ्  
+ताऩॊट्टिवन्तु ऎऩ्तऩि नॆञ्चै वञ्चित्तु  
+ऊऩॊट्टिनिऩ्ऱु ऎऩ् उयिरिल्कलन्तु - इयल्  
+वाऩॊट्टुमो इऩि ऎऩ्ऩै नॆकिऴ्क्कवे.  
+
+yAn oTTi ennuL iruttuvam enRilan tAn oTTi vandu en tani ne'njai va'njittu UnoTTi ninREn uyiril kalandu - iyal [[P197]] vAnoTTumO ini ennai negizhkkavE.
+
+"I did not make any effort to retain Him in my mind; He Himself has undertaken the effort to endear Himself to my 'independent' mind (unwilling to entertain Him) through His kalyANa guNa-s and His leelA-s; He Himself took the initiative to mingle with me and become part of my AtmA associated with my impure body; after doing all this, there is no way that He will let me get away from Him."
+
+svAmi DeSikan describes the thought from this pASuram through the words "tyAga AkA'ngkshA niroddhuh" – He who prevents any desire to leave Him (nirodhah, nirodhanam – confinement; restraint, check; obstruction) - yAn negizhkka avan ennai oTTmO? AzhvAr says: "BhagavAn fully knew that neither I nor my mind had any interest in getting Him and keeping Him in my mind. Yet He tricked me (va'njittu), and through His leelA-s and His kalyANa guNa-s, He succeeded in getting into my mind even though I am associated with an impure body etc. I am deeply attached to this body of mine, but He is even more attached to my body. He has taken a vow to enter into me and mingle with me. Having done all this, He has made sure that He will not let me have the slightest desire to wish to let Him get away now" – tyAga AkA'ngkshA niroddhuh.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “though I did not accept him, he himself accepted me at his lotus feet; in such case, even if I want to leave, he would not let me leave”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – When asked “You are bound by the three types of qualities \[sathvam, rajas, thamas\]; occasionally you are saying ‘I will not leave him’; can we trust your words?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Even if I leave him, he will not leave me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAn – I  
+otti – with acceptance  
+ennuL iruththuvam – will keep inside  
+enRu ilan – did not think like that  
+thAn – He  
+otti vanthu – arrived with a vow  
+en – my  
+thani – independent  
+nenjai – heart  
+vanjiththu – attracted without my knowing it
+
+(as a consequence)  
+Un – in the body  
+otti – being together  
+ninRu – entered and stayed  
+en uyiruL – in my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+kalanthu – mixed  
+iyalvAn – (as if existing due to that) sustained himself  
+ini – now  
+ennai – me  
+negizhkka – to leave  
+ottumO – is it possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I did not think about keeping him inside my heart with acceptance, but he himself arrived with a vow and entered my independent heart attracting it without my knowing about that. He became mixed with me (the soul) and entered in my body and sustained himself. Now, is it possible for him to leave me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yAn …* – Only if my acceptance \[of him to stay inside me\] was
+  chosen by me, could I choose to let go of him. If
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  says “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)! I
+  will stay with you” and
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would say
+  “No!” he simply vowed to be with AzhwAr and entered his heart. AzhwAr
+  says “I did not request him to be in my heart”.
+- *thAn otti vandhu* – Just as it is said in srI rAmAyaNam yudhdha
+  kANdam 18.34 “*adhyamE maraNam vApi tharaNam sAgarasya vA*” (Either I
+  should cross the ocean or destroy the ocean), here too emperumAn
+  arrived with the vow to be with me. \[In arumpadham, a nice story is
+  narrated to explain this aspect of emperumAn forcefully accepting
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). Once, there
+  was a brAhmaNa who was very miserly. Another brAhmaNa was planning to
+  go and ask him for food and the on-lookers warned him that he would
+  not get anything. He said to them that somehow he will get some food.
+  He went to the miserly brAhmaNa’s house and asked him for even a
+  little bit of food. The miserly brAhmaNa refused to give even that.
+  When this person persisted, the miserly brAhmaNa said “OK, I can give
+  food, but unfortunately there is no plantain leaf to serve food on”.
+  Hearing that, the guest brAhmaNa said, “Here! I have a leaf, now you
+  serve me food”. The miserly brAhmaNa said “When coming to kill some
+  one, would they not come with a knife?” and gave him food in the end.
+  Like this,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  vowed to have
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and pursued
+  him voluntarily\].
+- *en thani nenjai* – independent heart that cannot be reformed.
+- *vanjiththu* – showed his seela (simplicity) etc qualities and tamed
+  my heart to be surrendered to him.
+
+What did he do after that?
+
+- *Un otti ninRu en uyiril kalandhu* – Some explained this as “mixing
+  with my
+  [self](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is together with the body”.
+  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) mercifully
+  explained this as “Just like a person would enjoy the impurities of
+  his beloved,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  accepted my body, and once I did not push him away, he mixed with my
+  self/soul”.
+- *iyalvAn* – one who has such benevolence as a natural quality; one who
+  is prepared to pursue his devotees.
+- *ottumO ini ennai negizhkkavE* – Such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  showered his grace on me unconditionally, even if I said ‘I want to
+  leave’ would he let me go? After working so hard to give knowledge to
+  me, and when the acquired knowledge started yielding result, if I said
+  that I will leave, would he agree to that? \[No\].
+</details>
 </details>
 </details>

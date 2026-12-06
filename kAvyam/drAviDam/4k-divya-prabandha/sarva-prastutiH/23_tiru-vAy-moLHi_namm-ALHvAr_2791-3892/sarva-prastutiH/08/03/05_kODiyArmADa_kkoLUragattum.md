@@ -1,7 +1,6 @@
 +++
 title = "०५ कॊडियार्माड क्कोळूरगत्तुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८९ - ०५</summary>
 
 कॊडियार्माड क्कोळूरगत्तुं पुळिङ्गुडियुम्  
@@ -169,5 +168,141 @@ Which it is, may You unto me disclose.
 \(iii\) The Lord, in His perfect Iconic Form, is seen reposing in the aforementioned pilgrim centres, since long, all for the sake of redeeming His straying Subjects over here. It is indeed noteworthy, rather praiseworthy that He has not changed His posture even once, by turning right or left and yet, for all this immense hardship undergone by Him, none seems to appreciate it. If the Lord has not got up in sheer disgust and gone back to the Celestium, it is because of His fond hope that, some day, some devotees might turn up and appreciate His great gesture.;
 
 \(iv\) The Lord appears to be relaxing after all the labours undertaken by Him on behalf of Indra, spanning, on the very day of His emergence as Vāmana, all the worlds, high and low, setting His tender feet on hill and dale. The Āḻvār enquires of the Lord whether He would not permit him to massage His shoulders or the feet, whichever needed relief from pain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully shows his merciful resting posture in thirukkOLUr and thiruppuLingudi to remove AzhwAr’s fears, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks him out of fear “instead of engaging in activities, why are you being pleased in mercifully resting like this?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Are you resting in thirukkOLUr and thiruppuLingudi without any distress, due to the fatigue from destroying the enemies and the activity in the incarnation of thrivkirama?”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(even to be known by the enemies)  
+kodi – flags  
+Ar – abundantly present  
+mAdam – having mansions  
+kOLUr – thirukkOLUr  
+agaththu – inside
+
+(to doubt that he is resting in many abodes due to the overwhelming fatigue)  
+puLingudiyum – in thiruppuLingudi  
+madiyAdhu – to not leave  
+innE – in this (composed) manner  
+thuyil mEvi – due to mercifully resting  
+nI – you  
+magizhndhadhudhAn – being pleased in this manner
+
+(destroying rAvaNa et al who are enemies of your devotees)  
+adiyAr – devotees  
+allal – sorrow  
+thavirththa – eliminated  
+asaivO – due to the fatigue?  
+anREl – otherwise  
+i – this  
+padithAn – earth  
+nINdu – growing that day  
+thAviya – measured and accepted  
+asaivO – fatigue?  
+anREl – if it is not due to that  
+i – this  
+padidhAn – earth  
+nINdu – growing one day  
+thAviya – measured  
+asaivO – fatigue?
+
+(through your distinguished voice, for me to know the reason for your fatigue and from where you got it)  
+paNiyAy – mercifully tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are pleased to be mercifully resting in this composed manner in thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi, to not leave from there;  are you resting here due to the fatigue of eliminating the sorrows of your devotees or due to the fatigue of growing that day to measure and accept this world? Mercifully tell me. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s aim is to hold on to the divine feet which measured the world and the shoulders which won over the enemies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kodi Ar mAdak kOLUr agaththum* – In thirukkOLUr which is having
+  mansions with flags atop; should you rest here with the flags atop
+  which will let your enemies know your presence and attack you? No one
+  fears for kodi (flag) like
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) \[kodi also
+  means woman in thamizh – as AzhwAr is detached from worldly matters,
+  this is highlighted in chAdu (double meaning)\]. Should you not remain
+  as in the case where your presence was kept secret due to fear for
+  kamsa? In the previous pAsuram, this fear is not there, since both
+  favourable and unfavourable were in annihilated state there \[here,
+  they are abundantly available\].
+- *puLingudiyum* – This is also a reason for AzhwAr’s fear. AzhwAr
+  thinks that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  resting in many places due to his overwhelming fatigue.
+- *madiyAdhu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that emperumAn is resting uncomfortably; alternatively, madi –
+  laziness; indicating he is resting without laziness. That is, though
+  knowing well that he is there for us, he does not give up thinking
+  “there is no one approaching me and caring for me”.
+- *innE* – In this manner. Other than saying as in [thirumAlai
+  23](https://divyaprabandham.koyil.org/index.php/2016/10/thirumalai-23/)
+  “*kidandhadhOr kidakkai*” (unparalleled resting posture), there are no
+  words to describe him.
+- *nI thuyil mEvi magizhndhadhu thAn* – Why have you who are *avikAri*
+  (immutable), mercifully rested and become pleased?
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  having a relaxed face and the reason for that is he was fatigued
+  before and those who are fatigued will look relaxed as they get
+  sufficient sleep.
+- *adiyAr allal thavirththa asaivO* – Is it the fatigue of destroying
+  rAvaNa et al for the sake of indhra et al who surrendered at you
+  divine feet, and eliminating their sorrows?
+- *anREl* – otherwise.
+- *ippadi …* – Did your tender divine feet become tired due to measuring
+  the uneven world after growing up quickly on the same day of birth
+  \[as vAmana\]?
+- *paNiyAyE* – Did your divine feet or shoulders become tired?
+  Mercifully tell me; kindly grant me the opportunity to massage your
+  shoulders or the divine feet whichever are tired.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asking
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  speak so that he can find out the fatigue from the pitch of his tone.
+  AzhwAr is thinking – even in dhivyadhESams, nothing is impossible for
+  him; it is just that he has vowed not to speak, he is remaining
+  silent.
+</details>
 </details>
 </details>

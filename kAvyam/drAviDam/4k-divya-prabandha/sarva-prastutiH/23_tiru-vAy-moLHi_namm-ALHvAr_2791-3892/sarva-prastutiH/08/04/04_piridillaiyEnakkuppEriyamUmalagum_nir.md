@@ -1,7 +1,6 @@
 +++
 title = "०४ पिरिदिल्लैयॆनक्कुप्पॆरियमूमलगुम् निरैयप्पेरुरुवमाय्निमिर्न्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९९ - ०४</summary>
 
 पिरिदिल्लैयॆनक्कुप्पॆरियमूमलगुम् निरैयप्पेरुरुवमाय्निमिर्न्द  
@@ -176,5 +175,125 @@ All the worlds over, who the bellowing ocean once churned.
 \(ii\) Whenever the episode of the churning of the ocean is alluded to, the Āḻvār invariably feels why the Lord, of remarkable tenderness, should have under taken all the trouble, when there were large numbers of Devas and Asuras, rugged enough, for the job. Actually, those guys, with all their complement, were not equal to the task and the Lord had to assume two different forms and join both the groups, so as to put His own shoulders to the wheel and deliver the goods.
 
 \(iii\) The Lord of such great prowess has manifested Himself in all His pristine splendour in the Iconic Form in which He stays at Tirucceṅkuṉṟūr Tirucciṟṟāṟu, so that every one could recognise Him as the Supreme Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Other than the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is mercifully standing in thiruchchengunRUr after eliminating the dangers of his devotees by defeating mahAbali and churning the ocean, there is no other protection for me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+periya – having vast space  
+mU ulagum – three worlds  
+niRaiya – to be filled  
+pEr – big  
+uruvamAy – being with form  
+nimirndha – grew  
+kuRiya mAN – as a vAmana brahmachAri (dwarf celibate)  
+emmAn – being my lord  
+kurai – having great noise  
+kadal – ocean  
+kadaindha – churned  
+kOlam – attractive  
+mANikkam – form which resembles a precious gem  
+en – (manifesting) for me  
+ammAn – being the lord  
+seRi – dense  
+kulai – branches  
+vAzhai – banana tree  
+kamugu – areca tree  
+thengu – coconut trees  
+aNi – rows  
+sUzh – surrounded  
+thiruchchengunRUr – in thiruchchengunRUr  
+thiruchchiRRARu – those who reside in thiruchchiRRARu dhivyadhESam  
+aRiya – to know (him) truly  
+meymmaiyE ninRa – mercifully standing revealing his true state  
+emperumAn – sarvESvara’s  
+adi iNai – divine feet  
+alladhu – other than  
+piRidhu – any  
+enakku – for me  
+Or – slightest  
+araN – protector  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My lord as vAmana brahmachAri grew to have a big form to fill the three worlds having vast space; being my lord he manifested the precious gem like attractive form with which he churned very noisy ocean; he is mercifully standing in thiruchchengunRUr, thiruchchiRRARu dhivyadhESam which is surrounded with rows of banana trees with dense branches, areca trees and coconut trees, revealing his true state to those who reside in there; other than the divine feet of such sarvESvara, there is no other slightest protector for me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *piRidhillai enakku* – There is no protector other than emperumAn, for
+  me.
+- *periya mU ulagum niRaiyap pEr uruvamAy nimirndha* – grew up to fill
+  the space available in brahma lOka \[top most layer of an oval shaped
+  universe\]; he grew due to the joy of completing the task that was
+  begun.
+- *kuRiya mAN emmAn* – He enslaved me by manifesting the dwarf form
+  which facilitates growth, and his being an alms-seeker. This is how he
+  eradicated the fear in me, by manifesting the form which was assumed
+  by him to defeat mahAbali.
+- *kurai kadal kadaindha* – He churned the ocean to bring out great
+  noise from there.
+- *kOla mANikkam* – He churned the ocean with a form which resembles an
+  expensive gem.
+- *en ammAn* – One who enslaved me showing the skill of churning the
+  ocean and his beauty.
+- *seRi kulai vAzhai* – The town which is surrounded with banana trees
+  which are having dense branches, and similar areca and coconut trees.
+  The special feature and fort are not two separate aspects for this
+  town. Due to being well surrounded and having densely branched trees,
+  the enemies cannot enter this town.
+- *thiruchchiRRARu aRiya* – For the residents of the town to know that
+  he is sarvESvara. \[thichchiRRARu implies the residents of the town\]
+  As said in “*manjA: krOSannivath*” (the cot is making noise, implying
+  those who are on the cot, are making noise).
+- *meymmaiyE ninRa emperumAn* – My lord who stood there fully revealing
+  himself unlike in SrI rAmAvathAram or krishNAvathAram where he hid his
+  identity as seen in SrI rAmAyaNam yudhdha kANdam 120.11 “*AthmAnam
+  mAnusham manyE*” (I consider myself as a human being) and in SrIvishNu
+  purANam 5.13.12 “*ahamvO bAndhavO jAtha:*” (I am your relative)
+  respectively.
+- *adi iNai alladhu Or araNE* – Nothing else other than his divine feet,
+  is our protection.
+</details>
 </details>
 </details>

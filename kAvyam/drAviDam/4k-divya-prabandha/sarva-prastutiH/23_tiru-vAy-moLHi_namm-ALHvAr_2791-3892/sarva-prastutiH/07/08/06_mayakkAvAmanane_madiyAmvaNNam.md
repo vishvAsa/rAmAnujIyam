@@ -1,7 +1,6 @@
 +++
 title = "०६ मयक्का\\!वामनने\\! मदियाम्वण्णम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३५ - ०६</summary>
 
 मयक्का\!वामनने\! मदियाम्वण्णम् ऒन्रु अरुळाय्  
@@ -182,5 +181,122 @@ Caused unto Your Subjects by such (sporting) activities of Yours.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Saint enquires of the Lord whether He would keep even His votaries, unto Him solely devoted, bewildered like the demoniac Mahābali. May be, it is all part of His līlā (Sport) but what a lot of distress it brings on His subjects!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes astonished enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having contrasting aspects starting with forgetfulness, as his wealth.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mayakkA – Oh one who mesmerized mahAbali’s heart by your form, walk and speech                    vAmananE – Oh vAmana!  
+madhiyAm vaNNam – to grant knowledge (after eliminating my confusions)  
+onRu – one thing  
+aruLAy – mercifully explain;  
+ayarppu – forgetfulness  
+thERRamum – clarity  
+Ay – having at your disposal  
+azhal – heat  
+kuLir – coolness  
+Ay – having at your disposal  
+viyavu – amazement  
+viyappu – objects which cause amazement  
+Ay – having at your disposal  
+venRigaL – victorious abilities in this world  
+Ay – having at your disposal  
+vinai – deeds in the form of puNya (virtues) and pApa (vices)  
+payan – their respective results  
+Ay – having at your disposal  
+pinnum – further  
+thuyakku – the bewilderment of chEthanas in these aspects  
+Ay – having at your disposal  
+(nI – you)  
+ninRa – in this manner, being the enjoyer of such aspects  
+ARu – means
+
+(for the universe)  
+enna – what  
+thuyarangaL – kind of sufferings!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh vAmana who mesmerized mahAbali’s heart by your form, walk and speech! Mercifully explain one thing to me to grant me knowledge. You are having at your disposal, forgetfulness and clarity, heat and coolness, amazement and objects which cause amazement, victorious abilities in this world, deeds in the form of puNya and pApa and their respective results, and the bewilderment of chEthanas in these aspects. What kind of sufferings do your means of being the enjoyer of such aspects, cause to this universe!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mayakkA* – Oh one who mesmerizes anyone who approaches you
+  irrespective of who they are!
+
+When asked “Where did we see that?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains
+
+- *vAmananE* – Oh you who mesmerized mahAbali himself to willingly pour
+  the water and give you the worlds after having his heart melted even
+  though he was torturing the dhEvas (celestial beings) on whose behalf
+  you went to him! As said in periya thirumadal “*mannai manam koLLa
+  vanjiththu nenjurukki*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  deceived mahAbali, the emperor to captivate his heart, by melting it).
+- *madhiyAm …* – You should bring clarity in me so that I don’t get
+  confused between favourable and unfavourable aspects.
+- *ayarppAyth thERRamumAy* – He himself said in [SrI bhagavath gIthA
+  15.15](http://githa.koyil.org/index.php/15-15/) “*maththa: smruthir
+  gyAnam apOhanam cha*” (knowledge to identify any entity and
+  forgetfulness originate from me). Being forgetfulness and clarity.
+  Here, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
+  focussing contrasting aspects of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  wealth but the variegated nature of the same \[since contrasting
+  aspects are already explained in [thiruvAimozhi
+  6.3](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-1-nalguravum-selvum/)
+  “*nalguravum selvum*“\].
+- *azhalAyk kuLirAy* – coolness and heat.
+- *viyavAy viyappAy* – amazement and objects which cause amazement.
+- *venRigaLAy* – victories.
+- *vinaiyAyp payanAy* – puNya and pApa, and their respective result.
+- *pinnum nI thuyakkA* – Further, to cause bewilderment even in those
+  who taken refuge in you, you give them anyathA gyAnam (understanding
+  an object to be something else) and viparItha gyAnam (understanding
+  the object’s attributes incorrectly).
+- *nI ninRa ARu* – The way you remain.
+- *iuvai enna thuyarangaLE* – You are having these as enjoyable sport;
+  but these are causing us great sorrow.
+</details>
 </details>
 </details>

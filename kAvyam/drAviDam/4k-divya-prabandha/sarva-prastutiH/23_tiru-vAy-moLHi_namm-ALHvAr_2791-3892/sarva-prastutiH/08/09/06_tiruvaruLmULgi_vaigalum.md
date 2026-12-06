@@ -1,7 +1,6 @@
 +++
 title = "०६ तिरुवरुळ्मूळ्गि वैगलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५६ - ०६</summary>
 
 तिरुवरुळ्मूळ्गि वैगलुम् शॆळुनीर्निरक्कण्णपिरान्  
@@ -159,5 +158,116 @@ In the sweet grace of Kaṇṇapirāṉ of oceanic colour.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The arecanut trees in Tiruppuliyūr do not thrive on water but are fed by His grace. If the Nāyakī’s lips are also red like the arecanut fruits of that place, it only shows that she is also the recipient of His sweet grace. According to her mate, there are very many indications of her revelling in His grace, since long. Her reddened lips, with a special glow, not so pronounced before, the aftermath of her union with the Lord, put the whole matter beyond all doubt.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, when asked “could her recently acquired beauty be due to her amazing activities and her age?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Being captivated by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s magnanimity and united with him, is visibly seen in her form \[that is the reason for her recently acquired beauty\]”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sezhu nIr – of the great ocean (with abundant water)  
+niRam – having the complexion  
+kaNNa pirAn – the great benefactor krishNa (who is easily approachable by his devotees)  
+thiruvaruL – (infinite) magnanimity  
+vaigalum – repeatedly  
+mUzhgi – immersed  
+thiruvaruLgaLum – his greatly magnanimous acts (during the union)  
+sErndhamaikku – what she got  
+thirundha – insuppressible  
+adaiyALam – signs  
+uLa – are present;
+
+(among them)  
+thiruvaruL – (his causeless) divine mercy  
+aruLAl – to bestow  
+avan – he  
+senRu – went  
+sEr – reached  
+thaN – invigorating  
+thiruppuliyUr – in thiruppuliyUr  
+thiruvaruL – as a target for his merciful glance  
+kamugu – areca tree’s  
+oN – well rounded, reddish  
+pazhaththadhu – like a fruit  
+mel – slender  
+iyal – having nature  
+sem – reddish  
+idhazh – her leaf like lips.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being immersed repeatedly in magnanimity of krishNa, the great benefactor  who is having the complexion of great ocean, and the greatly magnanimous acts she received from him are seen through the insuppressible signs on her form; her slender, reddish lips resemble the well rounded, reddish fruit of the areca tree which is the target of his merciful glance in the invigorating thiruppuliyUr where he went and reached to bestow his divine mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaigalum thiruvaruL mUzhgi* – Immersed in his mercy for a long time,
+  repeatedly. We only know what we see now. Would we know, since how
+  long he has been voluntarily pursuing her and interacting with her?
+- *sezhu nIr niRak kaNNa pirAn* – He captivated her by manifesting his
+  saundharyam (beauty) and saulabhyam (easy approachability).
+- *thiruvaruLgaLum sErndhamaikku* – For all of his mercy to have reached
+  her.
+- *adaiyALam thirundha uLa* – His pursuit upon her is visibly seen
+  through the signs on her form.
+
+When asked “How did you know this?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says,
+
+- *thiruvaruL aruLAl* – To bestow his quality of \[magnanimously\]
+  blessing others without checking the qualities \[being good or bad\]
+  of others; to bestow his divine mercy. *Al* is present for sound, and
+  has no specific meaning here.
+- *avan senRu …* – While he has the paramapadham which is hailed in
+  [mudhal thiruvandhAdhi
+  51](https://divyaprabandham.koyil.org/index.php/2018/04/munram-thiruvandhadhi-51/)
+  “*kalangAp perunagaram*” (paramapadham, the great town, which has no
+  bewilderment) as his audience, he came here and presented himself.
+  There are some areca trees which are said to be “*thiruvaruL kamugu*“.
+  That is, instead of growing with water, they grow by the merciful
+  glance of [periya
+  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
+  the tender-natured [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s lips
+  resemble the fruit of such areca trees. Her situation is known from
+  her mouth which is quite beautiful.
+</details>
 </details>
 </details>

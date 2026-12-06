@@ -1,7 +1,6 @@
 +++
 title = "०५ तोळिशेर् पिन्नैपॊरुट्टु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३८ - ०५</summary>
 
 तोळिसेर् पिऩ्ऩै पॊरुट्टॆरु तेऴ्दऴीइ क्  
@@ -196,5 +195,113 @@ To win the hand of Piṉṉai, the pretty bride, with shoulders fine.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Parāṅkuśa Nāyakī is said to be withering away, in contemplation of the tuḷaci worn by Kōvalaṉ (Gopāla Kṛṣṇa) when He tamed the seven unruly bulls to secure the hand of Nappiṉṉai, the charming niece of Queen Yaśodhā. If the gnostic mother could not get for the Nāyakī, the tuḷaci garland worn by the Lord in the heavenly abode, she would want to know why she cannot have the tuḷaci from the feet of Śrī Kṛṣṇa who encountered the seven unruly bulls for the sake of one like her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram – Mother says “My daughter ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) desires for the thiruththuzhAy (thuLasi) from the divine feet of [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully killed the seven bulls to marry nappinnaip pirAtti”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. Mother says – When asked “Is it possible to search for the thuLasi which decorated the divine feet of bhagaAn who is greater than all, who is residing in paramapadham and is impossible to attain?”, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “In that case, what is the difficulty in getting the thuLasi which decorated the divine feet of krishNa who killed the bulls disregarding safety of himself, for a girl like me?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thOLi – having shoulders (that are dear to him)  
+sEr – who is comparable to him (in her qualities such as Seelam etc)  
+pinnai poruttu – for nappinnai  
+erudhu Ezh – seven bulls  
+thazheeik kOLiyAr – embracing them (all at once)  
+kOvalanAr – belonging to the cowherd clan  
+kudak kUththanAr – one who captivates the heart through his dance with pots  
+thAL iNai mEl – on the two divine feet  
+aNi – offered (being won over by such brave act)  
+thaN – cool  
+am – beautiful  
+thuzhAy enRE – \[saying\] “thiruththuzhAy” only  
+nALum nAL – day after day  
+endhan mAdhar – my daughter  
+naiginRadhu – is becoming weak
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa who belongs to the cowherd clan, who captivates the heart through his dance with pots, embraced the bulls (at once) for nappinnai who is having shoulders which are dear to him and who has qualities comparable to his; day after day, my daughter is becoming weak, only saying “thiruththuzhAy” which is cool and beautiful, and which are offered at the two divine feet of such krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thOLi sEr pinnai* – As explained in SrI rAmAyaNam sundhara kANdam
+  16.5 “*thulya Seela vayO vruththAm*” (SithA and SrI rAma are perfect
+  match in qualities, age, activities etc), while sIthA is a perfect
+  match in family heritage etc for SrI rAma, as explained in the same
+  SlOkam “*asithEkshaNA*” (black-eyed sIthA) \[Since only sIthA’s eyes
+  are specifically explained, it is implied that her eyes are more
+  beautiful than SrI rAma’s\]. Similarly, while nappinnaip pirAtti’s
+  beauty is a perfect match for krishNa’s, the beauty of her shoulders
+  is greater than krishNa’s. This is to make him lose \[his heart\] to
+  those shoulders and to embrace them.
+- *erudhu Ezh thazheeik kOLiyAr* – One who embraced the seven bulls.
+  Since he subsequently wants to  embrace her, his fighting with the
+  bulls appeared like embracing her. That is why, it is said “*erudhu
+  Ezh thazheei*” (embracing the seven bulls). Since this is the means to
+  get her, he fought with the bulls’ *kombu* (horn), as if he is
+  joyfully embracing this *kombu*  (nappinnai who resembles a kombu
+  (slender stick)
+- *kOvalanAr kudak kUththanAr* – One who is having an equivalent family
+  heritage and pride (of being an expert in dancing with pots), in order
+  to get nappinnai. Just like janaka who would not marry his daughter to
+  any one other than a prince from the ikshvAku clan even if he broke
+  the prized bow, parents of nappinnai would not marry their daughter to
+  any one who has shortcomings in cowherd habits even if he killed the
+  seven bulls \[dancing with the pots is also a unique aspect of cowherd
+  clan, and krishNa was an expert in it\].
+- *thAL iNai* … – [parAnkuSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is desiring
+  for the thuLasi which decorated the divine feet of krishNa who helped
+  nappinnai.
+- *nALu nAL naiginRadhAl* – She, who is so tender that she cannot handle
+  becoming weak for even a single day, is becoming weak day after day.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the one who bestows the body and then weakens it too.
+- *endhan mAdhar* – My daughter. Is my daughter as strong as he
+  (krishNa) who took birth \[in a prison cell\], broke the shackles and
+  escaped from there, fought and killed pUthanA, SakatAsura, yamaLArjuna
+  et al, having scarred feet as said in mudhal thiruvanthAdhi 21
+  “*thazhumbu irundha thAL sakatam sAdi*” (having a scar in the feet due
+  to kicking the SakatAsura)? She is like a tender deer, who has a
+  slender waist which will break simply if touched.
+</details>
 </details>
 </details>

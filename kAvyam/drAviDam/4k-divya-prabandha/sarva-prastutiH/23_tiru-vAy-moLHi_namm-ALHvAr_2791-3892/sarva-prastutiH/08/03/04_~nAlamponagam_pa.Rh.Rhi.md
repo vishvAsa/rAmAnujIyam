@@ -1,7 +1,6 @@
 +++
 title = "०४ ञालम्पोनगम् पऱ्ऱि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८८ - ०४</summary>
 
 ञालम्पोनगम् पऱ्ऱि ओर्मुऱ्ऱामरुवागि  
@@ -173,5 +172,136 @@ A split-second seems an age like unto the longish night.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord allays the fears of the Āḻvār by pointing out to him, His role as the Protector of the whole Universe and reminding him of how He sustained all the worlds with their numerous contents, right inside His stomach, during the deluge. Instead of allaying the Āḻvār’s fears, this episode only stirred up his thoughts in yet another direction, like unto a doting mother. On a vast expanse of water floats a tender fig-leaf on which reposes a tender babe and this babe holds in its stomach all the seven worlds with their massive contents. How incongruous and hence how frightful, the whole setting is! The Āḻvār can think of this babe only in terms of the turbulent One that slept in Yaśodhā’s cradle, after getting fed by her. Whether it was the result of immaturity, the work of a mere babe, the Āḻvār kept wondering. Could not the Lord have assumed a gigantic Form, sprawling far and wide on an equally spacious platform, so as not to frighten God-lovers of the calibre of the Āḻvār? His boundless love unto the Lord makes him lose all perspective of time-sequence and the Lord’s omnipotence itself, reducing Him to the abject position of a mere ward, under his loving protection. The Āḻvār’s anxiety is whether the Divine Babe lying on a tender leaf, alone and unaided, might slip into the deep waters; at least there was Yaśodhā keeping constant vigil when He slept in the cradle, but now there is none beside the Babe (īṭu).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s dangerous resting on the pipal leaf without anyone protecting him and thinks “what will happen to him?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See **[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)**‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram. Seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s fear \[in previous pAsuram\], [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Am I not the one who protected the universe by digging it out of the ocean of deluge and placing it in my stomach? Don’t fear for me” and shows his form of being the protector of all; seeing that, AzhwAr fears further thinking “such protector of all, is now caught in the ocean of deluge”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Or – being unparalleled  
+muRRA – very tender  
+uruvAgi – having a form  
+gyAlam – the great universe  
+pOnagam – as food  
+paRRi – consumed  
+Al – pipal  
+pEr – to be said  
+ilai – on a leaf  
+anna vasam seyyum – mercifully resting in sideways  
+ammAnE – Oh lord!
+
+(thinking what danger will befall upon him in that deluge)  
+kAr – dark cloud’s  
+ezhil – having the beauty  
+un – your  
+kOlam – physical beauty  
+kANaluRRu – forcing to see  
+Azhum – becoming immersed (due to fear)  
+kodiyERku – for me who has cruel sin  
+pErvadhu – between one moment and the next  
+kAlam – time duration  
+Or – unparalleled  
+kAr iruL – having deep darkness  
+Uzhi oththu – like a kalpa (a night of brahmA)  
+uLadhu – is.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord who is having an unparalleled and a very tender form, who consumed the great universe as food and is mercifully resting in sideways on the pipal leaf! Your form has the beauty resembling the same of a dark cloud; I am having cruel sins to force you to show such form for me to see and be immersed in it; for me, this time duration between one moment and the next, is like a kalpa which is having deep darkness. Implies [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “your prowess of agaditha gatanA samArthyam (ability to unite contradicting aspects, ability to accomplish impossible tasks) and ability to protect everyone ends up causing more fear in me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *gyAlam pOnagam paRRi* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  consumed the whole of earth without realising “I won’t be able to
+  digest it”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  would think that emperumAn can’t even digest butter.
+- *Or muRRA uruvAgi* – He is so young that when milk spills on one cheek
+  it will be visible in the other cheek. He is in a younger stage than
+  the stage of nursing under mother yaSOdhA. AzhwAr’s heart is not
+  focussing on emperumAn protecting everything during the danger of
+  deluge and his amazing ability to rest on the pipal leaf after
+  consuming the universe; AzhwAr is only looking at his tender nature.
+- *Alam pEr ilai* – There \[under yaSOdhA’s care\] he was at least
+  resting on a cradle, but here he is dangerously resting on a tender
+  pipal leaf.
+- *pEr ilai* – \[other meanings for “*pEr*“\] Moving leaf; blossoming
+  leaf; “*kathanvayam SiSuSSEthE lOkE nASam upAgathE \| SAkAyAm vata
+  vrukshasya pallavEthvithi vismitha: \|\|*” (When the worlds were
+  annihilated, this small child is resting on the tender leaf of a pipal
+  tree. How amazing!). As said in periya thirumozhi 2.10.1 “*iLan
+  thaLiril kaN vaLarndha*” (mercifully resting on a tender leaf), “*Al
+  ilai*” is just for namesake. *pEr ilai* (big leaf) is also explained
+  as viparItha lakshaNA (sarcasm), indicating that it is a small leaf.
+- *anna vasam seyyum* – After consuming the worlds, he is uncomfortably
+  moving around on the leaf \[due to indigestion\]. Whatever he did in
+  mother yaSOdhA’s cradle, he is doing the same here \[causing fear in
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mind that
+  he will fall into the ocean of deluge\]. In the cradle he did as said
+  in periyAzhwAr thirumozhi 1.1.9 “*kidakkil thottil kizhiya
+  udhaiththidum*” (while resting he would kick the cradle to break it).
+  Being very childish to know “this will not digest”, mercifully resting
+  on the small leaf in the ocean of deluge, moving around while being on
+  such small leaf are all causing fear for AzhwAr.
+- *ammAnE* – Oh protector of all! Also,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is fearing
+  because this has not occurred to some anonymous person but for the
+  protector of all.
+- *kAlam …* – As I keep thinking about your loneliness, the duration
+  between one moment and the next feels like the unending dark kalpa
+  (night of brahmA).
+- *un kOlam kAr ezhil kANaluRRu* – AzhwAr is saying “your dark,
+  beautiful form”; alternatively
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “your beauty which resembles that of a cloud”.
+- *kANaluRRu Azhum kodiyERku* – For me, the great sinner who desires to
+  see your beautiful form to perform mangaLASAsanam (wishing for well
+  being), yet not getting to see the same and suffering due to that. The
+  fear in samsAram will be eliminated as one takes refuge of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
+  but I have committed such a great sin that I have this fear \[for
+  emperumAn’s well being\] which will go on eternally without an end.
+  There is no end for the fear of thinking “What will happen to the
+  protector of all?”
+</details>
 </details>
 </details>

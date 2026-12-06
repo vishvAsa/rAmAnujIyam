@@ -1,7 +1,6 @@
 +++
 title = "+०५ मॊय् म्माम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -74,5 +73,79 @@ title = "+०५ मॊय् म्माम्"
 In the last decad, we saw the Āḻvār enjoying the Lord’s immanence in quite a marvellous way. So ecstatic and love-smitten did he become on beholding the Lord’s ‘Vibhūti’, vast and varied, immense and interesting, defying description, that he was thrown into the rapturous state of singing and dancing. One has only to witness a Saint in his moments of rapturous ravishment in union with God, moments when his whole being thrills with love and his eyes swim with the pearls of tears of delight. This also reflects the behaviour of the exalted denizens of the high heavens, who drink deep incessantly from that inexhaustible fountain of bliss, the Lord. No wonder then, Sage Nārada and other celestial bards always dance as they sing, and sing as they dance, in the immediate presence of the Lord, completely swayed by God-love of extraordinary intensity. As a matter of fact, the hands and feet as well as the other limbs, graciously dowered on us by the Lord, can prove their worth only in this way. Naturally, the Āḻvār felt disappointed, rather distressed when he found that, barring a handful, the bulk of the worldlings around was very far from such intoxicating God-love. While he is all praises for the few kindred souls, he is unsparing in his condemnation of the otherwise. This provides the theme of this decad.
 
 In the second decad of this centum, the Āḻvār was in dire distress but the gloom was dispelled by the joy of contemplation of unremitting service unto the Lord at Tiruvēṅkaṭam, the meeting ground of the Celestials and the Earthly men. (3-3). In the fourth decad, the Āḻvār’s joy knew no bounds, as we have just seen. To the superficial observer, such alternating moods of the Āḻvār may seem objectionable in as much as they appear to come into conflict with the general principles laid down for the pursuit of the discipline, known as ‘Bhakti’. Of the seven steps leading to ‘Bhakti’, the first is ‘Viveka’ and the last two are ‘anavasāda [*anavasādaḥ*]’ (non-depression) and ‘anuddharsa [*anuddharsaḥ*]’ (non-elation). The practicians of ‘Bhakti’ are prohibited from getting unduly depressed or unduly elated. These prohibitions, however, apply only to material things of the mundane world under the impact of physical pain and pleasure, commonly experienced by the Souls in bondage. These injunctions cannot contain the ultra-mundane happiness of the Saints and other Godly men resulting from their constant communion with the Lord and joyful contemplation of His wondrous trails and deeds or their grief arising from the aloofness of the worldlings from God-thirst and God-hunger.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-pugazhum/)
+
+**Highlights from [thirukkurukaip pirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+*moymmAm pUmpozhil* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about a) the glories of those who enjoy \[as explained in previous decad\] [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s auspicious qualities such as ASritha vAthsalyam (motherly affection towards his devotees) etc, speaking about such qualities after becoming greatly blissful after enjoying in such manner, entered many towns and dancing in glorification of such names in spite of being laughed at, and enthusiastically dancing around and b) the invalidity of those who don’t engage in such activities.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who enjoyed [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s qualities like those monkey devotees headed by hanumAn entered the madhuvanam \[a garden which was belonging to sugrIva was ransacked in joy by the monkey army after hanumAn spotted sIthA in lankA, while they were heading back to sugrIva to inform about their success\], like [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself mercifully explained the classification of dhEvas (saintly persons) and asuras (demoniac persons) in \[16th chapter of\] SrI bhagavath gIthA and condemned the demoniac people and glorified the saintly people, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too condemns those ignorant ones, those who are inspired by those who are following rituals mechanically without understanding their relationship with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), prideful ones, those who have not heard from many \[authentic\] sources, those who take shelter of emperumAn yet seek out worldly pleasures, demoniac personalities, those who don’t dance/sing on hearing the qualities of emperumAn even from demoniac people and glorifies those who become emotional on just hearing about bhagavAn’s qualities saying that their nature cannot be comprehended. How is it that AzhwAr who is best among saintly persons glorify some and condemn others \[shouldn’t he be neutral\]? SAsthram tells that “one should not be prideful due to enjoying worldly matters and not condemn anyone unless there is particular reason”; while having joy due to engaging in spiritual matters and condemning those who are not engaged spiritually is not contrary to SAsthram, this can be understood from the lives of mukthas (liberated souls) and SrI nAradha bhagavAn and is said to be acceptable.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the fifth decad – after acquiring great taste in the servitude in context of everything being prakAra (form/attribute) of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being delighted highlights the following aspects:
+
+1.  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+    \[who is the recipient of such servitude\] quality of protecting
+    when \[his devotees are\] in danger 2.  his ability to destroy demoniac persons 3.  his saving of those who are suffering 4.  his ability to eliminate the hurdles of one’s desires 5.  the purpose of his incarnations 6.  his extremely enjoyable aspect 7.  his partiality towards his devotees 8.  the simplicity of archAvathAram (deity form) 9.  his being the lord of ubhaya vibhUthi (spiritual and material realm) 10. his being with distinguished forms
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the great taste of servitude by meditating upon these aspects, out of great love; AzhwAr condemns those who do not become related to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and glorifies those who are joyful \[in thinking about bhagavAn\], sing and dance his glories.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+After enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in “*pugazhunalloruvan*“, being joyful out of the great delight acquired by that, condemning those who don’t have that joy and glorifying those who have that is explained in “*moymmAm pUmpozhil*“. Only if one can understand his extreme sorrow which he felt in “*munnIr gyAlam*” after observing the connection with this material realm and the attachment towards worldly matters, one can understand his extreme joy that was acquired after enjoying bhagavAn; when asked “if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is also engaged in bhagavath vishayam and we too are engaged in that, why is he like this \[with extreme joy/sorrow in relation to bhagavAn\] and why are we not like that?”, that is because we only know sorrow/joy in gain and loss of worldly matters which should be hidden from everyone, which in rejected in SAsthram in unison, difficult to acquire, more difficult to retain even if acquired, subsequently will lead to naraka (hell) and cause further damage.
+
+Now, how is [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is devoid of desire/hatred and is the best among saintly persons, subject to sorrow and joy which are rejected in SAsthram? His \[sorrow/joy\] are not the ones that are rejected by SAsthram. His joy is the result of experiencing sarvESvaran who is the abode of all auspicious qualities. His sorrow is due to thinking “such apt [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is lost since time eternal and we are engaged in worldly pleasures”. 
+Though SAsthram rejects kAma (mundane love), it also ordains bhagavath kAma (love for bhagavAn) as said in bruhadhAraNyaka upanishath “*nidhidhyAsithavya:*” (to be constantly meditated upon); Even mukthas (liberated souls) due to experiencing bhagavAn would joyfully say “*aham annam aham annam aham annam*” (I am the food that is enjoyed by bhagavAn (emphasised 3 times)); even nAradha et al would dance and sing in front of bhagavAn as said in mahAbhAratham rAjasUya parvam “… *sarvasamSaya nirmukthO nAradhassarvadharmavith*” (nAradha who has no doubts in any principles and who knows all dharmas (principles) well, happily shook his tree-bark clothes); even thiruvadi (hanumAn) who is the best among renunciates, ordered his monkey army to ransack and enjoy the madhuvanam; he said to them that he will take care of dhadhimuka et al who are safeguarding the garden in SrI rAmAyaNam sundhara kANdam  63.15 “… *ahamAvArayishyAmi yushmAkam paripanthina:*” (I will stop your enemies); when \[sugrIva\] mahArAja was informed that his garden was destroyed \[by the monkey army headed by hanumAn\], sugrIva thought “though the time given to them has lapsed and knowing well that ‘I will punish severely’, they have destroyed my garden; this means they must have seen sIthA and worshipped her” as said in the same SlOkam “*naishAmakruthakruthyAnAm IdhruSassyAdhupakrama:*” (unless they have accomplished their task, they would not dare starting such activity \[of destroying the garden\]), he in turn became very joyful and slapped his tail on the peak of rushyamuka hill. Lucky that there was a garden in between which absorbed the great joy of the monkeys. Otherwise, they would have all patted on the back of princes \[SrI rAma and lakshmaNa\] which would have caused great ache \[there were many many monkey soldiers in the group that had gone in search of sIthA down south\]. If some one who consumes nice betel leaves/nuts cannot control his joy, what to speak of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who fully consumed/enjoyed [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is considered as a nectar for those who unite with him, who is sweeter than the nectar and who is like a sweet kalpa tharu (desire fulfilling tree).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks out of such great bliss acquired from experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), AzhwAr first condemns these following types of people:
+
+1.  first about those who are ignorant in these spiritual matters 2.  those who have knowledge about these matters, yet being interested
+    in other worldly matters 3.  those who are attached to ritualistic personalities/leaders and are
+    saying “during the time of anushtAnams (vEdhic rituals), one cannot
+    engage in bhagavAn’s festivals/celebrations” 4.  those who have knowledge, having learned the principles
+    superficially and saying “both spiritual and ritualistic aspects are
+    the same” 5.  those who consider themselves as Asthika (one who is faithful to
+    SAsthram), yet acting outside the boundary of such SAsthram 6.  those who seek out mundane results which lead to rise of rajas
+    (passion) and thamas (ignorance) 7.  those who worship thAmasa dhEvathAs (demi-gods of ignorant nature)
+
+Though these people may have some good qualities, if they don’t become emotionally charged on thinking about bhagavAn, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) condemns them considering them to be non-existent.
+
+On the other hand, AzhwAr says “even if one is not great by birth \[born in good families etc\], activities, knowledge etc., if one becomes emotionally charged experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), I am his servant”.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-5-1-moymmam-pumpozhil/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-5-2-than-kadal/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-3-malaiyai-eduththu/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-4-vambavazhil-kodhai/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-5-sadhu-sanaththai/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-6-manisarum-marrum/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-7-nirmaiyil-nurruvar/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-8-var-punal/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-9-amarar-thozhappaduvanai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-10-karumamum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-11-thirndha-adiyavar/)
 </details>
 </details>

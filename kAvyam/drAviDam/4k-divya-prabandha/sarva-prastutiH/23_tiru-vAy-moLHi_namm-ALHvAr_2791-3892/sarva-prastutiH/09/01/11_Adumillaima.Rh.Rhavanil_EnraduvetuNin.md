@@ -1,7 +1,6 @@
 +++
 title = "११ आदुमिल्लैमऱ्ऱवनिल् ऎन्रदुवेतुणिन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८३ - ११</summary>
 
 आदुमिल्लैमऱ्ऱवनिल् ऎन्रदुवेतुणिन्दु  
@@ -209,5 +208,105 @@ Are unto him and others of his ilk Masters, since long back.
 \(ii\) It is the Āḻvār’s firm faith in the Supreme Lord, as the ‘Means’ and the ‘End’, that manifested itself as this d cad, where he declares that Lord Kṛṣṇa is all. This robust faith in Him was, in turn, induced by the Lord’s exquisite Form, His sinewy shoulders sporting the lovely tuḷaci garland.
 
 \(iii\) The impeccability of this hymnal has already been stressed upon, in several places. Unlike Rāmāyaṇa and Mahābhārata, which introduce several extraneous matters as well, Tiruvāymoḻi dwells exclusively on the Supreme Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who practice this decad are dear to me” as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said in [SrI bhagavath gIthA 18.70](http://githa.koyil.org/index.php/18-70/) starting with “*adhyEshyathE cha ya imam*” (One who recites the SAsthram which was a conversation about the means for liberation between the two of us, has worshipped me with the gyAna yagya; this is my opinion).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avanil – other than him  
+maRRu – any other  
+Adhum – an entity who is prApya (goal) or prApaka (means)  
+illai – not there;  
+enRadhuvE – only this  
+thuNindhu – faithfully  
+thAdhusEr – decorated with garland  
+thOL – having divine shoulders and being perfectly enjoyable due to that  
+kaNNanai – krishNa who is obedient towards his devotees  
+kurugUrch chatakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sonna – mercifully spoken  
+thIdhu – defect in poem or its meanings  
+ilAdha – not having  
+oN – having many good qualities  
+thamizhgaL – in dhrAmida (thamizh)  
+ivai AyiraththuL – among the thousand pAsurams  
+ip paththum – this decad  
+Odha valla – able to recite  
+pirAkkaL – benefactors  
+paNdE – starting with the time of accepting body to recite these pAsurams  
+nammai – for us  
+AL udaiyArgaL – lords.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With faith in “There is no other entity who is prApya (goal) or prApaka (means) other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully spoke this decad among the thosand thamizh pAsurams which are not having any defect in poem or its meanings and are having many good qualities, on krishNa whose divine shoulders are decorated with garland and are perfectly enjoyable due to that and who is obedient towards his devotees; those benefactors who are able to recite this decad are the lords for us starting with the time of accepting body to recite these pAsurams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Adhum illai maRRu avanil enRu adhuvE thuNindhu* – Being faithful that
+  there is no prApyam and prApakam other than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+When asked “Who gave such faith to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)?”, AzhwAr says “Could that be anything other than his divine shoulders and the garland which decorates them?”
+
+- *thAdhu sEr …* – It is his beauty which made AzhwAr become firmly
+  faithful.
+- *thIdhu ilAdha …* – Being without any discussion other than the actual
+  subject matter.
+- *oN thamizhgaL* – The poems which fully reveal the underlying
+  meanings. Also expalined as being without any fault and with many good
+  qualities.
+- *Odha valla pirAkkaL* – Those benefactors who can recite/practice this
+  decad. The inferior nature of this samsAram and ISvara being prApya
+  and prApaka are explained in this decad; by meditating upon these, one
+  will give up bad path and start pursuing the good path. They cannot do
+  any greater favour than this for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *nammai AL udaiyArgaL paNdE* – Even if they become qualified to recite
+  this in a particular birth, they will be our lord from previous times.
+  \[Alternative explanation\] As said in [SrI bhagavath gIthA
+  18.70](http://githa.koyil.org/index.php/18-70/) “*adhyEshyathE*”
+  (recites), from the time one becomes qualified to recite this decad,
+  he will be my lord.
+</details>
 </details>
 </details>

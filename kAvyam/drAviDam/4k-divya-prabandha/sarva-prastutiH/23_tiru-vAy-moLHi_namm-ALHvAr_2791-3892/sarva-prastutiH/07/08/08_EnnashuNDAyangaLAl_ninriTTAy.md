@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नशुण्डायङ्गळाल् निन्रिट्टाय्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३७ - ०८</summary>
 
 ऎन्नशुण्डायङ्गळाल् निन्रिट्टाय्? ऎन्नैयाळुं कण्णा\!  
@@ -157,5 +156,103 @@ And You also pervade them all, in and out, oh, what a power!
 \(i\) The Lord’s sports are many and inscrutable. Even the wisest and the most exalted can hardly plumb the depths of His mysteries, His disposition and dispensation.
 
 \(ii\) The Vedas proclaim that the Lord’s immanence is full and complete, in and out, even inside the minutest object of sub-atomic size, which, of course, baffles intellectual comprehension.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How amazing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) creates all the universes, pervades inside and outside and controls everything, and yet he is difficult to comprehend!”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enna suNdAyangaLAl – with what selfish, sportive activities  
+enganE – in what manner  
+ninRittAy – you remain  
+en kaNNA – oh krishNa who is obedient towards me!  
+innadhuOr – this  
+thanmaiyai – having particular nature  
+enRu – as  
+unnai – you who are inconceivable  
+yAvarkkum – even for the most intelligent persons  
+thERRa – to determine  
+ariyai – and difficult to know;  
+munniya – being without a beginning and continuously flowing  
+mU ulagum – three types of worlds such as kruthaka, akruthaka and kruthAkruthaka  
+avaiyAy – being antharyAmi for them  
+avaRRai – those  
+padaiththu – create  
+pinnum – further  
+uL – pervading inside as antharyAmi  
+puRam – pervading outside as the support  
+Ay – you are having;  
+ivai – these  
+enna – what  
+iyaRkaigaL – nature of acts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who is obedient towards me!  With what kind of selfish, sportive activities you remain! You are inconceivable to determine saying “you are of this particular nature” even for the most intelligent persons, and are difficult to know. Being the antharyAmi of the three types of worlds such as kruthaka, akruthaka and kruthAkruthaka, which are without a beginning and continuously flowing, you created them, and further pervaded them inside as antharyAmi and outside as the support; of what nature are these acts?
+
+Note: kruthaka \[The bottom seven layers of the universe – athala to pAthAla and the three middle layers – bhUr lOka, bhuva lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers of the universe – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift to higher layers at that time\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enna …* – Oh krishNa who has enslaved me! What \[amazing\] activities
+  are you having!
+- *innadhOr …* – You remain as the cause for everything, and cannot be
+  estimated to be of particular nature, even by the most intelligent
+  persons; as said in “*brahmApi na vEththi alpam prayathnatha:*” (Even
+  brahmA  does not know a little bit about sarvESvaran even after trying
+  hard).
+- *munniya mU ulagum avaiyAy* – Being the controller for the three
+  worlds which are continuously existing since time immemorial \[and
+  being ancient due to that\].  The term ‘three worlds’ would refer to
+  three types of chEthanas \[badhdha (bound), muktha (liberated), nithya
+  (eternally free)\] or three types of worlds \[kruthaka, akruthaka and
+  kruthAkruthaka\].
+- *avaRRaip padaiththu* – When it is in the context of wealth
+  \[worlds\], it means creating them; when it is in the context of
+  chEthanas, it means bestowing them knowledge.
+- *pinnum uLLAy puRaththAy* – Oh one who pervades as said in nArAyaNa
+  sUktham “*anthar bahiScha*” (pervading inside and outside).
+- *ivai enna iyaRkaigaLE* – You have them as your sport, and for us they
+  remain amazing.
+</details>
 </details>
 </details>

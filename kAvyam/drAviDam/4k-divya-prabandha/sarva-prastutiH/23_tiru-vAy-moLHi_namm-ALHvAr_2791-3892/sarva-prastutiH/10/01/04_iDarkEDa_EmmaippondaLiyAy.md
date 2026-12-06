@@ -1,7 +1,6 @@
 +++
 title = "०४ इडर्कॆड ऎम्मैप्पोन्दळियाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८६ - ०४</summary>
 
 इडर्कॆड ऎम्मैप्पोन्दळियाय् ऎन्रॆन्रेत्ति  
@@ -157,5 +156,171 @@ And our ills and evils cure.”
 \(i\) The Āḻvār invites the devout to come and worship the Lord, so easily accessible at Tirumōkūr and get rid of their miseries, *in toto*.
 
 \(ii\) The sages and Celestials approach the Lord, whenever they are brought up against difficulties, and seek relief through Him; the Āḻvār too seeks succour from the Lord and yet, he stands on a different footing from others, in that he seeks not personal gains but eternal service unto the Lord, in keeping with his essential nature of being His exclusive vassal. The Sages of Daṇḍakāraṇya exhibited their emaciated bodies, tormented by the Rākṣasas stalking the forest, to Śrī Rāma and sought from Him. mere restoration of their bodily comforts. In dire contrast to this, Saint Nammāḻvār prayed unto the Lord, right in the opening song of ‘Tiruviruttam’, the first of his four hymnals, to cut out altogether this bedevilled body of hit, full of dirt and disorderly conduct.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is inviting SrIvaishNavas saying “Come, let us surrender unto emperumAn in thirumOgUr to have all our sorrows eliminated”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+idar keda – “to have the sorrows caused by enemies, eliminated  
+pOndhu – mercifully arriving here  
+emmai – us  
+aLiyAy – protect us”  
+enRu enRu – saying repeatedly revealing the weakness  
+Eththi – praising him
+
+(with that)  
+sudar koL – having great radiance  
+sOdhiyai – very luminous divine form  
+dhEvarum – dhEvas who consider themselves to be lords  
+munivarum – sages (who perform penance as seekers of wealth)  
+thodara – to follow and surrender  
+padar koL – having expansion due to being in contact with him  
+pAmbu aNai – on the divine serpent mattress which has softness, coolness, fragrance fitting the nature of the serpent species  
+paLLi koLvAn – one who is mercifully reclining, his  
+thirumOgUr – in thirumOgUr  
+idar – (our) sorrows which are impossible to be removed  
+keda – to rid of  
+thoNdIr – Oh you who have desire to surrender unto him  
+adi – his divine feet  
+paravudhum – let us praise;  
+vammin – please do come!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is having greatly radiant luminous form, who is mercifully reclining on the divine serpent mattress which has softness, coolness, fragrance fitting the nature of the serpent species, which is having expansion due to being in contact with him, is followed, surrendered and repeatedly praised by dhEvas who consider themselves to be lords and sages, by saying “Protect us by arriving here to eliminate all the sorrows caused by enemies”. Such emperumAn is in thirumOgUr now. Please do come! Oh you who have desire to surrender unto him! Let us praise his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *idar keda …* – The words of those who consider themselves as lords
+  (dhEvas) and sages who can both inflict their curse and bestow
+  blessing are as in “*emmai idar keda pOndhu aLiyAy*” (bless us to have
+  our sorrows eliminated). To have the sorrows mentioned in [sthOthra
+  rathnam
+  13](https://divyaprabandham.koyil.org/index.php/2016/12/sthothra-rathnam-13/)
+  “*vEdhApahAra …*” (stealing of vEdhas), to be eliminated.
+- *emmai* – Those who previously considered themselves to be, as said in
+  [SrI bhagavath gIthA 16-14](http://githa.koyil.org/index.php/16-14/)
+  ‘*ISvarOham’* (I am the controller), when afflicted with dangers, will
+  present their emptiness as said in SrI rAmAyaNam AraNya kANdam 6.16
+  “*Ehi paSya SarIrANi*” (Look at our bodies).
+- *pOndhu aLiyAy* – They (AzhwArs) will tell him that he should descend
+  and protect them. Those \[dhEvas\] who were previously ignoring, when
+  met with danger, will ask him “why are you resting, while we are
+  suffering here?” just as one would question the village chief.
+- *enRu enRu Eththi thodara* –  To continuously praise him and
+  forcefully surrender unto him due to their dangerous situation.
+- *sudar koL sOdhiyai* – emperumAn is appearing radiant thinking “at
+  least, they come to me when they are in danger”. Another explanation –
+  due to his distinguished beauty, he should be pursued for his beauty
+  alone, but he is only considered as the eliminator of hurdles.
+- *dhEvarum munivarum thodara* – dhEvas and rishis. Those who remain
+  “*ISvarOham*” and those who pursue wealth.
+- *padar koL pAmbaNaip paLLi koLvAn* – One who accepts the service of
+  ananyaprayOjanars (those who expect nothing but kainkaryam) is
+  mercifully resting in kshIrAbdhi (milky ocean) for the sake of
+  prayOjanAntharaparars (those who seek other benefits)!
+- *padar koL pAmbu* – thiruvananthAzhwAn (AdhiSEsha) who expands by the
+  touch of emperumAn.
+- *paLLi koLvAn* – thiruvananthAzhwAn is capable of making the sarvagya
+  (omniscient lord) becoming captivated by sleep due to coming in
+  contact with him.
+- *thirumOgUr* – He mercifully stood in thirumOgUr to be easily
+  approachable for us as well just as he remained easily approachable
+  for dhEvas (in kshIrAbdhi).
+- *idar keda adi paravudhum* – Let us surrender unto his divine feet to
+  have all our sorrows eliminated.
+- *thoNdIr vamminE* – All those who are sagOthris (sharing the same
+  gOthram of prapanna kulam (the clan of servitors)) should gather
+  around.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is inviting SrIvaishNavas saying “Come, let us surrender unto emperumAn in thirumOgUr to have all our sorrows eliminated”.
+
+*idar keda emmaip pOndhaLiyAy enRenREththich*  
+*chudar koL sOdhiyaith thEvarum munivarum thodarap*  
+*padar koL pAmbaNaip paLLi koLvAn thirumOgUr*  
+*idar keda adi paravudhum thoNdIr! vamminE*
+
+emperumAn who is having greatly radiant luminous form, who is mercifully reclining on the divine serpent mattress which has softness, coolness, fragrance fitting the nature of the serpent species, which is having expansion due to being in contact with him, is followed, surrendered and repeatedly praised by dhEvas who consider themselves to be lords and sages, by saying “Protect us by arriving here to eliminate all the sorrows caused by enemies”. Such emperumAn is in thirumOgUr now. Please do come! Oh you who have desire to surrender unto him! Let us praise his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। रुसियैयुडैय पागवदर्गळैप् पार्त्तु, उलगत्तै रक्षिप्पदऱ्काग तिरुप्पाऱ्कडलिल् पळ्ळिगॊण्डिरुप्पवऩुडैय तिरुवडिगळै अडैवोम् वारुङ्गळ् ऎऩ्ऱु अऴैत्तरुळुगिऱार्।
+
+*इडर् कॆड ऎम्मैप् पोन्दळियाय् ऎऩ्ऱॆऩ्ऱेत्तिच्*  
+*चुडर् कॊळ् सोदियैत् तेवरुम् मुऩिवरुम् तॊडरप्*  
+*पडर् कॊळ् पाम्बणैप् पळ्ळि कॊळ्वाऩ् तिरुमोगूर्*  
+*इडर् कॆड अडि परवुदुम् तॊण्डीर्! वम्मिऩे*
+
+ऎम्बॆरुमाऩुडैय तिरुवडिगळिल् आसैयुडैयवर्गळे! “तुक्कम् तीरुम्बडि ऎऴुन्दरुळि ऎङ्गळैक् काक्क वेण्डुम् ” ऎऩ्ऱु पलमुऱै तळर्त्ति तॆरियुम्बडिक् कॊण्डाडि, अदऩाल् पॆरिय ऒळियै उडैय सोदिमयमाऩ तिरुमेऩियै तेवर्गळुम्, मुऩिवर्गळुम् वन्दडैवदऱ्काग ऎम्बॆरुमाऩ् स्पर्सत्ताले विरिन्द पडत्तैयुडैय आदिसेषप् पडुक्कैयिले पळ्ळिगॊण्डरुळुबवऩुडैय तिरुमोगूरिले नम् तुक्कम् तीरुम्बडि अवऩ् तिरुवडिगळैक् कॊण्डाडुवोम्। वारुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम् :  
+आळ्वाररु श्रीवैष्णवरन्नु आमंत्रिसुत्ता हेळुत्तारॆ, “ बन्नि, नावु नम्म कळवळगळन्नु तॊडॆदु हाकलु तिरुमोगूरिन ऎंपॆरुमानरिगॆ शरणागतरागोण”.  
+  
+***इडर्‌कॆड ऎम्मै प्पोन्दळियाय् ऎन्‍ऱॆन्‍ऱेत्ति,  
+शुडर्‌कॊळ् शोदियै त्तेवरुम् मुनिवरुम् तॊडर,  
+पडर्‌कॊळ् पाम्बणै प्पळ्ळिकॊळ्वान् तिरुमोगूर्,  
+इडर्‌कॆड अडि परवुदुम् तॊण्डीर् वम्मिने ॥***  
+  
+श्रेष्ठवाद हॊळॆयुव प्रकाशद रूपवन्नु हॊंदिरुव ऎंपॆरुमानरु करुणॆयिंद दिव्य सर्पद मेलॆ शयनिसिद्दारॆ. आ सर्पवु मृदुवागि, तंपागि, सुगंधितवागि हावुगळ जातिय स्वभावक्कॆ तक्कवनागिदॆ. अदु ऎंपॆरुमानर स्पर्शक्कॆ तागि अवर गुणवाद विस्तारतॆयन्नु हॊंदिदॆ. तम्मन्ने स्वामियॆंदू, मुनिगळॆंदु तिळिदिरुव देवतॆगळु ऎंपॆरुमानरन्नु निरंतरवागि हिंबालिसि, शरणागतरागि, पदेपदे हॊगळि हेळुत्तारॆ, “वैरिगळिंद परिणमिसिद दुःखगळन्नु तॊडॆदु हाकि ई दिव्यक्षेत्रक्कॆ बंदु नम्मन्नु रक्षिसु. “ ऎंदु. अंतह ऎंपॆरुमानरु ईग तिरुमोगूर् नल्लिद्दारॆ. ओह्! शरणागतरागलु इच्छॆयुळ्ळवरे ! बन्नि, अवन दिव्य पादगळन्नु हॊगळि कॊंडाडोण.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- ** “रंडि, मन दुःखालन्नी तॊलगिपोयेला तिरुमोगूर्लो कॊलुवै उन्न भगवानुडिकि शरणागति चेद्दां”,  अनि आळ्वारु श्री वैष्णवुलनु आह्वानिस्तुन्नारु.
+
+इडर्‌ कॆड ऎम्मै प्पोंदळियाय्‌ ऎन्ऱॆन्ऱेत्ति  
+शुडर्‌ कॊळ्‌ शोदियै तेवरुं मुनिवरुं तॊडर  
+पडर्‌ कॊळ्‌ पांबणै पळ्ळि कॊळ्वान्‌ तिरुमोगूर्‌  
+इडर्‌ कॆड अडि परवुदुं तॊंडीर्‌! वम्मिने
+
+भगवानुडि स्पर्श संबंधं उन्नंदुन आ सर्पमु मरिंत विशालमुगा विस्तरिंचि, दिव्य सर्प जातिकि चॆंदिन वाटिला दिव्य सुवासनलु वॆदजल्लुतू, शीतलमैन, मृदुवैन  दिव्य सर्प शय्यपै कृपतो शयनिंचि उन्न भगवानुडु, प्रकाशवंतमैन स्वरूपमु, दिव्य तेजस्सुनि कलिगि उन्नाडु.  तमनु तामु देवतलमु अनि पॊगुडुकुंटू उन्न देवतलु मरियु ऋषुलु ई दिव्य स्वरूपान्नि अनुसरिस्तू, “शत्रु बाधलनु तॊलगिंचमनि निन्नु आश्रयिंचिन मम्मल्नि रक्षिंचुमु” अनि पदे पदे शरणागति चेशारु. आटुवंटि भगवानुडु इप्पुडु तिरुमोगूर् निवासुडु. अतडिकि शरणागति चेयालनि कोरुकुनेवाळ्ळारा! दयचेसि रंडि! आतडि दिव्य चरणालनु स्तुतिद्दां.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ मणित्तडत्तडिमलर्क्कण्गळ् पवळच्चॆव्वाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७९१ - ०९</summary>
 
 मणित्तडत्तडिमलर्क्कण्गळ् पवळच्चॆव्वाय्  
@@ -166,5 +165,153 @@ J510
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that Tirumōkūr, the safe haven, is near at hand. It is a lovely place with a beautiful setting and there dwells the Lord Whose pair of feet are like unto a cool tank, lovely and limpid, Whose eyes are like the red lotus in fresh bloom, and lips are coral red, Whose sinewy shoulders bespeak His enormous strength that can smash to smithereens the Rākṣasa hordes, antagonising Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about his own benefit of reaching thirumOgUr which is his protection.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNith thadaththu – (cool) like a clean pond  
+adi – divine feet  
+malar – like a blossomed lotus flower  
+kaNgaL – divine eyes  
+pavaLam sevvAy – one who is having reddish coral like divine lips  
+aNikkoL – deserving to be decorated with all ornaments  
+nAl – four kinds of  
+thadam – huge  
+thOL – one who is having divine shoulders  
+dheyvam – one who is having a divine form
+
+(not having to seek another protector for this beauty)  
+asurarai – demoniac persons  
+enRum – at all times  
+thuNikkum – severs  
+val arattan – very prideful, strong one
+
+(to be enjoyable for his devotees after eliminating their fears)  
+uRai – eternal abode  
+pozhil – having (enjoyable) garden  
+thirumOgUr – thirumOgUr  
+nammudai – our  
+nal araN – abode of distinguished protection  
+naNiththu – is in very close proximity;  
+nAm – we (who are alone in seeking companion)  
+adaindhanam – we have reached.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kALamEgam emperumAn is having a divine form with clean pond like divine feet, blossomed lotus flower like divine eyes, reddish coral like divine lips and is having four huge, divine shoulders which deserve to be decorated with all ornaments. He, who is a very prideful, strong and always severs the demoniac persons, is having thirumOgUr which is having enjoyable garden, as his eternal abode, Such thirumOgUr, which is our abode of distinguished protection is in very close proximity; we have reached here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *maNith thadaththu adi* – His divine feet resemble a clean pond.
+  Rejuvenating divine feet.
+- *malark kaNgaL* – The divine eyes resemble a flower blossomed in such
+  pond.
+- *pavaLach chevvAy* – The celestial lord who has coral like reddish
+  divine lips and four huge divine shoulders which appear like their own
+  ornaments. When we travel along with him in his company, his
+  rejuvenating form, his smile, glance etc which reveal his joy, his
+  divine shoulders, which give shade, where we can take shelter and
+  remain fearlessly as if we are inside a stone fort. He always travels
+  with the desire for victory; he will always be having his hand in the
+  weapon thinking “what hurdle we may face enroute?”
+- *asurarai enRum thuNikkum val arattan* – Very prideful/strong person
+  who always severs the demoniac persons.
+- *uRai pozhil thirumOgUr* – thirumOgUr, the abode which has garden and
+  where he eternally resides. Just as saying “The den where the lion
+  dwells”.
+- *naNiththu* – We have reached – it is very close.
+- *nammudai nal araN* – The abode which gives us protection.
+- *nAm adaindhanamE* – We, who are seeking protection, have reached.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about his own benefit of reaching thirumOgUr which is his protection.
+
+*maNiththadaththadi malark kaNgaL pavaLach chevvAy*  
+*aNikkoL nAl thadandhOL dheyvam asurarai enRum*  
+*thuNikkum vallarattan uRai pozhil thirumOgUr*  
+*naNiththu nammudai nallaraN nAm adaindhanamE*
+
+kALamEgam emperumAn is having a divine form with clean pond like divine feet, blossomed lotus flower like divine eyes, reddish coral like divine lips and is having four huge, divine shoulders which deserve to be decorated with all ornaments. He, who is a very prideful, strong and always severs the demoniac persons, is having thirumOgUr which is having enjoyable garden, as his eternal abode, Such thirumOgUr, which is our abode of distinguished protection is in very close proximity; we have reached here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। उयर्न्द अवयङ्गळुडऩ् इरुक्कुम् ऎम्बॆरुमाऩ् वाऴुम् तिरुमोगूरै नमक्कु रक्षगमाग अडैन्दोम् ऎऩ्ऱु आऩन्दप्पडुगिऱार्।
+
+*मणित्तडत्तडि मलर्क् कण्गळ् पवळच् चॆव्वाय्*  
+*अणिक्कॊळ् नाल् तडन्दोळ् तॆय्वम् असुररै ऎऩ्ऩुम्*  
+*तुणिक्कुम् वल्लरट्टऩ् उऱै पॊऴिल् तिरुमोगूर्*  
+*नणित्तु नम्मुडै नल्लरण् नाम् अडैन्दऩमे*
+
+तॆळिन्द तडागम्बोले तिरुवडिगळैयुम् मलर्न्द तामरैबोले इरुक्किऱ तिरुक्कण्गळैयुम् पवळम्बोले सिवन्द तिरुवदरत्तैयुम् उडैयवऩाय्, ऎल्ला आबरणङ्गळालुम् अलङ्गरिक्कप्पट्ट नाऩ्गु पॆरिय तिरुत्तोळ्गळैयुडैय तिव्य तिरुमेऩियैयुडैयवऩाय्, असुरर्गळै ऎप्पॊऴुदुम् अऴिक्कुम् पॆरिय पलत्तैयुडैयवऩ् निरन्दरमाग वाऴुमिडमाय् पॊऴिलैयुडैय तिरुमोगूरागिऱ नम्मुडैय सिऱन्द रक्षगमाऩ तेसमाऩदु अरुगिले वन्ददु। नाम् अदै अडैन्दोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम्-  
+आळ्वाररु तम्म रक्षणॆगागि तिरुमोगूरिगॆ बंदिद्दरिंद आद प्रयोजनवन्नु इल्लि हेळिद्दारॆ.  
+  
+***मणि त्तडत्तडि मलर् कण्‍गळ् पवळ च्चॆव्वाय्,  
+अणिक्कॊळ् नाल् तडन्दोळ् दॆय्‍वम् अशुररै ऎन्‍ऱुम्,  
+तुणिक्कुम् वल्लरट्टन् उऱै पॊऴिल् तिरुमोगूर्,  
+नणित्तु नम्मुडै नल्लरण् नाम् अडैन्दनमे ॥  ***
+  
+काळमेग ऎंपॆरुमानर दिव्य रूपवु स्वच्छवाद नीरिन कॊळदंतिरुव. दिव्य पादगळन्नु हॊंदिद्दारॆ. ईग ताने अरळिरुव हॊस तावरॆय हूविनंतह दिव्य कण्णुगळिवॆ. कॆंपाद हवळदंतिरुव दिव्य तुटिगळु , नाल्कु दॊड्ड दिव्य तोळुगळु, अवुगळन्नु ऎल्ला रीतिय आभरणगळन्नु हाकि अलंकरिसलु योग्यवागिदॆ. अवरु बहळ हॆम्मॆयिंद, बलशालियागिद्दु, राक्षसरन्नु कत्तरिसुवरु. अंतह ऎंपॆरुमानरु आनंदमयवाद तोटगळन्नु हॊंदिरुव तिरुमोगूरिनल्लि शाश्वतवागि नॆलॆसिद्दारॆ. अंतह तिरुमोगूर् विशिष्टवाद रक्षणॆयन्नु नीडुव नॆलॆयागिद्दु, ईग बहळ हत्तिरदल्लिदॆ. नावु इल्लिगॆ बंदु तलुपिद्देवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** तन रक्षण कॊरकै तिरुमोगूर्कि चेरुकुन्न तरुवात तनकि कलिगिन प्रयोजनं गुरिंचि आळ्वारु तॆलुपुतुन्नारु.
+
+मणित्तड त्तडि मलर्कण्गळ्‌ पवळ च्चॆव्वाय्  
+अणिक्कॊळ्‌ नाल्‌ तडंदोळ्‌ तॆय्वं अशुररै ऎन्ऱुं  
+तुणिक्कुं वल्लरट्टन्‌ उऱै पॊळिल्‌ तिरुमोगूर्‌  
+नणित्तु नम्मुडै नल्लरण्‌ नां अडैंदनमे
+
+परिशुद्दमैन सरस्सु वंटि दिव्य पादालु, विकसिंचिन तामर पुष्पमुल वंटि दिव्य नेत्रालु, ऎर्रटि पगडमु वंटि दिव्य अधरमुलु, समस्थ आभरणालतो अलंकरिंचबडटानिकि अर्हतगल चतुर्भुजालु कलिगि उन्नवाडु काळमेघ ऎंबॆरुमानुडु. ऎल्लप्पुडू राक्षसुलनु चील्चि छेदिंगल  अति बलवंतुडु, गर्विंचदगिनवाडु, आह्लादकरमैन तिरुमोगूर्लो नित्य निवासुडै उन्नाडु. अटुवंटि विशिष्ट रक्षण निवासमैन तिरुमोगूर् अति दग्गर्लो उंदि; मनमु अक्कडिकि चेरुकुन्नामु.
+</details>
 </details>
 </details>

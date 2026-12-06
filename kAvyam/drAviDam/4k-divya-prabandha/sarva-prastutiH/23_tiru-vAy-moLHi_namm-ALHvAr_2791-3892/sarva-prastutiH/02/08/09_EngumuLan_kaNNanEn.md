@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎङ्गुमुळन् कण्णनॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९८८ - ०९</summary>
 
 ऎङ्गुम्मुळऩ्कण्ण ऩॆऩ्ऱमगऩैक्काय्न्दु,  
@@ -205,5 +204,133 @@ Indeed, my Naraciṅka’s glory is beyond deliberation.
 \(i\) In the preceding Song, the Lord’s immanence was referred to. Perhaps, it didn’t carry conviction with quite a few persons who doubted whether the Lord could pervade all over, in and out. This song is evidently addressed to those persons, warning them not to follow in the foot-steps of Hiraṇya and come to grief.
 
 \(ii\) Hiraṇya slapped, with his own hand, a pillar built under his own supervision. There was, therefore, hardly any question of magic or sleight of hand which produced the furious Narasiṅga, right from the bosom of that very pillar, from the very spot on which Hiraṇya slapped that very moment. The points to be pondered over in this context are: Had the Lord not appeared from the crucial spot tapped by Hiraṇya or if His appearance had been delayed by even a split second, His immanence at all places and at all times would be open to question. His omnipresence having been established, His omnipotence needs to be demonstrated. If it is said that Narasiṅga was born, He was not born in the generally accepted sense of impregnation, birth, growth and all that. He jumped out of the ripped-open pillar, as a full- grown adult, a peculiar combination of Man and Lion, more than a match for the formidable Hiraṇya. Strange indeed were the boons conferred on Hiraṇya by Brahmā—the devil was not to meet with death at the hands of a male, female or a hermophrodite, neither by Gods nor by man or beast or any of the five elements, neither by day nor by night, neither in space nor on the ground, neither inside the house nor outside, so on and so forth. The Strange Visitor who sprang forth engaged Hiraṇya, in a *hand to hand fight*, dragged him on to the *door-step*, laid him on His *lap* and tore open his bowels with the *finger nails* (spear-like claws), at *dusk*. Hiraṇya, the seemingly impregnable fortress, armed in a thousand and one ways against every conceivable source of danger, crashed, at long last, before the superior might of the Omnipotent Lord. The words in italics, as above, will show that none of the boons granted to Hiraṇya was violated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “it is impossible to comprehend the greatness of SrI narasimha, who appeared instantaneously on request of SrI prahlAdhAzhwAn to prove his all-pervasive nature even to convince those who don’t believe that”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that his mingling freely with his devotees is difficult to comprehend.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. When asked “What you are saying is inconclusive. How can the same object pervade many objects without losing any of its aspects? Is it possible?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh losers! You will also suffer the same fate as hiraNyakaSipu who did not accept emperumAn’s omnipresence”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNan – as said in “*sarvam vyApya sthitha:*” (everywhere pervaded and well situated), sarvESvaran who is the controller of all  
+engum – everywhere  
+uLan – one who is present  
+enRa – thus said  
+maganai – son  
+kAyndhu – shunned or showing anger  
+ingu – here  
+illai – not present  
+enRu – saying so  
+thUN – pillar (which was declared by himself as the place devoid of emperumAn)  
+iraNiyan – hiraNya kaSipu  
+pudaippa – hit  
+angu – in that pillar itself  
+appozhudhE – instantaneously  
+avan – hiraNya kaSipu  
+vIya – to be destroyed  
+thOnRiya – presented his form  
+en – my  
+singam – half human and half lion form  
+pirAn – great saviour’s  
+perumai – greatness (of being partial towards his devotees)  
+ArAyum – analysing (through the heart)  
+sIrmaiththE – is it of that nature?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+hiraNya kaSipu showed his anger on his son SrI prahlAdhAzhwAn who said sarvESvran who is the controller of all is present everywhere as said in “*sarvam vyApya sthitha:*” (everywhere pervaded and well situated), saying “He is not here” and hit the pillar (which was declared by himself as the place devoid of emperumAn); emperumAn appeared in that pillar itself instantaneously in a half human and half lion form; Is the greatness  (of being partial towards his devotees) of such narasimhan emperumAn who is a great saviour of the nature that it can be analysed and understood?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *engum uLan kaNNan* – This is the mistake he committed; he said
+  “*sarvESvaran is omnipresent*“. He simply repeated the words of
+  krishNa himself. bhagavath gIthA 9.4 “*mayA thathamidham sarvam* …”
+  (this universe is pervaded by me). bhagavath gIthA 10.39 “*na
+  thadhasthi vinA yath syAnmayA*” (whatever exists, it does not exist
+  without me).
+- *enRa maganaik kAyndhu* – Even if an enemy utters these words, one
+  should fall at the enemy’s feet too (due to the great meaning of the
+  words); considering the relationship (his own son), he should only
+  praise his son for uttering such wise words; even considering the age
+  too, he should praise due to a young boy saying such wise words;
+  nampiLLai explains this using periya thirumozhi 2.3.8 pAsuram. As it
+  is school-going age as said in “*paLLiyil Odhi vandha*” (learning in
+  school), whatever recited will be praiseworthy. Further, “*than
+  siRuvan*” (his own son) – since he is his own progeny, his words
+  should be dear to him. More over,”*vAyil Or Ayira nAmam*” (1000 names
+  in his mouth) – what he said is the divine name of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  “*oLLiyavAgip pOdha*” (recited in a sweet manner) – even if the words
+  are not worthy, since they are said sweetly, they should be praised.
+  “*Angu adhanukku onRum Or poRuppilanAgi*” (unable to bear those words,
+  right there) – this is called asahyApachAram (offense without any
+  specific reason). “*piLLaiyaich chIRi*” – he disowned his own son
+  citing the recital of divine names as the only reason. But
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) proclaims
+  such prahlAdhAzhwAn as \[his own\] “piLLai” (magan – son).
+- *maganaik kAyndhu* – Though his own son, because of recital of divine
+  names of emperumAn, he showed his anger towards prahlAdhAzhwAn.
+- *ingu …* – He pats the nearby pillar and says “if he is everywhere, he
+  should not be absent here” and hits it. As said in periyAzhwAr
+  thirumozhi 1.7.9 “*aLandhitta thUNai avan thatta*” (he hit the pillar
+  that was built by himself) – since it was built directly under his
+  supervision, one cannot say that “narasimha was placed inside pillar
+  previously while constructing the pillar”. “*avan thatta*” (he himself
+  hit the pillar) – if some one else hit the pillar, one may say “the
+  one who hit the pillar hid the narasimhan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  his hand and sneaked him inside the pillar before breaking it”.
+- *angu appozhudhE* – inside the pillar itself, in the same place.
+  instantaneously – right when prahlAdhAzhwAn vowed the presence of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  everywhere.
+- *avan vIyath thOnRiya* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  appeared fiercely such that his appearance itself will kill hiraNya
+  kaSipu (due to the fearsome appearance). Seeing narasimha emperumAn’s
+  roar, angrily folded tongue on top of the lip, reddish angry eyes,
+  raised eyebrows, hiraNya kaSipu melted like a roasted pig since he is
+  gold (hiraNya means gold which melts in heat).
+- *en singap pirAn perumai* – Can the supremacy of
+  narasimha [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who favoured his devotees, be analysed by someone now?
+</details>
 </details>
 </details>

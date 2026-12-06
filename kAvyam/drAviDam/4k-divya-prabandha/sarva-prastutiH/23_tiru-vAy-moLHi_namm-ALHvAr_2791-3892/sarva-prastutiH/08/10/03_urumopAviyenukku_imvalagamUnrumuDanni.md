@@ -1,7 +1,6 @@
 +++
 title = "०३ उरुमोपावियेनुक्कु इम्वलगमून्रुमुडन्निरैय"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६४ - ०३</summary>
 
 उरुमोपावियेनुक्कु इम्वलगमून्रुमुडन्निरैय  
@@ -183,5 +182,202 @@ On anything but unremitting service unto them?
 \(i\) Having abjured wealth and ‘Kaivalya Mokṣa’ in the two preceding songs, the Āḻvār now asserts that even service unto the Supreme Lord has to be given the go-by, overwhelmed, as he is, by service unto the ‘*little-big*’ men (as in the original text), over here, which is virtually an enlargement of service unto God. The ‘little-big men’, an apparent contradiction in terms, refers to the great apostles of profound knowledge but with frail bodies, who move about, in this harrowing world, and propagate the gospel of God-love. Here is an interesting anecdote, in elucidation of this extraordinary phrase. When Kūratāḻvāṉ was reciting this stanza within the hearing of his son Parāśara Bhaṭṭar, the latter, a mere boy, was curious to know how the diametrically opposite qualities of littleness and bigness could inhere in one and the same individual. When the young lad sought of his erudite father, clarification in this regard, the latter appreciated the query but expressed his inability to illustrate the position in the light of the Vedic truths, which could not be inculcated in the boy, at that stage, when he had not yet had the spiritual initiation through ‘upanayana’, the sacred investiture ceremony. The learned father, however, found it handy to bring home to the boy the import of the expression in question through concrete examples of the great devotees, profound scholars like Ciriyāccāṉ, Mutaliyāṇṭāṉ, Empār Aruḷāḷapperumāḷ Emperumāṉār etc., possessing frail bodies.
 
 \(ii\) It might be recalled that the Āḻvār was earlier under the irresistible spell cast by the enthralling beauty of Lord Vāmanā but now he switches on to the service of the devotees subjugated by Vāmana’s exquisite charm.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I attained bhagavath prApthi (reaching bhagavAn and serving him) which is distinguished from aiSvaryam (wealth) and kaivalyam (soul enjoying itself), that would not match serving bhAgavathas in this world”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. AzhwAr says that while the SrIvaishNavas, who are dear to the divine feet which measured the world, engage me in their service, service to the divine feet which measured the world is not apt.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+i – these (not aware of itself)  
+ulagam mUnRum – three worlds  
+udan – in a single effort  
+niRaiya – to fill  
+siRu – being small (to become small and enjoy him)  
+mA – attractive, having distinguished greatness  
+mEni – divine form  
+nimirththa – one who made it grow  
+en – being perfectly enjoyable for me  
+sem – reddish  
+thAmarai – lotus like  
+kaN – having eye  
+thirukkuRaLan – SrI vAmana’s  
+naRu – fragrant  
+mA – best  
+virai – having honey  
+nAN(L) malar – like a fresh flower  
+adik kIzh – (serving) under the divine feet  
+pugudhal – attaining;  
+avan – for such vAmana  
+adiyAr – servitors  
+siRu – though they appear to be small due to having human form  
+mA manisarAy – being great personalities (of having greatness beyond that of nithyasUris)
+
+(due to that simplicity and supremacy)  
+ennai – me  
+ANdAr – those who enslaved me  
+ingE – in this world itself  
+thiriya – visibly remaining  
+anRi – other than this  
+pAviyEnukku – for me who is having the sin (to distinguish between thadhIya SEshathvam (servitude towards bhAgavathas) which is the ultimate state and thath SEshathvam (servitude towards bhagavAn) which is the initial state)  
+uRumO – does it fit?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI vAmana made his small, attractive distinguished divine form grow in a single effort to fill these three worlds, is having reddish lotus like eye which is perfectly enjoyable for me; for me who is having the sin, does it fit to attain such vAmana’s fragrant, best, divine feet which resemble fresh flower with honey, while such vAmana’s servitors who appear to be small due to having human form but are great personalities, who enslaved me, are visibly remaining in this world itself?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uRumO pAviyEnukku* – AzhwAr is reciting the words which he used in
+  context of AthmAnubhavam (enjoying self) and aiSvaryam (worldly
+  wealth).
+- *uRumO pAviyEnukku* – But this \[bhagavath vishayam\] cannot be
+  discarded like those; it is discarded since it is not the ultimate
+  state of the purushArtham (attainable goal).
+- *pAviyEn* – I have committed the sin to be highlighting the difference
+  between initial state and ultimate state. *ulgamuUnRudan niRaiya …
+  nANmalar adik kIzhp pugudhal uRumO*?
+- *ivvulagam mUnRum udan niRaiya* – Just as clouds will rain to fill
+  some dried out lakes which have no knowledge about being dry, to fill
+  the three worlds which have no knowledge about his greatness.
+- *siRu mA mEni nimirththa* – Reducing his size to be very small so that
+  one can enjoy him within one’s own eyes, increased the size of his
+  divine form which has unlimited greatness.
+- *em* – As said in [iraNdAm thiruvandhAdhi
+  61](https://divyaprabandham.koyil.org/index.php/2017/11/irandam-thiruvandhadhi-61/)
+  “*unnaip piramANiththAr peRRa pERu*” (is the great benefit that all
+  those who believed you, got), this was done for the benefit of your
+  devotees.
+- *sem thAmarai …* – Under the divine feet, which appear like a fresh
+  flower with beautiful fragrance, of SrI vAmana who has beautiful eyes
+  which have vastness, freshness and coolness to be compared to a lotus
+  flower.
+- *naRu mA virai* – Very abundant fragrance; AzhwAr is discarding such
+  wonderful divine feet as bitter neem drink saying “*uRumO*“. As AzhwAr
+  holds on to bhAgavatha vishayam which is the essence of bhagavath
+  vishayam, he discards the pulp (of exclusive bhagavath vishayam
+  without bhAgavatha vishayam).
+- *anRi* – discarding that.
+- *avan adiyAr* – SrIvaishNavas who are captivated by SrI vAmana. They
+  are those who remain as said in periya thirumozhi 9.4.2 “*munnam
+  kuRaLuruvAy mUvadi maN koNdaLandha – mannan saridhaikkE mAlAgip pon
+  payandhEn*” (I became bewildered and acquired paleness on hearing the
+  incident of emperumAn previously accepting three feet of land and
+  measuring the world).
+- *siRu mA manisarAy* – Those who have small form but vast greatness.
+  When parASara bhattar was young, he enquired kUraththAzhwAn “How can
+  contrary qualities of being small and big be applicable in the same
+  entity?” AzhwAn explained “mudhaliyANdAn, aruLALap perumAL
+  emperumAnAr, SrI gOvindhap perumAL (embAr) are siRu mA manisar since
+  they appear to be similar to us \[in being small\] by their dependence
+  of food, water for sustenance but are comparable to nithyasUris in
+  their devotion towards bhagavAn”.
+- *ennai ANdAr* – Those who have enslaved me.
+- *ingE thiriya* – While they are present in front of me.
+- *anRi* – discarding them.
+- *naRu mA virai nAL malar adik kIzhp pugudhal – uRumO pAviyEnukku* –
+  This is nammAzhwAr’s kaNNinuN chiRuth thAmbu \[just as madhurakavi
+  AzhwAr exclusive focussed on nammAzhwAr in his prabandham, nammAzhwAr
+  is exclusively focussing on bhAgavathas in this decad\]. SrI
+  madhurakavi also is in this same state. After fully learning from
+  thiruviruththam 1 “*poy ninRa gyAnam*” to thiruvAimozhi 10.10 \[last
+  decad\] “*muniyE nAnmuganE*“, madhurakavi AzhwAr accepted as his
+  refuge, the decads which nammAzhwAr highlighted as his goal
+  [thiruvAimozhi
+  3.7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-payilum/)
+  “*payilum sudaroLi*” and [thiruvAimozhi
+  8.10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-nedumarkadimai/)
+  “*nedumARkadimai*“. It is said in thaiththirIya upanishath
+  “*yAnyasmAkam sucharithAni*” (The AchArya instructs the Sishyas, what
+  are considered as good conduct and what are to be pursued by the
+  Sishyas).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I attained bhagavath prApthi (reaching bhagavAn and serving him) which is distinguished from aiSvaryam (wealth) and kaivalyam (soul enjoying itself), that would not match serving bhAgavathas in this world”.
+
+*uRumO pAviyEnukku ivvulagam mUnRum udan niRaiya*  
+*siRu mA mEni nimirththa en sendhAmaraik kaN thirukkuRaLan*  
+*naRu mA virai nANmalar adik kIzhp pugudhal anRi avan adiyAr*  
+*siRu mA manisarAy ennai ANdAr ingE thiriyavE*
+
+SrI vAmana made his small, attractive distinguished divine form grow in a single effort to fill these three worlds; he is having reddish lotus like eye which is perfectly enjoyable for me; for me who is having the sin, does it fit to attain such vAmana’s fragrant, best, divine feet which resemble fresh flower with honey, while such vAmana’s servitors who appear to be small due to having human form but are great personalities, who enslaved me, are visibly remaining in this world itself?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎल्लोरुडऩुम् कूडुम् तऩ्मैयै उडैय वामऩऩ् तिरुवडि पॆऱुगैयुम्, अवऩडियार्गळाऩ पागवदर्गळ् इङ्गे इरुक्किऱ इदैविड उयर्न्ददल्ल ऎऩ्गिऱार्।
+
+*उऱुमो पावियेऩुक्कु इव्वुलगम् मूऩ्ऱुम् उडऩ् निऱैय*  
+*सिऱु मा मेऩि निमिर्त्त ऎऩ् सॆन्दामरैक् कण् तिरुक्कुऱळऩ्*  
+*नऱु मा विरै नाण्मलर् अडिक् कीऴ्प् पुगुदल् अऩ्ऱि अवऩ् अडियार्*  
+*सिऱु मा मऩिसराय् ऎऩ्ऩै आण्डार् इङ्गे तिरियवे*
+
+मूऩ्ऱु लोगङ्गळुम् ऒरे सॆयलिले निऱैयुम्बडि सिऱिय आऩाल् अऴगिय मऱ्ऱुम् पॆरुमै वाय्न्द तिरुमेऩियै वळरुम्बडि पण्णिऩवऩाय् ऎऩक्कु मिगवुम् इऩिमैयाय्, सिवन्द तामरै पोले इरुक्किऱ तिरुक्कण्गळैयुडैय श्रीवामऩऩुडैय नऱुमणम् वीसुम् सिऱन्ददाऩ तेऩैयुडैय सॆव्विप्पूवैप्पोले इरुक्किऱ तिरुवडिगळिऩ्गीऴे सॆऩ्ऱडैवदु, अन्द ऎम्बॆरुमाऩुक्कु अडियवर्गळाऩ मऩुष्यराग इरुक्कुम् सिऱुमैयुम् महाबुरुषर्गळाय् इरुक्कुम् मेऩ्मैयैयुम् उडैयवराय् ऎऩ्ऩै अडिमैगॊण्डवर्गळ् इन्द लोगत्तिले नम् कण्वट्टत्तिले इरुक्क अदैत् तविर, इप्पडि अवऩुक्कडिमैयाग इरुप्पदऱ्कुम् अवऩडियार्गळुक्कु अडिमैयाग इरुप्पदऱ्कुम् वित्यासम् सॊल्ल वेण्डुम्बडियाऩ पाबत्तैयुडैय ऎऩक्कुच् चीरियदो? अडियार्गळुक्कु अडिमैयाग इरुप्पदे सिऱन्ददु ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ “ नानु भगवत् प्राप्तियन्नु पडॆदुकॊंडरू (भगवंतनन्नु सेरि अवनिगॆ सेवॆ सल्लिसुवुदु) अदु ऐश्वर्‍य मत्तु कैवल्यगळिंद व्यत्यासवादरू , भागवतरन्नु ई लोकदल्लि सेवॆ सल्लिसुवुदक्कॆ होलिकॆयागदु,”  
+**उऱुमो पावियेनुक्कु इव् उलगुम् मून्‍ऱुम् उडन् निऱैय,  
+शिऱु मामेनि निमिर्त्त ऎन् शॆन्दामरैक्कण् तिरुक्कुऱळन्,  
+नऱुमाविरै नाण्मलर् अडिक्कीळ् पुगुदल् अन्‍ऱि अवन् अडियार्,  
+शिऱु मा मनिशराय् ऎन्नै आण्डार् इङ्गे तिरियवे ॥**  
+श्री वामनरु तम्म पुट्टदाद , आकर्षक विशिष्टवाद रूपवन्नु ऒंदे प्रयत्नदल्लि मूरु लोकगळल्लि बॆळॆसि, तुंबिसिदरु. अवरिगॆ आनंदमयवाद कॆंपाद तावरॆय हागॆ दिव्य कण्णुगळिवॆ. पापियाद ननगॆ अंतह वामनर सुगंधितवाद, उत्कृष्टवाद, हॊसदाद जेनु तुंबिरुव हूविन हागिरुव दिव्य पादगळन्नु सेरलु योग्यवे? अंतह वामनर सेवकराद भागवतरु अवरु मनुष्य रूपदल्लि नोडलु चिक्कदागि काणबहुदु, आदरॆ अवरदु बहु दॊड्ड व्यक्तित्व. अवरु नन्नन्नु तम्म दासनन्नागि माडिकॊंडरु. अवरु ननगॆ ई भूमियल्लि काणलु सिगुवरे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- “**नेनु ऒकवेळ भगवत् प्राप्तिनि (भगवानुडिनि चेरुकॊनि अतडिनि  सेविंचडं) पॊंदिना, अदि ऐश्वर्यमु मरियु कैवल्यमु (आत्मानुभवमु) कंटे गॊप्पदैनप्पटिकी, ई प्रपंचंलो भागवतुल सेवकि 
+अदि सरितूगदु”,  अनि आळ्वारु तॆलुपुतुन्नारु.
+
+उऱुमो पावियेनुक्कु इव्वुलगं मून्ऱुं उडन्‌ निऱैय  
+शिऱुमा मेनि निमिर्त ऎन्‌ शॆंदामरै क्कण्‌ तिरुक्कुऱळन्  
+नऱुमा विरै नाण्मलरडि क्कीळ् पुगुदल्‌ अन्ऱि अवनडियार्‌  
+शिऱुमा मनिशराय्‌ ऎन्नै आंडार्‌ इंगे तिरियवे
+
+आकर्षणीयमैन चिट्टि मरुगुज्जु स्वरूपमुलो वच्चिन श्री वामनुडु ऒकेसारि मुल्लोकालनु निंपगलिगे विश्वरूपाकारमुलो तननु तानु पॆंचुकुन्नाडु;  ऎर्रटि कमलमुल वंटि अतडि नयनमुलु नाकु ऎंतो आनंदायकमुगा उन्नायि; मानव रूपमु कारणंगा आ श्री वामन दासुलु चिन्नगा कनिपिंचिना गॊप्प व्यक्तित्वमु उन्नवारु,  वाळ्ळु ई प्रपंचंलोने इक्कडे उंडगा, पापमुलतो कूडि उन्न नेनु, तेनॆलु कारुतू अप्पुडे विकसिंचिन कुसुममुलनु  पोलिन वामनुडि उत्तममैन श्री दिव्य पादालनु पॊंदुट सबबेना?
+</details>
 </details>
 </details>

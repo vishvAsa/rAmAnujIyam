@@ -1,7 +1,6 @@
 +++
 title = "०६ पायोरडिवैत्तदन् कीऴ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३६ - ०६</summary>
 
 पायोर् अडिवैत् तदऩ्कीऴ्प् परवै निलमॆल्लाम्  
@@ -170,5 +169,120 @@ There was a time when the Lord was after the Āḻvār, trying to reclaim the er
 प्र ओरडि – ऒन्दु पादवन्नु, पाम्-विस्तरिसि, वैत्तु - इट्टु, अर्दकी - अदर कॆळगॆ, परवै समुद्रदॊडनॆ, निलमॆल्ला - सकल भूमियन्नू, ताय् - अळॆदु, ओरडियाल् - मत्तॊन्दु पाददिन्द ऎल्लावुलकु – ऊर्ध्वलोकवन्नॆल्ला, तडवन्न-मेलॆ स्पर्शिसिद, मार्यो-आश्चरभूतने!, उन्नै-निन्नन्नु, काणा-काणबेकॆन्दु, ऎनैनाळु-ऎल्ला कालदल्लू, वरु-कोशदॊडनॆ, तीयोडु- बॆङ्कियॊडनॆ, उर्डशेर्- समीपदल्लि सेरिद मॆकाय्- मेणदन्तॆ आगि (द्रवीभूतनागि), उलकिल - लोकदल्लि, तिरिवेनो - अलॆ दाडुवनो ?
 
 ता॥ ऒन्दु पाददिन्द भूमियन्नॆल्ला आक्रमिसि, मत्तॊन्दु पाददिन्द ऊर्ध्वलोकवन्नॆल्ला कळॆदुकॊण्ड मायाचेष्टितने ! निन्नन्नु काणबेकॆन्दु अनवरत केशवुळ्ळवनागि (बॆङ्कियॊडनॆ सेरिद मेणदन्तॆ) द्रवीभूतनागि लोकदल्लि अलॆदाडुवॆनो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that emperumAn abandoned him saying “you are unqualified to see me”, and says “Is there anyone who can miss out on you who measured the whole universe without considering the qualification of anyone”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am melting like wax near fire, desiring to see you who mingled with those who were qualified and unqualified, without any distinction”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. emperumAn says “We will fulfil your desire. There is no doubt; still, since the benefit is for you, you should also put in some effort” and AzhwAr responds “Since when you started having this practice”. Alternatively – See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Or – one  
+adi – divine foot  
+pAy – spread  
+vaiththu – kept  
+adhan kIzh – to be underneath it  
+paravai – with the ocean  
+nilam ellAm – the whole earth  
+thAy – measured  
+Or – with the other  
+adiyAl – divine foot  
+ulagu – higher world  
+ellAm – all  
+thada vandha – touched  
+mAyOn – amazing lord!  
+unnai – you  
+kANbAn – to see  
+enai nALum – at all times  
+varundhi – grieved  
+thIyOdu – with fire  
+udan – near  
+sEr – present together  
+mezhugAy – like wax  
+ulagil – in this world  
+thirivEnO – will grieve?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh amazing lord who spread your one divine foot to keep the whole earth which is with the ocean, to be underneath it and measured and touched all of the higher world with the other foot! Will I grieve in this world to see you at all times like wax which is present together with fire?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAy Or adi vaiththu* – Did the worldly people grieve to have your
+  divine feet placed on their heads? Did you not do that without
+  discriminating between vaSishta (most learned) and chaNdALa (most
+  downtrodden), purely out of your grace?
+- *pAy Or adi vaiththu* – Spreading one divine foot.
+- *adhan kIzh* – underneath that foot.
+- *paravai nilam ellAm thAy* – All of the world which is surrounded by
+  ocean. thAvi – scaled, measured. He did not just do it out of his
+  sankalpam (vow/will), but physically scaled by spreading his divine
+  feet and measured the same. He is as said in thiruchchandha viruththam
+  32 “*parakka vaiththu aLandhu koNda paRpapAdhan*” (the one with lotus
+  foot who spread it to measure).
+- *Or adiyAl ellA ulagum thada vandha* – Extended the other divine foot
+  up to brahma lOkam and touched it.
+- *ellA ulagum* – all worlds in between \[earth and brahma lOkam\].
+- *thada vandha* – like how southerly wind gently caresses.
+- *mAyOn* – One who shows great love to touch his own belongings.
+- *unnaik kANbAn varundhi* – Why are you making me pray in my case? Have
+  we changed roles \[before you were desiring to touch everyone, now you
+  are making me pray to be touched by you\]?
+- *enai nALum* – at all times. The short period in between the day
+  AzhwAr was blessed with “*mayarvaRa madhi nalam*” and the day he
+  attains the goal \[reaching paramapadham\]. This short period looks
+  like lengthy period, the time span before emperumAn tried to catch
+  AzhwAr as said in [thiruvAimozhi
+  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
+  “*edhir sUzhal pukku*” (comes across from the opposite side and
+  catches).
+- *thIyOdu udan sEr mezhugAy* –  I am neither getting finished by
+  entering into fire nor staying away and being safe; I am melting and
+  grieving. Melting and grieving out of internal experience and due to
+  lack of external (physical) experience. As the *nasai* (desire to
+  attain) makes him grieve, *Asai* (the extreme situation caused by lack
+  of experience which makes him unable to sustain himself) makes him
+  melt.
+- *ulagil thirivEnO* – Unable to either be finished or survive happily,
+  I am grieving here like a yAthanASarIram (the subtle body) which is
+  tormenting in hell.
+</details>
 </details>
 </details>

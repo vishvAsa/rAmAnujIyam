@@ -1,7 +1,6 @@
 +++
 title = "०५ ऎन्नुडैक्कोवलने\\! ऎन्पॊल्लाक्करुमाणिक्कमे\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१२ - ०५</summary>
 
 ऎन्नुडैक्कोवलने\! ऎन्पॊल्लाक्करुमाणिक्कमे\!  
@@ -163,5 +162,112 @@ In the High Heaven, the land aglow, unique and eternal?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār avers that one like him steeped in sensual pleasures cannot attain the Lord of Supreme Splendour in the High Heaven, except through His spontaneous grace. This is obviously his reply to the question supposed to have been posed unto him by the Lord, whether he should not make some effort to attain the end in view.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How will I, who am used to objects which are created by you, who are greatly distinguished, sever my attachment from them and reach your divine feet on my own?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says – whatever may be said \[about greatness of emperumAn\], isn’t it said “*SAsthrapalam prayOkthari*” (SAsthram becomes purposeful only when [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) has doership)? As the result is for you, you should also not put in some effort. See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennudaik kOvalanE – Oh one who revealed to me your obedience towards your followers to be ordered by them saying “go, tend the cows”!  
+pollA – unused  
+en karu mANikkamE – oh one who is enjoyable to me like a perfect blue gem!  
+unnudai – your  
+undhi – in the divine navel  
+malar – blossomed  
+ulagam avai mUnRum – in matters relating to the (popular) three-fold qualities \[sathva, rajas, thamas\] of the worlds  
+parandhu – immersed
+
+(considering self to be the enjoyer of those aspects)  
+ennudai AruyirAr – my (dear) self  
+unnudai – your  
+sOdhi veLLam – glow which is in the form of collection of splendorous rays  
+agampAl – inside  
+unnai – you who are the ultimately attainable goal  
+kaNdu koNdittu – as said in “*sadhA paSyanthi*” (always seeing) (like someone who found a treasure)  
+vandheydhuvar – attaining  
+enganEkol – how is it possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who revealed to me your obedience towards your followers to be ordered by them saying “go, tend the cows”! Oh one who is enjoyable to me like a perfect, unused, blue gem!  While my dear self is immersed in the matters related to the three-fold qualities of the worlds which blossomed in your divine navel, how is it possible for me to attain you who are the ultimately attainable goal inside your glow which is in the form of collection of splendorous rays, as said in “*sadhA paSyanthi*“? Implies “What is the means for me who is fully immersed in worldly pleasures?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ennudaik kOvalanE* – He became to me as he was for pANdavas; this is
+  how his simplicity is.
+- *en pollAk karu mANikkamE* – This is how his physical beauty is. If
+  AzhwAr says “*azhagidhu*” (beautiful), then it will just be understood
+  as worldly beauty, he is using a contrary word “*pollA*” (bad) \[this
+  is explained as viparItha lakshaNA – example – *nalla pAmbu* (very
+  poisonous snake)\]; alternatively – it is explained as a gem without a
+  hole \[i.e. previously unused\]. Saying “a gem which is very worthy of
+  enjoyment”.
+- *unnudai …* – While your nature/form is such, I became immersed in the
+  beauty and qualities of objects other than you. I became individually
+  attached to the three \[layers of\] worlds which blossomed from your
+  divine navel. Due to my desire, I became immersed in every entity
+  which is pervaded by you, by your omnipotence. This is my state now.
+  On top of this, you were dwelling in a place which was unattainable
+  for me.
+- *unnudaich chOdhi …* – You are present in SrIvaikuNtam which is your
+  exclusive abode, which is greatly radiant and is as said in
+  mahAbhAratham AraNya parvam “*athyarkAnaladhIptham thath sthAnam*”
+  ([SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s
+  divine abode parampadham is many thousands of times more radiant than
+  the sun and moon); I have to sever my relationship with matter and
+  material aspects, travel a long distance, acquire a fitting
+  \[spiritual\] body \[matching paramapadham’s nature\], reach
+  paramapadham and enjoy you who are in such abode; thus, this is my
+  state and that is your state; this is how the desire \[to reach you\]
+  is in my heart; this being the case, how quickly will my respected
+  self reach you? (AzhwAr is using viparItha lakshaNA and chastising his
+  own self as “respected self” due to his attachment to worldly
+  pleasures) Thus, everyone’s svarUpam (true nature) is at your
+  disposal; everyone’s greatness is also at your disposal; this is my
+  state and that is your state; there is desire in my heart; this being
+  the case, is there anything such as myself pursuing some means to
+  reach you? \[No, you have to make me reach you, seeing my helpless
+  state, your greatness and my desire\]
+</details>
 </details>
 </details>

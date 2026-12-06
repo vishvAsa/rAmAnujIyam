@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎदिरॆदिर् इमैयवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७४ - ०४</summary>
 
 ऎदिरॆदिर् इमैयवर् इरुप्पिडम् वगुत्तनर्  
@@ -182,5 +181,168 @@ A certain Rājā, a rabid opponent of Vaiṣṇavism, built a number of houses f
 So great was Miḷakāḻvāṉ’s love of his religion and his great preceptor that he exclaimed:
 
 “Oh, is that so? I am mighty glad, you recognise me as a Vaiṣṇava, although I thought I was not worthy of being called one”, So saying, he gathered up his garment, threw it up in the air and danced in sheer joy. This goes to show that the frowns of men, over here, are of no consequence to those souls, consumed by the fire of divine love. Did not the unrelenting repulsion of Vibhīṣaṇa, as the family traitor by the irate Rāvaṇa, prove a great blessing to the former?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the dhEvathAs of higher worlds arrange gardens everywhere for the SrIvaishNavas to rest and how they make joyful sounds with the help of musical instruments etc in praise of SrIvaishNavas.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+madhu viri – dripping honey  
+thuzhAy mudi – having thiruththuzhAy (thuLasi) on the divine crown  
+mAdhavan thamarkku – for the servitors of Sriya:pathi (lord of SrI mahAlakshmi)  
+imaiyavar – (dhEvathAs) those who don’t blink their eyes  
+edhir edhir – in the path of SrIvaishNavas going to paramapadham  
+iruppidam – palaces which are resting places  
+vaguththanar – made;  
+kadhiravar – the twelve Adhithyas  
+avaravar – in their respective ability
+
+(as said in “*raSmibhi: Urdhvam AgramathE*” (The rays advance upwards))  
+kai nirai kAttinar – gave their rays which are their hands as the decorative rows;  
+murasangaL – the drums which they beat  
+adhir kural – the tumultuous sound  
+alai kadal – in ocean with tides  
+muzhakkoththana – matched loud noise.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+dhEvathAs who don’t blink their eyes made palaces which are resting places for the servitors of Sriya:pathi, who is having thuLasi, which is dripping honey, on the divine crown; the twelve Adhithyas in their respective ability, gave their rays which are their hands as the decorative rows; the tumultuous sound of the drums which they beat, matched the loud noise of the ocean with tides.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *edhir edhir …* – Everywhere, with the expectation “Will they stay
+  here? Will they stay here?” , dhEvathAs constructed rest houses. They
+  are not referred to as imaiyavar (those who don’t blink) for their
+  nature, but for their awakened state due to the urge in constructing
+  the rest houses; just as iLaiya perumAL (lakshmaNa) remained awake
+  \[in forest\] to serve perumAL (SrI rAma). They are constructing the
+  rest houses fully knowing that these SrIvaishNavas  will not rest
+  there, but are constructing to engage in kinchithkAram (a little
+  service) for sustaining their own true nature; just as those who will
+  construct welcome arches during festive season for the kings to notice
+  the same and utter a word of praise “well done”.
+- *kadhir …* – Adhithyas showed their hands \[rays\] as decorative rows
+  of lights saying “Please come in this way, please come in this way,
+  please see, please see”.This kadhiravar can also mean the groups of
+  AdhivAhikas who lead in the archirAdhi mArgam. kadhiravar – luminuous
+  persons.
+- *adhir …* – Thinking that they may rest in the palaces constructed by
+  the dhEvathAs, the residents of the \[even\] higher worlds, to stop
+  the SrIvaishNavas from hearing the welcoming words of the dhEvathAs,
+  played the drums which give out tumultuous sound, resembling the sound
+  of the ocean with tides; alternatively – they played loud music with
+  the musical instruments with the expectation of making the
+  SrIvaishNavas stay there.
+- *madhu viri …* – As the musical instruments are played and the
+  residents of various worlds along the path utter welcoming words, and
+  as the SrIvaishNavas are travelling in the path, emperumAn along with
+  pirAtti, decorates himself again and again, to present himself along
+  with pirAtti to them.
+- *mAdhavan thamarkkE* – emperumAn is decorating himself thinking “Those
+  who surrendered unto me with the purushakAram (recommendation) of
+  pirAtti, are coming to serve me in the presence of pirAtti”. Implies
+  that these SrIvaishNavas became fully devoted being captivated by the
+  beautiful decoration of Sriya:pathi.
+- *edhir edhir …* – How amazing that these SrIvaishNavas were
+  disrespected and not given rewards just because they were vaishNavas
+  in this world, are now being welcomed by the dhEvathAs and are offered
+  wonderful abodes! miLagAzhwAn once went to the capital city of a
+  kingdom hearing that the king is giving rewards to scholars. The king
+  saw him and said “You are AntharALigan (one who is in between samsAri
+  who is bound in this world and mukthAthmA who is liberated; i.e., he
+  is being identified as mumukshu, liberation seeker); you will not be
+  given any rewards”. miLagAzhwAn asked “Are you saying this due to any
+  doubt in my knowledge, scholarship etc?” The king replied “There is no
+  shortcoming in your qualities, but this is the only reason”. Hearing
+  that miLagAzhwAn said “Though I don’t have the qualities of a proper
+  vaishNava, I am glad that they abandoned me citing me to be a
+  vaishNava” and threw his upper cloth on the sky in jubiliation and
+  started dancing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the dhEvathAs of higher worlds arrange gardens everywhere for the SrIvaishNavas to rest and how they make joyful sounds with the help of musical instruments etc in praise of SrIvaishNavas.  
+*edhir edhir imaiyavar iruppidam vaguththanar*  
+*kadhiravar avar avar kainnirai kAttinar  
+adhir kural murasangaL alai kadal muzhakkoththa  
+madhu viri thuzhAy mudi mAdhavan thamarkkE*
+
+dhEvathAs who don’t blink their eyes made palaces which are resting places for the servitors of Sriya:pathi, who is having thuLasi, which is dripping honey, on the divine crown; the twelve Adhithyas in their respective ability, gave their rays which are their hands as the decorative rows; the tumultuous sound of the drums which they beat, matched the loud noise of the ocean with tides.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। पूर्त्तियाऩ इऩिमैयै उडैयवऩाऩ तिरुमालिऩ् अडियार्गळैक् कण्डु तेवलोगत्तिलुळ्ळवर्गळ् वरवेऱ्ऱ विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*ऎदिर् ऎदिर् इमैयवर् इरुप्पिडम् वगुत्तऩर्*  
+*कदिरवर् अवर् अवर् कैन्निरै काट्टिऩर्*  
+*अदिर् कुरल् मुरसङ्गळ् अलै कडल् मुऴक्कॊत्त*  
+*मदु विरि तुऴाय् मुडि मादवऩ् तमर्क्के*
+
+मदुवै वॆळियिडुम् तिरुत्तुऴायैत् तिरुमुडियिले उडैय तिरुमालिऩ् अडियार्गळुक्कु कण् इमैक्कादवर्गळाऩ तेवर्गळ् इवर्गळ् पोगिऱवऴिक्कु मुऩ्ऩे इरुप्पिडङ्गळैच् चॆय्दार्गळ्। पऩ्ऩिरण्डु आदित्यर्गळुम् तम् तम् निलैयिले किरणङ्गळागिऱ कैगळै निरैयागक् कॊडुत्तार्गळ्। अवर्गळ् अडित्त मुरसङ्गळ् अदिरुगिऱ कुरलाऩवै अलै कडलिले ओसैयैप् पोऩ्ऱु इरुन्दऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम्-  
+आळ्वाररु मेलिन लोकद देवतॆगळु हेगॆ श्रीवैष्णवरु विश्रमिसलु नंदन वनगळन्नु ऎल्लॆडॆयल्लू निर्मिसिरुत्तारॆ मत्तु हेगॆ श्रीवैष्णवरन्नु हॊगळलु आनंदकरवाद शब्दगळन्नु संगीत वाद्यगळिंद माडुत्तारॆ ऎंदु करुणॆयिंद विवरिसिद्दारॆ.  
+***ऎदिरॆदिर् इमैयवर् इरुप्पिडम् वगुत्तनर्,  
+कदिरवर् अवरवर् कै निरै काट्टिनर्,  
+अदिर् कुरल् मुरशङ्गळ् अलैकडल् मुऴक्कॊत्त,  
+मदुविरि तुऴाय् मुडि मादवन् तमर्क्के ॥***  
+तम्म कण्णु मिटुकिसद देवतॆगळु तन्न किरीटदल्लि जेनन्नु सूसुत्तिरुव तुळसियन्नु हॊंदिरुव श्रियः पतिय श्रीमन्नारायणर शरणागतरिगॆ विश्रांति गृहगळन्नु निर्मिसिरुत्तारॆ. अल्लि हन्नॆरडु आदित्यरु तम्म सामर्थ्यक्कनुसारवागि तम्म किरणगळन्नु अलंकारिक बाणगळंतॆ नीडुत्तिद्दरु. ढोलुगळ गलभॆय सद्दु , समुद्रद अलॆगळ शब्दक्कॆ अनुसारवागित्तु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-** श्रीवैष्णवुलु विश्रांति तीसुकोवडानिकि पैलोक देवतलु अन्नि चोट्ला उद्यानवनमुलनु ऎला एर्पाटु चेस्तारो,  संगीत वायिद्याल सहायमुतो वारु मंगळ ध्वनुल चेस्तू श्रीवैष्णवुलनु ऎला प्रशंसिस्तारो आळ्वारु विवरिस्तुन्नारु.
+
+ऎदिर्‌ ऎदिर्‌ इमैयवर्‌ इरुप्पिडं वगुत्तनर्‌  
+कदिरवर् अवर्‌ अवर्‌ कैन्निरै काट्टिनर्‌  
+अदिर्‌ कुरल्‌ मुरशंगळ्‌ अलै कडल्‌ मुळक्कॊत्त  
+मदु विरि तुळाय्‌ मुडि मादवन्‌ तमर्के
+
+कळ्ळ रॆप्प वार्चनि देवतलु, तेनॆलु कार्चे तुलसि उन्न दिव्य किरीटान्नि धरिंचिन श्रियःपति सेवकुलु विश्रांति तीसुकुने प्रदेशालुगा भवंतुलनु तयारु चेशारु- पन्नॆंडु आदित्युलु वारि वारि सामर्थ्यं मेरकु दारिगुंडा वारि किरणालनु वरुसलुगा वॆदजल्लुतू अलंकरिंचारु; वारु तुम्बुर वायिध्यालतो म्रोगिस्तुन्न कर्णभेरील ध्वनुलु, महाकॆरटालतो महासागरालु चेस्तुन्न महा ध्वनुलनु पोलि उंदि.
+</details>
 </details>
 </details>

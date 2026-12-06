@@ -1,7 +1,6 @@
 +++
 title = "११ अवनैविट्टगन्रुयिराऱ्ऱगिल्ला अणियिळैयाय्चियर्मालैप्पूशल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७१ - ११</summary>
 
 अवनैविट्टगन्रुयिराऱ्ऱगिल्ला अणियिळैयाय्चियर्मालैप्पूशल्  
@@ -209,5 +208,106 @@ Worshipping Tirumāl, [the Lord] mentioned therein
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This end-song reveals the benefit of chanting this decad, wherein the Āḻvār suffers the pangs of separation like unto those gone through by the Gopīs (damsels of Virundāvan [Vṛndāvana]) at dusk, unable to put up with the delayed appearance of Kṛṣṇa. The chanters of this decad are assured of salvation, namely, eternal service at the feet of the Lord, without their suffering the pangs of separation from the Lord, as in the case of the Gopīs and the Āḻvār.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who desire him, recite this decad and attain him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avanai vittu aganRu – being separated from krishNa who is greatly enjoyable  
+uyir ARRagillA – those who cannot sustain themselves  
+aNi izhai – wearing ornaments, expecting his arrival  
+Aychchiyar – gOpikAs  
+mAlai – in the evening time  
+pUsal – the way they called out, having not seen his arrival  
+avanai vittu agalvadhaRkE – due to being separated from him  
+irangi – anguished  
+aNi kurugUr – being the controller of beautiful AzhwArthirunagari  
+satakOpan mARan – nammAzhwAr  
+avani – earth  
+uNdu – consumed so that the deluge does not consume it  
+umizhndhavan mEl – on the one who spat it out  
+uraiththa – mercifully spoke  
+AyiraththuL ivai paththum koNdu – pursuing this decad among the thousand pAsurams  
+avani uL – in the earth  
+alaRRi ninRu – calling out in group, out of love  
+thoNdIr – Oh those who are desirous of enjoying \[emperumAn\]!  
+achchonna mAlai – krishNa who is attached to his devotees, who is explained there  
+naNNith thozhudhu – reaching and worshipping him  
+uymmin – uplift!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+gOpikAs who cannot sustain themselves being separated from the greatly enjoyable krishNa, were wearing ornaments, expecting his arrival and called out for him having not seen his arrival in the evening time; nammAzhwAr, the controller of AzhwArthirunagari, anguished due to being separated from him, mercifully spoke about this on him who consumed the earth so that the deluge does not consume it and spat it out. Oh those who are desirous of enjoying him! Pursuing this decad among the thousand pAsurams, in the earth, calling out in group, out of love for krishNa who is attached to his devotees, who is explained there, reach him, worship him and uplift yourself. This decad reflects the gOpikAs individually calling out for krishNa as well as one gOpikA joining a group of gOpikAs and calling out for him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *avanai vittu aganRu uyir ARRagillA aNi izhai Aychchiyar* – The
+  gOpikAs who separated from him and are unable to sustain themselves,
+  have decorated themselves eagerly expecting his arrival. As said in in
+  nAchchiyAr thirumozhi 8.7 “*kongaimEl kungumaththin kuzhambazhiyap
+  pugundhu*” (enter to have the kumkum decorations on bosoms to fade
+  away), decorating themselves expecting krishNa’s arrival, and as he
+  did not arrive at the expected time, the gOpikAs of the five lakh
+  families of thiruvAyppAdi (gOkulam), due to their sorrow in separation
+  from krishNa, called out.
+- *avanai vittu agalvadhaRkE irangi* – AzhwAr alone suffered the
+  collective suffering of all those girls.
+- *avani uNdu umizhndhavan mEl uraiththa* – AzhwAr mercifully spoke this
+  about the divine feet of sarvESvara who protected everyone during the
+  danger of deluge and created them again! This pAsuram should be read
+  us “thoNdIr – aNi kurugUrch chatakOpan mARan, avani uNdumizhndhavan
+  mEl uraiththa AyiraththuL – avanai vittagalvadhaRkE irangi – avanai
+  vittaganRuyir ARRagillA aNi izhai Aychchiyar mAlaip pUsal – sonna –
+  ippaththum koNdu – ammAlai naNNith thozhudhu – avani uL alaRRi
+  ninRuymmin”. AzhwAr is saying this to get emperumAn to lift him up
+  from the deluge of separation.
+- *achchonna mAlai naNNith thozhudhu – avani uL alaRRi ninRu uymmin
+  thoNdIr* – Reaching emperumAn who can create such great desire in us
+  for him, worshipping him, oh those who are desirous towards him! Call
+  out incoherently, standing on this earth and seek to be uplifted.
+  Those who recite these pAsurams need not call out like me; there is no
+  shortcoming for the result unlike me who desired saying “*en solli
+  uyvan*” (how will I be saved?)
+</details>
 </details>
 </details>

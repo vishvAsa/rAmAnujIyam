@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎळिदायिन वारॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६३ - ०४</summary>
 
 ऎळिदायिन वारॆन्रु ऎन् कण्गळ् कळिप्प  
@@ -163,5 +162,154 @@ Within my easy reach and my mind with joy does dance.
 \(i\) *The home of parrots*: This refers to the lovely gardens in Tiruppēr, where parrots are perched merrily. This could also refer to the township of Tiruppēr, inhabited by truth-loving, knowledgeable persons who would parrot-like repeat what they had gathered from their preceptors, without any distortion or deviation.
 
 \(ii\) From this land of dark nescience to the yonder land of perpetual clarity and brightness, it is indeed a far cry. And yet, the Lord, in His unbounded grace, has come forward to grant the Āḻvār, Heaven. The Āḻvār is aghast with wonder at that what would otherwise be extremely difficult of attainment is now brought by the Lord within his easy reach, indeed the Lord’s grace galore. The Āḻvār’s eyes beam with joy and so does his mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon the nature of emperumAn who is ready to bestow thirunAdu (paramapadham) to him, wonders “How easy it is!” and says “I am joyful with a mind which has enjoyed along with my senses”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(As my attainment of the goal has become easier, instead of having to go to the special abode at a different time, now itself)  
+en kaNgaL – my thirsty eyes  
+eLidhu Ayina ARu enRu – saying “the goal which is difficult to attain, has become easy!”  
+kaLippa – to become joyful  
+kaLidhu Agiya – joyful  
+sindhaiyanAy – being with the one who has the heart  
+kaLikkinREn – I am enjoying;
+
+(reason for that is)  
+kiLi thAviya – dense to let the parrots hop around  
+sOlaigaL sUzh – surrounded by gardens  
+thiruppErAn – one who is present as easily approachable in thiruppEr  
+theLidhu Agiya – being radiant, due to its being filled with great goodness  
+sEN visumbu – parama vyOma (supreme sky) which is higher (than the abode of brahmA)  
+tharuvAn – is ready to bestow.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being with the one who has the joyful heart, where my thirsty eyes are saying “the goal which is difficult to attain, has become easy!” to become joyful, I am enjoying; emperumAn who is present as easily approachable in thiruppEr which is surrounded by dense gardens where the parrots hop around, is ready to bestow me parama vyOma which is higher and is radiant, due to its being filled with great goodness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *eLidhAyina ARu* – [iraNdAm thiruvandhAdhi
+  22](https://divyaprabandham.koyil.org/index.php/2017/10/irandam-thiruvandhadhi-22/)
+  “*ariyadheLidhAgum …*” (If emperumAn decides to grant us mOksham which
+  is difficult to attain, we will easily attain it) – even the most
+  difficult result will be easily attainable. Where did we see it?
+  “*kariyadhu …*” (\[By emperumAn’s grace\] Did gajEndhrAzhwAn not come
+  out victorious over the crocodile and serve emperumAn with the lotus
+  flower?) – Did the elephant not get emperumAn to arrive at the shore
+  of the pond without any proper decoration?
+- *eLidhAyina ARu enRu …* – Saying “That which is difficult to attain
+  has become easily attainable!”, my eyes which were thirsty as said in
+  [thiruvAimozhi
+  9.4.1](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-1-maiyar-karunganni/)
+  “*kANak karudhum en kaNNE*” (my eyes long to see him), became joyful.
+- *kaLidhu Agiya sindhaiyan Ay* – Having a delighted mind. My heart
+  which is said as in [thiruvaimozhi
+  3.8.1](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-1-mudiyane/)
+  “*nediyAnE**e**! enRu kidakkum en nenjamE*” (My heart will remain
+  still meditating upon his qualities), got to become joyful.
+- *kaLikkinREn* – I, who said in [thiruvAimozhi
+  3.8.7](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-7-aviye-aramudhe/)
+  “*kUviyum kANap peREn*” (even after calling out many times, I have not
+  seen and enjoyed you), am now enjoying. AzhwAr who was greatly craving
+  for emperumAn, along with his \[AzhwAr’s\] senses, has now got to
+  enjoy emperumAn with his \[AzhwAr’s\] senses.
+- *kiLi thAviya …* – emperumAn of thiruppEr which is surrounded by
+  eternally blossoming gardens.
+- *theLidhu …* – There is a high sky (higher world) reaching where, one
+  will never leave that abode and which will bring clarity in mind
+  unlike this material world which is said as in [thiruvAimozhi
+  10.6.1](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-1-arul-peruvar/)
+  “*iruL tharu mA gyAlam*” (the vast world which gives us ignorance) –
+  that is, emperumAn is determined to grant to me paramapadham, which is
+  beyond the abodes of brahmA et al.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon the nature of emperumAn who is ready to bestow thirunAdu (paramapadham) to him, wonders “How easy it is!” and says “I am joyful with a mind which has enjoyed along with my senses”.
+
+*eLidhAyinavARenRu en kaNgaL kaLippak*  
+*kaLidhAgiya sindhaiyanAyk kaLikkinREn  
+kiLi thAviya sOlaigaL sUzh thiruppErAn  
+theLidhAgiya sEN visumbu tharuvAnE*
+
+Being with the one who has the joyful heart, where my thirsty eyes are saying “the goal which is difficult to attain, has become easy!” to become joyful, I am enjoying; emperumAn who is present as being easily approachable in thiruppEr which is surrounded by dense gardens where the parrots hop around, is ready to bestow me parama vyOma which is higher and is radiant, due to its being filled with great goodness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎऩक्कुप् परमबदत्तैक् कॊडुप्पदाग इरुन्दाऩ्। अदऩाले ऎऩ् कण्णुम् नॆञ्जुम् कळिक्कुम्बडि आऩन्दित्तेऩ् ऎऩ्गिऱार्।
+
+ऎळिदायिऩवाऱॆऩ्ऱु ऎऩ् कण्गळ् कळिप्पक्  
+कळिदागिय सिन्दैयऩाय्क् कळिक्किऩ्ऱेऩ्  
+किळि ताविय सोलैगळ् सूऴ् तिरुप्पेराऩ्  
+तॆळिदागिय सेण् विसुम्बु तरुवाऩे
+
+वरुन्दिऩ ऎऩ् कण्गळ् किडैत्तऱ्करिय पलम् ऎळिमैयागक् किडैक्किऱदे ऎऩ्ऱु कळिक्कुम्बडि आऩन्दम् निऱैन्द नॆञ्जै उडैयवऩागक् कॊण्डु आऩन्दित्तेऩ्। अदऱ्कुक् कारणम् किळिगळ् तावुम्बडि सॆऱिन्द सोलैगळ् सूऴ्न्द तिरुप्पेरिले सुलबऩाग इरुप्पवऩ्, मिगवुम् तॆळिवैयुडैय प्रगासमाऩ परमबदत्तैक् कॊडुप्पदाग इरुन्ददे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम्-  
+आळ्वाररु ऎंपॆरुमानर स्वभाववाद तिरुनाडन्ने (परमपदवन्ने) अनुग्रहिसुव अवर करुणॆयन्नु योचिसुत्तारॆ मत्तु “ऎंतह सुलभवागिदॆ” ऎंदु आश्चर्‍य पडुत्तारॆ. मत्तु हेळुत्तारॆ, “नानु नन्न ऎल्ला इंद्रियगळ जॊतॆगॆ इरुव आनंदिसुव मनस्सिनिंद संतोष पडुत्तिद्देनॆ.”  
+***ऎळिदायिन वाऱॆन्‍ऱु ऎन् कण्‍गळ् कळिप्प,  
+कळिदागिय शिन्दयिनाय् कळिक्किन्‍ऱेन्,  
+किळिताविय शोलैगळ् शूऴ् तिरुप्पेरान्,  
+तॆळिदागिय शेण् विशुम्बु तरुवाने ॥***  
+आनंदमयवाद हृदयवन्नु हॊंदिरुववन जॊतॆगॆ इद्दुकॊंडु, नन्न दाहभरितवाद कण्णुगळु हेळुत्तिवॆ “ कष्टवॆंदु तिळिद गुरियु सुलभवागि दॊरकिदॆ”, आनंदवन्नु हॊंदलु नानु उत्सुकनागिद्देनॆ. ऎंपॆरुमानरु सुलभवागि सन्निहितरागबहुदाद तिरुप्पेर् नल्लि उपस्थितरागिद्दारॆ. इल्लि दट्टवाद तोटगळिंद आवरिसल्पट्टिदॆ. इल्लि गिणिगळु संतोषदिंद जिगियुत्तिवॆ. ऎंपॆरुमानरु, अती ऎत्तरदल्लिरुव , अदर ऒळ्ळॆयदाद उन्नतवाद अंशगळिंद अत्यंत प्रकाशमानवागिरुव परम व्योमवन्नु ननगॆ अनुग्रहिसलु सिद्धवागिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-** तिरुनाडु (परमपदमु) नि अनुग्रहिंचडानिकि सिद्धंगा उन्न भगवानुडि स्वभावान्नि गुरिंचि आळ्वारु ध्यानिस्तू, “ऎंत सुलभमिदि!”, “ना इंद्रियालतो पाटु अनुभविंचिन ना मनस्सुतो नेनु आनंदिस्तुन्नानु”, आळ्वारु मननमु चेसुकुंटुन्नारु.
+
+ऎळिदायिनवाऱॆन्ऱु ऎन्‌ कण्गळ्‌ कळिप्प  
+कळिदागिय शिंदैयनाय्‌ कळिक्किन्ऱेन्‌  
+किळि ताविय शोलैगळ्‌ शूळ् तिरुप्पेरान्‌  
+तॆळिदागिय शेण्‌ विशुंबु तरुवाने
+
+आनंदभरित हृदयमु कलिगि उन्न वारितो उंटू,  “ऎंतो कष्ट साध्यमैन लक्ष्यमु ना पट्ल इंत तेलिकगा मारिंदि!” अनि दाहमुतो उन्न ना कळ्ळु आनंदिस्तुन्नायि; चिलुकलु विहरिस्तुन्न दट्टमैन तोटलतो चुट्टुमुट्टबडि उन्न तिरुप्पॆर्लो तन सौलभ्यान्नि व्यक्त परुस्तू, श्रेष्टत्वमुतो निंडिन ‘परम व्योम’ नि नाकु इव्वडानिकि सिद्धंगा अक्कड निवासुडै उन्नाडु.
+</details>
 </details>
 </details>

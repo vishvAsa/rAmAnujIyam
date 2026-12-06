@@ -1,7 +1,6 @@
 +++
 title = "०८ अरुळादॊळिवाय् अरुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५७ - ०८</summary>
 
 अरुळादॊळिवाय् अरुळ् शॆय्दु अडियेनै  
@@ -162,5 +161,97 @@ Nor deign to shelter me under Your feet lovely.
 Right at the beginning of this hymnal, it was elucidated that the Āḻvār was endowed by the Lord Himself, with clear-cut knowledge, full and complete, shorn of all discrepancies and deviations, doubt and despair. What is now prayed for is preservation of the clarity, already endowed, rather its stabilisation. Be he near or far from Him physically, mental proximity with the Lord, at all times and under all circumstances, is prayed for by the Āḻvār. While this is the interpretation of this song, by all the other glossators, Piḷḷāṉ has held this song to mean:
 
 “My Lord, in the exercise of your sweet, spontaneous grace, you rid me of nescience, *in toto*, and dowered on me full and complete knowledge about your greatness and grandeur. It is, again, purely a matter of your grace, either way, whether or not you shelter me under your lovely feet, in due recognition of the fact that here I am, your vassal, intent upon rendering self-less service unto you”,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became anguished since he did not attain the result as desired; hence he prays saying “It does not matter whether you wish to shower your mercy or  you wish to avoid me; now mercifully allow me to think about you without getting bewildered”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aruLAdhu ozhivAy – you may not shower your mercy (thinking let him do whatever he likes);  
+adiyEnai – me (who has no other refuge, and who remains for you)  
+aruL seydhu – showering your infinite mercy  
+poruL Akki – making me have an existence  
+un pon adik kIzh – under your attractive divine feet  
+puga – to enter  
+vaippAy – you may place me;  
+then – well-organised  
+thirunAvAy – in thirunAvAy  
+en dhEvE – Oh my ultimate goal!  
+maruLE inRi – without a trace of ignorance  
+unnai – you (who are complete and enjoyable in all manner)  
+en nenjaththu – in my heart (greatly desirous me)  
+iruththum – to place and enjoy  
+theruLE – clear knowledge  
+tharu – you should mercifully give me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You may not shower your mercy; or you may shower your infinite mercy upon me, making me have an existence by placing me under your attractive divine feet. Oh my ultimate goal who is present in the well-organised thirunAvAy! You should mercifully give me clear knowledge to place you in my heart and enjoy you, without a trace of ignorance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aruLAdhu ozhivAy* – You can remain without showering your mercy upon
+  me considering “let him suffer”.
+- *aruL seydhu* – Or, you can see my pitiful state and bless me.
+- *adiyEnai …* – To turn me who is as good as asath \[achith
+  (insentient) matter\] to become a vasthu \[chith (sentient matter)\]
+  as said in thaiththirIya upanishath “*santhamEnam*” (to exist), and
+  place me under your perfectly enjoyable divine feet, if you desire so.
+- *maruLE inRi …* – Just as you gave unblemished knowledge and devotion
+  as said in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*mayarvaRa madhinalam aruLinan*” (blessed unblemished knowledge and
+  devotion), to have you in my mind always without a trace of ignorance,
+  you should give me the clarity which is explained in [thiruvAimozhi
+  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
+  “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own
+  sake). *then thirunAvAy en dhEvE – theruLE tharu* – is the operational
+  phrase; alternatively – piLLAn explains this as “*maruLE inRi unnai en
+  nenjaththu iruththum theruLE tharu then thirunAvAy en dhEvE! aruLAdhu
+  ozhivAy, aruL seydhu adiyEnaip poruLAkki un ponnadik kIzhp
+  pugavaippAy*; (Oh my lord in the well-organized thirunAvAy! Without a
+  trace of ignorance, give me the clarity to place you in my heart;
+  whether you bless me by making me an entity and placing me at your
+  divine feet or not bless me, do it as per your divine heart’s wish”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ वानत्तुम् वानत्तुळ्ळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७५ - ०९</summary>
 
 वाऩत्तुम् वाऩत्तुळ् ळुम्बरुम्  
@@ -213,5 +212,144 @@ The pot-dancer entrancing, Chief of the Celestials?
 \(i\) The Āḻvār is the peerless poet, singing the Lord’s glory embiacing all His five aspects of ‘Para’ (transcendent), Vyūha (Operative), Vibhava (Incarnate), ‘Antaryāmi’ (Internal Controller) and ‘Arca’ (Iconic) Forms. The ‘Nityas’ (Eternal Heroes) and ‘Muktas’ (Released Souls), in Heaven, confine themselves to the transcendent glory of the Lord; Sages like Parāśara and Vyāsa recount only Lord Kṛṣṇa’s glory even as Sage Vālmīki stands rivetted to Śri Rāma’s. Sages Sanaka, Sanandana and others of that group sing the praise of the Lord as the Internal Controller. Thus Nammāḻvār, stands out as the only poet covering all the aspects of the Lord. It is also noteworthy that the Āḻvār repeatedly refers to the Lord’s inmanence, full and complete, setting at naught the controversial view held by some that the Lord’s pervasion is only partial and not complete.
 
 \(ii\) ‘*Spiral conch*’ stands for all the Lord’s effulgent weapons, like discus, mace etc, even as ‘Pot-dancing’ stands for all the other activities of Lord Kṛṣṇa.Translation
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes blissful saying “I can praise him in all his states such as all-pervading antharyAmi, and avathArams (incarnations)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is there anyone like me who can praise him in all his states such as all-pervading antharyAmi, and avathArams (incarnations)?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is there anyone like me who can praise him in all his states such as all-pervading antharyAmi, and avathArams (incarnations)?”. nithyasUris (eternally free souls) being engrossed in the unlimited pleasure in paramapadham, would not know anything else; since mukthar (liberated souls) would not think about the material realm as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) will not contemplate about the material body after reaching the spiritual realm), they are comparable to nithyar (nithyasUris); sages like parASara, pArASarya (vyAsa) et al would each be engaged in different aspects; SrI vAlmIki bhagavAn would not think about anything other than SrI rAmAvathAram; SrI parASara bhagavAn and SrI vEdha vyAsa bhagavAn would not think about anything other than krishNAvathAram; SrI Saunaka bhagavAn would be greatly attached to archAvathAram; unlike all of these personalities, I can sing about any aspect of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) – is there any one comparable to me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnaththum – in svarga (heaven) which is indicated by the word “*AkASa*” (sky)  
+uL vAnaththu – residing inside the sky  
+umbarum – in the higher regions  
+maNNuLLum – in the earth  
+maNNin kIzh thAnaththum – the lower regions below earth such as pAthALa etc  
+eN thisaiyum – eight type of entities (which exist in these different regions, classified by categories such as dhEva (celestial), manushya (human), thiryak (animal), sthAvara (plant) and varNa such as brAhmaNa, kshathriya, vaiSya and SUdhra)  
+thavirAdhu – without missing anything  
+ninRAn thannai – one who has the nature of pervading everything
+
+(not only protecting by pervading everywhere in this invisible manner,)  
+kUn – bent  
+nal – attractive  
+sangam – having SrI pAnchajanya (the divine conch)  
+thada – large  
+kaiyavanai – one who is having divine hands  
+kudamAdiyai – one who performs activities such as dancing with pots, which captivate the hearts of everyone
+
+(in this state,)  
+vAnam kOnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the greatness of being enjoyed by nithyasUris (eternally free souls)
+
+(consuming all his states such as all pervading \[omnipresence\], incarnations, his activities and his supremacy)  
+kavi solla vallERku – for me who can sing his praises  
+ini – now  
+mARu – \[matching\] opponent  
+uNdE – is there any?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has the nature of pervading everything such as svarga (heaven) which is indicated by the word “*AkASa*” (sky), those who are residing in the higher regions, the earth, the lower regions below earth such as pAthALa etc and in the eight type of entities, without missing anything; is having large divine hands where he is having attractive bent SrI pAnchajanyam (the divine conch); he performs activities such as dancing with pots, which captivate the hearts of everyone; now, is there any \[matching\] opponent for me who can sing the praises of such emperumAn who has the greatness of being enjoyed by nithyasUris (eternally free souls)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAnaththum* – In svarga.
+- *vAnaththuL umbarum* – in those regions which are higher than such
+  svarga, i.e., mahar lOkam etc.
+- maNNuLLum – on the earth
+- *maNNin kIzhth thAnaththum* – in the lower regions such as pAthALam
+  etc.
+- *eN thisaiyum* – eight directions.
+- *thavirAdhu ninRAn thannai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  fully pervades all these regions and the residents of these regions
+  such as dhEva (celestial beings) etc, like the presence of \[water
+  in\] ocean. With this, the difference between aNu dhravyam (objects of
+  minuteness) and vibhu dhravyam (objects of hugeness) is explained.
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is aNu (miniscule) will not pervade the whole body; AkAsa
+  (ether) which is huge and all pervading, does not control the entities
+  which it is pervading.
+
+Alternative explanation,
+
+- *vAnaththum* … – Higher regions such as svarga etc and the great
+  brahmA et al who reside in such higher regions.
+- *kUnal sangath thadakkaiyavanai* – Such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is pervading everywhere, incarnates among those pervaded objects to be
+  with them – that is being explained here. When asked “Such emperumAn
+  who is incarnating, is he descending with a mortal body?”, as said in
+  [thiruvAimozhi
+  3.5.5](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-5-sadhu-sanaththai/)
+  “*Adhi am sOdhi uruvai angu vaiththu ingup piRandha*” (having the same
+  primordial spiritual splendorous form here as present in
+  paramapadham), he brought in his auspicious spiritual form and
+  presented the same as a human body.  It is said in SrI bhAgavatham 5.3
+  “*jAthOsi dhEva dhEvE SaSanka chakra gadhAdhara*” (Oh lord of
+  nithyasUris who are the controllers of dhEvas (celestial beings)! you
+  have taken birth with your conch, disc and mace).
+
+&nbsp;
+
+- *kUnal sangam* – As said in SrI rAmAyaNam ayOdhyA kANdam 4.42
+  “*prAnjalim prahvamASInam*” (humbly sitting with folded palms),
+  pAnchajanyam which resembles lakshmaNa who is bowing out of enjoying
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  SrI pAnchajanyAzhwAn is known for enjoying
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  hands and mouth.
+- *thadak kaiyavanai* – The hands are so huge that, even if both the
+  realms (spiritual and material realm) rest on them, there is lot more
+  space remaining to accommodate more.
+- *kudamAdiyai* – Just as he pervaded everywhere, he danced with pots to
+  be seen by everyone in the town. This is an example for all his divine
+  activities.
+- *vAnak kOnai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is bestowing his presence not just for a town, but for the whole
+  \[spiritual\] realm.
+- *kavi solla vallERku* – For me who can glorify such emperumAn in all
+  of his forms/states.
+- *ini mARu uNdE* –  Should I say specifically “*agal vAnam*” (the
+  spiritual realm) \[as in previous pAsuram\]? There is no one in both
+  the realms \[spiritual and material realm\].
+</details>
 </details>
 </details>

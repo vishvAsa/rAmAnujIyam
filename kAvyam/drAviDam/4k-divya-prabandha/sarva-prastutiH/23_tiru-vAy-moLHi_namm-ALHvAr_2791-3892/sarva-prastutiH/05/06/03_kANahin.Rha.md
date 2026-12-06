@@ -1,7 +1,6 @@
 +++
 title = "०३ काणहिन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९० - ०३</summary>
 
 काण्गिऩ्ऱ निलमॆल्लाम् याऩे ऎऩ्ऩुम्  
@@ -173,5 +172,121 @@ The mother tells the kinsmen that, unlike them all, with a narrow vision, confin
 
 ता!! (जनरिगॆ) काणुव भूमियू, आकाशवू, अग्नियू, वायुवू, समुद्रवू, ऎल्लवू नाने ऎन्दु ई नन्न मगळु हेळुत्ताळॆ समुद्र वर्णनाद आ स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ. इवळ चरित्र गळन्नु निमगॆ नानु एनॆन्दु वर्णिसलि ? 
 षष्ठ दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the th pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter is saying that the unlimited pancha bhUthams (five elements) starting with earth are all at her disposal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter is saying that the pancha bhUthams (five elements) which are the main cause for the universe which is known through pramANams (authentic scriptures), are all at her disposal”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kANginRa – seen (through pramANam)  
+nilam ellAm – all the pruthvi (land/earth, which is the last of the five elements)  
+yAnE – I am  
+ennum – she said;  
+kANginRa – seen, in the same manner  
+visumbu – AkASam (Ether, which is the first of the five elements)  
+ellAm – all  
+yAnE – I am  
+ennum – she said;  
+kANginRa – main among the luminous objects  
+vem – hot  
+thI – agni (fire)  
+ellAm – all  
+yAnE – I am  
+ennum – she said;  
+kANginRa – the previous element \[to fire, in sequence of creation\]  
+i – these – being in close proximity, due to sustaining  
+kARRu ellAm – vAyus (airs)  
+yAnE – I am  
+ennum – she said;  
+kANginRa – the next element \[to air, in sequence of creation\]  
+kadal – water  
+ellAm – all  
+yAnE – I am  
+ennum – she said;  
+kANginRa – attractive  
+kadal – (infinite) ocean like  
+vaNNan – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having such form  
+ERak kolO – has entered?  
+kANginRa – seeing  
+ulagaththIrkku – you who don’t know anything beyond this world  
+kANginRa – my very beautiful daughter who can see what is not seen by any one  
+kArigai – daughter  
+seyginRa – actions  
+en – in what way  
+sollugEn – I can explain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) said “I am all the land which is seen”; she said “I am the ether which is seen”; she said “I am the hot fire, which is main among the luminous objects”; she said “I am all these vAyus, which arrive previous \[to fire, in creation sequence\], which are in close proximity, due to sustaining us”; she said “I am all the water, which is the next element \[to air in creation sequence\]”; Has [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having an ocean like attractive form, entered into her? Oh you who don’t know anything beyond this world which you are seeing! In what way can I explain the actions of my very beautiful daughter who can see what is not seen by any one?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kANginRa* *nilam* … – She is saying that the whole land mass which
+  cannot be seen if one sets out to see them, is at my disposal. This is
+  the pruthvi (earth) which is in the form of effect and can be seen by
+  our eyes. If this itself is so vast, the nature of the pruthvi which
+  is in the causal form can only be known by SAsthram and is much
+  greater than the visible earth.
+- *kANginRa visumbu* … –  She said that the AkASam (ether/space) which
+  provides space for this vast earth, which cannot be fully seen, is
+  also at her disposal.
+- *kANginRa* *ikkARRu* … – In the same manner, she said that the fire
+  and the air which can be felt, are at her disposal.
+- *kANginRa kadal vaNNan …* – She said that the ocean which cannot be
+  fully seen by those who desire to see it, is also at her disposal. Did
+  the
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is having invigorating ocean like form, where the onlookers cannot
+  take their eyes off, come and enter her?
+- *kANginRa ulagaththIrkku …* – As you too are watching her like me,
+  what can I tell you now; is there any difference between you and me,
+  in being unable to explain her state?
+- *kANginRa* *en kArigai* … – What can I explain about my daughter who
+  is immersed in the infinite
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  said in thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the
+  speech returned unable to measure
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  qualities) and is speaking about him?
+</details>
 </details>
 </details>

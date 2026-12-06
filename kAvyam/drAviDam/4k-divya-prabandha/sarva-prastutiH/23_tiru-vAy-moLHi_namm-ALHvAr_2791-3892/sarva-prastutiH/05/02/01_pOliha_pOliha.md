@@ -1,7 +1,6 @@
 +++
 title = "०१ पॊलिह पॊलिह"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४४ - ०१</summary>
 
 पॊलिग पॊलिग पॊलिग।  
@@ -213,5 +212,166 @@ Singing sweet songs in His praise, all over the land.
 \(ii\) All sins, however, deadly, having been destroyed, there is no question of the Subjects going to hell and hence, there is no work for Yama, so far as the denizens of this abode are concerned.
 
 \(iii\) Even Kali Puruṣa will soon become defunct-this was the prophesy of no less than Saint Nammāḻvār, blessed by the Supreme Lord with far-sighted knowledge, envisioning the future advent of Tirumaṅkai Āḻvār and Śrī Rāmānuja. The expression, “Please note”, carries with it an aura of certainty, the sure fulfilment of this prophesy. This is further reinforced by saying that the entire land is filled with devotees, singing the Lord’s praise, leaving no room whatsoever for Yama and his hordes or Kali and his agents to step in and play their pranks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing the abundance of SrIvaishNavas, performs mangaLASAsanam (well wishes) to them.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing the abundance of bhAgavathas who are sustained by sarvESvaran, performs mangaLASAsanam to them.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadal – like an attractive ocean, which is containing precious gems inside it  
+vaNNan – by sarvESvaran who has greatness due to having distinguished qualities and form  
+bUdhangaL – those who were reformed to become bhAgavathas (who are sustained by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+maN mEl – in this earth (which is contrary to enjoying bhagavAn’s qualities)  
+maliya – to be present in abundance  
+pugundhu – entered
+
+(bhagavAn’s qualities)  
+isai – with music  
+pAdi – sing  
+Adi – (out of great joy) dance, with their heads heading the ground  
+uzhi thara – to engage everywhere  
+kaNdOm – we have seen;
+
+(thus)  
+val uyirch chAbam – very strong curses in the form of ignorance etc, which are unnatural for the AthmA, and which can be exhausted by experiencing the results  
+pOyiRRu – have been destroyed;
+
+(as the avidhyA (ignorance), karma (puNya/pApa) get destroyed)  
+naliyum – that which tortures due to such avidhyA, karma etc  
+naragamum – narakams (hellish regions)  
+naindha – are broken;
+
+(thus)  
+namanukku – for yama, who controls such hellish regions  
+ingu – in this material realm  
+yAdhu – to be controlled  
+onRum – anything  
+illai – not present;  
+kaliyum – the defect of the times \[kaliyuga\], which is the cause for all these aforementioned  
+kedum – will be destroyed;  
+kaNdu koNmin – as said in “*kalau krutha yuganthasya*“, see for yourself that this occurred by the presence of bhAgavathas who engage in virtuous activities from the times of krutha yuga;  
+poliga poliga poliga – let this become more abundant!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+We have seen those who were reformed to become bhAgavathas by sarvESvaran who has greatness due to having distinguished qualities and form like an attractive ocean, which is containing precious gems inside it, entered this earth to be present in abundance, sing with music, dance and engage everywhere; thus, very strong curses in the form of ignorance etc, which are unnatural for the AthmA, and which can be exhausted by experiencing the results have been destroyed; narakams which torture due to such avidhyA, karma etc, are broken; and thus, there was nothing present to be controlled by yama who controls such hellish regions; the defect of the times \[kaliyuga\], which is the cause for all the aforementioned aspects, will also be destroyed. As said in “*kalau krutha yuganthasya*“, see for yourself that this occurred by the presence of bhAgavathas who engage in virtuous activities from the times of krutha yuga; let this become more abundant! Following Sruthi (vEdham) which says “*SAnthiS SAnthiS SAnthi:*“, here too, “poliga” is repeated thrice. Since bhUtha is a gender neutral word, it indicates “ahRiNai” (in thamizh, animals, plants and non-living things are considered as ahRiNai, and celestial beings and humans are considered as uyarthiNai).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *poliga poliga poliga* – Let this become abundant! Let this become
+  abundant! Let this become abundant! As in “*SAnthiS SAnthiS SAnthi:*”
+  (Peace! Peace! Peace!), mangaLASAsanams (well wishes) done according
+  to vaidhika method, will be done in repetition of thrice. When asked
+  “Should [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  also not perform mangaLASAsanam first to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and then to bhAgavathas, as done by
+  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) \[in
+  [thiruppallANdu](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu/)\]?”,
+  nanjIyar mercifully explained “Yes – In ‘*vIRRirundhu Ezhulagu*‘,
+  AzhwAr performed mangaLASAsanam to bhagavAn and now he is performing
+  mangaLASAsanam to bhAgavathas”. periyAzhwAr is following the footsteps
+  of nammAzhwAr who is paramAchArya (the supreme AchArya).
+- *pOyiRRu val uyirch chAbam* – The hard SApa (curse) for the AthmA,
+  left. pApa (sin) is called SApa (curse) since as one who is cursed
+  will have to go through the effects, here too, those who have sins,
+  need to exhaust them by experiencing the results of them. The avidhyA
+  (ignorance) etc which have affected the AthmA have gone now.
+- *naliyum naragamum naindha* – Even the naraka (hellish regions) where
+  the chEthanas, based on their karma, are brought and tortured, have
+  been broken. Since there is no one to be handled in naraka, it fell
+  into ruins.
+
+When asked “What did the controllers of those places do?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *namanukku ingu yAdhu onRum illai* – yama too can go and search in
+  paramapadham \[for his own upliftment\], since he has nothing to do in
+  the places where he was in charge.
+- *yAdhu onRum illai* – Even dharmaputhra (yudhishtra) had to visit hell
+  once \[not to suffer for punishment, but just as a visit\], there is
+  none present even for such visits.
+
+When asked “But this is the situation in krutha yugam \[the first of the four yugams, when everyone is very pious\]; would this happen in kali yugam \[the last yugam, when impious nature is rampant?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *kaliyum kedum* – Even that kali will be destroyed. First explanation
+  – Whatever explained previously may be explained in the context of
+  past, and this highlighting of
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), i.e.,
+  “*kedum*“,  may be explained in the context of future. Another
+  explanation – “*kedum*” is explained as present, highlighting that the
+  bad times are already over and we are seeing the good times already.
+
+When asked “How can you say this while kali yugam is happening?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *kaNdu koNmin* – Do I need to instruct explicitly for what can be
+  personally experienced by you?
+
+When asked “How are you saying that, this \[sufferings\] will end?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *kadal vaNNan bUdhangaL* – All these sufferings occur due to absence
+  of bhAgavathas, and once they exist and start moving around, will
+  these sufferings remain? “*yathra ashtAkshara samsidhdha*: … *na
+  thathra sancharishyanthi …*”  (In those places where those bhAgavathas
+  who are faithful towards thirumanthram reside, there will be no
+  disease, famine and robbery).
+- *kadal vaNNan bUdhangaL* – Since the root for the word “*bhU*”
+  indicates “that which exists \[based on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  existence'”, here bhAgavathas are indicated by the word “*bUthangaL*”
+  (bhUthams). bhAgavathas constantly remember bhagavAn’s invigorating
+  form and sustain themselves.
+
+When asked “Isn’t it in paramapadham, where we find those who are captivated by his beauty?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *maN mEl* – AzhwAr specifically highlights saying “right here”.
+
+When asked “Is it like finding an oasis (water body) in a desert, we are finding one or two bhAgavathas in this samsAram (where devotion to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is difficult to acquire)?”, AzhwAr says,
+
+- *maliyap pugundhu* – As said in [thiruvAimozhi
+  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+  “*adiyArgaL kuzhAngaL*” (Groups of devotees), arriving in crowds.
+- *isai pAdi* … – We have seen them out of great joy singing, dancing
+  wildly and walking over the head of yama et al. *uzhitharugai* –
+  roaming around freely without any fear.
+</details>
 </details>
 </details>

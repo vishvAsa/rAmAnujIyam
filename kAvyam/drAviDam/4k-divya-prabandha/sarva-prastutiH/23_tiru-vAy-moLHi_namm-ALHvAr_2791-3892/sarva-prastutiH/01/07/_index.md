@@ -1,7 +1,6 @@
 +++
 title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,51 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 त्यागे हेतूज्झितस्य, **प्रवहद्**-उपकृतेर् **दुस्त्यज**-स्वानुभूतेः ।  
 त्यागाकाङ्क्षा-**निरोद्धुः** श्रित-हृदय-पृथक्-कार-**नित्याक्षमस्य**  
 स्वात्म-श्लिष्टस्य गायच्-**छ्रम-हर**-यशसः **सेवनं** स्वाद्व् **अवोचत्** ॥ (1-7) 18
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P187]] tiruvAimozhi 1.7 – piRavit tuyar.
+
+सत्-चित्त आकर्ष हेतोः (1.7.1) अघ शमन निधेः (1.7.2) नित्य भोग्य अमृतस्य (1.7.3)  
+त्यागे हेतु उज्झितस्य (1.7.4) प्रवहदुपकृतेः (1.7.5) दुस्त्यजस्व अनुभूतेः (1.7.6),  
+त्याग आकाङ्क्षा निरोद्धुः (1.7.7) श्रित हृदय पृथक्-कार नित्य अक्षमस्य (1.7.8)  
+स्वात्म श्लिष्टस्य (1.7.9) गायच्-Àम हर यशसः (1.7.10) सेवनं स्वादु अवोचत् (1.7).  
+
+sat-citta Akarsha hetoh (1.7.1) agha Samana nidheh (1.7.2) nitya bhogya amRtasya (1.7.3)
+
+tyAge hetu ujjhitasya (1.7.4) pravahad upakRteh (1.7.5)
+
+dus-tyajasva anubhUteh (1.7.6) ।  
+
+tyAga AkAn'gkshA niroddhuh (1.7.7) Srita hRdaya pRthak-kAra nitya akshamasya (1.7.8)
+
+svAtma SlishTasya (1.7.9) gAyac-chrama hara yaSasah (1.7.10)
+
+sevanam svAdu avocat (1.7) ॥  
+
+The theme emphasized by svAmi DeSikan in this tiruvAimozhi is 'sevanam svAdu' – Worship of BhagavAn is sweet, it is supreme delight (bhajanam parama bhogyam), as indicated in the last phrase of the above Slokam. The ten guNa-s selected from the ten pASuram-s of this tiruvAimozhi will all support this point.
+
+[[P188]] Those who perform worship of BhagavAn without any desire except attaining Him will find the worship absolutely delightful. Those who perform the worship for other benefits will not derive that full delight. The idea reflected in this tiruvAimozhi is conveyed in chapter 9 of the gItA in the chapter on 'rAja vidyA'.
+
+राजविद्या राजगुह्यं पवित्रमिदमुत्तमम्।  
+प्रत्यक्षावगमं धर्म्यं सुसुखम् कर्तुमव्ययम्॥  
+rAja vidyA rAja guhyam pavitram idam uttamam ।  
+pratyakshAvagamam dharmyam su-sukham kartum avyayam ॥  
+
+---9.2 "This knowledge about worship is the best among all knowledge. This is greatest of secrets. It will lead to the actual realization of BhagavAn. It is the path of righteous conduct. It leads to the greatest of happiness. It leads to the Eternal Benefit".
+
+Thus, by revealing to us the following ten ratna-s embedded in the ten pASuram-s of this tiruvAimozhi, svAmi DeSikan describes that the message of NammAzhvAr in this tiruvAimozhi is that worship of BhagavAn is very sweet and of immeasurable delight – sevanam svAdu.
+
+He is skilled in attracting the minds of all jIva-s towards Him, no matter what benefit they seek (1.7.1)
+
+He destroys the effects of all karma-s when one worships Him by keeping Him as a treasure in one's mind (1.7.2)
+
+Meditating on Him and His leelA-s will remove the ignorance and the sorrow associated with samsAra, and will yield the ultimate knowledge needed for liberation (1.7.3)
+
+There is only benefit for the jIva in worshiping Him, and there is absolutely no cause or justification that can be found for not worshiping Him (1.7.4) He helps us in an unending stream of ways to attain His Divine Feet (1.7.5) He gives such great experiences of Himself to the devotee that make it impossible for a devotee to even think of moving away from Him (1.7.6) [[P202]] Through His leelA-s and His kalyANa guNa-s, He ensures that the devotee does not have the slightest desire to leave Him (1.7.7)
+
+BhagavAn Himself is powerless to leave the prapanna's mind because the mind has surrendered to Him through the purushakAratvam of Nappinnai, and He doesn't have the power to displease Nappinnai (1.7.8) It is impossible for the prapanna to leave Him also, since the prapanna who has had the realization of the eternal relationship with Him as His servant, cannot live without having the natural joy of kai'nkaryam to Him (1.7.9) He is One with infinite kalyANa guNa-s that drive away all the sufferings of those who sing the praise of His guNa-s (1.7.10).
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -130,5 +174,88 @@ The Āḻvār through this decade disregards the kevalars ‘one who is situated
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 Easy worshippability apart, the Lord should also be adorable.. We see around quite a few persons whom it is easy to please but we don’t like to court as there is nothing attractive or prepossessing in them. This decad shows that the Lord is highly adorable because of His extraordinary sweetness. As Nampiḷḷai would have it, the Lord is adorable to such an extent that He grows envious of His devotees and wants to adore them, in turn, having Himself tasted the sweetness of adoration. In śloka ‘manujatva tiroitena.........’ of Pādukā Sahaśram, Śrī Vedānta Deśika observes that, unlike the previous Avatāras when the Lord came all alone, He assumed four forms when He came down as Śrī Rāma and the three younger brothers. The purpose behind this was to adore His own pair of sandals which have a high reputation of their own. This He did in His other form as Bharata. Had Rāma come alone, He couldn’t have achieved this purpose.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-parivathil/ "thiruvAimozhi – 1.6 – parivathil")
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth decad – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) censures those who worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) but desire ulterior benefits from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the supreme master, divine consort of srI mahAlakshmi, abode of all auspicious qualities, being complete in infinite bliss, one who is capable of transforming his devotees to have more bliss than he has. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes ecstatic thinking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s quality of bestowing their desired results (though they don’t want him) and explains that devotion towards such emperumAn is the most enjoyable aspect.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In sixth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the following aspects considering that even if [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is easily worshiped, he is also most enjoyable to establish his relishable nature.
+
+- [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  purity
+- His unsurpassed blissful nature
+- His avathArams are more enjoyable than his form in paramapadham
+- that there is no reason to be separated from such enjoyable
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- that he will not disassociate himself from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- even if he wants to leave
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), AzhwAr
+  would not allow that
+- even if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  wants to leave,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will not let that happen
+- even if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) can
+  be separated, AzhwAr’s heart cannot be taken away from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- there is no question of
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) leaving
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- even after eternally enjoying
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  there is no satiation (there will be more desire to enjoy him)
+
+Thus, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the enjoyable aspect of surrendering unto emperumAn.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is easily worshipped. Here, he explains that such surrendering to emperumAn is also enjoyable. Surrendering unto [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is so enjoyable that he himself will desire for it even though he is not suited for surrendering to anyone (as he is the [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) – supreme lord).
+
+In  bhagavath gIthA 9.3, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “*asradhdhadhAnA: purushA: dharmasyAsya paranthapa \| aprApya mAm nivarthanthE mruthyu samsAra varthmani \|\|*”  (Oh arjuna who can destroy the enemies! Those who have no faithful desire in this upAsanA (path of devotion), instead of reaching me, return to this material realm which causes death (again and again)). [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) said “*asya dharmasya*” because it (devotion towards him) is most dear to him as well. “*aprApya mAm nivarthanthE*” – when I am eagerly waiting to remove their hurdles and lead them to the best path, they seek out self-destruction in this material realm.
+
+nampiLLai then quotes bhagavath gIthA 9.2 “*rAja vidhyA rAja guhyam pavithramidham uththamam \| prathyakshAvagamam dharmyam susukam karthumavayayam \|\|*” (This knowledge (about brahmam) is the top most of all knowledge; best; pure; can make me manifest to your external senses; means for liberation; can be practiced joyfully; imperishable).
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is sriya:pathi (divine consort of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)), being the abode of all auspicious qualities, being the master of all [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s, being the one who blesses bliss to those who approached him as explained in thaiththirya upanishath Anandhavalli “*Esha hyEvAnandhayAthi*” (this paramAthmA gives bliss to [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)). The bliss acquired by jIvAthmA during/after liberation is due to (being permanently connected to) him only. Since our surrender is also towards him, that is also blissful. Though, this is blissful from the time of approaching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), how can some people pray for ulterior benefits and leave him? This way [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) censures those kEvalars (ones who are situated in kaivalya nishtai \[enjoying oneself after being liberated\] instead of bhagavath nishtai \[serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]) and since he sustains himself by the sweetness of being surrendered to emperumAn, he completes the decad explaining the enjoyable nature of surrendering to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-1-piravith-thuyar/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-2-vaippam-maruntham/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-3-ayar-kozhunthay/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-4-mayarvu-ara/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-5-viduveno-en-vilakkai/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-6-piran-perunilam/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-7-yan-otti/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-8-ennai-negizhkkilum/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-9-amarar-muzhumudhal/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-10-agalil-agalum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-11-kudainthu-vandunnum/)
 </details>
 </details>

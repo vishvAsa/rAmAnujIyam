@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्नदाविमेलैयाय् एर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५२ - ०८</summary>
 
 ऎऩ्ऩ तावि मेलैयाय् एर्गॊळ् एऴु लगमुम्,  
@@ -200,5 +199,129 @@ And yours in me; how can I express this blending unique indeed?
 \(b\) Very keen on getting at me, You pervaded all things in their entirety, to ensure that I don’t slip off, by any means.
 
 \(ii\) It sounds rather odd that the Lord’s Soul should be at the disposal of the Āḻvār. But the illustrious Yāmunācārya put it straight, by pointing out that there was nothing odd about this, because there is none to inhibit the Lord when, at His volition, He chooses to place Himself at the disposal of one of His subjects. When the individual Soul has to attain the Lord, the former’s ‘*Karma*’ could operate as the impediment, which has to be cut out, by His grace. In the reverse gear of the Lord subordinating Himself to the Individual, there can be no obstruction whatsoever!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The union between [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and me, by which one person’s nature, existence, actions etc are fully dependent on the other person, is beyond words”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Can I speak about your nature when you have pervaded all the worlds for me and accepted me?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennadhu Avi mElaiyAy – intent on my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+
+(pervaded by you)  
+ErkoL – having natural radiance  
+Ezh ulagamum – all worlds which are classified into seven categories  
+thunni – completely pervading  
+muRRum – all objects  
+Agi – having them as \[your\] prakAra (attributes/modes)  
+ninRa – stood  
+sOdhi – naturally lustrous  
+gyAnam – knowledge  
+mUrththiyAy – oh one who is having as true nature!  
+ennadhu Avi – my AthmA’s nature  
+unnadhum – enjoyable for you  
+unnadhu Avi – your divine AthmA’s nature  
+ennadhum – enjoyable for me  
+inna vaNNamE – in this manner  
+ninRAy – you stood  
+enRu uraikka vallEnE – how will I sing/praise this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is intent on my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), you are completely pervading all naturally radiant worlds which are classified into seven categories, having all objects as \[your\] prakAra (attributes/modes) and having naturally lustrous knowledge as your true nature! My AthmA’s nature is enjoyable for you and your divine AthmA’s nature is enjoyable for me; how will i sing/praise this situation? Thus, the love of both [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is explained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ennadhu Avi mElaiyAy* – Accepting my existence, and having great joy
+  due to that; also explained as – one who is intent on attaining me.
+  Also, “*ennadhu Avi mElaiyAy*” is *sambOdhanam* (calling out).
+- *Er koL* … – Due to the joy of acquiring
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), even his
+  omnipresence is appearing fresh; alternative explanation – when some
+  one \[king\] wants to capture a person \[his lady love\], he would
+  surround the whole town, similarly,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  pervades everywhere to capture AzhwAr \[Usually, this is explained
+  with the following example – when a thief/terrorist hides in a town
+  and the military wants to capture him, they will surround the entire
+  town. Similarly, emperumAn pervades everywhere to capture his dear
+  devotees\] .
+- *Er koL Ezh ulagamum* – Only after uniting with AzhwAr, the jagath
+  (universe) appears new/fresh. As said in “*uNdi udal kAttum*” (when
+  some one eats to his full satisfaction, his body will reflect that),
+  when SarIri \[emperumAn who is the AthmA of all\] feels complete \[by
+  uniting with
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\], the
+  SarIra (body) will also reflect that; he is jagath SarIri (one who has
+  the universe as his body).
+- *thunni muRRum Agi ninRa* – As the jAthi (the species) is all
+  pervading in every vyakthi (a creature of that species) \[For example:
+  humanness is all pervading in a human being, in every single part of
+  that person\],
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is pervading all objects without any limitation.
+- *sOdhi gyAna mUrththiyAy* – Having knowledge in the form of lustre as
+  your true nature.
+- *unnadhu ennadhu Aviyum ennadhu unnadhu Aviyum* – My AthmA is yours
+  and your AthmA is mine. \[That is\] I am under your full control and
+  you are under my full control. When
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) was
+  explaining this, some SrIvaishNavas asked “It is understandable that
+  this AthmA is under
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  full control; but how come he is under full control of this
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)?”.
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
+  explained – When the AthmA says “Let me be under his control fully”,
+  he may not fulfil that due to his own bondage; but when
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  places himself under an
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
+  control, there is no possibility of violating that; thus, his vow of
+  making himself under the control of his devotee, is that which will be
+  long-lasting. And hence, one needs to only doubt “if the AthmA can
+  fully be under the control of sarvESvara?”.
+- *inna vaNNamE ninRAy* – you remained in this manner.
+- *enRu uraikka vallEnE* – How can I sing such praNayithva (great love)
+  of yours?
+</details>
 </details>
 </details>

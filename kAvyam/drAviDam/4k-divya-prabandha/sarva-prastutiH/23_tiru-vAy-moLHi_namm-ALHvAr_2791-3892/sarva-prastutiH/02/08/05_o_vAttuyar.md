@@ -1,7 +1,6 @@
 +++
 title = "०५ ओ वात्तुयर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९८४ - ०५</summary>
 
 ऒवात्तुयर्प्पिऱवि युट्पडमऱ्ऱॆव्वॆवैयुम्,  
@@ -220,5 +219,153 @@ Tortoise, Fish and Man, and protected the worlds, one and all.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The routine of the Universe falling under the three major compartments of creation, preservation and dissolution, goes on uninterruptedly because of the ever-alert and omnipotent Lord who directs and controls them all. No doubt, He dowered on all of us, limbs and sense-organs to put us on a career of gainful activity with a view to attaining Him, but even if we stray away from Him He is such an indefatigable cultivator who doesn’t lose heart when the yield is low or next to nothing, but goes on with His cultivation, hoping for better days. That is why He takes all the trouble to incarnate in various forms and goes on with His work of resuscitation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) elaborates [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s *sarvasajAthIyathvam* (being born in all species) saying “emperumAn would mercifully incarnate as hayagrIva et al to protect the universes created by him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the unique nature of the many incarnations assumed by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the cause of all to protect the result of his creation.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains previously highlighted thiruvAimozhi 2.8.1 “[*iNaivanAm epportkum*](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-1-anaivadhu-aravanaimel/)” (would be born among all species).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+OvA – continuous (without break)  
+thuyar – one that gives distress  
+piRavi – creation which binds AthmA to birth  
+utpada – including  
+maRRu – others such as sustenance, annihilation etc  
+evvevaiyum – all other activities  
+mUvA – effortlessly  
+thani mudhalAy – being the singular cause who does not expect anyone’s help  
+mUvulagum – of the (created) universe  
+kAvalOn – being the protector  
+dhEva – for the dhEvas (celestial beings) starting with brahmA et al  
+Adhi dhEvar – for those nithyasUris who are beyond the reach (of such dhEvathAs)  
+perumAn – being the lord  
+en – for me  
+thIrththan – like a river bank, that is easily approachable
+
+(for the protection of such universe)  
+mAvAgi – incarnating as hayagrIva (horse-headed form, who is the propagator of vEdham)  
+AmaiyAy mInAgi – incarnating as kUrma (tortoise) and mathsya (fish) (who are propagators of purANas)  
+mAnidamAm – and also incarnated as human form (who is the propagator of gIthOpanishath – bhagavath gIthA)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the effortless singular cause of the created universe, without expecting anyone’s help. He is the protector of such universe which gives continuous  distress for the AthmA, continuously by binding it to the universe. He is also in control of all other activities including 
+sustenance, annihilation etc. He is the lord for those nithyasUris who are beyond the reach of the dhEvas (celestial beings) starting with brahmA et al and is like a river bank that is easily approachable by me. Such emperumAn (for the protection of such universe) incarnates as hayagrIva (horse-headed form, who is the propagator of vEdham), as kUrma (tortoise) and mathsya (fish) (who are propagators of purANas) and also incarnated as human form (who is the propagator of gIthOpanishath – bhagavath gIthA).  
+This pAsuram elaborates thiruvAimozhi 2.8.1 “[*iNaivanAm epportkum*](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-1-anaivadhu-aravanaimel/)” (would be born among all species).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *OvAth thuyar piRavi utpada …* – Before he said in [thiruvAimozhi
+  2.8.2](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-2-nindhum-thuyar/)
+  “*nIndhum thuyarp piRavi*” (sorrowful birth etc which are difficult to
+  cross-over); here he says – it is not just something that gives us
+  opportunities to recoup and escape – it is those six aspects (jAyathE
+  – birth, asthi – existence, pariNamathE – change, vivardhathE –
+  growth, apakshIyathE – decay, naSyathi – disappearance) and the
+  objects of such aspects which cause continuous sorrows.
+- *mUvAth thanimudhal – mUvA* – without laziness, effortlessly; this is
+  explained as adjective for both “*OvAth thuyar piRavi utpada*” and
+  *“thani mudhal*“, that is,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  being the singular cause without laziness for these six aspects which
+  go on eternally in continuity (*pravAha rUpaththAlE nithyam*) and
+  being the effortless singular cause of these entire creations. Though
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  gives body/senses to AthmAs to facilitate them to worship him, if they
+  misuse the tools, he would think “if they do like this, let me develop
+  their taste towards me over time”, will allow them to continue in
+  their path and be neutral/indifferent towards them. Thus, even if they
+  digress from his own desire (of accepting all of them), like a farmer
+  who would try growing crops again and again instead of giving up, he
+  keeps engaging in creation again and again. This is explained in
+  periya thiruvanthAdhi 18 “*sOmbAdhu ippal uruvai ellAm padarviththa
+  viththA*” (without laziness, you, who are the original cause who
+  created this universe that has variegated aspects).
+
+What is he creating and protecting?
+
+- *mUvulagum kAvalOn* – whatever that is in the boundary of the material
+  realm. Two explanations for mUvulagam:
+  - 3 layers – Lower layer (seven worlds below bhUmi (earth) – athala,
+    vithala, …, pAthAla), middle layer (Earth), upper layer (six worlds
+    above earth – bhuva:, svarga, maha:, jana:, thapa:, sathya).
+  - 3 types of worlds – kruthakam (3 worlds below mahar lOkam – bhU:
+    (earth), bhUva:, svarga) – these are recreated as part of each
+    manvanthra (life of manu – 71 chathur yugams approximately),
+    akruthakam (3 worlds above mahar lOkam) – jana:, thapa:, sathya –
+    these remain undisturbed even during the dissolution of a
+    manvanthra, kruthakAkruthakam (maharlOkam) – this gets recreated at
+    a lesser frequency \[during the beginning of brahmA’s day which
+    contains 1000 chathur yugams\] \[Here the context of recreation is
+    within the boundary of brahmA’s one day\].
+- *kAvalOn* – Protecting by propagating SAsthram etc.
+
+Does he protect without minimizing his supremacy?
+
+- *mAvAgi …* – akarmavaSya (one who is not bound by karma) being born
+  amongst / like karmavaSya (one who is bound by karma).
+- *mAvAgi* – incarnated as hayagrIva mUrththi (horse headed form).
+- *AmaiyAy mInAgi* – incarnations which are focussed on revealing
+  sacred/true knowledge.
+- *mAnidamAm* – incarnations such as SrI rAma, krishNa et al. As
+  explained in SrI rAmAyaNam sundhara kANdam 35.11 “*maryAdhAnAm cha
+  lOkasya karthA kArayithA cha sa:*” (That SrI rAma is the epitome of
+  maintaining honour/dignity and one who engages others to be
+  honourable/dignified) and in bhagavath gIthA 3.21 “*yadhyadhAcharathi
+  SrEshta: …*” (whatever performed by great person, common men will
+  follow…”.
+
+Who is the person who makes himself available in such mortal forms?
+
+- *dhEvAdhi dhEva perumAn* – He is beyond the reach of nithyasUris who
+  cannot handle the smell/acquaintance of dhEvas (celestial beings) who
+  cannot handle the smell/acquaintance of humans.
+- *en thIrththanE* – two explanations:
+  - pure –
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    who has the purity to purify me; he changed my desire from worldly
+    matters, towards him (I was like those who desire for cheap foods
+    when most delicious foods are available).
+  - easily approachable – he is like the banks of a river where we can
+    step in and immerse.
+</details>
 </details>
 </details>

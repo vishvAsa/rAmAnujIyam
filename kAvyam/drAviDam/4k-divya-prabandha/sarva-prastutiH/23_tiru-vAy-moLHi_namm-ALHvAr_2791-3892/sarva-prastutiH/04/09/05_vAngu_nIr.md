@@ -1,7 +1,6 @@
 +++
 title = "०५ वाङ्गु नीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१५ - ०५</summary>
 
 वाङ्गुनीर् मलरुलगिल्  
@@ -217,5 +216,131 @@ And pestilence and going hence to hell to drudge.
 \(i\) *Āḻvār to the Lord*: “Sire, are you keeping me on in this abode, just to witness and realise the harrowing depth of the sufferings of the worldlings, tossed up between birth on one side, and death, on the other, and old age and pestilence, in between? and then there are the postmortem sufferings in hell, far more severe. I pray Thee not to stir up my feelings any more, but to take me unto Thy feet without any further delay.”
 
 \(ii\) The frequent reference to the Gem hued Lord in these songs, emphasises the fact that the Āḻvār was weaned from the world, only when he came under the magic spell of His exquisite Form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should mercifully withdraw me from this world by showing its nature of being filled with [AthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who are suffering through janma (birth), jarA (old age) etc”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAngum – that which will consume (those objects which are caught in the tides)  
+nIr – having oceanic water  
+malar ulagil – in the vast earth  
+niRpanavum – immovable  
+thirivanavum – and movable entities  
+Angu – in those abodes  
+uyirgaL – AthmAs which are attached to the prANa (vital-air in body)  
+Ingu – here  
+piRappu iRappu piNi mUppAl – by birth, death, disease and old-age  
+thagarppuNNum – are tortured;  
+idhan mEl – moreover  
+ven naragam – very cruel raurava narakam (hell) etc  
+ivai – these  
+enna ulagiyaRkai – How said are these worldly situations?  
+maNi – (to be at the disposal of his devotees) attractive and easily manageable like a blue gem  
+vaNNA – Oh one who is having a form!  
+nI – you  
+enai – me (who cannot bear this suffering)  
+vAngu – mercifully acknowledge me  
+adiyEnai – me (who is your servitor)  
+maRukkEl – don’t bewilder
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AthmAs which are attached to the prANa (life-air in body) of immovable and movable entities in the vast earth having oceanic water which will consume (those objects which are caught in the tides), are tortured here by birth, death, disease and old-age and moreover in very cruel raurava narakam (hell) etc; How sad are these worldly situations? Oh one who is having a blue-gem like form which is attractive and easily manageable! you mercifully acknowledge me and don’t bewilder me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAngu nIr malar ulagil* – effect will submerge in the cause \[among
+  the five great elements, water is considered as the cause for earth\];
+  in the vast earth which is consumed by the water; srushti (creation)
+  is preceded by layam (deluge).  Alternative explanation – vAngudhal –
+  curved, the world which is born from the lotus from the divine naval
+  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which is covered with water.
+- *niRpanavum thirivanavum* – immovable (plants, mountains etc) and
+  movable entities (humans, animals).
+- *Angu uyirgaL* –
+  [AthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which are present in those different bodies. Alternative explanation –
+  “*Angu*” is explained subequently, and just explaining the AthmAs
+  which are in immovable and movable entities.
+- *piRappu* … – They will be tortured in birth, death, disease and
+  old-age. This goes on as long as they exist in samsAram (material
+  realm).
+- *idhan mEl ven naragam* – On top of this, there is the cruel hell.
+  When compared to the life in hell, the life here looks a lot happier
+  enjoying all sorts of pleasures. Here in the earth, at least there is
+  fake joy, but there in hell, it is pure sorrow. Here, it is like a
+  person who is to be hanged momentarily, becomes thirsty and given
+  water which leads to momentary satisfaction; even that short relief is
+  not present in hell. This is how sad this worldly situations is!
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “So, what shall I do for you?”,
+
+- *Angu vAngu enai* – You should pull me into the spiritual abode where
+  you are seated on the divine throne and independently ruling over all
+  worlds as said in Siva \[linga\] purANam “*vaikuNtE thu parE lOkE
+  SriyA sArdham jagathpathi: \| AsthE vishNurachithyAthmA bhakthair
+  bhAgavathais saha\|\|*” (The inconceivable lord of the universe,
+  vishNu, mercifully resides along with SrI mahAlakshmi, in the supreme
+  abode, SrI vaikuNtam, along with bhkathas (devotees) and bhAgavthas
+  (his followers).
+- *maNi vaNNA* – You should manifest your divine form to me who is
+  attracted and attached to worldly pleasures like “giving such great
+  form to a dog”.  As said in iraNdAm thiruvanthAdhi 42 “*manaippAl –
+  piRandhAr piRandheydhum pErinbam ellAm thuRandhAr thozhdhAr aththOL*”
+  (Those who worship
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine shoulders will hate all these petty pleasures which are
+  acquired in this material realm by taking birth here), after seeing
+  his form, one will not like anything else.
+- *adiyEnai* – me who knows your form/nature, me who knows your divine
+  form in that great assembly \[in paramapadham\].
+- *maRukkElE* – You should ensure that I don’t get bewildered staying
+  amidst these samsAris who are being tortured by birth, old-age, death
+  etc. Don’t confuse me. \[Instead\] Accept me in theLivisumbu (clear
+  spiritual sky – paramapadham).
+- *adiyEnai maRukkElE* – Can you enjoy even those who are exclusively
+  engaged in service for you, in your leelAs (sports)?
+</details>
 </details>
 </details>

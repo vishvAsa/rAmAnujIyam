@@ -1,7 +1,6 @@
 +++
 title = "१० उदविक्कैम्मारु ऎन्नुयिरन्न"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५० - १०</summary>
 
 उदविक्कैम्मारु ऎन्नुयिरन्न उऱ्ऱॆन्निल्  
@@ -169,5 +168,147 @@ But then even that is but His own.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There’s no question of repaying the Lord’s extraordinary kindness; even otherwise, there is nothing the Āḻvār could call his own, which unto the Lord be could offer. Even the soul is not his but belongs to Him as His vassal from time immemorial. At least, in this land of dark nescience, people with their erronerous notions of ‘I’ and ‘Mine’ might commit the mistake of offering something to the Lord as their own and realise their mistake later on with the dawn of true knowledge regarding their essential nature. Surely, there is hardly any scope for the commission of a similar mistake in the yonder heaven populated by the ‘Nityās’ and ‘Muktās’, duly enlightened.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is feeling anguished for not being able to carry out a favour in return for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s great favour of engaging AzhwAr in singing thiruvAimozhi.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. When asked “Instead of grieving that you don’t have enough time to show your gratitude to him, can you not give something, which you own, in return, and sustain yourself?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I could do that, if I also have some belongings like ISvaran is having; but I don’t have any such belongings”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+udhavi – for the favour of engaging me in singing thiruvAimozhi  
+kaimmARu – favour in return  
+en uyir – my soul  
+enna – as
+
+(that)  
+uRRu – aptly  
+eNNil – if we tried to determine  
+Angu – in that state of favouring in return  
+adhuvum – that soul  
+maRRu – further  
+avan thannadhu – as it is exclusively subservient to him  
+ennAl – through me  
+thannai – him  
+padhaviya – soft  
+in – sweet  
+kavi – poem  
+pAdiya – sang  
+appanukku – for the benefactor  
+ingum – in this \[material\] realm  
+angum – in that spiritual realm  
+seyvadhu – can be done  
+edhuvum – anything even infinitesimal
+
+(favour in return)  
+onRum illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s favour of engaging me in singing thiruvAimozhi, if we aptly tried to determine \[offering\] my soul as the favour in return, in that state of favouring in return, since that soul is exclusively subservient to him, what infinitesimal act can be done in this material realm and that spiritual realm for the great benefactor who made me sing soft, sweet poem on him? Implies, after acquiring knowledge, for the AthmA which is always subservient to bhagavAn, irrespective of whether in the state of being mumukshu (one who is desiring of liberation) or a muktha (one who is liberated), there is no eligibility for offering itself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *udhavi* – udhavi – favour; kaimmARu – favour in return for that.
+- *en uyirenna* – AthmA which is eternal, has gyAna (knowledge) and
+  Anandha (bliss) as identity, and is praiseworthy; can it be offered?
+  Had emperumAn not blessed unblemished knowledge and devotion to start
+  with, we can do that; first he gave knowledge; this act of seeking to
+  do a favour in return on thinking about his favour, is similar to
+  *Athma samarpaNam* (offering oneself) during bewildered state. While
+  being bewildered, one should offer oneself; but on acquiring clarity,
+  one cannot remain saying “I have offered myself to him”; considering
+  “I have offered my belonging, i.e. myself to him” is lower than the
+  *AthmApahAram* (illegal claiming of self as independent instead of
+  considering self to be dependent on bhagavAn) which was being done
+  since time immemorial. If that was done, the previous state of
+  stealing of bhagavAn’s belonging continues; also, it is false to say
+  that one has acquired real knowledge. To avoid sarva mukthi
+  prasangArtham (to eliminate the question of everyone getting
+  liberated) one has to offer the soul; but when one acquires clarity in
+  the heart/mind, one will accept bhagavAn’s belonging \[AthmA\] to be
+  his. [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) too
+  said in sthOthra rathnam SlOkams
+  [52](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-52/)
+  and
+  [53](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-53/)
+  “… *mayA samarpitha: , … athavA kinnu samarpayAmi thE*” (I have
+  offered myself … (After knowing that everything is yours) what can I
+  offer to you?)
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too said in
+  [thiruvAimozhi
+  2.3.4](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-4-enadhu-aviyul/)
+  “*enadhAvi thandhozhindhEn*” (I submitted my self unto him) and
+  “*enadhAvi yAr yAn Ar*” (neither the actions of the AthmA nor the
+  doership of the AthmA that is submitting are under my control). As one
+  acquires true knowledge and gets closer to the goal, one will observe
+  both aspects. Hence, this explains the AthmA’s exclusive/deep
+  subservience which highlights that it is inapt for the AthmA to offer
+  itself and then show gratitude \[since AthmA is always owned by
+  bhagavAn\].
+- *uRReNNil* – If one look at this superficially, one can offer oneself;
+  but when a little bit of knowledge is acquired in the heart, and when
+  the true nature of the self is analysed, one cannot offer oneself.
+- *adhuvum* – AthmA too.
+- *maRRu* – others, i.e. the belongings of the AthmA.
+- *Angu avan thannadhu* – It is
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s,
+  when one needs to sustain oneself by doing something in return.
+- *ennAl …* – By me who is not supposed to even show gratitude, and he
+  who is a great benefactor.
+- *padhaviya in kavi pAdiya appanukku* – The benefactor who sang this
+  poem to cause new glories for himself, who is the object of the poem.
+- *edhuvum onRum illai seyvadhu* – There is nothing to be done.
+
+When asked “When one is here in this material realm, he cannot do anything due to limited knowledge \[and ability\]; but is there any restriction in doing something in return after being liberated and acquiring full knowledge \[and ability\]” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *ingum angE* – at least here in material realm, due to
+  dhEhAthmAbhimAnam \[identifying body with the soul\], as one roams
+  around thinking “I, mine”, one may think “there is something to be
+  done”; but there, in spiritual realm, after having eliminated all such
+  limitations \[with fully expanded knowledge\], it is not necessary to
+  explain that one need not do anything \[it is obvious that one will
+  have clear understanding of that\]; as said in chAndhOgya upanishath
+  8-12-2 “*svEnarUpENa abhinishpadhyathE*” (realises his basic nature) –
+  where one acquires true knowledge about self, hurdles will naturally
+  be removed.
+</details>
 </details>
 </details>

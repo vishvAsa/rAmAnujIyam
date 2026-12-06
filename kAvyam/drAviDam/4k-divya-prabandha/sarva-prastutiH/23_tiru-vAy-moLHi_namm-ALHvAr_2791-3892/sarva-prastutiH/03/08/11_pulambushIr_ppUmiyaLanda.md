@@ -1,7 +1,6 @@
 +++
 title = "११ पुलम्बुशीर् प्पूमियळन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१०० - ११</summary>
 
 पुलम्बुसीर्प् पूमि अळन्द पॆरुमाऩै,  
@@ -291,5 +290,121 @@ Will, one and all, ascend the resplendent heaven.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As the Āḻvār aspired for heavenly bliss in this decad those that recite these ten stanzas are also assured of their ascent to heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In  the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Any one who learned and memorized just the pAsurams in this decad, as desired in this decad, will reach the divine abode of parampadham where there is no hurdle in the endlessly joyful experience”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr explains attaining of paramapadham as the result for this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pulambu sIr – having qualities that are praised (by everyone)  
+bUmi – world  
+aLandha – measured  
+perumAnai – sarvaESvara  
+nalam koL – having auspiciousness (of attachment towards experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+sIr – having qualities such as gyAna (knowledge) etc  
+nal – wonderful  
+kurugUr – leader of [AzhwArthirungari](http://azhwarthirunagari.koyil.org/)  
+SatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sol – mercifully spoken by  
+valam koNda AyiraththuL – among the thousand pAsurams which have the strength of conveying the meanings  
+Or – unparalleled  
+ivai paththum – this decad  
+sonnAl – if recited  
+yAvarum – everyone  
+ilangu vAn – in radiant paramapadham  
+ERuvar – will ascend
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvara (supreme lord) who is having qualities that are praised (by everyone) measured the world; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is having auspicious qualities such as gyAna etc and is the leader of the wonderful [AzhwArthirungari](http://azhwarthirunagari.koyil.org/), mercifully spoke the thousand pAsurams which have the strength of conveying the meanings on such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); if this unparalleled decad among those thousand pAsurams is recited, everyone (who recites them) will ascend to the radiant paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pulambu sIr* – His qualities are such that they are glorified by
+  everyone like done by
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *bUmi aLandha perumAn* – AzhwAr praised the sarvaswAmy (supreme lord
+  of all) \[not some ordinary person\] who measured the world \[by
+  stretching his foot\] and eliminated its anya SEshathvam (being ruled
+  by some one other than
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  and svasvAthanthryam (independence) through his pAsurams.
+- *nalam koL sIr* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who has the
+  SrIvaishNavaSrI (wealth of being a SrIvaishNava) due to craving
+  greatly for bhagavAn. That is, his sensory organs craving like
+  [chEthana
+  (sentient),](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  that too each sense craving for the activity of all other senses,
+  himself craving for all of those activities. The words of nammAzhwAr
+  who is the leader of the wonderful AzhwArthirunagari, who is having
+  the goodness of desiring for experience of bhagavAn and who is with
+  qualities such as gyAna etc.
+- *valam koNda* … – \[valam is explained as surrounding/circumambulating
+  and balam (strength)\] Circumambulating and consuming
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is revealed in these pAsurams \[i.e., clearly explaining about
+  bhagavAn\]. Also explained as having the ability (strength) to explain
+  the meanings clearly.
+- *ilangu vAn …* – When this unparalleled decad is recited, irrespective
+  of the nature and qualities of the individual, one will attain
+  paramapadham which has the distinguishing aspect of experience of
+  bhagavAn without any break. As said in chAndhOgya upanishath “*sa
+  EkadhA bhavathi* …” (that liberated person will assume one form, three
+  forms, many forms and serve
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)),
+  they will enter paramapadham where they will assume many forms and the
+  sensory organs in each of those \[divine\] forms can enjoy emperumAn
+  fully.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

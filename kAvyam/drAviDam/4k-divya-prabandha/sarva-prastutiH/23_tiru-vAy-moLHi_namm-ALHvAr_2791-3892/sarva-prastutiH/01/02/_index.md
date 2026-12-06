@@ -1,7 +1,6 @@
 +++
 title = "+०२ श्रीः श्रीयैनमः"
 +++
-
 श्रीः श्रीयैनमः
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -25,6 +24,37 @@ title = "+०२ श्रीः श्रीयैनमः"
 तादृक्-सर्वानुकूल्याच् च्यवनवद्-इतर-प्राप्य-वैषम्यवत्त्वात् ।  
 सर्वत्राप्य् अक्षि-पातात् शुभ-विभवतया मानसाद्य्-अर्च्य-भावात्  
 सङ्कोचोन्मोचकत्वाज् जगद्-**अयनतयोपादिशत्** सर्व-योग्यम् ॥ (1-2) 12
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P75]] tiruvAimozhi 1.2 - vIDumin muRRavum
+
+स्वामित्वात् (1.2.1) सु-स्थिरत्वात् (1.2.2)  
+निखिलनिरुपधि-स्वात्मविद्-ग्राह्य-भावात् (1.2.3)  
+तादृक्-सर्वानुकूल्यात् (1.2.4) च्यवनवद्-इतर-प्राप्य-वैषम्यवत्वात् (1.2.5) ।  
+सर्वत्रापक्षपातात् (1.2.6) शुभ-विभवतया (1.2.7) मानसाद्-यर्च्य-भावात् (1.2.8)  
+सङ्कोचोन्मोचकत्वात् (1.2.9) जगद् अवनतया (1.2.10) उपादिशत् सर्व-योग्यम् (1.2)॥  
+
+SvAmitvAt (1.2.1) su-sthiratvAt (1.2.2) nikhilanirupadhi-svAtmavid-grAhyabhAvAt (1.2.3)
+
+tAdRk-sarvAnukUlyAt (1.2.4) cyavanavad-itara-prApya-
+
+vaishamyavatvAt । (1.2.5)  
+
+sarvatrApakshapAtAt (1.2.6) Subha-vibhavatayA (1.2.7)
+
+mAnasAd-yarcya-bhAvAt (1.2.8)
+
+sa'nkoconmocakatvAt (1.2.9) jagad avanatayA (1.2.10)
+
+upAdiSat sarva-yogyam (1.2) ॥  
+
+AzhvAr enjoyed BhagavAn's paratvam in the first tiruvAimozhi. In the second, he is giving upadeSam to others. SrImad TirukkuDandai ANDavan points out that it is not because AzhvAr is satisfied with the enjoyment of BhagavAn that he has turned to giving upadeSam to others, but it is because he is overwhelmed by his joy of enjoying BhagavAn that he wants to share his joy [[P76]] with others. So he is addressing those who are receptive, and tells them that they should discard their bad tendencies and acquire devotion to Him; he hopes that he can then enjoy BhagavAn together with the people who have thus become purified. The first pASuram of the second tiruvAimozhi starts with "vIDumin muRRavum" - muRRavum vIDumin - give up everything that is opposed to worshiping Him as the Supreme Deity.
+
+The guNam that svAmi DeSikan has identified for this tiruvAimozhi is that BhagavAn is sarva-yogyan - One whom everyone should be able to worship with equal ease (found in the lat line of Slokam 12 above); He is sarva-saman - equally accessible to all, impartial to everyone; He is sarva-ArAdhyan - fit to be worshiped by all. The ten guNa-s of the ten pASuram-s of this tiruvAimozhi are those that have been chosen such that they stand in support of this guNam at the daSakam level.
+
+Thus, AzhvAr is instructing us through the 10 guNa-s sung in the 10 pASuram-s of tiruvAimozhi 1.2 that BhagavAn as 'sarva yogyan' - as described by svAmi DeSikan in the last line of Slokam 12 of tAtparya ratnAvali - "upAdiSat sarvayogyam".
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -212,5 +242,167 @@ Kulacēkara Āḻvār sang, in his ‘Perumāḷ Tirumoḻi, IV decad:
 > Holding sway under a single parasol, white as the full moon;  
 > Instead, ‘tis my earnest will that I should, as a jungle stream.  
 > Course through Tirumalai with its honey-studded flower gardens”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/?p=1877 "thiruvAimozhi – 1.1 – uyarvaRa")
+
+[![sriman narayanan-nanmazhwar](https://divyaprabandham.koyil.org/wp-content/uploads/2015/04/sriman-narayanan-nanmazhwar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/04/sriman-narayanan-nanmazhwar.jpg)srIman nArAyaNan – nammAzhwAr
+
+**Highlights from [thirukkurugaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+It is natural for devotees (who are fully focussed on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) alone) to share and discuss the svarUpa (divine nature), rUpa (forms), guNa (qualities), chEshtitha (activities) etc of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) with many. Seeing that there are not many who are purely focussed on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) alone, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) considers “Even if we have to transform them to be purely focussed on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) alone, let that happen and then we can share this experience together”. He starts instructing detachment towards worldly matters which is the first step in bhakthi yOgam which is a means to becoming fully focussed on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), after enjoying [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s parathvam (supremacy), being blissful, as explained in bhagavath gIthA 10.9 “*bhOdhayantha: parasparam*” (discussing with each other) – one cannot bear without discussing with others about these divine matters, realises that there is none  qualified to have discussion with him. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) contemplates the method to reform worldly people and share these divine matters with them. He realizes that “[chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s (sentients  – ones with knowledge) usually reject/avoid unfavourable aspects and accept favourable aspects. Similarly, let me highlight what is unfavourable for them in this samsAram and the enjoyable nature of bhagavath vishayam and reform them”. He instructs them about the temporary and insignificant nature of this world and the pure [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is filled with auspicious qualities and instructs them to pursue bhakthi yOgam \[path of devotion\] to worship him.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) mercifully explains the process of worshiping [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) through parOpadhEsam (instructions to others) in this decad. Since [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the sarvasmAthparan (most supreme) and he is to be worshipped, aspects which are considered as hurdles in his worship are to be given up. AzhwAr explains how such unfavourable aspects are to be given up. He also explains the insignificant nature of worldly matters and the glorious nature of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). He also explains how the hurdles are removed and the true goal is accomplished.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Same as [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction**
+
+mOksha sAsthram has 2 aspects – [thathvam (truth about the entities)](http://ponnadi.blogspot.com/p/thathva-thrayam.html) and upAsanam (process to achieve mOksham). In the [first decad](https://divyaprabandham.koyil.org/?p=1877 "thiruvAimozhi – 1.1 – uyarvaRa"), [thathvam](http://ponnadi.blogspot.com/p/thathva-thrayam.html) is explained clearly. This decad is the summary of upAsanam related aspects.
+
+[thirumAlai ANdAn](https://acharyas.koyil.org/index.php/2013/02/24/thirumalai-andan/) explains this decad with respect to prapaththi as heard from [ALavandhAr](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/). [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) too was doing the same until he completed srI bhAshyam (commentary from vEdhAntha/brahma sUthram). Subsequent to completion of bhAshyam (to present consistent views between vEdhAntham and thiruvAimozhi), he started explaining this decad with respect to bhakthi yOgam. [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/) too followed the same principle.
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s bhakthi (devotion) and prapaththi (surrender) are indistinguishable (in one aspect he looks like performing prapaththi and in another aspect he looks like performing bhakthi) and he has abundance of both (due to his unflinching love/devotion towards [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)).
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) was fully blessed by [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) with blemishless knowledge and he in turn performs saraNAgathi to [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) in various pAsurams. So, his bhakthi itself was blessed by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and his bhakthi is something which is part of the goal (to perform kainkaryam one needs devotion – that devotion/desire is AzhwAr’s bhakthi which was blessed by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself). bhakthi is explained as being supported/decorated by karmA (activity) and gyAnam (knowledge) – i.e., by following the process of karma yOgam and gyAna yOgam, one’s mind gets purified and engages in bhakthi yOgam. But for AzhwAr, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s mercy takes the role of karmam and gyAnam.
+
+So, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is explaining **sAdhya bhakthi** (bhakthi that is part of bhagavath kainkaryam). If we consider, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) to be instructing **sAdhana bhakthi** (bhakthi yOgam as explained in vEdhAntham), a few contradictions will arise:
+
+- Since he has full knowledge of everything (and not a confused person)
+  – he would not practice one thing (saraNAgathi/sAdhya bhakthi) and
+  instruct some thing else (sAdhana bhakthi yOgam) to others.
+- Based on previous point, If we say, he is instructing sAdhana bhakthi,
+  then his own greatness that “he was fully blessed with blemishless
+  knowledge/devotion by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  causeless mercy” will become invalidated.
+- Finally, “apasUdhrAdhikaraNa nyAyam” which explains that “sUdhra
+  (persons of 4th varNam) cannot engage in sAdhana bhakthi” will be
+  invalidated. This is explained in detail in arumpadham. There was a
+  virtuous king named jAnasruthi. When two rishis wanted to bless him,
+  they took the form of 2 hamsa (swan) birds and flew on top of him.
+  While crossing him, one bird told the other “please ensure that your
+  shadow does not follow on jAna sruthi (since he is a virtuous king)”.
+  The other bird asks “Why should I be careful? Is he like raikva?”
+  Hearing this jAnasruthi went searching for the mahAn \[a great
+  person\] named raikva (who he understood to be a great mahAn from the
+  words of the second bird). He found raikva to be in the most
+  abominable form and yet requested him to teach brahma vidhyA. First
+  raikva says he should perform service to learn brahma vidhyA.
+  jAnasruthi replies he does not have time to perform service to raikva
+  due to administrative duties. Then raikva says “bring lots of wealth”
+  and jAnasruthi obliges and offers his everything. Seeing his great
+  desire raikva says that since jAnasruthi is a sUdhra, he will not
+  teach him brahma vidhyA.
+  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
+  while explaining the word “sUdhra” here, says that one who has not
+  undergone upanayanam (sUdhra) is not qualified to learn brahma vidhyA.
+  But he explains that, here sUdhra is explained as “sOchanAssUdhra:”
+  (one who is with sorrow is a sUdhra) – since jAnasruthi was lamenting
+  greatly due to lack of brahma vidhyA, he is qualified to learn the
+  same. Thus, while sAdhana bhakthi is only applicable for thraivarNikas
+  (brAhmaNa, kshathriya and vaisya), sAdhya bhakthi is applicable for
+  everyone. And since
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  is instructing to all
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  who are bound in this material world, he is explaining sAdhya bhakthi
+  only.
+
+From the above, it is concluded that [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is instructing the same sAdhya bhakthi  (which he received from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) out of his unconditional grace) to others.
+
+A few questions arise on why he is instructing to others after fully experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in the [previous decad](https://divyaprabandham.koyil.org/?p=1877 "thiruvAimozhi – 1.1 – uyarvaRa").
+
+- Is he instructing others since he has seen bhagavath vishayam fully
+  (and there is nothing left to experience)? No. As he himself explains
+  in thiruvAimozhi itself, there is no end to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  glories and it cannot ever be fully experienced. He too has unlimited
+  desire to experience
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  more and more. So, this is not the reason.
+- In some cases, one develops taste towards something but after
+  sometime, one will start losing interest. Is bhagavath vishayam like
+  that? No, as he himself says in thiruvAimozhi 2.5.4 “*eppozhudhum nAL
+  thingaL ANdu Uzhi UzhidhoRum appozhudhaikku appozhudhu en ArAvamudhE*”
+  (Everyday, month, year, epoch after epoch, everytime you are so new
+  and nectarean) – he is ever tasteful.
+- Is this for AzhwAr to be seated as an AchArya (master)? No.
+- Is this for name, wealth and fame? No.
+- Is it to fulfil injunctions of sAsthram that says an AchArya must
+  teach the sishya? No.
+
+His teachings are the outcome of his own overflowing blissful experience. bhagavath vishayam is not to be enjoyed alone. He seeks out for good companions to share this blissful knowledge and only finds samsAris (materialistic persons). Just like he was attached to bhagavath vishayam, samsAris were attached to worldly pleasures. He could not bear the suffering of samsAris and desperately wants to remove their sufferings. nanjIyar often explains “if one has vaishNavathvam (vaishNava quality), he himself will know that. When he sees others sufferings and suffers for that he can consider himself to be a vaishNava. When he sees others sufferings and feels ‘let them suffer’, he cannot consider himself to be a vaishNava”.
+
+To uplift them, AzhwAr explains the limitations of wordly pleasure and benefits of bhagavath vishayam. Realizing that, he explains insignificant/temporary nature of worldly pleasures and the eternal/glorious nature of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s relationship with [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s are not something new and it is always there for every [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), the manthram that is to be pursued for such persons who realise [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), his most worshippable nature and finally the need for detachment towards worldly pleasures and surrendering to [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/?p=2217 "thiruvAimozhi – 1.2.1 – vIdumin muRRavum")
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-2-minnin-nilaiyila/ "thiruvAimozhi – 1.2.2 – minnin nilaiyila")
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-3-nir-numathu/ "thiruvAimozhi – 1.2.3 – nIr numathu")
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-4-illathum-ullathum/ "thiruvAimozhi – 1.2.4 – illathum uLLathum")
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-5-arrathu-parru/ "thiruvAimozhi – 1.2.5 – aRRathu paRRu")
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-6-parru-ilan/ "thiruvAimozhi – 1.2.6 – paRRu ilan")
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-7-adangu-ezhil/ "thiruvAimozhi – 1.2.7 – adangu ezhil")
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-8-ullam-urai/ "thiruvAimozhi – 1.2.8 – uLLam urai")
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-9-odunga-avan/ "thiruvAimozhi – 1.2.9 – odunga avan")
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-10-en-perukku/ "thiruvAimozhi – 1.2.10 – eN perukku")
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-11-serth-thadam/ "thiruvAimozhi – 1.2.11 – sErth thadam")
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+After enjoying bhagavAn’s supremacy fully, AzhwAr starts explaining the means to attain such emperumAn in this decad, to others. Due to the greatness of the matter he experienced, AzhwAr thought that he can share this with others and saw the samsAris (materilistic people) of this world. They were fully drowned in worldly matters. Out of his great mercy, he wanted to help them as well and instructed them to give up attachment to worldly matters and pursue devotion towards bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+भगवान के परत्व का परिपूर्ण अनुभव करने के बाद, इस दशक में आळ्वार, ऐसे भगवान को प्राप्त करने के उपाय का इन दस पासुरमों में समझा रहे हैं।
+
+इस बात के महत्व को समझते हुये, आळ्वार अपने दिव्य अनुभवों को, सभी के साथ साझा करने का विचार कर इस जगत के संसारियों की तरफ देख रहे है।
+
+सभी जन साँसारिकता के मोहमाया में डूबे हुये है। अत्यंत कृपालु होने के कारण आळ्वार उनकी सहायता करने की इच्छा से, उन्हे साँसारिक मोहबंधनों को छोड भगवान के प्रति भक्ति बढ़ाने का उपदेश दे रहे है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎम्बॆरुमाऩिऩ् परत्वत्तै मुऴुवदुमाग अऩुबवित्त पिऩ्बु, आऴ्वार् अन्द ऎम्बॆरुमाऩै अडैवदऱ्कु वऴियै इन्दप् पदिगत्तिल् मऱ्ऱवर्गळुक्कु उबदेसम् सॆय्गिऱार्। ताम् अऩुबवित्त विषयम् मिग उयर्न्ददाग इरुक्क, इदै मऱ्ऱवर्गळुडऩ् पगिर्न्दुगॊळ्ळ निऩैत्तु इङ्गिरुक्कुम् संसारिगळैप् पार्क्क, अवर्गळ् उलग विषयत्तिलेये मण्डिक् किडन्दार्गळ्। तऩ् पॆरुङ्गरुणैयाले अवर्गळुक्कुम् नऩ्मै सॆय्वोम् ऎऩ्ऱु पार्त्तु अवर्गळुक्कु मऱ्ऱ विषयङ्गळिल् आसैयैविट्टु पगवत् विषयत्तिल् पक्ति सॆय्युङ्गळ् ऎऩ्ऱु उबदेसम् सॆय्गिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंपॆरुमानर अधिपत्यवन्नू, मेल्मॆयन्नू पूर्तियागि आनंदिसिद बळिक , आऴ्वाररु अंतह ऎंपॆरुमानरन्नु पडॆयुवुदर बग्गॆ , ई पदिगॆयल्लि (dacad) अन्यरिगागि विवरिसिद्दारॆ. अवरु अनुभविसिद विषयद श्रेष्ठतॆय दॆसॆयिंद मत्तु ई लोकद संसारिगळिगागि आऴ्वाररु इदन्नु बेरॆयवरिगू तिळिसलु योचिसिदरु. ई जगत्तिन संसारिगळु लौकिक विषयगळल्लि संपूर्णवागि मुळुगिद्दरु. आऴ्वाररु तम्म अमितवाद करुणॆयिंद नमगॆ सहाय माडलु मत्तु नम्म लौकिक विषयगळिगॆ इरुव अंटन्नु,नंटन्नु बिडिसलु मत्तु भगवंतनल्लि भक्तियन्नु हॊंदलु ई पदिगॆयन्नु रचिसिरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+[1-1 उयर्वऱ](https://divyaprabandham.koyil.org/index.php/2021/05/thiruvaimozhi-1-1-telugu-simple/)
+
+भगवान् यॊक्क आधिपत्यान्नि पूर्तिगा आस्वादिंचिन पिदप, आळ्वार् ई पदिगंलो आ भगवानुडिनि पॊंदे मार्गालनु विवरिंचडं प्रारंभिस्तुन्नारु. तानु अनुभविंचिन विषयं यॊक्क गॊप्पतनं कारणंगा, आळ्वार् इतरुलतो आ विषयान्नि पंचुकोवालनुकॊनि ई संसारुलवैपु चूस्ते, वाळ्ळु  प्रापंचिक विषयाललो पूर्तिगा मुनिगिपोयि उन्नारु. गॊप्प दयतो वाळ्ळकि सहायं चेयालनुकुन्नारु. भौतिक आसक्ति  वदुलुकोवालनि, भगवान् पट्ल भक्तिनि पॆंचुकोवालनि वाळ्ळकि बोधिंचारु.
+</details>
 </details>
 </details>

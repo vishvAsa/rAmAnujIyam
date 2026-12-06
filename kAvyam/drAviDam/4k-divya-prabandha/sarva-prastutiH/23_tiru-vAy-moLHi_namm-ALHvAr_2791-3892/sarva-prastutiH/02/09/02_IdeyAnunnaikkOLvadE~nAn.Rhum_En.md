@@ -1,7 +1,6 @@
 +++
 title = "०२ ईदेयानुन्नैक्कॊळ्वदॆञान्ऱुम्, ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९२ - ०२</summary>
 
 इदेयाऩुऩ्ऩैक् कॊळ्वदॆञ्ञाऩ्ऱुम्, ऎऩ्  
@@ -225,5 +224,142 @@ To reach your feet, difficult to attain, with no loss of time.
 \(ii\) About the lending of the hand of wisdom, here is an anecdote, very instructive.
 
 Mutaliyāṇṭāṉ and Empār were colleagues and co-disciples of Śrī Rāmānuja. During a fairly long spell of absence of the former from Śrīraṅgam, a disciple of his stayed with Empār. One of those days, quite a few disciples of Empār were administered by him the five-fold sacraments enjoined for Śrī Vaiṣṇavas. The aforesaid disciple of Mutaliyāṇṭāṉ also got the sacraments from Empār along with the others. To an enquiry by Empār, whether the disciple in question had spiritual relationship with any other Preceptor, the answer was assuring enough and indicated that there was no other spiritual mentor. But then, when Mutaliyāṇṭāṉ returned to Śrīraṅgam, this particular disciple went back to him, and served him as before. When Empār got to know of this, he hurried to Mutaliyāṇṭāṉ and expressed regret for the administration of the Sacraments to the disciple in question during Āṇṭāṉ’s absence from the station. But Āṇṭāṉ’s magnanimity put Empār at ease, in no time. The former observed: “If two persons stretch out their hands to one fallen into a well, it is so much the easier both for the riser and the raisers”. The helping hand, in this case, refers to the spiritual knowledge imparted by both the preceptors.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requests [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to mercifully bless him quickly to be fulfilled to say “I have attained the goal \[that was explained in previous pAsuram\]”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requests [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to bless him with the knowledge that matches this relationship (between himself and emperumAn).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram. In the first pAsuram, he desired for the goal for his body; here, he desires for the goal for the mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – for me, this taste-inducing  
+mai – black/dark  
+thOy – abundant  
+sOdhi – having radiance  
+maNi – like a precious gem  
+vaNNam – having beautiful form  
+endhAy – Oh my lord!  
+unnai – you  
+yAn – I  
+engyAnRum – at all times  
+koLvadhu – the result of having  
+IdhE – this only;
+
+What is that?  
+eydhA – difficult to achieve  
+nin – your  
+kazhal – divine feet  
+yAn – I  
+eydha – to attain  
+gyAnak kai – the helping-hand of knowledge that gives clarity  
+thA – you give  
+kAlak kazhivu – delay  
+seyyEl – don’t do
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord who is having abundantly blackish form resembling a radiant beautiful precious gem which induces my attachment towards you! This is the result of having you all the times. What is ***this***? It is your divine feet which are difficult to achieve for me. You give the helping hand of knowledge that gives clarity to attain them without making any delay. gyAnam (knowledge) is explained as kai (helping hand), since that is his hold.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Though in the previous pAsuram [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “*IdhE*” (only this – being connected to your lotus feet), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thought “Sometimes if we hear the same matter repeatedly, mind may desire for something else; so, I should confirm if AzhwAr is well engaged in this goal” and asked “What do you need in addition to this?”
+
+- *IdhE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says “this only”.
+
+How will I know that you are engaged in this goal only?
+
+- *yAn unnaik koLvadhu* – Our nature is the proof. I, the servitor, will
+  have only this from you, the master.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Though my swAmithvam (lordship) and your SEshathvam (servitude) existed forever, you had missed out on the opportunity to serve; that is why I have this doubt; how many days will this firmness last?”
+
+- *engyAnRum* – As long as the AthmA exists (that is, forever), this
+  will be my request.
+
+[ISwaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) asks “Who trained/educated you to be firm in this goal?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Is there anything else? Your physical beauty only”…
+
+- *en mai thOy …* – Oh my lord who revealed your lordship by showing the
+  complexion which resembles a precious gem which has radiant black hue.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Good. What shall I do for you?”
+
+- *eydhA nin kazhal yAn eydha* – You make me attain your divine feet
+  which are difficult to attain by anyone’s self effort. I should attain
+  it with the thought that “You blessed me that favour”.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Did you not get that when you were blessed “*mayarvaRa madhinalam*” (pure knowledge/devotion without any fault)”?
+
+- *gyAnak kai thA* – It is not as sufficient as you think; you have to
+  make me realize that “I have attained it”. The favour of knowledge is
+  like giving a helping hand to a drowning person.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
+  “*gyAnamAna kaiyaith thA*” (give me knowledge that is the helping
+  hand). Here, we should recollect the words of
+  [mudhaliyANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/) to
+  [embAr](http://acharyas.koyil.org/index.php/embar/) which is “when
+  someone falls in a well, if two persons give their hand, it will be
+  easy on both those who are helping and the one being helped; so be it”
+  \[A Sishya of
+  [mudhaliyANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/)
+  goes to [embAr](http://acharyas.koyil.org/index.php/embar/) and serves
+  him when mudhaliyANdAn was away. embAr thinks he has not had pancha
+  samskAram (initiation) and performs the same to him without realizing
+  [ANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/) is already
+  his AchArya, but later comes to know about it. When ANdAn returns, the
+  Sishya returns to ANdAn and informs about the incident. At that time
+  ANdAn tells embAr not to worry saying the aforementioned words – such
+  was his magnanimity\].
+- *gyAnak kai thA* – Alternatively, when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  asks “Is that goal not achieved only by those who have para bhakthi,
+  para gyAnam and parama bhakthi?”,
+- *gyAnak kai thA* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even
+  those, you need to bestow them to me and accept me at your lotus
+  feet”.
+
+When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “I will do so”,
+
+- *kAlak kazhivu seyyEl* – Azhwr says “Don’t delay. My word/request has
+  always been ‘immediately’ “.
+</details>
 </details>
 </details>

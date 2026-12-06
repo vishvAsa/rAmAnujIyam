@@ -1,7 +1,6 @@
 +++
 title = "०५ मनमेउन्नै वल्विनैयेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९९ - ०५</summary>
 
 मनमेउन्नै वल्विनैयेन् इरन्दु  
@@ -151,5 +150,123 @@ That thrives so well on His charming person.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Apprehending that his mind might treat his advice lightly and even brush it aside, the Āḻvār stresses again, the imperative need of its sticking to the Supreme Lord of exquisite charm, bedecked with tuḷaci garland, cool and fragrant. This is like entreating a person to drink the delicious milk. In Vaiṣṇava symbology, the holy tuḷaci wreath (Vaijayanti) is Lord Viṣṇu’s sovereign insignium, proclaiming His Universal Lordship. The great Nañcīyar would go into raptures on beholding Namperumāḷ, the mobile Deity in Śrīraṅgam. decked with tuḻaci wreaths, during the ceremonial processions. He would then recite this song which sent him into transport of joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) dearly prays to his heart “Do not leave the greatly enjoyable [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+manamE – Oh heart!  
+unnai – you (who are more speedy in this matter)  
+val vinaiyEn – I am having great sin to be unable to tolerate the delay; due to my desire  
+irandhu – prayed  
+kanamE – firmly  
+sollinEn – told;  
+idhu – this  
+sOrEl kaNdAy – don’t let go;
+
+(when asked “which one?”)  
+punam – in its own habitat  
+mEviya – due to growing  
+pU – fresh  
+thaN thuzhAy – thiruththuzhAy (thuLasi)  
+alangal – one who has as garland
+
+(for this enjoyability)  
+Edhum – in any manner  
+inam – match  
+ilAnai – having greatness of not having \[a match\]  
+adaivadhum – this aspect of reaching.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh heart! I am having great sin to be unable to tolerate the delay; due to my desire I prayed to you and firmly told “don’t let go of this”; \[don’t let go of\] this aspect of reaching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the greatness of not having a match in any manner and who is having thiruththuzhAy garland which is fresh due to growing in its own natural habitat \[emperumAn’s divine body\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *manamE unnai* – Am I not calling you as if you are slow, while you
+  are the cause for my mOksham and is ahead of me in reaching him? While
+  love towards bhagavAn is natural for you, I am telling you this due to
+  my helpless state.You who are ahead of me and who need to be slowed
+  down by me as said in [periya thiruvandhAdhi
+  1](https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-1/)
+  “*mundhuRRa nenjE iyaRRuvAy emmodu nI kUdi*” (Oh heart who has gone
+  ahead (of me)! You too join me and praise him with me).
+- *val vinaiyEn* – I have committed the sin of being unable to wait for
+  the eventual attaining of bhagavath vishayam. I don’t need to pray to
+  you \[because of any shortcoming in you\]; I am praying only due to my
+  great desire.
+- *irandhu kanamE sonnEn* – I held on to your divine feet and firmly
+  told. He is similar to maNakkAl nambi in praying and instructing
+  \[maNakkAl nambi showed great mercy to ALavandhAr by praying for an
+  opportunity to teach him\].
+- *idhu sOrEl kaNdAy* – Even if I told you “Love towards bhagavAn is not
+  beneficial; give it up”, don’t lose it! kanam – gold.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have
+  told you the highest principle”. As said in [periya thiruvandhAdhi
+  14](https://divyaprabandham.koyil.org/index.php/2018/10/periya-thiruvandhadhi-14/)
+  “*sAyAl kariyAnai* …” (AzhwAr telling his mind – How lowly are you to
+  approach
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is so great?)
+- *idhu sOrEl* – His mind asks AzhwAr “What are you talking about
+  here?”,
+- *punam …* – Reaching the greatly enjoyable emperumAn. Due to wearing
+  the garland made of thiruththuzhAy which grew on its own land, he has
+  no match. One who has this thuLasi garland on his shoulder, is hailed
+  as sarvAdhika (the greatest of all). Once during thirumuLaich chARRu
+  (ankurArpaNam which marks the commencement of a major uthsavam),
+  nanjIyar  mercifully recited this pAsuram. Since he had the previous
+  day’s celebration, *kaiyAr chakkaram* (*AzhwAr thirunAL* – [sEnai
+  mudhaliyAr](http://acharyas.koyil.org/index.php/vishwaksenar/)
+  puRappAdu to check the streets) fresh in his mind, he mercifully said
+  “To be *‘punamEviya pUndhaN thuzhAy alangal inam Edhum ilAn*‘ is
+  because he was mercifully seen in yesterday’s puRappAdu” \[here
+  nanjIyar sees and enjoys
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  through sEnai mudhaliyAr\]. *adaivadhu sollinEn – idhu sOrEl kaNdAy* –
+  is the kriyA (active instruction); also, when asked “what are you
+  saying to not lose?” – here AzhwAr saying “*inam Edhum ilAnai
+  adaivadhu*” can be considered as the kriyA.
+</details>
 </details>
 </details>

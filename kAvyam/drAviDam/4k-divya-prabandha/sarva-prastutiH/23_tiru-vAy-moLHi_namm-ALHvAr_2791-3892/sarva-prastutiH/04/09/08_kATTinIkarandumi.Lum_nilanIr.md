@@ -1,7 +1,6 @@
 +++
 title = "०८ काट्टिनीकरन्दुमिऴुम् निलनीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१८ - ०८</summary>
 
 काट्टिनी करन्दुमिऴुम् निलनीर्दी विसुम्बुगाल्,  
@@ -209,5 +208,160 @@ Then got inside Your stomach and was then let out?
 \(i\) The Lord tells the Āḻvār that He would certainly fulfil the Āḻvār’s desire. The Āḻvār, however, wants to know when exactly He would do it. The Lord has to set a date for the Āḻvār’s entry into heaven, even as Bharata was assured of Śrī Rāma’s return from exile at the end of fourteen years.
 
 \(ii\) Piḻḻai Tirunarayūr Araiyar is said to have observed that the net woven around each individual soul by the Almighty Lord, in the light of past Karma, has to be disentangled by Him alone, seeing that we are much-too-feeble and cannot disentangle even a bird’s nest. It is a matter of common knowledge that the intricately woven bird’s nest is neatly disentangled by the bird itself and man can, at best only destroy it, if ever he attempted to disentangle the nest. And so, He alone can undo this bondage of ours, and that He will do, when we clasp His holy feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eigth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Alright. I will fulfil your desire” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “When?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will you, who are the antharyAmi of the entire world, eliminate my presence inside this material world and accept me at your divine feet?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “I was ready to take you to paramapadham, but as you said ‘no’, I stopped short of doing it; do you have to beg me to get this done?”; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “if you are ready to do it, when will you do it”. \[Did AzhwAr refuse to go to paramapadham?\] AzhwAr said in [thiruvAimozhi 2.9.1](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-1-emma-vittu/) “*emmA vIttuth thiRamum seppam*” (won’t ask the great benefit of paramapadham).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAtti – (in previous creation) revealing  
+nI – you who are unconditional cause  
+karandhu – (during samhAram (deluge), conceal as said in “*thama: EkIbhavathi*” (everything becomes merged into primordial matter))  
+umizhum – (during srushti (creation), create as spitting out what was consumed before, without any change as said in “*yathApUrvamakalpayath*” (everything gets created as before)  
+nilam nIr thI visumbu kAl – the five great elements starting with pruthvi (earth)  
+Itti – collecting them (through the process of panchIkaraNam)  
+vaiththu – placing them (in the outside \[of the oval shaped world\] as layers of protection)
+
+(and in the inside)  
+imaiyOIr – brahmA et al, who don’t blink their eyes  
+vAzh – to be their abodes  
+amaiththa – prepared  
+thani muttai – unparalelled world  
+kOttaiyinai – unbreakable fort  
+kazhiththu – freeing  
+ennai – me who am desirous (to reach you, since the existence in this world is sorrowful for me)  
+un kozhum sOdhi – greatly radiant, which is distinguished/special for you  
+uyaraththu – the most supreme abode, paramapadham, as said in “*viSvatha:prushtEshu sarvatha: prushtEshu*” (higher than the \[material\] world, beyond everything \[material\])
+
+(very far away, even for brahamA, Siva, four kumAras et al)  
+kUdu ariya – difficult to attain  
+thiruvadikkaL – divine feet  
+engyAnRu – when  
+kUttudhi – will you unite me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You who are the unconditional cause, revealed (in previous creation) concealment as said in “*thama: EkIbhavathi*” and creation as spitting out what was consumed before, without any change as said in “*yathApUrvamakalpayath*“, collecting the five great elements starting with pruthvi (earth) and placing them in outside (as layers) and inside as abodes for those who don’t blink their eyes such as brahmA et al – this unparalelled oval-shaped world which is an unbreakable fort is created in this manner; when will you free me from this world and unite me who am desirous to attain your divine feet (which is difficult to attain) in the greatly radiant, most supreme distinguished/special abode, paramapadham, as said in “*viSvatha:prushtEshu sarvatha: prushtEshu*” ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAtti* – Like a
+  magician; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  manifested how he previously consumed everything as part of deluge and
+  made them to be identical with him and made the jagath (material
+  world) exist \[as a lump\] and how he subsequently created them as
+  said in thaiththirIya upanishath nArAyaNavalli “*dhAthA
+  yathApUrvamakalpayath*”
+  (\[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  through\] brahmA created like it was present in previous times (before
+  praLayam)).
+- *nI karandhu umizhum* – You who are the creator, yourself protected
+  everyone by placing them inside you during deluge, and once the deluge
+  was over, you let them out. Alternative explanation – you will
+  manifest the concealing and you will manifest the spitting out.
+  Through the five great elements which are consumed and spat out.
+- *Itti* – collecting them. Here thrivruth karaNam (process of creating,
+  using the three great elements – earth, water and fire) is explained
+  \[Highlighting thrivruth karaNam is a sample for explaining panchI
+  karaNam (process of creating using the five great elements)\]. As said
+  in SrIvishNu purANam 1.2.54 “*samEdhyAnyOnya samyOgam paraspara
+  samASrayA:*” (the five elements starting with earth are mixed with
+  each other and are present in every object), these five elements
+  cannot create any object on their own; even when together in equal
+  measures, they will not lead to any visible object; like a potter will
+  mix dust, mud and water in different proportion to create pots etc
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  creates these objects by mixing the elements in different
+  proportions\]; if the mutual causes remain in a singular form, the
+  effect will also remain singular \[indistinguishable from each
+  other\]; these five elements remain the primary raw materials and
+  secondary raw material to create different forms such as dhEva
+  (celestial), manushya (human), sthAvara (plant) and jangama (animals).
+  In this manner, emperumAn collects them and creates, using them.
+- *nI vaiththu amaiththa* – You created and placed.
+- *imaiyOr* … – To let me leave from this fort which is the unparalleled
+  world where brahmA et al engage in mischievous acts. A fort is where
+  one cannot enter from outside (easily) and one cannot exit from inside
+  (easily) – it would be like a maze where the entry and exit points are
+  difficult to ascertain.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself said in [SrI bhagavath gIthA
+  7.14](http://githa.koyil.org/index.php/7-14/) “*dhurathyayA*”
+  (difficult to cross over).
+- *ennai* – Me who am caught in this fort and who do not know the way to
+  escape. Me who am surrendered to you as you instructed in [SrI
+  bhagavath gIthA 7.14](http://githa.koyil.org/index.php/7-14/)
+  “*mAmEvayE prapadhyanthE mAyAm EthAm tharanthi thE*” (Only those who
+  are surrendered to me, can cross over).
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “after freeing you from this, where should I take you?”
+
+- *un kozhum sOdhi uyaraththu* – To the infinitely radiant paramapadham
+  which is untouched by material aspects and which is in the mode of
+  pure tranquility.
+- *kUttariya thiruvadikkaL* – The divine feet which are unreachable
+  based on one’s own self-effort.
+- *engyAnRu* – At least if you said as in SrI bhagavath gIthA 18.66
+  “*mAsucha:*” (do not worry), I can be content as said in SrI bhagavath
+  gIthA 18.73 “*sthithOsmi*” (I am well situated); so, you should just
+  mercifully say “I will accept you at my divine feet”. You should
+  mercifully say that you will come in 14 years to make bharatha happy
+  as said in SrI rAmAyaNam ayOdhyA kANdam 112.25 “*ArurOha ratham
+  hrushta:*” (bharatha climbed the chariot happily along with
+  Sathrugna). You should place me who want to be freed from here, in the
+  abode where you place those who are dear to you – when will you, who
+  are omnipotent, do it? You who created this fort, yourself should free
+  me from it. One should surrender to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  only to have the hurdles removed and to attain him also, he should be
+  attained through him only; SrI bhagavath gIthA 7.14 “*mAmEvayE
+  prapadhyanthE*” (surrender unto me only) and SrI bhagavath gIthA 18.62
+  “*thamEva SaraNam gachcha*” (surrender unto him only). piLLai
+  thirunaraiyUr araiyar explains “No one can dismantle a nest created by
+  a sparrow; how can the weakest samsAri break the nest/web created by
+  sarvaSakthi
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is omnipotent) based on the karma of each individual, without
+  surrendering unto him?”.
+</details>
 </details>
 </details>

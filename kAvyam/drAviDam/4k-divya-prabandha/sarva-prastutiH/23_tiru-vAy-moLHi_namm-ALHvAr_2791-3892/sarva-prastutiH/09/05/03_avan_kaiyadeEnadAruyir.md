@@ -1,7 +1,6 @@
 +++
 title = "०३ अवन् कैयदेऎनदारुयिर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१९ - ०३</summary>
 
 अवन् कैयदेऎनदारुयिर् अन्रिर्पेडैगाळ्  
@@ -163,5 +162,108 @@ Can I at all subsist even after hearing your love-notes?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The female Krauñca (Aṉṟil) birds, flirting with their males, present a picture entirely different from that of the Nāyakī, sunk deep in dejection. It is only when these birds tasted the bitter fruit of separation from their mates, they would realise the sad plight of the Nāyakī and sympathise with her. It is indeed much more than she can bear, these birds making merry, right in front of her. What is worse, unlike the Lord who wouldn’t mind His separation from the Nāyakī, for a while, the Nāyakī has not been endowed with the capacity to put up with even such momentary desertion by her beloved Lord and remain complacent. The Nāyakī feels that her life is ebbing out and that these birds, warbling their love-notes, are hell-bent to take her life out, not knowing that her life is in His hands. Did not the Āḻvār observe, in IV-3-8, “Oh, Lord, You made my soul Yours and Yours mine”?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is again praying to the female curlews saying “don’t torment me who is already suffering greatly”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRil pEdaigAL – Oh female curlews!  
+avan kaiyadhE – in the hands of gOvindha, who is having simplicity  
+enadhu Ar uyir – my prANa (life);  
+nIr – you  
+evan solli – speaking in many distinct ways  
+kudaindhu – uniting as if you are inside each other  
+pudai sUzhavE – in my proximity  
+Adudhir – moving around!  
+thavam – unlike him who is having the fortune of being undisturbed in separation  
+seydhillA – instead of having  
+vinaiyAttiyEn – me who is having the sin of suffering on seeing similes, my  
+uyir – life
+
+(as, it has gone to him)  
+ingu uNdO – is it here?  
+num – your  
+Engu – weakened by the union  
+kUkkural – on hearing the sounds  
+evan – what  
+solli niRRum – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh female curlews! My life is in the hands of gOvindha, who is having simplicity; you are speaking in many distinct ways, uniting as if you are inside each other and moving around in my proximity! Unlike him who is having the fortune of being undisturbed in separation, I am having the sin of suffering on seeing similes to him; is my life present here? What shall I say on hearing your sounds which are weakened by the union?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *avan kaiyadhE enadhu Aruyir* – My life is in his hands. For a couple,
+  isn’t it natural to have their lives in each other? Can you not
+  understand this?
+- *anRil pEdaigAL* – Should you who understand the joy of union, not
+  understand the pain of separation?
+- *evan solli* – Saying something. It appears that her mouth will burn
+  if she repeats the words of the female curlews.
+- *nIr kudaindhu* – Immersing in each other.
+- *Adudhir* – You are interacting and enjoying.
+- *pudai sUzhavE* – You are moving around in my surroundings. Just as
+  those who try to capture a kingdom will surround the fort. Can I
+  escape this by closing my ears or eyes! She feels that this is similar
+  to perumAL (SrI rAma) and his army surrounding lankA to destroy it. 
+  Oh I am a sinner! There is nothing available in me for your
+  enthusiasm.
+- *thavam seydhillA* – I am not fortunate since I don’t have my life
+  here to favour you. piLLAn would explain “I am not fortunate like him
+  to be undisturbed in separation”.
+- *uyir ingu uNdO* – She is saying “is it here!” and showing her heart,
+  just as someone will show the light to a murderer.
+- *evan solli niRRum* – What can I say to sustain myself?
+- *num …* – While surviving in separation, after hearing the sounds of
+  all of you who are immersed in union, will I able to survive that
+  sound! Would your sound, not finish off those who hear it! Are you
+  calling out, after closing your ears? \[Are you not hearing your own
+  voice?\] SrI rAmAyaNam kishkindhA kANdam 80.10 “*nisvanam
+  chakravAgAnAm niSamya sahachAriNAm \| puNdarIka viSAlAkshI katham EshA
+  bhavishyathi \|\|*” (perumAL said – How will sIthAp pirAtti, the one
+  with a huge lotus like eyes, feel after hearing the sweet sounds of
+  female chakravAka birds with their spouses?)
+</details>
 </details>
 </details>

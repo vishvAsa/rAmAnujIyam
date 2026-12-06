@@ -1,7 +1,6 @@
 +++
 title = "०६ यवरुम् यावैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१७ - ०६</summary>
 
 यवरुम्यावैयु मॆल्लाप्पॊरुळुम्,  
@@ -192,5 +191,116 @@ Dear to me, He of exquisite form lies on the *watery expanse*.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This may refer either to the Lord reclining on the milk-ocean or on the watery expanse, during the deluge.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+यवरुम् यावैयुम् ऎल्लाप् पॊरुळुम्  
+कवर्विऩ्ऱित् तऩ्ऩुळ् ऒटुङ्क निऩ्ऱ  
+पवर् कॊळ्ञाऩ वॆळ्ळच् चुटर् मूर्त्ति  
+अवरॆम् आऴियम् पळ्ळियारे.  
+
+yavarum yAvaiyum ellAp poruLum kavarvinRit tan uLLE oDu'nga ninRa pavar koL j~nAnac veLLac cuDar mUrti avar em Azhi am-paLLiyArE.
+
+am Azhi paLLiyAr em avar; yavarum yAvaiyum ellAp poruLum kavarvu inRi tannuL oDu'nga ninRa pava koL j~nAna veLLac cuDar mUrti – Our KaNNa PirAn who reclines in the beautiful Ocean is the same One who saves all the sentient and non-sentient objects in His stomach without their being crowded to the slightest extent; He always exists and pervades everything and is everywhere, and is the Supreme Deity who is allknowing and effulgent.
+
+SvAmi deshikan presents the key aspect of this pASuram with the words 'kalpa talpI kR^itAbdhim' - He who reclines in the ocean at the time of praLaya (talpa - bed, abdhi - ocean; kalpa refers to the end of the world) - avar em Azhi am paLLiyArE (em = Our own Lord; am = beautiful, sundaram; paLLi = reclining; Azhi = ocean). When everything else was submerged in the great deluge, He alone was reclining in the ocean waters, with all the sentient and insentient objects preserved in His stomach, without the least crowding between them. Several interpretations are possible for the guNam reflected through the words 'kalpa talpI kR^itAbdhim'. One is BhagavAn's concern for all the souls and other objects of His creation - He protected all of them in Himself so that they could be given new bodies at the next cycle of creation. The reference to His reclining in the ocean can be interpreted in two ways: it could be a reference to His reclining in the flood waters at the time of the avAntara praLayam (intermediate praLayam at the end of each day of brahmA) when the three worlds - bhUH, bhuvaH and suvaH get submerged in the flood waters; or, it can be a reference to the mahA [[P29]] praLayam, where brahmA's life ends, all the seven worlds become submerged under water, and BhagavAn is reclining on a tiny banyan leaf, as if brooding over the next cycle of creation starting from brahmANDa etc.
+
+Or, the words 'kalpa talpI kR^itAbdhim' could refer to His reclining in the Mily Ocean throughout the duration of the kalpa (brahmA's lifespan), so that He is easily accessible to the deva-s - to brahmA and all the other deities - whenever they need protection; the guNam sung in this case is His being easily accessible to the deva-s throughout the kalpa. Or, the guNam sung could be His aghaTita ghaTanA sAmarthyam - His sheer skill in achieving the unimaginable and the impossible, namely, to float in the waters of the deluge keeping all the sentient and non-sentient objects within Himself, while all the worlds are submerged under water. Even though the words directly referring to His aghaTita ghaTanA sAmarthyam are not found in the pAsuram, AzhvAr's words 'yavarum yAvaiyum ellAp poruLum kavarvinRit tan uLLE oDu'nga ninRa' certainly reflect that.
+
+Or, the guNam being sung may be His being endowed with the Supreme knowledge that makes it possible for Him to preserve the totality of sentient and insentient objects in all the worlds within Himself without their even bumping and crowding against each other, and then be able to recreate life again in the next cycle of creation, reflecting AzhvAr's words - pavar koL j~nAnac cuDar veLLa mUrti.
+
+BhagavAn's concern for the protection of the jIva-s as well as all the other objects rings through every one of the interpretations above for the phrase 'kalpa talpI kR^itAbdhim'; however, AzhvAr talks explicitly about BhagavAn's extreme concern for protection in pAsuram 2.2.9 - kAkkum iyalvinan kaNNa perumAn - which we will study soon. Given this, one of the other interpretations, such as His aghaTita ghaTanA sAmarthyam - of His reclining in the waters of the deluge with all the sentient and non-sentient objects protected within Himself, or His being equipped with the fullness of knowledge that enables Him to achieve the protection of all the worlds within Him and the recreation of all these in the next cycle of creation, are more appealing for the current pAsuram. Of these, AzhvAr explicitly sings about BhagavAn's fullness of knowledge as He reclines on the ocean waters - pavar koL j~nAnac cuDar veLLa mUrti, His effulgence and fullness of knowledge that enables Him to protect all the objects and recreate them, in this pAsuram. Thus, in the context of this pAsuram, this is the more appealing guNam that reflects the fact that He is the only One who can be called sarveshvaran - which is the topic of this tiruvAimozhi. This fullness of knowledge is a mark of the Supreme Deity - sarveshvaran only, and does not apply to any other deity. Thus, shrIman nArAyaNan alone is the Supreme Deity by this lakShaNam - mark of identification - as well.
+
+In his ARAyirap paDi vyAkhyAnam, PiLLAn comments that asambAdhamAgat tannuLLE vaikkap paTTa sarva jagattai uDaiyavanAi, svAbhAvika sArva j~nAnattai uDaiyavanAi, kShIrAraNava [[P30]] niketanAna vaN tuvarap perumAnE sarveshvaran engiRAr - BhagavAn KaNNan has all the worlds inside Him without their getting the least crowded, has infinite and unbounded knowledge to accomplish this and to perform His next cycle of creation, and is reclining in the Milk Ocean ready for this. BhagavAn's guNam that is directly referred to here is 'svAbhAvika sArvaj~natvam' - infinite and unbounded knowledge that is natural to Him, and this qualifies Him as the only Supreme Deity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) alone is the ISwara (controller) since he protects all chith (sentient) and achith (insentient) by keeping them in his stomach (during praLayam – dissolution).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is resting in kshIrArNavam (milk-ocean) to protect his devotees.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – since [he](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the one who helps during difficulties, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [he](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the Iswara (controller).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yavarum – all chEthanas (sentient beings)  
+yAvaiyum – all achEthnas (insentient objects)  
+ellAp poruLum – all such objects  
+kavarvinRi – effortlessly  
+thannuL – within a part of him  
+odunga – being subdued  
+ninRa – stayed  
+pavarkoL – having vastness  
+gyAnaveLLam – abundance of knowledge  
+sudar – having it as a glow  
+mUrthi – one who is the master  
+avar – that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all  
+em – being enjoyable for us  
+am – spectacular  
+Azhi – in the milk ocean  
+paLLiyAr – resting there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Our lord and master, who effortlessly consumes all objects – chEthanas and achEthanas, and keeps them inside (his stomach) and stays having vast and abundant knowledge as his glow, who is enjoyable for us, is resting in the spectacular milk ocean.  sudar mUrthi can also be explained as vigraham (divine form).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yavarum yAvaiyum ellAp poruLum* – During praLayam, consuming all such
+  entities such as chEthanas (sentient) and achEthanas (insentient) and
+  keeping them in his stomach
+- *kavarvinRi* – without crushing/troubling them (in his stomach)
+- *thannuL odunga ninRa* – As explained by mArkaNdEya rishi to
+  yudhishtra in mahAbhAratham AraNya parvam “*thadhapaSyam aham sarvam
+  thasya kukshau mahAthmana:*” (I have seen inside vishNu’s stomach all
+  movable/immovable objects which are seen here now). It can also be
+  explained as within a small portion of his divine will.
+- *pavarkoL gyAnaveLLach chudar mUrthi* – Having the vast abundant
+  knowledge that is required to protect them, and having a divine form
+  that manifests his emotions “I am so happy to protect them”.
+- *em Azhi am paLLiyArE* – Since he is in this samsAram (material
+  realm), he speaks on behalf of all the residents here and says “to
+  protect us, you have descended here and having this kshIrArNavam as a
+  beautiful bed”. It is explained in thamizh nigaNdu (grammar book)
+  “*pAyalum paLLiyum pAzhiyum padukkai*” (Bed is indicated by the
+  following words pAyal, paLLi, pAzhi). Thus, he is the ISwara (lord and
+  master) because he is the one who helps during difficulties and he is
+  most beautiful.
+</details>
 </details>
 </details>

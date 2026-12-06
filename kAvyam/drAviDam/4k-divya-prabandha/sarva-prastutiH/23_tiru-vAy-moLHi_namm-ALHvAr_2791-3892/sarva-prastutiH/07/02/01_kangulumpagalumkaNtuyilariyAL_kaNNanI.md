@@ -1,7 +1,6 @@
 +++
 title = "०१ कङ्गुलुम्पगलुम्कण्तुयिलरियाळ् कण्णनीर्कैगळाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६४ - ०१</summary>
 
 कङ्गुलुम्पगलुम्कण्तुयिलरियाळ् कण्णनीर्कैगळाल् इरैक्कुम्  
@@ -195,5 +194,275 @@ Being apart, what indeed do you intend doing with her?
 ' the abundance of tears like the water in the river Cauvery flowing around. Reference to the fish joyfully dancing in the river waters carries with it the suggestion that even as the fish cannot stay out of water, the Nāyakī can’t stay apart from the Lord. Delirious that she is, she can still behold the Lord in His iconic Form right in front and suddenly she exclaims, “here is the conch, here ḷs the discus, here are the lotus-eyes” and so on. As one subsisting solely on Him, she can’t bear being apart from Him and she says so. Even then, she can’t find Him beside her and she runs her fingers through the whole Earth in search of Him, as if He is handy, like taking sandal paste from a porcelain cup.
 
 \(iii\) The mother exhibits the love-smitten Nāyakī even as the Ṛṣis of Daṇḍakāraṇya showed Rāma their emaciated bodies, tortured and tormented by the Rākṣasas and enquires of Lord Raṅganātha what He proposes to do with her daughter, as the Lord’s remembrance of the individual in the light of his ultimate redemption, is the only ‘Means’ for his salvation, (see also aphorism 66 of Śrīvacanabhūṣaṇa [Śrīvacanabhūṣaṇam]).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother informs her daughter’s unconscious state to [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and asks him “What are you going to do to her?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kangulum – night (when worldly people sleep)  
+pagalum – day (when those who are in love sleep)  
+kaN – eyes  
+thuyil – to sleep  
+aRiyAL – does not even realise;
+
+(since her eyes are filled with tears of sorrow to stop her from sleeping and similar to one trying to empty out water from ocean with hands)  
+kaNNa nIr – tears
+
+(to stop)  
+kaigaLAl – with her hands  
+iRaikkum – removing them
+
+(thinking that he would take pity on her teary eyes, he would arrive as said in [thiruvAimozhi 6.9.1](https://divyaprabandham.koyil.org/index.php/2018/05/thiruvaimozhi-6-9-1-niray-nilanay/) “*kUrArAzhi veN sangEndhi*” as she desired)  
+sangu chakkarangaL – Sanka (conch) and chakra (disc)  
+enRu – saying  
+kai kUppum – she would perform anjali which she would do upon his arrival;
+
+(thinking about the eyes which would throw a cool glance)  
+thAmarai – lotus like  
+kaN – eye  
+enRE – saying that
+
+(due to not seeing that)  
+thaLarum – would become tired;  
+unnai – you (who have such beautiful weapons and limbs)  
+vittu – without  
+enganE – how  
+dharikkEn – will I sustain?  
+ennum – will say;
+
+(due to her great sorrow)  
+iru nilam – the whole ground
+
+(as he touched with his foot, she would)  
+kai – with her hand  
+thuzhA – search  
+irukkum – will remain in an inactive state (due to not having strength for searching the land too);  
+sem – reddish due to youthful state  
+kayal – fish  
+pAy – jumping around  
+nIr – having water  
+thiruvarangaththAy – oh one who is residing in kOyil (SrIrangam)!  
+ivaL thiRaththu – this girl who is having these amazing emotions
+
+(towards her who is unable to sustain in separation from you like the fish separated from water)  
+en – what  
+seyginRAy – are you planning to do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter’s eyes do not even realise to sleep in night and day; she is removing the tears from her eyes with her hands; saying Sanka and chakra, she would perform anjali which she would do upon his arrival; saying “lotus like eye”, she would become tired; she would say “how will I sustain without you”; she would search the ground with her hand and will remain in an inactive state; oh one who is residing in kOyil (SrIrangam) which is having water bodies in which youthful, reddish fishes jump around! What are you planning to do for this girl who is having these amazing emotions?  Implies “are you planning to eliminate the sorrow or increase the same?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kangulum pagalum kaN thuyil aRiyAL* – When are you planning to make
+  her sleep? The boundary of day and night was set up to give a break to
+  the continuous sorrow of those who are suffering in separation; that
+  is not helping her. In the night, one would spend the time by engaging
+  in the pleasures, and in the day, one would spend time thinking “it is
+  getting closer to night”; since she is saying “*enganE dharikkEn unnai
+  vittu*” (How can I sustain without you?) she cannot sustain herself
+  like that. She does not even realise the day and night which are meant
+  to pacify her. Even the day became useless like the night.
+- *pagal* – (for those who are in love) when they enter the adolescent
+  stage, as they are constantly engaging with their beloved person, they
+  would not sleep in the night; to compensate for the lack of sleep in
+  the night, they would sleep well in the morning! She is not even
+  getting such sleep.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  made her to be like him as said in SrI rAmAyaNam sundhara kANdam 36.44
+  “*anidhras sathatham rAma:*” (SrI rAma never sleeps). This is how he
+  gave his sAmyApaththi (equivalence) to her as said in muNdaka
+  upanishath 3.1.3 “*niranjana: paramam sAmyam upaithi*”
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  attains equality (in eight qualities) with supreme lord). Instead of
+  saying “*kaN thuyil koLLAL*” (she would not sleep), here it is said as
+  “*kaN thuyil aRiyAL*” (she would not know about sleep) because, in
+  samSlEsham (union), he would not let her sleep and in viSlEsham
+  (separation) her sorrow in separation will not let her sleep; so, in
+  both cases, she does not get to sleep \[hence, she does not even know
+  about sleep\]. Even if she would have slept during union, the mother
+  who observes her current suffering, would not consider that sleep as
+  significant! The mother would not consider that sleep as significant
+  since it is a rehearsal for her subsequent suffering. Just as someone
+  who was born in a prison cell and was raised there, would think about
+  that suffering even after getting released and living comfortably.
+- *aRiyAL* – While being together with SrI rAma in the forest, lakshmaNa
+  considering sleep to be a hurdle, gave it up. This is the
+  distinguished nature of [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) even more
+  than such servitors. Though AdhiSEsha \[previous form of lakshmaNa\]
+  never knew sleep, to play the role of lakshmaNa properly, he pretended
+  to give up the sleep.
+- *kaNNa nIr kaigaLAl iRaikkum* – But her ignorance is not manifested
+  all the times! Thinking “at this stage, my lord will certainly come,
+  and I cannot be with teary eyes or have tired posture when he comes; I
+  should see from the time he enter this place” she is trying to hide
+  her tears. How amazing! She thinks that she can stop her tears and
+  starts working on it. It is said in thiruviruththam 18 “*kadal koNda
+  kaNNIr*” (tears like ocean). She is thinking that she can fetch the
+  water from the ocean using a kOkuL leaf and empty the ocean! She is
+  trying to empty the tears using her own hands. It is as said in SrI
+  rAmAyaNam sundhara kANdam 33.4 “*kimartham thavanEthrAbhyAm*” (why are
+  tears flowing from the eyes of your highness?).
+- *sangu* – She is thinking about the divine form which will appear in
+  front of her, once she stops the tears. She is desiring to see him
+  with his divine weapons as said in [thiruvAimozhi
+  6.5.1](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-1-thuvalil-ma-mani-madam/)
+  “*thavaLa oN sangu chakkaram*” (white coloured radiant conch and
+  chakra)! Only for those unfavourable ones,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  should remain two-handed. arjuna who desired to his original form,
+  said in [SrI bhagavath gIthA
+  11.46](http://githa.koyil.org/index.php/11-46/) “*thEnaivarUpENa
+  chathurbhujEna*” (your original four handed form). She desires to say
+  “*kUrArAzhi veN sangEndhi*” , but is unable to complete that due to
+  her weakness; just as a thirsty person would request water using sign
+  language \[being unable to speak\], here [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) performs an
+  anjali \[to indicate her desire to see him with his weapons\].
+- *thAmaraik kaN enRE thaLarum* – While trying to say how his eyes
+  expand up to those AzhwArs \[Sanka, chakra et al are all nithyasUris
+  who are known as AzhwArs (immersed in bhagavath anubhavam) with
+  certain forms\] and manifest their beauty, she became weakened.
+  Setting out to say as in thiruvAimozhi 9.2.1 “*un thAmaraik kaNgaLAl
+  nOkkAy*” (you glance at me with your lotus eyes), she became weakened.
+  As said in SrI rAmAyaNam sundhara kANdam 26.37 “*rAmam rakthAntha
+  nayanam apaSyanthI dhu:khithA*” (I have become anguished due to not
+  seeing SrI rAma’s eyes which are red in their ends).
+
+Why are you becoming weakened? Why can’t you spend your time doing something else? ..
+
+- *enganE dharikkEn unnai vittu ennum* – Can I be pacified that I
+  desired for param (bhagavAn’s form as paravAsudhEva in SrIvaikuNtam)
+  or vyUham (bhagavAn’s form in kshIrAbdhi) \[and rightfully did not get
+  to see them due to the distance\]?
+- *unnai vittu enganE dharikkEn ennum* – She is asking if she was caught
+  in worldly pleasures in the absence of which she could engage in
+  \[casual\] gambling, chess etc? \[No. She is caught in the most
+  distinguished
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), so
+  she cannot sustain herself in his absence\]. If you knew your own
+  greatness “Should you not know that those who get separated from me
+  will not survive?”
+- *unnai vittu enganE dharikkEn ennum* – Have you not seen yourself in
+  the mirror? If you have seen yourself, you will not separate \[from
+  yourself\]; if you separated, you too will suffer like her.
+
+As [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not arrive even after saying “*enganE dharikkEn*” (how will I survive?),
+
+- *iru nilam kai thuzhA irukkum* – (due to the mud which was created
+  from the tears) the great earth became a semi-solid state like
+  sandalwood paste in a small container.
+- *sem kayal* – Even the animals (fish in this case) are well nourished!
+  They are healthy and active; but she lost her complexion. One which
+  held on to nAra (water) is living happily; but why is my daughter who
+  held on to
+  [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  distress?
+- *sem kayal* – Beautiful fish. Only if that fish can survive without
+  water, she can survive without you. She is mentioned in SrI rAmAyaNam
+  ayOdhyA kANdam 53.31 “*muhUrtham api jeevAva: jalAn mathsyA
+  vivOthruthau”* (if we separate from you, we will die like a fish out
+  of the water).
+- *ivaL thiRaththu* – As said in SrI rAmAyaNam AraNya kANdam 6.16 “*Ehi
+  paSya SarIrANi*” (Look at our bodies), since her state is not
+  explainable through words, the mother is showing her body to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  Just as the rishis (sages) showed the bodies which were partly
+  consumed by rAkshasas \[reference here is to SrI rAma when he came for
+  the first time to dhaNdakAraNya forest\], here the mother is showing
+  her daughter’s body which is consumed by the sorrow in separation.
+- *en seyginRAyE* – What are you planning to do for her? Should she not
+  become as happy as the creatures \[like fish\] in your town, for
+  seeking you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother informs her daughter’s unconscious state to [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and asks him “What are you going to do to her?”
+
+*kangulum pagalum kaN thuyil aRiyAL kaNNa nIr kaigaLAl iRaikkum*  
+*sangu chakkarangaL enRu kai kUppum thAmaraik kaN enRE thaLarum*  
+*enganE dharikkEn unnai vittennum iru nilam kai thuzhAvirukkum *  
+*sengayal pAy nIrth thiruvarangaththAy ivaL thiRaththen seyginRAyE?*
+
+My daughter’s eyes do not even realise to sleep in night and day; she is removing the tears from her eyes with her hands; saying Sanka and chakra, she would perform anjali which she would do upon his arrival; saying “lotus like eye”, she would become tired; she would say “how will I sustain without you”; she would search the ground with her hand and will remain in an inactive state; oh one who is residing in kOyil (SrIrangam) which is having water bodies in which youthful, reddish fishes jump around! What are you planning to do for this girl who is having these amazing emotions?  Implies “are you planning to eliminate the sorrow or increase the same?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। मिगवुम् विरुम्बत्तक्कदाऩ तऩित्तुवम् वाय्न्द अडैयाळङ्गळैच् चॊऩ्ऩ इवळ् तुऩ्बत्तुडऩ् इरुक्किऱाळ्, इवळ् विषयत्तिल् ऎऩ्ऩ सॆय्वदाग निऩैत्तिरुक्किऱीर् ऎऩ्गिऱाळ्।
+
+*कङ्गुलुम् पगलुम् कण् तुयिल् अऱियाळ् कण्ण नीर् कैगळाल् इऱैक्कुम्*  
+*सङ्गु सक्करङ्गळ् ऎऩ्ऱु कै कूप्पुम् तामरैक् कण् ऎऩ्ऱे तळरुम्*  
+*ऎङ्ङऩे तरिक्केऩ् उऩ्ऩै विट्टु? ऎऩ्ऩुम् इरु निलम् कै तुऴाविरुक्कुम्*  
+*सॆङ्गयल् पाय् नीर्त् तिरुवरङ्गत्ताय् इवळ् तिऱत्तॆऩ् सॆय्गिऩ्ऱाये?*
+
+इरवुम् पगलुम् कण्गळ् तुयिलवेण्डुम् ऎऩ्ऱ अऱिवुम् इल्लादवळ्। कण्णिल् पॆरुगुम् नीरै कडल् नीरैक् कैयाले इऱैप्पदैबोले इऱैक्किऱाळ्। ऎम्बॆरुमाऩुडैय सङ्गु सक्करम् ऎऩ्ऱु सॊल्लि कैयैक् कूप्पुगिऱाळ्। ऎम्बॆरुमाऩुक्कुत् तामरै पोऩ्ऱ कण् ऎऩ्ऱु सॊल्लित् तळर्गिऱाळ्। उऩ्ऩै विट्टु ऎप्पडि वाऴ्वेऩ् ऎऩ्ऱु सॊल्लुगिऱाळ्। पॆरिय पूमियै कैयाले तुऴावि ऒऩ्ऱुम् सॆय्य मुडियामल् इरुक्किऱाळ्। सिवन्द कयल्गळ् तुळ्ळिप् पायुम् नीरैयुडैय तिरुवरङ्गत्तिले वाऴ्बवऩे! इप्पडिप्पट्ट माऱुबाडुगळै उडैयवळ् विषयत्तिल् ऎऩ्ऩ सॆय्यप्पोगिऱाय्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 1 :  
+परांकुश नायकिय तायियु तन्न मगळ प्रज्ञॆ इल्लद स्थितियन्नु पॆरिय पॆरुमाळिन हत्तिर हेळुत्ताळॆ. मत्तु ‘ईग नीनु अवळिगॆ एनु माडुत्तीय’ ऎंदु केळुत्ताळॆ.  
+**कङ्गुलुम् पहलुम् कण् तुयिल् अऱियाळ् कण्णनीर् कैगळाल् इऱैक्कुम्  
+शङ्गु शक्करङ्गळॆन्‌ऱु कैकूप्पुम् तामरै क्कण् ऎन्‍ऱे तळरुम्  
+ऎङ्गने तरिक्केन् उन्नैविट्टॆन्नुम् इरु निलम् कै तुऴाइरुक्कुम्  
+शॆङ्गयल् पाय् नीर् त्तिरुवरङ्गत्ताय् इवळ् तिऱत्तॆन्‍शॆय्‍गिन्‍ऱाये ॥**  
+हगलिनल्लि मत्तु इरुळिनल्लि नन्न मगळ कण्णुगळु निद्रिसुव याव सूचनॆयन्नू तोरिसुवुदिल्ल. अवळु तन्न कण्णिनिंद सुरियुव नीरन्नु तॊडॆदु, मत्तॆ मत्तॆ शंखु चक्र ऎंदु हेळुत्तिरुत्ताळॆ. अवळु तन्न कैगळन्नु अंजलिय रूपदल्लि हिडिदु निन्न बरुविकॆगागि कादिरुत्ताळॆ. ‘तावरॆयंतह कण्णुगळु ‘ ऎंदु हेळुत्ताळॆ. अवळु अती प्रयासगॊळ्ळुत्ताळॆ . ‘नीनिल्लदॆ हेगॆ बदुकुवुदु’ ऎंदु कनवरिसुत्ताळॆ. अवळु तन्न कैगळिंद नॆलवन्नॆल्ला सवरि हुडुकुत्ताळॆ. तानु चटुवटिकॆगळिल्लदॆ इरुत्ताळॆ. ओह्! कोयिल्‍नल्लि (श्रीरंगम्) वासवागिरुव ऎंपॆरुमानरे! अल्लि कॆंपाद मीनुगळु नीरिन कॊळदल्लि जिगिदु आटवाडुत्तिरुत्तवॆ. इंतह विचित्रवाद भावनॆगळन्नु निन्न मेलॆ हॊंदिरुव ई हुडुगिगॆ एनु माडबेकॆंदु योचिसिरुवॆ? ऎंदु तायियु केळुत्ताळॆ.  
+इदर अर्थ =\> नीनु अवळ दुःखवन्नु दूर माडुत्तीयो इल्ला अदन्नु हॆच्चिसुवॆयो हेळु ऎंदु केळुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** परांकुश नायकि यॊक्क तल्लि तन कुमार्तॆ यॊक्क स्पृहलेनि स्थितिनि पॆरिय पॆरुमाळ्ळकि तॆलियजेसि, “आमॆनु एमि चेयालनुकुंटुन्नावु?” अनि अडुगुतुंदि.
+
+कंगुलुं पगलुं कण्‌ तुयिल्‌ अऱियाळ् कण्णि नीर्‌ कैगळाल्‌ इऱैक्कुं  
+शंगु शक्करंगळ्‌ ऎन्ऱु कै कूप्पुं तामरै कण्‌ ऎन्ऱे तळरुं  
+ऎङ्गने तरिक्केन्‌ उन्नै विट्टिन्नुं इरु निलं कै तुळाविरुक्कुं  
+शॆंगयल्‌ पाय्‌ नीर्‌ त्तिरुवरंगत्ताय्‌ इवळ्‌ तिऱत्तॆन्‌ शॆय्गिन्ऱाये?
+
+‌ना कूतुरि कळ्ळु रात्रुल्लो  निद्रपोवालनि कूडा ग्रहिंचुटलेदु; कळ्ळ नुंडि कारुतुन्न बाष्पालनु तन चेतुलतो आमॆ तुडुचुकुंटुंदि; अतडु वच्चाडनि ऊहिंचुकॊनि शंखं चक्रं अनि अंटू अंजलि पॆडुतुंदि; “कमल नेत्रालु” अनि अंटू अलसिपोतुंदि; आमॆ “नीवु लेकुंडा नेनु ऎला उंडगलनु” अनि रोधिस्तुंदि; तन चेतुलतो नेलनि शोधिस्तू चलमु लेकुंडा मारिपोतुंदि; ऎर्रटि चेपलु ऎगिरि गॆंतुलु वेसे नीटि सरस्सुलु चुट्टू व्यापिंचि उन्न कोयिल् (श्रीरंगं) लो निवासुडै उन्न ओ भगवानुडा! इंतटि अद्भुत भावमुलुन्न ई अम्मायिनि नीवु एमि चेयालनुकुंटुन्नावु? अंटे “नीवु आमॆ बाधनु तॊलगिंचालनुकुंटुन्नावा लेक पॆंचालनुकुंटुन्नावा?” अनि अर्थमु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ शॆविहळालार निन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०९५ - ०६</summary>
 
 सॆविगळाल् आरनिऩ् कीर्त्तिक् कऩियॆऩ्ऩुम्  
@@ -205,5 +204,109 @@ Your form effulgent, wielding the discus large and exquisite.
 \(i\) The Āḻvār’s spirit either wants to grow ears or be transformed into ears to feast sumptuously on the songs singing the great glory of the Lord, the delicious fruits rendered sweeter, soaked and saturated with honey. If the songs are like unto fruits the tunes in which they are sung, sweeten them like honey.
 
 \(ii\) Hearing such melodies as Sāma Veda and beholding the Lord with His effulgent discus are experiences pertaining to Heaven and yet, the Āḻvār aspires for them, right here, on Earth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My prANa (vital air) desires to hear your glories”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My prANa desires to enjoy the combination of his beautiful hand and thiruvAzhi (sudharSana chakra)”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s glories is such that one would patiently wait and hear it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enadhu – impatient due to the delay, my  
+Avi – prANa (vital air)  
+nin – your  
+kIrththi kani – the ripen fruit of your glories  
+ennum – explained as  
+kavigaLE – poems  
+kAlam paN – tune/music matching the season  
+thEn – in honey  
+uRaippa – in abundance  
+thuRRu – enjoyed  
+sevigaLAlE – through the ears  
+Ara – to fully enjoy  
+puviyiun mEl – on earth  
+pon – attractive  
+nedu – unsurpassed enjoyment  
+sakkaraththu – having divine chakra  
+unnaiyE – you only  
+avivu inRi – without any break  
+Adharikkum – will engage.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has attractive sudharSana chakra which has unsurpassed enjoyment; my prANa (vital air) which is impatient due to the delay \[in your (emperumAn’s) arrival\] will engage in you to enjoy the poems which are said as the ripen fruit of your glories and are enjoyed with abundance of honey which is the tune/music matching the season, through the ears.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sevigaLAl Ara* – for the full satisfaction of the ears.
+- *nin kIrththik kani ennum kavigaLE* – the poems which are like ripen
+  fruits which are in the form of glorification. Due to the extreme
+  enjoyment, instead of saying the poems which are like fruits, it is
+  said that, ripen fruit became a poem.
+- *kAlam* … – Like proud princes will eat the best fruits soaked in
+  honey, mixing your glories in the form of a fruit with the music
+  matching the season in the form of honey, so that there is more honey
+  than fruit.
+- *thuRRu* – enjoying that.
+
+When asked “Isn’t this experience found in paramapadham only?”,
+
+- *puviyin mEl* – \[In this earth itself.\] When some one is hungry in
+  one place, he cannot be fed elsewhere. One should be given food, where
+  he is hungry.
+- *pon nedum sakkaram* – As the place was set to be here, the matter of
+  joy should also remain the same \[bhagavAn from paramapadham\]. \[But
+  would bhagavAn have chakra in his hand in paramapadham?\] SrI
+  rAmAyaNam yudhdha kANdam 114.15 “*thamasa: paramO dhAthA
+  SankachakragadhAdhara:*” (the one who resides in paramapadham which is
+  beyond the material realm, the one who holds Sanka (conch), chakra
+  (disc), gadhA (maze)) – only you who is identified as having the
+  attractive, endlessly enjoyable divine chakra.
+- *avivinRi Adharikkum* – engaged in him without any break. Instead of
+  realizing you are difficult to attain, my prANa desired for you like
+  an easily attainable aspect.
+- *enadhu AviyE* – My prANa will not listen when said “we should wait
+  for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  to come at his own will”. It is of the nature as said in thiruvAimozhi
+  9.9.6 “*avan aruL perum aLavil nillAdhu*” (My prANa cannot wait for
+  him to come and give his mercy).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० कोलङ्गॊळ् शुवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९७ - १०</summary>
 
 कोलङ्गॊळ् सुवर्क्कमुम् याऩे ऎऩ्ऩुम्  
@@ -179,5 +178,141 @@ About my daughter whose locks are with lovely garland bedecked?
 प्र कलम् कॊळ्-भोग्यतॆयुळ्ळ, शुवर्क्कमुम्-स्वर्गवू याने ऎन्नु म्-नाने ऎन्नुत्ताळॆ, कोलम् इल्-वैलक्षण्यविल्लद, नरकमुम्-नरकवू, याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ ; कोलम् तिक-निरतिशयानन्दरूप वैलक्षण्यदिन्द प्रकाशिसुव, मोक्कमुम् मोक्षवू, याने ऎन्नुम् - नाने ऎन्नुत्ताळॆ; कोलम् कॊळ्-ई पुरुषार्धगळन्नु अपेक्षिसुव, उयिर् कळु - प्राणिगळू, याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ, कोलम् कॊळ् - इवुगळन्नॆल्ला तन्न सङ्कल्पदिन्द निर्वहिसुव, तनिमुदल्-अद्वितीयवाद कारणवस्तुवू, याने ऎन्नु म्-नाने ऎन्नुत्ताळॆ, कोलम् कॊळ्-दिव्यरूपधर नाद, मुकिल्‌वर्ण्ण-मेघद वर्णवुळ्ळ स्वामियु, एकॊलो ! - आवेशिसि इरबहुदो, कोलम् कॊळ् - अत्यन कुतूहलवुळ्ळ, उलककु-ई लोकवासिगळाद निमगॆ, कोलम् तिक-सौर भरितवाद, कोदै-मालॆयुळ्ळ, ऎ कॊलुक्कु केळपाशवुळ्ळ ई नन्न मगळिगॆ, ऎण्णॆ शूल्लुर्क्-एनु उण्टागिदॆयॆन्दु हेळलि ?
 
 ता॥ भोगस्थानवाद स्वर्गवू, क्षेशास्पदवाद नरकवू, अनन्य सुखास्पदवाद मोक्षवू नाने ऎन्दू, सकल जीववर्गगळू नाने ऎन्दू ऎल्लक्कू मूलकारणवु नाने ऎन्दू ई नन्न मगळु हेळु ताळॆ. नीलमेघश्यामनाद स्वामियु इवळन्नु आवेशिसिदन्तॆ तोरुत्तदॆ. ई सुकेशिय विषयदल्लि नानु निमगॆ एनु हेळबल्लॆनु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter said that all entities such as svargam (heaven) etc are all at her disposal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter said that all results such as svargam (heaven), naraka (hell) etc are at her disposal”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOlam – enjoyability (in being attractive)  
+koL – having  
+suvarggamum – svargam (heaven)  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – having special features  
+il – not  
+naragamum – narakam (hell, which has great sorrow)  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – due to distinguished form (of unlimited bliss)  
+thigazh – shining  
+mOkkamum – mOksham \[paramapadham, the spiritual realm\]  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – these results  
+koL – putting efforts to attain  
+uyirgaLum – creatures  
+yAnE – at my disposal  
+ennum – she said;  
+kOlam – controlling all of these through his mind  
+koL – having  
+thani – not expecting help from anyone else  
+mudhal – the supreme causal entity  
+yAnE – I am  
+ennum – she said;  
+kOlam – fresh form, shining lightning and multi-coloured rainbow  
+koL – having  
+mugil – cloud like  
+vaNNan – one who is having a form  
+ERak kolO – is this how he entered her?  
+kOlam koL – being fixed on “we will not leave until we hear”  
+ulagaththIrkku – for you all  
+kOlam – beauty  
+thigazh – shining  
+kOdhai – having garland  
+en kUndhalukku – for my daughter who is having locks of hair  
+en – in what manner it was  
+sollugEn – how can I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “enjoyable svargam is at my disposal”; she said “narakam which is not having special features is at my disposal”; she said “mOksham which is shining due to its distinguished form is at my disposal”; she said “all creatures which are putting efforts to attain these aforementioned results are at my disposal”; she said “I am the supreme causal entity who does not expect any help from anyone to control all of these through my mind”; Is this how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having form resembling a cloud which is having a fresh form, shining lightning and multi-coloured rainbow, entered her? How can I say to you all who are being fixed on “we will not leave until we hear”, the manner it \[this experience\] was for my daughter who is having beautiful shining locks of hair with garland?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kOlam koL …* – svarga which is an abode of pleasure. Since it is
+  impermanent \[as being part of the material realm\], the pleasure
+  factor explained here is based on the superficial attractive nature of
+  it. nanjIyar mercifully explained “See, though svargam is similar to
+  narakam, the entrance will be nicely decorated”.
+- *kOlam il* … – She is saying narakam which does not have anything
+  which makes us believe that it is joyful unlike svargam which misleads
+  us to make us believe about \[fake\] joy \[i.e., narakam has pure
+  sorrow without even a trace of joy\], is at her disposal.
+- *mOkkamum* … – She said “mOksham \[paramapadham\], from where there is
+  no return, is also at my disposal”. She said “all of these aspects
+  starting with srushti (creation) as said in the 1st pAsuram “*kadal
+  gyAlam seydhEn*” upto mOksham (liberation), are all my own actions”.
+- *kOlam koL uyirgaLum* … – Like those who arrange stage-plays, assuming
+  the forms of dhEva (celestial being), manushya (human); the
+  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  who assume these variegated forms \[they are all at my disposal\];
+  alternative explanation – jIvAthmAs who are identified by their gyAnam
+  (knowledge) and Anandham (bliss).
+- *kOlam koL thani mudhal …* – Identifying the [mUla
+  prakruthi](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  (primordial matter) which is the cause for everything mentioned here,
+  or identifying the sankalpa rUpa gyAnam (knowledge in the form of his
+  will) \[of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\].
+  That
+  is, [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is filled with all auspicious qualities, and having
+  [prakruthi](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  which is the cause for variegated effects and sankalpa rUpa gyAnam, as
+  his prakAram (attributes, forms).
+- *kOlam koL mugil vaNNan …* – When citing the cloud as an example for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine form, the cloud should first be decorated \[to try and match
+  his beauty\]. Cloud can be compared to his divine form only when it
+  shining with lightning, roaring with thunder and is having a rainbow.
+- *kOlam koL ulagaththIrkku* … – For you all, who are fixated in hearing
+  about my daughter. Alternative explanation – you all \[materialistic
+  people\] who have groomed your hair and nails, and have your bodies
+  decorated. What can I say to you all?
+- *kOlam …* – The emotions which occurred in my daughter who is having
+  beautiful hair and garland. What can I say about my daughter who
+  torments those who saw her beautiful hair and garland, herself being
+  tormented here?
+</details>
 </details>
 </details>

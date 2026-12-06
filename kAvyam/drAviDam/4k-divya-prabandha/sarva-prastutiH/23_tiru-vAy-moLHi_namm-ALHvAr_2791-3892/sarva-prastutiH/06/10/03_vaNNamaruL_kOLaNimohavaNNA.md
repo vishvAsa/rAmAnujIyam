@@ -1,7 +1,6 @@
 +++
 title = "०३ वण्णमरुळ् कॊळणिमोहवण्णा"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४४ - ०३</summary>
 
 वण्ण मरुळ्गॊळ् अणिमेग  
@@ -180,5 +179,173 @@ The Lord at Tiruvēṅkaṭam is the very embodiment of grace; He, who imparted 
 113
 
 ता॥ नीलमेघश्यामनागियू, मायाचेष्टितवुळ्ळवनागियू अमृतप्रायनागियू, नित्य सूरीश्वरनागियू, मणिकनकमुक्तादि विराजमानवाद वेटाद्रिगॆ स्वामियागियू इरुव सर्वॆश्वरने!, निन्न पादगळन्नु नावु सेरुवन्तॆ दासभूतराद नम्म विषयदल्लि नीनु (अय्यो ! अय्यो ! ऎन्दु) अनुकियॊडनॆ कृपॆमाडु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “While you have not put in any effort, how can I do whatever you ask for?”; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “While you already have many distinguished personalities who enjoy you, you pursued me; similarly, purely out of your mercy, you should fulfil my desires”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNNam – complexion  
+maruL – madness  
+koL – to cause  
+aNi – having beauty  
+mEgam – like cloud  
+vaNNA – having form  
+mAyam – with amazing qualities  
+ammAnE – being greater than all
+
+(not allowing to enjoy)  
+eNNam – in the heart  
+pugundhu – entered  
+thiththikkum – being sweet  
+amudhE – being nectar
+
+(these relishable form and qualities)  
+imaiyOr – letting nithyasUris enjoy  
+adhipadhiyE – \[adhipathi\] having supremacy  
+theL – having clarity  
+nal – attractive  
+aruvi – waterfalls  
+maNi – gemstones  
+pon – gold  
+muththu – pearl  
+alaikkum – toss around  
+thiruvEngadaththAnE – being present in thirumalA  
+aNNalE – Oh one who effortlessly manifesting your lordship!  
+un – your  
+adi – apt, divine feet  
+sEra – to reach  
+adiyOrkku – for us, the servitors  
+A A – alas! alas! \[taking pity on us\]  
+ennAy – you should manifest your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, is having cloud like form with amazing qualities and a complexion which causes madness; he has entered the heart and is sweet nectar; he is letting nithyasUris enjoy \[such form\]; he is having supremacy and is present in thirumalA which has clear, attractive waterfalls which toss around gemstones, gold and pearls; Oh one who effortlessly manifests your lordship in such thirumalA! Taking pity on us, you should manifest your mercy for us to reach your divine feet which are apt for us!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaNNam …* – vaNNam means prakAra (attributes), Oh one who is having
+  mercy, and is having an attractive form which resembles a cloud!
+  Alternatively – vaNNam means form, Oh one who is having the form which
+  blinds the heart of those who see you! His form is explained in
+  thiruviruththam 94 “*maippadi mEni*” (dark coloured form). Another
+  explanation – His divine form is manifesting so much mercy that the
+  heart of a cloud is hard like a rock.
+- *mAya ammAnE* – Oh one who is great in your qualities and activities
+  too, apart from having a great form!
+- *eNNam pugundhu thiththikkum amudhE* – Unlike being born in a
+  distinguished birth, performing a particular sAdhana anushtAnam (means
+  such as bhakthi yOga), and finally attaining bliss through that and
+  enjoying it,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself descends into someone’s heart without checking the
+  individual’s nature and gives enjoyment. He is said as in 8.6.3
+  “*uLLum thORum thiththikkum amudhu*” (sweet like nectar everytime he
+  is thought about).
+- *imaiyOr adhipadhiyE* – Like beetles, these nithyasUris sustain
+  themselves with this enjoyment only.
+- *theNNal aruvi …* – Oh sarvESvara who is standing on thirumalA where
+  clear, beautiful waterfalls toss around gemstones, gold and pearls!
+- *aNNalE* – Oh one who descended in thirumalA and eliminated any doubt
+  in your supremacy!
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “Though you are the lord of the nithyasUris, you remain the one with
+  beautiful cloud-like form, amazing lord, and being thiruvEngadaththAn
+  who resides in thirumalA where waterfalls have gemstones, gold, pearls
+  etc, and being my lord”.
+- *un adi sEra adiyERku A A enRAyE* – As you came close to me and
+  revealed me the process, please make me attain the goal as well!
+  Taking pity on me and manifesting your mercy, ensure that I, who have
+  no other refuge, attain your divine feet! Aren’t those your divine
+  feet? Manifest your mercy such that I reach your divine feet which are
+  the means, goal and the enjoyable object!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “While you have not put in any effort, how can I do whatever you ask for?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “While you already have many distinguished personalities who enjoy you, you pursued me; similarly, purely out of your mercy, you should fulfil my desires”.
+
+*vaNNam aruL koL aNi mEga vaNNA! mAyavammAnE!*  
+*eNNam pugundhu thiththikkum amudhE! imaiyOr adhipadhiyE!*  
+*theNNal aruvi maNi pon muththalaikkum thiruvEngadaththAnE!*  
+*aNNalE! un adi sEra adiyERku AvAvennAyE*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, is having cloud like form with amazing qualities and a complexion which causes madness; he has entered the heart and is sweet nectar; he is letting nithyasUris enjoy \[such form\]; he is having supremacy and is present in thirumalA which has clear, attractive waterfalls which toss around gemstones, gold and pearls; Oh one who effortlessly manifests your lordship in such thirumalA! Taking pity on us, you should manifest your mercy for us to reach your divine feet which are apt for us!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। उऩ्ऩुडैय रूबत्तालुम् कुणत्तालुम् इऩिमैयालुम् मिगवुम् उय्रन्दविदत्तिल् अऩुबविक्कप्पडुबवऩाऩ नी, ऎन्द ऎदिर्बार्प्पुम् इल्लामल् तिरुमलैयिले पुगलिडमाय् वन्ददैप्पोले अडियोङ्गळुक्कु इरङ्गि अरुळवेण्डुम् ऎऩ्गिऱार्।
+
+*वण्णम् अरुळ् कॊळ् अणि मेग वण्णा! मायवम्माऩे!*  
+*ऎण्णम् पुगुन्दु तित्तिक्कुम् अमुदे! इमैयोर् अदिबदिये!*  
+*तॆण्णल् अरुवि मणि पॊऩ् मुत्तलैक्कुम् तिरुवेङ्गडत्ताऩे!*  
+*अण्णले! उऩ् अडि सेर अडियेऱ्कु आवावॆऩ्ऩाये*
+
+निऱत्तिल् पिच्चेऱुम्बडियाऩ अऴगैयुडैय मेगम्बोऩ्ऱ तिरुमेऩियैयुडैयवऩे! आच्चर्यमाऩ कुणङ्गळाल् ऎल्लोरैयुम् विडप् पॆरियवऩाय् इरुप्पवऩे! नॆञ्जिल् पुगुन्दु तित्तिक्कुम् अमुदे! नित्यसूरिगळुक्कु इन्द अऩुबवत्तैक् कॊडुक्कुम् पॆरुमैयैयुडैयवऩे! तॆळिन्द अऴगाऩ अरुविगळ् मणियैयुम् पॊऩ्ऩैयुम् मुत्तैयुम् अलैक्कुम् तिरुमलैयिले इरुप्पवऩाय् तऩित्तुवम् वाय्न्द तलैवऩाय् इरुप्पवऩे! उऩ्ऩुडैय तिरुवडिगळैच् चेरुम्बडि अडियोङ्गळुक्कु ऐयो! ऐयो! ऎऩ्ऱु इरङ्गि अरुळवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मूरनॆय पासुरम्-  
+ऎंपॆरुमानरु हेळुत्तारॆ ,”नीनु याव विधवाद परिश्रमवन्नू, प्रयत्नवन्नू माडलिल्ल. नानु नीनु केळुवुदन्नु एकॆ माडबेकु?” ऎंदु. आळ्वाररु हेळुत्तारॆ, “ निन्नन्नु आनंदिसलु अनेक विशिष्ट व्यक्तिगळन्नु हॊंदिरुवॆ. नीने ननगू निन्न मेलॆ आसॆ बरुवंतॆ माडिरुवॆ. हागॆये पूर्णवागि निन्न कृपॆयिंदले नन्न आसॆयन्नु पूर्णगॊळिसु” ऎंदु हेळुत्तारॆ.  
+***वण्णमरुळ् कॊळ् अणि मेगवण्णा मायवम्माने,  
+ऎण्णम् पुगुन्दु तित्तिक्कुम् अमुदे इमैयोर् अदिपतिये,  
+तॆण्णलरुवि मणिपॊन् मुत्तलैक्कुम् तिरुवेङ्गडत्ताने,  
+अण्णल् उन् अडिशेर अडियेऱ्‍क्कु आवाऎन्नाये॥***  
+हुच्चु हिडिसुवंतह घनमेघद रूपवन्नू, बण्णवन्नू, अद्भुतवाद गुणगळन्नू हॊंदिरुव ऎल्लरिगिंतलू श्रेष्ठनागिरुव ऎंपॆरुमानरु नन्न हृदयदॊळगॆ आगमिसिद्दारॆ. अवरु अमृतक्किंतलू सिहियागिद्दारॆ. अवरु नित्यसूरिगळिगॆ तम्म ई रूपवन्नु आनंदिसलु अनुभविसलु कॊट्टिद्दारॆ. स्वच्छवाद तिळि नीरिनिंद कूडिद जलपातगळु , मुत्तुगळ अनेक अमूल्य रत्नगळ मेलॆ बीळुव प्रदेशवागिरुव तिरुमलदल्लि नायकत्ववन्नु मत्तु आधिपत्यवन्नु हॊंदिरुव ऎंपॆरुमानरे! नम्म मेलॆ कनिकरगॊंडु नीनु करुणॆयिंदलि निन्न दिव्यपादवन्नु सेरुव व्यवस्थॆयन्नु माडबेकु. अदे नमगॆ सूक्तवादुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** “नीवु ऎटुवंटि प्रयत्नं चेयनप्पुडु, नीवु अडिगिनदल्ला नेनु ऎला इव्वगलनु?” अनि ऎंबॆरुमान्लु पलुकगा, आळ्वारु समाधानमिस्तू इला अन्नारु, “ऎंतो मंदि विशिष्ट व्यक्तुलु निन्नु आराधिस्तू आनंदिस्तुंडगा,   नीवु नन्नु ऎंचुकुन्नावु; अदेविधंगा, दयतो नीवु ना कोरिकनु तीर्चालि”, अनि वेडुकुंटुन्नारु.
+
+वण्ण मरुळ्‌ कॊळणि मेग वण्जा! माय वम्माने!  
+ऎण्जं पुगुंदु तित्तिक्कुं अमुदे! इमैयोर्‌ अदिपदिये!  
+तॆण्णल्‌ अरुवि मणि पॊन्‌ मुत्तलैक्कुं  तिरुवेंगडत्ताने !  
+अण्ञले! उन्‌ अडिशेर अडियेऱ्कु आवावॆन्नाये!
+
+सर्वोन्नतुडैन भगवानुडु अत्यद्भुत गुणालकु निलयुडु, मेघ वर्णमुतो चूसेवारिनि मैमरिपिंचे स्वरूपमु कलिगि उंटाडु; आतडु हृदयाललोकि प्रवेशिंचे तीपि तेनॆ लांटिवाडु; नित्यसूरुलनु तन स्वरूपंतो आनंदिंपजेयुवाडु; स्पष्टमैन मणि माणिक्यालु, रत्नालु, मुत्यालु, बंगारमु पॊंगि पॊरलुतुन्न आकर्षणीयमैन जलपातालु उन्न तिरुमाललो  सर्वोन्नत भगवानिडिगा वॆलसि उन्नाडु; नी स्वामित्वान्नि अति सुनायासमुगा तिरुमललो व्यक्तपरुस्तुन्न ओ भगवानुडा! मापै जालिपडि, माकु तगिन गम्यमैन नी दिव्य पादालनु चेरुकुनेला दयतो मम्मल्नि अनुग्रहिंचुमु!
+</details>
 </details>
 </details>

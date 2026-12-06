@@ -1,7 +1,6 @@
 +++
 title = "०३ वालियदोर्कनिगॊल्? विनैयाट्टियेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२१ - ०३</summary>
 
 वालियदोर्कनिगॊल्? विनैयाट्टियेन् वल्विनैगॊल्?  
@@ -168,5 +167,125 @@ In every direction I turn, tormenting my life sweet.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s red lips look like a red fruit which is ever fresh and knows no growth or decay; they also look like a chip of coral. The Nāyakī recognises on a closer look that they are but the lips of the cloud-hued Lord of bluish tint, which she would like to enjoy that very moment, but can’t do so, because of her heavy sins standing in the way. The nectarean lips are indeed oppressive to the Nāyakī, in her present state of frustration, like nectar becoming a veritable poison, in so far as a sinner is concerned, precluding him from enjoying it. Surely, the Lord’s lips would not lag behind His eyes and nose, in exhibiting to the Nāyakī their oppressive charm, making themselves distinctly visible wherever she turns, determined to end her life.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about how the beauty of his divine lips is tormenting her.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His beautiful lips which remain a contrast for the complexion of his blackish form, is seen everywhere”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully speaks about how the beauty of his divine lips torment her thinking “if we keep quiet while the nose is showing its strength, others may scold us thinking if this is all the mouth is capable of”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAliyadhu – having goodness (of not taking to time fructify)  
+Or – distinguished (due to its tenderness, complexion and sweetness)  
+kanikol – is it like a fruit?  
+vinaiyAttiyEn – having sin (of not enjoying it at once), my  
+val – difficult to eliminate (by reaping the results)  
+vinaikol – has my sin assumed a form?  
+kOlam – beauty, easy approachability, tenderness, enjoyability etc  
+thiraL – together  
+pavaLam – coral  
+kozhum – pure  
+thuNdanm kolO – is it like a piece?  
+aRiyEn – unable to know (decisively);  
+neelam – blackish  
+nedu – huge  
+mugilpOl – like a cloud  
+thirumEni – having beautiful form  
+ammAn – lord’s  
+thoNdai – having complexion of thoNdai (a reddish) fruit  
+vAy – divine lips  
+Elum – wherever seen  
+thisai uL ellAm – in all directions  
+en – my  
+in – sweet  
+uyirkku – towards my soul  
+vandhu – arrive  
+thOnRum – appeared
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is it like a distinguished fruit having goodness? Has my sin which is difficult to eliminate, assumed a form? Is it like a piece of pure coral which is having beauty, easy approachability, tenderness, enjoyability etc? I am unable to know. In all directions, wherever I see, the divine lips (which are having thoNdai (a reddish) fruit like complexion) of my lord who is having a huge cloud like blackish form, are arriving towards my sweet soul and appear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAliyadhu Or kani kol* – Some fruits first start out as buds, then
+  fructify and finally become unusable; unlike that, is this a fruit
+  which is always enjoyable? As his enjoyability is not a progressive
+  one, the suffering here is also not progressive \[it is always present
+  in same form\].
+- *vinaiyAttiyEn valvinaikol* – The enjoyable entity has become the
+  tormentor due to the sins of those who are set out to enjoy it; I have
+  performed sins which have turned even nectar into poison. Did the sins
+  of mine, who is a sinner, assume a ripened form there? Being present
+  there, it will make us reap the results. Being bhagavAn’s anger, it
+  will make us suffer here. As the sins are based on actions, they will
+  be gone once performed. For the sins committed by him \[AthmA\], they
+  don’t have the independent ability to give the results.
+- *val vinai kol* – The sins which cannot be exhausted by enduring the
+  results.
+- *kOlam thiraL …* – Is this a pure piece of pearl which has
+  “accumulated beauty”? I don’t know. It is said as “piece” to highlight
+  that there is no dirt; the broken piece will appear radiant and well
+  shaped.
+- *neelam …* – while these (limbs) always existed, they were not
+  tormenting previously; as they have teamed up, they have started
+  tormenting. sarvESvara who is having a dark, enjoyable, infinite-sized
+  cloud like form, his.
+- *thoNdai vAy* – thoNdai – kOvai fruit. The divine lips are ripened and
+  well-shaped like kOvai fruit. They don’t see their internal
+  differences \[body and lips are contrasting in complexion\], while
+  tormenting her. There is no equal for both \[when two independently
+  strong persons have enmity against another person, they will gang up
+  and attack this other person; similarly
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  form and lips gang up and torment parAnguSa nAyaki\].
+
+When asked “when they appear to torment, can you try to escape?”, she responds “the strength of the lips is such that, we cannot escape”.
+
+- *Elum thisaiyuL ellAm* – I too tried to find the means to escape to a
+  place where they cannot torment; but they (lips) appeared in every
+  such place. Wherever I saw, the lips were present.
+
+When asked “why are they appearing like that?”, she responds,
+
+- *en in uyirkkE* – To finish my good soul.
+</details>
 </details>
 </details>

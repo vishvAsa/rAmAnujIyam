@@ -1,7 +1,6 @@
 +++
 title = "०६ अन्बनागुम् तनताळडैन्दार्क्कॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७७ - ०६</summary>
 
 अन्बनागुम् तनताळडैन्दार्क्कॆल्लाम्  
@@ -161,5 +160,142 @@ Truly loves those that bear true love unto Him.
 \(i\) Whosoever takes refuge at the Lord’s feet is tended by Him with the same loving care, without distinction of high and low.
 
 \(ii\) It was young Prahlādā’s great devotion unto the Lord, that made Him shed His enormous grace on him, despite his belonging to the Rākṣasa clan, and slay his dastardly sire, Avuṇan (Hiraṇya). The Lord loves His devotees even more dearly than they love Him and He has lovingly chosen Tirukkaṇṇapuram, as His abode, wherein He exhibits this great trait. The Āḻvār, therefore, calls upon people to worship Him at this holy centre, with unflinching devotion, devoid of selfish ends.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thana thAL adaindhArkku ellAm – for those who surrendered unto his divine feet  
+anban Agum –  being with ultimate vAthsalyam (motherly forbearance)  
+sem – reddish  
+pon – like gold  
+Agaththu – having form  
+avuNan – hiraNya, the demon’s  
+udal – body  
+kINdavan – one who effortlessly tore apart
+
+(to eliminate such enemies of devotees and accept their service)  
+nan pon – by pure gold  
+Eyndha – made  
+madhiL sUzh – surrounded by fort  
+thirukkaNNapuraththu – in thirukkaNNapuram  
+anban – one who desirously resides  
+than meyyarkku – for those who consider emperumAn as the ultimate goal  
+nALum – always  
+meyyan – (he too, towards them) will consider them as the ultimate goal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being with ultimate vAthsalyam for those who surrendered unto his divine feet, who effortlessly tore the body of hiraNya, the demon who was having reddish gold like form, is desirously residing in thirukkaNNapuram which is surrounded by fort made of pure gold. For those who consider emperumAn as the ultimate goal, he will always consider them as his ultimate goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *anban …* – For those who hold his divine feet as the means, as said
+  in SrI rAmAyaNam sundhara kANdam 21.20 “*SaraNAgatha vathsala:*”
+  (sIthA says – SrI rAma shows motherly love towards those who surrender
+  unto him), he will have great love towards them where he will not see
+  their faults; SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi
+  thasya syAth’* (Even if faults are there in him, let them be). What
+  does he do to their hurdles? They will see the same fate as
+  prahlAdha’s hurdles. One who effortlessly tore apart the body of the
+  demon, hiraNya.
+- *nan pon Eyndha madhiL* – Fort made of pure gold; attractive fort.
+- *thirukkaNNapuraththu anban* – The abode where he resides thinking
+  “this is the apt place to protect my devotees”.
+- *nALum thana meyyarkku meyyanE* – For those who are ananyaprayOjana
+  (not having any expectation other than kainkaryam) towards him, he too
+  remains ananyaprayOjana (not having any expecation other than being
+  with them). For those who have friendly attitude \[even if it is
+  superficial\], he will remain as said in SrI rAmAyaNam yudhdha kANdam
+  8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn in thirukkaNNapuram will eliminate the hurdles of those who surrender unto him and will be affectionate towards them”.
+
+*anbanAgum thana thAL adaindhArkkellAm*  
+*sembon Agaththu avuNan udal kINdavan*  
+*nanpon Eyndha madhiL sUzh thirukkaNNapuraththu*  
+*anban nALum thana meyyarkku meyyanE*
+
+emperumAn being with ultimate vAthsalyam for those who surrendered unto his divine feet, who effortlessly tore the body of hiraNya, the demon who was having reddish gold like form, is desirously residing in thirukkaNNapuram which is surrounded by fort made of pure gold. For those who consider emperumAn as the ultimate goal, he will always consider them as his ultimate goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। प्रह्लादऩुडैय पगवत् अऩुबवत्तुक्कुत् तडैयाग इरुन्द हिरण्यऩैप् पिळन्दवऩ्, तऩ् पक्कल् उयर्न्द प्रेमत्तै उडैयवर्गळुक्कु उयर्न्द प्रयोजऩमाग इरुप्पाऩ्।
+
+*अऩ्बऩागुम् तऩ ताळ् अडैन्दार्क्कॆल्लाम्*  
+*सॆम्बॊऩ् आगत्तु अवुणऩ् उडल् कीण्डवऩ्*  
+*नऩ्बॊऩ् एय्न्द मदिळ् सूऴ् तिरुक्कण्णबुरत्तु*  
+*अऩ्बऩ् नाळुम् तऩ मॆय्यर्क्कु मॆय्यऩे*
+
+तऩ् तिरुवडिगळै आच्रयित्तवर्गळुक्कॆल्लाम् ऎल्लैयिल्लाद वात्सल्यत्तै उडैयवऩाय् सिवन्द पॊऩ्बोलेयिरुक्किऱ वडिवैयुडैय हिरण्यासुरऩुडैय सरीरत्तैप् पिळन्दवऩाय् नल्ल पॊऩ्ऩाले सॆय्यप्पट्ट मदिळ्सूऴ्न्द तिरुक्कण्णबुरत्तिले विरुम्बि वाऴ्बवऩ् तऩ्ऩैये उयर्न्द कुऱिक्कोळाय् उडैयवर्गळुक्कु ऎप्पॊऴुदुम् अवर्गळैये उयर्न्द कुऱिक्कोळाय् उडैयवऩाय् इरुप्पाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “ तिरुक्कण्णपुरदल्लिरुव ऎंपॆरुमानरु तम्मन्नु शरणागतियादवर तॊंदरॆगळन्नु निवारिसि , अवर बग्गॆ अक्करॆयन्नु हॊंदुत्तारॆ.”  
+***अन्बनागुम् तनताळ् अडैन्दार्क्कॆल्लाम्,  
+शॆम्बॊन् आगत्तु अवुणन् उडल् कीण्डवन्,  
+नन्‍पॊन् एय्‍न्द मदिळ् शूऴ् तिरुक्कण्णपुरत्तु  
+अन्बन्, नाळुम् तनमॆय्यर्क्कु मॆय्यने ॥***  
+  
+ऎंपॆरुमानरु तम्म दिव्य पादगळन्नु शरणादवर मेलॆ तावु अमित वात्सल्यकारकरागि अप्पट चिन्नदिंद कट्टिद कोटॆयल्लिरुव तिरुक्कण्णपुरदल्लि तम्म इच्छानुसारवागि वासवागिद्दारॆ. अवरु प्रयत्नवे माडदे , राक्षसनाद कॆंपाद चिन्नदंतॆ बण्णवन्नु हॊंदिद्द हिरण्यन देहवन्नु बगॆदिद्दारॆ. यारु ऎंपॆरुमानरन्ने अंतिम गुरियागि नॆनॆयुत्तारो, अवरन्नु ऎंपॆरुमानरु तम्म अंतिम गुरियागि परिगणिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** “तिरुक्कण्णपुरंलोनि भगवानुडु तनकु शरणागतुलैन वारि अड्डंकुलनु तॊलगिस्तारु मरियु वारि पट्ल आप्यायततो उंटारु”,  अनि आळ्वारु तॆलुपुतुन्नारु.
+
+अन्बनागुं तन ताळ्‌ अडैंदार्कॆल्लां  
+शॆंपॊनागत्तु अवुणनुडल्‌ कींडवन्  
+नन्‌ पॊनेय्‌ंद मदिळ्‌ शूळ् तिरुक्कण्णपुर  
+त्तन्बन् नाळुं तन मॆय्यर्कु मॆय्यने
+
+ऎर्रटि बंगारपु वर्णमुतो उन्न ‘हिरण्य’ राक्षसुडि देहान्नि सुनायासमुगा चील्चिन भगवानुडु, तन दिव्य पादालकु शरणागति चेसिनवारि पट्ल गॊप्प वात्सल्यमुतो, मेलिमि बंगारमुतो कट्टबड्ड कोटलतो चुट्टुमुट्टबडिन उन्न तिरुक्कण्णपुरंलो ऎंतो प्रीतितो निवासुडै उन्नाडु. भगवानुडे मन अंतिम लक्ष्यंगा भाविंचेवारिकि, नित्यमू अतडु वारिनि तन अंतिम लक्ष्यंगा भाविस्तारु.
+</details>
 </details>
 </details>

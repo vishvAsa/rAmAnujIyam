@@ -1,7 +1,6 @@
 +++
 title = "०६ काय्शिनप्परवैयूर्न्दु पॊन्मलैयिन्मीमिशैक्कार्मुगिल्पोल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८९ - ०६</summary>
 
 काय्शिनप्परवैयूर्न्दु पॊन्मलैयिन्मीमिशैक्कार्मुगिल्पोल्  
@@ -171,5 +170,128 @@ Amid fields fertile, let me your lotus eyes behold.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Apprehending that the lack of response from the Lord to his entreaties, in the earlier songs, might be due to his dense sins, the Āḻvār point out to the Lord that He, who destroyed the powerful demons, Māli, Sumāli and others who preceded Rāvaṇa, should have no difficulty in destroying his sins. If the Lord’s anger unto His enemies is deadly, Garuḍa, His mount, is even more hostile towards them and so are the Lord’s weapons, conch, discus, mace, sword and bow, all of them breathing fire.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “There are hurdles to fulfil your desires” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just as you eliminated the demons such as as mAli with the divine weapons which you are donning to eliminate the dangers of your devotees, you should mercifully eliminate my hurdles as well”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pon – golden  
+malaiyin – the great mEru’s  
+mImisai – lying atop  
+kArmugilpOl – like a dark cloud  
+kAy – cruel (on enemies)  
+sinam – having anger  
+paRavai – periya thiruvadi (garudAzhwAr)  
+Urndhu – riding  
+kAy – like the fire of death upon enemies  
+sinam – having anger  
+Azhi sangu vAL vil thaNdu – the five divine weapons  
+Endhi – carrying  
+mA – great  
+sinam – having anger  
+mAli – mAli  
+mAn – great  
+mAli – sumAli  
+enRu – well known as  
+avar – those demons  
+angu – in the battle field  
+pada – to kill
+
+(as said in “*kAlAgni sadhruSa: krOdha:*“)  
+kananRu – with great anger  
+mun – in front of (the unfavourable ones)  
+ninRa – standing (showing this beauty)
+
+(as said in [thirunedundhANdagam 7](https://divyaprabandham.koyil.org/index.php/2018/02/thirunedunthandakam-7/) “*angaruLillAth thanmaiyALan*“)  
+kAy – that which burns the enemies  
+sinam – having anger  
+vEndhE – being the lord  
+kadhir – shining due to the destruction of enemies  
+mudiyAnE – one who is having the divine crown
+
+(for his devotees)  
+kali – abundant  
+vayal – having fields  
+thiruppuLingudiyAy – one who is residing in thiruppuLingudi
+
+(due to that)  
+em – our  
+idar – sorrow of being unable to enjoy  
+kadivAnE – oh one who is there to eliminate!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) riding the very angry periya thiruvadi resembles a dark cloud lying atop the golden mountain of great mEru; he is carrying the five divine weapons which are having anger which resembles the fire of death upon enemies, and is standing with great anger in front of those well-known demons such as the angry mAli, the great sumAli, to kill them; he is being the lord who is having anger which burns the enemies, and who is having the divine crown which is shining due to the destruction of enemies, and who is residing in thiruppuLingudi which is having abundant fields; oh one who is there to eliminate our sorrow of being unable to enjoy! Implies, he should mercifully be present with that vAhana (vehicle), weapons and divine crown, and the shining divine eyes, to be seen by me!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAy sinap paRavai Urndhu* – Even if you are lenient towards the
+  enemies, periya thiruvadi is not; riding such periya thiruvadi.
+- *pon malaiyin mImisaik kArmugilpOl* – This is how he appears while
+  riding periya thiruvadi. Resembles a dark cloud lying atop mount mEru.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  this now, to see
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine presence on the back of periya thiruvadi.
+- *mA sina mAli* – mAli who came with great anger.
+- *mAli mAn* – The great mAli. That is, sumAli.
+- *enRu angu avar pada* – To kill all of those.
+- *kananRu mun ninRa* – Standing in front of them with great anger. His
+  valour is such that the enemies will perish just on seeing his angry
+  form.
+- *kAysina vEndhE* – Divine name. Oh controller who has anger which
+  roasts the enemies!
+- *kadhir mudiyAnE* – Oh one who has a shining divine crown! While you
+  are crowned to protect others, will it be apt for me to lose your
+  protection?
+- *kali vayal thiruppuLingudiyAy* – Am I losing it because of your
+  presence in a far away abode? Oh one who is mercifully resting in
+  thiruppuLingudi which has abundant fields!
+- *kAy sina Azhi …* – Did you not take up the greatly angry, divine
+  weapons such as thiruvAzhi (divine chakra) etc to eliminate the
+  dangers of your devotees? The connection with the previous pAsuram is
+  as seen in “*em idar kadivAnE – thirukkaN thAmarai thayanga
+  ninRaruLAy*“.
+</details>
 </details>
 </details>

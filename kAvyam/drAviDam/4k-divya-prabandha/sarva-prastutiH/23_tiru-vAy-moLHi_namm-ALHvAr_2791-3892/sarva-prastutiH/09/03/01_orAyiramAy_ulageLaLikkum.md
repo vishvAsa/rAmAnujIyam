@@ -1,7 +1,6 @@
 +++
 title = "०१ ओरायिरमाय् उलगेळळिक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९५ - ०१</summary>
 
 ओरायिरमाय् उलगेळळिक्कुम्  
@@ -170,5 +169,168 @@ Will the functions fulfil of a thousand names.
 \(i\) When it is said that the Supreme Lord bears a thousand names, “Devo nāmasahasravān”, it only means ‘many’ and not literally limited to a bare thousand. When it is said, pointing to a band of valiant warriors of established fame, that each one of them is equivalent to a thousand fighters, we don’t take this figure literally but understand that each one possesses the strength and skill of many. Even so, the Lord bears innumerable names, each of which has the potentiality of several other names and fulfils the multifarious functions of the Lord. Indeed, the holy names of the Lord are most endearing and soothing to a great degree. Koyilāyttāṉ a staunch disciple of Śrī Parāśara Bhaṭṭar had a son, named after the Ācārya, out of love for him. The son, however, passed away, plunging Koyilāyttāṉ in inconsolable grief. Bemoaning his great loss, he cast himself at the feet of the Ācārya who consoled him thus: “I know your grief is so great, because your son bore my name, which is very dear unto you. Now, I ask you not to grieve any more, for I bear that name and am alive to comfort you”, So saying, the compassionate Ācārya got an image made like himself and handed it to the bereaved disciple, to dwell upon lovingly, as a holy Souvenir.
 
 \(ii\) The Lord’s exquisite Form helps one to see. in Him the aggregate of the excellences denoted by His numerous names and enjoy them, all at once. His Form thus impounds His names like the embankment which contains the flooding waters, preventing their erosive excursions in different directions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully says to his own divine heart “Isnt’ he [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)? He will certainly fulfil our desire”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(As per differences in the meanings highlighted in phrases such as “*sambharthA*” \[vyuthpaththi bhEdham\] and by the different names themselves \[nirvachana/nirukthi bhEdham\])  
+Or – every divine name  
+AyiramAy – in thousand ways  
+ulagEzhu – all types of chEthanas \[sentient beings\] and achEthanas (insentient objects\]  
+aLikkum – protecting  
+pEr – divine names  
+Ayiram – thousand  
+koNdadhu – having  
+Or – distinguished  
+pIdu – greatness  
+udaiyan – one who is having
+
+(what is revealed through these names)  
+kALa kAr Ayina – dark like a black cloud  
+nan – spiritual  
+mEniyinan – having a divine form  
+nArAyaNan avanE – one who has the primary name, [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), which is the root of all of those names  
+nangaL – for us  
+pirAn – benefactor
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having thousand distinguished divine names where each one of them is protecting all chEthanas and achEthanas in thousand ways; he is our benefactor having a divine spiritual dark form like that of a black cloud, and has the primary name, [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), which is the root of all of those names.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Or AyiramAy* – Each divine name is capable of protecting in a
+  thousand ways. As said in SrIvishNu purANam 6.5.74 “*aiSvaryasya
+  samagrasya vIryasya yaSaSSriya: …*” (Since bhaga means having aiSvarya
+  (opulence), vIrya (valour), kIrthi (fame), sampath (wealth), gyAnam
+  (knowledge) and vairAgyam (detachment)) – by differences based on
+  etymological interpretation of the word, there can be several ways of
+  protection.
+- *ulagu* – While protecting, instead of doing it individually, he will
+  protect everyone.
+- *Ezhu* – Even in that, instead of protecting one world only, he will
+  protect all the worlds.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  would only protect his devotees; such restriction is not there for his
+  divine names.
+- *aLikkum* – There is a possibility for emperumAn to say as in [SrI
+  bhagavath gIthA 16.19](http://githa.koyil.org/index.php/16-19/)
+  “*kshipAmi*” (I push them \[in demoniac births\]) on seeing their
+  sins; but his names are naturally focussed on protection only.
+- *pEr* – Just one name is enough for protection.
+
+When asked “How many such names does he have?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *Ayiram koNdadhu Or pIdu udaiyan* – As said in mahAbhAratham “*dhEvO
+  nAma sahasravAn*” (The shining
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has thousand names) just as saying “he has many cows”. Just as one who
+  desires to feed everyone will provide abundance of rice and water,
+  ISvara who thought about protecting the universe, has thousand names
+  as tool for that. Recollect the words of parASara bhattar when kOyil
+  AyththAn lost his son, came to him and fell at his divine feet, with
+  great agony \[kOyil AyththAn was a disciple of bhattar. He named his
+  son as bhattar in memory of his AchArya. When that son died, he came
+  to bhattar with great agony. At that time bhattar said “Don’t worry
+  for the loss of your son who had my name” and made a sculpture of
+  himself and gave that to kOyil AyththAn saying “Now, you keep this for
+  you; I will be with you in this name and form” – this is to highlight
+  that the divine name will be the refuge even in dire situations\] One
+  who has the greatness of having thousand names.
+
+Even if his thousand names are spread out like cauvery river without shores, his form will be such that the names can be brought together, to be enjoyed.
+
+- *kAr Ayina kALa nan mEniyinan* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  cloud itself as the similarity is so close. Being similar to a very
+  dark, black cloud; even this is said since one who steps in to a
+  flooded river will search for a boat to sustain oneself \[here AzhwAr
+  compares emperumAn’s form to a dark cloud\], when explaining
+  emperumAn’s form, a similar object is highlighted; but if we look at
+  his divine form, it has no match otherwise.
+
+When asked “who is this person?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
+
+- *nArAyaNan* – While gyAna (knowledge), Sakthi (ability) etc are all
+  his qualities, gyAna (knowledge), Anandha (bliss), amalathva (being
+  pure) etc are *svarUpa niRupaka* (that which identifies him);
+  similarly, when asked “Who is *pErAyiram koNdadhu Or pIdudaiyan*?” –
+  where it is said “*innAn*” (this person), AzhwAr says “*nArAyaNan*” –
+  hence this name is his primary identity. Highlighting thousand names,
+  there are three manthrams (nArAyaNa, vAsudhEva, vishNu manthrams)
+  which are said to be primary being vyApaka manthrams (those manthrams
+  which highlight his all pervasiveness); since the other two
+  \[vAsudhEva and vishNu\] are now pushed along with the rest of the
+  names, the predominance of this name can be understood. [thirumangai
+  AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) said
+  in [thirunedundhANdagam
+  4](https://divyaprabandham.koyil.org/index.php/2017/06/thirunedunthandakam-4/)
+  “*andhaNar mAttu andhi vaiththa mandhiraththai*” (sarvESvaran, the
+  secret entity who is kept safely in the knots of vEdhAnthams which are
+  the wealth of brAhmaNas), periya thirumozhi 8.10.3 “*nin
+  thiruvettezhuththum kaRRu nAn uRRadhum*” (I understood after learning
+  your ashtAksharam), periya thirumozhi 1.1.1 “*nArAyaNa ennum nAmam*”
+  (the name, nArAyaNa) and periya thirumozhi 6.10.1 “*namO nAraNam*” (I
+  worship nArAyaNa);
+  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too
+  stated in [thiruvAimozhi
+  1.2.10](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-10-en-perukku/)
+  “*vaN pugazh nAraNan*” (nArAyaNa, who is with auspicious qualities)
+  and recited this name only throughout thiruvAimozhi. This is the path
+  taken by vEdhams,
+  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) and our
+  [AchAryas](http://acharyas.koyil.org); even for us, there is nothing
+  wrong in pursuing this even now; did we not discard the other two
+  vyApaka manthrams because they were pursued by Sudhras et al \[Saivas
+  and others who were unfavourable towards bhagavAn\] and others \[such
+  as mAyAvAdhis\]? We have to only pursue the path taken by our
+  AchAryas.
+- *nangaL pirAn avanE* – He is the only benefactor who will protect us.
+  By the avadhAraNam (exclusivity indicated by “***E***” in *avanE*), it
+  is indicated that it is not apt for us to pray for our result saying
+  “*kUvudhal varudhal seydhidAy*“.
+</details>
 </details>
 </details>

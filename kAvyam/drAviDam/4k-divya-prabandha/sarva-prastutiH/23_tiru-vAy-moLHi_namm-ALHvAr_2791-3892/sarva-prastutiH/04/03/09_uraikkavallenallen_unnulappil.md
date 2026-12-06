@@ -1,7 +1,6 @@
 +++
 title = "०९ उरैक्कवल्लेनल्लेन् उन्नुलप्पिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५३ - ०९</summary>
 
 उरैक्क वल्लेऩ् अल्लेऩुऩ्  
@@ -201,5 +200,114 @@ Who your glory chant in tones that reverberate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is well aware of his incompetence to sing the praise of the Lord of limitless glory; for the matter of that, the Celestials (Nitya Sūrīs) also fall far short, in this regard, their eminence notwithstanding. Even the Lord does not know the full extent of His glory. That being the case, the Āḻvār praises the Lord, in a state of ecstatic imbalance, lured by the roaring sound of chanting by the Celestials. After His mingling with the Āḻvār, well and truly, the Lord’s sovereignty is also complete and His splendour real.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Your intense love \[towards me\] is beyond my words”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Can I complete speaking about your nature of supremacy and supreme radiance?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. When asked “Why can’t you speak about what you have perceived/understood?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Your intense love \[towards me\] is beyond my words”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uraikka vallEn allEn – not capable (to sing your loving attitude towards your devotees);
+
+(why so?)  
+ulappu il – endless  
+un – your  
+kIrththi – overwhelming love  
+veLLaththin – ocean’s  
+karaikkaN – shore  
+nAn – I  
+enRu – when  
+selvan – will reach?
+
+(before I set out to speak)  
+kAdhal – out of love  
+maiyalERinEn – became bewildered;  
+puraippu ilAdha – without any falsehood  
+param paranE – having supremacy over all
+
+(while uniting with me)  
+poy ilAdha – without any falsehood  
+param sudarE – oh one who is having infinite radiance!  
+nalla – having distinguished knowledge  
+mEl – having supremacy over all  
+makkaL – nithyasUris  
+iraiththu – making noise (like rising tides in the ocean)  
+Eththa – praising saying “*hA’hU hA’hU*”  
+yAnum – I too  
+EththinEn – praised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am not capable (to sing your loving attitude towards your devotees); when will I reach the shore of the ocean which is your endless love? Out of love I became bewildered; Oh one who is having infinite radiance due to having supremacy without falsehood, over all, and not having any falsehood (while uniting with me)! Just as nithyasUris who are having distinguished knowledge and supremacy over all, are making noise and praising you saying “*hA’hU hA’hU*“, I too praised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uraikka vallEn allEn* – I can only drown in enjoying your praNayithva
+  (loving attitude), but cannot conclude speaking about it.
+
+When asked “You may not be able to speak fully. But can you not explain a little bit?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+
+- *un* … – Can I even enter the shore of the ocean of greatness which
+  came about due to your endless love?
+
+When asked “If you cannot even enter the shore, why do you set out to talk about it?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+
+- *kAdhal maiyal ERinEn* – I became bewildered due to my love \[towards
+  you\]. Would any one ask a mad person “Why are you behaving like
+  this?”?
+
+When asked “Why did you get mad in this matter? Don’t you have some support?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “I saw the nithyasUris madly praising him; I too followed them”. This matter \[greatness of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\] is no different when it comes to nithyasUris, or AzhwAr or bhagavAn himself. Even if [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is sarvagya (omniscient) and sarvaSaktha (omnipotent) tries to understand himself, he cannot understand that. He will meet with the same fate as vEdhams which set out to comprehend his qualities and failed \[thaiththirIya upanishath “*yathO vAchO nivarthanthE”* (mind/speech returned unable to comprehend [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s quality of bliss)\].
+
+- *puraippu ilAdha param paranE poy ilAdha param sudarE* – Oh one who
+  does not have any falsehood in the radiance acquired due to uniting
+  with me just as there is no falsehood in your being the supreme lord
+  of all! Alternative explanation – Just as there is no falsehood in
+  your perfect love, Oh one who reveals the radiance acquired by uniting
+  with me without any falsehood!
+- *iraiththu* … –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Did I
+  praise him considering myself capable \[of praising him\]? \[No\] As I
+  saw the nithyasUris who have parama bhakthi praise
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  like an ocean with rising tides, I too praised him”.
+</details>
 </details>
 </details>

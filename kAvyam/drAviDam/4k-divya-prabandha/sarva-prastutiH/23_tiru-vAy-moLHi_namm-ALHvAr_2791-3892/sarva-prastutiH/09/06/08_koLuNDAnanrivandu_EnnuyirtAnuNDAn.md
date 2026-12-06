@@ -1,7 +1,6 @@
 +++
 title = "०८ कोळुण्डानन्रिवन्दु ऎन्नुयिर्तानुण्डान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३५ - ०८</summary>
 
 कोळुण्डानन्रिवन्दु ऎन्नुयिर्तानुण्डान्  
@@ -175,5 +174,112 @@ Afflict thus my soul, simply because I am His vassal?
 \(ii\) It might be questioned how the all-pervading Lord is said to have feasted on the Āḻvār’s soul, smaller than a spec. What the Āḻvār emphasises here is the exuberance of the Lord’s love unto the Āḻvār, which makes even his tiny little soul loom large in His eyes. It was just a frugal fare that Vidura provided for Lord Kṛṣṇa and Yet, He ate it with such great relish that it looked like a number of courses, as indicated by the plural phraseology, ‘Vidurānnādhi’, in the text.
 
 \(iii\) What precisely does the Āḻvār refer to, when he says that his soul is afflicted? It is sheer God-enjoyment, the rapturous contemplation of His auspicious attributes, transporting the Āḻvār to the realm of ecstasy, where one can hardly remain steady and stable. It is indeed a unique experience, very different from that of the ungodly, pitted against the Lord and smitten by His unrelenting arrows; the former is the region of the mind while the latter is purely physical.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am unable to bear his great quality of consuming me as if it is a rare accomplishment, though he is enjoying me everyday”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOL uNdAn anRi vandhu – coming unconditionally instead of being pursued (by me)  
+en uyir – my AthmA (soul)  
+thAn – he  
+uNdAn – eagerly consumed;
+
+(not only that)  
+nALu nAL vandhu – arriving fresh everyday  
+ennai – me (soul, qualities and body) (with great affection)  
+muRRavum thAn uNdAn – consumed me without any remainder;  
+kALa – black coloured  
+nIr – risen after extracting water  
+mEgam – like a dark cloud  
+then kAtkarai – residing in thirukkAtkarai  
+en appaRku – for my lord  
+Atpattadhau anRE – did I not become a servitor?  
+en Ar uyir pattadhE – my AthmA became a servitor!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) came unconditionally instead of being pursued by me and eagerly consumed my soul. He is arriving fresh everyday and consuming me without any remainder. Did I not become a servitor for my lord who is residing in thirukkAtkarai, who is like a black coloured dark cloud which has risen after extracting water? My AthmA became a servitor!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kOL uNdAn anRi vandhu en uyir thAn uNdAn* – Many merciful
+  explanations are given for this.
+  - Instead of accepting any favour from me, he enjoyed my AthmA
+    unconditionally.
+  - He eagerly enjoyed me as if he has never got any such enjoyable
+    entity.
+  - While I have not attained him, he attained me.
+- *nALu nAL vandhu* – Did he retract saying “have we not enjoyed him
+  already?” after consuming me for one day? \[No\] He arrived everyday
+  and enjoyed [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+  This is the way
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  thinks about AzhwAr, just as AzhwAr had said of emperumAn in
+  [thiruvAimozhi
+  2.5.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-4-epporulum-thanay/)
+  “*appozhudhaikku appozhudhu en ArAvamudhamE*” (every moment, emperumAn
+  is like infinitely relishable nectar).
+- *ennai muRRavum thAn uNdAn* – emperumAn who is vibhu (omnipresent)
+  fully enjoyed
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) (AthmA) who
+  is miniscule, and he considered it to be his fortune/greatness and
+  praised AzhwAr. AzhwAr said in [thiruvAimozhi
+  9.6.4](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-4-arigilen-thannuyir/)
+  “*siRiya en Ar uyir*” looking at himself; he is now saying this way,
+  looking at
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  experience.
+- *kALa nIr mEgath thenkAtkarai ennappaRku* – For emperumAn, the
+  unconditional relative who is having dark, water-filled cloud like
+  form, and who is residing in thirukkAtkarai as if such cloud rained
+  there. This is his physical beauty; his residence; still why is he
+  hankering so much as if he is lacking in something!
+- *AL anRE pattadhu* – Did I not become his servitor? Did I fight with
+  him like rAvaNa et al?
+- *en Ar uyir pattadhE* – This is the struggle of an AthmA! Those who
+  opposed will lose their body or apply medicine to the wounds caused by
+  him; but here AthmA itself has been harmed; there is no remedy for the
+  harm caused by his qualities which affected the AthmA itself.
+</details>
 </details>
 </details>

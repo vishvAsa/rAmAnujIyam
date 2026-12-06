@@ -1,7 +1,6 @@
 +++
 title = "०८ पॊन् मुडियम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९५२ - ०८</summary>
 
 पॊऩ्मुडियम्बोरेऱ्ऱै यॆम्माऩैनाल्दडन्दोळ्,  
@@ -199,5 +198,135 @@ Better tell me how to laud (my Lord), ye worldlings voluble!
 \(i\) The Āḻvār says that it is beyond his capacity to describe the condescending love of One, so great, mingling with him, so low.
 
 \(ii\) The Lord’s crown and tulacī garland proclaim His sovereignty. If His glory is limitless, there is also no limit to the Āḻvār’s abjectness and yet He has chosen to mingle with the Āḻvār. By His deeds and traits, the Lord enthralled the Āḻvār who, however, finds that words are not adequate to describe his experience.. On the other hand, the worldlings revel in their own spheres and wax eloquent. The Āḻvār turns round and asks them how they could freely indulge in all that rhetoric, when he himself suffered from tardiness of expression, overawed.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पॊऩ्मुटियम् पोरेऱ्ऱै ऎम्माऩै नाल् तटन्तोळ्  
+तऩ् मुटिवॆऩ्ऱिलात तण्टुऴाय् मालैयऩै  
+ऎऩ् मुटिवुकाणाते ऎऩ्ऩुळ् कलन्ताऩै  
+चॊल्मुटिवु काणेऩ् नाऩ् चॊल्लुवतॆऩ् चॊल्लीरे.  
+
+[[P73]] pon muDi ampOrERRai emmAnai nAl taDam tOL tan muDivu onRillAda taN tuzhAi mAlaiyanai en muDivu kANAdE ennuL kalandAnai sol muDivu kANEn nAn solluvadu en sollIrE.
+
+I cannot describe through words the saushIlyam of my Lord who wears the beautiful golden crown on His head, who is invincible by anyone, with His four broad shoulders, and decorated with the cool and fragrant tuLasI garlands, and yet with all His greatness on one side, He chooses to mingle with me who is the lowliest of lowly beings, without the least hesitation, and enjoys every bit of this union with me.
+
+SvAmi deshikan describes the bhagavad guNam sung in the pAsuram as ‘durabhilapa rasam’ – He who gives delight beyond description to the devotee - ‘sol muDivu kANEn nAn’ (abhilapa – description; durabhilapa – beyond description).
+
+shrI UV points out that the idea conveyed here – that BhagavAn’s guNam, His beauty, His saushIyam, etc., are all beyond description through words – is the same thought that is expressed in the kenopaniShad mantra - ‘na vidmo na vijAnImo yathaitadanushiShyAt’ (1.3) - ‘We do not know Brahman fully as such. We are not aware how it can be taught’ (as it cannot be known by external or internal sense organ). The taittirIya upaniShad mantra – ‘yato vAco nivartante aprApya manasA saha’ also conveys the same thought.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You being unique and beyond the capacity of mind/words and still uniting with me – I cannot explain this great quality of yours”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the greatness of uniting with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which is beyond the capacity of explanation through words.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I cannot speak about this great quality of yours, where you being the leader of the nithyasUris who have unblemished knowledge, still united with me without checking my lowly nature”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pon – radiant  
+mudi – having a crown  
+am pOr ERRai – being very prideful  
+emmAnai – the master who accepted my service (by showing such pride of full independence)  
+nAl – four types of  
+thadam – huge  
+thOL – having divine shoulders  
+than – for his greatness  
+mudivu onRillAdha – having no end
+
+(explaining about that which highlights his greatness and sweetness)  
+thaN – cool  
+thuzhAy mAlaiyanai – one who is wearing a divine thuLasi garland  
+en mudivu kANAdhE – (like there is no end for his greatness) without seeing my lowliness  
+en uL – in my heart  
+kalandhAnai – one who mingled/united  
+nAn – me
+
+I can only understand myself (but cannot explain to others)  
+sol – to explain through words  
+mudivu – method  
+kANEn – not seeing  
+solluvadhu – explaining this  
+en – how?  
+solleer – (if possible) please do that (he is saying this to worldly people).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is wearing a radiant crown; showing such prideful form he turned me into his servitor and became my master; he is having four (types of) divine shoulders and has no end to his greatness; his greatness and sweetness are highlighted by his cool divine thuLasi garland; just like there is no end to his greatness, there is no end to my lowliness too – he entered into the heart of of such lowly me and mingled with me; (while I can understand his glories) I cannot see any method to speak about his glories; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to worldly people “like you glorify material joyful aspects, you speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s glories if possible”.
+
+It is indicated that the enjoyable nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is different from everything else is beyond explanation. *en mudivu kANAdhE* – this is also explained as “unable to witness my sufferings in separation from him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pon mudi am pOr ERRai* – Having a crown which shows his control over
+  both vibhUthis (realms – paramapadham and samsAram) that manifests his
+  lordship over all.
+- *emmAnai* – by showing his ultimate lordship, he placed me in my
+  ultimate servitude.
+- *nAl thadam thOL …* – four, flourishing shoulders; while speaking
+  about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is wearing thuLasi garland, even the vEdham gives up saying “*yathO
+  vAchO nivarthanthE*” (unable to comprehend the glories of paramAthmA,
+  speech and mind give up and return). thuLasi garland is the identity
+  of the entity whose glories cannot be comprehended.
+- *en mudivu ….* – Like there is no limit for the goodness in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  there is no limit to the faults in
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *en mudivu kANAdhE* – Not seeing my level. As said in SrIvishNu
+  sahasranAmam “*avigyAthA*” (ignorant), ignoring my faults and closing
+  his eyes, he came and mingled with me. Another explanation – unable to
+  witness me trying to finish myself in separation that was highlighted
+  in [thiruvAimozhi
+  2.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/)
+  “*AdiyAdi*“, he came and united with me.
+- *sol mudivu kANEn nAn* – Trying to explain this quality of mingling
+  with me (sauSeelyam), I went through the same difficulty as vEdham
+  which tried to explain
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  quality named “*Anandham*” (bliss) \[in thaiththirIya upanishadh
+  Anandhavalli\]. Also explained as
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “When
+  he allows me to experience him, the taste which I acquire out of this
+  can only be experienced and cannot be explained to others”.
+- *solluvadhu en solleerE* – Oh \[worldly\] people! You who are able to
+  share your worldly experiences! Are you able to explain his glories?
+</details>
 </details>
 </details>

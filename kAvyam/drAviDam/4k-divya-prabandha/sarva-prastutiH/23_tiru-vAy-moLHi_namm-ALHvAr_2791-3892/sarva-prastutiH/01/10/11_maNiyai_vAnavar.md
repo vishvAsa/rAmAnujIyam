@@ -1,7 +1,6 @@
 +++
 title = "११ मणियै वानवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०० - ११</summary>
 
 मणियैवाऩवर् कण्णऩैत्तऩ्ऩतोर्  
@@ -437,5 +436,225 @@ The Saint Maṇavāḷamāmuni, after studying the in depth subject matters and 
 (1-9): The Omniscient Lord regulates the influx of His grace in such a manner that the recipient is able to stomach it all right. *In the ninth decad*, as well as the fifth decad of the fourth centum, according to the Āḻvār’s own admission, the Lord unfolds unto him, His glorious traits and wondrous deeds, only by stages, consistent with his capacity for in-take (Sātmia bhoga pradatva). Being the last of the staggering series of bodies donned by the Āḻvār, in which alone the Lord could reclaim him, He naturally covets his body. And yet, He would not jump straightaway into the crown of the Āḻvār’s head; He would first stand close to him, get into his hip and thence move upwards, limb by limb. Had the Lord not adopted this process of gradual occupation of the Āḻvār’s body, the latter would have just collapsed, like unto a pauper from birth, who suddenly comes by a sizeable treasure;
 
 (1-10): *In the concluding) decad of this centum*, the Lord’s voluntary or Spontaneous grace (nirhetuka kṛpā) is brought out prominently and extolled by the Āḻvār who also gives vent to his boundless joy resulting from the Lord’s contact with him, limb by limb, as set out in the ninth decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who learn this decad will get kainkaryam to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which is the unsurpassed and ultimate result to be achieved. It can also be understood as, those who learn this decad will acquire this true knowledge naturally.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the result of this decad – studying this by itself is a kainkaryam”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNiyai – One who has a form like (radiant) ruby
+
+(with that form)  
+vAnavar – For those residents of paramapadham  
+kaNNanai – being the controller
+
+(Since there is nothing comparable for his beauty)  
+thannadhOr aNiyai – the distinct one who himself is a decoration for him  
+then – obedient  
+kurukUr – the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
+satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sol – by his word  
+paNisey – served  
+AyiraththuL – among the thousand pAsurams  
+ivai paththu – this decad  
+udan – agreeing in principle  
+thaNivilar – those who are being disturbed  
+kaRparEl – if learnt (with great desire through an AchArya)  
+kalvi – that learning/knowledge  
+vAyum – will lead to the result in the form of kainkaryam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who learn this decad among the thousand pAsurams (through an AchArya with great desire), agreeing to the principles spoken in the mood of service by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) (which is being obedient towards [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)), on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has a form which resembles radiant ruby, who is the controller of nithyasUris, and who is decorated naturally having none to compare against him, this decade will lead to the ultimate result in the form of kainkarayam.
+
+When recited as “*sol paNi sey*“, it means “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s words served [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (as an assistant to AzhwAr)”. Alternatively, if it is said as “*satakOpan sol*” and “*paNisey Ayiram*“, that means – “*these words of nammAzhwAr in the form of kainkaryam*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *maNiyai* – Here,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  saulabhyam (simplicity) of being able to be tied in one’s cloth (as a
+  precious gem) is explained. This is the same saulabhyam which was
+  explained in [thiruvAimozhi
+  1.10.9](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-9-nambiyaith-thenkurungudi/)
+  “*thenkuRungudi ninRa*” (one who is standing in
+  [thirukkuRungudi](http://thirukkurungudi.koyil.org/)).
+- *vAnavar kaNNanai* – Here
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  supremacy is explained. Already seen in [thiruvAimozhi
+  1.10.9](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-9-nambiyaith-thenkurungudi/)
+  “*umbar vAnavar Adhi am sOdhi*” (the leader of nithyasUris).
+- *thannadhOr aNiyai* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
+  about the divine form which was highlighted in [thiruvAimozhi
+  1.10.9](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-9-nambiyaith-thenkurungudi/)
+  “*achchemponE thigazhum thirumUrththi*” (the divine form which is in
+  molten-reddish golden form).
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  supremacy is a fresh collection of these three aspects.
+- *thenkurukUrch chatakOpan* – Seeing
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) compiling
+  the verses, the words come forward and request him “Please accept me!
+  Please accept me!” to be engaged in kainkaryam. It can also be
+  explained as vAchika kainkaryam (service through words/speech) –
+  kainkaryam in the form of thousand pAsurams.
+- *udan thaNivilar kaRparEl* – When learnt with agreement to the
+  principles. thaNivu means mAndhyam (feeling feeble, being without
+  faith), thaNivilar means being faithful. Instead of being “If I get
+  it, I will not leave it; if I don’t get it, I won’t seek out for it”,
+  learning it with total faith.
+- *kalvi vAyumE* – As said in mudhal thiruvandhAdhi 67 “*oN thAmaraiyAL
+  kELvan oruvanaiyE nOkkum uNarvu*” (knowledge/consciousness which is
+  fully focussed on srIman nArAyaNan only) – gyAnam means that which is
+  rooted in bhagavath vishayam (spiritual matters centered on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+  So,learning this decad will, by itself, lead to the result which is
+  kainkaryam.
+- *kalvi vAyum* – Alternatively, it is explained as, this
+  learning/knowledge, by itself is the result.
+
+Final summary from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) (for this decad):
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) briefly
+  explained the meanings which were to be elaborated in the subsequent
+  pAsurams.
+- In the second pAsuram, he said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will be friendly towards those who have parama bhakthi (ultimate
+  devotion) and those who just think about him.
+- In the third pAsuram, he said to his heart “since you have seen
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  nature, you also behave according to your nature”.
+- In the fourth pAsuram, on seeing his heart worshipping
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  he praised it.
+- In the fifth pAsuram, he mercifully explained to his heart that his
+  previous saying of
+  “[*eNNilum*](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-2-kannulle-nirkum/)”
+  became manifested in result.
+- In the sixth pAsuram, he said to his heart that if both he and his
+  heart stayed like this, there will be no defect.
+- In the seventh pAsuram, he said that whatever he feared previously
+  came true.
+- In the eighth pAsuram, he explained the bodily changes that occurred
+  to him on hearing the divine names
+  of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- In the ninth pAsuram, when asked “what if you
+  forget [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?”
+  he said “there is no way to
+  forget [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+- In the tenth pAsuram, when asked “what if you tried hard to
+  forget [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?”
+  he replied “How can I
+  forget [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is in my heart?”
+- Finally, he explained the result for those who learnt this decad.
+
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) gives a summary for the whole of 1st centum.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is sarvasmAthparan (greater than every one else – [1st decad](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/)), bhajanIyan (worshippable – [2nd decad](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-2-vidumin/)), sulabhan (easily approachable – [3rd decad](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-3-paththudai/)), aparAdhasahan (one who tolerates offenses – [4th decad](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)), seelavAn (who has the qualities of simplicity etc. – [5th decad](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-valavezh/)), svArAdhan (easily worshippable – [6th decad](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-parivathil/)), nirathisaya bhOgyan (most enjoyable – [7th decad](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-piraviththuyar/)), has Arjavam (honesty – [8th decad](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-odumpul/)) and is sAthmyabhOgapradhan (one who gives joy in a step-by-step manner – [9th decad](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-9-ivaiyum/)). Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) accepts \[me/us\] out of his causeless mercy ([10th decad](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-poruma/)). Thus, he instructs his heart to worship him as said in [thiruvAimozhi 1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/) “*avan thuyaraRu sudaradi thozhudhu ezhu en mananE*“.
+
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) goes on to summarize each centum of [thiruvAimozhi](https://divyaprabandham.koyil.org/index.php/thiruvaimozhi/) here:
+
+- In the first centum,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) established
+  that the ultimate goal is to perform bhagavath kainkaryam (service to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+- In the second centum, he eliminated the weeds in such kainkaryam.
+- In the third centum, he explained that kainkaryam where the weeds are
+  eliminated is bhagavath kainkaryam which leads all the way to
+  bhAgavatha kainkaryam (serving
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  devotees).
+- In the fourth centum, he explained that aiSwaryam (worldly wealth) and
+  kaivalyam (self-enjoyment) are the hurdles for such kainkaryam.
+- In the fifth centum, he explained that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the only one who can remove those hurdles.
+- In the sixth centum, he surrenders unto the lotus feet of such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  eliminates the hurdles.
+- In the seventh centum, seeing that even after surrendering to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with the purushakAram (recommendation) of [srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), as
+  in the case of “dhagdhapata nyAya” (a cloth which is burnt, but
+  seemingly looks alright), he is still in samsAram (material world), he
+  becomes very dejected.
+- In the eighth centum,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks “I
+  may be suffering in samsAram even after becoming a surrendered person
+  as in the case of “dhagdhapata nyAya”, due to my attachments to myself
+  and the objects owned by me” and declares that he is detached from
+  everything \[other than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
+- In the ninth centum,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wonders why
+  he is still not protected
+  (liberated); [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  says “I am nArAyaNan; one who has all capabilities; I will fulfil all
+  your desires” and he becomes overwhelmed by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  qualities.
+- In the tenth centum,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
+  explains how
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  seeing his urgency, descends to thirumOgUr, shows archirAdhi gathi
+  (the path that starts with archis and leads up to paramapadham) and
+  fulfills his desires.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 10th decad.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+</details>
 </details>
 </details>

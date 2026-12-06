@@ -1,7 +1,6 @@
 +++
 title = "१० कूडिनीरैक्कडैन्दवाऱुम् अमुदम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४१ - १०</summary>
 
 कूडि नीरै कडैन्द वाऱुम्  
@@ -182,5 +181,118 @@ The fickle-minded Asuras gave up their bid for the nectar that came from the Mil
 
 पञ्चम शतक. 
 नन्न आत्मवस्तुवन्नु, उरुक्कि-द्रवीकरिसि, उण्णॆडुकिन-भक्षिसुत्तिवॆ. न-विरोधि ध्वंसकवाद विषवुळ्ळ, नाकु-सर्पवाद आदिशेषनन्नु, अण्याने - शयनवन्नागि माडिकॊण्डिरुव स्वामिये, 'र्नि तट्टॆ- निन्नन्नु, नाडुम् - (नानु) नित्यानुभव माडुव वण्ण-प्रकार वन्नु, कॊल्लाम्-(कृपॆयिन्द) हेळु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “I become weakened thinking about your amusing activity of churning the ocean; you should let me know the way to sustain myself and enjoy you”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUdi – being together with dhEvas (celestial persons) and asuras (demoniac persons)  
+nIrai – making arrangements such as mortar, rope and base to churn the fluid in the milky ocean  
+kadaindha – churned  
+ARum – way  
+amudham – the amrutham (nectar) which appeared there  
+dhEvar – dhEvas  
+uNNa – to drink  
+asurarai – demons  
+vIdum – driving away  
+vaNNangaL – assuming the beautiful form of a damsel etc  
+seydhu pOna – performed  
+viththagamum – amazing aspects  
+Udu – inside  
+pukku – entered  
+enadhu – my  
+Aviyai – AthmA  
+urukki – melting to become fluid  
+uNdiduginRa – consumed;  
+nanju – hurdles for the experience
+
+(one who is having the poison to destroy)  
+nAgam – with thiruvananthAzhwAn (AdhiSEshan)  
+aNaiyAnE – one who is eternally together  
+nin thannai – you  
+nAdum – enjoying eternally  
+vaNNam – way  
+sollAy – mercifully tell
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You remained together with dhEvas and asuras, made arrangements such as mortar, rope and base to churn the fluid in the milky ocean and churned the ocean; the amazing aspects of your assuming the beautiful form of a damsel to let the dhEvas drink the amrutham which appeared there and driving away the asuras; these amazing aspects entered inside my heart and melted my AthmA to become fluid and consumed it \[the AthmA\]. Oh one who is eternally together with thiruvananthAzhwAn who can destroy the hurdles for my experience with you! Mercifully tell me the way to enjoy you eternally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kUdi nIraik kadaindha ARum* – The way
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  brought dhEvas and asuras together telling them “we will divide the
+  nectar amongst ourselves and consume it”. Only by churning the ocean,
+  emperumAn melted his heart.
+- *amudham dhEvar uNNa …* – When the result was to be reaped, emperumAn
+  fed the nectar to the dhEvas and made the asuras ignore the nectar
+  saying “throw that nectar to dogs \[with disregard\]”, by assuming a
+  divine damsel form and have them \[asuras\] chasing that form – such
+  amazing acts of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  SrIvishNu purANam “*mAyayA mOhayithvA thAn vishNus sthrI
+  rUpamAsthitha:*” (vishNu mesmerized the asuras with his mAyA by
+  assuming the form of a damsel). periya thirumozhi 2.6.1 “*vAnavaraip
+  peNNAgi amudhUttum perumAnAr*” (the great lord who assumed the form of
+  a damsel to feed the nectar to the dhEvas). By the way he churned the
+  ocean and his other amazing acts.
+- *Udu pukku* – Instead of just being at the outer layer, entering into
+  the inner most layer (heart).
+- *enadhu Aviyai* – The AthmA which is explained as in [SrI bhagavath
+  gIthA 2.24](http://githa.koyil.org/index.php/2-24/) “*achchEdhya: …
+  adhAhya*:” (cannot be cut, burnt).
+- *urukki uNdiduginRa nin thannai* – You who melted me to become fluid
+  and finished me. I became weakened thinking about your auspicious
+  qualities, wondering “why is the purushOththama (best among men) doing
+  like this?”. You should tell me a good means to sustain myself and
+  enjoy you. When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  asks “Can I sustain you?”,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds –
+  Have you not let AdhiSEshan (parambhOgi – great snake, great enjoyer)
+  sustain and enjoy you? Similarly, you should mercifully let me also
+  sustain and enjoy you.
+</details>
 </details>
 </details>

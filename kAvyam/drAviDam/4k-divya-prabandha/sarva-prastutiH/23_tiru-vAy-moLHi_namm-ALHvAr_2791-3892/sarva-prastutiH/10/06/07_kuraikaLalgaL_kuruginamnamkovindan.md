@@ -1,7 +1,6 @@
 +++
 title = "०७ कुरैकळल्गळ् कुरुगिनम्नम्कोविन्दन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४४ - ०७</summary>
 
 कुरैकळल्गळ् कुरुगिनम्नम्कोविन्दन् कुडिकॊण्डान्  
@@ -171,5 +170,115 @@ Surrounded by the Sea whose waves in numbers swell.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the preceding song, the Āḻvār said that he had attained the Lord’s valorous feet and now he repeats it authoritatively, adducing the evidence to prove his statement. The Āḻvār’s body smells sweet, exuding the fragrance of tuḻaci and this would be possible only if he came in close contact with the Lord at whose lotus feet there is the tuḻaci, with its profusion of perfume c.f. VIII-9-10, where the Parāṅkuśa Nāyakī’s (Āḻvār transformed figuratively into a female lover) mate conclusively proves to the elders around, the union of the Nāyakī with the Lord, enshrined in Kuṭṭanāṭṭu Tiruppuliyūr, from the fragrance of tuḷaci emanating from her body.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram. When asked “How do you know that you have reached him?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Can’t you see that my body is smelling of the sandal wood paste applied on him?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kurai – distinguished  
+kazhalgaL – divine feet  
+kuRuginam – we got to reach;
+
+(as said in “*nilai pErAn*” \[in the previous pAsuram\],  
+nam – obedient towards us  
+gOvindhan – krishNa
+
+(fully, our heart)  
+kudi – as his residence  
+koNdAn – accepted;
+
+(with that)  
+thirai – waves  
+kuzhuvu – well gathered  
+kadal – by ocean  
+pudai – in close proximity  
+sUzh – surrounded  
+thennAdu – for southern region  
+thiladham anna – like thilakam (decoration on forehead)  
+varai kuzhuvu – resembling plenty of mountains  
+maNi mAdam – having gem-studded mansions  
+vAttARRAn – one who is mercifully residing in thiruvAttARu, his  
+malar adi mEl – on the divine feet which are ultimately enjoyable like blossomed lotus  
+virai – flower buds  
+kuzhuvu – well gathered  
+naRum thuLabam – nicely smelling thiruththuzhAy (thuLasi)  
+mey ninRu – remaining firmly on my body  
+kamazhum – fragrance is emanating.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+We got to reach his distinguished divine feet; krishNa who is obedient towards us accepted my heart as his residence; emperumAn is mercifully residing in thiruvAttARu which is surrounded by ocean with well gathered waves, in close proximity, which is like the thilakam for southern region. and which is having gem-studded mansions which are resembling a range of mountains; the fragrance of the nicely smelling thiruththuzhAy with well gathered flower buds which are on such emperumAn’s divine feet, which are ultimately enjoyable like blossomed lotus, is firmly remaining on my body and emanating from my body.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kurai kazhalgaL kuRuginam* – I am not saying we are getting close, we
+  have already reached.
+- *nam gOvindhan* – krishNa who is famously known as being owned by his
+  devotees.
+- *gOvindhan kudi koNdAn* – As said in periyAzhwAr thirumozhi 5.2.10
+  “*aravaththamaLiyinOdum azhagiya pARkadalOdum aravindhap pAvaiyum
+  thAnum agam padi vandhu pugundhu*” (emperumAn along with SrI
+  mahAlakshmi, entered my heart with his serpent mattress and beautiful
+  milky ocean), krishNa entered AzhwAr’s heart with the five lakh
+  families of thiruvAyppAdi (gOkulam).
+- *thirai …* – thiruvAttARu is surrounded by ocean filled with waves, is
+  like thilakam for the southern region and is having gem-studded
+  mansions which resemble closely packed mountains; sarvESvaran is
+  having such thiruvAttARu as his abode; such emperumAn’s.
+- *malar adi mEl* – Abundantly fragrant thiruththuzhAy which is on the
+  divine feet which have freshness, coolness and fragrance.
+- *mey ninRu kamazhumE* – My body is nicely smelling, forever. AzhwAr is
+  saying on his own words what was said in thOzhi bhAvam (mood of female
+  friend) as in [thiruvAimozhi
+  8.9.10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-10-anri-marror-upayam/)
+  “*anRi maRROr upAyam …*” (What other means is there for her who is
+  having the fragrance of beautiful, cool thiruththuzhAy?) and in thAyAr
+  bhAvam (mood of mother) as in [thiruvAimozhi
+  4.4.3](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-3-ariyum-sendhiyai/)
+  “*veRikoL thuzhAy malar nARum*” (thiruththuzhAy from her is emitting
+  abundance of fragrance).
+- *mey ninRu kamazhumE* – If you would like to know the truth in my
+  words, can you not smell my body?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०८ कण्णुळ्निन्रगलान् करुत्तिन्गण्पॆरियन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८६७ - ०८</summary>
 
 कण्णुळ्निन्रगलान् करुत्तिन्गण्पॆरियन्  
@@ -163,5 +162,153 @@ That He has firmly entered my mind.
 The Lord, too subtle to be comprehended by those who seek to comprehend Him through strenuous efforts, is now fiercely concentrating on the elaborate arrangements to be made in connection with the ensuing journey of the Āḻvār to Heaven. The Lord’s vision stands continually in front of the Āḻvār, feasting his eyes, and he is enjoying right here the blessed rapport of ‘Sadā paśyanti Sūrayaḥ’, the incessant comnunion with the Lord, on the yonder side of Heaven, the marvellous experience gone through by the denizens over there, ever fresh and exhilarating.
 
 The Lord is subtle beyond comprehension and, in any case, none, not even the Āḻvār, can gauge and comprehend the depth of the Lord’s love unto him. The Lord’s aesthetic sense, His love for the art of music, can, at best, be summed up by saying that He is the melodic quintessence of the metrical sounds in their octaves. But then, the extent of His aesthetic delight, egging Him on to His profuse love for the Āḻvār and the manner in which He wants to exhibit it baffle all understanding.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn of thiruppEr nagar who is perfectly enjoyable and whose nature is beyond our mind/speech, is remaining the object of my eyes always, showing love to never leave, entered my heart; he is not stopping to favour me according to my level”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaN uL ninRu – being eternally enjoyable for my external eyes  
+agalAn – not leaving;  
+karuththin kaN – in the heart (seeing his thoughts, due to the eagerness in carrying AzhwAr from here to the special abode of paramapadham and enjoying there)  
+periyan – is great;  
+eNNil – while thinking (saying “let us know him”)  
+nuN poruL – having very subtle qualities  
+thAnE – himself (while enjoying)  
+Ezh isaiyin suvai – having the sweetness of saptha svaram (the seven musical notes)  
+vaNNam – in many colours  
+nanmaNi – made with the best gems  
+mAdangaL sUzh – surrounded by mansions  
+thiruppErAn – one who is residing in thiruppEr  
+en manaththu – in my heart (which craved to attain him)  
+thiNNam – without any reason  
+inRu – today  
+seRindhu – to remain firm  
+pugundhAn – entered.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who is residing in thiruppEr, being eternally enjoyable for my external eyes, is not leaving me; he is great in the heart; while thinking about him, he is having very subtle qualities, he is having the sweetness of saptha svaram, and is residing in thiruppEr which is surrounded by mansions made with the best gems in many colours; today, such emperumAn entered my heart without any reason to remain firmly, here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaN uL ninRu agalAn* – He is not knowing that there is some other
+  opulence for his constant sight.
+- *karuththin kaN periyan* – Eliminating the lack of focus due to having
+  ubhaya vibhUthi (spiritual and material realm as his wealth),
+  emperumAn was eager to carry AzhwAr to paramapadham, to command the
+  AdhivAhikas (those who guide the AthmAs in their journey towards
+  paramapadham) and he himself coming ahead and carrying AzhwAr. It is
+  not possible to conceive his urge in fulfilling our objective;
+  iyaththArahithan (one who cannot be described as having certain
+  qualities). This is not just implying the commonly known principle
+  which is explained in kaushIdhaki upanishath “*yasyAmatham*” (for whom
+  brahmam is not known). He remains in this manner for our task; because
+  “*karuththin kaN periyan*” (too great to comprehend in my heart)
+  should align with “*en manaththup pugundhAn*” (entered my heart).
+- *eNNil nuN poruL* – One can only understand emperumAn if emperumAn
+  voluntarily reveals himself, otherwise, one cannot understand
+  emperumAn by self-effort. But one cannot give up the effort to
+  understand him.
+- *Ezhisaiyin suvai thAnE* – He is of the nature that one should try
+  very hard to enjoy him. This is how sweet he is.
+- *vaNNam …* – This is how great he is.
+- *en manaththu – seRindhu – pugundhAn* – He entered in me to remain
+  inseparable as he remains with his divine consort, sIthAp pirAtti as
+  said in SrI rAmAyaNam sundhara kANdam 21.6 “*ananyA rAghavENAham*” (I
+  always remain united with SrI rAma); as said in [thiruvAimozhi
+  2.3.4](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-4-enadhu-aviyul/)
+  “*enadhAvi uL kalandha*” (mixed seamlessly in my AthmA). AzhwAr
+  unnecessarily doubted “Would emperumAn who is greater than all,
+  voluntarily pursue me like this?”;  he did not see any reason for
+  that.
+- *thiNNam* – Certainly. There is no failing in this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn of thiruppEr nagar who is perfectly enjoyable and whose nature is beyond our mind/speech, is remaining the object of my eyes always, showing love to never leave, entered my heart; he is not stopping to favour me according to my level”.
+
+*kaNNuL ninRagalAn karuththin kaN periyan*  
+*eNNil nuN poruL Ezhisaiyin suvai thAnE  
+vaNNa nan maNi mAdangaL sUzh thiruppErAn  
+thiNNam en manaththup pugundhAn seRindhinRE*
+
+emperumAn who is residing in thiruppEr, being eternally enjoyable for my external eyes, is not leaving me; he is great in the heart; while thinking about him, he is having very subtle qualities, he is having the sweetness of saptha svaram, and is residing in thiruppEr which is surrounded by mansions made with the best gems in many colours; today, such emperumAn entered my heart without any reason to remain firmly, here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। ऎल्ला विदत्तिलुम् मिगवुम् इऩियवऩागक् कॊण्डु ऎऩ् नॆञ्जिले त्रुडमागप् पुगुन्दाऩ् ऎऩ्गिऱार्।
+
+*कण्णुळ् निऩ्ऱगलाऩ् करुत्तिऩ् कण् पॆरियऩ्*  
+*ऎण्णिल् नुण् पॊरुळ् एऴिसैयिऩ् सुवै ताऩे*  
+*वण्ण नऩ् मणि माडङ्गळ् सूऴ् तिरुप्पेराऩ्*  
+*तिण्णम् ऎऩ् मऩत्तुप् पुगुन्दाऩ् सॆऱिन्दिऩ्ऱे*
+
+वॆळिक्कण्गळुक्कु ऎप्पॊऴुदुम् अऩुबविक्कुम्बडि अगलामल् इरुक्किऱाऩ्। ऎऩ्ऩैप् परमबदत्तिल् कॊण्डुबोय् अऩुबविक्क वेण्डुम् ऎऩ्ऱ ऎण्णत्तिल् मिगवुम् पॆरियवऩाय् इरुक्किऱाऩ्। ऎण्णिप्पार्क्किल् मिगवुम् नुण्णिय तऩ्मैगळै उडैयवऩाय्, ताऩे एऴ् इसैयिऩ् सुवैगळै उडैयवऩाय्, पल वर्णङ्गळिल् उयर्न्ददाऩ माणिक्कङ्गळाले अमैक्कप्पॆऱ्ऱ माडङ्गळ् सूऴ्न्द तिरुप्पेरिले वाऴ्बवऩ् ऎऩ् मऩदिल् निर्हेदुगमाग (कारणमे इल्लामल्) इऩ्ऱु त्रुडमाम्बडिप् पुगुन्दाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ तिरुप्पेर् नगरदल्लिरुव ऎंपॆरुमानरु संपूर्णवागि आनंदिसल्पडुववरु. अवर स्वभाववु नम्म बुद्धि मत्तु शब्दगळिगॆ ऎटुकदंथवरु. अवरु निरंतरवागि नन्न कण्णिन दृष्टिगॆ वस्तुवागिरुवरु. नन्न मेलॆ सदा प्रीतियन्नु तोरिसुत्तिरुवरु, ऎंदिगू नन्नन्नु बिट्टु होगलाररु. नन्न हृदयदल्लि प्रवेशिसिदरु मत्तु नन्न मट्टदल्लि ननगॆ उपकारवन्नु माडलु निल्लिसुवुदिल्ल.”  
+***कण्णुळ् निन्‍ऱगलान् करुत्तिन् कण् पॆरियन्,  
+ऎण्णिल् नुण् पॊरुळ् एऴ् इशैयिन् शुवै ताने,  
+वण्णनन्मणि माडङ्गळ् शूऴ् तिरुप्पेरान्,  
+तिण्णम् ऎन् मनत्तु प्पुगुन्दान् शॆऱिन्दिन्‍ऱे ॥***  
+ऎंपॆरुमानरु तिरुप्पेर् नगरदल्लि वासवागिरुवरु, नन्न बाह्य कण्णुगळिगॆ निरंतरवागि आनंदवन्नु नीडुवरु. अवरु नन्नन्नु बिट्टु होगुवुदिल्ल. अवरु हृदयदल्लि अत्यंत श्रीमंतरु. अवरु अत्यंत नविराद भावनॆगळन्नु हॊंदिरुवरु. सप्त स्वरदल्लिरुव सवियन्नु हॊंदिद्दारॆ. अमूल्यवाद विविध बण्णगळिंद कूडिरुव रत्नगळन्नु हॊंदिरुव दॊड्ड दॊड्ड अरमनॆगळिंद सुत्तुवरॆयल्पट्ट तिरुप्पेर् नगरदल्लि वासवागिद्दारॆ. ई दिन अंतह ऎंपॆरुमानरु याव कारणविल्लदे नन्न हृदयवन्नु हॊक्कि, अल्लि स्थिरवागि निंतिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** “मन मनस्सुकि  माटलकि अंतुचिक्कनि गुणमु उन्न तिरुप्पेर् नगरमुलोनि भगवानुडु, आनंदमयुडु. प्रेमनु कुरिपिस्तू ऎन्नडू वीडननि ना हृदयंलोकि प्रवेशिंचि नित्यमू ना कळ्ळु अनुभविंचेला स्थिरमै उन्नाडु. अतडु निरंतरमु ना स्थायिकि मिंचि अनुग्रहान्नि नाकु प्रसादिस्तूने उन्नाडु”, अनि आळ्वारु विवरिस्तुन्नारु.
+
+कण्णुळ्‌ निन्ऱगलान्‌ करुत्तिन्गण्‌ पॆरियन्‌  
+ऎण्जिल्‌ नुण्‌ पॊरुळ्‌ एळिशैयिन्‌ शुवै ताने  
+वण्ण नन्‌ मणि माडंगळ्‌ शूळ् तिरुप्पेरान्‌  
+तिण्णं ऎन्‌ मनत्तु पुगुंदान्‌ शॆऱिंदिन्ऱे
+
+तिरुप्पेर्लो निवासुडै उंटुन्न भगवानुडु, नन्नु वदिलि वॆळ्ळकुंडा नित्यमू ना बाह्य नेत्रालु आनंदिंचेविगा स्थिरमै उन्नाडु; ना हृदयंलो स्थिरमै उन्नाडु; अतनि गुरिंचि ध्यानिंचुनपुडु – अतडु अति सूक्ष्म गुणालतो उंटाडु, सप्त स्वराल माधुर्यान्नि कलिगि उन्नाडु. चुट्टू अनेक रंगुल उत्तममैन रत्नालतो कट्टबडिन भवनालु उन्न तिरुप्पेर्लो निवासुडै उन्न भगवानुडु ई रोजु अकारणंगा ना हृदयंलोकि प्रवेशिंचि स्थिरमुगा निलिचिपोयाडु.
+</details>
 </details>
 </details>

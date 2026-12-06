@@ -1,7 +1,6 @@
 +++
 title = "०५ शिन्दिक्कुम्तिशैक्कुम्तेरुं कैकूप्पुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४६८ - ०५</summary>
 
 शिन्दिक्कुम्तिशैक्कुम्तेरुं कैकूप्पुम् तिरुवरङ्गत्तुळ्ळाय् \!  
@@ -193,5 +192,208 @@ She calls out, “Oh, Lord in Tiruvaraṅkam”, and tears from her eyes do rain
 \(iii\) *Stealing the heart of this lady*: It was just because a mere crow inflicted a slight injury son the person of His beloved consort, Śrī Rāma sent ‘Brahmāstra’, a super-missile, in hot pursuit of the little creature, literarally applying heroic remedies for petty maladies. Even so, He took great pains to enthral a petty soul like the Āḻvār’s and the latter gave away her heart unto Him, in sweet contemplation of this great gesture on His part.
 
 \(iv\) The three successive stages of love to God, indicated in this song, are worth noting. These are *Recollection, Trance* and *Rallying—recollection* of all the past ravishments vouchsafed by the benign Lord, trance, fainting in desolation caused by such recollection in the light of the present state of non-enjoyment and *rallying*, that is, the sudden lucidity while in the trance state considered to be very dangerous indeed. The momentary lucidity in a delirious state, is akin to the sudden lighting up of consciousness in a person under the spell of death-coma or the sudden flicker of the dying light. That was the reason why Nañciyar exclaimed, with great fright, when Uyntapiḻlai, cīyar’s disciple, recited this song, “Woe unto her (Saint’s) lucidity! I am undone”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother informs the transformations her daughter is going through every moment and says “Would it befit your qualities such as ASritha vAthsalya (motherly affection towards devotees) etc to torment her in this manner?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+andhi – sandhyA (dusk)  
+pOdhu – in the particular time  
+avuNan – hiraNya, the asura (demon), his  
+udal – body  
+idandhAnE – one who tore apart  
+alai – having waves  
+kadal – ocean  
+kadaindha – churned  
+AramudhE – being infinitely enjoyable
+
+(not having such time restrictions and strong enemies/hurdles, not having to do great tasks, with not just internal experience)  
+sandhiththu – meeting, to have external experience  
+un charaNamE – your divine feet only  
+sArvadhu – to unite and enjoy  
+valiththa – having perfectly fit form  
+thaiyalai – this girl  
+maiyal seydhAnE – oh one who bewildered!
+
+(she)  
+sindhikkum – thinks about how you united with her previously;  
+thisaikkum – (since she cannot experience it immediately) becomes bewildered;  
+thERum – regains composure;
+
+(thinking that you have arrived)  
+kai kUppum – performs anjali;
+
+(in close proximity)  
+thiruvarangaththu – in kOyil (SrIrangam)  
+uLLAy – Oh one who is reclining!  
+ennum – calls saying \[that\];  
+vandhikkum – (thinking about your beauty) she bows her head;
+
+(seeing that you have still not arrived)  
+angE – remaining there itself  
+mazhai – cool  
+kaNNIr malga – to have eyes filled with tears  
+vandhidAy – come and accept me  
+enRu enRE – repeatedly saying  
+mayangum – becomes unconscious (since her desire is not fulfilled).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) tore apart the body of hiraNya, the asura in the particular time of sandhyA and being infinitely enjoyable, churned the ocean having waves; oh one who bewildered this girl who has a perfectly fit form and is desiring to unite with you to have external experience of enjoying your divine feet only! She thinks about how you united with her previously, becomes bewildered, regains composure and performs anjali; she calls you saying “Oh one who is residing in kOyil!” and bows her head; remaining there itself, with eyes filled with cool tears, repeatedly saying “come and accept me” she becomes unconscious. Implies that she goes through all kinds of transformations with respect to romantic interactions with emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sindhikkum* – She thinks about your qualities such as saundharyam
+  (beauty) and your previous unions with her. Previously she was not
+  even able to think about these; this is also a transformation like
+  being unconscious.
+- *thisaikkum* – becomes bewildered since she does not see you
+  immediately.
+- *thERum* – without any reason, suddenly she acquired clarity in mind.
+  This is frightening me; while she is unconscious, the sudden awakening
+  as if her desire was fulfilled, is frightening. \[Usually\] one
+  acquires clarity in his/her final moments – so her sudden awakening
+  should be feared. Whenever uyndha piLLai araiyar recited this pAsuram,
+  nanjIyar would mercifully say “My bad! she is now saying ‘thERum’ “.
+- *kai kUppum* – This is her nature. Previously it was said “*mayangum
+  kai kUppum*” (she will become unconscious and perform anjali) and here
+  it is saying “*thERum kai kUppum*” (she realises and performs anjali);
+  while rest of the aspects are changing, this \[worshipping him\] is a
+  constant factor since it is part of her nature. It is said in
+  mahAbhAratham mOksha dharmam “*nithyAnjali putA hrushtA:*” (they are
+  always performing anjali). The existence is present in both
+  unconscious and awakened states; the true nature is as explained in
+  thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdu nAm*” (we should
+  serve continuously). That which is constantly performed is the goal.
+- *thiruvarangaththu uLLAy ennum* – nanjIyar would mercifully say
+  “*perumALE ennum*“.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  desired only due to his presence in this dhivya dhESam.
+- *vandhikkum* – Having “*thiruvarangaththuLLAy*” fixated in her heart,
+  she praises “What a face! What a smile! What a garland he is
+  wearing!”; alternative explanation – devoid of any pride, she would
+  remain at his divine feet.
+- *AngE* – in that state.
+- *mazhaik kaNNIr …* – With cool tears, she would say “have you come”
+  and will lose her mind.
+
+Will he come as soon as one thinks about him?
+
+- *andhip pOdhu* – Would you only help those who have clarity as said in
+  SrIvishNu purANam 1.19.85 “*maththas sarvam aham sarvam mayi sarvam
+  sanAthanE*” (prahlAdha said “Everything originated from me and
+  everything subdued into me, who is eternal”)? Can you not help those
+  who are bewildered? Did you not tear the demoniac hiraNya’s body
+  arriving at the time which was contrary to the boon he acquired? Would
+  you only help if the father becomes an enemy? Can you not help when
+  you are the enemy? There is no greater enmity than not helping even at
+  this stage.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “I helped the child once. Is there any other incident?” and the mother responds “Did you not help subsequently?”
+
+- *alai kadal kadaindha* – Did you not churn the ocean even for the
+  prayOjanAntharaparars (those who are looking for other benefits from
+  you)? Would you only help those who would use you to fulfil their own
+  desires? Can you not help those who consider you as the only benefit?
+- *AramudhE* –  They churned the ocean with
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nectar
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
+- *sandhiththu …* – You are playing with the mind of this girl who
+  desires to reach you and be at your divine feet! Alternative
+  explanation – the girl who is holding on to her life to reach you and
+  finish herself in your presence. valiththa – having firm faith. She
+  remains as said in SrI rAmAyaNam sundhara kANdam 36.30 “*thAvadhyaham
+  dhUtha jijIvishEyam*” (Oh hanuman! I wish to be alive until I hear
+  about my beloved lord’s activity to save me).
+- *maiyal seydhAnE* – Even for my daughter who desired for you, the
+  result is bewilderment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother informs the transformations her daughter is going through every moment and says “Would it befit your qualities such as ASritha vAthsalya (motherly affection towards devotees) etc to torment her in this manner?”
+
+*sindhikkum thisaikkum thERum kai kUppum thiruvarangaththuLLAy ennum*  
+*vandhikkum AngE mazhaik kaN nIr malga vandhidAy enRenRE mayangum*  
+*andhip pOdhavuNan udal idandhAnE! alai kadal kadaindha AramudhE!*  
+*sandhiththun charaNam sArvadhE valiththa thaiyalai maiyal seydhAnE*
+
+You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) tore apart the body of hiraNya, the asura in the particular time of sandhyA and being infinitely enjoyable, churned the ocean having waves; oh one who bewildered this girl who has a perfectly fit form and is desiring to unite with you to have external experience of enjoying your divine feet only! She thinks about how you united with her previously, becomes bewildered, regains composure and performs anjali; she calls you saying “Oh one who is residing in kOyil!” and bows her head; remaining there itself, with eyes filled with cool tears, repeatedly saying “come and accept me” she becomes unconscious. Implies that she goes through all kinds of transformations with respect to romantic interactions with emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। नी अडियार्गळ् विरुप्पत्तै निऱैवेऱ्ऱुम् पव्यदैयै उडैयवऩायिरुक्क, इवळ् ऒव्वॊरु क्षणमुम् निलै माऱुम् तुऩ्बत्तै उडैयवळाग इरुक्किऱाळ् ऎऩ्गिऱाळ्।
+
+*सिन्दिक्कुम् तिसैक्कुम् तेऱुम् कै कूप्पुम् तिरुवरङ्गत्तुळ्ळाय् ऎऩ्ऩुम्*  
+*वन्दिक्कुम् आङ्गे मऴैक् कण् नीर् मल्ग वन्दिडाय् ऎऩ्ऱॆऩ्ऱे मयङ्गुम्*  
+*अन्दिप् पोदवुणऩ् उडल् इडन्दाऩे! अलै कडल् कडैन्द आरमुदे!*  
+*सन्दित्तुऩ् सरणम् सार्वदे वलित्त तैयलै मैयल् सॆय्दाऩे*
+
+अन्दिप्पॊऴुदिल् असुरऩाऩ हिरण्यऩुडैय सरीरत्तैप् पिळन्दवऩे! अलैयैयुडैय कडलैक् कडैन्द मिगवुम् इऩिमैयाऩवऩे! उऩ् तिरुवडिगळैये सेर्न्दु अऩुबविक्क वेण्डुम् ऎऩ्ऱ स्तिरमाऩ ऎण्णत्तै उडैय इप्पॆण्बिळ्ळैयै मदिगॆडुत्तवऩे! इवळ् मुऩ्बु उऩ्ऩुडऩ् कूडियदै निऩैप्पाळ्। अदु इप्पोदु किडैक्काददाल् अऱिवऴिवाळ्। पिऱगु तेऱि निऱ्पाळ्। कै कूप्पुवाळ्। तिरुवरङ्गत्तिल् सयऩित्तिरुप्पवऩे ऎऩ्बाळ्। तलैयाले वणङ्गुवाळ्। अङ्गेये कुळिर्न्द कण्णीर् पॆरुगुम्बडि वन्दु ऎऩ्ऩैक् कॊळ्ळाय् ऎऩ्ऱु पल मुऱै सॊल्लि मयङ्गुवाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 5:  
+परांकुश नायकिय तायियु तन्न मगळु ऒंदु क्षणदल्लि आगुव परिवर्तनॆयन्नु तोरिसि हेळुत्ताळॆ “आश्रित वात्सल्यवागिरुव निनगॆ अवळन्नु ई रीति कष्ट पडिसुवुदु समंजसवागिदॆये?”  
+**शिन्दिक्कुम् त्तिशैक्कुम् तेऱुम् कैकूप्पुम् तिरुवरङ्गत्तुळ्ळाय् ऎन्नुम्,  
+वन्दिक्कुम् , आङ्गे मऴै क्कण्णीर् मल्‍ग वन्दिडाय् ऎन्‍ऱॆन्‍ऱे मयङ्गुम्,  
+अन्दिप्पोदवुणन् उडल् इडन्दाने अलै कडल् कडैन्द आरमुदे,  
+शन्दित्तुन् शरणम् शार्वदे वलित्त तैयलै मैयल् शॆय्‍दाने॥**  
+नीनु (ऎंपॆरुमानरु) हिरण्यन देहवन्नु संजॆय वेळॆयल्लि तुंडु तुंडागिसिरुवॆ. नीनु अपरिमितवागि आनंदिसल्पडुवॆ , समुद्रद अलॆगळल्लि मंथन माडिरुवॆ . ओह्! निन्नल्ले सेरबेकॆंदु आसॆ हॊंदिरुव , मत्तु अदक्कागि परिपूर्णवाद रूपवन्नु सरियाद रीतियल्लि हॊंदिरुव मत्तु बाह्य अनुभवक्कागि निन्न पादगळन्ने आनंदिसबेकॆंदु अदरल्लि सेरबेकॆंदु अमितवागि आसॆ हॊंदिरुव नन्न मगळु अत्यंत दयनीय स्थितियल्लिद्दाळॆ. अवळु, नीनु अवळ जॊतॆ मॊदलु हेगॆ कूडि इद्दॆयो, अदन्ने योचिसिरुत्तिरुत्ताळॆ. अत्यंत आश्चर्‍य हॊंदुत्ताळॆ. तन्नन्नु ताने संभाळिसिकॊंडु अंजलियन्नु नीडूत्ताळॆ. निन्नन्नु ‘ ओह्! कोयिल् (श्रीरंगं) नल्लि नॆलॆसिरुववने’ ऎंदु कूगि करॆयुत्ताळॆ. तन्न तलॆयन्नु बग्गिसुत्ताळॆ. अल्लिये हागे निल्लुत्ताळॆ. तन्न कण्णुगळन्नु कंबनिभरितगॊळ्ळुत्ताळॆ. बारि बारि ‘बंदु नन्नन्नु स्वीकरिसु’ ऎंदु केळुत्ताळॆ. ज्ञान तप्पि बीळुत्ताळॆ. =\> अवळु ऎंपॆरुमानर हत्तिर प्रेमवशगॊंडु ऎल्ला रीतिय परिवर्तनॆगॊळगागुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-** परांकुश नायकि यॊक्क तल्लि तन कूतुरु प्रति क्षणं मारुतुन्न आमॆ परिवर्तनलनु गुरिंचि तॆलुपुतू “ई विधंगा आमॆनु बाधपॆट्टुट ‘आश्रित वत्सलुडु’ अन्न नी बिरुदुकि सरिपोतुंदा?” अनि प्रार्थिस्तुंदि.
+
+शिंदिक्कुं तिशैक्कुं तेऱुं कै कूप्पुं तिरुवरंगत्तुळ्ळाय्‌ ऎन्नुं  
+वंदिक्कुं आंगे मळैक्कण्णीर्‌ मल्ग वंदिडाय्‌ ऎन्ऱॆन्ऱे मयंगुं  
+अंदिप्पोदवुणन्‌ उडल्‌ इडंदाने! अलै कडल्‌ कडैंद आरमुदे!  
+शंदित्तुन्‌ शरणं शार्वदे वलित्त तैयलै मैयल्‌ शॆय्धने
+
+संध्यासमयमुलो हिरण्युनि शरीरान्नि चील्चि वेशावु, अलागे पॆद्द पॆद्द अललु वच्चेला समुद्रान्नि चिलिकिन ओ भगवानुडा! केवलमु नी चरणालने पॊंदि आनंदिंचालनि तपिंचि पोतुन्न चक्कटि स्वरूपमुन्न ई अम्मायिनि भ्रम पॆट्टावु. इंतकु मुंदु नीवु आमॆतो ऎला ऐक्यमय्यावो तलचुकॊनि, कलवरपडि तिरिगि आत्म निग्रहं पॊंदि नमस्कारमु चेस्तुंदि; “ओ श्रीरंगवासुडा!” अनि आर्तितो पिलुस्तू आमॆ तन तल वंचुकुंटुंदि; अक्कडे उंडि, चल्लटि कन्नीळ्लतो निंडिन कळ्ळतो, “वच्चि नन्नु स्वीकरिंचु” अनि पदेपदे अंटू स्पृहतप्पि पडिपोतुंदि. अंटे भगवानुडिकि संबंधिंचि आमॆ पडुतुन्न विरह वेदन यॊक्क रकरकाल परिवर्तनलनु सूचिस्तुंदि.
+</details>
 </details>
 </details>

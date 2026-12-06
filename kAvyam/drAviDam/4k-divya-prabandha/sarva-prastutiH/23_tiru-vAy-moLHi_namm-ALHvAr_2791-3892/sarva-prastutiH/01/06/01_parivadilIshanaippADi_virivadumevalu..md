@@ -1,7 +1,6 @@
 +++
 title = "०१ परिवदिलीशनैप्पाडि, विरिवदुमेवलुऱुवीर्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४६ - ०१</summary>
 
 परिवदि लीसऩैप् पाडि  
@@ -291,5 +290,173 @@ By hearing the above mentioned statement of Śrī Parāśara Bhaṭṭar, Nañj�
 \(ii\) Being the repository of innumerable auspicious traits, a veritable fountain of inexhaustible bliss, the Lord is naturally free from grief of any kind, on His own. But then, He grieves over the woes of His countless subjects and this trait of commisseration with the miseries of others, with a complete sense of identity and deep compassion for them, is indeed praiseworthy. Actually, this heads the list of many good qualities noticed in Śrī Rāma by the Citizens of Ayodhyā and enumerated by them in King Daśaratha’s court. Even so, the question is asked, why the Almighty Lord who can jolly well quell all our miseries in no time, should grieve for us, as we weaklings do, merely expressing our grief over the miseries of others, being incapable of giving them any kind of relief. This erroneous impression can be set at naught if we take into account our own every day experience, the parents feeling distressed over the sufferings of the young ones, notwithstanding the active steps taken by the former promptly to administer the requisite relief to the latter. Draupati, in dire distress, was no doubt prevented from getting disrobed due to the plentiful supply of clothes arranged for by Lord Kṛṣṇa, and yet, He cried out His heart, lamenting that He remained a debtor unto Draupati, having failed to be present at the scene of the dastardly occurence and worse still, having failed to avert the incident altogether. When Gajendra, the elephant raised a piteous alarm for succour at the end of a titanic struggle with its mighty opponent, the crocodile, the Lord went post-haste to the scene of distress and retrieved the elephant. All the same, the Lord very much repented that He had not rushed to Gajendrā’s aid much earlier.
 
 \(iii\) Serving the Lord who is but our Father, should by-no-means be difficult, seeing that the son need have no qualms nor be fastidious and fretsome, in regard to the food served to his own father, by virtue of the natural bonds of Kinship and mutual concern. Discoursing on this song, Śrī Parāśara Bhaṭṭar pointed out that the text of the song bears cut that no flower is taboo, and in the name of burning incense, as part of worship, even waste wooden chips from the carpenter’s chisel could be burnt and smoke raised therefrom. There is no specification, as such, regarding the flower to be offered and the incense to be burnt. When his stalwart disciple, Nañcīyar, observed that there is a śāstraic injunction against the use of the flower, known in Samskṛit as ‘Kar ḍakārika’, for the Lord’s worship, Bhaṭṭārya elucidated that the injunction in question is solely weighted in favour of the worshipper, to eliminate the risk involved in plucking this flower from its thorny plant.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+परिवतिल् ईचऩैप् पाटि विरिवतु मेवलुऱुवीर्!  
+पिरिवकैयिऩ्ऱि नऩ्ऩीर्तूय् पुरिवतुवुम् पुकै पूवे.  
+
+parivadu il ISanaip pADi virivadu mEval uruvIr !
+
+pirivagai inRi nal nIr tUy purivaduvum pugai pUvE.
+
+"Some of you might think that BhagavAn who is without any flaw should be only worshiped through perfection by singing sAma gAnam properly, etc. Not true! Even if you sprinkle some water with devotion, any incense, any flower at all, He will gladly accept them."
+
+svAmi DeSikan identifies the guNam sung in this pASuram as 'akrItaih arcya bhAvAt' – He can be worshiped with materials that do not even have to be bought by paying money – those that are available for free will do just fine, such as by 'sprinkling' a tiny amount of water – nal nIr tUy. The pASuram declares that there is no 'dravya nyAyam' for BhagavAn's worship – devotion is the sole requirement for worship of BhagavAn, and there are no constraints regarding the materials that need to be offered to Him; there is no excuse for one to keep away from Him on this pretext.
+
+SrI UV quotes the following Sloka that echoes the same thought (note the words 'akrIta labhyeshu'):
+
+पत्रेषु पुष्पेषु फलेषु तोयेषु अक्रीत लभ्येषु सदैव सत्सु।  
+भक्त्येक लभ्ये पुरुषे पुराणे मुक्त्यै कथं न क्रियते प्रयत्नः॥  
+patreshu pushpeshu phaleshu toyeshu akrIta-labhyeshu sadaiva satsu ।  
+[[P171]] bhaktyeka-labhye purushe purANe muktyai katham na kriyate prayatnah ॥  
+
+---MahAbhArata "The Ancient Purusha is easily attainable by devotion alone, with the offer of just leaves, flowers, fruits, and even water, that are always attainable without cost. When such is the case, how is it that people do not even want to try to work towards emancipation?"
+
+SrI UV also gives reference to stotra ratnam – 28, declaring that praying with folded hands is all that is needed to worship Him:
+
+त्वद्ङ्घ्रिमुद्दिश्य कदाऽपि केनचित्  
+यथा तथा वाऽपि सकृत् कृतोऽञ्जलिः।  
+तदैव मुष्णात्यशुभान्यशेषतः  
+शुभानि पुष्णाति न जातु हीयते॥  
+
+tvad an'ghrim uddiSya kadA'pi kenacit
+
+yathA tathA vA'pi sakRt kRto'njalih ।  
+
+tadaiva mushNAti aSubhAnyaSeshatah
+
+SubhAni pushNAti na jAtu hIyate ॥  
+
+"Oh Lord! When one thinks of Your sacred feet as upAyam and phalan and folds his hands in a'njali mudrA even once at any time, all his ancient and sorrowgiving karmAs are destroyed without any left-overs, and he enjoys Eternal Bliss at Your supreme abode, SrI VaikuNTham".
+
+There are several beautiful points to be enjoyed in this pASuram in the context [[P172]] of the ease of worshiping BhagavAn. nal nIr tUy – mere sprinkling of a tiny bit of plain water is sufficient, if that act is done with devotion; the water does not even have to be scented with cardamom etc. (The word 'nal' here is to be understood as 'plain', rather than 'good', which brings out the emphasis that nothing special is needed to worship BhagavAn). The order - Pugai and pU as given in the pASuram is contrary to the SAstric injunction that pU (flower) is offered first, followed by incense. AzhvAr gives the reverse order, signifying that there is no constraint whatsoever in worshiping Him, and there is no excuse for not worshiping Him; the only requirement is that the worship should be offered with devotion. There is a SAstric injunction that flowers with thorns are not to be offered to PerumAL (na kaNTakAri pushpam devAya vinivedayet); the anubhavam of AcArya-s is that this restriction is not because He will not accept the offering of thorny flowers, but the restriction is so that the devotee does not get the thorn pricking his hand and thereby getting hurt! So, it is His concern for the devotee that explains the SAstric restriction on the unsuitability of thorny flowers for worship!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is fully complete and very simple, he will be satisfied with leaf, flowers etc.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the practicability in worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that no specific offerings are expected from those who approach [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+parivadhil – one who rivals all inauspicious qualities  
+Isanai – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (who is the controller of all and who is complete in all auspicious qualities)  
+pAdi – singing (in the form of sAma gAnam which is an outcome of love due to divine experience)  
+virivadhu – blossoming of true nature  
+mEval – on acquiring  
+uRuvIr – Oh those who have strong conviction!  
+piri vagai – passing over (with ulterior motives)  
+inRi – not doing that  
+nal nIr – pure water  
+thUy – offering it (with love) even irregularly  
+purivadhuvum – submitting that  
+pugai pUvE – simply some fragrance stick and flower
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh those who have strong conviction on singing (the glories) of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who rivals all inauspicious qualities and acquiring natural blossoming of oneself (self-realisation)! Instead of moving away from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (after getting your desires fulfilled), just offer pure water (even irregularly but with love) and submit some incense and flowers.
+
+It is also explained as “*purivadhum Avadhu pUvE*” (flower which is easy to find).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+piLLAn calls out for those bhakthi yOga nishtas (those who are practicing bhakthi yOgam) and tells them that it is difficult to perform bhakthi yOga incessantly and thus give up such efforts and take up to performing some tiny little kainkaryam  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which will be accepted by him happily.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *parivadhu* – explained as both dhukkam (sorrow) and pakshapAdham
+  (partiality)
+- *il* – (short form of illai) not present.
+  - there is no sorrow – when the devotee feels sorrow thinking “will he
+    accept my offering or not”,
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    feels sorrow for that. So, the devotee need not feel sorrow about
+    the offering.
+  - there is no partiality – having partiality means favouring a person
+    since he offered lots (or something of higher value). If he has such
+    partiality, that will be a defect for
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+    So, there is no such partiality. Because of not having
+    sorrow/partiality, he is called “*hEyaprathyanIkan*” (opposite of
+    all defects).
+
+Why does he not show any partiality?
+
+-  *Isanai* – Because he is the real master (for everyone). When
+  hEyaprathyanIkathA (opposite of defects) is explained, it also
+  indicates kalyANaguNayOgam (being the abode of all auspicious
+  qualities). When we offer a feast to an outsider, even if we did it
+  with great care, we would still wonder “How is he going to like it?”
+  But when we offer a feast to our own father, even if there are any
+  defects, the father will consider it as his own – so we need not have
+  any worry about our offerings – such is the relationship
+  between [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *pAdi* – To let out the emotions by singing about him on approaching
+  him.
+- *pAdi virvadhu mEval uRuvIr* – Just as it is explained in thaiththirya
+  upanishath “*Ethath sAmagAyannAsthE*” (He is singing the manthra which
+  is mentioned subsequently), those who want to have their knowledge
+  expanded by singing the glories of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+That is a great result (having full expansion of knowledge). What do we have to do?
+
+- *pirivagai inRi* – Instead of saying as in thiruvAimozhi 1.5.2
+  “*imaiyOr palarum munivarum punaindha kaNNi nIr sAndham pugaiyOdu
+  Endhi vaNanginAl … un perumAi mAsuNAdhO*” (Even if the dhEvas, rishis
+  et al came with pure garlands, water, incense to worship you – would
+  that not cause disrepute to your glories?) and leaving him.
+- *nal nIr* – Just pure water is sufficient. No need to even add
+  cardamom etc.
+- *thUy* – throw at him (even if not offered humbly) – as explained in
+  sthOthra rathnam 28 “yathA thathA vApi” (in any manner).
+- *purivadhuvum* – offering those which are already given to him by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) out
+  of his mercy only.
+- *pugai pUvE* – Instead of special fragrance, flower etc. – any flower
+  or any incense.
+
+[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) explains “one can even burn some dry leaves and offer that smoke; one can even offer kaNtakArikA (nightshade) flower”. Hearing this [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) highlights a pramANam which says “*na kaNtakArikA pushpam dhEvAya vinivEdhayEth*” (one should not offer nightshade flower to [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)). bhattar explains for that saying “It is not because it is unacceptable for him. It is rejected due to itsz having thorns which may hurt the devotee who plucks that flower”.
+
+[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) further explains periya thirumozhi 11.7.6 pAsuram here “*kaLLAR thuzhAyum kaNavalarum kUviLaiyum muLLAr muLariyum Ambalum”* – different kinds of flowers soft or thorny are cited here without any discrimination – this is to highlight that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does not distinguish between the variety of offerings. In the same pAsuram it is explained “*puLLAy Or EnamumAyp pukkidandhAn*” – If he thought that he wanted pure offerings, would he not have stayed in paramapadham itself? But he descended as a bird (swan), a wild boar etc (to accept the offerings of his devotees without any discrimination). Once when nanjIyar was reading vArAha kalpam (varAha purANam), it is noted there that varAha [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) accepts muththakkAsu (a type of root which is liked by pigs) – [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) became astonished by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s true association with the form he accepts. The pAsuram ends with “*uLLAthAr uLLaththai uLLamAk koLLOmE*” (we will not consider the hearts of such persons as hearts) – the plural in “we will not consider” indicates [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) is including all the other [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) as well and indicates that all 10 [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) are in the same mood.
+</details>
 </details>
 </details>

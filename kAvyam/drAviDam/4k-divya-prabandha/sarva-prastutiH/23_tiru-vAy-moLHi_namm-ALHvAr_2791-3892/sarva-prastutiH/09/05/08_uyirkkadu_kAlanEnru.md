@@ -1,7 +1,6 @@
 +++
 title = "०८ उयिर्क्कदु कालनॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२४ - ०८</summary>
 
 उयिर्क्कदु कालनॆन्रु उम्मैनानिरन्देर्कु नीर्  
@@ -169,5 +168,115 @@ How to utter the Lord’s name; how nice of you indeed!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In her present state of desolation, the Nāyakī is in no mood to listen to the Lord’s name being chanted by any one and much less, her own pet birds, particularly, the name of Lord Kṛṣṇa. The Nāyakī reared up the birds with curd, rice and milk and taught them also how to utter the Lord’s names, Rāma, Kṛṣṇa and so on. A little while ago, the Nāyakī had asked these birds not to utter the name of kṛṣṇa, so dear to her and yet, very bitter in her present state. The name of Rāma, the elixir of life, the Redeemer of even the dead was, however, permitted by her, as it would help to sustain her and pull through. The birds, however, pronounced only Kṛṣṇa’s name, with a vengeance, the Nāyakī could hardly make out and it is this that she calls massacre, pure and simple. The Nāyakī naturally feels vexed that these birds, on whom she had lavished a lot of affection and attention, should now do her a bad turn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to some cuckoos “Even after my prayers to stop, you recite his divine names further and torment me; this is the result I get for raising you” and becomes upset.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAn – I
+
+(in this situation)  
+adhu – that \[his names\]  
+uyirkku – for my prANa  
+kAlan enRu – saying that it is death personified  
+ummai – towards you  
+irandhERku – for me who prayed  
+kuyil paidhalgAL – young cuckoos!  
+nIr – you
+
+(due to your childishness)  
+kaNNan nAmamE – the divine names of obedient krishNa  
+kuzhaRi – speaking incoherently  
+konRIr – finished me!
+
+(matching your childishness)  
+thayirp pazham sORRodu – giving old rice with curd for breakfast  
+pAl adisilum – rice with milk for lunch  
+thandhu – gave (you)  
+sol – words (that represent his divine names)  
+payiRRiya – taught
+
+(as a return of favour for that)  
+nal vaLam – good wealth  
+UttinIr – let me enjoy!  
+paNbu – good quality  
+udaiyIr – you are having!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh young cuckoos to whom I prayed saying that his names are death personified for my prANa! You have finished me by incoherently speaking the divine names of obedient krishNa! You have let me enjoy this good wealth for giving you old rice with curd for breakfast and rice with milk for lunch and teaching these words! You are having such good quality! \[sarcasm\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uyirkku adhu* – She is saying it “that”, since she cannot spell it
+  out as it does not stop at hurting her externally.
+- *kAlan enRu* – Feeling that they don’t stop with tormenting but will
+  finish her.
+- *ummai* – You who pray to serve me.
+- *nAn* – Me who is the irrefutable mother.
+- *irandhERku* – Did I order you? For me who surrendered unto you due to
+  my unbearable situation.
+- *nIr* – You who are controlled by me. You became the murderers of
+  those who surrendered unto you.
+- *kuyil paidhalgAL* – Your childishness ended up taking away my life!
+  Though you are not matured, should you not know your mother?
+
+When they asked “What did we do?” She says,
+
+- *kaNNan nAmamE kuzhaRik konRIr* – You finished me by incoherently
+  saying krishNa’s divine names which have no remedy. Could you not have
+  spoken at least once, SrI rAma’s qualities which are said to be
+  “*mruthasanjIvanam*” (medicine which will bring back life in a dead
+  person)?
+- *thayir …* – I gave curd and old rice, milk and freshly cooked rice at
+  the proper times and taught you the divine names and you have returned
+  the favour nicely for that!
+- *nal vaLam UttinIr* – You made me enjoy this good wealth! I cared for
+  you all along; and you have come here and tormented me. Did these
+  cuckoos ended up having annadhOsham (poisoned food)?
+- *paNbudaiyIrE* – While there is apt relationship and odedience, you
+  are having great humility! \[sarcasm\] You are being merciless towards
+  your protector!
+</details>
 </details>
 </details>

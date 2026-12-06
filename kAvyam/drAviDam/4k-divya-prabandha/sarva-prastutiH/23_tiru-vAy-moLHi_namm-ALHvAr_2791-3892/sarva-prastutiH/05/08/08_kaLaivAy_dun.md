@@ -1,7 +1,6 @@
 +++
 title = "०८ कळैवाय् दुन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१७ - ०८</summary>
 
 कळैवाय् तुऩ्पम् कळैया तॊऴिवाय्  
@@ -194,5 +193,200 @@ You do my miseries cut out, other than you I’ve no resort.
 600 
 पञ्चम शतक, 
 बेरॆ ऒन्दु वस्तुवन्नू नानु काणॆनु (ननगॆ नीने गति), नन्न प्राणवु नाशहॊन्दुवन्तॆ इरुव इन्तह आपत्कालदल्लि नीनु उदासीननागदॆ नन्न चित्रदौर्बल्यक्कॆ अवकाशविल्लदन्तॆ, निन्न वादगळन्ने नानु भद्र वागि हिडिदु उद्बविसुवुदक्कॆ नीनु ननगॆ अनुमतियन्नु कॊडु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became so perplexed that he could not think about emperumAn since emperumAn did not appear even after AzhwAr saying “*thariyEn*” (I cannot sustain); he says “it does not matter whether you protect me or not; let that be so; but you should mercifully see that I am able to meditate upon your divine feet; this is what I need now”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thunbam – sorrow (of not enjoying you)  
+kaLaivAy – eliminate  
+kaLiyAdhozhivAy – not eliminate  
+kaLaikaN – eliminator of sorrows  
+maRRu – any other  
+ilEn – not having;
+
+(tool for eliminating the sorrows)  
+vaLai – round  
+vAy – having mouth  
+nEmi – divine chakra  
+padaiyAy – one who is having as weapon
+
+(for the sake of his devotees)  
+kudandhai – in thirukkudandhai  
+kidandha – mercifully resting  
+mAmAyA – oh one who is very amazingly beautiful!
+
+(due to the grief of not enjoying you)  
+udalam – body  
+thaLarA – weakened  
+enadhu – my  
+Avi – prANa (life)  
+sarindhu – becomes shaken  
+pOm pOdhu – the final stage of leaving the body arrives
+
+(at this juncture)  
+iLaiyAdhu – without losing the mental strength  
+una – your  
+thAL – divine feet  
+orunga – in a singular manner (as upAyam (means) and upEyam (goal))  
+pidiththu – holding on  
+pOdha – to conduct  
+nIyE – you only  
+isai – allow.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am not having any other protector, whether you eliminate my sorrow or not; oh one who is very amazingly beautiful, who is mercifully resting in thirukkudandhai and is having the divine chakra with rounded mouth as weapon; when my body becomes weakened, prANa becomes shaken and the final stage of leaving the body arrives, you only have to allow me to conduct myself holding on to your divine feet in a singular manner without losing the mental strength.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaLaivAy thunbam kaLaiyAdhu ozhivAy kaLaikaN maRRilEn* – Whether you
+  do your duty or not; I am not worried; I have no doubt in the
+  principle of “*thvamEva upAya bhUthOmE bhava*”  (Let you be my only
+  means);  whether you do or do not do your duty as said in SrI
+  bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free
+  you from all sins).
+
+Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not confirming that he will do so, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) highlights that emperumAn’s presence is for AzhwAr’s protection only.
+
+- *vaLai vAy nEmip padaiyAy* – Having the divine chakra which has mouth
+  everywhere it is seen, as the weapon. Is there any limitation in your
+  not eliminating my sorrows? Is there any part of the weapon in your
+  hand, where there is no mouth? Don’t you need to have the purpose of
+  having those mouths fulfilled? Can you say that you don’t have the
+  tool \[to protect me\]? Is there the limitation of “I have nothing in
+  my hands; I need to gather my weapons/army”?
+- *nEmip padaiyAy kaLaikaN maRRilEn* – Is there a weapon like that in my
+  hand or in others’ hands or don’t you have any weapon?
+- *kudandhaik kidandha mAmAyA* – You see this greatness \[of
+  [archAvathAra
+  emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)\]
+  for yourself after saying in SrI bhagavath gIthA 18.66 “*mAm*”
+  \[krishNa pointing to himself, saying “me” and revealing his ultimate
+  simplicity\]. With this,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  establishing that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  [archAvathAram (deity
+  form)](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) is
+  even more easily accessible than his vibhavAvathArams (such as SrI
+  rAma, krishNa). Isn’t his merciful resting with amazing beauty in
+  thirukkudandhai is for the sake of his devotees? He cannot be said to
+  be lacking in abilities. He cannot be said as “not easily accessible”.
+  He cannot be said as “not the one who triggers our ruchi (taste
+  towards him)”.
+- *thaLarA udalam* – when the body weakens.
+- *enadhu Avi sarindhu pOm pOdhu* – I have reached the stage where my
+  life is going to end.
+- *pOm pOdhu* – The time of departure has arrived. Is this anthima
+  smruthi \[thoughts \[about emperumAn\] during the final moments is
+  indicated as a means to attain the desired goal\]? It is not that
+  AzhwAr does not know \[i.e.,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) knows\]
+  varAha
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  vow “*kAshta pAshANa sannibam*” (one who is unconscious like wood or
+  stone) and “*aham smarAmi*” (during the last moments of such AthmAs
+  who had previously surrendered unto me, I will think about them and
+  deliver them); he is also unlike such persons \[who use other means to
+  attain emperumAn\]. It is just due to the sorrow of separation from
+  emperumAn, now AzhwAr’s body has become weakened and the AthmA has
+  reached the stage of departing from the body.
+- *iLaiyAdhu …* – Even if I don’t have my desire fulfilled, you should
+  mercifully ensure that my faith in your holding on to your divine feet
+  to have my desire fulfilled, remains intact. Since he did not acquire
+  the experience, he became fearful thinking “is my firm faith in the
+  means which will fulfil the desire, diminishing?”, he asks
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  mercifully ensure that such faith remains intact.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became so perplexed that he could not think about emperumAn since emperumAn did not appear even after AzhwAr saying “*thariyEn*” (I cannot sustain); he says “it does not matter whether you protect me or not; let that be so; but you should mercifully see that I am able to meditate upon your divine feet; this is what I need now”.
+
+*kaLaivAy thunbam kaLaiyAdhozhivAy kaLaigaN maRRilEn*  
+*vaLai vAy nEmip padaiyAy kudandhaik kidandhAy mA mAyA*  
+*thaLarA udalam enadhAvi sarindhu pOm pOdhu*  
+*iLaiyAdhuna thAL orungappidiththup pOdha isai nIyE*
+
+I am not having any other protector, whether you eliminate my sorrow or not; oh one who is very amazingly beautiful, who is mercifully resting in thirukkudandhai and is having the divine chakra with rounded mouth as weapon! When my body becomes weakened, prANa becomes shaken and the final stage of leaving the body arrives, you only have to allow me to conduct myself holding on to your divine feet in a singular manner without losing the mental strength.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। विबरीदमाऩ पलमे किडैत्तालुम् उऩ्ऩैत् तविर वेऱॊरु रक्षगर् ऎऩक्कु इल्लै। इप्पडि वेऱु तलैवऩ् इल्लाद नाऩ् उऩ् तिरुवडिगळै विडादबडि अऩुमदि कॊडुक्कवेण्डुम् ऎऩ्गिऱार्।
+
+*कळैवाय् तुऩ्बम् कळैयादॊऴिवाय् कळैगण् मऱ्ऱिलेऩ्*  
+*वळै वाय् नेमिप् पडैयाय् कुडन्दैक् किडन्द मा माया*  
+*तळरा उडलम् ऎऩदावि सरिन्दु पोम् पोदु*  
+*इळैयादुऩ ताळ् ऒरुङ्गप्पिडित्तुप् पोद इसै नीये*
+
+नी ऎऩ् तुऩ्बत्तैप् पोक्किऩालुम् पोक्काविट्टालुम् वेऱु ऒरु तुऩ्बत्तैप् पोक्कुम् पुगल् ऎऩक्कु इल्लै। सूऴ्न्द वायैयुडैय तिरुवाऴियै आयुदमागवुडैयाय्! तिरुक्कुडन्दैयिले सयऩित्तिरुक्किऱ मिगवुम् आच्चर्यमाऩ अऴगै उडैयवऩे! ऎऩ् उडल् तळर्न्दु ऎऩदु प्राणऩ् निलैगुलैन्दु सरीरत्तैविट्टु पोगुम्बोदु सित्तमाऩदु पलवीऩत्तै अडैयामल् उऩ् तिरुवडिगळैये उबायमुम् उबेयमुमाग ऒरुबडिप्पडप् पिडित्तु इरुक्कुम्बडि नीये अऩुमदि पण्णियरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् -8:**  
+आळ्वाररु गॊंदलक्कॊळगागिद्दारॆ. अवरिगॆ ऎंपॆरुमानर बग्गॆ योचिसलागुत्तिल्ल. एकॆंदरॆ ऎंपॆरुमानरु , आळ्वाररु ‘तरियेन्’ (नानु निन्नन्नु बिट्टु इरलागुवुदिल्ल) ऎंदु हेळिद नंतरवू अवर मुंदॆ प्रत्यक्षवागुत्तिल्ल. अवरु हेळुत्तारॆ “ नीनु नन्नन्नु रक्षिसु, इल्लवादरॆ बिडु. अदु हागॆये इरलि. आदरॆ नानु निन्न दिव्य पादकमलगळन्नु ध्यानिसुवंतॆ करुणॆयिंद नन्नन्नु नोडिको. इदे ननगॆ बेकागिरुवुदु.”  
+**कळैवाय् तुन्बम् कळैयादॊऴिवाय् कळैकण् मट्रु इलेन्,  
+वळै वाय् नेमि प्पडैयाय् कुडन्दै क्किडन्द मामाया,  
+तळरा उडलम् ऎनदावि शरिन्दुपॊम्बोदु,  
+इळैयादुनताळ् ऒरुङ्ग प्पिडित्तुप्पोद इशै नीये॥**  
+  
+ननगॆ बेरॆ याव रक्षकनू इल्ल. नीनु नन्न दुःखवन्नु दूर माडु इल्लवादरॆ बिडु. ओह् ! तिरुकुडंधैयल्लि विश्रमिसुत्तिरुव, अत्यंत सुंदरवागिरुव, गुंडगिन बायन्नु हॊंदिरुव दिव्य चक्रवन्नु आयुधवागि हिडिदिरुव नन्न स्वामियी ! नन्न देहवु नित्राणवागि , प्राणवु अदुरिदाग मत्तु नन्न देहवन्नु बिडुव कॊनॆय हंतवन्नु तलुपिदाग, नानु निन्न दिव्य पादकमलगळन्नु निरंतरवागि बिडदे हिडिदुकॊंडिरुव हागॆ मनोबलवन्नू स्थैर्‍यवन्नू कॊडु ऎंदु आळ्वाररु बेडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** “तरियेन्” (नेनु उंडलेनु) अनि पलिकिन तरुवात कूडा ऎंबॆरुमार्लु कनिपिंच नंदुन अतनु ऎंबॆरुमार्ल गुरिंचि आलोचिंचलेकपोयाडनि आश्चर्यपोतुन्नाडु; “नीवु नाकु रक्षण इव्वक पोयिना फरवालेदु कानी! नीवु दयतो नेनु ऎप्पटिकी नी दिव्य पादालनु ध्यानिंचेटट्लु चेयालि; नाकु इप्पुडु इदि कावालि”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+कळैवाय्‌ तुन्बं कळैयादॊळिवाय्  कलैकण्‌ मऱ्ऱिलेन्  
+वळै वाय्‌ नेमि प्पडैयाय्‌ कुडंदै क्किडंद मा माया  
+तळरा उडलं ऎनदावि शरिंदु पों पोदु  
+इळैयादुन ताळ्‌ ऒरुंग प्पिडित्तु  पोद इशै नीये
+
+‌नीवु ना दुःखालनु तॊलगिंचिना तॊलगिंचक पोयिना नीवु तप्पा नाकु वेरे रक्षण लेदु; दिव्य चक्रायुधान्नि धरिंचि अद्भुत सौंदर्यमु कलिगि तिरुक्कुडंदैलो दयतो विश्रमिस्तुन्न ओ भगवानुडा! ना शरीरमु बलहीनपडिनप्पुडु, प्राणमु वणुकुतू ई शरीरान्नि विडिचिपॆट्टे अंतिम दश वच्चिनप्पुडु, ऎट्टि परिस्थितिलो मानसिक स्थितिनि नेनु कोल्पोकुंडा नी दिव्य पादालनु  पट्टुकॊनि उंडेला अनुमतिंचुमु.
+</details>
 </details>
 </details>

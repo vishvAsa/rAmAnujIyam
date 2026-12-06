@@ -1,7 +1,6 @@
 +++
 title = "०६ नुगर्च्चियुरुमो? मूमलगिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६७ - ०६</summary>
 
 नुगर्च्चियुरुमो? मूमलगिन् वीडुपेरुतन्केळिल्  
@@ -174,5 +173,175 @@ Of contemplation of the vast array of His attributes peerless?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This song is but a follow-up of the immediately preceding song, amplifying the idea conveyed therein. The bliss of contemplation of the Lord’s peerless glory, finding expression through such scintillating hymns, is indeed an experience so great that, before it, even the Lord’s own happiness resulting from His Sovereignty and might, cosmic wealth etc., pales into insignificance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To enjoy the huge, incomparable, distinguished qualities of *putpAgan* (rider of garuda) through thiruvAimozhi, even the all pervading [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s bliss is not a match”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+than – for him  
+kEzh – match  
+il – not having  
+pugar – having radiance  
+sem – become red (due to anger)  
+mugaththa – having face  
+Anai – elephant  
+atta – destroyed  
+pon – attractive  
+Azhi – having divine ring  
+kai – one who is having divine hands  
+en – my  
+ammAn – being the lord  
+nigar – matching its species  
+sem – reddish  
+pangi – (hanging) hairs  
+eri – like fire disc  
+vizhigaL – having eyes  
+nINda – having well built bodies  
+asurar – asuras’ (demons’)  
+uyir ellAm – all their vital airs  
+thagarththu – attacked  
+uNdu – consumed  
+uzhalum – roaming  
+puL – for periya thiruvadi (garudAzhwAr)  
+pAgan – controller, his  
+periya – unlimited  
+thani – distinguished  
+mA – greatly enjoyable  
+pugazh – collections of auspicious qualities  
+nugarchchi – enjoying through thiruvAimozhi which is pleasing to bhAgavathas  
+mU ulagin – of the three worlds  
+vIdu – ability to create  
+pERu – lordship which has  
+uRumO – is it a match?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fire disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nugarchchi uRumO* – Would those match enjoying
+  [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  qualities through thiruvAimozhi?
+- *mU ulagin vIdu pERu* – Would the ability to create/annihilate the
+  universe in a fraction of one’s vow/will be a match for that
+  \[thiruvAimozhi enjoyment\]?
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  considers that as aiSwaryam (wealth/ability);
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers it
+  is only a purushArtham (goal, that too an inferior one). As said in
+  “*jagath vyApAra varjam*” (the liberated soul will not engage in
+  worldly activities such as creation, annihilation etc though he will
+  be capable of them), would only that which is matching the nature of
+  the self, be not considered as purushArtham?
+- *than kEzhil …* – Finished the the elephant, kuvalayApIdam, which was
+  having matchless pride, and having radiance and a red face due to
+  anger.
+- *pon Azhik kai* – One whose divine hand is decorated with beautiful
+  divine ring. While hitting the elephant’s temple and cheeks, this is
+  how his divine hand with the ring appeared to be.
+- *en ammAn* – One who showed his divine form with the divine hand
+  decorated with the ring and enslaved me. He finished the enemies with
+  his strength and the devotees with his beauty.
+- *nigar …* – Routinely attacking and consuming the lives of the well
+  built demons having reddish hair, eyes which appear like burning fire
+  matching their demoniac birth.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  rides such garudAzhwAr; would anything match enjoying the unlimited,
+  matchless, auspicious qualities of such emperumAn through
+  thiruvAimozhi?
+- *mU ulagin vIdu pERu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that even the joy of being seated on the throne ruling over the whole
+  universe, will not match the joy of enjoying thiruvAimozhi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
+
+*nugarchchi uRumO? mUvulagin vIdu pERu than kEzhil*  
+*pugarch chem mugaththa kaLiRatta pon Azhik kai en ammAn*  
+*nigarch chembangi eri vizhigaL nINda asurar uyir ellAm *  
+*thagarththuNdu uzhalum putpAgan periya thani mAp pugazhE  *
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fiery disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। विरोदिगळैप् पोक्कुम् सर्वेच्वरऩिऩ् कुणगणङ्गळै अडियार्गळुक्कु इऩ्बम् कॊडुक्कुम्बडित् तिरुवाय्मॊऴि मूलम् अऩुबविक्कुमदुक्कु जगत्कारण पूदऩाऩ ईच्वरऩायिरुक्कुम् इरुप्पुत्ताऩ् ऒप्पागुमो? ऎऩ्गिऱार्।
+
+*नुगर्च्चि उऱुमो? मूवुलगिऩ् वीडु पेऱु तऩ् केऴिल्*  
+*पुगर्च् चॆम् मुगत्त कळिऱट्ट पॊऩ् आऴिक् कै ऎऩ् अम्माऩ्*  
+*निगर्च् चॆम्बङ्गि ऎरि विऴिगळ् नीण्ड असुरर् उयिर् ऎल्लाम् *  
+*तगर्त्तुण्डु उऴलुम् पुट्पागऩ् पॆरिय तऩि माप् पुगऴे*
+
+तऩक्कु ऒप्पिल्लाद, ऒळियैयुडैय सीऱ्ऱत्ताले सिवन्द मुगत्तैयुडैय आऩैयै अऴित्त, विरुम्बत्तक्क तिरुवाऴिमोदिरत्तै अणिन्द तिरुक्कैयै उडैयवऩ् ऎऩ् स्वामि। जादिक्कु एऱ्ऱ सिवन्द मयिर्गळैयुम् अक्ऩिसक्रम् पोले इरुक्किऱ विऴिगळैयुम् उडैय उयरमाऩ सरीरत्तैयुडैय असुरर्गळुडैय प्राणऩ्गळैयॆल्लाम् तगर्त्तु उण्डु तिरियुम् पॆरिय तिरुवडियै आळक्कूडियवऩुडैय पॆरिय तऩित्तुवम् वाय्न्द मिगवुम् इऩिमैयाऩ कुणगणङ्गळै अडियार्गळुक्कु विरुप्पमाऩ तिरुवाय्मॊऴि मूलम् अऩुबवित्तु रसिप्पदै मूऩ्ऱु उलगङ्गळिऩ् विषयमाऩ उरुवाक्कुम् सक्तियैप् पॆऱ्ऱिरुक्कुम् ईच्वरऩाग इरुक्कुम् तऩ्मै किट्टमुडियुमो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+  
+आळ्वाररु हेळुत्तारॆ, “ ऐश्वर्‍य (लौकिक संपत्तु) कैवल्य (तन्नल्लि ताने आनंद पडुवुदु) , भगवत् अनुभव प्रीति मत्तु भगवत् आनंदम् इवुगळन्नु मात्र साधिसिदरॆ , इवुगळु भक्तर आनंदक्कागि तिरुवाय्‍मॊऴियन्नु हाडिदक्कॆ समनागुवुदे?”  
+**नुगर्च्चि उऱुमो मूवुलगिन् वीडु पेऱु तन् केऴिल्  
+पुगर् च्चॆम्मुगत्त कळिऱट्ट पॊन् आऴिक्कै ऎन्नम्मान्  
+निगर् च्चॆम्बङ्गि ऎरि विऴिगळ् नीण्ड अशुरर् उयिरॆल्लाम्,  
+तगर्तुण्डु उऴलुम् पुट् पागन् पॆरिय तनिमा प्पुगऴे ॥**  
+ऎंपॆरुमानरु, नन्न स्वामि, अवरिगॆ दिव्य उंगुरवुळ्ळ दिव्य कैगळु इवॆ. अदु अत्यंत तेजस्सुळ्ळ मत्तु कॆंपाद मुखवुळ्ळ असुरनाद आनॆयन्नु कॊंदुहाकलु सहाय माडितु. कॆंपाद कूदलुळ्ळ मत्तु भयंकरवाद तट्टॆयंतह कण्णुगळुळ्ळ ऎत्तरद बलशालियाद असुररन्नॆल्ला नुंगि हाकुव मत्तु नभदल्लि गाळिय मेलॆ आक्रमण माडुव पॆरिय तिरुवडि ऎंदे प्रख्यातवाद गरुडळ्वाररन्ने नियंत्रिसुवरु. मूरु लोकगळन्नु सृष्टिसुव समर्थवाद स्वामित्ववु , अंतह ऎंपॆरुमानर अपरिमित , विशिष्टवाद महदानंदकरवाद कल्याण गुणगळ संकलनवन्नु हाडि हॊगळुव, भागवतरिगॆ अत्यंत प्रीति पात्रवाद तिरुवाय्‍मॊऴिगॆ साटियागुवुदे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  “केवलं ऐश्वर्यमु, कैवल्यमु, भगवत् अनुभव प्रीति (भगवान् अनुभवमु), भगवत् आनंदं (भगवान् यॊक्क आनंदं) मात्रमे साधिंचिनट्लयिते, अवन्नी तिरुवाय्मॊळिनि श्रीवैष्णवुल आनंदमु कॊरकु पठिंचुटकु सरितूगुताया?” अनि आळ्वारु प्रश्निस्तुन्नारु.
+
+नुगच्चि उऱुमो मूवुलगिन्‌  वीडु पेऱु तन्‌ केळिल्  
+पुगर्‌ च्चॆम्मुगत्त कळिऱाट्ट  पॊन्नाळिक्कै ऎन्नम्मान्‌  
+निगर्‌ च्चॆं पंगि ऎरिविळिगळ्‌ नींड अशुरर्‌ उयिर्‌ ऎल्लां  
+तगर् त्तुंडु उलिलुं पुट्पागन्‌ पॆरिय तनिमा पुगळे
+
+ना प्रभुवैन भगवानुडि दिव्य हस्तमुनु, असमानमैन शौर्यमुतो ऎर्रटि मुखं उन्न गजमुनि नाशनं चेयडानिकि उपयोगिंचारु; ऎर्रटि शिरोजालु मंडुतुन्न कळ्ळुतो कंडलु पॆंचिन राक्षसुलनु चंपे पॆरिय तिरुवडि (गरुडाळ्वार्) यॊक्क नियामकुडु इतडु; मुल्लोकालनु सृष्टिंचगल सामर्ध्यं उन्न वारि स्वामित्वमु, भागवतुलनु आह्लादपरचे तिरुवाय्मॊळि द्वारा  अतडि अपरिमित विशेष गुणाल अनुभवानिकि सरितूगुतुंदा?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ शीलमॆल्लैयिलान् अडिमेल्अणि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०५ - ११</summary>
 
 शीलमॆल्लैयिलान् अडिमेल्अणि  
@@ -198,5 +197,94 @@ And boundless compassion, do ascend the high Heaven.
 \(i\) This decad is in adoration of the Lord’s loving condescension which knows no limits. The Supreme Lord, higher than whom there is none, freely mingles, without any qualms, compunction or mental reservation, with the lowest of the lowly.
 
 \(ii\) Contemplating the Lord’s grace galore, the Āḻvār also goes to the extent of asserting that even those, who are in some way, however remote, associated with these ten songs, will ascend the high Heaven, as a matter of course. It is not necessary that one should get these songs by wrote of heart or delve deep into their meanings for reaping the benefit of natural entry into Heaven, set out in this decad. It will suffice if one manages to remain in the place where these songs are sung, no matter even if one is inclined to doze about and gets actually landed in sleep. Even for such a person, Heaven becomes, as it were, the heir-loom, as Nampiḷḷai puts it, by way of driving home the benefit, spelt out in this end-song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For those who learnt this decad, it is not surprising to reach paramapadham; it is apt”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seelam ellai ilAn – one who has boundless simplicity/qualities  
+adi mEl – on the divine feet  
+aNi – decorated  
+kOlam – beautiful form  
+nIL – very vast  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+sol – with words  
+mAlai – being garland  
+AyiraththuL – among thousand pAsurams  
+ivai paththinin – this decad’s  
+pAlar – those who have close proximity (either by learning the pAsurams or their meanings)  
+vaigundham – in SrIvaikuNtam  
+ERudhal – ascending  
+pAnmai – this is natural.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of very vast [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), which has a decorated, beautiful form, spoke this decad which is a garland of words among the thousand pAsurams, on the divine feet of one who has boundless simplicity/qualities; for those who have close proximity to such decad, ascending to SrIvaikuNtam is natural.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)**
+
+- *seelam ellai ilAn* – On the divine feet of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has boundless simplicity/qualities. His great simplicity is what is
+  explained in this decad;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  summarising it here.
+- *aNi kOla nIL kurugUrch chatakOpan sol mAlai* – AzhwAr who has
+  thirunagari which is abundantly beautiful. Alternatively – as “*kOL
+  nIL*” is present, “*aNi*” can be read along in “*adi mEl aNi – mAlai*”
+  (the garland which decorates the divine feet).
+- *AyiraththuL ivai paththinin pAlar* – Those who are close to this
+  decad. By having some proximiity through plain recital, memorising it
+  or meditating upon the meanings.
+- *vaigundham …* – Ascending to paramapadham is apt \[sure to go\].
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) greatly
+  desired to go to paramapadham as said in thiruvAimozhi 9.3.7 “*mAga
+  vaigundham kANbadhaRku Egam eNNum*“; for those who are associated with
+  this pAsuram, it need not be prayed for, but it will occur certainly.
+  The wealth of the father will naturally belong to the son, due to the
+  relationship \[we will inherit whatever AzhwAr attained, as his
+  children/descendants\].
+</details>
 </details>
 </details>

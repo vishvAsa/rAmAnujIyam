@@ -1,7 +1,6 @@
 +++
 title = "०७ कॊण्मिनिडर्कॆड उळ्ळत्तुक्कोविन्दन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२४ - ०७</summary>
 
 कॊण्मिनिडर्कॆड उळ्ळत्तुक्कोविन्दन्  
@@ -153,5 +152,97 @@ So that all your miseries do instantly disappear.
 \(i\) In the preceding song, the Āḻvār exhorted the worldlings to worship this pilgrim centre but here he says it would suffice if they just think of the place.
 
 \(ii\) Even as Heaven is the land of the Nityas (Eternal Heroes), the pilgrim centres on Earth belong to us, the earthlings, as Nampiḷḷai would put it. It should indeed be a matter of deep wonder to the exalted ‘Nityas’ in Heaven, with profound knowledge, how the Great Lord abides in the midst of the worldlings over here, steeped in dark nescience and is easily accessible to them, an act of grace galore, denoting His amazing simplicity, the very antithesis of Heavenly grandeur and majesty (Paratva or transcendent glory). And so, it is a case of the ‘Nityas’ coming down here to have a taste of His amazing simplicity, even as those over here go up to Heaven to witness and enjoy His transcendent glory.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You think about thirukkadiththAnam in your heart to get rid of all your sorrows”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram. You need not even praise thirukkadiththAnam to eliminate your sorrows; just thinking about it is sufficient – says [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+gOvindhan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the radiance of being sarvasulabha (easily approachable by all), his  
+maN – earth  
+viN – higher world  
+muzhudhum – without leaving anything  
+aLandha – measured and accepted  
+oN – greatly enjoyable  
+thAmarai – divine lotus feet  
+maNNavar – residents of earth  
+thAm – considering to be exclusively enjoyable for them  
+thozha – as they worship  
+vAnavar – the residents of paramapadham (who eternally enjoy emperumAn)  
+thAm – them too  
+vandhu – arriving here (to enjoy his great simplicity)  
+naNNu – to attain him  
+thirukkadiththAnam – thirukkadiththAnam  
+nagarai – town  
+idar – sorrows  
+keda – to eliminate  
+uLLaththu – in the heart  
+koNmin – try to keep
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The greatly enjoyable divine lotus feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) measured and accepted his own earth and higher world without leaving anything; as the residents of this world worship them considering them to be exclusively enjoyable for them and as the residents of paramapadham too arrive here to attain him at thirukkadiththAnam, you try to keep that town in your heart to eliminate all your sorrows.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *koLmin …* – Think about thirukkadiththAnam in your heart; that will
+  eliminate all your sorrows.
+- *gOvindhan* – sarvasulabhan’s.
+- *maN viN muzhudhum aLandha oN thAmarai * –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  measured and accepted the earth and the sky with a lotus flower.
+- *maNNavar thAm thozha* – to be worshipped by the residents of earth,
+  who don’t know to distinguish between left and right hands; as
+  paramapadham remains exclusively for nithyasUris \[and mukthAthmAs\],
+  dhivya dhESams \[which are said in thamizh as ugandharuLina nilam\]
+  remain exclusively for samsAris (worldly people).
+- *vAnavar …* – thinking about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  simplicity of manifesting himself for the sake of samsAris,
+  nithyasUris too approach thirukkadiththAnam – keep it in your
+  heart/mind to eliminate your sorrows fully. The residents of samsAram
+  (material realm) go to paramapadham to enjoy his supremacy; the
+  residents of paramapadham (spiritual realm) come to samsAram to enjoy
+  his simplicity.
+</details>
 </details>
 </details>

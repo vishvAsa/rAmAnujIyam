@@ -1,7 +1,6 @@
 +++
 title = "०८ वामननॆन् मरतहवण्णन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७४ - ०८</summary>
 
 वामननॆन् मरतहवण्णन् तामरैक्कण्णिनन्  
@@ -202,5 +201,116 @@ And so on; (this great good of Yours) how can I recompense?
 \(i\) The Lord is referred to as the Father of Kāmaṉ (Manmatha), because He begot through Rukmiṇī Devī, a Son by name Pradhyumna of exquisite beauty, said to be an ‘Aṃśa’ or incarnation of Manmatha, the minor-deity inducing amorous love.
 
 \(ii\) What was the Āḻvār’s mind like before it was redeemed? Śrī Nampiḷḷai says that it was hardly fit for reconditioning, as such, erratic like the one going in for ambrosia as well as poison, feeling attracted towards God as well as the petty pleasures of the sensual world. The Lord’s grace has now operated in two ways, namely, bestowal of a mind solely rivetted to the Lord’s lotus feet after throwing away the *erstwhile mind*, damned beyond redemption.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There can be no reciprocation for the favours done by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “is there a reciprocation for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s favour of eliminating the mind which is not useful to enjoy him?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) struggles due to not finding a way to reciprocate the favour done by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAmanan – Oh (most easily approachable) vAmana!  
+en – for me to experience  
+maradhaga vaNNan – Oh one who is having a beautiful form resembling emerald!
+
+\[those eyes\] which would happily and completely bless those who enjoy them,  
+thAmarai – like lotus flower  
+kaNNinan – Oh one who is having such eyes!  
+kAmanai – for cupid (who is loved by all)  
+payandhAy – Oh one who is the creator!  
+enRu enRu – saying so  
+un kazhal – your divine feet  
+pAdiyE – sing  
+paNindhu – bow to them  
+thU manaththananAy – having pure mind (which does not hanker for ulterior goals)  
+piRavi – caused by birth  
+thuzhadhi – sufferings  
+nInga – to eradicate  
+ennaith thImanam keduththAy – reformed my evil mind (which was focussed on worldly pleasures)  
+en – being the helper for such me  
+sirIdharanE – Oh SrImAn (lord of SrI mahAlakshmi)!  
+unakku – for you (who are complete)  
+en – what  
+seygEn – can I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh (most easily approachable) vAmana! Oh one who is having a beautiful form resembling emerald, for me to experience! Oh one who is having lotus flower like eyes which would happily and completely bless those who enjoy them! Oh one who is the creator of cupid (who is loved by all)! You reformed my evil mind to say these, sing your divine feet, bow to them, to have a pure mind and to eliminate the sufferings caused by birth \[in material realm\]; Oh you who are SrImAn (husband of SrI mahAlakshmi) who is complete in all manners and who has done such favours to me! What can I do in return?
+
+It is implied that since [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is Sriya:pathi (husband of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) who is complete in all aspects, there is nothing that can be done in reciprocation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAmanan* – this explains his divine bodily beauty; also explains him
+  as the well-wisher who does good to others.
+- *en maradhaga vaNNan* – one who let me enjoy his divine form which
+  removes all fatigue.
+- *thAmaraik kaNNinan* – Not just external beauty, his mercy dripping
+  heart is exposed through his divine eyes.
+- *kAmanaip payandhAy* – oh the creator of manmatha (cupid) who
+  threatens/bewilders everyone with his extreme beauty! On meditating
+  upon
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  sometimes [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  speaks in first person with emperumAn (you, here etc – as if he is in
+  front of him); but when he further desires for affectionate exchanges
+  which would not happen, he will speak in third person \[he, there
+  etc\] to him; his great attachment to emperumAn is the reason for both
+  types of dealings.
+- *enRu enRu  …* – reciting these divine names and falling at his lotus
+  feet
+- *thU manaththananAy* – mind is generally explained as the cause for
+  both bondage and liberation; leaving that aside, having a heart which
+  is fully focussed on liberation; that is, having pure internal sense
+  (mind). As a result, one need not take birth again \[in this material
+  realm\]; piRavith thuzhadhi – sufferings in birth, eliminating that.
+- *ennaith thImanam keduththAy* – You reformed the mind which would
+  desire for both you and worldly pleasures like a person who would
+  desire for both nectar (which would give immortality) and poison
+  (which would kill). Not only you bestowed me a good mind, you also
+  eliminated my evil mind (explained in previous pAsuram).
+- *unakku* … – Seeing the favours done by you, I cannot bear myself not
+  reciprocating the same; but I am not finding ways to reciprocate;
+  Neither am I able to reject your favour nor are you in need of
+  something. What can I do to you who is already complete in all
+  aspects?
+</details>
 </details>
 </details>

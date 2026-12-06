@@ -1,7 +1,6 @@
 +++
 title = "११ नीर् पुरैवण्णन्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८७८ - ११</summary>
 
 नीर् पुरैवण्णन्, शीर् शटहोपन्,  
@@ -305,5 +304,163 @@ The Saint Maṇavāḷamāmuni thought provokingly evaluates this decade and com
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The terminal stanza in each of the preceding decads set forth the good results flowing from the study or recital of the stanzas in that decad. This end-song is, however, silent in this regard; instead, it says that, in this decad, the Āḻvār has expressed his considered view, the one that is crystal-clear to him from the entire hymnal, namely, the Lord is transparent, progressive and pliable like water whose complexion He bears.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that this decad is spoken after analysing all decads.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that the purpose of this decad is to prove [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s Arjavam (honesty/sincerity).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIr purai –  Like water in honesty/sincerity (as it will flow where it is directed)  
+vaNNan – one who is having such nature  
+sIr – Arjava guNam (quality of honesty/sincerity)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+nErdhal – analysed and mercifully revealed  
+Ayiraththu – among the 1000 pAsurams  
+ivai – these (10 pAsurams)  
+Ordhal – to be learned/understood
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) analysed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s water-like Arjavam (sincerity) in all of thiruvAimozhi and mercifully revealed in this decad, what is to be understood.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nIr purai vaNNan* – Thus, sarvEsvaran’s Arjava guNam
+  (honesty/sincerity) is explained in this decad. It talks about the
+  sincerity of the one who is similar to water in quality. Here Arjavam
+  means – when samsAris (materially bound
+  [soul](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s)
+  avoid
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  his following them (without giving up on them).
+- *satakOpan nErdhal* – Sung by
+  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). Instead
+  of some one disconnected from this singing, nammAzhwAr who became the
+  target of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  Arjavam mercifully revealed this.
+- *Ayiraththu Orthal ivaiyE* – analysed the whole of thiruvAimozhi and
+  mercifully explained by
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), i.e., on
+  meditating upon the insincere nature of samsAris (bound
+  [soul](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s)
+  and thus the possibility of losing out on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) analysed
+  bhagavAn’s sincere nature and revealed that. It is also explained as –
+  that which is to be analysed and understood by samsAris.
+
+Final summary from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/):
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
+  explained
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  sincere engagement with the residents of nithya vibhUthi (spiritual
+  realm).
+- In the second pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
+  explained
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  sincere engagement with the residents of leelA vibhUthi (material
+  realm).
+- In the third pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
+  explained
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  presence in thiruvEnkatam thirumalA to present himself for the
+  residents of both nithya and leelA vibhUthis.
+- In the fourth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
+  explained
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  sincerity manifesting on him personally.
+- In the fifth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “Just
+  like I like his qualities,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  likes my body”.
+- In the sixth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “Not
+  stopping with my body,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  also accepted my self
+  ([soul](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))”.
+- In the seventh pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “Not
+  stopping with that,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  also showed great attachments towards as he shows towards
+  paramapadham”.
+- In the eighth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “there
+  is no limit for the incarnations
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  took to convince me”.
+- In the ninth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “While
+  incarnating as such,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  descends with the symbols of his greatness over everyone else”.
+- In the tenth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “vEdham
+  should speak about
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  Arjavam (sincerity)”.
+- Finally, he said that this decad is to be meditated upon by bound
+  [soul](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  always.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 8th decad.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+</details>
 </details>
 </details>

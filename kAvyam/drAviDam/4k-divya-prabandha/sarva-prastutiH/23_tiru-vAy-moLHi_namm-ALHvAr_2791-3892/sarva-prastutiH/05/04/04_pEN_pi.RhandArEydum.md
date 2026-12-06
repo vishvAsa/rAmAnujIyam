@@ -1,7 +1,6 @@
 +++
 title = "०४ पॆण् पिऱन्दारॆय्दुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२६९ - ०४</summary>
 
 पॆण्बिऱन्दार् ऎय्दुम् पॆरुन्दुयर्गाण् किलेऩॆऩ्ऱु,  
@@ -185,5 +184,174 @@ The sun’s diurnal course is put through, regularly, at the Lord’s command an
 द्रष्टु नैव सहे७ दुःखममितं नारीजनानामिति क्यापि श्रीदिनकृष्ण लीन इह मे दृश्य न नीलामृुदः । पद्माक्षॆ हरिरच्युतो ७ष्यवनिजिम्याधरो वामनः को वा हन ! मनो७तिगां च महतीं चिन्तारुजं मे
 
 ता। हॆण्णागि हुट्टिदवर महादुःखवन्नु नानु नोडलारॆनॆन्दु सूरनू कूड बारदॆ ऎल्लियो मरॆसिकॊण्डिद्दानॆ. ई भूमियन्नु अळॆद (पद्माक्षनागि बिम्बाधरवुळ्ळ) नीलमेघश्यामनाद वृषभदन्तॆ वीरवुळ्ळ त्रिविक्रमनाद स्वामियू बन्दु नन्नन्नु रक्षिसुवुदिल्ल. ई नन्न चिन्ना महाव्याधियन्नु परिहरिसुववरु यारु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I am suffering so much that it cannot be tolerated by anyone who sees that, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who divinely measured the worlds to remove the dangers of everyone, has not arrived. Who will eliminate my endless mental suffering?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “thrivikraman emperumAn looks prideful with beautiful features due to the joy of having measured the earth which he desired to; who will remove my endless mental suffering now?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being dependent, and having a tender nature)  
+peN – as a female  
+piRandhAr – born  
+eydhum – gets  
+perum thuyar – unbearable great sorrow  
+kANgilEn – unable to witness  
+enRu – saying so  
+oN – attractive during the time of dawn  
+sudarOn – radiant sun
+
+(even during the time of following the orders of ISvara as said in thaiththirIya upanishath “*bhIshOdhEthi sUrya:*“)  
+vArAdhu – not coming  
+oLiththAn – hid himself (so that he is not found, even if searched for);  
+i – this  
+maN – earth  
+aLandha – as a result of joy due to measuring it to keep it for himself  
+periya – vast  
+kaN – divine eyes  
+sem – reddish  
+vAy – having divine lips  
+em – (like that earth, with his beautiful features) making us exist exclusively for him
+
+(with that)  
+kAr – having cloud like blackish form  
+ERu – thrivikrama who appears like a prideful bull (having accomplished his desired task)  
+vArAn – has not come;  
+eN -for the thoughts  
+periya – great (to be out of reach, not conceivable through speech and mind)  
+sindhai nOy – mental anguish  
+ennai – me  
+thIrppAr – will eliminate  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The radiant sun which is attractive during the time of dawn is not coming and hid himself saying that he cannot witness the unbearable great sorrow one gets being born as female; thrivikrama who appears like a prideful bull, who is having vast divine eyes and reddish divine lips as a result of the joy of measuring the earth to keep it for himself, who is having cloud like blackish form, has not come; who will eliminate the great mental anguish of mine which is beyond the conception of thoughts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *peN piRandhAr* … – Saying that I cannot witness the great sorrow
+  experienced by women who are naturally dependent and hence unable to
+  kill themselves, and being tender natured and hence unable to bear the
+  separation.
+- *oN sudarOn vArAdhu oLiththAn* – While sarvarakshaka (protector of
+  all) can witness \[tolerate\] such sufferings, can one (sun) who is
+  engaged in a small act of protection, witness that? While
+  purushOththaman (supreme lord) can witness that, can a purusha (sun, a
+  mortal being) witness that? Even the sun who can dispel sorrows just
+  by his arrival, hid himself and did not show up. Instead of saying
+  “vandhilan” (has not come), it is said “*oLiththAn*” (hid himself) –
+  this is because, as said in thaiththirIya upanishath “*bhIshAsmAth
+  vAtha:pavathE*” (fearing
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  orders, wind is blowing), due to bhagavAn’s orders, he should be
+  circling every day \[present every day\]; such sun too thinks “If I
+  violate bhagavAn’s orders, they may cut my head, which is even alright
+  in comparison to seeing this suffering of the women in separation” and
+  hides himself from the servitors of bhagvAn when they come searching
+  for him. periya thirumozhi 8.5.2 “*oLiyavan visumbiyangum thErum
+  pOyiRRu*”  (the chariot of the sun which travels in the sky,
+  disappeared). It disappeared in such a manner that it’s arrival is not
+  to be guessed; as said in SrIvishNu purANam 5.18.31 “*sObhirENur na
+  lakshyathE*” (even the dust (of the chariot) is not visible) and in
+  periya thirumozhi 9.4.6 “*suzhanRilangu vem kathirOn thErodum pOy
+  maRaindhAn*” (the revolving hot sun disappeared with his chariot).
+- *im maN aLandha* – What suffering engulfed the earth, which made him
+  measure it and accept it? Is the suffering caused by mahAbali to the
+  earth a match for the suffering caused by the night to me?
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  protects without discriminating any one.
+- *kaN periya sevvAy …* – Out of his mercy, assuming a huge form and
+  measuring the earth, mercifully showering his cool glance to eliminate
+  the anguish of the dwellers of the earth, and smiling out of joy due
+  to such acts – and thus manifesting his reddish lips.
+- *em* – One who is having as his nature, the protection given for all.
+- *kAr* – Having his natural complexion, due to protecting them.
+- *ERu* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  pridefully thinks that “doing all of this, is a benefit for me”, has
+  not come. She is saying “*em*” (our) to indicate that she is also part
+  of the protected persons by the sarvarakshaka (protector of all). When
+  it is recited as “*en*” (my), it implies – one who has acquired his
+  natural complexion as a resulting of being united with me previously.
+- *vArAnAl* – He need not beg from me; he need not measure the world, he
+  just needs to manifest his form in front of me.
+- *eN periya sindhai nOy* – Until now,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) spoke about
+  bhagavath vishayam (matters about
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  which is given up to be impossible to speak about by vEdhAntham as
+  said in kEnOpanishath “*yasyAmatham thasya matham*” (one who thinks he
+  knows does not know); but his own mental anguish (suffering in
+  separation) is difficult to conceive even with the unblemished
+  knowledge acquired by the blessings of bhagavAn. It can only be said
+  as “*eN periyadhu*” (difficult to conceive in the mind) and cannot be
+  said “how much”. The mental anguish will match the entity \[bhagavAn\]
+  from whom she is separated. Since bhagavAn has no boundary, the
+  anguish acquired in separation from him also has no boundary.
+  SrIvishNu purANam 5.13.21 and 5.13.22 “*thathaprApthi mahAdhu:kha*”
+  (Having acquired great sorrow due to not attaining krishNa,
+  chithayanthI was relieved of all her sins).
+- *sindhai nOy thIrppAr Ar* – All I need is to have this mental anguish
+  eliminated, even if it means forgetting
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), it
+  is fine. These \[AzhwArs\] are of the nature to say as in periya
+  thirumozhi 9.3.3 “*Edhu seydhAl maRakkEn*” (What can I do to forget
+  him?); it does no matter we remember him or forget him, we need to get
+  the anguish eliminated. Here, saying “forget him” is not done with
+  desire, but only to highlight the great anguish. In separation, the
+  remembrance of emperumAn will increase the suffering as seen in
+  thiruvAimozhi 9.5.8 “*kaNNan nAmamE kuzhaRik konRIr*” (you recited
+  krishNa’s name and killed me) and in thiruvAimozhi 9.5.7 “*kAttEnmin
+  num uru em uyirkkadhu kAlan*” (Do not show your form, as that is death
+  to my life).
+- *ennaiyE* – This anguish is unique to this
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (me) alone. People (bhakthi yOga followers) can meditate upon him and
+  eliminate their anguish; it is possible for those who engage in
+  bhakthi considering it as the means \[to attain him\], since such
+  smruthi (remembrance) is ordained in SAsthram as in bruhadhAraNyaka
+  upanishath “*nidhidhyAsithavya:*” (to be constantly meditated upon);
+  but for those who are fully immersed in his nature/form, this
+  situation \[suffering in separation\] is present.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ उडनमर् कादल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८२ - ०४</summary>
 
 उडऩमर्क्कादल्मगळिर् तिरुमगळ्मण्मगळ् आयर्  
@@ -282,5 +281,159 @@ The Āḻvār, in this stanza asserts that, the Lord is capable of performing im
 \(i\) The Universal Lord sits on the hip of the Āḻvār even as He sat on the hip of Yaśōda, during His Avatāra, as Śrī Kṛṣṇa.
 
 \(ii\) The three worlds referred to are the Svarga, up above, the Underworld, down below (Pāthāla) and the Earth, in between. The three Spouses of the Lord in His transcendental setting are: Śrī (Tirumakaḷ), Bhū (Maṇmakaḷ) and Nīla (Āyar maṭa makaḷ).
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+उटऩमर् कातल् मकळिर् तिरुमकळ् मण्मकळ् आयर्  
+मटमकळ् ऎऩ्ऱिवर् मुमूवर् आळुम् उलकमुम् मुमूऩ्ऱे,  
+उटऩवै यॊक्कविऴुङ्कि आलिलैच् चेर्न्तवऩ् ऎम्माऩ्,  
+कटल्मलि मायप् पॆरुमाऩ् कण्णऩ् ऎऩ् ऒक्कलै याऩे.  
+
+uDan amar kAdal magaLir tirumagaL maN magaL Ayar maDa magaL enRu ivai mUvar, ALum ulagum mUnRE uDan avai okka vizhu'ngi Alilaic cErndavan en ammAn kaDal mali mAyap perumAn kaNNan en okkalaiyAnE.
+
+"KaNNan en okkalaiyAn" - (okkal, okkalai - hip). KaNNan has climbed on to AzhvAr's waist, like He gets on to YaSodA's waist. The same KaNNan who has Periya PirATTi, BhUdevi and Nappinnai seated with Him, the One who rules over all the three worlds, the One who swallows all the three worlds at the time of praLaya and then reclines on a banyan leaf, my own Lord, and One whose leelA-s are beyond comprehension and deeper and broader than the oceans - He has now climbed on to my waist. It is one of His many leelA-s, that He has now made me His mother and He has become my child."
+
+svAmi DeSikan describes AzhvAr's anubhavam in this pASuram with the words 'Dimbhavat pArSva lInam' - (dimbhah - a small child; pArSva - on the side; lInam - climbing) - KaNNan en okkalaiyAnE. BhagavAn is giving the experience as Mother YaSodA to AzhvAr, by getting on to his waist in the form of Child KaNNan.
+
+BhagavAn gives the experience of Himself to His devotees according to their levels of accomplishment. He explained the extent of His vibhUti to arjuna, [[P224]] and when arjuna assimilated that and wanted to actually see BhagavAn in all His extensions, BhagavAn gave him the divine vision and then manifested His viSva rUpam. In AzhvAr's case, He goes beyond that, and gives AzhvAr the actual physical experience of Himself step by step, starting as Child KaNNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains in the manner in which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) engaged with him.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), athyAscharya bhUthan (most amazing person) and my master, climbed up my hip and sat there.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is complete and the protector of all sat on my hip.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that emperumAn is supreme; he is capable of performing impossible tasks; such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) sat on my hip just like he sat on mother yasOdhA’s hip and considered that as his fortune.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+udan – being together  
+amar – having  
+kAdhal – love  
+magaLir – his consorts  
+thirumagaL – lakshmi (who has amazing rich form)  
+maNmagaL – bhUmi dhEvi (who is embodiment of forbearance)  
+Ayar mada magaL – (most-suitable) nappinnai who is having great family heritage and great qualities  
+enRu – being the main and well known  
+ivar – these divine consorts  
+mUvar – three  
+ALum – ruling over (protecting)  
+ulagamum – universe/world  
+mUnRE – three layers – 1) from pAthALa lOka to svarga lOkam, 2) jana lOkam, thapa lOkam, sathya lOkam, 3) mahar lOkam  
+avai – (during praLayam/annihilation) those  
+udan – without any distinction  
+okka – evenly  
+vizhungi – consumed  
+Alilai – on banyan leaf  
+sErndhavan – lying down  
+emmAn – (by doing this) being my lord and master  
+kadal – in kshIrArNavam (milk ocean)  
+mali – having the glories of resting  
+mAyam – with amazing qualities/activities  
+perumAn – one with naturally unlimited qualities  
+kaNNan – [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+en okkalaiyAn – (like on yasOdhA) sat on my hip
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) krishNa is seated with his three well-known, primary and divine/lovable consorts srI mahAlakshmi, srI bhUmi dhEvi and srI neeLA dhEvi (nappinnai), who rule over the three worlds. He consumed those three worlds evenly during (total) annihilation without any distinction and lay down on a banyan leaf and thus won over me and became my master. Such kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the glories of resting in kshIrArNavam (milk ocean) with naturally unlimited qualities, sat on my hip (like he sat on mother yasOdhA’s hip).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *udan amara kAthal magaLir* – divine consorts who have great love to
+  be always with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  They always feel as stated in thiruvAimozhi 6.10.10 “*agalagillEn
+  iRaiyum*” (I will not leave even for a moment).
+
+Who are they?
+
+- *thirumagaL* – periya pirAttiyAr ([srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) –
+  the principal consort of
+  [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  the empress and the one who says as stated in srI rAmAyaNam yudhdha
+  kANdam 116.45 “*na kaschinnAparAdhaythi*” (there is no one who does
+  not commit mistakes).
+- *maNmagaL* – srI bhUmi pirAttiyAr (bhUdhEvi) – the one who teaches
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  “should you even see the mistakes?” and the one who is the origin of
+  forbearance.
+- *Ayar madamagaL* – nappinnai pirAttiyAr (neeLA dhEvi) – the one who
+  keeps
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  engaged by her beauty etc., and hides the mistakes of others.
+- Another explanation – *thirumagaL* is his wealth; *maNmagaL* is the
+  place where it (the wealth) grows; *Ayar madamagaL* – the one who
+  enjoys that wealth.
+- *ivar mUvar* – Individuals who are separately available to establish
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  supremacy and to be the purushakAram (mediator).
+- *ALum ulagamum mUnRE* – lOkam could indicate the residents of the
+  lOkam and three indicates the three types of chEthana
+  ([jIvAmthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  \[viz nithya – eternally free souls, muktha – liberated souls, badhdha
+  – bound souls\]. It could also mean the top, middle and the bottom
+  layers of a single universe.
+- *udan avai okka vizhungi* – Without missing anything, consuming them
+  all at once and protecting them inside his stomach. Since paramapadham
+  is eternal, this only applies to the bound souls in the material
+  realm.
+- *Alilaich chErndhavan* – After consuming everything and having them in
+  his stomach, he rested on a banyan leaf. This means he has agaditha
+  gatanA sAmarthyam (achieving the impossible) \[i.e., consuming
+  everything which is huge and then lying down on a banyan leaf which is
+  so small\].
+- *emmAn* – by such act, he won over me. He acquired me through
+  pathrAlambanam (dual meaning – by climbing on a leaf, by writing in a
+  document to be my master). This act of accepting is even more
+  impossible in comparison to the act of lying down on a banyan leaf
+  since I was completely staying away from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). He
+  transformed me to be totally existing for him only.
+- *kadal mali mAyap perumAn* – Descending into the kshIrAbdhi (milk
+  ocean) and resting there without any defects and having amazing
+  qualities/activities. Also explained as one who is having more amazing
+  aspects than an ocean.
+- *kaNNan* – manifesting all those aspects in this form of
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- *en okkalaiyAnE* – He sat on my hip Just like he sat on mother
+  yasOdhA’s hip.
+</details>
 </details>
 </details>

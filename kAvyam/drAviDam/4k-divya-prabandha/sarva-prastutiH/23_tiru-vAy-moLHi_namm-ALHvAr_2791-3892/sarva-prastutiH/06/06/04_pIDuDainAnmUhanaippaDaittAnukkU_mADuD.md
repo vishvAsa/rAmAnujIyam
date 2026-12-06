@@ -1,7 +1,6 @@
 +++
 title = "०४ पीडुडैनान्मूहनैप्पडैत्तानुक्कू, माडुडैवैयम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०१ - ०४</summary>
 
 पीडुडै नाऩ्मुग ऩैप्पडैत् ताऩुक्कु,  
@@ -171,5 +170,102 @@ And for the landed monarchs ran an errand.
 प्रति पीडु उडै-ज्ञानादिगुण वैभववुळ्ळ, नानु कन्य-चतुर्मुख नन्नु, पड्डॆत्तानुक्कु - सृष्टिसिद स्वामिगॆ, माडुव सुमतियाद (समृद्विशिष्टॆयाद धनवतियाद), वैयम्-भूमियन्नु, अळन्न अळॆद, मणात्म - तन्न) पतियाद वरनिगॆ नाड- उतै-राष्ऱ्ऱक्कॆ अधिपतिगळाद, नन्नु राजराद पाण्डवरिगॆ, तूदुशॆ-दूत कृत्य वन्नु माडिद, नुक्कु-(ऐश्वय्यादि) परिपूर्णनाद स्वामिगॆ, ऎ-नन्न, पाडु उडै अल् कुल्-विशालवाद नितम्मवुळ्ळ ई मगळु, इद्ददु सोतु इरुवुदु, प (तन्न) असाधारणस्वभाववे. (तन्न शीलवन्ने अवनिगोस्कर त्यजिसिदाळॆन्दु भाववु .)
 
 ता॥ ज्ञानादि वैभववुळ्ळ चतुर्मुखनन्नु सृष्टि माडिदव नागियू, त्रिविक्रमावतारदल्लि भूमियन्नु अळॆदवनागियू, पाणव दूतनागियू, इरुव स्वामिगॆ नन्न (विशाल नितम्बवुळ्ळ) ईकुमारियु तन्न शीलवन्ने सोतु इदाळॆ,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter lost her qualities for the quality of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who in spite of being the creator of brahmA, fulfilled the desires of his devotees, disregarding his own supremacy”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pIdu – having the greatness with respect to knowledge etc which match his ability to create  
+udai – having  
+nAnmuganai – chathurmuka brahmA  
+padaiththAnukku – being the creator  
+mAdudai – opulent  
+vaiyam – earth  
+aLandha – by the act of measuring  
+maNALaRku – the enjoyer who makes her exist exclusively for him  
+nAdu – for the kingdom  
+udai – leader  
+mannarkku – for pANdavas, the kings  
+thUdhu – being the messenger  
+sey – performed  
+nambikku – for the one who became fully complete  
+en pAdudai algul – my daughter who has an expansive waist  
+izhandhadhu – lost  
+paNbu – her distinguished quality.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the creator of chathurmuka brahmA who is having the greatness with respect to knowledge etc which match his ability to create; he is the enjoyer who makes her \[parAnguSa nAyagi\] exist exclusively for him by his act of measuring the opulent earth; he went as the messenger on behalf of pANdavas, the kings who are the leaders of the kingdom and hence became fully complete. My daughter who has an expansive waist lost her distinguished quality for such emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pIdudai* … – The creator of chathurmuka brahmA who has the ability to
+  create the 14 layered universe. pIdu – greatness.
+- *mAdu* … – mAdu – wealth. Opulent earth; mAdu also means spacious
+  implying expansive earth. For the one who captured her through his
+  mischievous act of mercifully measuring the world and made her exist
+  exclusively for himself.
+- *nAdu* … – The one who went as the messenger for pANdavas who owned
+  the kingdom and hence became complete. Here AzhwAr is highlighting
+  pANdavas as “*nAdudai mannarkku*” based on bhagavAn’s opinion, while
+  dhuryOdhana et al were ruling the kingdom saying “we will not even
+  give a small town for pANdavas”. sankshEpa rAmAyaNam 85
+  “*abhishiSyacha lankAyAm*” (SrI rAma crowned vibhIshaNa as the king of
+  lankA and felt satisfied).
+- *nambikku* – By the act which is highlighted in periya thirumozhi
+  2.2.3 “*innAr thUdhan ena ninRAn*” (He stood as a certain person’s
+  messenger), he stood with pride. He captured her qualities by
+  manifesting his qualities such as creating the universe to start with,
+  redeeming it by measuring it when some one claims ownership and making
+  it exist for his devotees by performing menial acts.
+- *en pAdudai algul* – One who is having spacious waist/thigh region.
+  pAdu – space. The physical beauty which will even melt women as seen
+  in mahAbhAratham “*pumbhAvam manasA yuyu:*” (The women who saw the
+  waist region of dhraupadhi acquired masculinity). Just as
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  being explained as in SrI rAmAyaNam ayOdhyA kANdam 3.29 “*pumsAm
+  dhrushti chiththApahAriNam*” (SrI rAma’s beauty will even attract the
+  eyes and mind of men).
+</details>
 </details>
 </details>

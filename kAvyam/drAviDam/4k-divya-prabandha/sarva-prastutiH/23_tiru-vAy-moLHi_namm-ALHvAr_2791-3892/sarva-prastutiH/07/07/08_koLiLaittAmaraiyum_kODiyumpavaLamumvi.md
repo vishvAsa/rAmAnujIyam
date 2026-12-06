@@ -1,7 +1,6 @@
 +++
 title = "०८ कोळिळैत्तामरैयुम् कॊडियुम्पवळमुम्विल्लुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२६ - ०८</summary>
 
 कोळिळैत्तामरैयुम् कॊडियुम्पवळमुम्विल्लुम्  
@@ -163,5 +162,119 @@ And His beaming face peeps out to sap this sinner’s life alas!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The aggregate charm of the various limbs of the Lord, detailed in the seven preceding songs, each one of which is a decoration by itself, is reflected in Kaṇṇaṉ’s beaming face, a veritable region of radiance galore, which has, however, a devastating effect on the Saint in his present disconsolate state. If he sinks down instead of being boosted up by the glowing vision of the Lord’s superlative charm, it is because of his sins which preclude the external perception of the Lord’s charm as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the beauty of his face starting with his divine eyes along with all the previously explained limbs, is tormenting her.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. “Thinking ‘We cannot leave everything to the forehead’, all the previously explained limbs are tormenting me together” says [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). When the enemies arrive, as one would gather all the scattered armies and push forward at the enemies, AzhwAr is explaining how all the limbs which individually tormented are now coming together to torment him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOL – (its own) radiance  
+izhai – having as ornament (for itself)  
+thAmaraiyum – lotus flowers \[divine eyes\]  
+kodiyum – creeper \[divine nose\]  
+pavaLamum – coral \[divine lips\]  
+villum – bow \[divine eye brows\]  
+kOL – (its own) radiance  
+izhai – having as ornament (for itself)  
+thaN – cool  
+muththamum – pearl \[divine teeth\]  
+thaLirum – sprouts \[divine ears\]  
+kuLir – cool  
+vAn – beautiful  
+piRaiyum – crescent \[divine forehead\]
+
+(these)  
+kOL – to have  
+izhaiyA – as ornament (for self)  
+udaiya – having  
+kozhum – complete  
+sOdhi vattangol – is it a jyOthirmaNdalam (a sphere of radiance)?  
+kaNNan – krishNa’s
+
+(having the limbs which are explained through the examples, such as divine eyes, divine nose, divine lips, divine eyebrows, divine smile, divine ears and divine forehead)  
+kOL – radiance  
+izhai – to be the ornament  
+vAL – radiant  
+mugamAy – as the divine face  
+kodiyEn – me who is having cruel sin (of being tormented by his beauty), my  
+uyir – life  
+koLginRadhu – is stealing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is it a complete jyOthirmaNdalam with lotus flowers, creeper, coral, bow, cool pearl, sprouts, cool beautiful crescent having its own radiance as ornament? krishNa’s radiant divine face which is itself an ornament, is stealing the life out of me, who is having cruel sin.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kOL izhaith thAmaraiyum* – Though the species of all lotus is the
+  same, there are different internal varieties such as poRkAl thAmarai,
+  nURkAl thAmarai etc; here it is talking about nURkAl thAmarai (izhai –
+  nUl – string/thread); alternatively, saying “lotus which is focussed
+  on stealing”; another explanation – lotus which is having its beauty
+  itself as an ornament; another explanation – lotus which is having its
+  radiance as an ornament. Divine eyes.
+- *kodiyum* – divine nose.
+- *pavaLamum* – divine lips.
+- *villum* – divine eyebrows.
+- *kOL izhaith thaN muththamum* – The cool divine teeth which are having
+  their radiance as an ornament. Alternative explanation – The cool
+  divine teeth which appear like pearls strung on a thread.
+- *thaLirum* – divine ears.
+- *kuLir vAn piRaiyum* – divine forehead. The eyes, the one who said “I
+  am the strong nose”, the one \[lips\] who spoke about the mouth, the
+  eyebrows which bent saying “did the lips become great?”, the one
+  remained at the forefront \[teeth/smile\], the ears which stood up on
+  hearing the name, the forehead which thought itself as the leader of
+  all, together tormented.
+- *kOL izhaiyA …* – Is it a jyOthirmaNdalam which is having many
+  ornaments? Allegorical. Alternative explanation – Is it a
+  jyOthirmaNdalam which is having its own beauty as an ornament?
+- *kaNNan kOL izhai …* – Having krishNa’s beauty itself as an ornament
+  and having radiant face, as the reason.
+- *kodiyEn uyir koLginRadhE* – It is so tragic that I have performed sin
+  to make me lose my life when I should get it \[by seeing his beauty\].
+  The radiant sphere of light which is decorated, is stealing the life
+  out of me who is having the sin which makes me perish while I should
+  be living.
+</details>
 </details>
 </details>

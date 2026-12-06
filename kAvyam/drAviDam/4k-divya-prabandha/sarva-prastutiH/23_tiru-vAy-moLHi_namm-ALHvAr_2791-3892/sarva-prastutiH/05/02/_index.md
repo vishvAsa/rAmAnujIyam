@@ -1,7 +1,6 @@
 +++
 title = "+०२ पॊलिह पॊलिह"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -61,5 +60,87 @@ title = "+०२ पॊलिह पॊलिह"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In IV-10, the Āḻvār preached to the world at large the Supremacy of Lord Viṣṇu, in convincing style and thereby weaned the people from propitiating minor deities. The resultant upsurge of devotion to the Supreme Lord converted this abode into a land of bliss, hardly distinguishable from Heaven. This again resulted in a free flow of visitors from Heaven and other upper regions to this land, to behold and admire this new state of affairs. A golden era having thus been ushered in, the Āḻvār hails it in this decad. He also envisaged, with a prophetic vision, the happy preservation and propagation of God-love thus generated, in the coming ages as well, through the advent of the illustrious Tirumaṅkai Āḻvār and Saint Rāmānujācārya, the veritable destroyers of the evil forces of Kaliyuga.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[![](https://divyaprabandham.koyil.org/wp-content/uploads/2016/04/azhwars-sriperumbuthur-with-sEnai-mudhaliyar-e1461488120493.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2016/04/azhwars-sriperumbuthur-with-sEnai-mudhaliyar-e1461488120493.jpg)[![](https://divyaprabandham.koyil.org/wp-content/uploads/2016/10/emperumanar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2016/10/emperumanar.jpg)[AzhwArs](http://acharyas.koyil.org/index.php/azhwars/), [AchAryas](http://acharyas.koyil.org/index.php/full-list/) and [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) in [SriperumbUthUr](http://sriperumbuthur.koyil.org)
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), seeing those who have become vaishNavas on hearing his instructions in thiruvAimozhi 4.10 “*onRum dhEvum*“, became very joyful and out of that great joy, sings thiruppallANdu (well-wishing) for them.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the second decad – Previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon bhagavAn being bound by his own compassion and feels contented; to enjoy such joy of AzhwAr, those bhAgavathas who are experts in enjoying bhagavAn’s qualities and are comparable to nithyasUris, arrived together with great love to have all sufferings in this samsAram removed; seeing them, AzhwAr thinks in his divine heart “ISvara has probably vowed to reform the world through them” and  highlights the following aspects:
+
+1.  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+    unsurpassed greatness. 2.  His being the divine lord of SrI mahAlakshmi which highlights his
+    greatness. 3.  His being together with divine forms which favour his devotees. 4.  His reclining in the ocean to favour others. 5.  His residing in SrIvaikuNtam which is the origin for that \[i.e., of
+    his form in milky ocean\] 6.  His having weapons for the protection of his devotees. 7.  His great dominance in his incarnations. 8.  His SrIvathsa chihna (the mole on his chest) which symbolises his
+    dominance. 9.  His non-abandoning nature with respect to his devotees. 10. His great qualities \[such as simplicity\].
+
+Meditating upon these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes wonder-struck thinking “bhAgavathas who are immersed in such qualities of emperumAn, are all present here” and joyfully performs mangaLASAsanam (well wishes) and mercifully instructs the worldly people to follow them, become pure-hearted like them and enjoy bhagavath vishayam (matters related to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[thirumAlai ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan/)‘s explanation for this decad as heard from [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) – “As nithyasUris arrive at [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) to see the SrIvaishNavaSrI of AzhwAr, he performs mangaLASAsanam to them”.
+
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) mercifully explains this decad giving importance to the residents of samsAram (this material realm) as – “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinking about the sufferings of the samsAris in [thiruvAimozhi 4.9](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-9-nannadhar/) “*naNNAdhAr muRuvalippa*“, as a remedy, instructs [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s supremacy in [thiruvAimozhi 4.10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-10-onrum-dhevum/) “*onRum dhEvum*” and reforms them; being reformed by that, as the barrier between samsAram and paramapadham gets broken, this allows those who are from paramapadham to come here freely; seeing this situation AzhwAr performs mangaLASAsanam”.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) highlights the following aspects:
+
+- How well spread are those noble souls who have been reformed, as he
+  instructed bhagavAn’s supremacy.
+- How shrunk are those rAjasa (passionate) and thAmasa (ignorance)
+  persons due to their inattentive and ignorant nature.
+- How the vaishNava dharmam is conducted popularly, due to its being the
+  best as pursued by the sAthvika (noble) persons.
+- How the dharmams which are contrary to the vaishNava dharmam, became
+  mostly non-existent.
+- How due to coming in contact with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  the place, time, qualified persons and their aspects have all acquired
+  nobility as said in mahAbhAratham mOksha dharmam “*sarvEshAm kila
+  dharmANAm uththamO vaishNavO vidhi:*“.
+- How without such contact with bhagavAn, everything is inferior,
+  irrespective of having all \[materialistic\] goodness.
+
+Highlighting these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is bowing at the divine feet of those SrIvaishNavas who were reformed by him, reforming those who are qualified to be reformed and abandoning those who refuse to be reformed and thus performs mangaLASAsanam to the abundance of bhAgavathas.
+
+\[Translator’s note: As seen in <https://ponnadi.blogspot.com/2012/12/charamopaya-nirnayam-thirumudi.html> and <https://guruparamparai.wordpress.com/2012/09/06/emperumanar/> , *poliga poliga* decad and pAsuram points to the likes of thirumangai AzhwAr and SrI rAmAnuja (emperumAnAr), and directly points to emperumAnAr. emperumAnAr’s contemporary AchAryas and emperumAnAr himself asserted that *poliga poliga* points to emperumAnAr.\]
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-1-poliga-poliga/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-2-kandom-kandom/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-3-thiriyum-kaliyugam/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-4-idam-kol/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-5-seyginradhu/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-6-konruyir-unnum/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-7-niruththi-num/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-8-irukkum-irai/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-2-9-mevith-thozhudhu/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-2-10-mikka-ulagugal/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-2-11-kaliyugam/)
 </details>
 </details>

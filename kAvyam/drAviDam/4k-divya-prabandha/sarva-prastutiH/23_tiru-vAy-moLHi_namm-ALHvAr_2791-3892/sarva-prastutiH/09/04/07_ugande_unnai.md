@@ -1,7 +1,6 @@
 +++
 title = "०७ उगन्दे उन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१२ - ०७</summary>
 
 उगन्दे उन्नै उळ्ळुम् ऎन्नुळ्ळत्तु अगम्बाल्  
@@ -154,5 +153,112 @@ In the enjoyment of You, my Lord, so sweet.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār feels gratified that the Lord has responded to his call even as He did, in the case of Prahlādā to cater to whose ardent wish, He emerged as Man-Lion, right from inside a pillar and cleaved the haughty Hiraṇya’s body into parts. In his present state of exultation, the Āḻvār drowns all his past miseries due to separation from the Lord, nor is he apprehensive of the dreadful prospect of yet another spell of separation from Him. The present enjoyment is so full and complete that it does not admit of brooding over the past desolation or dreading a gloomy future.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), being pleased with his merciful act of eliminating AzhwAr’s distress just as he mercifully eliminated SrI prahlAdhAzhwAn’s distress.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+agam thAn – in the heart  
+amarndhu – fitting well  
+idam koNda – remained there considering it as your abode (and that is the goal)  
+amalA – being luminous
+
+(to highlight the destruction of strong pride)  
+migum – very strong boons, strength and arms  
+dhAnavan – hiraNya, the asura, his  
+mArvu – in the chest  
+agalam – the vast space  
+iru kURA – to become two parts  
+nagam – nail  
+thAy – made to jump  
+narasingam adhAya – narasimha  
+uruvE – oh one who has the form!  
+en uLLaththu – in my heart  
+agampAl – inside  
+unnai ugandhE – being pleased with you  
+uLLum – enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You remained luminous in my heart fitting well and considering it as your abode.  Oh one who has the form of narasimha who made your nail to jump in the vast space of the chest of hiraNya, the asura who has very strong boons and arms, and tore it to become two parts! My heart being pleased with you, enjoyed you inside.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ugandhE unnai uLLum* – Instead of the joy which will end in sorrow of
+  separation, my heart will enjoy you with singular focus.
+- *en uLLaththu* – My heart which is said as in thiruvAimozhi 9.4.2
+  “*eNNE koNda sindhaiyadhAy*” (desiring in many ways).
+- *agam pAl agam thAn* – Inside the heart. As said in [thiruvAimozhi
+  2.4.7](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-7-ullul-avi/)
+  “*uLLuL Avi*” (the soul which is inside the heart), the dried soul to
+  become wet again.
+- *amarndhE* – Showing great desire as if it is his goal.
+- *idam koNda* – He fully pervaded in all the space available.
+- *amalA* – Not only seeking for any goal other than the presence in
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart, but
+  also not being present for any particular reason. “*eNNE koNda
+  sindhaiyadhAy*” is not considered as means.
+- *migum dhAnavan* – The dhAnava who is unfavourable without any limit.
+  Not only he negated the existence of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
+  also hurt emperumAn’s life line \[SrI prahlAdhAzhwAn\]; it is said in
+  [SrI bhagavath gIthA 7.18](http://githa.koyil.org/index.php/7-18/) “…
+  *gyAnIthvAthmaiva mE matham*” (All \[four\] of them are generous, but
+  the gyAni is the one who sustains (me) – this is my principle) .
+- *mArvu agalam iru kURA nagandhAy* – Oh one who has the nail which can
+  tear apart the vast-chested hiraNya into two pieces! nagaththAy is
+  written as nagandhAy.
+- *narasingam adhAya uruvE* – You are having the form which is described
+  as in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is
+  having unchanging divine auspicious form), in this manner! You are
+  having two forms \[lion and human\]! With this, it is explained that
+  since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will arrive immediately on the vow of his devotees, just as he
+  appeared from within a pillar, he pervaded everywhere in my
+  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s) heart,
+  and similar to watering the dry lands, you fully allowed me to enjoy
+  you.
+</details>
 </details>
 </details>

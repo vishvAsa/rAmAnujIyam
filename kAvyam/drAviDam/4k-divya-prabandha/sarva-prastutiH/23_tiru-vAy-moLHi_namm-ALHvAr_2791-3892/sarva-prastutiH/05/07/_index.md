@@ -1,7 +1,6 @@
 +++
 title = "+०७ नोऱ्ऱनोन्बु नोऱ्ऱनोन्बिलेन्"
 +++
-
 नोऱ्ऱनोन्बु
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -69,5 +68,94 @@ title = "+०७ नोऱ्ऱनोन्बु नोऱ्ऱनोन्�
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 For the nonce, the Āḻvār attempted to sustain himself by impersonating the Lord, even as the damsels of Vṛndāvan did, during that oppressive break in the middle of the rapturous ‘Rāsa Krīḍā’. But there, Lord Kṛṣṇa reappeared in an even more enchanting form than in the earlier session. But here, the Lord is still keeping Himself away from the Āḻvār, although, on the previous occasions, He obliged the Āḻvār with His appearance, mental vision of course, whenever the Āḻvār’s longing for such communion was far too intense. Pondering within himself, the Āḻvār apprehends that the Lord might either want him to adopt other means such as karma, Jñāna, Bhakti yogas or intend to give him up on the ground that he was pursuing other means, instead of looking upon Him, as the sole Means. The Āḻvār, therefore, hastens to clarify his true stand at the feet of the Lord, enshrined in Vāṉamāmalai. This pilgrim centre, also known as (irīvara Maṅkai, Cirīvara Maṅkalam and Nāṅkuṉēri, is deep south in the Tamiḻ Nādu. In each of the various pilgrim centres, the Lord displays one of His numerous auspicious traits prominently. In Vāṉamāmalai (Cirīvaramaṅkalam) shines, with extra-brilliance, the Lord’s generosity, whereby He gives out to the devotees seeking Him with single-minded devotion, His very feet as their Sole Refuge, (vide aphorism 163 of Ācārya Hṛdayam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[![](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/nammazhwar-vanamamalai.jpg)](http://acharyas.koyil.org/index.php/nammazhwar/)[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in SrI SatakOpam (divine pAdhukA (sandals) of emperumAn), [vAnamAmalai](http://vanamamalai.koyil.org) \[There is no separate divine deity for nammAzhwAr in this dhivyadhESam\]
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the seventh decad – As [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s anukAram (enactment of emperumAn) did not lead to attaining the goal for him, his grief only increased, and as a result of the enactment which was due to deep emotions, AzhwAr became awakened and relaxed a little bit; at this stage, AzhwAr starts doubting “emperumAn who is the only means to attain him, did not appear in front of me, since he considered my enactment as upAsana (bhakthi yOgam) and is delaying his arrival thinking ‘let me visit AzhwAr when his bhakthi matures'” and firmly vows “If I desire to attain him highlighting my Akinchanyam (lack of anything worthy), he will accept me”; he then highlights the following aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+
+1.  his nature of uniting with his devotees which is desired by even
+    those who have nothing worthy in them 2.  His ability to remove the unfavourable aspects 3.  His distinguished forms which reveal his great supremacy 4.  His nature of well protecting his devotees 5.  His nature of destroying the enemies of his devotees 6.  His radiance which is acquired by favouring his devotees 7.  His being the cause of sustenance for everything 8.  that the enemies of his devotees are fully at his disposal 9.  his special radiance which is acquired by eliminating the enemies of
+    his devotees 10. His revealing of the means (his divine feet) which eliminates the
+    enemies
+
+Meditating upon these aspects [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) humbly presents to vAnamAmalaip perumAL (thOthAdhrinAthan) who is seated in close proximity in SrIvaramangA dhivya dhESam, the hope he acquired to lament “How will I show my gratitude and do something in return to you, who is with such qualities, who presented your divine feet as the means \[to attain you\] for me who is lacking in other upAyams \[various other means/paths\] and is in grief?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tried to sustain himself by enacting [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). He then thought “He has not arrived even when I am in such state that I have to sustain myself by enacting him. What is the reason for this? What is the reason for [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who comes and protects those who have even slightest desire towards him, to be relaxed towards me?”; he further thought “It must be like this; due to my nature, I have great liking for emperumAn without whom I cannot survive; instead of knowing that to be my ‘*svarUpam*‘ (true nature), he must have considered that as ‘*upAyam*‘ (means to attain him)”; thinking this way, AzhwAr announces to emperumAn that he has nothing in his hands and surrenders at his divine feet.
+
+When SrI rAma was mercifully seated on the seashore along with \[sugrIva\] mahArAja, sugrIva’s assistants, and his own younger brother lakshmaNa as said in SrI rAmAyaNam yudhdha kANdam 18.7 “*lakshmaNam puNya lakshaNam*” (lakhsmaNa who has virtue as his identity), SrI vibhIshaNAzhwAn arrived there highlighting his own defects as said in SrI rAmAyaNam yudhdha kANdam 17.10 “*rAvaNO nAma dhurvruththa:*” (I am the brother of rAvaNa, who is known for his evil deeds) and surrendered at the divine feet of SrI rAma; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too is doing the same thing here; AzhwAr falls like an uprooted tree at the divine feet of vAnamAmalai [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in SrIvaramangala nagar (vAnamAmalai dhivyadhESam) where emperumAn is seated on thiruvananthAzhwAn along with his pirAttis (divine consorts) and is happily relaxing along with his eternal servitors, unlike in the seashore where he was alone. How is AzhwAr insisting emperumAn to accept him? emperumAn is seeking for those who seek refuge in him, and AzhwAr has the desire to have someone who gives refuge; hence what more is needed?
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-1-norra-nonbilen/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-2-angurren-allen/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-3-karulap-putkodi/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-4-maru-ser-padai/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-5-eydhak-kuvudhal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-6-enamay/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-7-vandharuli/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-8-agarra-ni-vaiththa/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-9-pullin-vay/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-10-arenakku/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-11-dheyva-nayagan/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+While emperumAn would protect even those who have a little bit of attachment towards him, AzhwAr was wondering why he did not come and protect him. He thought that emperumAn may be thinking that AzhwAr is pursuing some means on his own and hence AzhwAr announced his inferior nature and lack of any other means and performs SaraNAgathi to vAnamAmalai emperumAn in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎम्बॆरुमाऩ् तऩ्ऩिडत्तिल् सिऱिदु आसैयुडैयवर्गळैयुम् रक्षिप्पवऩाग इरुन्दुम् एऩ् इऩ्ऩुम् तऩ्ऩै वन्दु रक्षिक्कविल्लै ऎऩ्ऱु पार्त्तार् आऴ्वार्। ताऩ् मऱ्ऱैय उबायङ्गळिल् ईडुबट्टिरुप्पदाग निऩैत्तु ऎम्बॆरुमाऩ् नम्मै रक्षिगामल् इरुक्कलाम् ऎऩ्ऱु निऩैत्तु आऴ्वार् इन्दत् तिरुवाय्मॊऴियिल् वाऩमामलै ऎम्बॆरुमाऩुक्कुत् तऩ्ऩुडैय ताऴ्च्चियैयुम् तऩक्कु वेऱु उबायङ्गळिल् अन्वयम् इल्लाददैयुम् अऱिवित्तु, सरणागदि सॆय्गिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः
+
+  
+ऎंपॆरुमानरु अवरन्नु कॆल काल मात्रवे स्मरिसुववरन्नू सह रक्षिसुत्तारॆ. आऴ्वाररु एतक्कागि तन्नन्नु रक्षिसुत्तिल्लवॆंदु आश्चर्‍य पडुत्तारॆ. आऴ्वाररु तावु यावुदो माध्यमदिंद तन्नन्नु तानु रक्षिसिकॊळ्ळुत्तिरुवुदागि ऎंपॆरुमानरु योचिसिद्दारॆंदु तिळिदुकॊंडु , तानु ऎंतह अल्प जीवियॆंदू , तनगॆ बेरॆ यावुदू मार्गवू तिळिदिल्लवॆंदू , वानमामलै ऎंपॆरुमानरिगॆ शरणागतियागिरुवुदागियू , ई पदिगॆयल्लि तिळिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+अहमेव परंतत्वं
+
+ऎंबॆरुमान् तन पट्ल अणुवु मात्रमु प्रेम उन्नाकूडा वच्चि रक्षिस्ताडु, वच्चि तननॆंदुकु रक्षिंचलेदनि आळ्वारु आलोचिस्तुन्नारु. तानु सॊंत मार्गालनु अनुसरिस्तुन्नाडनि ऎंबॆरुमान् आलोचिस्तुन्नाडेमो ननि भाविंचि, आळ्वारु तानु निस्सहायुडननि अल्पुडननि प्रकटिस्तू ई पदिगमुलो वानमामलै भगवानुडिकि शरणागति चेस्तुन्नारु.
+</details>
 </details>
 </details>

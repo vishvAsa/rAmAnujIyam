@@ -1,7 +1,6 @@
 +++
 title = "०५ विट्टिलङ्गु शॆंशोदित्तामरैपादम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७१ - ०५</summary>
 
 विट्टिलङ्गुसॆञ्जोदित् तामरैबादम्गैगळ्गण्गळ्,  
@@ -220,5 +219,135 @@ His Conch is like the Moon bright and His discus, a veritable Sun.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Tirumāḻai Āṇṭāṉ told Rāmānuja that this song reveals how the Āḻvār was attracted to the Lord through the display of His exquisite personal charms and ascribed this interpretation to his Master, Śrī Āḷavantār (Yāmuṉa) Śrī Rāmānuja was unusually quiet and when asked by the Instructor whether he had nothing to say against, as he very often did, Śrī Rāmānuja signified his approval through his broad, bewitching smile. But Śrī Parāśara Bhaṭṭar would put it differently and say, “The song reveals the extra brilliance displayed by the Lord’s person after making the Āḻvār and his associates His own”. Whereas the former interpretation makes the Lord’s personal charms the cause or instrument for wearing away the Āḻvār and bringing him into the Lord’s fold, the latter shows it as the effect, the result of bringing the Āḻvār and his association unto the Lord's fold.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) reformed me and those who are related to me to enjoy emperumAn, only by showing his beauty”. This also explains AzhwAr saying “emperumAn acquired unsurpassed radiance by accepting AzhwAr and those who are related to AzhwAr”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. When [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) was listening to the meanings of thiruvAimozhi from [thirumAlai ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan), emperumAnAr would give explanations to pAsurams and would ask ANdAn “is this meaning apt?”. ANdAn would reply “this is like *viSwAmithra srushti* \[viSwAmithra created a new heavenly planet for thrisangu; [ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan) used to say [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) is explaining pAsurams in a newer way which is not explained by elders\]; I have not heard this from [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)“; When explaining this pAsuram, [ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan) asked emperumAnAr “Is there any viSwAmithra srushti (new explanation) for this pAsuram?”, emperumAnAr replied “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying in this pAsuram ’emperumAn showed his physical beauty and made me to be fully subservient to him'”. In addition, [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) also mercifully explains a meaning for this pAsuram – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) acquired new radiance in his body after accepting AzhwAr and those who are related to AzhwAr”; it is like as explained in SrI rAmAyaNam 131.15 “*viSOdhithajata: snAthaSchithramAlyAnulEpana: \| mahArhavasanO rAmasthasthau thathra SriyA jvalan \|\|*” (having washed his locks of hair, having mercifully bathed, wearing many different flower garlands, sandalwood paste, expensive clothes, SrI rAma shone radiantly along with the wealth of beauty in that throne – in this SlOkam, it is explained that SrI rAma acquired new radiance after accepting bharatha).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vittu – being vishNu  
+vittu – spread  
+ilangu – shining  
+mudi – having a crown  
+ammAn – being the lord/master  
+madhusUdhanan thanakku – for madhusUdhana  
+ilangu – adding splendour  
+sem – reddish  
+sOdhi – having radiance  
+thAmaraiyE – like a lotus flower  
+pAdham – divine feet  
+kaigaL – divine hands  
+kaNgaL – divine eyes  
+vittu – well expanded  
+ilangu – shining  
+karum – bluish  
+sudar – having rays  
+malaiyE – like a mountain  
+thiru – beautiful  
+udambu – form  
+sIr – beautiful  
+sangu – his pAnchajanyam – conch  
+vittu – expanded  
+ilangu – shining  
+madhiyamE – like the moon  
+chakkaram – sudharSana chakram – disc (wheel)  
+vittilangu – similar (expanded and shining)  
+paridhiyE – like the sun
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being vishNu, my lord madhusUdhanan who is having well-spread shining crown, has reddish radiant divine feet, divine hands and divine eyes which are adding splendour to him;his divine body looks like a shining bluish mountain with bright rays; his beautiful conch looks like the well-expanded shining moon; his disc looks like similarly shining sun.
+
+In this pAsuram, vittu should be treated as vishNu and should be combined with the last line to have proper context.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vittilangu* … (1st line) – The divine feet at which
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) offers
+  obeisances after
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  wins over AzhwAr, the divine hands that embrace AzhwAr, the divine
+  eyes that shower cool glance towards AzhwAr – all these look reddish
+  splendorous lotus flower having radiance that is like greatly flowing
+  like water from a dam. Since the example (lotus) is not a direct match
+  for the object (emperumAn), AzhwAr is saying “*thAmarai pAdham…*”
+  (lotus feet) instead of saying “*thAmarai pOnRa pAdham*” (lotus like
+  feet). Alternatively, it is explained as vishNu’s radiant reddish
+  divine feet, hands, eyes \[This alternative explanation is similar to
+  12000 padi vyAkyAnam\].
+- *vittilangu* … (upto end of the pAsuram) – His bodily beauty is as
+  explained in SrI rAmAyaNam AraNya kANdam 38.15 “*SObhayan
+  dhaNdakAraNyam …*” (SrI rAma through his radiant appearance made the
+  whole dhaNdakAraNyam shine and he looked like a freshly radiant moon);
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) felt the
+  cool comfort of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  when emperumAn embraced him. pAnchajanyam (his conch) looked like a
+  radiantly shining moon.
+- *sIr sangu* – Wealth acquired due to close proximity of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  nAchiyAr thirumozhi 7.8 “*uNbadhu sollil ulagaLandhAn vAyamudham
+  kaNpadai koLLil kadalvaNNan kaiththalaththE*” (He \[pAnchajanya, the
+  divine conch\] eats the nectar from the mouth of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  measured the worlds; he rests on the hands of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  whose complexion resembles sea-water). Like those devotees who simply
+  eat
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  food remnants and rest inside the temple, pAnchajanyam gets fed
+  directly from bhagavAn’s mouth and rests on his hand enjoying his
+  beauty (from close proximity).
+- *sIr sangu* – As said in nAchiyAr thirumozhi 7.7 “*un selvam sAla
+  azhagiyadhu*” (your wealth is most worthy) – this is the real wealth.
+- *chakkaram paridhi* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is citing
+  sun as example to explain sudharSana chakra’s radiance though
+  sudharSana chakra’s radiance is unlimited in comparison to the limited
+  radiance of sun.
+- *vittilangu mudi* – the radiance of his crown will subside the
+  radiance of all of these.
+- *ammAn madhusUdhanan thanakkE* – for the one who is sarvESvaran
+  (supreme lord) and being the destroyer of enemies.
+</details>
 </details>
 </details>

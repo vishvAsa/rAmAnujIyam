@@ -1,7 +1,6 @@
 +++
 title = "०२ इलम्कदिमऱ्ऱॊन्रु ऎम्मैक्कुम्ईन्तण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८४ - ०२</summary>
 
 इलम्कदिमऱ्ऱॊन्रु ऎम्मैक्कुम्ईन्तण् तुळायिन्  
@@ -162,5 +161,167 @@ In Tirumōkūr, the abode of many a Vedic Scholar, sweet and sound.
 \(ii\) The Lord’s feet know no partiality, granting, as they do, shelter to one and all, irrespective of whether they are high or low, good or bad. cf. “anālocita viśeṣa aśeṣa Loka Śaraṇyā!” (Saint Rāmānuja’s address to the Lord in “Śaraṇāgati gadya”).
 
 \(iii\) When one starts lauding the Lord, enthralled by His exquisite charm and His sinewy shoulders, sporting the lovely garland, His names afford ample scope for the enjoyment of His great glory, from various angles. Further, it makes one repent for one’s failure to recite the Lord’s names bespeaking His great glory, in the days gone by.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Forever, we have no refuge other than the rejuvenating divine feet of emperumAn who has divine names which remove the fatigue of his devotees with his enjoyability and which uplift them”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+In – makes the flowers which are strung to become enjoyable  
+thaN – cool  
+thuzhAyin – having thiruththuzhAy (thuLasi)  
+alangal – swaying  
+am – beautiful  
+kaNNi – one who is having garland  
+Ayiram pErudai – having countless divine names which are enjoyable  
+ammAn – being the unconditional lord  
+nalam koL – having distinguished qualities such as compassion  
+nAnmaRai – for the four vEdhas  
+vANargaL – experts  
+vAzh – having an enriched life due to enjoying his qualities such as being the protector etc  
+thirumOgUr – residing in thirumOgUr  
+nalam kazhalavan – one who is having divine feet which are decorated with valorous anklets which can be used by him to reach us without discriminating between his devotees  
+adi nizhal – shade of his divine feet  
+thadam anRi – other than the pond  
+yAm – us  
+emmaikkum – in all births  
+gadhi – as destination  
+maRRu onRu – anything else  
+ilam – do not have.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kALamEgam emperumAn is decorated with beautiful, swaying thiruththuzhAy garland which makes the flowers which are strung to become enjoyable, with its coolness; he is the unconditional lord having countless divine names which are enjoyable; he is residing in thirumOgUr where experts of four vEdhas, who are having distinguished qualities such as compassion and are having an enriched life due to enjoying his qualities such as being the protector etc, are residing; in all births, we do not have any destination other than the shade of the pond; in other words, his divine feet which are decorated with valorous anklets which can be used by him to reach us without discriminating between his devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ilam gadhi maRRu onRu emmaikkum* – (emmaikkum – maRRu onRu – ilam
+  gadhi) This statement is not for just this birth, but for all my
+  births. Forever, we will have no refuge other than his divine feet.
+- *en …* – Beautiful garland which has the radiance of thuLasi which has
+  coolness and string of flowers.
+- *alangal* – radiance, swaying; as one follows him, one will observe
+  the swaying of the garland on his head, when he places his steps; the
+  radiance is due to being on his divine form.
+- *Ayiram pErudai* – As one sets out to glorify him seeing his shoulders
+  and the garland on the shoulders, he has countless divine names in his
+  every aspect, just like one sees steps wherever one enters a river
+  \[from the bank\] to have a bath .
+- *ammAn* – Instead of having to be involved in praising inapt entities
+  just seeing their physical beauty \[he is the apt lord for us too\].
+  As said in [periya thiruvandhAdhi
+  82](https://divyaprabandham.koyil.org/index.php/2019/02/periya-thiruvandhadhi-82/)
+  “*Azhiyangai* *ammAnai EththAdhu ayarththu* *– vALA irundhuozhindhEn*”
+  (I remained ignorant without praising
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  had in his beautiful hand, the signet ring, spending the time
+  purposelessly), he is of the nature, that one needs to worry for the
+  days spent without praising him.
+- *nalam koL …* – The eternal abode of those who have understood the
+  essence of vEdham as “*AnruSamysamE vEdhArtham*” (the main purport of
+  vEdham is compassion), who can take up the vyAsapadham (seat of vEdha
+  vyAsa). Mere residence in this town leads to enrichment in life. Due
+  to residing here, ISvara too becomes firm on the principle of
+  “protecting my devotees is my ultimate duty”. Those who say as in SrI
+  rAmAyaNam yudhdha kANdam 18.38 “*asmAbhis thulyO bhavathu*” (you are
+  equal to us) to those who come here to surrender unto emperumAn.
+- *nalam kazhal avan* – The divine feet which do not discriminate
+  between the noble qualities and faults of the devotees. Even if they
+  \[devotees\] say as in SrI rAmAyaNam yudhdha kANdam 17.27
+  “*vadhyathAm*” (he deserves to be killed), being blinded by love, he
+  will say as in SrI rAmAyaNam yudhdha kANdam 18.8 “*nathyajEyam*” (I
+  will never abandon).
+- *avan adi nizhal thadam anRi yAmE* – *avan* (he/his) is read in both
+  sections (previous as well as here). Other than the shade of his
+  divine feet, which is the pond, we have no other gathi (destination).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Forever, we have no refuge other than the rejuvenating divine feet of emperumAn who has divine names which remove the fatigue of his devotees with his enjoyability and which uplift them”.
+
+*ilam gadhi maRRonRu emmaikkum In thaN thuzhAyin*  
+*alangalangaNNi Ayiram pErudai ammAn*  
+*nalangoL nAnmaRai vANargaL vAzh thirumOgUr*  
+*nalangazhal avanadi nizhal thadam anRi yAmE*
+
+kALamEgam emperumAn is decorated with beautiful, swaying thiruththuzhAy garland which makes the flowers which are strung to become enjoyable, with its coolness; he is the unconditional lord having countless divine names which are enjoyable; he is residing in thirumOgUr where experts of four vEdhas, who are having distinguished qualities such as compassion and are having an enriched life due to enjoying his qualities such as being the protector etc, are residing; in all births, we do not have any destination other than the shade of the pond; in other words, his divine feet which are decorated with valorous anklets which can be used by him to reach us without discriminating between his devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। मिगवुम् इऩियवऩाय् ऎप्पॊऴुदुम् अऩुबविक्कलाम्बडियाऩ नाम पूर्त्तियैयुडैय सर्वेच्वरऩ् तिरुवडिगळैत् तविर ऎल्ला निलैगळिलुम् ऎऩक्कु वेऱॊरु कदियिल्लै ऎऩ्गिऱार्।
+
+*इलम् कदि मऱ्ऱॊऩ्ऱु ऎम्मैक्कुम् ईऩ् तण् तुऴायिऩ्*  
+*अलङ्गलङ्गण्णि आयिरम् पेरुडै अम्माऩ्*  
+*नलङ्गॊळ् नाऩ्मऱै वाणर्गळ् वाऴ् तिरुमोगूर्*  
+*नलङ्गऴल् अवऩडि निऴल् तडम् अऩ्ऱि यामे*
+
+पून्दारै इऩियदाक्कुगिऱ कुळिर्न्द तिरुत्तुऴायैयुडैत्ताय् असैगिऱ अऴगिय मालैयैयुडैयवऩाय् अऩुबविक्कत्तक्क आयिरम् तिरुनामङ्गळैयुडैय इयऱ्कैयाऩ तलैवऩाय्, करुणै मुदलिय उयर्न्द कुणङ्गळैयुडैयवराय् नाऩ्गु वेदङ्गळै नडत्तुबवर्गळ् वाऴ्च्चियुडऩ् इरुक्कुम् तिरुमोगूरिले वाऴ्गिऱवऩाय्, अऴगिय वीरक्कऴलै उडैयवऩुडैय तिरुवडि निऴलागिऱ तडागत्तैत् तविर, नाम् ऎल्लाप् पिऱविगळिलुम् कदियाग वेऱॊऩ्ऱै उडैयवर्गळ् अल्लोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ उल्लासभरितवाद ऎंपॆरुमानर दिव्य पादगळन्नु बिट्टु नमगॆ बेरॆ याव आश्रयवू इल्ल. अवरिगॆ दिव्य नामगळिवॆ. अवुगळ आनंदवु भक्तर आयासवन्नु निर्मूलनॆ माडि, अवरन्नु मेलॆत्तुत्तदॆ.”  
+  
+***इलम् गदि मऱ्ऱॊन्‍ऱु ऎम्मैक्कुम् ईन् तण् तुऴायिन्,  
+अलङ्गलम् कण्णि आयिरम् पेर् उडै अम्मान्,  
+नलम् कॊळ् नान्मऱै वाणर्‌गळ् वाऴ् तिरुमोगूर्,  
+नलम्‍कऴलवनडिनिऴल् तडमन्‍ऱि यामे ॥***  
+  
+काळमेगम् ऎंपॆरुमानरु सुंदरवाद, जीकुत्तिरुव तिरुत्तुऴाय् हारदिंद अलंकृतरागिद्दारॆ. अदु अदरल्लि पोणिसिद हूवुगळिगॆ तंपाद अनुभवन्नु कॊट्टु आनंदमयवन्नागिसिदॆ. अवरु याव षरत्तुगळू इल्लद स्वामियु , आनंदभरितवाद अनेक नामगळन्नु हॊंदिद्दारॆ. अवरु तिरुमोगूर्‌नल्लि वासवागिद्दारॆ. अल्लि वेदगळल्लि पारंगत्य हॊंदिरुव, इतररिगागि अनुकंप तोरिसुव, अवन विशिष्टवाद रक्षिसुव इत्यादि गुणगळन्नु आस्वादिसुवुदरिंद तम्म जीवनवन्नु उत्कृष्टगॊळिसिकॊंडिरुव जनरु वासवागिद्दारॆ. नम्म ऎल्ला जन्मगळल्लू, नमगॆ अल्लिय कॆरॆय नॆरळन्नु बिट्टरॆ याव गुरियू इल्ल. बेरॆ वाक्यदल्लि हेळुवुदादरॆ, ऎंपॆरुमानर विजयद काल्गॆज्जॆगळन्नु हॊंदिरुव दिव्य पादगळु, भक्तरल्लि भेद भाव ऎणिसदे अवरल्लिगॆ करॆदॊय्युत्तदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “पुनरुज्जीविंप चेसे भगवानुडि दिव्य पादालु तप्पा ऎप्पटिकी मनकु वेरे आश्रयं लेदु. भगवानुडि दिव्य नाममुलु, भक्तुलनु आनंदिंपजेसि वारि अलसटनु तीर्चि वारिनि उद्धरिस्तायि, “, अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+इलंगदि मऱ्ऱॊन्ऱु ऎम्मैक्कुं ईन्‌ तण्‌ तुळायिन्‌  
+अलंगलंगण्णि आयिरं पेरुडै अम्मान्‌  
+नलंगॊळ्‌ नान्मऱै  वाणर्गळ्‌ वाळ् तिरुमोगूर्‌  
+नलंगळल् अवनडि निळल्‌ तडमन्ऱि यामे
+
+कालमेघ पॆरुमाळ्ळकु अंदमैन तिरुत्तुळाय् (तुलसि) हारंतो दिव्यालंकरण चेयबडि उन्नदि. वीस्तुन्न गालितो आ तुलसी हारमु अटू इटू ऊगुतू उन्नदि. स्थिरंगा उन्न पुष्पालु वाटि चल्लदनमुतो मरिंत अनुभवविंचेला उन्नवि; निरपेक्षुडैन आ भगवानुडिकि लॆक्कलेनन्नि दिव्य नाममुलु उन्नायि; दय मरियु अनेक सुगुणालु कलिगि उन्न चतुर्वेद पंडितुलु, नित्यमु आ भगवानुडि सेवलो उंडि आतडि विशिष्ट गुणालनु अनुभविस्तू सुसंपन्नमुगा जीविस्तुन्न  तिरुमोगूर्लो तानू निवासुडै उन्नाडु; अन्नि जन्मललो, आतडि तिरुवडि  तप्पा वेरे गम्यं मनकु लेदु; मरो माटलो चॆप्पालंटे, विलुवैन पाद अंदॆलतो, दिव्य आभरणालतो अलंकरिंपबडिन अतडि दिव्य पादालनु, अतडु  पक्षपातमु लेकुंडा भक्तुल मध्य चेरुकोवडानिकि उपयोगिंचवच्चु.
+</details>
 </details>
 </details>

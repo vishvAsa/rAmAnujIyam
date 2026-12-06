@@ -1,7 +1,6 @@
 +++
 title = "०८ पुक्कडिमैयिनाल् तन्नैक्कण्ड"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२९ - ०८</summary>
 
 पुक्कु अडिमैयिऩाल् तऩ्ऩैक् कण्ड  
@@ -225,5 +224,194 @@ Some persons would appear to have objected to the Āḻvār under-rating Śiva, 
 [^sm_04_10_2]:  Ārādhayan Hṛṣīkeṣam jigye mṛtyuṃ sudurjayam.
 
 As a matter of fact, Śiva who was immensely pleased with Mārkaṇḍeya’s devotion, wanted to reward him suitably and, therefore, put him on to Śrīman Nārāyaṇa, Whom he (Śiva) himself was worshipping. Mārkaṇḍeya, blessed with immortality, prayed intensely to Śrīman Nārāyaṇa that he might be allowed to witness the Deluge (Mahāpralaya). Swimming across the vast expanse of water, he could not merely have access to the Lord reclining, as a mere babe, on a tender fig-leaf afloat but he was also allowed to peep inside the Lord’s stomach. Seeing inside the Lord’s stomach, one and all, including Śiva, whom he had been worshipping for long, Mārkaṇḍeya had no longer any doubts about Śrīman Nārāyaṇa’s Supremacy. He took refuge in Him and was admitted by the Lord unto His fold.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram, when asked “Did mArkaNdEya rishi not pray to rudhra and achieved his desire?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There, rudhra was only doing purushakAram (recommendation). It was [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully bestowed his desired goal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “even for other dhEvathAs, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who gives them the ability to fulfll the desires of those who pray to them”, through the example of rudhra fulfilling the desires of mArkaNdEya, through the mercy of ISvara ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. When said “Though these principles are understood, mArkaNdEya et al got their desires fulfilled by approaching other dhEvathAs”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Would you like to hear, how that happened?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adimaiyinAl – through servitude  
+pukku – entered  
+thannai – self (who is to be surrendered)  
+kaNda – seen in front  
+mArkaNdEyan – known as mArkaNdEya  
+avanai – famous through purANams  
+nakkan – known as nagna (naked) due to being dhigambara (having the directions as garments)  
+pirAnum – benefactor (for helping his devotee defeat death and become immortal)  
+anRu – during praLaya (deluge)  
+uyyak koNdadhu – rescued and made him a devotee of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his upliftment  
+nArAyaNan – nArAyaNa (who is the antharAthmA)  
+aruLE – by the mercy (of making rudhra to be the benefactor for mArkaNdEya);
+
+(thus)  
+kokku – like the complexion of a crane  
+alar – blossoming flower  
+thadam – vast  
+thAzhai – leaves  
+vEli – having a protective layer  
+thirukkurugUr adhanul – standing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+mikka – being greater than all  
+Adhi – natural cause  
+pirAn – great benefactor  
+niRka – while standing  
+e maRRu dheyvam – which other dhEvathA who is with expectation  
+viLambudhir – speaking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rudhra, the benefactor, who is known as nagna, due to being dhigambara, during praLaya, rescued mArkaNdEya who is famously known through purANams and entered by servitude and seen him in front, and made mArkaNdEya a devotee of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his upliftment by the mercy of nArAyaNa; thus, while [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, the natural cause and the great benefactor is standing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which has a protective layer of blossoming flowers with the complexion of a crane \[white colour\] and vast leaves, which other dhEvathA who is with expectation, are you speaking about?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pukku adimaiyinAl* – Entering with servitude. He did not enter as
+  “the servitor of
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“;
+  but entered as “the servitor of rudhra”.
+- *thannaik kaNda* – He did not lose anything by not seeing rudhra as
+  such.
+- *pukku* … – Neither there is loss due to the target of surrender
+  \[rudhra\]; nor there is any loss due to not seeing.
+- *mArkaNdEyan avanai* – one who is known as mArkaNdEya.
+- *nakka pirAn* – nakkan means nagna. He is known as pirAn (benefactor)
+  since he helps his followers and since he bestows knowledge. Since
+  “nArAyaNa” is highlighted subsequently, it is said that rudhra pointed
+  mArkaNdEya towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine feet saying “when it comes to being a servitor, there is no
+  distinction between you and me”.
+- *uyyak koNdadhu* – rescued when in danger.
+- *nArAyaNan aruLE* – rudhra said to mArkaNdEya “You served me for many
+  days; that should not become useless. I also got this position by
+  surrendering unto emperumAn. Now, feeding you means giving you advice
+  on from where you can get food \[i.e., desires fulfilled\] \[when a
+  hungry person knocks on someone’s door and if he does not have food
+  but is caring/courteous, he will direct the hungry person to the house
+  where food is given\]” and lead him to sarvESvaran. “*aruL*” (mercy)
+  should be read as “*aruLAlE*” (by the mercy); also explained as –
+  rudhra protected him by making him receive the mercy of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *kokkalar* … – [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
+  which is having flowers which are having the white complexion of crane
+  and the vast leaves as a protective layer. This is the nature of the
+  land \[very pure and vast\].
+- *mikka Adhip pirAn niRka* – While emperumAn who is greater than all
+  and the cause of the universe is standing.
+- *mikka* – Glorified greatly but having shortcomings while approached –
+  unlike this. \[Explained further\] After accepting service for a long
+  time, when it is time to bestow the goal, not having to lead to some
+  one else \[like rudhra had to do\].
+- *maRRaith theyvam viLambudhirE* – You are highlighting one among the
+  many prakArams (forms) as ISvara
+  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\];
+  oh losers! while nothing which is not his prakAra can even exist, you
+  are highlighting such prakAra as prakAri (substratum – bhagavAn) and
+  are looking nonsensical.
+- *viLAmbudhirE* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels that
+  these dhEvathAs are not even qualified to be discussed about.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “even for other dhEvathAs, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who gives the ability to fulfll the desires of those who pray to them”, through the example of rudhra fulfilling the desires of mArkaNdEya, through the mercy of ISvara ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+
+*pukkadimaiyinAl thannaik kaNda mArkaNdEyan avanai*  
+*nakka pirAnum anRuyyak koNdadhu nArAyaNan aruLE*  
+*kokkalar thadam thAzhai vElith thirukkurugUr adhanuL*  
+*mikka AdhippirAn niRka maRRaith theyvam viLambudhirE*
+
+rudhra, the benefactor, who is known as nagna, due to being dhigambara, during praLaya, rescued mArkaNdEya who is famously known through purANams, who  entered by servitude to rudhra and saw him directly, and made that mArkaNdEya as a  devotee of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his uplift by the mercy of nArAyaNa; thus, while [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, the natural cause and the great benefactor is standing in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which has a protective layer of blossoming flowers with the complexion of a crane \[white colour\] and vast leaves, which other dhEvathA who is with expectation, are you speaking about?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+अष्टम पासुरम में,आऴ्वार् स्पष्ट करते हैं कि — “यहाँ तक कि अन्य देवताओं में भी उनके भक्तों की मनोकामनाओं को पूर्ण करने का जो सामर्थ्य (योग्यता) दिखाई देता है, वह भी वास्तव में स्वयं भगवान की ही कृपा का प्रतिफल है। वे ही उन देवताओं को वह शक्ति प्रदान करते हैं। आऴ्वार् इस परम सत्य को महर्षि मार्कण्डेय के उदाहरण से समझाते हैं, जिनकी रक्षा और अभिलाषा की पूर्ति रुद्र ने स्वयं सर्वेश्वर (भगवान) की असीम अनुकंपा से ही की थी।”
+
+**अष्टम पासुरम –**
+
+*पुक्कडिमैयिनाल् तन्नैक् कण्ड मार्कण्डेयन् अवनै  
+नक्क पिरानुम् अन्ऱुय्यक् कॊण्डदु नारायणन् अरुळे  
+कॊक्कलर् तडम् ताऴै वेलित् तिरुक्कुरुगूर् अदनुळ्  
+मिक्क आदिप्पिरान् निऱ्-क मट्रैत् तॆय्वम् विळम्बुदिरे ।*
+
+पुराणों में सुविख्यात महर्षि मार्कंडेय्, जिन्होंने अपनी अनन्य सेवा और दासत्व भाव से रुद्र को साक्षात् प्रसन्न कर उनके दर्शन प्राप्त किए थे, उन्हें प्रळय काल के समय, उस ‘नग्न’ (दिगंबर रूपधारी) रुद्र देव ने ही मृत्यु के पाश से मुक्त कराया था। किंतु, रुद्र देव का कर्तव्य यह है कि मार्कंडेय ऋषि की रक्षा करना और उनका उद्धार करके उन्हें भगवान का परम भक्त बना देना—यह सब भी वास्तव में परमपिता श्रीमन् नारायण की असीम अनुकंपा का ही प्रतिफल था। अतः, जब समस्त ब्रह्मांड से सर्वोपरि, सृष्टि के नैसर्गिक मूल कारण और परम उपकारी भगवान स्वयं इस पावन आऴ्वार् तिरुनगरी में साक्षात् विराजमान हैं—जहाँ बगुले के पंखों के समान श्वेत वर्ण के खिले हुए पुष्प और विशाल पत्तों की प्राकृतिक प्राचीर (सुरक्षा कवच) सुशोभित है—तब तुम किस अन्य पराधीन और अपेक्षाओं से घिरे अल्प देवता की व्यर्थ चर्चा कर रहे हो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। मार्क्कण्डेयऩुक्कु रुत्रऩ् उदवियदुम् ऎम्बॆरुमाऩ् क्रुबैयाले ऎऩ्ऱु मऱ्ऱ तेवदैगळुक्कुम् पलऩ् कॊडुक्कुम् सक्ति ऎम्बॆरुमाऩे कॊडुक्किऱाऩ् ऎऩ्बद उदारणत्तुडऩ् अरुळिच्चॆय्गिऱार्।
+
+*पुक्कडिमैयिऩाल् तऩ्ऩैक् कण्ड मार्क्कण्डेयऩ् अवऩै*  
+*नक्क पिराऩुम् अऩ्ऱुय्यक् कॊण्डदु नारायणऩ् अरुळे*  
+*कॊक्कलर् तडम् ताऴै वेलित् तिरुक्कुरुगूर् अदऩुळ्*  
+*मिक्क आदिप्पिराऩ् निऱ्क मऱ्ऱैत् तॆय्वम् विळम्बुदिरे*
+
+तॊण्डु सॆय्दु उळ्गलन्दु तऩ्ऩै नेरागक् कण्ड मार्क्कण्डेयऩॆऩ्ऱु प्रसित्तमाऩवऩै, नक्कबिराऩ् ऎऩ्ऱु तिक्कैये आडैयागक् कॊण्डिरुप्पवऩुम् तऩ् अडियार्गळुक्कु नऩ्मै सॆय्बवऩुमाऩ रुत्रऩुम्, आबत्तुक्कालत्तिले काप्पाऱ्ऱि पगवाऩुक्कु अडिमैयाक्कि वाऴवैत्तदु नारायणऩ् अरुळालेये नडन्ददु। आदलाल्, कॊक्किऩ् निऱम्बोले वॆळुत्तु मलरुम् पूवैयुडैय पॆरिय ताऴैगळै वेलियागवुडैय तिरुनगरियुळ् निऱ्कुम् ऎल्लारैयुम् विड उयर्न्दवऩाय्, आदि कारणऩाय्, महोबगारऩाऩ ऎम्बॆरुमाऩ् निऱ्क, वेऱु ऎन्द तॆय्वत्तैच् चॊल्लुगिऱीर्गळ्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऎंटनॆय पासुरम्-**
+
+आऴ्वाररु विवरिसुत्तारॆ “बेरॆ देवतॆगळिगॆ कूडा ऎंपॆरुमानरे अवरिगॆ , अवरन्नु बेडुववर पूरैकॆगळन्नु पूरैसुव शक्तियन्नु कॊडुत्तारॆ. रुद्ररु मार्कंडेयन आसॆगळन्नु पूरैसलु ऎंपॆरुमानर कृपॆयन्नु पडॆदिरुत्तारॆ.  
+  
+**पुक्कडिमैयिनाल् तन्नै कण्ड मार्क्कण्डेयनवनै  
+नक्क पिरानुम् अन्‍ऱु उय्यकॊण्डदु नारायणनरुळे  
+कॊक्कलर् तडम् ताऴै वेलि तिरुक्कुरुगूर् अदनुळ्  
+मिक्क आदिप्पिरान् निऱ्क मट्ट्रु ऎत्तॆय्‍वम् विळम्बुदिरे॥**  
+  
+पोषकराद रुद्ररु नग्न, दिगंबर ऎंदे हॆसरागिरुत्तारॆ. प्रळय कालदल्लि मार्कंडेयनन्नु रक्षिसिदरु. पुराणगळल्लि जनप्रियवागिरुवंतॆ मार्कंडेयनु रुद्रर बळि नेरवागि बंदु संधिसिदनु. रुद्ररु मार्कंडेयनन्नु भगवंतन भक्तनन्नागिसि, अवनन्नु नारायणरे मेलॆत्तिदरु. ऎंपॆरुमानरु ऎल्लरिगिंत श्रेष्ठवादवरु. ऎल्लादक्कू मूल कारणरादवरु. मत्तु महा पोषकरादवरु. अवरु बिळिय हूगळिंद मत्तु दॊड्ड पत्रॆगळिंद भरितवाद आऴ्वार् तिरुनगरियल्लि ऎल्लरिगु ऒळितु माडलु निंतिद्दारॆ. बेरॆ याव दैववन्नु नीनु आराधिसुवॆ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “ऎंबॆरुमान् अन्य देवतलकु इच्चिन शक्ति कारणंगा, वाळ्ळनि प्रार्थिंचिन वारि कोरिकलु वाळ्ळु तीर्चगलुतारु. उदाहरणकि, नारायणुडु इच्चिन शक्ति सामर्थ्यमुतो मार्कण्डेयुनि कोरिकलनु रुद्रुडु तीर्चगलिगाडु” अनि आळ्वारु विवरिस्तुन्नारु.
+
+पुक्कडिमैयिनाल्‌ तन्नै क्कंड मार्कण्डेयन् अवनै  
+नक्क पिरानुं अन्ऱुय्य क्कॊंडदु  नारायणन् अरुळे  
+कॊक्कलर्‌ तडंताळै वॆलि त्तिरुक्कुरुगूर्‌ अदनुळ्  
+मिक्क आदिप्पिरान् निऱ्क मऱ्ऱै त्तॆय्वं विळंबुदिरे
+
+रुद्रुडु दिगंबरंगा उंडुट वलन अतडिनि ‘नग्न’ अनि पिलुस्तारु. तन पुराणमु द्वारा प्रसिद्दि चॆंदिन मार्कण्डेयुडिनि प्रळयं समयंलो रक्षिंचगा, अतडि सेवकु मॆच्चि रुद्रुडु प्रत्यक्षमै दर्शनमिच्चि, नारायणुनि कृपतो मार्कण्डेयुनि उद्दरणकै भगवत्भक्तुडिगा चेसाडु. अंदुवल्ल, सर्वोन्नतुडु, सर्वकारकुडु अयिन नारायणुडु पच्चनि आकुलतो,  तॆल्लनि पूलतोटललो कप्पि उन्न  आळ्वार्तिरुनगरिलो कॊलुवै उन्नाडु.
+</details>
 </details>
 </details>

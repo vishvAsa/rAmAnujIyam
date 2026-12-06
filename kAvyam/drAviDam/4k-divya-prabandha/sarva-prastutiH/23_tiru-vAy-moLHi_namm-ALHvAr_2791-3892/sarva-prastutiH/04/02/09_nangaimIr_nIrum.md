@@ -1,7 +1,6 @@
 +++
 title = "०९ नङ्गैमीर्\\! नीरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४२ - ०९</summary>
 
 नङ्गैमीर्। नीरुम्ऒ र् पॆण्बॆऱ्ऱु नल्गिऩीर्,  
@@ -199,5 +198,132 @@ The discus and tuḷaci; what can I do for her, as such?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Addressing her mates, the Mother points out the difference between their daughters and hers. Deeply engrossed with God-love, Parāṅkuśa Nāyakī’s speech is halting; not being sufficiently articulate, she spells out, at long intervals, the words ‘conch’, ‘discus’ and ‘tuḷaci’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram – Mother says “My daughter ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) tries to speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s weapons but being unable to speak fully about them, becomes anguished”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, mother says “She keeps reciting [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s distinguished symbols”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nangaimIr – Oh girls who are complete in all aspects!  
+nIrum – all of you  
+Or peN – a daughter  
+peRRu – gave birth  
+nalginIr – raised them;  
+yAn – I  
+peRRa – gave birth  
+Ezhaiyai – this girl who is desirous \[of attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]  
+engan – how  
+sollugEn – to speak?
+
+(Speaking about her as much as I can)  
+sangu ennum – saying Sanka (which is his unique symbol)  
+chakkaram ennum – saying chakra  
+thuzhAy ennum – saying thiruththuzhAy (thuLasi from his divine feet)  
+irAp pagal – day and night, without any difference  
+inganE – individually in this manner  
+sollum – she is saying  
+en seygEn – what shall I do for this!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh girls who are complete in all aspects! All of you have given birth to a daughter and raised them too. How can I speak about my daughter who is desirous \[of attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]? She is individually saying Sanka, chakra (which are his unique symbols) and thuLasi (from his divine feet) day and night, without any difference. What shall I do for this!
+
+Shall I shut her mouth making her see her own true nature? Shall I give her strength to speak about emperumAn’s symbols? Shall I present those symbols to her now \[by bring emperumAn in front of her\]? Implies that, she cannot do anything to console her. “*nIru Or peN peRRu nalginIr*” implies that [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s loving mood cannot be matched by the loving mood of other [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nangaimIr* – You are so complete \[in knowledge etc\], yet you have
+  to hear about the sufferings of my daughter.
+- *nIrum Or peN peRRu nalginIr* – All of you too gave birth to a
+  daughter and raised them! Did anyone suffer like my daughter?
+
+When asked “What is the difference between our daughters and your daughter?”, mother says,
+
+- *enganE sollugEn* – I can only speak about her state if it can be
+  expressed through words. Even  if one can speak about bhagavAn’s
+  qualities which are themselves explained in thaiththirIya upanishath
+  as “*yathO vAchO nivarthanthE aprApya manasA saha*” (the words
+  returned being unable to glorify
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  quality of bliss fully and even the mind cannot comprehend that), the
+  qualities of those
+  \[[AzhwArs](http://acharyas.koyil.org/index.php/azhwars/)\] who are
+  immersed in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  qualities cannot be comprehended. As said in SrIvishNu thathvam
+  “*sadhA para guNa vishtO dhrashtavyas sarva dhEhibhi:*” (being engaged
+  in the qualities of bhagavAn and thus qualified to be seen always by
+  others), such devotees can be seen but cannot be spoken about.
+  bhagavAn himself declared in SrI bhagavath gIthA 7.17 “*priyOhi
+  gyAninOthyartham*” (such gyAni (devotee) is very dear to me). How can
+  I speak about her state of desiring to get the objects from different
+  place/time at this place and now?
+
+When told “Still, you are much closer to her than us. Why don’t you tell as much as you know?”, she says,
+
+- *sangu ennum* – As if lifting a mountain, she says with great
+  difficulty “Sanka” (conch). When that sets in, she says *chakkaram
+  ennum* – \[Since she is desirous\] she is neither withdrawing; nor
+  saying \[since she is weak\]. Thinking about the garland, which is
+  placed in between the conch and disc on either hand of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  *thuzhAy ennum*. She is not saying \[calling out loudly\] as in
+  thiruvAimozhi 7.2.1 “*sangu chakkarangaL*” (conch and disc) or as in
+  6.9.1 “*kUr Ar Azhi veN sangu*” (the sharp disc and the white conch).
+  \[When there is great danger one will call out like that. Is there any
+  one who did that?\] When dhraupathi was in great danger, she called
+  out in mahAbhAratham “*Sanka chakra gadhA pANE*” (Oh one who has
+  conch, disc and mace in his hands) \[Since my daughter is in even
+  greater dangerous situation, she is unable to even call out like
+  that\].
+- *inganE sollum* – She is anguishing by starting to say but unable to
+  complete the words and repeating the same again and again.
+
+For how long is this going on?
+
+- *irAp pagal* – always.
+- *en seygEn* – Should I make her complete what she started to tell? Or
+  should I see her sthrIthvam (femininity) and withdraw from calling
+  out?
+</details>
 </details>
 </details>

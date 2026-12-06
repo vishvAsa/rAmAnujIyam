@@ -1,7 +1,6 @@
 +++
 title = "०५ मलरडिप्पोदुगळ् ऎन्नॆञ्जत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५६ - ०५</summary>
 
 मलरडिप्पोदुगळ् ऎन्नॆञ्जत्तु ऎप्पॊळुदुं इरुत्तिवणङ्ग  
@@ -218,5 +217,137 @@ A Cōla king, named Kṛmikaṇṭha [Krimikaṇṭha] (the worm-necked) launche
 Periya Nampi decided that he shall pace round the periphery of the holy temple of Śrīraṅgam, thereby providing a cordon of protection and asked whether Śrī Rāmānuja could send a disciple to go with the great Master, literally as his shadow, with no thought of the self, as a separate entity. Śrī Rāmānuja very well knew that he had one such disciple, fully conforming to the specification of the master, in Kūrattāḻvāṉ and yet, he warted the choice to be made by the master himself. Śrī Rāmānuja, therefore, told his master, “Sire, I wonder whether there is any one answering to your description, a camp follower, who hardly feels that he is following another”. Periya Nampi was, however, quick to point out, “Well, Kūrattāḻvāṉ is surely one such. Let him be detailed for this service”.
 
 Even as Kūrattāḻvaṉ was spotted out by the master, out of so many, the Lord pitched upon Nammāḻvār for shedding on him the divine grace!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As we sing the abundant glories of thiruvARanviLai, all our sorrows will leave us”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malar – (to be greatly enjoyed) blossomed  
+adip pOdhugaL – divine, lotus feet  
+en – my  
+nenjaththu – in heart  
+eppozhudhum – always  
+iruththi – place  
+vaNanga – to worship (due to that joy of having them in the heart)  
+palar – many different (such as nithyasUris (eternal associates of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), sages such as parASara et al, and his devotees)  
+adiyAr – servitors  
+munbu – in the presence of  
+aruLiya – granting his (unlimited) grace  
+pAmbaNai appan – ananthaSAyi (who is having the quality of being together with his devotees, as he is always with AdhiSEsha)  
+amarndhu – without any distraction (of taking care of the universe)  
+uRaiyum – being the residence (where he thinks the stay there itself as the goal)  
+malaril – having flower garlands  
+maNi – filled with gem stones  
+nedu – tall  
+mAdangaL – mansions  
+nIdu – tall  
+madhiL – having fort  
+thiruvARanviLai – thiruvARanviLai’s  
+ulagam – in the world  
+mali – abundance  
+pugazh – glories  
+pAda – as we sing (with joy)  
+nam – our  
+mEl – tormenting upon  
+vinai – sins (themselves)  
+onRum – any (on us)  
+nillA – without  
+kedum – will leave for unknown destination.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+ananthaSAyi [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) granted his grace in the presence of his many different servitors to me to have his blossomed, divine, lotus feet in my heart always and to worship them; as we sing the abundant glories in the world for such thiruvARanviLai where he is residing without any distraction and which is having tall mansions which are decorated with flower garlands and gem stones, and having tall forts, our sins which are tormenting us, will leave without any trace for unknown destination.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *malaradip pOdhu …* – To make me place the fresh flowers which are his
+  blossomed, divine feet in my heart always, and due to the overwhelming
+  emotions, to fall at his divine feet without any pride.
+- *palaradiyAr munbaruLiya* – How amazing that he has showered his
+  special grace upon me while SrI vEdha vyAsa bhagavAn, SrI vAlmeeki
+  bhagavAn, SrI paraSAra bhagavAn and mudhalAzhwArgaL who are known as
+  in [thiruvAimozhi
+  7.9.6](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-9-6-in-kavi-padum/)
+  “*in kavi pAdum parama kavigaL*” (the great poets who sing sweet
+  pAsurams) are present! Just as how SrI rAma showered his grace upon
+  thiruvadi (hanuman) when all the devotees were there as said in SrI
+  rAmAyaNam sundhara kANdam 64.39 “*bahUmAnEna mahathA
+  hanUmanthamavaikshatha*” (Subsequently SrI rAma, being happy, looked
+  at hanuman with pride),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was bestowed
+  with special grace by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  \[A beautiful incident is narrated here\]
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) was
+  once worried and was mercifully thinking “As kings from the east are
+  trying to harm SrIrangam, what shall we do?”; he informed [periya
+  namb](http://acharyas.koyil.org/index.php/periya-nambi/)i “we are
+  caring for this dhivyadhESam continuously; but demoniac people are
+  trying to destroy this abode; what shall we do?”; periya nambi says
+  “Let me circumambulate the town fully and I need one of your disciples
+  to follow me”; emperumAnAr asked “who is fit for that?”; periya nambi
+  says “while following me, he should not think ‘I am following someone’
+  and follow me like my shadow”; when emperumAnAr again asked “who would
+  fit that description?” periya nambi said “can you not send [AzhwAn
+  \[kUrESa\]](http://acharyas.koyil.org/index.php/kuraththazhwan/)?”
+  \[such was kUraththAzhwAn’s greatness that he was honoured by periya
+  nambi himself in the presence of emperumAnAr and his Sishyas\]
+- *palar adiyAr munbu aruLiya* – Just as periya nambi requested
+  emperumAnAr to send AzhwAn while there were many great Acharyas in the
+  assembly.
+- *pAmbaNai appan amarndhu uRaiyum* – sarvESvaran who is having
+  thiruvananthAzhwAn (AdhiSEshan) as his mattress as said in paryanka
+  vidhyA, thiruvARanviLai became dearer to emperumAn than AdhiSEshan.
+- *malarin maNi nedu mAdangaL* – thiruvARanviLai which is having the
+  tall mansions which are covered with the flowers poured by the dhEvas
+  and are radiant due to the gem stones on the walls, and having a tall
+  fort.
+- *ulaga mali pugazh pAda* – As we sing his auspicious qualities being
+  triggered by the love towards him, which is overflowing out of the
+  world, like a flood in a small area \[which overflows\].
+- *nam mEl vinai onRum nillA kedumE* – We need not do anything separate
+  to eliminate the sins; just as a disease gets cured by drinking milk
+  \[which is sweet too\], the sins will themselves get destroyed.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ निनैप्पान् पुहिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१२६ - ०४</summary>
 
 निऩैप्पाऩ् पुगिल्गडल् ऎक्कलिऩ् नुण्मण लिऱ्पलर्,  
@@ -208,5 +207,183 @@ So then, worship the feet of the one Who slew
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When a mighty tree comes crashing down, it destroys quite a few things all around, as well. Likewise, when the kingdoms of the earthly Lords perished the territories around also got wiped off, the unrelenting ravage of time! The Āḻvār is emphasising the intransigence of the mundane wealth in so many ways, song after song. Side by side, he stresses the positive need for worshipping Viṣṇu, the Supreme Lord, the Eternal Wealth. During His avatāra as Kṛṣṇa, the Lord slew that monstrous elephant in rut set on Him by Kaṃsa, the felon of an uncle, by pulling out the tusks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is not just the wealth that is temporary, even the enjoyer of such wealth will be finished along with their paraphernalia”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr says “Since the life span is also short (temporary),you worship the divine feet of krishNa who is the eliminator of hurdles”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While the wealth is temporary and will lose its worth in time, even due to the temporary nature of the enjoyer of such wealth, one should approach [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninaippAn – to speak (about kings who died giving up bhagavath anubhavam (experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)))  
+pugil – set out  
+enaiththOrugangaLum – many yugas  
+i ulagu – this world  
+ANdu – ruled  
+kazhindhavar – who passed away  
+kadal ekkalil – in the ocean, sand dunes  
+nuN maNalil – than very tiny sand particles  
+palar – many;
+
+(while they are finished),  
+manaip pAl – residence (where they lived)  
+marungu – and their surroundings  
+aRa – without any distinction \[everything would be flattened\]  
+mAydhal allAl – will only be destroyed  
+maRRu – any remainder  
+kaNdilam – we have not seen;
+
+(Thus)  
+panai – well-rounded like a palm tree  
+thAL – having feet  
+madha kaLiRu – mad elephant  
+attavan – one who destroyed  
+pAdham – divine feet  
+paNimin – you all worship.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If we set out to speak about (about kings who died giving up bhagavath anubhavam), more than the very many tiny sand particles in the sand dunes in the ocean, there are many who passed away in the many yugas; they will be destroyed in a manner that there would be no distinction between their residence and the surroundings \[everything would be flattened\] and we have not seen any remainder of them; thus, you all worship the divine feet of the one \[krishNa\] who destroyed the mad elephant \[kuvalayApIdam\] which had well rounded palm tree like feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ninaippAn pugil* – While starting to think about. Like venturing into
+  the ocean, the state where one cannot complete thinking about it and
+  also implies that
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
+  think about worldly matters; still, AzhwAr thinks about them for their
+  well being.
+- *kadal ekkalil nuN maNalil palar* – More in number than the tiny sand
+  particles in the wavy sand dunes of the ocean. When analysed about
+  those who lived and died like this – they are not lowly humans, but
+  they are brahmA et al who live for 100 years which are divided in to
+  two parts \[first 50 years and second 50 years\], where each day has
+  1000  chathur yugams \[a cycle of 4 yugas lasting for about 43,20,000
+  human years\] and the night has the same duration too \[where there is
+  no activity\]. While they rule for many years \[and die eventually\]
+  like this as the world remains eternal \[in continuous existence\],
+  they would be finished with the thought of “this is mine”. vaishNava
+  dharma SAsthram “*gangAyAssikathAdhArA yadhAvarshadhivAsavE \|
+  SakyAgaNayithum lOkEnavayathIthA: pithAmahA: \|\|*” (The brahmAs who
+  have come and gone in this world are countless like the sand particles
+  in gangA and the rain droplets showered by indhra).
+- *manaippAl marungaRa* – if one has little wealth, it will go along
+  with him; if he has great wealth, when he goes, it will take along all
+  who are near him; when a big tree falls, it will affect the whole
+  surrounding. Just because of the proximity, the neighbours will also
+  be affected.
+- *mAydhal allAl maRRuk kaNdilam* – We have seen only this destruction
+  and not seen any one staying put.
+
+So, what should be done?
+
+- *panaith thAL* … – kuvalAypIdam is an elephant whose feet resembled
+  palm trees; try to approach the divine feet of the one who killed that
+  elephant. To have him eliminate your well-known hurdles, see that you
+  place your head at his divine feet. \[Based on [charama
+  SlOkam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\] In
+  the previous pAsuram the meaning of “*mAm*” \[saulabhyam – easily
+  approachable nature\] is explained; in this pAsuram, the meaning of
+  “*aham*” \[parathvam – supremacy\] is explained.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. AzhwAr says “Since the life span is also short (temporary),you worship the divine feet of krishNa who is the eliminator of hurdles”.
+
+*ninaippAn pugil kadal ekkalin nuN maNalin palar*  
+*enaiththOrugangaLum ivvulagANdu kazhindhavar*  
+*manaippAl marungaRa mAydhal allAl maRRuk kaNdilam*  
+*panaiththAL madha kaLiRattavan pAdham paNiminO*
+
+If we set out to speak (about kings who died giving up bhagavath anubhavam), more than the very many tiny sand particles in the sand dunes in the ocean, there are many who passed away in the many yugas; they will be destroyed in a manner that there would be no distinction between their residence and the surroundings \[everything would be flattened\] and we have not seen any remainder of them; thus, you all worship the divine feet of the one \[krishNa\] who destroyed the mad elephant \[kuvalayApIdam\] which had well rounded palm tree like feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**चौथे पाशुरम** में आऴ्वार् कहते हैं कि “चूँकि जीवन काल भी बहुत छोटा (अस्थायी) है, इसलिए आप सभी बाधाओं को दूर करने वाले कृष्ण के दिव्य चरणों की पूजा करें”।
+
+**चौथा पाशुरम –**
+
+*निनैप्पान् पुगिल् कडल् ऎक्कलिन् नुण् मणलिन् पलर्  
+ऎनैत्तोरुगङ्गळुम् इव्वुलगाण्डु कऴिन्दवर्  
+मनैप्पाल् मरुङ्गऱ माय्दल् अल्लाल् मट्रुक् कण्डिलम्  
+पनैत्ताळ् मद कळिऱट्टवन् पादम् पणिमिनो*
+
+यदि हम उन (अहंकारी) राजाओं के बारे में बात करने बैठें जो भगवद्-अनुभव (भगवान की भक्ति) को छोड़कर मृत्यु को प्राप्त हुए, तो उनकी संख्या समुद्र के तटों पर स्थित रेत के अनगिनत बारीक कणों से भी अधिक है, जिन्होंने कई युगों तक इस संसार पर राज किया और अंततः मिट गए। वे इस प्रकार नष्ट हो जाते हैं कि उनके महलों और उनके आस-पास के परिवेश में कोई अंतर नहीं रह जाता \[सब कुछ समतल और मिट्टी में मिल जाता है\] और हमने उनका कोई नामो-निशान बाकी बचा नहीं देखा है। इसलिए, आप सभी ताड़ के पेड़ जैसे मोटे और गोल पैरों वाले उस मतवाले हाथी \[कुवलयापीड़\] के वधकर्ता कृष्ण के दिव्य चरणों की वंदना करें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। अवमाऩप्पडुवदु मट्टुम् इल्लामल् आयुळुम् निलैनिल्लाददागैयाल् विरोदिगळैप् पोक्कुम् कण्णऩ् तिरुवडिगळै वणङ्गुङ्गळ् ऎऩ्गिऱार्।
+
+*निऩैप्पाऩ् पुगिऩ् कडल् ऎक्कलिऩ् नुण् मणलिल् पलर्*  
+*ऎऩैत्तोरुगङ्गळुम् इव्वुलगाण्डु कऴिन्दवर्*  
+*मऩैप्पाल् मरुङ्गऱ माय्दल् अल्लाल् मऱ्ऱुक् कण्डिलम्*  
+*पऩैत्ताळ् मदगळिऱट्टवऩ् पादम् पणिमिऩो*
+
+आराय मुयऩ्ऱाल् पल युगङ्गळुम् इन्द उलगत्तै आण्डु कऴिन्दुबोऩवर्गळ् कडलिल् उरुवागिय मेडुगळिल् इरुक्कुम् मिग नुण्णिय मणलैविड मिगुदियाऩवर्। तङ्गळिऩ् वीट्टिऩ् पगुदिगळुक्कुम् अदऩ् सुऱ्ऱुप्पुऱङ्गळुक्कुम् वित्यासम् तॆरियादबडि अऴिवदैत् तविर वेऱु निलैयैप् पार्त्तदिल्लै। आदलाल् पऩैबोले परुत्त अडिप्परप्पैयुडैय याऩैयै अऴित्तवऩाऩ कण्णऩिऩ् तिरुवडिगळै वणङ्गुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+४.पासुरम्-ई पासुरदल्लि आऴ्वार्, जीवन स्वल्प काल मत्तु तात्कालिकवागिरुवुदरिंद, तडॆगळन्नु निवारिसुव श्री कृष्णन दैविक पादगळन्नु ध्यानिसी ऎंदु हेळुत्तारॆ.
+
+निनैप्पान् पुगिन् कडल् ऎक्कलिन् नुण् मणलिल् पलर्  
+ऎनैत्तोरुगन्गळुन् इव्वुलगांडु कऴन्दवर्  
+मनैप्पाल् मरुंगर माय्दल् अल्लाल् मट्ट्रु कंडिलम्  
+पनैत्ताळ् मद कळिऱट्टवन् पादम् पणिमिनो॥
+
+(भगवदनुभववन्नु बिट्टुकॊट्टु मरण हॊंदिद )राजर बग्गॆ मातनाडबेकॆंदरॆ, समुद्रद मरळिन दिब्बॆगळल्लिरुव हलवारु मरळु कणगळिगिंत हॆच्चु संख्यॆ! अनेक युगगळल्लि भारि संख्यॆय जन निधनरादरु. अवरॆल्लरू याव रीति नाशवादरॆंदरॆ, अवर गृहक्कू, अदक्कॆ हॊरगिरुव भूमिगू व्यत्यासविल्लदिरुव हागॆ ( ऎल्लवू चप्पटॆयाद हागॆ) आदरु. नावु अवर याव उळिकॆयन्नुू कंडिल्ल. आदुदरिंद, नीवॆल्लरू, ताळॆ मरदंतॆ दुंडाद पादगळन्नु हॊंदिद, ( कुवलयापीडम्) मतिगॆट्ट आनॆयन्नु नाशमाडिद श्री कृष्णन दैविक पादगळन्नु पूजिसि!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-**  “आयुषु कूडा अल्पमैनदि काबट्टि, मी अड्डंकुलनु तॊलगिंचे कृष्णुडि दिव्य चरणालनु आराधिंचंडि” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+निवैप्पान् पुगिल्‌ कडल्‌ ऎक्कलिन् नुण्मणलिन् पलर्‌  
+ऎनैत्तोर्‌ उगंगळुं इव्वुलगांडु कळिंदवर्  
+मनैप्पाल्‌ मरुंगऱ माय् तलल्लाल्‌ मऱ्ऱुक्कंडिलं  
+पनै त्ताळ्‌ मद गळिऱट्टवन्  पादं पणिमिनो
+
+‌भगवत् अनुभवं लेकुंडा मरणिंचिन राजुल गुरिंचि चॆप्पडानिकि बयलुदेरिनट्लयिते अनेक युगालुगा मरणिंचिन वारि संख्य समुद्रंलो इसुक दिनुसुल कन्ना पॆद्ददौतुंदि; वाळ्ळ कोट भवनालकु यडारिकि मध्य व्यत्यासं लेनंत रीतिलो अवि नाशनमै पोयि, गुर्तुपट्टलेनंत नेलमट्टमै उन्नायि. काबट्टि, ताटि चॆट्टु वले गुंड्रंगा पादालु उन्न मत्त गजान्नि \[कुवलयापीडं\] वधिंचिन कृष्णुनि दिव्य पादालनु मीरंदरू आराधिंचंडि.
+</details>
 </details>
 </details>

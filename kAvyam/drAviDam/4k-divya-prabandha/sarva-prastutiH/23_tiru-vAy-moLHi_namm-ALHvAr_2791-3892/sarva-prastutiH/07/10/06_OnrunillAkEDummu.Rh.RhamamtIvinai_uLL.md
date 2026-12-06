@@ -1,7 +1,6 @@
 +++
 title = "०६ ऒन्रुनिल्लाकॆडुम्मुऱ्ऱमम्तीविनै उळ्ळित्तॊळुमिन्तॊण्डीर्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५७ - ०६</summary>
 
 ऒन्रुनिल्लाकॆडुम्मुऱ्ऱमम्तीविनै उळ्ळित्तॊळुमिन्तॊण्डीर्\!  
@@ -179,5 +178,141 @@ And is in my mind firm, for me always to contemplate.
 \(i\) The Āḻvār beckons the Lord’s votaries to just meditate on holy Tiruvāṟaṉviḷai to get all their ills and evils eradicated, *in totto*. We can, at best, wipe off only an infinitesimal fraction of our sins, through our own efforts, but the Lord’: grace will wipe them off in full.
 
 \(ii\) Uruppiṇi (Rukmiṇi), an incarnation of Māhalakṣmī, was the only daughter of Bhīṣmaka, king of Kuṇṭinam. She had five brothers. When she came of marriagable age, Śrī Kṛṣṇa went and sought out her hand but her brother Rukmaṇ opposed it. Intending that she should be married to Śiśupāla, he arranged for her Svayamvara, when several kings would assemble, from whom the bride could choose the one most eligible. But Rukmiṇi was so resolute that she would marry none but Kṛṣṇa and emboldened by this determination, she even sent a secret epistle to Kṛṣṇa, inviting him to come down at the appropriate moment and take her away some how, from those devils. Śrī Kṛṣṇa accordingly got hold of Rukmiṇi at the crucial moment, and drove her away openly. Śiśupāla and other kings, mustered by Rukman, who encountered Śrī Kṛṣṇa, were beaten off. The infuriated Rukmaṇ, however, pounced upon Kṛṣṇa, bent upon slaying Him and his life was spared by the Lord, at the special request of Rukimiṇi and, poor fellow, he was let off with mere disfigurement. (Śrīmad Bhāgavatam)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh those who desire for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)! You think about thiruvARanviLai and reach it, to eliminate all your sorrows”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRu – that day (when SiSupAla gathered the army to marry rukmiNi)  
+angu – when chased
+
+(rukma)  
+amar – in war  
+venRu – defeated  
+nangai – complete in enjoyability  
+uruppiNi – rukmiNi’s  
+aNi – decorated  
+nedu – very enjoyable  
+thOL – divine shoulders  
+puNarndhAn – one who embraced (as said in “*bharthAram parishasvajE*“)
+
+(this incident)  
+enRum – always  
+eppOdhum – without a break even for a moment  
+en nenjam – my heart  
+thudhippa – (enjoy and) to praise  
+uLLE – inside me  
+irukkinRa – present  
+pirAn – great benefactor  
+ninRa – mercifully standing (to be enjoyed by everyone)  
+aNi – beautiful  
+thiruvARanviLai – thiruvARanviLai  
+ennum – well known as  
+nIL nagaram adhu – the great city  
+thoNdIr – you who have desire to enjoy  
+uLLi – meditate  
+thozhumin – worship;  
+thI – cruel  
+vinai – sins  
+onRum – all  
+nillA – being shaken (to not remain)  
+muRRavum – fully  
+kedum – will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) embraced the decorated, very enjoyable, divine shoulders of rukmiNi who is complete in enjoyability, after defeating rukma in the war, on that day when he chased emperumAn. Such great benefactor is always inside me to be praised by my heart without a break even for a moment; you who have the desire to enjoy him, who is mercifully standing in the great city which is well known as beautiful thiruvARanviLai, meditate and worship him; all your sins will be shaken up and be fully destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *onRu nillA kedum muRRavum thIvinai* – Only when the individual tries
+  to eliminate his sins, it will go slowly like the dirt from a new
+  cloth; but
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is sarvaSaktha (omnipotent) eliminates them, they will go without a
+  trace. \[vishNu dharmam 78th SlOkam is explained\] *mEru
+  mantharamAthrOpi* – the sins which are as heavy as mEru mountain and
+  manthara mountain placed on top of each other; as a disease will be
+  cured certainly when the physician treats it, the sins which were
+  addressed by emperumAn who is said in periyAzhwAr thirumozhi 5.3.6
+  “*maruththuvanAy ninRa mAmaNivaNNan*” (emperumAn who is like a doctor,
+  with beautiful gemstone like complexion). He said in SrI bhagavath
+  gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free you from
+  all sorrows). It is said in chAndhOgya upanishath 5.24 “*sarva
+  pApmAna: pradhUyanthE*” (All sins are destroyed). Whatever is said for
+  him applies to his abode as well \[Quoted pramANams highlight that
+  emperumAn eliminates the sins. But here it is said that the divine
+  abode itself will eliminate the sins. So, this implies that when
+  AzhwAr talks about the divine abode of emperumAn, it is in context of
+  emperumAn and his full paraphernalia\].
+- *uLLith thozhumin thoNdIr* – Oh those who are interested in bhagavath
+  vishayam! Think about the abode and reach there.
+- *anRu …* – He is the one who appears to fulfil the desires of those
+  who desire for anything!
+- *anRu* – When SiSupAla was actively participating in the svayamvara
+  (rukmiNi’s selection of her groom).
+- *angu* – He was eager, but rukmiNi was thinking “would the real owner
+  not come and accept me”, he appeared there as he appeared from the
+  pillar \[as narasimha\].
+- *amar venRu* – Accepting arrows in his chest, for her.
+- *uruppiNi nangai* – She was so complete in all qualities, that one
+  would not hesitate to do anything for her.
+- *aNi …* – One who embraced the most enjoyable shoulders of rukmiNi
+  which were like ornaments for themselves.
+- *enRum …* – AzhwAr’s heart is fully thinking about the auspicious
+  qualities of rukmiNip pirAtti. The benefactor who is in my heart, to
+  be praised by my heart always in all situations.
+- *ninRa …* – Oh devotees! worship the great city, the beautiful
+  thiruvARanviLai, where one can see and enjoy
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  remain fearless thinking “he is there for us”, unlike the antharyAmi
+  (indwelling super soul) state where he is shining in the heart yet
+  invisible. If he is yearning to serve emperumAn, why is he instructing
+  others saying “uLLith thozhumin”? For AzhwAr, his own experience will
+  always be mixed with instructions to others; \[but can he not just
+  interact with his own heart as said in the first pAsuram of
+  thiruvAimozhi?\] there is no difference between his interactions with
+  his heart and his calling out for the devotees.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ मिन्निडैय मडवार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३५४ - ०१</summary>
 
 मिऩ्ऩिडै मडवार्गळ् निऩ्ऩरुळ् सूडुवार मुऩ्पुना ऩतञ्जुवऩ्,  
@@ -222,5 +221,251 @@ And go anywhere You like but leave my playthings here, all right.
 ता॥ मिञ्चिन हागॆ हॊळॆयुव मध्यवुळ्ळ निन्न कृपॆगॆ पात्रराद जनर मुन्दुगडॆ नानु निन्न ई दुश्चरितवन्नु हेळलु भयपडु तेनॆ. लङ्कापुरीनाशकनाद मायाचेष्टितने ! अदॆल्ला (नीनु माडिद कृत्य वॆल्ला) निन्न स्वार्थ परत्ववॆन्दे नानु तिळिदिरुवॆनु, इन्नु मेलॆ अदन्नॆल्ला हेळि एनुफल? नानु एनु माडबल्लॆनु? नन्नन्तह अनेक स्त्री जनरॊडनॆ भोगिसुव भाग्यदिन्द परिपूर्णनादवने ! नीनु नन्न चॆण्डन्नू कूलन्नू तन्दुकॊट्टु निन्न प्रियॆगळ कडॆगॆ होगु ऎन्दु प्रणयरोषदिन्द नायकियु हेळुत्ताळॆ. (मेलिन श्लोकदल्लि अक्षा'-ऎम्ब पदवु, कल् ऎम्बुदक्कॆ प्रतियागि प्रयोगिसल्पट्टिदॆ.) 
 द्वितीय दशक, 
 15
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+First pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) delayed his arrival not because he can live without [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/); he arrived quickly, picked up the ball and anklet, stood there being grateful for finding a rare treasure and manifested all the love he has towards her on them. Seeing his emotions, parAnguSa nAyaki thinks “he is not doing this for us; he is doing all this thinking that these are the possessions of those he united and separated; why should I not talk to him?” and says “Come on!  These are not owned by those who you think about; they belong to us who are discarded by you; you return these to us and go to them”. He says “OK! I shall do it”. He said “it appears that a cloud \[ [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s beautiful upper body\] is held by a lightning \[her slim waist\]”, and parAnguSa nAyaki and friends said “*minnidai madavArgaL*” \[reminding emperumAn about the other damsels\]. Considering him to be going towards those damsels and saying these things in between to them which is temporary, they said “If you spent too much time for us who don’t like you, those many damsels who like you will torment you greatly. What is their nature? What amazing qualities they have in their physical body and soul!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(that which attracts you towards them)  
+min – slim like a lightning  
+idai – due to having waist, not having any shortcoming in beautiful form  
+madavArgaL – having humility etc which are qualities of the soul
+
+(while having these, unlike me)  
+nin – your  
+aruL – mercy  
+sUduvAr – having acquired, them  
+munbu – in presence  
+nAn – I who know your actions towards them  
+adhu – about this act of yours which will make them shy away from you to weaken you  
+anjuvan – I fear;  
+man udai ilangai arN kAyndha – For us, is there any one other than you!
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Haven’t you heard about my previous incarnation where I was an EkadhAra vrathan (married and committed to only one wife) and I had eliminated the hurdles \[of the devotees\].  
+mAyavanE –  Oh such emperumAn who is having the mischievous form to deceive the young girls and captivate them!
+
+(adhu – that)  
+unnudaiya –  your  
+suNdAyam – selfish nature  
+nAn – I who know your thoughts, unlike others  
+aRivan – know;
+
+(like lying to an ignorant girl)  
+ini – now  
+adhu – that  
+koNdu – with  
+seyvadhu – to do  
+en – is there anything?  
+nambI –  Only I am missing \[he is known to have 16100 wives as said in “*padhinArAm Ayiravar dhEvimAr*“, you should go there, so that they don’t hate me)
+
+while going there,  
+ennudaiya – considered to be owned and possessed by me,  
+pandhum – ball  
+kazhalum – anklet  
+thandhu – give  
+pOgu – go.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Damsels have lightning like slim waist and hence do not have any shortcoming in beautiful form, and humility etc which are qualities of the soul, and have acquired your mercy. I who know your actions towards them, in their presence, fear about this act of yours which will make them shy away from you, to weaken you. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Haven’t you heard about my previous incarnation where I was an EkadhAra vrathan (married and committed to only one wife) and I had eliminated the hurdles \[of the devotees\]?” Oh such emperumAn who is having the mischievous form to deceive the young girls and captivate them! Unlike others, I know your thoughts, know your selfish nature. Is there anything to do now with that? While only I am missing \[in the group of persons protected by you\], return the ball and anklet which are considered to be owned and possessed by me, and go. She thought “he will give up the possessions of those who claim ownership”; but emperumAn thought “her facing off is due to her overwhelming love, so whatever is related to her, is desirable for me”. Ball is made of red, black and white threads \[prakruthi which is made of three qualities – rajO, thamO and sathva guNam\], and anklet has five metal pearls in it \[indicating the five senses\]. He liked them desiring to take ownership of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s body which is made of the three qualities and the five senses; she asked him to return the same indicating that if she does not attain him, she will remain with the previous body and senses \[in this material realm\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *minnidai* – Sample for all other qualities of their physical form.
+- *madavArgaL* – This is a sample for the virtues of the soul such as
+  nANam (shyness), madam (humility), achcham (fear) and payirppu
+  (modesty). By the plural in madavAr – his non-commitment to a single
+  woman is highlighted. They make you bewildered and confuse us with
+  them. She is assuming their beauty by his anguish. Oh my bad! Who made
+  you torment thinking about their waist?
+- *minnidai madavArgaL* – How amazing that
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is praising
+  the virtues of the physical form and the soul of those who are related
+  to him as SubhASrayam (auspicious target)! Though she is having
+  romantic anger externally, internally she is happy for him only. Even
+  if one thinks [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is having
+  hatred in her heart, she can only speak the truth \[about those
+  damsels who are dear to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\];
+  even while speaking out of hatred, sUrpaNakA could only say as in SrI
+  rAmAyaNam AraNya kANdam 19.14 “*tharuNau rUpa sampannau*” (youthful,
+  well grown).
+- *minnidai madavArgaL* – They (parAnguSa nAyaki and friends) very well
+  know, when emperumAn comes to them, he says “what a beautiful waist!
+  what wonderful qualities you have!” and becomes engrossed in these
+  aspects; so they think “even when he goes to these other damsels, he
+  would tell them the same”. Otherwise, she has not seen the others
+  \[so, she is saying based on assumption\].
+
+When asked “are there those who are like this?”, she says
+
+- *nin aruL sUduvAr* – Those who are target of your mercy. At this
+  stage, it is apt for her to say “those who are qualified \[greatly
+  fortunate\] to place their feet on your head”; but she would not say
+  that; because that will give him further opportunity; that is, he will
+  take her feet and place them on his head. She who is not even
+  manifesting their relationship \[due to anger\], would not say that.
+  Since it is a union out of attachment \[of [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
+  their thoughts too arise out of emperumAn’s desire and since there is
+  no explicit question from emperumAn, we have to assume that emperumAn
+  raised a question.
+
+\[emperumAn asks\] Alright! But they are not here \[why are you speaking about them\]!
+
+- *munbu* – You treat us like them. She is telling “we are not different
+  from them”. While she should have said “Whatever they have, I have
+  them too”, why is she talking about others?
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is waiting to develop the conversation, will not stop with one
+  statement then; he sustains himself by engaging them in conversation.
+- *munbu* – \[in front of them\] whatever you do cannot be concealed. We
+  know whatever you did there; similarly whatever you do here will also
+  be known to them. See, for them, there is no external seeking out,
+  like you are doing. Don’t think about them like yourself. Those who
+  united with you and separated from you, will constantly have your
+  image in front of them; they remain as said in periya thiruvandhAdhi
+  50 “*pirindhonRu nOkkAdhu thammudaiya pinnE thirindhuzhalum
+  sindhanaiyAr*” (those who are constantly thinking about you and not
+  looking at anything else after getting separated from you). Since they
+  have nothing else to think about, you are their only focus.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “So what, when you say that you have no relationship with me, how does it bother you?”.
+
+- *nAn adhu anjuvan* – We are not like you. If you spend a little extra
+  time here and get delayed there, and if they face off from you even
+  for a fraction of a moment, you will be anguished and suffer; I cannot
+  bear that; only you can separate after uniting and can see others
+  suffer; we cannot bear the suffering of others \[emperumAn\]. Though
+  we say that we are not related to you, we cannot bear your suffering;
+  when some one falls into a well and cries out for help, should we be
+  related to them to feel sorry for them? She is saying that she cannot
+  tolerate emperumAn’s suffering in facing off with the other damsels.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “I cannot survive without you even for a fraction of a moment; why are you portraying me as a liar and an outsider and speaking like this?”.
+
+- *man udai ilangai araN kAyndha mAyavanE* – She asked “Why! Are you not
+  a liar?”. He asked “With those who engaged with me, whom did I lie
+  to?”; she asked “who did you ever remain truthful to?”; he replied
+  “why are you saying like this? As said in nAchchiyAr thirumozhi 11.7
+  ‘*uNNAdhu uRangAdhu oru kadalai UdaRuththu’* (Without eating and
+  sleeping, cutting through the sea), I remained an Eka dhAra vratha
+  (committed to one wife) and suffered; were they all false?”. She
+  replied “Did you do it with full-heart? Did you not do it thinking ‘if
+  I don’t even protect my wife, all other women cannot be captured by me
+  as a group’? Was that not a trick to capture the helpless women?”.
+- *man udai ilangai araN kAyndha * – Destroyed the town of the crook,
+  where the town by nature instills valour in the citizens – destroying
+  those who lived there; moreover, it is the town which was protected by
+  rAvaNa like a lion’s den as said in SrI rAmAyaNam sundhara kANdam 1.39
+  “*lankAm rAvaNa pAlithAm*” (lankA which is protected by rAvaNa) –
+  destroyed such town.
+- *man udai* – having mannan (king).
+- *mAyavan* – One who is having mischievous activities.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “Alright! You have atleast highlighted one of my truthful acts; will I not repeat the same here to have further goals fulfilled?”, she replied
+
+- *unnudaiya suNdAyam nAn aRivan* – You only remain truthful towards
+  those other damsels who are truthful to you; I know all your actions
+  from the beginning; it is sIthAp pirAtti, the divine daughter of king
+  janaka who remains “whatever you do is truthful”; I know your
+  mischievous activities.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “How does it matter whether you know about my mischievous acts or not; my task \[of talking to you\] is accomplished”.
+
+- *ini adhu koNdu seyvadhu en* – He said “My task is accomplished”; she
+  replied “there is no benefit of such accomplishment” \[he says “I have
+  made you talk to me”; she says “there is nothing more happening beyond
+  the talk”\].
+- *ennudaiya pandhum kazhalum* – He greatly cherished the ball and the
+  anklet which were touched by her. She said “My bad! What are you doing
+  to those ball and anklet, which should be done elsewhere?  They do not
+  belong to those who you think; they are mine”. He said “That is true”;
+  that is what he desires too. As said in mahAbhAratham udhyOga parvam
+  “*yasyaithE thasya thadhdhanam*” (to the one who owns a person, his
+  property also belongs to the same owner), everything else will become
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  possession subsequently. Now, in the pravESam (introduction of this
+  decad), there was a passage about [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) wanting to
+  finish herself; that is seen in this word “*ennudaiya*” (mine). In his
+  presence, there is nothing more devastating than claiming ownership
+  \[of his properties\]; it is said in SrI pAncharAthram
+  “*dhvayaksharasthu bhavEn mruthyu:*” (the two syllable word, mama
+  (mine) leads to death). For [SrI bhagavath gIthA
+  1.1](http://githa.koyil.org/index.php/1-1/) “*mAmakA pANdavaS chaiva*”
+  (my sons and pANdu’s sons), siRiyAththAn’s explanation – He
+  differentiated between his own sons and pANdu’s sons. That led to
+  total devastation. This principle is not just philosophical, but even
+  applicable between lovers; while in union, one should not say “this is
+  mine, this is yours”, which will lead to break in relationships.
+- *ennudaiya pandhum kazhalum* – As said in “*AthmathyEvathu
+  gruhNIyAth*” (one should meditate on paramAthmA considering him as
+  self), during meditation upon brahmam, there is so much proximity that
+  jIvAthmA and paramAthmA appear to be one. When one’s knowledge expands
+  fully, there is no difference between saying “*nAn*” (I) or “*adiyEn*”
+  (humble I – servitor).
+- *thandhu pOgu nambI* – You are delaying here; they would start
+  disliking you without understanding the reason; you better go before
+  that.
+- *nambI* – You are not familiar to me and you also remain a leader; so
+  you better go there quickly. periya mudhaliyAr (ALavandhAr) explains
+  “It has been so long since they had been together which makes her say
+  like this \[that she does not even remember him\]”. She said
+  “*ennudaiya pandhum kazhalum*” to make him drop them. And she said
+  “*thandhu pOgu*” to indicate that she can survive only with those
+  objects that are liked by him.
+- *nambI* – As said in SrIvishNu purANam 5.31.17 “*shOdaSasthrI
+  sahasrANi*” (krishNa is married to sixteen thousand one hundred
+  women), wherever you go, there is no lack of enjoyment for you, but we
+  won’t have you; now, we have to survive by keeping the objects which
+  were touched by you; hence, you give them to us and leave. Like those
+  who say “preserve my life and go”. Knowing well that he will not leave
+  them and go, she says “give them and go” since she knows the inner
+  heart of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+</details>
 </details>
 </details>

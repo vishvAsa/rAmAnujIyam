@@ -1,7 +1,6 @@
 +++
 title = "०५ शोदियाहि ऎल्लावुलहुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३९ - ०५</summary>
 
 सोदि यागियॆल् लावुल कुम्दॊऴुम्,  
@@ -213,5 +212,225 @@ The Āḻvār says that he cannot circumscribe the glory of the Lord by telling 
 \(ii\) *The Immaculate Lord*
 
 The Lord is the repository of all auspicious qualities and is blemishless. He could be free from blemishes only when He makes Himself accessible to the lowliest of the lowly. In His search for one such, He couldn’t get at any one worse than Āḻvār unto whom He has extended His grace despite all his drawbacks. And now, He keeps standing at Tiruvēṅkaṭam, ever on the look-out for one even more heinous than the Āḻvār, to shed His grace upon. It is this greatness of the Lord that the Āḻvār extols in this Song with characteristic humility.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For thiruvEnkatamudaiyAn’s nature, is accepting me such a great quality?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is he just SeelavAn (simple, one with good qualities)? For such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is also perfectly enjoyable in addition to being simple, is praising him as sarvESvaran (lord of all) adding to his glories?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. Previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said – For one who gave himself to me, is hailing him as one who gave himself to nithyasUris, adding to his glories?; Is hailing him for giving himself to me adding to his glories, if he has searched and helped those who are even lower than me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vEdhiyar – vaidhika’s \[those who go by the vEdhas andn SAsthras\]  
+muzhu vEdhaththu – in all of vEdhams  
+amudhaththai – (As revealed in thaiththiriya upanishath as “*AnandhO brahma*” (supreme brahmam is bliss), “*rasO vai sa:*” (he is the source of all tastes)) having greatly enjoyable aspects  
+thIdhu – defect (of bestowing the sweetness based on the qualification of the enjoyer)  
+il – not having  
+sIr – having auspicious qualities (of giving joy to lowly forest, monkeys, hunters etc)  
+thiruvEnkataththAnai – thiruvEnkatamudaiyAn  
+sOdhiyAgi – being the one with a radiant form  
+ellA ulagum – everyone (without any discrimination in greatness etc)  
+thozhum – being approached  
+Adhi – being the cause of everything  
+mUrththi – sarvESvaran (supreme lord)  
+enRAl – if we said so  
+aLavAgumO – is there any greatness?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If thiruvEnkatamudaiyAn who is (as revealed in thaiththiriya upanishath as “*AnandhO brahma*” (supreme brahmam is bliss), “*rasO vai sa:*” (he is filled with all tastes)) having greatly enjoyable aspects as highlighted in vaidhika’s all of vEdhams, not having the defect (of bestowing the sweetness based on the qualification of the enjoyer) and having auspicious qualities (of giving joy to lowly forest, monkeys, hunters etc), is hailed as sarvESvaran with a radiant form, being the cause of everything and presents himself to be worshipped by everyone (without any discrimination in greatness etc), is there any greatness in that? Implies that – his supremacy and being the shelter for everyone is no match for his simplicity and sweetness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sOdhiyAgi* – Having a divine form that is infinitely radiant. While
+  his divine form is glorified as in nArAyaNa sUktham
+  “*neelathOyadhamadhyasthA*” (Like a bright lightning in a dark cloud),
+  he is also said as “*pIthAbhA*” (like the radiance of molten gold).
+  His pleasant form is subdued by his radiance and his radiance is
+  contained in his pleasant form too. This implies that both aspects are
+  together and both need nothing more (either one is sufficient) to
+  bring out his glories. He is also explained in SrIvishNu purANam
+  1.9.63 as “*thEjasAm rAsimUrjitham*” (one who shines like collection
+  of radiant rays and who has the valour to demolish his enemies).
+- *ellA ulagum thozhum Adhi mUrththi enRAl aLavAgumO* – Previously,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) first said
+  “*eNNil thol pugazh vAnavar Isan*” and repeated the same in “*Isan
+  vAnavarkku enban*“. Is he doing the same here? No. Here he is
+  explaining
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  greatness by arthApaththi (inference from circumstances). How so?
+  Before, he said “*nIsanEn niRai onRum ilEn*” (I am downtrodden and
+  have no good qualities). He identified himself as the lowest of all.
+  When he himself worshipped, it means that everyone (who is lowly) in
+  all worlds have also worshipped. When one says “the top most step in a
+  tank is now submerged into the water”, it implies that the lower steps
+  are submerged and need not be explicitly stated.
+- *thozhum* – Even those who vowed not to worship krishNa, worshipped
+  him as soon as they saw him as seen in mahAbhAratham sabhA parvam 75
+  “*yadhArham kESavE vruththimavaSA: prathibEdhirE*” (with great
+  enchantment towards kESava, they performed obeisances etc).
+- *Adhi mUrththi* – On being told “*brahma jigyAsyam*” (Know brahmA),
+  when asked what is the identity of brahmam, being the cause etc of
+  universe is highlighted as the identity. kAraNa vAkyams (those phrases
+  in vEdham etc that identify the root cause of everything) are
+  explained through thaiththirya upanishath bruguvalli “*yathO vA imAni
+  bhUthAni jAyanthE … thadhvijigyAsasva thadhbrahma*” (From which, the
+  universe is created, on which, the universe is sustained, in which the
+  universe dissolves, that is to be known and that is brahma). When
+  asked “Which entity should be approached?”, it is said as in
+  chAndhOgya upanishath “*kAraNam thu dhyEya:*” (the object of
+  meditation is that which is the cause of everything) and as in
+  SvEthASvathAra upanishath “*yO brahmANam vithadhAthi pUrvam ..
+  mumukshurvai SaraNam aham prapadhyE*” (That SrIman nArAyaNan who
+  blessed brahmA with all the knowledge during creation … I am
+  surrendering unto that brahmam). Similarly,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) also is
+  saying “*ellA ulagum thozhum*” (that which is worshipped by all) and
+  “*Adhi mUrththi*” (one who is to be surrendered) in the same manner
+  \[as in upanishaths\]. Even to explain that there is nothing matching
+  brahmam’s greatness, we need to do it using vEdham as said in
+  thaiththiriya upanishath “*yathO vAchO nivarthanthE*” (the words
+  returned (being unable to glorify
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  fully).
+- *vEdhiyar muzhu vEdhaththu amudhaththai* – Having unlimited sweetness
+  as glorified in all vEdhams of brAhmaNas as explained in yajushi “*sA
+  hi SrIramruthA sadhAm*” (For the scholars/elders, this vEdham is the
+  eternal wealth), \[brAhmaNas\] who are the givers of vEdham, As said
+  in kata upanishath 1.2.15 “*sarvE vEdhA yathpadhamAmananthi*” (that
+  goal which is explained by all vEdhams), thaiththirya “*sarvE vEdhA:
+  yathraikam bhavanthi*”  (that vEdham which subsides in brahmam), SrI
+  bhagavath gIthA 15.15 “*vEdhaiScha sarvair ahamEva vEdhya:*” (All
+  vEdhams reveal me only),
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is glorified in all vEdhams as having the quality of “bliss”. He
+  is also glorified in thaiththiriya upanishath as “*AnandhO brahma*”
+  (supreme brahmam is bliss), “*rasO vai sa:*” (he is filled with all
+  tastes).
+- *thIdhil sIrth thiruvEnkaththAnaiyE* – thIdhu – defects. il – absence.
+  Having auspicious qualities which have no defects. While pursuing
+  individuals, absence of defect means not choosing as in “this person
+  is OK. this person is not” and so on. What is greater in this
+  “*thIdhil sIr*” that is more than “*ellA ulagum thozhum Adhi mUrththi
+  ennum aLavAgumO?*“. Previously we saw “*enkaN pAsam vaiththa*”
+  (placing your attachment in such lowly me) as greater than “*Isan
+  vAnavrkku enban*” (the leader of nithyasUris). Similarly, the
+  greatness of “*thIdhil sIrth”* more than “*ellA ulagum thozhum*” is –
+  pursuing/accepting me is not such a great aspect while he searched for
+  the most downtrodden persons and not found one. He is such that, he
+  would do hunger-fast and wait for such downtrodden persons as
+  explained in SrI rAmAyaNam ayOdhyA kANdam 59.3 “… *ASayA yadhi vA
+  rAma: …*” (I was waiting here (banks of gangA) with guhap perumAL
+  thinking that perumAL (SrI rAma) would call him some day). After
+  accepting [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  who said “*nIsanEn niRai onRum ilEn*“,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  looking for even more downtrodden persons and since he has not found
+  them, he is just waiting. For one who is protecting, if he gets the
+  protected entity and becomes satisfied immediately, it is a defect
+  \[he should wait and care for him instead\]. This is explained in
+  “…*santhushta: kshathriyas thadhA…*” (A brAhmaNa would become lost if
+  he is not satisfied with what he gets. On the other hand, if a
+  kshathriya becomes satisfied with what he gets, he will become lost
+  \[kshathriya should constantly strive for more\]). The defect in
+  quality is to discriminate between those who surrender.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is he just SeelavAn (simple, one with good qualities)? For such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is also perfectly enjoyable in addition to being simple, is praising him as sarvESvaran (lord of all) adding to his glories?”
+
+*sOdhiyAgi ellA ulagum thozhum*  
+*Adhi mUrththi enRAl aLavAgumO*  
+*vEdhiyar muzhu vEdhaththamudhaththaith*  
+*thIdhil sIrth thiruvEngadaththAnaiyE*
+
+If thiruvEngadamudaiyAn who is (as revealed in thaiththiriya upanishath as “*AnandhO brahma*” (supreme brahmam is bliss), “*rasO vai sa:*” (he is filled with all tastes)) having greatly enjoyable aspects as highlighted in vaidhika’s all of vEdhams, not having the defect (of bestowing the sweetness based on the qualification of the enjoyer) and having auspicious qualities (of giving joy to lowly forest, monkeys, hunters etc), is hailed as sarvESvaran with a radiant form, being the cause of everything and presents himself to be worshipped by everyone (without any discrimination in greatness etc), is there any greatness in that? Implies that – his supremacy and being the shelter for everyone is no match for his simplicity and sweetness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पाँचवा पासुरं : “क्या सौलभ्यता मे ही वें सीमित हैं ? “आळ्वार विचार करतें हैं कि एम्पेरुमान, जो सरल होने के बावजूद अत्यंत प्रीतिमय भी हों, उन्हें सर्वेश्वर कह पुकारने पर क्या उनका गौरव बढ़ता है ? 
+
+*सोदियागि एल्ला उलगुम तोळुं *  
+*आदि मूर्ति एन्* राल *अळवागुमो *  
+*वेदियर मुळु वेदत्तमुदत्तै *  
+*तीदिल सीर तिरुवेंगडत्तानैये*
+
+तिरुवेंगडमुडैयान (तैत्तिरिय उपनिषद् मे “आनन्दो ब्रह्मा” एवं “रसो वै स:” बताये जाने वाले) ऐसे अत्यंत सुखदायक एवं विशेष गुणों वाले स्वामी हैं। ऐसे वैदिकों द्वारा सभी वेदों मे दर्शाया गया है। उनकी मधुरता कभी भी जीवों की योग्यता पर आधारित या उससे सीमित नहीं है। वें सबको सुखमय अनुभव प्रदान करतें हैं और दीप्तिमान हैं। क्या सभी का मूल कारण होने के कारण सभी के पूजनीय होना बड़ी बात है ? आळ्वार विचार करते हुए इस पासुरं मे दर्शा रहें हैं की तिरुवेंगडमुडैयान के मधुरता एवं सरलता जैसे गुणों की तुलना मे उनका सर्व रक्षक और सभी का स्वामी होना भी पीछे छूट जाते हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। ऎळिमैयै उडैयवऩ् ऎऩ्ऱु मट्टुमो अवऩ् पॆरुमै? ऎळिमैयुडऩ् मिगवुम् इऩिमैयाऩवऩुक्कु सर्वेच्वरऩ् ऎऩ्बदऩाल् ऒरु पॆरुमैयो ऎऩ्गिऱार्।
+
+*सोदियागि ऎल्ला उलगुम् तॊऴुम्*  
+*आदि मूर्त्ति ऎऩ्ऱाल् अळवागुमो*  
+*वेदियर् मुऴु वेदत्तमुदत्तैत्*  
+*तीदिल् सीर्त् तिरुवेङ्गडत्ताऩैये*
+
+वैदिगर्गळुडैय ऎल्ला वेदङ्गळिलुम् कॊण्डाडप्पट्टबडि मिगवुम् इऩिमैयै उडैयवऩाय् आळ्बार्त्तु अऩुबवम् कॊडुक्कुम् तीमै इल्लाद ऎल्लारुक्कुम् अऩुबवत्तैक् कॊडुक्कुम् कुणत्तै उडैयवऩाऩ  ऒळिविडुम् तिरुवेङ्गडमुडैयाऩैक् कॊण्डु ऎल्लारुम् तॊऴुम्बडि ऎल्लारुक्कुम् कारणऩाऩ सर्वेच्वरऩ् ऎऩ्ऱाल् अदु ऒरु पॆरुमैयो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ५-  
+ऎंपॆरुमानरु शीलवान् मात्रवे? (सरळ स्वभाव मत्तु दिव्य गुणवुळ्ळवनु). अल्लदे, ऎंपॆरुमानरु सरळ स्वभावदॊंदिगॆ, सर्वेश्वरनागि आनंदिसल्पडुववनु ऎंदरॆ अदु अवन महिमॆय जॊतॆगॆ इन्नू हॆच्चुवुदे?
+
+सोदियागि ऎल्ला वुलगुम् तॊऴुम्  
+आदिमूर्त्ति ऎन्राल् अळवागुमो  
+वेदियर् मुऴु वेदत्तु अमुदत्तै  
+तीदिल् सीर् त्तिरुवेंगडत्तानैये॥
+
+तैत्तिरिय उपनिशत्तिनल्लि वर्णिसिरुव हागॆ आनंदोब्रह्म (सर्वोच्च ब्रह्मनॆंदरॆ अदु परमानंद-bliss) रसो वै सः (ऎल्ला रुचिगळिंद भरितनादवनु), अवनु ऎल्ला वेदगळिंदलू , वैदिकरिंदलू प्रमुखवागि, श्रेष्ठनागि आनंदिसल्पडुववनु. याव रीतिय दोषवू इल्लदवनु. संतोष पडुववन रुचिगॆ, अर्हतॆगॆ अनुसारवागि सिहियन्नु (तन्न गुणवन्नु) दयपालिसुववनु. अवनु अनेक कल्याण गुणगळन्नु हॊंदिरुववनु. अडविगॆ, कोतिगळिगॆ, बेडरिगॆ अवरिगॆ तक्क हागॆ आनंदवन्नु नीडुववनु. अवनु सर्वेश्वरनॆंब प्रकाश रूपदिंद प्रसिद्धियादवनु. ऎल्लदक्कू कारणीभूतनागिरुववनु. ऎल्लरिगू पूजिसलु तन्नन्नु ताने कॊडुववनु. यारिगू तारतम्य, पक्षपात माडदे, ऎल्लरिंद सेवॆ स्वीकरिसुववनु. अवन आधिपत्य मत्तु सर्वाधिकारवु , ऎल्लरिगू आश्रयवाद अवन गुणवु -मत्तु – अवन सरळतॆ , सलुगॆयु ऒंदक्कॊंदु ताळॆयागुवुदंतहुदु अल्ल. आदरू अवनु तन्न सरळतॆयल्लि मॆरॆदिद्दानॆ ऎंदु आऴ्वाररु हेळिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-** “अतनु केवलं ‘शीलवन्’ एना (सुलभुडु, शुभ लक्षणालतो उन्नवाडु)? अटुवंटि ऎंबॆरुमानुडिनि, सरळुडे काकुंडा अनुभविंचदगिनवाडु काबट्टि, सर्वेश्वरुडु अनि कीर्तिस्तारु” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+शोदियागि ऎल्ला उलगुं तॊळ्लुं  
+आदि मूर्ति ऎन्ऱाल् अळवागुमो  
+वेदियर्‌ मुळु वेदत्तमुदत्तै  
+तीदिल्‌ शीर्‌  त्तिरुवेंगड त्तानैये
+
+ऒकवेळ तैत्तिरिय उपनिषत्तु‌लो “आनंदो ब्रह्म” (सर्वोन्नत ब्रह्मये ब्रह्मानंदमु) “रसो वै सः” (अतडु अन्नि रुचुलतो निंडि उन्नावाडु) अनि तिरुवेंगडवासुडिनि वेदमु कीर्तिस्तुंदि. ए अमंगळमुलु लेकुंडा केवलमु शुद्द मंगळ गुणालतो निंडिन अतडिनि मंगळ स्वरूपुडैन ‘सर्वेश्वरुडु’ अनि स्तुतिंचारु. सर्वमू व्यापिंचि सर्व कारकुडिगा पक्षपात रहितुडिगा विचक्षण लेकुंडा आराधिंपबडुतुन्नडु, अंदुलो गॊप्पतनं एमुंदि? अनगा – सर्वकारकुडिगा, सर्वव्यापिगा, अंदरिकी आश्रितुडिगा, अतडि आधिपत्य गुणानिकि, अतडि सरळतकि, माधुर्य गुणानिकि मध्य  साम्यमु लेदु अनि अर्थमौतुंदि.
+</details>
 </details>
 </details>

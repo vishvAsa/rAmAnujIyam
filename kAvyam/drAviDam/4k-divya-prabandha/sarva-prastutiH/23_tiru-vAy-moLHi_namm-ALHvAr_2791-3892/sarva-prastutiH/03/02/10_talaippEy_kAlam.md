@@ -1,7 +1,6 @@
 +++
 title = "१० तलैप्पॆय् कालम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३३ - १०</summary>
 
 तलैप्पॆय् कालम् नमऩ्तमर् पासंविट्टाल्,  
@@ -213,5 +212,134 @@ Finding the Āḻvār in an extremely critical condition, the Lord calls upon hi
 \(iii\) Tirukkurukaippirāṉ Piḷḷāṉ, in his commentary known as Aṟāyirappaṭi, presents the current scene of reunion of the Lord and the Saint as follows:
 
 The Lord seems to have got frightened of His own loss of reputation when an ardent devotee, who has taken refuge at His feet, is left in the lurch, exposed to the vagaries of Yama’s assistants. C.F. Śloka 25, of Saint Yāmuna’s Stotra Ratna.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes hopeless and is unable to survive the grief; seeing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) manifests his divine form in thirumalA (thiruvEnkatam) to AzhwAr’s total satisfaction and makes AzhwAr sustain himself.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, krishNa seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) hopelessness in “*engu inith thalaip peyvan*” (How I am I going to attain the goal?), manifests his form in well known vicinity where he is present to help the people of future generation \[in the form of deity in a temple\] and AzhwAr having his sorrows removed becomes satisfied.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. Seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s hopeless state, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thinking that “AzhwAr cannot wait patiently for the result” says “Knowing you are greatly desirous, I am standing in north thirumalA specifically for you” to sustain him and AzhwAr becomes pleased by sustaining himself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+naman thamar – the servitors of yama  
+thalaip pey kAlam – in the last moments  
+pAsam – rope  
+vittAl – throw  
+alaippUN – being tortured  
+uNNum – such as experiencing it (due to seeing enemies)  
+a – that  
+allal ellAm – sorrows  
+agala – to eliminate  
+pal – many types of  
+kalai – vEdhams  
+gyAnam – having known  
+en – \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] who is easily approachable by me  
+kaNNanai – krishNa  
+kaNdu koNdu – having seen  
+en nenjam – my heart (which is broken)  
+nilai – stability  
+peRRu – acquired  
+uyir – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which was going to be finished due to grief)  
+nIdu – eternity  
+peRRadhu – acquired
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In the last moments, when the servitors of yama throw their rope and will torture \[the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\], that will lead to experiencing great sorrows (due to seeing enemies – i.e, the servitors of yama); after seeing krishNa who is known by many types of vEdham, eliminating such sorrows, my broken heart acquired stability and the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which was going to be finished due to grief) acquired eternity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thalaip pey kAlam naman thamar* – thalaip pey kAlam – the time when
+  the servitors of yama reach us \[to take our life\]. When one was
+  alive and engaging in whatever sins he liked, they will keep noting
+  them down and will arrive and manifest themselves when one is about to
+  reap the fruits of their activities.
+- *pAsam vittAl* – when they throw the ropes from their hands towards
+  such a person in his last moments \[to strangle him and pull him\]
+- *alaippUN uNNum* – There is no end to their suffering, as the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  will try to pull the rope towards his side since he likes his mundane
+  life and the servitors of yama will pull the rope towards their side.
+- *avvallal ellAm agala* – “*avvallal*” can only be said as “that
+  suffering” – there is no example to explain that suffering. Will these
+  be applicable for SrIvaishNavas as there are certain pramANams which
+  say that it is not applicable for SrIvaishNavas?
+  [embAr](http://acharyas.koyil.org/index.php/embar/) explains that
+  these sufferings \[of
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\] are
+  similar to
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  suffering in the hands of the servitors of yama. i.e., the sufferings
+  in separation from
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the same as the sufferings of
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
+  final moments. Alternatively –
+  [ANdAn](http://acharyas.koyil.org/index.php/mudhaliyandan/) explains
+  this as – once we have not attained
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  naturally we will end up with the servitors of yama – to eliminate
+  such sorrows.
+- *kalai* … – As said in SrI bhagavath gIthA 15.15 “*vEdhaiScha sarvair
+  ahamEva vEdhya:*” (from all of vEdhams, I am only known), having the
+  glories of being known from many \[parts of\] vEdhams; instead of
+  being in too far away place and only heard from pramANams (SAsthrams),
+  having seen his appearance as krishNa.
+- *nilaip peRRu en nenjam* – The heart that was said in thiruvAimozhi
+  3.2.5 “sindhAmal seyyAy” (you are not protecting my heart from being
+  broken), also became stable somehow.
+- *uyir nIdu peRRadhu* – That
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is explained in [SrI bhagavath gIthA
+  2.24](http://githa.koyil.org/index.php/2-24/) as “*achchEdhyO ’yam
+  adhAhyO*” (This AthmA cannot be cut, burnt) was going to be finished.
+  Only now, it acquired permanence. But is there destruction for
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is eternal while it is explained as “*chEdhyAdhi visajAthIyam*”
+  (distinguished category which cannot be cut etc)? There is no
+  destruction to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  qualities which can enter subtly into the AthmA and destroy it \[by
+  fully taking over the AthmA\]. Destruction for the eternal AthmA is
+  dhAsya asidhdhi (not having servitude). When SEshathvam (being a
+  servitor) is the true identity of AthmA, there is no identity other
+  than this.
+</details>
 </details>
 </details>

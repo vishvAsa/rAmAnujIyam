@@ -1,7 +1,6 @@
 +++
 title = "०२ कळ्ळविलुम्मलरिट्टु नीरिरैञ्जुमिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७३ - ०२</summary>
 
 कळ्ळविलुम्मलरिट्टु नीरिरैञ्जुमिन्  
@@ -167,5 +166,165 @@ This is brought out, in the following śloka:
 > Viṣṇoḥ prītikaraṃ bhaveth”.
 
 \(ii\) Even loving meditation of this holy centre will secure one’s salvation. This could be done all the time, without restriction, unlike the dip in the oceanic waters, which is permissible only on certain specified days.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Remain pacified thinking about the well protected thirukkaNNapuram and not having to fear for the friendly ones thinking ‘what danger will affect the divine feet when those who are desirous surrender unto them?’ and surrender unto him everyday without any burden”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thoNdar – having desire to enjoy  
+nIr – you \[plural\]  
+kaL – honey  
+avizhum – shedding  
+malar ittu – with flowers  
+iRainjumin – worship;
+
+(due to abundance of enjoyability)  
+naLLi – (lowly) female crabs too  
+sErum – residing together  
+vayal – fields  
+sUzh – surrounded by  
+kidangin – moat  
+pudai – in the surroundings  
+veLLi – by silver  
+Eyndha – made  
+madhiL – by fort  
+sUzh – surrounded by  
+thirukkaNNapuram – thirukkaNNapuram
+
+(as well-protected abode)  
+nALum uLLi – always thinking  
+thozhudhu ezhuminO – worship him due to the love acquired by experiencing him, rise and tumultuously pray to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You who are having the desire to enjoy! Worship with flowers which are shedding honey; always thinking about thirukkaNNapuram which is surrounded by sliver fort which is in turn surrounded by moat which is in turn surrounded by fields where the female crabs are also residing. Worship him due to the love acquired by experiencing him and tumultuously pray to him. iRainjumin could be recited with “adi iNai” in previous pAsuram and could relate to the abode as well. veLLi Eyndha could mean reaching up to Sukra (planet venus). Alternatively, it can mean fort which is in silver colour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaL avizhum …* – Worship him with fresh flowers. Would those who are
+  devoted, not search for fresh flowers? As said in periya thirumozhi
+  11.7.6 “*kaLLAr thuzhAyum kaNavalarum*” (honey-laden thuLasi, sweet
+  oleander etc), any flower is enough when we look at his nature.  Thus,
+  he will not see the type of material which is offered, and will only
+  look at the love of the one who is surrendering. \[Same incident is
+  explained in [thiruvAimozhi
+  3.3.7](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-7-sumandhu-mamalar/)\]
+  Remember the incident of a prince offering sheNbaga (champak) flower
+  to SrI purushOththamamudaiyAn (puri jagannAtha). purushOththama
+  usually accepts champak flower with great satisfaction. Once, a few
+  princes visited puri kshEthram. At that time, all the flowers except
+  one were sold out. The princes out of pride, bid against each other
+  and one prince won the flower for great expense \[he traded his own
+  kingdom for the flower with the flower vendor\] and offered that
+  flower to jagannAthan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). In
+  the night, jagannAthan emperumAn appeared in the dream of that prince
+  and mercifully told him “the flower you offered is very heavy and I
+  cannot carry it”.
+- *naLLi …* – naLLi – female crab. They reside in areas where there is
+  constant flow of water. Near the moat which is surrounded by fields
+  which have abundance of water.
+- *kidangu* – agazh \[moat\].
+- *veLLi …* – Fort which is reaching up to the stars; fort which is made
+  of silver. Though we are not seeing it to be made of silver \[today\],
+  for those who have great love, it will appear in a distinguished
+  manner to be made of silver.
+- *thirukkaNNapuram uLLi* – Thinking that it is a very safe abode due to
+  the protection available there, those who are desirous in it! Worship
+  eternally and attain uplifting. There is no restriction based on time
+  like “the ocean cannot be touched in times other than full moon day
+  etc”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Remain pacified thinking about the well protected thirukkaNNapuram and not having to fear for the friendly ones thinking ‘what danger will affect the divine feet when those who are desirous surrender unto them?’ and surrender unto him everyday without any burden”.
+
+*kaL avizhum malar ittu nIr iRainjumin*  
+*naLLi sErum vayal sUzh kidangin pudai*  
+*veLLi Eyndha madhiL sUzh thirukkaNNapuram*  
+*uLLi nALum thozhudhezhuminO thoNdarE!*
+
+You who are having the desire to enjoy! Worship with flowers which are shedding honey; always think about thirukkaNNapuram which is surrounded by sliver fort which is in turn surrounded by moat which is in turn surrounded by fields where the female crabs are also residing. Worship him due to the love acquired by experiencing him and tumultuously pray to him. iRainjumin could be recited with “adi iNai” in previous pAsuram and could relate to the abode as well. veLLi Eyndha could mean reaching up to Sukra (planet venus). Alternatively, it can mean fort which is in silver colour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। अवऩ् वाऴुम् तेसत्तै वणङ्गि अदिऩुडैय पादुगाप्पै निऩैत्तु इऩ्बत्तुडऩ् वाऴप्पारुङ्गळ् ऎऩ्गिऱार्।
+
+*कळ् अविऴुम् मलर् इट्टु नीर् इऱैञ्जुमिऩ्*  
+*नळ्ळि सेरुम् वयल् सूऴ् किडङ्गिऩ् पुडै*  
+*वॆळ्ळि एय्न्द मदिळ् सूऴ् तिरुक्कण्णबुरम्*  
+*उळ्ळि नाळुम् तॊऴुदॆऴुमिऩो तॊण्डरे!*
+
+अऩुबवत्तिल् आसै उळ्ळ नीङ्गळ् तेऩै ऒऴुगविडुम् पूक्कळैक्कॊण्डु आरादियुङ्गळ्। पॆण् नण्डुगळुडऩ् आण् नण्डुगळ् सेर्न्दु वाऴुम् वयल्गळाले सूऴप्पट्ट अगऴिऩुडैय अरुगिले वॆळ्ळियाले सॆय्यप्पट्ट मदिळाले सूऴप्पट्ट तिरुक्कण्णबुरत्तै पादुगाप्पाऩ इडम् ऎऩ्ऱु ऎप्पॊऴुदुम् निऩैत्तु, तॊऴुदु किळर्त्तियोडु प्रार्त्तियुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “ साकष्टु सुरक्षितवाद तिरुकण्णपुरवन्नु नॆनॆदु समाधानवन्नु हॊंदु. ‘ दिव्य पादगळिगॆ ऎंतह आपत्तु, विपत्तु बरुवुदो एकॆंदरॆ , लौकिक विषयगळल्लि आसक्ति हॊंदिरुववरु आ पादगळिगॆ शरणु हॊंदुत्तारॆ’. बदलागि अंतह पादगळिगॆ एनू चिंतॆय भारविल्लदे शरणागु.” ऎंदु.  
+  
+***कळ्ळविऴुम् मलरिट्टु नीरिऱैञ्जुमिन्,  
+नळ्ळि शेरुम् वयल् शूऴ् किडङ्गिन् पुडै,  
+वॆळ्ळियेय्‍न्द मदिळ् शूऴ् तिरुक्कण्णपुरम्,  
+उळ्ळि, नाळुम् तॊऴुदॆऴुमिनो तॊण्डरे ॥***  
+  
+निनगॆ आनंदिसबेकॆंदु आसॆयिद्दरॆ, जेनु तुंबिरुव हूगळिंद भगवंतनन्नु पूजिसु. तिरुक्कण्णपुरम् सुत्तलू भद्रवाद बॆळ्ळिय बण्णद कोटॆयिंद आवृत्तवागिदॆ. आ कोटॆयु मत्तॆ कंदरगळिंद आवृत्तवागिदॆ. आ कंदरगळु मत्तॆ हॆण्णु वृश्चिकगळिंद तुंबिरुव गद्दॆगळिंद आवृत्तवागिदॆ. अवन अनुभव पडॆयुवुदरिंद सिगुव आनंदवन्नु व्यक्तपडिसलु जोरागि शब्दगळिंद हाडि अवनन्नु पूजिसु.  
+इरैञ्जुमिन् – इदरॊंदिगॆ ‘अडि इणै’ नन्नू हिंदिन पासुरदिंद सेरिसि हेळबेकु. अंदरॆ परमपद ऎंदु अर्थ.  
+वॆळ्ळि एय्‍न्द – शुक्र ग्रहदवरॆगू एरुव ऎंदु अर्थ. अदु बॆळ्ळिय बण्णद कोटॆयू आगिरबहुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- **“ऎंतो कोरिकतो शरणागति चेस्तुन्नवारु उंडगा आ दिव्य चरणालकि ए आपद संभविस्तुंदि? भयपडाल्सिन अवसरमे लेदु” अनि बागा संरक्षितमुगा उन्न तिरुक्कण्णपुरं गुरिंचि तलचि संतृप्ति पडालि, अनि आळ्वारु तॆलुपुतुन्नारु.
+
+कळ विळुं मलरिट्टु  नीर्‌ इऱैंजुमिन्  
+नळ्ळि शेरुं वयल्‌ शूळ् किडंगिन्पुडै  
+वॆळ्ळियेय्‌ंद मदिळ्‌ शूळ् तिरुक्कण्णपुरं  
+उळ्ळि नाळुं तॊळुदॆळुमिनो तॊंडरे!
+
+विमुक्ति पॊंदि आनंदिंचालने कोरिक उन्न मीरु! तेनॆ कारुतुन्न पुष्पालतो आ भगवानुडिनि आराधिंचंडि; चुट्टू वेंडितो कट्टबडिन कोटलु, आ कोटलु कंदकंतो चुट्टुमुट्टबडि उंडगा, तिरिगि आ कंदकमु आड पीतलु उंडे पंट पॊलालतो  चुट्टुमुट्टबडि उन्न तिरुक्कण्णपुरं गुरिंचि नित्यमु ध्यानिंचंडि. अतडि अनुभवान्नि पॊंदडं द्वारा कलिगिन प्रेमतो अतन्नि आराधिंचंडि, ऎडतॆगकुंडा प्रार्थिंचंडि.  ‘इऱैंजुमिन्’ नि  मुनुपटि पाशुरमुलो “अडि इणै”गा पठिंचिन ई पदानिकि ‘निवासमु’ अनि अर्थमु चॆप्पुकोवच्चु. ‘वॆळ्ळि एय् न्द’ अनगा सुक्रुडिनि (ग्रहमु) चेरुकोवडं अनि चॆप्पुकोवच्चु. वॆंडि रंगुलो उन्न कोट अनि अर्धमु चॆप्पुकोवच्चु.
+</details>
 </details>
 </details>

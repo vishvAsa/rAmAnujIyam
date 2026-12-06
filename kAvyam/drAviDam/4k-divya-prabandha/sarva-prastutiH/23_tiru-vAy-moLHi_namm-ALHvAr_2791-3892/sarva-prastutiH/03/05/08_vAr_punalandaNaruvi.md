@@ -1,7 +1,6 @@
 +++
 title = "०८ वार् पुनलन्दणरुवि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०६४ - ०८</summary>
 
 वार्प्पुऩल् अन्दण् णरुवि  
@@ -215,5 +214,150 @@ By worldlings ridiculed, will be worshipped by those in heaven.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār extols those who worship the Lord in His Arcā form at the various pilgrim centres, like Tiruvēṅkaṭam, despite their being steeped in ‘Saṃsāra’ in an abode notorious for its nescience. These men the Āḻvār would like to place in a category even above those exalted Souls in Heaven. Seeing that the Supreme Lord in His Arcā form wherein converge all auspicious attributes in unlimited measure, is near at hand, easily accessible, these men go into a trance and keep on singing and dancing with wild joy, moving round towns and villages, completely absorbed in devotion. While the worldlings callously look on with wonder and amusement, as they do in the case of mad men, even the Nitya Sūris, the ever-free angels in heaven, adore these devotees on Earth running riot with God-love. (The episode relating to Mīḷakāḻvāṉ, cited in the notes below III-5-5, could be recapitulated here as well.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are always attached to the qualities of thiruvEnkatamudaiyAn who is approached by every one, though being in samsAram (material realm), they are greater than nithyasUris (eternally free souls of paramapadham)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who perform acts which are in deep attachment to sarvESvaran who is in archA (deity) form with simplicity in thirumalA, they will be honored by nithyasUris”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Who are we to glorify those who are attached to the simplicity of thiruvEnkatamudaiyAn? nithyasUris themselves are glorifying them”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAr – falling  
+punal – having water  
+am – beautiful  
+thaN – cool  
+aruvi – having water falls  
+vada – (for thamizh land) the northern boundary  
+thiruvEntaththu – standing on the great thirumalA  
+endhai – my lord’s  
+pEr – divine names (which reflect his true nature, forms, qualities and wealth)  
+pala – many  
+solli – speak  
+pidhaRRi – blabber in a disorderly manner
+
+Due to that,  
+piRar – others (who lack devotion towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+piththar enRu – as mad  
+kURa – to be said  
+pala Ur – in many towns (which are inhabited by people)  
+pukkum – entered  
+pugAdhum – even in those places which are not inhabited by people  
+ulOgar – worldly people  
+sirikka – to laugh at  
+ninRu – standing (with overwhelming emotions)  
+Adi – dance around  
+Arvam – enthusiasm  
+perugi – abundance  
+kunippAr – dance with somersaults  
+amarar – sUris who are eternally enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+thozhap paduvAr – will be glorified
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My lord ([thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is standing on the great thirumalA which is (for thamizh land) the northern boundary and is having water falls with beautiful cool falling water. The devotees speak and blabber in a disorderly manner, such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s many divine names (which reflect his true nature, forms, qualities and wealth)). Due to that, they enter in to many towns (which are inhabited by people) and even in those places which are not inhabited by people, to be called as mad by others (who lack devotion towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) and to be laughed at by worldly people and still standing (with overwhelming emotions) and dance around doing somersaults with abundance of enthusiasm; such devotees will be glorified by sUris who are eternally enjoying bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAr punal* … – My lord descended into northern thirumalA which has
+  beautiful, invigorating water falls which have dripping water.
+- *pEr …* – Speaking his many divine names in a disorderly manner.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  highlighting his own experience in “*[ozhivil
+  kAlam](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-ozhivil/)“* \[thiruvAimozhi
+  3.3.1\] and “[*pugazhu nal
+  oruvan*](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-pugazhum/)”
+  \[thiruvAimozhi 3.4.1\].
+- *pala solli* – Speaking those phrases which relate to his true nature,
+  forms, qualities and his wealth in great detail.
+- *piththar enRE piRar kURa* – Those who are indifferent (disinterested)
+  on hearing
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  divine names would watch
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying
+  [“*poruvil sIr bUmi enkO*“, “*kaNNanaik
+  kUvumARE*“](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-1-pugazhum-nal-oruvan/),
+  [“*kunRangaL anaiththum enkO*“, “*pangayak
+  kaNNanaiyE*“](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-2-kuvumaru/),
+  [“gyAlam uNdumizhndha mAlai eNNumARu aRiya mAttEn yAvaiyum yavarum
+  thAnE”](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-9-kannanai-mayan/)
+  \[The concept of bhagavAn as the substratum/bearer of all
+  objects/entities, which is explained in these pAsurams of previous
+  decad, is not possible to understand for those who have not
+  heard/understood vEdhAntham. So, they look at AzhwAr as a mad person
+  who is talking unrelated things\]. Others would think “AzhwAr is mad”
+  and AzhwAr would \[know and\] say “they are mad”. As said in periya
+  thirumozhi 7.1.8 “*aththA ariyE enRunnai azhaikkap piththAvenRu
+  pEsuginRAr piRar ennai*” (When I call you (bhagavAn) as father, hari,
+  they speak about me as a mad person), perumAL thirumozhi 3.8 “*pEyarE
+  enakku yAvarum yAnumOr pEyanE yavarkkum*” (Others look like mad people
+  to me and I look like a mad person to them), just like their \[worldly
+  people\] acts would look disorderly to AzhwAr, AzhwAr’s acts would
+  look disorderly to them.
+- *piRar kURa* – More than vaishNavas acknowledging us, avaishNavas
+  declaring “he is not fit for us” and giving up is most desired;
+  vibhIshaNAzhwAn considered rAvaNa saying as in SrI rAmAyaNam yudhdha
+  kANdam 16.15 “*thvAm thu dhik kulapAmsanam*” (you are an outcast from
+  our rAkshasa clan), as desirable. An AchArya named miLagazhwAn once
+  heard about a king \[who was unfavourable towards vaishNavas\] giving
+  gifts and went there. The king said “we won’t give you anything” and
+  miLagAzhwAn said “Why so? if you want to test competenece in vEdham or
+  overall SAsthram, you can do so and then give me gifts”. The king said
+  “You are well qualified in those. I won’t disagree”. miLagAzhwAn asked
+  “Then why are you refusing me gifts?” and the king replied “That is
+  because, you are a vaishNava”. Hearing this miLagAzhwAn took off his
+  upper cloth, threw it up and danced for being given up by an
+  avaishNava. *prAthikUlya varjanam* (giving up unfavourable aspects)
+  alone is required.
+- *Ur pala* … – Entering in places which are inhabited and not inhabited
+  by humans. When those who don’t understand the greatness of such
+  efforts see this and laugh at them, they would consider that as the
+  music/tune and dance for that, and will be filled with enthusiasm and
+  dance more.
+- *amarar thozhap paduvArE* – They will be glorified by nithyasUris.
+  Those nithyasUris who are always in the presence of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and sing/dance as said in thaiththiriya upanishath “*ahamannam
+  ahamannam ahamannam*” (I am enjoyed by him – emphasised 3 times), will
+  glorify them \[who are singing and dancing for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  this material relam\].
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ पिणक्कऱवऱुव हैच्चमयमुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१७ - ०५</summary>
 
 पिणक्कऱ अऱुवगैच् चमयमुम् नॆऱियुळ्ळि युरैत्त,  
@@ -293,5 +292,144 @@ For all the people, the knowledge may be incurred with demerits because of the b
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 As regards the concrete manner of worshipping the Supreme Lord, the Āḻvār, calls upon the fellow beings to tread the path of ‘Bhakti’ (God-love of melting tenderness of heart) indicated by the Lord Himself in His ‘Song Celestial’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+पिणक्कऱ अऱुवकैच् चमयमुम् नॆऱियुळ्ळि उरैत्त  
+कणक्कऱु नलत्तऩऩ् अन्तमिल् आतियम् पकवऩ्  
+वणक्कुटैत् तवनॆऱि वऴिनिऩ्ऱु पुऱनॆऱि कळैकट्टु  
+[[P100]] उणक्कुमिऩ्, पचैयऱ अवऩुटै उणर्वु कॊण्टुणर्न्ते.  
+
+piNakkaRa aRu-vagaic-camayamum neRi uLLi uraitta kaNakkaRu nalattanan antam-il Adi am-bhagavan vaNakkuDait-tava neRi vazhi ninRu puRa neRi kaLai kaTTu uNakkumin paSai aRa avanuDai uNarvu koNDu uNarndE.
+
+antam-il Adi em-bhagavan, aRu vagaic-camayamum neRi uLLi, piNakku aRa uraitta kaNakkaRu nalattanan. avanuDai uNarvu koNDu uNarndu, vaNakkuDai tava neRi vazhi ninRu, puRam neRi kaLai kaTTu, paSai aRa uNakkumin - In order to resolve this dispute once and for all, emperumAn who is the Creator of all and who is endowed with infinite auspicious qualities, and who naturally possesses infinite knowledge etc., analysed the six non-vedic faiths compared to the path shown by the veda-s, and showed us through His own words (through the gItA) that the path of devotion to Him to the exclusion of all other paths, is the correct path to follow. Realize this truth shown by Him very clearly, and completely detach yourself from all other attachment. svAmi DeSikan captures the essence of this pASuram through the phrase "svaprabodha pradatvAt" - Because He gives us the true knowledge about Himself through SAstra-s such as the gItA - piNakkaRa aRu vagaic-camayamum neRi uLiLi uraitta kaNakkaRu nalattanan. (Even though He is the same One who created the diverse faiths) He has revealed the true knowledge about Himself through His own words in the form of the gItA, the pA'ncarAtra, etc. He is a sulabhan (recall the guNam at the daSakam level) because He has made this information available to us through these easy means, so that we can be free of confusion, and attain Him through the path He has shown us. The gItA makes it crystal clear that we should not follow the tAmasic and rAjasic grantha-s, but should follow the sAttvic texts, that we should do all our actions by dedicating any benefit to Him alone, and that worship of anya devatA-s is for those with inferior intellect.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRuvagaich chamayamum piNakku aRa – Removing the confusions which are in the six philosophical systems and eliminating the debate of such philosophers with vaidhikas (the followers of vEdham)  
+neRi – the path of vEdham  
+uLLi – analysed  
+uraiththa – mercifully spoken/explained  
+kaNakkaRu nalaththanan – unlimited auspicious qualities such as audhArya (generosity), Asritha vAthsalya (motherly forbearance towards the surrendered persons) etc  
+andhamil – endless  
+Adhi – eternal since he is the cause of everything  
+am – hEya prathibatan (rivalling all inauspicious aspects)  
+pagavan – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the abode of auspicious qualities such as gyAnam, sakthi etc  
+vaNakku – nama: etc (worshipping)  
+udai – having  
+thava neRi vazhi – bhakthi mArgam (path of bhakthi)  
+ninRu – being stable  
+puRa neRi – giving up useless paths as explained in muNdaka upanishath “*anyA vAchO vimunchatha*” (give up talking about the other aspects)  
+kaLai – weed  
+kattu – removing  
+avanudai – in his matters  
+uNarvu koNdu – through bhakthi rUpa gyAnam (knowledge matured into devotion)  
+uNarndhu – having seen  
+pasai – attachment due to vAsanA (impressions)  
+aRa – to remove  
+uNakkumin – eliminate it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is eternal (being the cause), who is endless, who is filled with auspicious qualities such as audhAryam, Asritha-vAthsalyam etc., who is rivalling all inauspicious qualities, analysed the vEdham and compassionately eliminated the confusions which existed between avaidhikas (followers of six philosophical systems mainly) and vaidhikas.  Being situated in such bhakthi yOgam explained in srI bhagavath gIthA, understanding the glorious aspects of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), giving up attachments to other paths which are like weeds, giving up focus on everything other than [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), with the help of devotion towards him and seeing him, one should eliminate such attachments fully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+To eliminate the confusion between the unfavourable persons who follow the six philosophies and the favourable ones who follow vEdham, he \[bhagavAn\] himself who is omniscient naturally, yet analyzed thoroughly and presented in srI bhagavath gIthA that
+
+- he
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  is the object of all of vEdham
+- the vEdham is blemishless due to its being not created by any one and
+- these six philosophies which speak contrary to vEdham are not
+  authoritative source of information
+
+So, giving up attachments to worldly pleasures, through bhakthi yOgam, approach [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who compassionately revealed the important principles of vEdham. How to give up worldly pleasures? Contemplate on the most auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which are explained in gIthA and after understanding his glories, give up the attachment to worldly pleasures which are insignificant.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *piNakkaRa aRuvagaich chamayamum* – In the arumpadham, the six systems
+  are listed as sAkya (baudhdha), ulUkya (vaisEshika), akshapAdha
+  (naiyyAyika), kshapaNaka (jaina), kapila (sAnkya), pathanjali (yOga)
+- *neRi uLLi uraiththa* – Just like someone who does not have full
+  understanding will analyse it thoroughly and explain,
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  too analysed the subject matter of vEdham deeply and then explained.
+  Even though he can explain it instantaneously, out of great attachment
+  towards the well-being of arjuna, if he says quickly, someone may
+  complain that “krishNa explained the principles quickly without
+  thinking through”. To avoid such fault-finding by others, he analysed
+  it thoroughly and explained the same.
+- *kaNakkaRu nalaththanan* – It can be said as – He has unlimited
+  auspicious qualities or he has unlimited attachment towards arjuna
+  (and his devotees). No one requested him to explain these principles –
+  it was out of motherly affection that he revealed these important
+  principles.
+- *andhamil* – endless. When someone says something just out of
+  love/attachment, would that be true/beneficial? He is endless. Only
+  when there is binding of karmA through birth/death, there is
+  expansion/contraction of gyAnam (knowledge). Since, he is endless, he
+  is akarmavasyan (not controlled by karmA).
+- am pagavan –  The word
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  truly rests on [srIman
+  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  only. It is attributed on persons who have some minor glories (brahmA,
+  vyAsa bhagavAn, vAlmIki bhagavAn et al) – those are just for praising
+  such qualities as explained in srI vishNu purANam 6.5.77 “*anyathra
+  hyupachAratha*:” (In case of others such as dhEvas et al the term
+  ‘[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘
+  is used as ceremonial glorification).
+- *am pagavan vaNakkudaith thavaneRi vazhininRu –* This bhakthi yOgam
+  explained
+  by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  in gIthA is most enjoyable since bhakthi is focussed on glorifying
+  bhagavAn’s auspicious qualities. Just as how materialists \[those who
+  are not devoted to emperumAn\] would enjoy embracing a woman (being
+  fully immersed in it), devotees would enjoy glorifying bhagavAn’s
+  qualities. Here,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  uses “*vaNakkudai*” since krishNa said in srI bhagavath gIthA 9.34
+  “*mAm namaskuru*” (offer obeisances to
+  me). [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  indicates bhakthi through the word “thava” (thapas) since
+  - bhakthi is a special state of gyAnam.
+  - It is also based on muNdaka upanishath 1.1.10 “*yasya gyAnamayam
+    thapa:*” (brahmam’s thapas/sankalpam is filled with gyAnam) – gyAnam
+    and thapas are thus related.
+  - It is also based on
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    considering such devotee’s prEma (devotion) itself as thapasya
+    (austerity).
+- *puRa neRi kaLai kattu* – Eliminating other aspects. In case of *neRi*
+  being considered as bhakthi, one should eliminate all desires which
+  are aimed at achieving something other than kainkaryam. In case of
+  *neRi* being considered as prapaththi, all other upAyams should be
+  eliminated.
+- *uNakkumin pasaiyaRa* – give up such attachments with ruchi (taste)
+  and vAsanA (impressions).
+- *avanudai uNarvu koNdu uNarndhu* – How to give up such attachments?
+  - Through gaining knowledge on him, or
+  - Through knowledge explained by him, or
+  - Through the path of devotion, or
+  - Through holding on to the principle explained by him in charama
+    slOkam.
+</details>
 </details>
 </details>

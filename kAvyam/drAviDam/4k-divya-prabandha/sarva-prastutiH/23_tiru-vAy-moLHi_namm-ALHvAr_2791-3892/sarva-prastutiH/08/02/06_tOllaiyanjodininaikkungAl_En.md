@@ -1,7 +1,6 @@
 +++
 title = "०६ तॊल्लैयञ्जोदिनिनैक्कुङ्गाल् ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७९ - ०६</summary>
 
 तॊल्लैयञ्जोदिनिनैक्कुङ्गाल् ऎन् शॊल्लळवन्रिमैयोर्तमक्कुम्  
@@ -186,5 +185,143 @@ My complexion fair but wouldn’t favour me with tuḷaci garland, full of fragr
 \(i\) The mates would appear to have been prodding the Nāyakī, saying that the Lord is indeed dear to attain and not the easily accessible one, as she was making out. The Nāyakī, however, effectively silences them by pointing out that it matters not whether He is near or far, seeing that He has kept her mind solely fixed on Him. And, in this state of mind, the Nāyakī sees no other way but to be a supplicant at His door-step, instead of hanging on to those with whom she has nothing to do. As a matter of fact, it would not be possible even to the exalted Celestials like Brahmā and Rudra to define the Lord’s stance with any degree of certainty. He, who is beyond reach some times, is the most easily attainable at other times, and the doubt, therefore, assails the minds of one and all, high and low, as to what the Lord would be like, at any one time. In the ‘Mokṣa Dharma’ of Mahābhārata, Brahmā said unto Rudra, that none, including them, could fathom the infinite Mind of the Lord and plumb its mysterious depths.
 
 \(ii\) Such a Great one condescended to reveal His exquisite Form unto the Nāyakī and steal away her heart, as evidenced by the discoloration that has set in. During those moments of His union with the Nayaki, He was totally subservient to her but now that He keeps aloof of her, He would not care to give her even the tuḷaci garland worn on His person, which could, to some extent, alleviate her suffering. Even so, it behoves her to wait at His door-step only, whatever be His dispensation, good, bad or indifferent, because of the inalienable link between the two.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s say “he is not easily approachable as you say, but is unreachable” and she says “Whether he is difficult to attain or easy to attain, instead of calling out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who inflicted this suffering upon us, can we be upset with those who are unrelated to us?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninaikkungAl – if we try to analyse  
+thollai – distinguished  
+am – unlimited  
+sOdhi – his radiance  
+en – my  
+sol aLavu – within my speech  
+anRu -not;  
+imaiyOr thamakkum – for (greatly knowledgeable) brahmA et al
+
+(to be indeterminate)  
+ellai ilAdhana – endless  
+kUzhppu – doubt  
+seyyum – cause  
+a – that  
+thiRam – greatness  
+niRka – be;  
+valli – flower bearing creeper  
+vaLam – beautiful  
+vayal – fields  
+sUzh – surrounded  
+kudandhai – in thirukkudandhai  
+mA – great  
+malar – lotus like  
+kaN – divine eyes  
+vaLarginRa – mercifully resting  
+mAl – having great affection towards devotees  
+em – my  
+mAmai – complexion  
+koNdAn – captured  
+alli – flower garland’s  
+malar – blossom  
+thaN thuzhAyum – thuLasi garland too  
+thArAn – not giving;  
+ini – now (after being tormented by him)
+
+(instead of he who tormented)  
+Arkku – for whom  
+pUsalidugO – will call out;
+
+(What is the benefit of calling out for unrelated ones instead of calling out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who captured us revealing our relationship?)  
+solleer – Please tell!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If we try to analyse his unlimited, distinguished radiance, it is not within my speech; his greatness causes endless doubt in brahmA et al; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is mercifully resting in thirukkudandhai which is surrounded by flower bearing creepers and beautiful fields, who is having great affection towards his devotees, captured my complexion; he is not giving his thuLasi garland which resembles a blossomed flower garland; now, oh friends! Please tell! For whom will I call out?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thollai am sOdhi ninaikkungAl* – If we try to analyse, \[we will
+  understand that\] he has a distinguished form which is not seen in any
+  other species.
+- *en sol aLavu anRu* –  His greatness is not limited to my speech.
+
+Is it because of my being a helpless girl that it is difficult to speak about his greatness?
+
+- *imaiyOr …* – Even for brahmA et al who are most knowledgeable, his
+  greatness will cause unlimited doubts. SrI vishNu purANam 1.9.55
+  “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I *thannathA: sma
+  jagadhdhAma thava sarvagadhAchyutha* II” (Oh all pervading achyutha!
+  We bow down to that supreme dwelling place of yours which even
+  bhagavAn brahmA does not know and which is the sustaining entity for
+  the universe), mahAbhAratham mOksha parvam “*na sa Sakyas thvayA
+  dhrashtum mayAnyair vApi saththama* I *sarvEshAm sAkshibhUthO’sau na 
+  grAhya kEnachith kvachith* II” (Oh child, rudhra! That
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  not capable of being seen by you, me or anyone else. Even though he
+  sees everyone, he cannot be seen by anyone at any time);
+  alternatively, imaiyOr implies nithyasUris; while they wait to worship
+  him with the necessary paraphernalia as said in thiruviruththam 21
+  “*sUttu nanmAlaigaL thUyana Endhi*” (carrying the best garlands),  he
+  went seeking butter “*Ittiya veNNey thoduvuNNap pOndhu*“.
+- *aththiRam niRka em mAmai koNdAn* – While he was having such
+  greatness, he manifested his beauty etc and captured my complexion
+  \[i.e. I became pale in his separation\]. Did he, who cannot sustain
+  without uniting with me, not accept my complexion, due to not seeing
+  his greatness?
+- *alli malarth thaN thuzhAyum thArAn* – After capturing my complexion,
+  should he at least not give something which has had direct contact
+  with him \[thuLasi garland\] and uplift me? He is not doing that
+  either. At least if he did that, I can remain satisfied thinking “I
+  offered my complexion to get his garland”.
+- *ArkkidugO inip pUsal solleer* – Instead of calling out at the gates
+  of the one who tormented else. whose gates should we go to and call
+  out? Please tell me!
+- *valli …* – sarvESvaran who is mercifully resting in thirukkudandhai
+  which is surrounded by gardens filled with flower bearing creepers and
+  fertile fields.
+- *mA malark kaN vaLarginRa mAl* – I am not seeing the apt lord’s
+  blossomed lotus like flower, blossoming towards me. Implying, his eyes
+  have not given their special glance towards her. Implying that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  present to hear our cries.
+</details>
 </details>
 </details>

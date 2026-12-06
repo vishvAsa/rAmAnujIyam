@@ -1,7 +1,6 @@
 +++
 title = "०६ इनवेय् मलैयेन्दिनेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९३ - ०६</summary>
 
 इऩवेय्मलै येन्दिऩेऩ् याऩे ऎऩ्ऩुम्  
@@ -188,5 +187,137 @@ The Supreme Lord, Chief of the ‘Nitya Sūrīs’ in Heaven, having taken posse
 षष्ठ दशक.
 
 ता॥ गोवर्धन गिरियन्नु ऎत्तिदवनु नाने ऎन्दू, सप्त वृषभ गळन्नू संहरिसिदवनु नाने ऎन्दू करुगळन्नॆल्ला मेयिसिदवनु नाने ऎन्दू, पशुगळन्नु रक्षिसिदवनु नाने ऎन्दू, गोमल बालक रिगॆल्ला स्वामियु नाने ऎन्दू -ई नन्न मगळु हेळुत्ताळॆ इवळन्नु सर्वदेवाधिदेवनाद भगवत्तनु आवेशिसि इरबहुदष्टॆ ! ई उत्स लाक्षिय व्यापारगळन्नॆल्ला निमगॆ नानु एनॆन्दु वणि-सलि ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “She said that she is the one who performed krishNa leelAs such as lifting up the gOvardhana hill”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+inam – abundant  
+vEy – having bamboos  
+malai – gOvardhana hill  
+EndhinEn – lifted  
+yAnE – I  
+ennum – she said;  
+inam – surrounded  
+ERugaL – seven bulls  
+seRREnum – killed  
+yAnE – I  
+ennum – she said;  
+inam – as a single herd  
+An kanRu – calves  
+mEyththunum – shepherded  
+yAnE – I  
+ennum – she said;  
+inam – groups of  
+Anirai – cows  
+kAththEnum – protected  
+yAnE – I  
+ennum – she said;  
+inam – having similar qualities  
+Ayar – for the cowherd boys  
+thalaivanum – leader  
+yAnE – I am  
+ennum – she said;  
+inam – assembled  
+dhEvar – nithyasUris  
+thalaivan – sarvESvaran, who is the controller  
+vandhERak kolO – did he enter?  
+inam – enriched  
+vEl – like a spear  
+kaN – having beautiful eyes  
+nalleerkku – for you all  
+vEl – spear  
+inam – matching  
+kaNNi – having eye  
+en – my  
+magaL – daughter  
+uRRana – acquired  
+ivai – these aspects  
+en – how  
+sollugEn – shall I explain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “I lifted the gOvardhana hill which is having abundance of bamboos”; she said “I killed the seven bulls which surrounded me”; she said “I shepherded the calves as a single herd”; she said “I am the leader among the cowherd boys who have similar qualities like me”;did sarvESvaran, who is the controller of the assembled nithyasUris enter her? How shall I explain these aspects acquired by my daughter who is having a matching spear like eye to you all who are having enriched spear like beautiful eyes?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ina vEy malai* … – She said “I effortlessly held the gOvardhana hill
+  which has abundance of bamboos, like an umbrella was held upside
+  down”.
+- *inam* *ERugaL* … – She said “Not just one or two, but seven deadly
+  bulls were killed at once by me by strangling their necks”.
+- *ina An kanRu* … – She said “I shepherded the calves which were of the
+  same age as me as said in SrIvishNu purANam 5.17.19  ‘*vathsa
+  madhyagatham bAlam’ (*child amidst calves)”.
+- *ina Anirai* … – She said “as those who practice brahmacharyam
+  (bachelorhood) followed by gArhasthya dharmam (householder life), I
+  first tended the calves in my childhood and later tended cows”.
+- *ina Ayar …* – She said “While I engage in mischievous activities
+  along with the cowherd boys of my age as said in periyAzhwAr
+  thirumozhi 3.1.1 “*thannErAyira piLLaigaLOdu*” (krishNa along with
+  boys who match his age, qualities etc), there is none who can match my
+  mischiefs”.
+- *inath thEvar* … – Did the leader of nithyasUris who are comparable to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  not having any expectations from anyone, enter my daughter? \[Here,
+  *inam* is explained as “same species”\]
+- *inath thEvar* … -Alternate explanation – Since the nithyasUris do not
+  enjoy
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  individually and enjoy as a group only, inam indicates many groups of
+  nithyasUris. It is already said in thiruvAimozhi 2.3.10 “*adiyArgaL
+  kuzhAngaL*” (groups of nithyasUris).
+- *ina vEl …* – What shall I say to you all who are sharply observing
+  her thinking “what will she end up with?”.
+
+When asked “What is the difficulty in explaining?”, she says
+
+- *ina vEl kaNNi* … – Shall I explain the torment she is going through
+  which would normally be experienced by those who are caught in her
+  eyes? Those who are caught in her eyes go through what is explained in
+  thiruviruththam 6 “*uyir kAmingaL gyAlaththuLLE”* (Oh those who are in
+  this world! Save yourself).
+</details>
 </details>
 </details>

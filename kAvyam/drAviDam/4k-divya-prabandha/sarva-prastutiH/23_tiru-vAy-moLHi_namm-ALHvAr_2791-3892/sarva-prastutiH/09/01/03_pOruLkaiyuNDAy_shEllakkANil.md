@@ -1,7 +1,6 @@
 +++
 title = "०३ पॊरुळ्कैयुण्डाय् शॆल्लक्काणिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७५ - ०३</summary>
 
 पॊरुळ्कैयुण्डाय् शॆल्लक्काणिल् पोऱ्ऱियॆन्रेऱ्ऱॆळुवर्  
@@ -177,5 +176,144 @@ P
 \(i\) The worldly men are essentially selfish and they befriend only those who possess money and lavish praises on them. The latter easily succumb to these sycophants and are misled into believing that they are all genuine well-wishers, with no personal ends in view. The confidence-tricksters will then have no hesitation in fleecing the wealthy men, cheating them, right and left, all the time, and deserting them altogether, once their money is drained off.
 
 \(ii\) It is with supercilious disdain that the world looks on poverty. Piḷḷai Tirunaraiyūr Araiyar used to relate thus: A man grew rich with the help of a friend who, however, became poor in the process. The latter invited the former for dinner, on a certain occasion. The rich man would not, however, condescend to respond nor even care to enquire of the welfare of the poor man, lest, by doing so, he might (1) suffer in the estimation of the world, as having kinship with a poor man and (2) let the poor man rise in the estimation of the world, as one favoured by a rich friend. In dire contrast to this, the supreme Lord readily responds to the call of the destitute. All that one needs to do is to invoke His redemptive grace and not to shrink away from it, as and when it descends. It is, therefore, no use hankering after lesser persons, for protection; by doing so, one would be asking for trouble, like unto the little babe wanting to touch fire, mistaking it for a red seed (used for weighment of Gold).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All others but [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) would pretend as relatives when there is a benefit for them and will abandon when there is danger; hence, worship krishNa who is the natural Apathsaka (companion during danger) for all”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kai – in hand  
+poruL – wealth  
+uNdAy sella – present  
+kANil – when they see  
+pORRi enRu – performing mangaLASAsanam  
+ERRu – accepting (whatever was given by him (the individual))  
+ezhuvar – leave (as they desire);  
+iruL koL – abundance of ignorance and darkness  
+thunbaththu – very sorrowful  
+inmai – poverty  
+kANil – when they see  
+ennE – alas!  
+enbArum – showing compassion saying  
+illai – not there;
+
+(for the universe)  
+maruL koL – heart wrenching  
+seygai – having activities  
+asurar – demons  
+manga – to destroy them  
+vada madhurai – in northern mathurA  
+piRandhARku – for krishNa who incarnated in  
+aruL koL – being the target of his mercy  
+ALAy – being servitors  
+uyyal allAl – other than being uplfited  
+araN – other refuge  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When they (relatives) see the presence of wealth in his (individual’s) hand, they will perform mangaLASAsanam, accept what is given by him and leave; when they see very sorrowful poverty which has abundance of ignorance and darkness, they won’t be there to show compassion saying “alas!”; hence, other than being uplifted by being servitors and being the target of the mercy of krishNa who incarnated in northern mathurA to destroy the demons who were having heart-wrenching activities, there is no other refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *poruL kai uNdAych chellak kANil* – This individual will open the bag,
+  close the bag and save certain things. When such wealth is actively
+  being accessed by him and seen \[by others\]…
+- *pORRi enRu* – They will speak as if they are fully focussed on the
+  welfare of others. They will say “your wealth should increase
+  further”. He will affectionately look at them thinking “there is
+  someone who is fully caring towards us!”
+
+Knowing that he will never become merciless towards them,
+
+- *ERRu ezhuvar* – They will rise saying “We are leaving. Should you not
+  give us something?”
+- *iruL …* – When looking at poverty which causes ignorance and sorrow,
+- *ennE enbArum illai* – There is no one to even say “alas!” piLLai
+  thirunaRaiyUr araiyar would explain – An individual gives \[wealth\]
+  to another person and in the end becomes poor; the one who received
+  and became rich even would not come and enquire “how are you doing?”
+  Not just that, if that person who became rich visits the one who
+  initially gave him wealth and spends some time, at least others would
+  think “Oh! This (poor) person is related to that (rich) person” and
+  the poor person can survive with that reputation; but the second
+  person would not even do that.
+- *maruL …* – Now, it is explained that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is akarmavaSya (not affected by any karma) incarnates and helps his
+  devotees even when they did not have any wealth to offer, to eliminate
+  their sufferings. For one who incarnated without anyone praying to do
+  so, to destroy the demoniac clan which engages in activities which
+  cause bewilderment in the hearts of chEthanas (sentient beings).
+
+what should we do for him?
+
+- *aruL koL …* – Other than being the target of his mercy, and becoming
+  uplifted, all one needs to do is to not reject
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  mercy; emperumAn is of the nature that he will praise those who accept
+  his mercy as in [SrI bhagavath gIthA
+  7.18](http://githa.koyil.org/index.php/7-18/) “*udhArA*:” (magnanimous
+  persons). There is nothing in the individual to accept; for emperumAn,
+  there is nothing more to be done, since emperumAn is pUrNa (complete
+  in himself). The relationship \[between paramAthmA and jIvAthmA\] is
+  natural; if the individual decides to pursue emperumAn, emperumAn
+  considers it as his own gain; hence *vilakkAmai* (non-rejection) is
+  the only requirement.
+- *illai kaNdIr araNE* – This is the only protection; everything else
+  will end up as disaster only. Any other means which are considered as
+  protection is similar to a child considering fire to be a bundle of
+  gems. “*AdharENa yadhAsthauthi dhanavantha dhanEchchayA \| thadhAchEth
+  viSvakarthAram kOna muchyEdhabandhanAth \|\|*” (If one who gleefully
+  praises a wealthy person with the desire to acquire wealth, praises
+  the creator of the world with such great desire, why would he not be
+  freed from bondage?) – since he is used to praising others, he would
+  praise highly. But is he praising a magnanimous person? \[No\]
+  dhanavantham – useless blade of grass; there is no real love in him.
+  And who prayed to him? *dhanEchchayA* (those who are interested in
+  wealth). If the same desire is shown towards emperumAn who is the
+  owner of everything, who is much greater than the wealthy person
+  explained previously, emperumAn will not place this individual in a
+  position to praise a mortal person for wealth.
+</details>
 </details>
 </details>

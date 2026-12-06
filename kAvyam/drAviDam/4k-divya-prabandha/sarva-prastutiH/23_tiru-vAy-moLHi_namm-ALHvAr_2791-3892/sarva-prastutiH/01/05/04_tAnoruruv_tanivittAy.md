@@ -1,7 +1,6 @@
 +++
 title = "०४ तानोरुरुव् तनिवित्ताय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८३८ - ०४</summary>
 
 ताऩो रुरुवे तऩिवित्ताय्त्  
@@ -287,5 +286,158 @@ This introduction is the continuation of content part of the previous stanza. As
 \(i\) The Lord is at once the *Material* (Upādāna) cause, *Operative* (nimitta) cause and *Instrumental or efficient* (Sahakāri) cause of Creation.
 
 \(ii\) This is the key word for this stanza. The Master has come to reclaim His property (the Āḻvār) and He shall not be a party to its slipping through the fingers.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+ताऩोर् उरुवे तऩिवित्ताय्त् तऩ्ऩिल् मुमूवर् मुतलाय  
+वाऩोर् पलरुम् मुऩिवरुम् मऱ्ऱुम् मऱ्ऱुम् मुऱ्ऱुमाय्  
+ताऩोर् पॆरुनीर् तऩ्ऩुळ्ळे तोऱ्ऱि अतऩुळ् कण्वळरुम्  
+वाऩोर् पॆरुमाऩ् मामायऩ् वैकुन्तऩ् ऎम् पॆरुमाऩे.  
+
+tAn Or uruvE tani vittAi tannil mUvar mudalAya vAnOr palarum munivarum maRRum maRRum muRRumAi tAn Or peru nIr tannuLLE tORRi adanuL kaN vaLarum vAnOr perumAn mA-mAyan vaikundan en perumAnE.
+
+emperumAn remains unchanging even though He is the Material Cause of all that exists; He is the antaryAmI of the tri-mUrti-s, all the deva-s, all the sages, all the moving and non-moving things, without exception. He created a great Ocean in Himself and is lying down in that Ocean in His yoga nidrA. This Lord of all gods, who is beyond all comprehension in His leelA, is my very own Lord.
+
+The thought to be enjoyed here is that BhagavAn, on the one hand, is the Supreme Lord who is the Material Cause, the Instrumental Cause, and Supporting Cause for everything; however, He does not undergo even the slightest change in he process; and He is the antaryAmI of everything that [[P154]] exists, and is responsible for their functioning. This Supreme Being, out of His extreme compassion, lies down in the Milky Ocean, only thinking about all the different ways of sustaining all His creation. It is because of His utmost sauSIlyam, that He has come down from SrI vaikuNTham, and is within easy access to the deva-s whenever they need protection. He is none other than the Lord above all the gods, the Lord of the nitya sUri-s, the Lord of SrI vaikuNTham, and AzhvAr declares, "He is my own Lord – en perumAnE". The "en" brings out the sauSIlyam. svAmi DeSikan expresses this aspect of His sauSIlyam through the words "savidha Sayanatah" – "tAnOr peru nIr tan uLLE tORRi adanuL kaN vaLarum". 'savidha' means 'proximate, nearby'. BhagavAn, the Supreme Lord of all, gives up SrI vaikuNTham, and is reclining in the Milky Ocean to be within easy reach of the deva-s as and when they need His protection.
+
+SrI UV comments that the words 'peru nIr tan uLLE' can be taken to refer to divya kshetra-s such as SrI ra'ngam, where PerumAL has taken His arcA form and is reclining on a sand hill in the river kAvEri, just to be within easy access of all of us.
+
+Thus, out of His sauSIlyam, He chose to recline in the Milky Ocean to be within easy reach of the deva-s, and in divya kshetram-s such as tiru ara'ngam, to be within ease reach of the likes of us. – savidha Sayanatah.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has taken many efforts such as srushti etc without any expectation and attracted me, will not let me go due to his sauseelyam (simplicity) even if I said ‘no’ to him” and becomes convinced.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) accepts [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s relationship saying “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the controller of both spiritual and material realms and who has no expectation, attracted me through his auspicious qualities such as seelam (simplicity) etc and became my master”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – When asked “This is [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s nature. Now, what are you going to do?” 
+ [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if we try to leave, would the owner let go of us?” AzhwAr says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has taken many efforts such as srushti etc., without any expectation and attracted me, will not let me go due to his sauseelyam (simplicity) even if I said ‘no’ to him” and becomes convinced.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAn – He (who is indicated by the word “sath”)  
+Or uruvE – Having single form/substratum (sahakAri nirapEkshathvam – since he does not expect any assistance from any one – he is the ancillary cause)  
+thani – singular (nimiththAnthara rahithan – one who does not depend on the desire of any one else – he is the efficient cause)  
+viththu Ay – being the seed (upAdhAna – seeking no other raw-material – since he is the material cause)  
+thannil – (thus being the all three types of causes) his own inherent nature having sankalpam (vow)  
+mUvar – the three (brahmA, rudhra, indhra)  
+mudhalAya – et al, starting with,  
+vAnOr – dhEvathAs (celestial beings)  
+munivarum – rishis (sages)  
+palarum – many forms of jIvAthmAs  
+maRRum – other human forms  
+maRRum – other animal forms and plant forms  
+muRRumAy – all  
+thAn – He (who has the sankalpam/vow)  
+thannuLLE – as part of his inherent nature (within himself)  
+Or – without second entity (since there is no other entity)  
+peru nIr – Singular causal ocean  
+thORRi – created  
+adhan uL – (to create brahmA et al) inside that  
+kaN vaLarum – lying down  
+vaikundhan – resident of paramapadham  
+vAnOr perumAn – controller of nithyasUris  
+mAmAyan – (being without any expectation) with his amazing qualities and actions, having unlimited simplicity  
+em perumAnE – my master.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is indicated by the word “sath” having a single form (being the instrumental cause), being the singular (being the efficient cause) seed (being the material cause), out of his sankalpam (vow) became dhEvathAs (starting with brahmA, rudhra, indhra), rishis, many forms of jIvAthmAs, human forms, animal/plant forms and all forms. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) created a singular causal ocean within himself and lay down in that ocean (to create brahmA et al). Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the resident of paramapadham (spiritual realm) and the controller of the nithyasUris (eternally liberated souls), with amazing qualities and actions, is my master.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+\[Note: For any object, generally, three types of causes are explained. upAdhAna kAraNam – material cause – that which transformed to become the object; nimiththa kAraNam – efficient cause – that which caused the transformation; sahakAri kAraNam – ancillary cause – tools which are used for the creation. For example, when a pot is made – soil is the material cause, potter(‘s desire/will) is the efficient cause; stick and wheel are the instrumental cause\].
+
+- *thAn Or uruvE thani viththAy* – This phrase explains/matches
+  chAndhOgya upanishath 6.2.1 “*sadhEva sOmya idhamagra AsIdhEkamEva
+  adhvithIyam*” (Oh svEthakEthu who is eligible to drink sOmapAnam! This
+  universe, before creation was called “sath” was existing; it was
+  existing alone since there was no name and form, and was singular
+  (since there was no other substratum for it)). Here, three words
+  (sadhEva, EkamEva, adhvithIyam) indicate the distinct nature of
+  brahmam and also indicate that brahmam is the three types of causes
+  for creation. viththu (seed/cause) is to be read as  “*thAn viththu*“,
+  “*oru viththu*” and “*thani viththu*“.  “*thAn*” indicates that there
+  is no other upAdhAnam (raw-material) \[chith (souls)/achith (matter)
+  which are brahmam’s body in sUkshma state is the raw-material\];
+  “*Or*” indicates that there is no additional tools/instruments in
+  creation \[brahmam’s knowledge, power etc are the tools\]; “*thani*”
+  indicates that there is no additional instigator for creation
+  \[brahmam is the only instigator and his sankalpam/vow is the trigger
+  for creation\]. “*uru*” indicates beauty, i.e., brahmam beautifully
+  being the three types of causes himself.
+- *thannil mUvar mudhalAya* – Two explanations are given here:
+  - first,
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    is explained as the primary deity among brahmA, vishNu, rudhra –
+    Just like srI rAma was born amidst ikshvAku clan descendants and is
+    counted along as one of them and just like krishNa was born in the
+    yAdhava clan and was counted amongst them, bhagavAn too was born in
+    between brahmA and rudhra and was counted as one among the
+    thrimUrthis (three deities) – yet, he remains with his distinct
+    qualities, protects everyone and also performs creation/annihilation
+    being the antharyAmi for the other two.
+  - second, “*thannil*” is explained as “(dependent) on him” – as
+    explained in nArAyaNa anuvAkam “*sa brahmA: sasivas sEndhras
+    sOkshara: parama: svarAt*” (that
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    is the antharyAmi of brahmA, rudhra, indhra; he is sinless, supreme
+    and fully independent (untouched by karmAs)”; so, here mUvar is
+    explained as brahmA, rudhra and indhra.
+- *vAnOr palarum* – dhEvathAs starting with brahmA
+- *munivarum* – rishis starting with sanaka
+- *maRRum* – plants
+- *maRRum* – animals
+- *muRRum* – all those which are not stated
+- *Ay* – to create
+- *thAnOr peru nIr thannuLLE thORRi adhan uL kaN vaLarum* – Thus having
+  thought about creation, he first creates a huge ocean to lie down.
+- *vAnOr perumAn* – master of nithyasUris
+- *mAmAyan* – who has amazing qualities and activities
+- *vaikundhan* – being comfortably seated in srIvaikuNtam
+- *emperumAnE* – He is my Lord. When a property is slipping way, would
+  the owner leave it? A mother who gives birth to a child after many
+  difficult vrathams (sacrifices etc.), when the boy grows up and says
+  “I want to go overseas”, can she bear that? Similarly, when I was
+  suffering long time in this samsAram without knowledge, he is the one
+  who gave me true knowledge and made me realise who I am. But if I try
+  to leave him using that knowledge (saying he is supreme and I am very
+  lowly), can he bear it?
+</details>
 </details>
 </details>

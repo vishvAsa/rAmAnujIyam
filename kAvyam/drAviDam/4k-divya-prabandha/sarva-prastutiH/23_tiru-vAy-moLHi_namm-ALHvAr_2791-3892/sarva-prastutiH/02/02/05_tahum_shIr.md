@@ -1,7 +1,6 @@
 +++
 title = "०५ तहुम् शीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१६ - ०५</summary>
 
 तगुंसीर्त् तऩ्तऩिमुदलिऩुळ्ळे,  
@@ -200,5 +199,157 @@ C.f. Śloka 12 of the hymnal gems of Yāmuna, where He queries:
 
 > “Who but Śrīman Nārāyaṇa is the red lotus-eyed?  
 > Who but He is Puruṣottama, the highest?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तकुम् चीर्त् तऩ् तऩिमुतलिऩुळ्ळे  
+मिकुन्तेवुम् ऎप्पॊरुळुम् पटैक्क  
+तकुम् कोलत् तामरैक् कण्णऩॆम्माऩ्  
+मिकुम् चोति मेलऱिवार् यवरे?  
+
+tagum sIrt tan tani mudalinuLLE migum dEvum epporuLum paDaikka tagum kOlat tAmaraik kaN en ammAn migum cOdi mEl aRivAr yavarE?
+
+[[P27]] tan tani mudalil uLLE migum dEvum ep-poruLum paDaikka tagum sIr tagum kOlam tAmaraik kaNNan en ammAn migum cOdi mEl evar aRivAr? – No one can even comprehend the immense beauty and greatness of the tirumEni - divine form - of our Lord who has all the knowledge and the power to create all the great gods and everything else by His mere will and without any other accessories, and who has the beautiful lotus-like reddish eyes that befit His Supreme Lordship.
+
+SvAmi deshikan identifies the key aspect that is presented in this pAsuram in support of BhagavAn's Supreme Lordship as the beauty of His eyes - 'tad-anuguNa dR^isham' - He is One with beautiful lotus-like eyes that befit His Supreme Lordship - tagum kOlat tAmaraik kaNNan. There are some unique aspects of BhagavAn that do not apply to anyone else - the shrIvatsam mole on His chest, His being the Consort of lakShmI, His beautiful lotus-like eyes, etc. AzhvAr specifically sings about His beautiful eyes here - tagum kOlat tAmaraik kaN en ammAn. It is not just the beauty of the eyes that stands out about His eyes; the very sight of His eyes falling on anyone will wipe out all their sins.
+
+The beauty of His eyes are sung in the veda-s. In the upaniShad, when the process of creation is described, the word 'aikShata' is the one that is used: sad eva saumyedam agra AsId ekam eva advitiyam tad aikShata bahu syaM prajayeya (taitt. 2.1.1), and also in the subsequent description. Even though the word is generally translated as 'It thought', it really is derived from the word 'IkSha' - to see.
+
+By the very beauty of His eyes, He can conquer anyone. 'jitaM te puNDarIkAkakSha namaste vishva bhAvana' - The Creator of the Universe, shrIman nArAyaNan, wins over the devotee by His very lotus-eyes.
+
+HanumAn describes rAma to sItAdevI through a reference to His lotus-like eyes that steal the minds of all devotees - "rAmah kamala patrAkShaH sarva sattva manorathaH”. In chAndogya upaniShad (1.6.6 & 7), we have the description –
+
+य एषोऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते---।  
+तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी---॥  
+ya eShaH antarAditye hiraNmayaH puruSho dR^ishyate …. ।  
+tasya yathA kapyAsaM puNDarIka evam akShiNI ….. ॥  
+
+He shines like gold in the middle of the Sun, and His eyes shine like the blossoming lotus. The write-ups for the nAma-s padma nibhekShaNaH (347), aravindAkShaH (349), and [[P28]] shubhekShaNaH (395), in the shrI ViShNu sahasra nAma e-book contain a lot more detail about the mahimA - greatness of BhagavAn's lotus eyes, with many additional supports from the shruti and smR^iti-s.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Due to his having lotus-eyes, he alone is supreme”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the lotus-eyed nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which reveals his supremacy.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thagum – suitable (for creation etc)  
+sIr – one who is having qualities such as gyAnam (knowledge), Sakthi (capability) etc  
+than – his  
+thani – distinct  
+mudhalin uLLE – in the vow which is the cause (for the world)  
+migum – greater (which leads to the doubt of being controller)  
+thEvum – celestial beings such as brahmA, rudhra et al  
+epporuLum – all beings/objects starting with humans  
+padaikka – to create  
+thagum – that which highlights that “he is suitable”  
+kOlam – beautiful  
+thAmarai – like a lotus flower  
+kaNNan – with the eyes  
+emmAn – than my master  
+migum sOthi – param jyOthi (supreme radiance)  
+mEl – greater than this  
+aRivAr – knowers (among vaidhikas)  
+yavar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Are there any vaidhikas who know someone greater in radiance than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has lotus like beautiful eyes which highlight the ability to create great dhEvas (brahmA, rudhra et al), human beings and all other entities just with his distinct will/vow and who has suitable qualities such as knowledge, ability etc for creation etc?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thagum* … *padaikka* – One who is having those qualities such as
+  gyAnam, Sakthi etc., which are used in creation
+- *than thani mudhalinuLLE* – primordial matter which is the cause for
+  all material effects; it can also be said as the sankalpa gyAnam
+  (divine will) of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  as said in thaiththiriya upanishath “*bahusyAm*” (let me become many)
+  which is the cause for creation.
+- *thani mudhal* – Singular cause; differentiating from philosophers
+  such as those who present paramANu (atomic particles) as kAraNam
+  (cause)
+- *migum dhEvum* … – dhEvathAs (celestial beings) who are at times
+  confused to be supreme. Their supremacy is only visible until the
+  doubt is cleared as seen in SrI rAmAyaNam bAla kANdam 75.19 “…adhikam
+  mEnirE vishNum…” (once the dhEvas saw vishNu breaking Siva’s bow, they
+  understood the greatness of vishNu).
+- *epporuLum* – All objects. His eyes reveal that he is the one who is
+  qualified to create everything. Even if he does not have the ability
+  to protect \[hypothetically speaking\], he has eyes which are most
+  beautiful, cool and those which won over me. He is the most radiant.
+  He too was won over in a similar manner as in the case of thiruvadi
+  (hanuman). nampiLLai explains SrI rAmAyaNam sundhara kANdam 53.8 here.
+  *rAma:* – One who is completely beautiful; *kamalapathrAksha: –* his
+  eyes are like a swirl in a river (to get sucked in); what is the
+  ability of those eyes? *sarvasathvamanOhara:* – They could even steal
+  the heart of mine (who is born as an animal that jumps from branch to
+  branch). *rUpadhAkshiNyasampanna: prasUtha:* – one who has unlimited
+  bodily qualities and spiritual qualities has appeared as SrI rAma;
+  *jankthmajE* – Oh SIthA! you too are equally great (hanuman speaking
+  towards her in most eloquent manner).
+- *migum sOthi* – As seen in chAndhOhya upanishath “*paramjyOthirupa
+  sampadhya:*” (reaching brahmam who is explained by the term
+  paramjyOthi:), nArAyaNa sUktham “*nArAyaNana parOjyOthi:*” (nArAyaNa,
+  the supreme radiance) etc., [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  alone is explained as paramjyOthi.
+- *mElaRivAr yavarE* – Is there anyone who knows “Except [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  there is someone else talked about and established through nArAyaNa
+  anuvAkam (sUktham)”?
+- *yavarE* – This is similar to
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
+  challenging everyone in sthOthra rathnam 11 “*vaidhika: ka:*” (which
+  vEdhAntha scholar who rejects your supremacy over all other dhEvathAs?
+  – implies no one will do that). Is there any vEdhAntha scholar who
+  shows jealousy towards you who is clearly glorified in nArAyaNa
+  anuvAkam etc? If such a person exists, he can be declared as avaidhika
+  (one who is ignorant of vEdhAntha). This is explained in pAdhma
+  purANam “*vishNu bhakthi vihInO … thasya uthpaththir nirUpyathAm*”
+  (Even though one is well learned in all SAsthram, if he does not
+  accept the supremacy of
+  [vishNu](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  he is not entitled to be called a brAhmaNa and his birth is
+  questionable).
+</details>
 </details>
 </details>

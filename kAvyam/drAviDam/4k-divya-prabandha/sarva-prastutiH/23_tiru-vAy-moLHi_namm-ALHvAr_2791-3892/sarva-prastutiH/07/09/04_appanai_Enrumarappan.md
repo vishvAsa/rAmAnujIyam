@@ -1,7 +1,6 @@
 +++
 title = "०४ अप्पनै ऎन्रुमरप्पन्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४४ - ०४</summary>
 
 अप्पनै ऎन्रुमरप्पन्? ऎन्नागिये  
@@ -155,5 +154,110 @@ Thro’ me, taking care to see no blemish creeps in, at that?
 \(ii\) Empār would reinforce the purport of this song, by saying: “when the Lord preaches directly, as He did, in His Song Celestial (Bhagavad Gītā), such gospel is indeed absolutely free from blemishes. On the other hand, when our human ingenuity is called into play, in bringing out laudatory hymns, it is laboured out, bearing the mark of our limitations. But when God chooses us as His select instrument for the propagation of His message to the world at large, He Himself speaks, untainted by the imperfections of His medium. As a matter of fact, He rids the medium of all imperfections and it is this that the Āḻvār gratefully acknowledges in this song”.
 
 [c.f. Milton’s exclamation in his swan-song:—“Give me now my lyre, I feel the stirrings of a gift divine, within my bosom blows unearthly fire, Lit by no skill of mine”.]
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is nothing amazing if he sings his glories himself; but he got me who is unqualified, to do it; I have no means to forget this favour”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en AgiyE – in me  
+thappudhal inRi – without missing  
+thanai – him  
+thAn – himself  
+kavi solli – singing praises  
+oppu ilA – matchless  
+thI – cruel  
+vinaiyEnai – me, the sinner  
+uyya – to be uplifted  
+koNdu – accepted
+
+(like interacting with nithyasUris, who are unaffected by the defects of samsAram)  
+seppamE – honestly  
+seydhu thiriginRa – acting and interacting  
+sIr – quality (simplicity)  
+kaNdu – on seeing  
+appanai – one who is benefactor in this manner  
+enRu – even if he becomes harmful  
+maRappan – will I forget?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) accepted me, the matchless cruel sinner; being within me, he sang praises on him, without missing \[anything\], and uplifted me. On seeing his quality of having honest actions and interactions, even if such benefactor becomes harmful, will I forget him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *appanai enRu maRappan* – When will I forget the benefactor? \[Never\]
+
+When asked “Now, will you be able to forget him even if he causes harm to you? And, what favour did he do which makes you never forget him?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *en AgiyE thappudhal inRith thanaik kavi thAn solli* – When having me
+  as a tool to sing, he sang in such a manner that he is unaffected by
+  my defects.
+- *en AgiyE* – Being with me;
+  [embAr](http://acharyas.koyil.org/index.php/embar/) mercifully gives
+  an explanation for this – if he himself sings, it will be excellent;
+  if I sang too, I will try hard and somehow complete it. But, even
+  while having me as a tool and singing, he completed it without getting
+  affected by my defects.
+- *thanaik kavi thAn solli* – he sang matching the object \[himself\] of
+  praise.
+- *oppu ilAth thI vinaiyEnai uyyak koNdu* – For having me as a tool and
+  making me sing this, how much did I change from my previous
+  \[materialistic\] state? Have I progressed even a little bit since
+  then?
+- *oppu ilAth thI vinaiyEnai uyyak koNdu* – AzhwAr is saying “I am
+  comparable to him”. Just as there is no match for his omniscience and
+  omnipotence, there is no match for my ignorance and incapability.
+- *uyyak koNdu* – Accepting me to uplift me as said in thaiththirIya
+  upanishath “*santhamEnam*” (the learned people accept him to exist).
+- *seppamE seydhu thiriginRa* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “with me who has a mischievous heart,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  interacted honestly just as he would interact with nithyasUris who are
+  unaffected by the defects of samsAram”; or he is saying “emperumAn who
+  protects me”.
+- *sIr kaNdE* – On meditating upon such qualities such as seelam
+  (simplicity) etc, when will I forget my benefactor?
+</details>
 </details>
 </details>

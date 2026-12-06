@@ -1,7 +1,6 @@
 +++
 title = "०४ उरुवदु इदुवॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०९ - ०४</summary>
 
 उरुवदु इदुवॆन्रु उनक्काळ्पट्टुनिन्कण्  
@@ -165,5 +164,115 @@ My ignorant mind is indeed in a state of strife.
 \(i\) When one submits to the Lord’s protection, true to one’s essential nature of exclusive dependence on the Lord one has indeed to resign oneself to His good grace and benign will, without casting doubts of any kind on His dispensation. It should indeed be left to the Lord’s sweet will and discretion to deal with us in any manner He deems fit and feasible. And yet, the Āḻvār feels agitated whether the Lord would at all be pleased to bless him with eternal service unto Him in close proximity or still keep him on, in the bondage of ‘Saṃsāra’. The Āḻvār’s misery is all the more poignant, he being right in the vanguard of ‘Prapannas’, whose firm conviction it is, that the Lord is their Sole Sustainer on whom they are totally dependent. It is the exuberance of God-love, which induces such frightful misgivings in the Āḻvār, despite his firm faith in the Lord and his awareness of this *prima facie* contradiction, between conviction and conduct, only goes to augment his misery.
 
 \(ii\) When questioned by the Lord as to why he allowed himself to be haunted by such fears, the Āḻvār observes that neither he Devas nor the Asuras could comprehend His true nature and manner of dispensation and it was just possible that the Lord had put bin also on the same footing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Seeing that you are difficult to be attained by dhEvas and asuras, my heart is becoming agitated”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(while there is same relationship)  
+vAnavar – dhEvas, celestial beings who are favourable  
+thAnavarkku – and dhAnavas, demoniac beings who are unfavourable, without any difference
+
+(in easy approachability for the devotees and supremacy)  
+enRum – always  
+aRivadhu – to know  
+ariya – being difficult  
+ari Aya – being narasimha  
+ammAnE – Oh lord!  
+idhu – this state of SEshathvam (servitude)  
+uRuvadhu – apt  
+enRu – establishing well  
+unakku –  for you (who is the recipient of such servitude)  
+Atpattu – allowing me to be a servitor  
+nin kaN – towards you (who is the lord)  
+peRuvadhu – to get the result  
+edhu kol – which one (kainkaryam matching my nature or being in this samsAra)?  
+enRu – as  
+pEdhaiyEn – ignorant me (who cannot accept that whatever you grant is apt), my  
+nenjam – heart  
+maRugal seyyum – is becoming agitated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh lord narasimha who is always difficult to know for dhEvas, celestial beings who are favourable and dhAnavas, demoniac beings who are unfavourable, without any difference! Establishing well that this state of SEshathvam is apt, allowing me to be a servitor for you, being an ignorant person, my heart is becoming agitated thinking “which result will I get towards you?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uRuvadhu idhu enRu* – Considering that this servitude is best.
+- *unakku Atpattu* – Engaging in service to you. If one knows “our true
+  nature is to be subservient to bhagavAn”, the natural result is
+  service to such bhagavAn.
+- *nin kaN peRuvadhu edhu kol enRu* – Wondering what I am going to get
+  from you. What is the reason for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who has full
+  understanding about his own nature, who knows that kainkaryam (service
+  to bhagavAn) is the best, who knows “ISvara will not give anything
+  else \[other than kainkaryam\] for ananyaprayOjana (one who does not
+  seek any other benefit)”, to say “what will I get from you?” ? AzhwAr
+  is really wondering “Will
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) let
+  me remain in this samsAram saying ‘I will liberate you when the time
+  is ripe’ or will he manifest himself quickly understanding my great
+  desire?”
+- *pEdhaiyEn nenjam maRugal seyyum* – My heart which does not have the
+  knowledge “I will get the result that was desired by me”, became
+  agitated.
+
+When asked “What is the reason for such agitation?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Heart’s lack of knowledge is the reason; and you ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) too are a reason”
+
+- *vAnavar …* – As said in jithanthE sthOthram “*dhEvAnAm dhAnavAnAm*”
+  (for the celestials and the demoniac people), being the lord for both
+  of them, he is difficult to be known by both dhEvas and asuras, but
+  still, in that same state, you revealed yourself to a small child
+  (prahlAdhAzhwAn); not knowing, which group am I part of? This is
+  similar to arjuna asking krishNa “Which group am I part of?” after
+  krishNa explained the difference between dhEvas and asuras in SrI
+  bhagavath gIthA. What was the remedy  given by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for
+  this? He manifested his saulabhyam (easy approachability). emperumAn
+  says – as you say that I am easily approachable for my devotees, and
+  if you are in that group of devotees, is it not clear that you can
+  easily attain me?
+</details>
 </details>
 </details>

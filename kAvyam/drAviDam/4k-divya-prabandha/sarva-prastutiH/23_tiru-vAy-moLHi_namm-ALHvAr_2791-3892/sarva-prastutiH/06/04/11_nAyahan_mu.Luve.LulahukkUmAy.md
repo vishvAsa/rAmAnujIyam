@@ -1,7 +1,6 @@
 +++
 title = "११ नायहन् मुऴुवेऴुलहुक्कूमाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८६ - ११</summary>
 
 नाय कऩ्मुऴु वेऴुल कुक्कुमाय्  
@@ -219,5 +218,109 @@ From them remain apart, will blemishless devotees become.
 ई दशकदल्लि श्री शठारिमुनिवररु श्री कृष्णावतारद रास क्रीडादि वैभववन्नु वर्णिसलु उपक्रमिसि-गोपीविहार-गोव वर्धनोद्धारण-काळियमर्दन-अनशयन-वेणुगान-पशुघासन नीळासमाशेष-मल्लनि बर्हण मत्तगजमर्दन- दामोदरबन - पूतनास्तन्यपान-शकटासुरमर्दन - गोकुलवास - कंसवध बक विदारण – वृषभध्वंसन – यमळार्जुन भन त्रिविक्रमचरित - नानावतारगळल्लि शत्रुनाशन बाणासुर सहस्रबाहुच्छेदन-वैदिक पुतानयन भारत समरवन भूभारहरणाद्यने कचेष्टित गळन्नु अनुसन्मान माडि अत्यन सृष्टरागि- “ननगॆ समानरु यारु इदारॆ ? ' ऎन्दु तम्म निस्समत्ववन्नु हेळि, श्रीकृष्णावतार चरित्र गळन्नॆल्ला तावु प्रत्यक्षवागि अनुभविसिदन्तॆये वर्णिसि इरुत्तारॆ. 
 52 
 षष्ठॆ शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learned this decad which speaks about krishNa’s activities, will become an exclusive devotee of krishNa like himself”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the result as becoming an exclusive devotee of bhagavAn on having connection with this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+muzhu Ezh ulagukkum – for all worlds  
+nAyagan – controller  
+Ay – being  
+muzhu Ezh ulagum – the worlds which are controlled
+
+(to save from total deluge)  
+than – his  
+vAyagam – inside his mouth  
+puga – to enter  
+vaiththu – keep  
+umizhndhu – spit out
+
+(being the antharyAmi)  
+avaiyAy – having them as his body  
+avai allanum – being untouched by their defects  
+Am – being  
+kEsavan – krishNa, who killed kESi (the demon in the form of a horse)  
+adi iNai misai – on the divine feet  
+kurugUrch chatakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sonna – mercifully spoke  
+thUya – faultless  
+Ayiraththu – thousand pAsurams  
+ip paththAl – by this decad (which highlights the krishNAvathAram)  
+thuvaL inRip paththar Avar – will be endowed with ananya prayOjana bhakthi (devotion without any other expectation) towards krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr mercifully spoke this decad among the thousand pAsurams on the divine feet of krishNa, who killed kESi. krishNa, who is the controller of all worlds, made the worlds which are controlled, enter through his mouth, kept them safely and spat them out, having all of them as his body and still being untouched by their defects; by this decad, one will be endowed with ananya prayOjana bhakthi towards krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nAyagan* … – Being the controller of all chEthanas (sentient beings)
+  and achEthanas (insentient entities) , protecting them all by placing
+  them in his divine stomach during deluge, letting them out so that
+  they are not compressed for space inside, having them all as his body
+  to have them identified as “thAn” (himself) in all states and forms,
+  and being untouched by their defects even when he has them all as his
+  body.
+- *kEsavan adi iNai misai* – On the divine feet of sarvESvara who is the
+  killer of kESi. It is explained \[by
+  [pUrvAcharyas](http://acharyas.koyil.org)\] that
+  “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking
+  together the supremacy which was explained in the previous decad and
+  krishNAvathAram where emperumAn killed kESi which is explained in this
+  decad and concludes here in this manner”. Another explanation – also
+  explained as speaking about krishNa’s aspects/activities only as said
+  in mahAbhAratham sabhA parvam 38.23 “*krishNa Eva hi lOkAnAm*”
+  (krishNa is the cause for all worlds).
+- *thUya Ayiraththu ippaththAl paththar Avar thuvaL inRiyE* – Those who
+  practice this decad will become like
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). Due to the
+  presence of this decad, the thousand pAsurams are having purity;
+  alternatively – among the thousand pAsurams, since this decad speaks
+  about krishNa’s activities, it can be said as the decad which is
+  having purity.
+- *thuvaL inRiyE paththar Avar* – thuvaL means defect. That is, instead
+  of seeking out other incarnations of emperumAn, they will immerse in
+  krishNAvathAram only.
+</details>
 </details>
 </details>

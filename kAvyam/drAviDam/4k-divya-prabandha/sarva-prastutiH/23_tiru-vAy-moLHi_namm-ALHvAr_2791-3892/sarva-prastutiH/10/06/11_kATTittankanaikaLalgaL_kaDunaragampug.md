@@ -1,7 +1,6 @@
 +++
 title = "११ काट्टित्तन्कनैकळल्गळ् कडुनरगम्पुगलॊळित्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४८ - ११</summary>
 
 काट्टित्तन्कनैकळल्गळ् कडुनरगम्पुगलॊळित्त  
@@ -213,5 +212,108 @@ e
 \(i\) This end-song, which usually details the benefits accrued to the chanters of the songs, in this decad, says that these songs will feast the ears of the Celestials, in Heaven sumptuously and that they will never feel satiated. On the face of it, this sounds like a departure from the general pattern of the end-songs of the other decads. But it is not so. What is actually meant to be conveyed by this song is that the chanters of this decad will surely go to Heaven and there again recite these ten songs, much to the delectation of the ‘Nityas’ (Eternal heroes) and ‘Muktas’ (released souls) over there, who would want to hear these songs, over and over again, without satiety.
 
 \(ii\) Unlike Tonṭaraṭippoṭi Āḻvār, who concludes his ‘Tirumālai’, the hymnal garland comprising forty-five songs, referring to them, in all humility, as petty and immature, Nammāḻvār speaks of Tiruvāymoḻi, in such glorious terms as ‘Ceñcol’ (choice diction, sweet and chaste), a grand treat indeed, even to the exalted denizens of the Eternal Land who go into raptures the very moment these songs fall on their ears. The Āḻvār is but the mouth-piece of the Lord, Who sang these songs through His chosen medium. So sweet and scintillating are these songs that they throw the very medium into raptures. In this particular decad, the Lord enshrined in Tiruvāṭṭāṟu is depicted as the Grand Deliverer, ready to take the Āḻvār to Heaven, ridding him of the earthly bondage and all that goes with it. Even the chanters of this decad are assured of heavenly ascent and when they reach Heaven, those on the yonder side curiously enquire as to what is going on on earth. The new-comers would naturally refer to Saint Nammāḻvār and his glorious hymns as of outstanding interest, whereupon the heavenly denizens would insist upon listening to these hymns sung by the former. And now, the ball is set in motion and the recital goes on, over and over again, pressed ever more by the incessant demands of the rapturous audience.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “nithyasUris are the ones who can enjoy this decad”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+than kanaikazhalgaL – his divine feet (which are perfectly enjoyable due to having resounding anklets which reveal his valour)  
+kAtti – showing  
+kadu – unbearable  
+naragam pugal – entry in to this hellish samsAram (material realm)  
+ozhiththa – one who eliminated  
+vAttARu – in thiruvAttARu  
+emperumAnai – on the lord  
+vaLam – beautiful  
+kurugUr – controller of AzhwArthirunagari  
+satakOpan – nammAzhwAr’s  
+pAttAy – song  
+thamizh mAlai – thamizh garland  
+AyiraththuL – among the thousand pAsurams  
+sevikku iniya – like a nectar to the ears  
+senjol – being honest words (due to all the three faculties viz mind, speech and body being in harmony)  
+ip paththum – this decad  
+vAnavargaL – nithyasUris  
+kEttu ArAr – will never become satiated, hearing this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the controller of beautiful AzhwArthirunagari, composed thousand pAsurams in the form of a garland of song on the lord in thiruvAttARu who eliminated my entry in to this unbearable, hellish samsAram by showing his divine feet; nithyasUris, hearing this decad among those thousand pAsurams, which is having honest words which are like nectar to the ears, will never become satiated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAttith than kanai kazhalgaL* – Without any reason, emperumAn
+  manifested his divine form which reveals his svarUpa (true nature),
+  rUpa (forms), guNa (qualities), vibhUthi (wealth).
+- *kadu naragam pugal ozhiththa* – He fulfilled our desire as prayed in
+  thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate
+  this lowly life anymore).  For those who are wise, this samsAram is
+  the unbearable hell.
+- *vaLam …* – AzhwAr who owns the beautiful AzhwArthirunagari.
+- *pAttAya …* – Hearing this decade among the thousand pAsurams which
+  are well mixed with music as said in SrI rAmAyaNam bAla kANdam 4.8
+  “*pAtyE gEyE cha madhuram*” (both words and music are sweet).
+- *ArAr vAnavargaL* – After hearing this, they \[nithyasUris\] will say
+  “recite again, recite again” and will never be satiated with what was
+  heard. Those who just weep and stammer being unable to reveal their
+  emotions after enjoying bhagavAn’s qualities, will not leave these
+  pAsurams after hearing them.
+
+When asked “What is the reason for their ever unsatiated state? Is it due to experiencing his qualities such as simplicity?” AzhwAr says “No, it is because of being won over by these pAsurams”.
+
+- *sevikkiniya* – As said in SrI rAmAyaNam sundhara kANdam 31.1
+  “*samSravE madhuram vAkhyam*” (words which are sweet to hear), instead
+  of becoming sweet after entering through the ear and reaching the
+  heart, it is pleasing to the ear itself.
+
+When asked “What is the reason for that?” AzhwAr says,
+
+- *senjollE* – It is because the thoughts, speech and action are in
+  harmony. He himself said in thiruvAimozhi 6.5.11 “*sindhaiyAlum
+  sollAlum seygaiyinAlum dhEvapirAnaiyE*” (having attained him with the
+  three faculties viz mind, speech and body) and “*sendhamizh paththum*”
+  (this decad in the form of thamizh pAsurams which honestly reveal the
+  meanings) \[in the same pAsuram\].
+</details>
 </details>
 </details>

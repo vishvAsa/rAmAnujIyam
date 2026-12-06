@@ -1,7 +1,6 @@
 +++
 title = "०९ आवित्तिहैक्क ऐवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३९ - ०९</summary>
 
 आवि तिगैक्क ऐवर् कुमैक्कुम् सिऱ्ऱिऩ्पम्,  
@@ -172,5 +171,144 @@ Keeping me unto petty pleasures of the senses five exposed?
 107 
 गळिगॆ, कविक्कॊळ्ळुव-(नन्नन्नु) सेरिसिकॊळ्ळलु कूगि करॆदुकॊळ्ळुव काल-समयवु, इन्न म्- ईगलू, कुकादो - सविापिसुवु 
 दिल्लवो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act to finish AzhwAr as “by showing the worldly pleasures and keeping me away from your divine feet”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Are you planning to keep me in this samsAram where the senses which are under your control, are rampant, and to finish me? Will the day I reach your divine feet not arrive soon?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) expands upon his words from previous pAsuram “*puRaththittu innam keduppAyO*?” and says “Will the day I reach your divine feet not arrive soon?”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “How did I trouble you here?” and AzhwAr responds “If you keep me in this world where one gets sucked into the visually appealing aspects, is there anything you need to separately do to trouble me?”. He further says “When you decide to keep me here, is it not like you digging a pit and pushing me in there?”. As said in [SrI bhagavath gIthA 16.19](http://githa.koyil.org/index.php/16-19/) “*thAn aham dvishatha: krUrAn samsArEshu narAdhamAn \|* *kshipAm*i …” (I continuously push those (demoniac people) who are having hatred towards me (as explained previously), being cruel, being lowly amongst men, being inauspicious, in births (which contain repeated birth, death, old-age and disease), that too, in demoniac births).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Avi – heart  
+thigaikka – to tremble  
+aivar – the five senses  
+kumaikkum – torturing saying “give me more”  
+siRu – insignificant  
+inbam – sweet pleasures  
+pala – in many varieties  
+kAtti – revealing  
+nI – you (who have the ability to destroy these)  
+pAviyEnai – me who is a sinner (to be residing in this sorrowful place while being qualified to be joyful endlessly)  
+paduppAyO – are you planning to finish me?  
+vaiyam – earth  
+thAvi – measured to claim full ownership  
+koNda – accepted  
+thadam – infinitely enjoyable  
+thAmaraigatku – to engage in the divine lotus feet  
+kUvik koLLum – to invite me  
+kAlam – the time  
+innam – even at this stage (when I have realised that even the sight of worldly pleasures is the cause to disaster)  
+kuRugAdhO – Will it not happen soon?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Are you planning to finish me who is a sinner, by revealing the many varieties of insignificant, sweet pleasures which are causing my heart to tremble by saying “give me more” and torturing the five senses? Your infinitely enjoyable, divine lotus feet measured the earth to claim full ownership and accepted it. Will the time to invite me to engage in those divine feet, not happen soon, even at this stage?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Avi thigaikka* – To make the heart/mind, which is the root for the
+  senses, tremble.
+- *aivar kumaikkum* – \[Instead of saying “aindhu” (as non-living
+  thing), “aivar” (as living thing) is used\] Due to the level of
+  cruelty, they are addressed like a chEthana (sentient). Just as a weak
+  person will be tortured by five strong persons, each sense will try to
+  extract the best for its interest. Even if they torture like this, at
+  least if there is some taste, one can accept.
+- *siRRinbam* – Like \[non-existing\] honey in muLLi flower. They are as
+  said in [thiruvAimozhi
+  3.2.6](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-6-kirpan-killen/)
+  “*aRpa sArangaL*” (insignificant pleasures). Even if you were to be
+  discarded, at least there should be a lot more to enjoy \[even that is
+  not there\].
+- *pAviyEnai* – I who am born to enjoy endless great pleasure as said in
+  thiruvAimozhi 10.9.11 “*andhamil pErinbam*“, am caught in enjoying
+  such insignificant pleasures.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who said in
+  [thiruvAimozhi
+  4.5.3](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-3-vivil-inbam/)
+  “*vIvil inbam miga ellai nigazhndhanan*” (one who is in the ultimate
+  state of continuous bliss), is saying this now.
+- *pala* – I am not so weak to be just bound by one aspect – so there
+  are many aspects.
+- *nI kAttip paduppAyO* – Are you, the saviour, yourself showing these
+  to finish me?
+- *kAttip paduppAyO* – The same aspects without which the worldly people
+  cannot survive, are causing
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) bewilderment
+  at the very sight of them. There is a particular species of birds
+  named “asuNamA”. These birds cannot be easily caught. Those who try to
+  catch them will first sing and hearing that, the birds will become
+  attracted and melt. At that time, they will beat the drums loudly.
+  Unable to tolerate the sound, they will fall. Similarly, AzhwAr melts
+  on enjoying bhagavAn’s guNas (qualities). At that time, if he sees
+  worldly matters, he will fall. The nature of worldly pleasures is such
+  that – even after enjoying a pleasure for many days, when being away
+  for some time from that, one cannot meditate upon that and explain the
+  nature of that experience clearly; in spite of such nature, one
+  becomes attracted to them due to the abundance of sins.
+- *thAvi …* – While speaking about something else
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  act of measuring the world),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  establishing his goal.
+- *thAvi vaiyam koNda* – Explains the potency of emperumAn in fulfilling
+  what he desires. Explains how effortlessly he measured the entire
+  earth.
+- *thadam thAmaraigatkE* – In the divine feet which have infinite
+  enjoyability. With this – the goal is explained. By saying “*kUvik
+  koLLum kAlam*” (the time you will invite me), the nature of the means
+  is explained. By saying “*innam kuRugAdhO*” (has it not arrived yet),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  taste/craving is explained. Would you still delay even after the stage
+  where I will be finished on seeing worldly matters and not giving up
+  attachment to your divine feet knowing well their enjoyable nature?
+  During the final days of
+  [piLLAn](http://acharyas.koyil.org/index.php/pillan/),
+  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) goes to him
+  to enquire about his health. piLLAn keeps saying ” *kUvik koLLum kAlam
+  innam kuRugAdhO?*“. Hearing that nanjIyar starts crying. Seeing that
+  piLLAn says to nanjIyar “Why are you crying? Does it appear that what
+  I am going to get in paramapadham is any lesser than our current
+  situation here?” \[piLLAn indicates that nanjIyar should not be crying
+  and should instead be relishing the thought that he will be in
+  paramapadham soon\].
+</details>
 </details>
 </details>

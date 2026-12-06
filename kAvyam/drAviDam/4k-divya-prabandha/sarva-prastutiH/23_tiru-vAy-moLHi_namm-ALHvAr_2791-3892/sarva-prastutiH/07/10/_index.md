@@ -1,7 +1,6 @@
 +++
 title = "+१० इन्बम्पयक्क"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -56,5 +55,64 @@ title = "+१० इन्बम्पयक्क"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the last decad, the Āḻvār, who thought in terms of repaying the Lord’s kindness in choosing him, of all persons, for the sacred mission of singing ‘Tiruvāymoḻi’, was bewildered on finding nothing, he could offer unto the Lord, for there wasn’t anything he could call his own and the Lord, who is above wants of any kind, would need anything from him either. The merciful Lord would not, however, keep a devotee of such a high order in a state of mental torture. And so, He told the Āḻvār that he too would be given a chance to fulfil his desire by singing this hymnal in the pilgrim centre, called ‘Tiruvāṟaṉviḷai’ (Kerala State), unto Him and His Divine Consorts, much to Their delectation. It may be recalled, at this stage, that Śrī Rāma listened to His own story, Rāmāyaṇa, sung by Kuśa and Lava, the Divine lads, His own progeny. Even so, it was not on all fours with the assignment currently given to the Āḻvār by the Lord. There Śrī Rāma was alone when He granted audience to the young minstrels, having got separated from Sītā, the Divine Mother, whose story, (Sītāyāścaritam mahat) Rāmāyaṇa virtually is. But here, the Lord in His Iconic form, is looking forward to the ecstatic experience of listening to the rapturous songs of Tiruvāymoḻi, sung by the love-intoxicated Āḻvār, in the company of His Divine Consorts. The Āḻvār leaps with joy, finding that the Lord not only got the hymns sung by him but was also intent upon listening to his chanting them. How gracious of Him indeed! The Āḻvār, therefore, attempts to render the service assigned to him, at Tiruvāṟaṉviḷai in this decad, looking upon that holy place as his final goal, to the exclusion of all else, even as Hanumān said ‘Bhāvonānyatragacchati’, thereby expressing his stout determination not to forsake this land trodden upon by Lord Rāma and go elsewhere, not even the much-coveted Heaven. As a matter of fact, God would have nothing of our own and there is nothing we can call our own either. All that He expects from us, in return for all that He does, is to do His bidding and this is taken by Him as adequate expression of our gratitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the tenth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became blissful, about the great favour of emperumAn who used AzhwAr as a tool to sing thiruvAimozhi, as if his enemy had become equivalent to being insentient; as he could not carry out any favour in return, he determined “there is nothing that can be done, other than acts of servitude which bring glories to the master” and highlights the following aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+
+1.  his being the recipient of our service and his completeness in
+    Sriya:pathithva (being the lord of SrI mahAlakshmi) which reveals
+    his lordship over everything 2.  the incident which reveals his exclusive lordship 3.  the manner in which he protects his devotees 4.  his being with enjoyable, divine form 5.  his reclining in AdhiSEsha which is the root of his incarnations
+    which are for the purpose of enjoyment 6.  his bestowing the desirable aspects after eliminating the hurdles 7.  his quality of eliminating great hurdles 8.  his eliminating the internal sorrows 9.  the divine abode \[of thiruvARanviLai\] which is located nearby and
+    desirable even after having the sins eliminated and reaching
+    paramapadham 10. his being the cause for our perfect faith
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, thinking that such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is present in the nearby thiruvARanviLai to eliminate our hurdles and accept our service, yearns for service at his divine feet, completes the decad by determining how emperumAn (the refuge) removes the hurdles by explaining the great strength of those hurdles first.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, AzhwAr became perplexed not finding a favour in return for the great favour of sarvESvaran who made him sing thiruvAimozhi; due to his bewilderment he became perplexed as there is nothing he could offer in reality; emperumAn is not desiring for anything and does not have any shortcoming which should be fulfilled; it is Azhwar’s gratitude which did not let him remain calm, which made him do that; yet, he will not remain satisfied. Now, there is one aspect, where we can offer emperumAn something and he will accept that from us. When we perform our natural kainkaryam (service) to him, he is of the nature to consider that as the favour in return; this being the case, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thought “let us engage in eternal kainkaryam to him which is fitting our nature”. Now, vEdha vAkyams (sacred texts) will explain \[the goal as\] reaching brahmam as in chAndhOgya upanishath 8.12 “*svEnarUpENa abinishpadhyathE*” (he attains his natural and distinguished state) which is attaining the natural state of the AthmA, as kainkaryam which is beyond that, will be a natural culmination at that stage similar to avagAthasvEtham (when one works hard, sweating will be a natural outcome). Due to the attachment to the result of the realisation of true nature, which is kainkaryam, [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) will always speak about kainkaryam as in thiruvAimozhi 3.3.1 “*vazhuvilA adimai seyya vENdunAm*” (We should perform all types of services without leaving anything at all times without break/rest). Those \[rishis/sages\] who realised “samsAram \[material realm\] is to be given up; sarvESvaran is desirable” and surrendered to bhagavAn, stopped with explaining about reaching bhagavAn as in SrIvishNu purANam 6.5.59 “*bEshajam bhagavath prApthi:*” (reaching bhagavAn is the cure for the disease of samsAram); but the greatness of AzhwArs who were blessed with unblemished knowledge and devotion by bhagavAn’s mercy as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*“, is their focus on kainkaryam.
+
+Now, his gratitude torments him not to remain satisfied thinking “we will serve him in paramapadham after the relationship with this \[material\] body is eliminated”. Hence, he yearns “just as SrI rAma along with his brothers sat in the great assembly in SrI ayOdhyA to hear SrI vAlmeeki bhagavAn’s SrIrAmAyaNam, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is seated along with his divine consorts on AdhiSEsha as explained in paryankavidhyA and divine associates, in thiruvARanviLai, to hear thiruvAimozhi. Let me go there and serve him, by making him hear thiruvAimozhi”; when sarvESvaran is the goal, just as archirAdhi gathi (the path which leads to him), the divine abode of paramapadham are part of the goal, the yearning too is part of the goal. That is, the ancillary results which were inapt previously \[for one who desires for eternal kainkaryam, these ancillary aspects are of no interest generally\], but when resulting as part of the pursuit of the means, they will all be part of the goal; similarly, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) now thinks “let us go and serve the divine feet of sarvESvaran who is residing in thiruvARanviLai; even that is not needed, just reaching that abode is sufficient; even that is not needed, this yearning to reach there from here is sufficient. Now, as we considered that abode as the goal, emperumAn too will consider our residence as his goal and arrive here; until then, we will worship him and then we will also enter that abode; that abode itself is our goal; as we enter that abode, our hurdles for our kainkaryam, will be removed. Now, even if I desired for anything else, my heart will not think about anything other than that abode as said in SrI rAmAyaNam uththara kANdam 40.16 ‘*bhAvO nAnyathra gachchathi’* (hanuman says – my mind will not focus on anyone else)” Thus, AzhwAr yearns about the ways he can enter thiruvARanviLai and serve there, and becomes blissful. The difference between SrI rAmAyaNam and this (thiruvAimozhi) is, here, the one who composed it himself \[AzhwAr\] recited it and the one who is the object of the composition himself \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] hears it. While SrI rAmAyaNam is glorified as “*sIthAyAS charitham mahath*” (the great history of sIthA), SrI rAma heard it alone without the presence of sIthA who is the object of SrI rAmAyaNam, and while it was composed by SrI vAlmeeki bhagavAn, it was recited by kuSa and lava.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-1-inbam-payakka/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-2-agungol/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-3-kudungol/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-4-vaykkungol-nichchalum/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-5-malaradip-podhugal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-6-onru-nilla/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-7-ninagaram-adhuve/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-8-anri-marronrilam/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-9-thivinai-ullaththin/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-10-sindhai-marronrin/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-11-thirththanukku-arrapin/)
 </details>
 </details>

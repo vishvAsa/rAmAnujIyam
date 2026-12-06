@@ -1,7 +1,6 @@
 +++
 title = "०५ पाशङ्गळ्नीक्कि ऎन्नैउनक्के"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३४ - ०५</summary>
 
 पाशङ्गळ्नीक्कि ऎन्नैउनक्के अरक्कॊण्डिट्टु नी  
@@ -163,5 +162,107 @@ In this body foul, what glamour You find in it, please tell.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This is the key-song, providing the preamble for this decad. The Saint asks the Lord to elucidate the riddle of His keeping him, in this material body, in mundane surroundings, even after weaning him away from the worldly things and engendering in him inordinate God-love, brooking no further delay in its consummation. With all this special equipment provided unto him by the Lord Himself, the Āḻvār felt sanguine that the Lord had admitted him into His sweet fold. Prolongation of his stay in this abode of dark nescience, however, makes him doubt the Lord’s intentions and hence the clarification now sought.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) merciful explains the main principle of this decad saying “You have eliminated my attachment towards material aspects and fully sustain on you, yet it is amazing that you are leaving me in this material world”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me (who is totally subservient to you, who is fully protected by you)  
+pAsangaL – inapt aspects  
+nIkki – eliminating
+
+(as said in [thiruvAimozhi 2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/) “*thanakkEyAga enaikkoLLum IdhE*“)  
+unakkE aRa – to exist exclusively for your sake  
+koNdittu – accepting  
+vAsam – having great fragrance manifesting total subservience  
+malar – having flower  
+thaN thuzhAy – decorated with fresh thiruththuzhAy (thuLasi)  
+mudi – having hair  
+mAyavanE – Oh amazingly enjoyable one!  
+nI – you (who are protector and the enjoyable one)  
+kAyamum – the body which binds  
+sIvanum – bound soul  
+kazhivu piRappu – the death and birth (which occur to these)  
+Ay – while at your disposal  
+pinnum – further
+
+(nI – you)  
+(to become attached to body etc)  
+mAyangaL – deceptions such as avidhyA (ignorance), karma (puNya/pApa), vAsanA (impressions), ruchi (taste)  
+seydhu – created  
+vaiththi – and placed;  
+ivai – these  
+enna mayakkukkaL – what kind of bewildering acts!  
+aruLAy – mercifully explain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh amazingly enjoyable one who eliminated inapt aspects from me and accepted me to exist exclusively for your sake, who is having hair which is decorated with fresh thiruththuzhAy having flower and great fragrance manifesting total subservience! While the body \[matter\] which binds and the souls which are bound, and their death and birth, at your disposal, you further created deceptions such as avidhyA, karma, vAsanA, ruchi and placed them. What kind of bewildering acts are these! Mercifully explain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAsangaL nIkki* – Eliminating ignorance. Eliminating avidhyA etc and
+  the bondage of tight ropes which are in the form of karma.
+- *ennai* – me who is engaged in worldly pleasures.
+- *unakkE aRak koNdittu* – Made me to be as said in thiruvAimozhi 1.1.1
+  “*thuyar ARu sudaradi thozhudhezhu*” (to rise after worshipping the
+  divine feet which eliminate sorrows).
+
+What did [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) manifest to eliminate the bondage and to make [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) exist fully for him?
+
+- *vAsa malar …* – He manifested the thuLasi garland on his hair and
+  eliminated AzhwAr’s attachment to worldly pleasures and made AzhwAr
+  exist fully for him.
+- *aruLAy* – Did you develop me into such \[advanced\] state to torment
+  me by keeping me here?
+- *kAyam …* – Body and soul, and birth and death.
+- *pinnum …* – After granting knowledge about you, you are still placing
+  me in this samsAram where I don’t fit anymore.
+- *ivai enna mayakkukkaLE* – What kind of inconceivable acts are these!
+  I thought that you accepted me since you eliminated my attachment
+  towards worldly pleasures and developed my attachment towards you; but
+  I am thinking that you are planning to abandon me since you have still
+  kept me in this samsAram; what kind of bewilderment is this!
+</details>
 </details>
 </details>

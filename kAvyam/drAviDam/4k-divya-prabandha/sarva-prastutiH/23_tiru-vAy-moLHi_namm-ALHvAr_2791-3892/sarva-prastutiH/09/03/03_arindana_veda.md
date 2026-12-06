@@ -1,7 +1,6 @@
 +++
 title = "०३ अरिन्दन वेद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९७ - ०३</summary>
 
 अरिन्दन वेद अरुम्पॊरुळ्नूल्गळ्  
@@ -151,5 +150,98 @@ As the fountain source of bliss supreme and on Him dote not.)
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Vedas proclaimed, “Vedāha metaṃ Puruṣaṃ Mahāntaṃ....”, that is, the Supreme Lord has been comprehended by them. But what indeed did they know except that the Lord is not easy of comprehension? The ‘Itihāsas’ (Rāmāyaṇa and Mahā-Bhārata) and the ‘Purāṇas’, which serve as the key to the study of the Vedas, fare no better. And what about the great sages like Vyāsa, Parāśara and Vālmīki? They could see in the Lord, no more than the cure for all their ills and evils—“Haraṇā Deva dukkānāṃ [Haṛṛtyabhidīyate][?]”, It is a pity, they could not delve deeper than this and revel in His exquisite Form and nectarean sweetness, as the Āḻvār Saints did.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is beyond the knowledge of vEdhams and rishis, revealed himself completely to me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRindhana – knowledgeable as said in “*vEdhAhamEdham*“  
+vEdham – vEdhams  
+arum – difficult be known  
+poruL – that which determines the nature of entities  
+nUlgaL – SAsthrams such as braham sUthram, ithihAsams, purANams etc
+
+(as said in “*yathO vAchO nivarthanthE*” and “*yasyAmatham thasya matham*“, as per “*avigyAtham vijAnathAm*“)  
+arum – difficult to be known  
+poruLAdhal – as an entity  
+aRindhana – as known  
+koLga – can be accepted;  
+aRindhanar – vaidhika purushas who knew as said in “*aham vEdhmi mahAthmAnam*“  
+ellAm ariyai – sarvESvara who annihilates all sins  
+vaNangi – surrender  
+nOygaL – (their) great disease of samsAra (bondage in material realm)  
+aRukkum – to sever  
+marundhE – as the great medicine  
+aRindhanar – only knew as much.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SAsthrams such as brahmasUthram, ithihAsam, purANam etc help in knowing the nature of entities which are difficult to be known through vEdhams alone, even though vEdhams are expected to be knowledgeable as mentioned in the saying *vEdhAhamEdham.* bhagavAn is an entity who is difficult to be known even through these SAsthrams (brahmasUthram etc). vaidhika purushas (followers of vEdhams), as mentioned in the saying *aham vEdhmi mahAthmAnam*, who knew sarvESvara, the annihilator of all sins, knew only that he is the great medicine to sever the great disease of samsAra. But, unlike them, we have learnt his quality of being enjoyable as well as other qualities such as *Seelam* etc as manifested by him. This has to be read along with the word *aRindhanam*, mentioned in the pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aRindhana …* – vEdhams, the SAsthrams, which have knowledge about the
+  subjects which are most difficult to know; alternate explanation –
+  SAsthrams such as brahmasUthram, ithihAsams, purANams etc determine
+  the meanings of entities which are difficult to understand in vEdhams.
+- *aRindhana koLga* – One can only know that “he is difficult to be
+  known” as said in thaiththirIya upanishath “*yathO vAchO
+  nivarthanthE*” (the speech returned), kaushIdhakI upanishath “*yasyA
+  matham thasya matham”* (one who thinks he does not know, knows) and
+  kaushIdhakI upanishath “*avigyAtham vijAnathAm*” (one who thinks he
+  knows, does not know).
+- *aRindhanar ellAm* – The greatly knowledgeable sages such as parASara,
+  vyAsa, vAlmIki.
+- *ariyai vaNangi* – vaNangi – ASrayaNa (surrender). Surrendering unto
+  the one who removes all sorrows.
+- *aRindhanar, nOygaL aRukkum marundhE* – They only knew that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  “*samsAra dhuritha bhEshajam*” (the quick medicine to eliminate
+  samsAra); “*samsAra sarpa sandhashta  nashta chEshtaika bhEshajam*”
+  (Those who are bitten by the snake of samsAra and remain unconscious,
+  will be freed as soon as they hear the name of krishNa). They did not
+  immerse in his enjoyability; another explanation – they did not
+  immerse in his being the unconditional means.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ करियमेमिशै वॆळियनीऱु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७२ - ०६</summary>
 
 करिय मेऩिमिसै वॆळिय नीऱुसिऱि तेयिडुम्,  
@@ -197,5 +196,148 @@ Whose large eyes lovely are with collyrium gently smeared?
 \(i\) To a question put by the Lord to the Āḻvār what he needs, pat goes the reply from him, saturated with divine bliss, that there is scarcely a thing he hasn’t got already and there would be nothing beyond attainment in the days to come. This depicts the mental state of the divine bard, in the realm of ecstasy, born of singing ‘Tiruvāymoḻi’, which stands on a pedestal of its own; It contains nothing but the praise of ‘Tirumāl’ (Lord Viṣṇu), in choice diction, true to the Āḻvār’s resolve in ‘Tiruviruttam’, the first of his four works. Indeed, he who is inspired by God Himself, becomes the most worthy instrument to praise Him; he becomes the Lord’s own poet. In his Rāmāyaṇa, Śri Vālmīki introduced quite a few extraneous anecdotes, such as the genesis of Gaṅga, birth of Kārthikeya and so on. Sage Vyāsa’s Mahābhārata also turned out to be a war-memoir, with a bewildering maze of episodes, instead of telling exclusively, the story of Nārāyaṇa, as the author had intended at the outset. Herein lies the superior merit of Tiruvāymoḻi.
 
 \(ii\) The bewitching eyes of the Lord would certainly need no further beauty-aids and yet, there is the ceremonial application of collyrium.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “What do you need?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is there something to be accomplished which I don’t have?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is there anything difficult for me to accomplish after having enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by praising him who has ultimate beauty to be enjoyed by those who have unfailing knowledge and devotion?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. Previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “I had the opportunity to serve the divine feet of sarvESvara and was relieved from the hurdles”; when ISvara asked “But, is there anything I can do for you?”; AzhwAr says “Is there anything which I have not got already which needs to be attained now?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kariya – blackish  
+mEni misai – on top of the beautiful form  
+veLiya nIRu – black pigment  
+siRidhE – to the extent required  
+idum – wearing  
+periya kOlam – with unsurpassed beauty  
+thadam – large  
+kaNNan – having beautiful eyes
+
+(in this flood of beauty)  
+viNNOr perumAn thannai – sarvESvara who has the greatness of drowning the nithyasUris  
+uriya – matching (such beauty)  
+sollAl – made with words  
+isai mAlaigaL – with garlands of songs  
+Eththi – praise  
+uLLa – to enjoy  
+peRRERku enakku – for me who got  
+inRu thottum – starting today (when the enjoyment commenced)  
+ini – going forward  
+enRum – forever in the future  
+ariyadhu – difficult to attain  
+uNdO – is there anything?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who has beautiful blackish form and on top of that having beautiful large eyes with unsurpassed beauty which are applied with as much black pigment as required, has the greatness of drowning the nithyasUris \[with such beauty\]; for me who got to enjoy such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by praising him with matching words of garlands of songs, is there anything difficult to attain starting today and going forward forever in the future?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kariya mEni misai* – *mEni* indicates colour; on top of the black
+  colour in the black pupils of the divine eyes. It is said in
+  amalanAdhipirAn 8 “*kariyavAgip pudai parandhu*” (blackish expansive
+  eyes).
+- *veLiya nIRu* – anjana chUrNam (black pigment). Decorating with
+  pigment as much as required. It is said in siRiya thirumadal “*ArAr
+  ayil vERkaN anjanaththin nIRaNindhu*” (decorating the beautiful spear
+  like eyes with black pigment).
+- *siRidhE idum* – It is not necessary to apply this to add further
+  beauty. But since it is applied for auspiciousness, it is only applied
+  a little bit.
+- *periya kOlam* – There is abundance of natural beauty which doesn’t
+  require any additional decoration.
+- *thadam kaNNan* – The eyes are much larger than the availability of
+  those who enjoy \[those eyes\].
+
+Alternative explanation.
+
+- *kariya* … *thadam kaNNan* – For the divine reddish eyes which are a
+  contrast for the blackish body, on top of the natural beauty, black
+  pigment is applied.
+
+Another explanation
+
+- *kariya* … *thadam kaNNan* – A thamizh scholar explained – kari
+  indicates elephant, that is kuvalyApIdam. kuvalayApIdam angrily
+  targetted (*veLiya – sIRa*) his divine form and in turn
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  breaks it into pieces (*nIRu siRidhE idum*).
+
+ 
+
+- *viNNOr perumAn* – nithyasUris are the ones who enjoy the beauty of
+  his divine eyes.
+- *perumAn* – Even if the whole thripAdhvibhUthi (paramapadham,
+  spiritual realm) together sets out to enjoy
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  the aspect to be enjoyed remains greater than the aspect that was
+  enjoyed already.
+- *uriya sollAl* – One will think “The beauty of emperumAn is great;
+  nithyasUris are the ones who enjoy; how can we glorify him with our
+  poems?” and refrain from glorifying; still,
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sings\]
+  using words that match emperumAn.
+- *isai mAlaigaL* – They are pleasing to hear as said in SrI rAmAyaNam
+  sundhara kANdam 31.1 “*samSravE madhuram vAkhyam*” (words that are
+  sweet to hear).
+- *Eththi uLLap peRRERku* – For me who praised and enjoyed him.
+- *ariyadhu uNdO* – As said in [SrI bhagavath gIthA
+  3.22](http://githa.koyil.org/index.php/3-22/) “*nAnavAptham
+  avApthavyam*” (there is nothing which is not fulfilled or to be
+  attained, presently). Is there anything which is not attained by me
+  already, and is to be attained now?
+- *enakku* – For me who became attracted to SEshathvam (servitude) in
+  this samsAram where everyone thinks “*ISvarO’ham*” (I am the lord),
+  who engaged in vAchika kainkaryam (service through words) which is
+  natural for the self, and who has the hurdles removed as said in the
+  [thiruvAimozhi
+  4.5.5](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-5-arra-nalla/)
+  “*vinai nOygaL kariya*“.
+- *inRu thottum ini enRumE* – Starting today when I commenced my
+  servitude and forever going forward. As said in thaiththirIya
+  upanishath “*athasO’bhayangathO bhavathi*” (Subsequently, he
+  (jIvAthmA) becomes fearless).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  this without realizing what is coming in the next decad
+  “*thIrppAraiyAmini*” \[In this next decad, AzhwAr again grieves in
+  separation\].
+</details>
 </details>
 </details>

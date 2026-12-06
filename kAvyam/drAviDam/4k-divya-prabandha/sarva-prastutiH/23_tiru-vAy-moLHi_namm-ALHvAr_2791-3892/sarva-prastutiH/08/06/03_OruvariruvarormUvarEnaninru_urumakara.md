@@ -1,7 +1,6 @@
 +++
 title = "०३ ऒरुवरिरुवरोर्मूवरॆननिन्रु उरुमकरन्दुउळ्ळुन्दोरुन्तित्तिप्पान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२० - ०३</summary>
 
 ऒरुवरिरुवरोर्मूवरॆननिन्रु  
@@ -152,5 +151,96 @@ And is indeed very sweet to contemplate.
 \(i\) This song does not stand by itself, being but a follow-up of the preceding song. The warrior, referred to, is Śrī Rāma. When Rāvaṇa unleashed his special Reserve forces (Mūlabala [Mūlabalam]), after the valiant Rākṣasas had vanished, one by one, into the jaws of death, the manner in which this extra-ordinary situation, which struck unspeakable terror in the minds of the Devas, was handled by Śrī Rāma, is alluded to here. The battle was as spectacular as it was terrific and Vālmīki was simply thrilled by the uncanny and superhuman effort, displayed by Sri Rama. In śloka 22 of chapter 94 of Yuddha Kāṇḍa, it has been said that Rāma was hardly visible and yet, one could see the enormous extent of destruction wrought by Him. This only reveals the marvellous agility with which He went gyrating around, routing the enemy forces. A little further down, in śloka 27, it has been stated that thousands of Rāmas were seen in action. Again, in the latter half of the same śloka, it has been stated that Rāma alone and none else could be seen on the battlefield. It was indeed a wonderful wonder of wonders the way the Lord encountered the enemies who were not only powerful but also very elusive.
 
 \(ii\) The Lord exhibits even greater love towards the Āḻvār than that bestowed on the Divine Consort, borne on His very chest, the simple reason that he is Her ward. Again, the Lord loves Tirukkaṭittāṉam, only because it is adored by the Āḻvār. This has already been set out, at length, in the notes below the second song. Yet, it is mentioned here, only to reveal the Āḻvār’s immense jubilation, as he meditates on this aspect.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram,
+ [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who descended to thirukkadiththAnam along with pirAtti, and resides their fittingly well, is greatly attached to me and is very sweet everytime I think about him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(due to having the wealth of valour to destroy the core strength (of rAvaNa’s army))  
+oruvar – (first) as one  
+iruvar – (subsequently) as two  
+mUvar ena – (further) to be said as three  
+ninRu – standing  
+Or – distinguished  
+uruvu – form  
+karandhu – being beyond sense perception (to not take aim at)
+
+(to say that the one who poured a rain of arrows to destroy the rAkshasas, arrived with the vIraSrI (wealth of valour))  
+thiru – lakshmi  
+amar mArvan – having in his divine chest  
+thirukkadiththAnaththai – thirukkadiththAnam  
+maruvi – fitting well  
+uRaiginRa – one who resides eternally  
+mAyap pirAn – being amazing benefactor  
+uLLum thORum – everytime he is thought about  
+thiththippAn – he feels sweet
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (SrI rAma) stood with one, two and subsequently three distinguished forms and remained beyond sense perception, having lakshmi in his divine chest, resides eternally in thirukkadiththAnam, fitting well there. Everytime such amazing benefactor is thought of, it feels sweet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *oruvar …* – When asked “how did SrI rAma shoot his arrows?”
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “this
+  is how he did it”.
+- *oruvar iruvar Or mUvar ena ninRu uruvu karandhu* – He first appeared
+  as one, and then as two and then as three and then moved so swiftly to
+  be beyond sense perception. This is to be recited along with the
+  previous pAsuram as in “*oruvar iruvar Or mUvar ena ninRu uruvu
+  karandhu – serukkaduththanRu thigaiththa arakkarai urukkeda vALi
+  pozhindha oruvan avan – thirukkadiththAnamum ennudaich chindhaiyum
+  orukkaduththu uLLE uRaiyum pirAn kaNdIr*“.
+- *thiru amar mArvan* – He came along with pirAtti who says as in SrI
+  rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is
+  none who has not committed a wrongful deed).
+- *thiru amar mArvan thirukkadiththAnaththai maruvi uRaiginRa mAyap
+  pirAn uLLum thORum thiththippAn* – Whenever I think of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is having the divine chest where periya pirAtti eternally resides, who
+  fittingly resides in thirukkadiththAnam and who shows amazing love
+  towards me, he feels sweet as a new person every time.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० अहलिलहलुम् अणुहिलणुहुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८६६ - १०</summary>
 
 अगलिल् अगलुम् अणुगिल् अणुगुम्,  
@@ -263,5 +262,144 @@ Nammāḻvār through this stanza announces, ‘I will not be mentally satisfied
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the immense struggle between the Lord on the one side and the worldlings on the other, the latter, swayed by the stronger pull of earthly pleasures, stray away from Him. Indeed, the Lord grieves over this state of affairs. Unto those who seek Him exclusively, He responds so well that it is said, when man walks towards God, He runs towards him. When man ascends to the foot-stool of God, He enters the soul of man. Inexhaustible are His auspicious qualities and therefore it is that we can never reach the end and feel satiated in singing His praise.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P200]] अकलिल् अकलुम् अणुकिल् अणुकुम्  
+पुकलुम् अरियऩ् पॊरुवल्लऩ् ऎम्माऩ्  
+निकरिल् अवऩ् पुकऴ् पाटि इळैप्पिलम्  
+पकलुम् इरवुम् पटिन्तु कुटैन्ते.  
+
+agalil agalum aNugil aNugum pugalum ariyan poruvu allan emmAn nigaril avan pugazh pADi iLaippilam pagalum iravum paDindu kuDaindE.
+
+agalil agalum, aNugil aNugum; pugalum ariyan; poruvu allan; emmAn; nigar il avan pugazh pADi, pagalum iravum paDindu kuDaindu iLaippu ilam – He moves away from those who seek lesser benefits than Him and move away from Him after getting those benefits; He lets Himself be within reach of those who resort to Him as the only Goal to be attained; He is One whom His enemies cannot even dream to approach; He places no obstruction whatsoever to those who seek Him, and He is my Lord; He is incomparable, and is not like other, lesser benefits. By singing His praise day and night, and by deeply getting immersed in the enjoyment of His infinite kalyANa guNa-s, we are relieved of all sufferings.
+
+svAmi DeSikan captures the bhagavad guNam that supports the 'sevanam svAdu' guNam of BhagavAn in this pASuram with the words 'gAyac-chrama hara yaSasah' – He who has the kalyANa guNa-s that drive away the sufferings of those who sing His praise – nigar il avan pugazh pADi iLaippilam. SrImad TirukkuDandai ANDavan explains the meaning of the pASuram in moving words: BhagavAn moves away WITH SORROW from those who have resorted to Him only for other benefits, and forget Him after attaining those [[P201]] lesser benefits; Even when He destroyed rAvaNan who took the position "na nameyam (I won't bow to You)", He destroyed Him with tears in His eyes, hoping against hope that rAvaNan will surrender – "yadi vA rAvaNas-svayam". If one shows the slightest interest in Him by giving up interest in lesser benefits, He will fall on that person with all affection – aNugil aNugum. When vibhIshaNan approached Him, He considered vibhIshaNan as His own brother, with the same affection that He had towards LakshmaNan. He is easily accessible to those who surrender to Him with absolute ease – poruvallan. By singing His praise day and night, AzhvAr still is not satisfied (iLaippilam) that he has sung His praise well enough and sufficiently enough. Such is the nature of BhagavAn's infinite and delightful kalyANa guNa-s.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I enjoy the communion of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with me forever, I will not be satisfied”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that since enjoying such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) forever will not give full satisfaction, he cannot leave him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+agalil – for those who leave him (after being fulfilled with ulterior benefits)  
+agalum – he also will be interested in leaving them (since there is nothing more to do)  
+aNugil – for those who pursue him (without any other benefit)  
+aNugum – he will mix with those (just like water mixes with water)  
+pugalum ariyan – (for those with ulterior motives) he is difficult to reach  
+poruvallan – (for those who want him alone) there are no obstacles to reach him  
+emmAn – (for such auspicious quality) being my master  
+nigaril avan – (for such quality) having none comparable to him  
+pugazh – his glories  
+pagalum iravum – day and night without break  
+padindhu – entered in me  
+kudaindhu – mixing everywhere  
+pAdi – singing (with love)  
+iLaippilam – never stops doing it (not taking rest at all)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who leave him, he will leave them too; For those who pursue him, he will mix with them freely. He is difficult to reach (for those with ulterior motives) and (at the same time) there are no obstacles to reach him (for those who are surrendered to him). Being my master (for such great qualities), having none comparable to him and having entered in me mixing everywhere freely, I will sing his glories day and night without any break and will never get tired of doing that.
+
+*poru* is explained both as obstacle (no obstacles for devotees) and fitting (capable of fitting well with the devotees).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *agalil agalum* – As seen in srI rAmAyaNam yudhdha kANdam 18.34
+  “*Anayainam harisrEshta dhaththamasyAbhayam mayA \| vibhIshaNO vA
+  sugrIva yadhi vA rAvaNassvayam \|\|*” (Oh sugrIva, the best among
+  monkeys! I give protection to vibhishaNa (who gave up his relatives); 
+  Whether it is vibhIshaNa or even rAvaNa, bring him in front of me) –
+  when the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  leave
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
+  would feel sorry for them and leave them too with teary eyes. As said
+  in srI rAmAyaNam 36.11 “*dhvidhA bhajyEyamapyEvam na namEyam*” (even I
+  am cut into two pieces, I will not worship him) – for those who say
+  that to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  without any choice, he will destroy them too.
+- *aNugil aNugum* – As seen in srI rAmAyaNam yudhdha kANdam 19.6
+  “*AkyAhi mama thathvEna rAkshaAnAm balAbalam*” (srI rAma requested
+  vibishaNa to explain the strengths and weaknesses of rAkshasa army),
+  only when one takes a few steps towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
+  starts discussing even most confidential matters with him. Here, srI
+  rAma considered vibhIshaNa as a descendant of ikshvAku vamsam instead
+  of a rAkshasa (just for him turning towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
+  In this decad, the [first
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-1-piravith-thuyar/)
+  explains the meaning of “*agalil agalum*” and the [second
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-2-vaippam-maruntham/)
+  explains the meaning of “*aNugil aNugum*“.
+- *pugalum ariyan* – When both arjuna and dhuryOdhana approached him
+  (before the battle), he gave himself to arjuna and pangaLam (heap of
+  chaff which remains after beating paddy – worthless aspects – his
+  army) to dhuryOdhana. So, for those who don’t enjoy him, he would be
+  difficult to acquire.
+- *poruvallan* – When devotees approach him, there are no obstacles. As
+  seen in mahAbhAratham udhyOga parvam 49 “*yathra krushNau cha krushNA
+  cha sathyabhAmA cha bhAminI …*” (where krishNa, arjuna, dhraupathi and
+  the beautiful sathyabhAmA are (intimately) present, where even
+  abhimanyu or nakula/sahAdhEva have not even gone – sanjaya (after
+  seeing it) says to dhrudhrAshtra), kaNNan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  showed that divine vision (without any obstacles) to sanjaya (who is a
+  pure-hearted devotee) which cannot be seen by one’s own sons.
+- *emmAn* – by showing these qualities, he transformed me to be totally
+  existing for him only.
+- *nigaril avan pugazh pAdi iLaippilam* – I have no reason to take a
+  break from glorifying his incomparable auspicious qualities.
+
+Is there any limit in when you would do that?
+
+- *pagalum iravum* – day and night – always
+
+Is it because you are enjoying him partially?
+
+- *padindhu kudaindhE* – enjoy him in all manners deeply – still I am
+  unable to stop enjoying him.
+</details>
 </details>
 </details>

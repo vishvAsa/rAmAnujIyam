@@ -1,7 +1,6 @@
 +++
 title = "०६ पालॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५१ - ०६</summary>
 
 पालॆऩ्को। नाऩ्कु वेदप्  
@@ -231,5 +230,155 @@ The Śāstras, referred to, are the sacred texts, such as Itihāsas, Purāṇas 
 \(ii\) *The wondrous Lord*: The wonder lies in that the Overlord of the Celestials serves His devotees in the humblest manner, such as running an errand, driving the chariot etc.
 
 \(iii\) Even as a small quantity of seeds sown produces a rich harvest of grains, the Lord showers on us a plethora of benefits, out of all proportion to the magnitude of our efforts, real or feigned.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having the wealth of all sound forms, be it prose or musical poetry, starting with vEdham.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavar – for all dhEvas  
+Adhiyai – one who is the cause for their existence etc  
+nAngu vEdham – vEdhams’  
+pAl – classifications such as SAkA (branch) etc  
+nAngu vEdham – such four vEdhams’  
+payan – result  
+samayam – establishing the meanings  
+nIdhi – explaining logic  
+nUl – mImAmsA SAsthram  
+nudangu – engaging (the listeners)  
+kELvi – having sounds  
+isai – songs/tunes  
+ivaRRuL – in these (which have been discussed)  
+nalla – distinguished  
+mEl – unlimited, wondrous enjoyment  
+vinaiyil – not matching the effort  
+mikka – great  
+payan – result  
+kaNNan – krishNa (who is blissful, in the form of such result)  
+mAl – who enjoys (those who enjoy him) with great love  
+mAyan – having matching amazing activities  
+enkO – should I call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What should I call [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the cause for existence etc of all dhEvas? Should I call him as classifications such as SAkA (branch) etc of vEdhams? Should I call him as the result of such four vEdhams? Should I call him as mImAmsA SAsthram which explains logic and establishes the meanings? Should I call him as songs/tunes that are having sounds that engage (the listeners)? Should I call him as the distinguished unlimited, wondrous enjoyment in these (which have been discussed)? Should I call him as the great result that does not match the \[minimal\] effort? Should I call him as krishNa (who is blissful, in the form of such result) who enjoys (those who enjoy him) with great love and has matching amazing activities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAl enkO* – Reminded of the taste that was discussed in the previous
+  pAsuram.
+- *nAngu vEdhap payan enkO* – Should I call him as vEdham which is the
+  essence of all authentic scriptures? Only if there is a portion of
+  vEdham which glorifies any one else, it should be said “result of four
+  vEdhams”. Since that is not there,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “the result of vEdham which has four different aspects”.
+  Alternatively, it is explained as – since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  fully explained while explaining the nature of worship and the object
+  of worship, since there is nothing except him in vEdham in all four
+  corners of it, he says so. emperumAn himself said in [SrI bhagavath
+  gIthA](http://githa.koyil.org/) 15.15 “*vEdhaiScha sarvair ahamEva
+  vEdhya:*” (In all of vEdhams, I am only fully explained).
+- *samaya nIdhi nUl enkO* – Should I call him as the ithihAsas (epics)
+  and purANas (ancient history) which establish the principles of
+  vaidhika samayam (vEdhic religion)? It is said in bArhaspathya smruthi
+  “*ithihAsapurANAbhyAm vEdham samupabrumhayEth*” (vEdham should be
+  explained through ithihAsams and purANams).
+- *nudangu kELvi isai enkO* – Should I call him as tunes/songs having
+  sounds which mesmerize those who heard them?
+- *ivaRRuL nalla mEl enkO* – Should I call him as something that is
+  beyond these great aspects that have been highlighted? He should tell
+  about all, but will not do so \[since he is going to explain further
+  that he is greater than the means that help achieve him\].
+- *vinaiyil mikka payan enkO* – Should I call him as many great results
+  which are accomplished by insignificant efforts? Like planting a
+  handful of paddy seeds and reaping a huge harvest as result. \[As said
+  in SrI rAmAyaNam yudhdha kANdam 18.3\] In this side \[of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\],
+  there is “*mithra bhAva”* (pretending to be friend) and in that side
+  \[of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\],
+  there is “*na thyajEyam*” (I will never leave you).
+- *kaNNan enkO* – Should I call him as krishNa who said “I am there for
+  you”, as in [SrI bhagavath gIthA](http://githa.koyil.org/) 18.66 “mA
+  sucha:” (do not grieve)? krishNa is the one who tells “All you need to
+  do is to not reject what I provide you and accept the same. I will be
+  there for you”.
+- *mAl enkO* – Should I call him as totally mad for his devotees? While
+  reciting this SlOkam ([SrI bhagavath gIthA](http://githa.koyil.org/)
+  18.66), he did not say before “*idham thE nAthapaskAya*” (Do not
+  reveal this to those who are not austere … – [SrI bhagavath
+  gIthA](http://githa.koyil.org/) 18.67). Like he warned in SrI
+  bhagavath gIthA 9.1 “*idham thu thE guhya thamam pravakshyAmi*” (I am
+  speaking to you this most confidential knowledge about bhakthi yOgam)
+  \[before instructing bhakthi yOgam\], it should have been proper to
+  speak “*idham thE nAthapaskAya*” before revealing it \[i.e., the
+  principle of surrender in charama SlOkam, that is SrI bhagavath gIthA
+  18.66\]. Instead, he first spoke about surrender and then said “*idham
+  thE nAthapaskAya*” after that. When
+  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) asked
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) “Why
+  did he do like this?”, bhattar mercifully explained “Unable to bear
+  witnessing dhraupathi’s untied hair \[she vowed to knot her hair only
+  after the kauravas were killed and it is generally considered
+  inauspicious to have the hair left untied. Also dhraupathi is so very
+  dear to krishNa that he could not bear her grief at all\], wanting to
+  have it tied, without knowing what to do, he brought out the great
+  principle in the open battle field; after doing so, he contemplated
+  about the confidentiality of the principle, and thought ‘who is
+  qualified to hear this? I have thrown a priceless gem in the ocean’
+  and said ‘pathaN pathaN’ \[a phrase that identifies he worried
+  greatly\]”.
+- *mAyan enkO* – Should I call him as some one who performs amazing
+  activities for his devotees such as going as messenger and being their
+  charioteer? mahAbhAratham udhyOka parvam “*kruthArthA bhunjathE
+  dhUthA:*” (krishNa to dhuryOdhana – Messenger will eat in the home and
+  accept the worship (of the host) after completing their task. If you
+  fulfill my desire, I will accept your food/worship).
+- *vAnavar AdhiyaiyE* – What can I say about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is the cause for existence etc of brahmA et al, who considers me as
+  the cause for his existence etc?
+</details>
 </details>
 </details>

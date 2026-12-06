@@ -1,7 +1,6 @@
 +++
 title = "०८ इरुळिन् तिणिवण्णम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०८ - ०८</summary>
 
 इरुळिऩ्तिणिवण्णम् मानीर्क्कऴिये,पोय्,  
@@ -205,5 +204,120 @@ Of the Lord who the (demon in the) rolling wheel shattered?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Parāṅkuśa Nāyakī gropes her way through, in darkness, and not being able to distinguish land from water, comes to a channel discharging lots of water and making plenty of noise in the process. She thinks that the channel is also lamenting its separation from Lord Kṛṣṇa, who destroyed Śakaṭāsura and whose grace it pines for.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+इरुळिऩ् तिणिवण्णम् मानीर्क्कऴिये! पोय्  
+मरुळुऱ्ऱिराप्पकल् तुञ्चिलुम् नी तुञ्चायाल्  
+उरुळुम् चकटमुतैत्त पॆरुमाऩार्  
+अरुळिऩ् पॆरुनचैयाल् आऴान्तु नॊन्ताये.  
+
+iruLin tiNi vaNNam mA nIr kazhiyE! pOi maruLuRRu irAp pagal tu'ncilum nI tu'ncAyAl uruLum sakaTam udaitta perumAnAr aruLin peru nasaiyAl AzhAndu nondAyE.
+
+iruLin tiNi vaNNam mA nIr kazhiyE! irAp pagal tu'ncilum pOi maruL uRRu nI tu'ncAyAl, uruLum sakaTam udaitta perumAnAr aruLin peru nasaiyAl AzhAndu nondAyE – Oh deep backwaters of the Ocean that look even darker and deeper than the dark black night! Even though days and nights are rolling by, you are completely disoriented, and you are not able to sleep. I think you are deeply hurt because of your unfructified desire for union with Him who destroyed the asura in the form of the wheel when the asura came to destroy Him, by just kicking the asura. svAmi deshikan describes the gist of this pAsuram through the words 'vi-saMj~nI karaNAt' - depriving the devotee of the ability to continue with subsequent activities (saMj~nA - consciousness, knowledge, understanding; vi-saMj~nI karaNam - depriving the person of the knowledge or understanding to function in a coordinated way) - maruLuRRu irAp pagal tu'njilum nI tu'ncAyAl.
+
+shrI Ve'nkaTeshAcArya explains this as 'onRum teriyAda paDi madi mayakkattai uNDAkkugaiyAlum' - He causes a state where the mind is totally disoriented and can't understand anything (like that of a mad person).
+
+Imagine the backwaters being constantly bombarded by the flowing waters back and forth from the ocean, and never being able to settle down in peace for even a moment! That is the state of [[P18]] the mind of the devotee when separated from BhagavAn, as conveyed by AzhvAr in this pAsuram - vi-saMj~nI karaNam - leading to a state of complete disorientation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, not knowing the difference between land and water due to darkness, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) reaches a salt-pan (where sea-salt is prepared) and asks it “did you also become flattened and are suffering for showing attachment towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) like me?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sorrowfully asks a salt-pan “did you become attached towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s compassion?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram – Retracting from the darkness, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) walked aimlessly and reached a salt-pan, which too is dark and walked in to it. Seeing it overflowing like those who cross the boundaries and send messages to their beloved, she asks “Oh poor thing! Did you get captivated in krishNa’s act of killing sakatAsura?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iruLin – of the darkness  
+thiNi – dense  
+vaNNam – having the color  
+mA – big  
+nIr – having water  
+kazhiyE – Oh salt-pan!  
+pOy – very  
+maruL uRRu – bewildered  
+irAp pagal – during night and day  
+thunjilum – even if \[they\] end  
+nI – you  
+thunjAy – not sleeping  
+Al – thus  
+uruLum – rolling  
+sagadam – wheel  
+udhaiththa – kicked (with his lotus feet)  
+perumAnAr – great person’s  
+aruLin – quality of compassion  
+peru – big  
+nasaiyAl – attachment/desire  
+AzhAndhu – immersed  
+nondhAyE – feeling pain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh salt-pan that has huge water which resembles dense darkness! You look bewildered and are not sleeping even if night and day end (change). 
+Thus, did you become captivated with the compassion of the great person (krishNa), who kicked the rolling wheel (sakatAsura) with his lotus feet, and did you feel pained?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- iruLin thiNi vaNNam – fearsome darkness; not darkness mixed with some
+  light – after extracting all light and making it as dense as a
+  diamond. It is also explained as – Oh salt-pan that has the color of
+  dense darkness and lots of water!
+- *pOy maruL uRRu* – greatly bewildered. Your bewilderment matches that
+  of those \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  et al\] who are blessed with unblemished knowledge/devotion.
+- *irAp pagal* … –  Even time which is endless may end; but we are not
+  sighting an end for your suffering.
+- *uruLum sagadam udhaiththa* – The wheel of  the same cart which was
+  kept as protection for krishNa, being possessed by an asura, started
+  rolling towards
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/). Even
+  his own mother was not there to protect him; angered by not having
+  been nursed (out of such anger), krishNa kicked the wheel and killed
+  the asura and thus gave the lord to the universe \[by protecting
+  himself, he gave himself to us\]. Hoping that such upakAraka (great
+  saviour), will also help his beloved.
+- *aruLin peru nasaiyAl* – \[our\] attachment is correspondingly greater
+  with respect to \[his\] compassion.
+- *AzhAndhu nondhAyE* – did you become flattened by his compassion and
+  thus feel pained \[due to separation from such compassionate
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]?
+</details>
 </details>
 </details>

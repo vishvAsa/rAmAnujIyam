@@ -1,7 +1,6 @@
 +++
 title = "०२ अङ्गण्मलर्त्तण्डुळाय्मुडि अच्चुतने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३१ - ०२</summary>
 
 अङ्गण्मलर्त्तण्डुळाय्मुडि अच्चुतने\! अरुळाय्  
@@ -161,5 +160,127 @@ And then, the unrelenting Death with cruel eyes.
 \(i\) Towards the end of the last song, the Āḻvār contemplated the Lord’s exquisite personal Form. That has led him on to the description of the tuḷacī-bedecked locks of the Lord in this song.
 
 \(ii\) The Sun generates enervating heat while the Moon spreads its radiance, cool and refreshing; the stars and planets affect people both ways, for good and bad; darkness, the antithesis of light, provides a facile cover for the lewd and the thief; the rains help to raise the crops to feed the lives of creatures; the Lord directs and controls all these and He is also the much-sought-after praise as well as the disdainful opprobrium; when the people in different worlds, commit unpardonable moral transgressions, He functions, as the unrelenting Agent of dissolution of the universe, being Yama’s Yama. ‘Mṛtyu’ (Yama, the deity of death) is like unto the pickles in the eating plate. The pickles, with their appetising flavour and agreeable taste, serve as elective media for consuming food with great relish and ultimately, what remains of the pickles in the plate, is also consumed. Yama, functioning as the Lord’s appointed agent for dissolution, is also consumed by the Lord likewise, at the end of each Epoch, marked by the great Deluge. The upaniṣads say: “Mṛtyur yasya upasecanaṃ”. The Āḻvār seeks clarification from the Lord how He could at once be all these things notwithstanding their mutual incompatibility.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having entities such as chandhra (moon), sUrya (sun) etc as his wealth.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Your highness who has the completeness acquired by fulfilling your desire, should mercifully explain your variegated nature of having chandhra, sUrya etc as your wealth”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+am – distinguished  
+kaL – having honey  
+malar – having flower  
+thaN – invigorating  
+thuzhAy – decorated with thiruththuzhAy (thuLasi)  
+mudi – having hair  
+achchudhanE – Oh achyutha who does not fail (due to complete lordship acquired after accomplishing the desired task)  
+aruLAy – you should mercifully explain!
+
+(those who give out coolness and heat)  
+thingaLum – moon  
+gyAyiRumAy – being sun  
+sezhum – distinguished  
+pal – many  
+sudarAy – luminous objects such as planets, stars  
+iruLAy – darkness (in which, creatures cannot see the objects)  
+pongu – in abundance (for the growth of such creatures)  
+pozhi – pouring  
+mazhaiyAy – being rain  
+pugazhAy – glories (which were earned by the crop etc which grew abundantly due to the rain \[and were shared to others\])  
+pazhiyAy – blame (due to inapt recipient etc)
+
+(when such blame becomes large)  
+pinnum – further  
+vem kaN – being with cruel eyes (to destroy them)  
+vem – with cruelty  
+kURRamumAm – being death personified  
+ivai – these aspects  
+enna vichithram – how variegated?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh achyutha who is having hair which is decorated with distinguished, honey filled, flowered thiruththuzhAy and who does not fail! You should mercifully explain! How variegated your aspects are? You are being moon, sun and many distinguished, luminous objects such as planets, stars; you are being darkness; you are being the rain which is pouring in abundance; you are being glories and blame, and further being with cruel eyes as cruel death personified.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *am kaL malar …* – Oh one who is having beautiful thiruththuzhAy which
+  has honey and flower, on your divine hair and having that beauty
+  eternally without any change ever! Experiencing bhagavAn’s wealth is
+  as enjoyable for AzhwAr, as his garland on his hair. piLLAn explains,
+  AzhwAr is reminiscing what he said in the previous decad as in
+  thiruvAimozhi 7.7.9 “*viLginRa pUnthaNduzhAy virai nARa vandhu*” (to
+  spread the fragrance of thiruththuzhAy which has blossomed flower).
+  Here, AzhwAr is enjoying
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  hair through sAkshAthkAram (internal vision) instead of being harmed
+  by uruveLippAdu (visualisation) as said in previous decad “*mAyan
+  kuzhal* *viLginRa pUndhaNdhuzhAy virai nARa vandhu*“.
+- *thingaLum gyAyiRumAy* – As said in SrIvishNu purANam 5.10.13
+  “*sUryAmSu janitham thApam ninyE thArApathiS Samam*” (The heat caused
+  by sun’s rays was removed by the moon, you are being the moon which
+  refreshes chEthanas (sentient beings) by eliminating the heat caused
+  by sun’s rays, and being the sun which eliminates the wetness caused
+  by moon.
+- *sezhum pal sudarAy* – being the stars which have movements which
+  determine the gain and loss of chEthanas.
+- *iruLAy* – being the darkness which helps in enjoyment of chEthanas.
+- *pongu pozhi mazhaiyAy* – Being the rain which helps producing crops
+  which help all creatures.
+- *pugazhAy* – fame which is desired by all
+- *pazhiyAy* – blame which should be eliminated by struggling hard by
+  everyone
+- *pinnum* – further
+- *vem kaN vem kURRamumAm* – As said in SrI rAmAyaNam AraNya kANdam 65.4
+  “*purAbhUthvA mrudhurdhAntha: sarva bhUtha hithE ratha: \| na krOdha
+  vaSAm Apanna: prakruthim hAthum arhasi \|\|*” (SrI rAma should not
+  give up his natural calmness and assume anger, after previously being
+  very kind hearted, being in full control over his senses and being
+  desirous of doing good to all creatures), once their conduct becomes
+  too bad, instead of showering his cool glance, he himself shows his
+  cruel glance.
+- *vem kURRam* – Being very cruel-hearted to make demoniac persons cry
+  for water. This explains how
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  becomes the antharyAmi of rudhra etc during samhAram (annihilation).
+- *ivai enna vichiththiramE* – How variegated are these! Kindly explain.
+</details>
 </details>
 </details>

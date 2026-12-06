@@ -1,7 +1,6 @@
 +++
 title = "०७ अडियेन् मेवियमर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४८ - ०७</summary>
 
 अडियेऩ् मेवि यमर्गिऩ्ऱ  
@@ -186,5 +185,205 @@ Although I have to my credit no special rite.
 विरुमुम् 
 तिरुनेडताने, 
 मालायमयक्कि यडिय९पाल्
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I have not pursued any means to attain you, I cannot sustain even for a moment without experiencing your enjoyability”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “You have acquired this knowledge to say ‘*meynnAneydhi*‘; that will certainly lead to the result; why not you be patient then?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Your enjoyability does not let me wait patiently; I cannot sustain without you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adiyEn – I (who have natural servitude towards you)  
+mEvi – approach  
+amarginRa – to experience eternally  
+amudhE – eternally enjoyable
+
+(letting the nithyasUris also enjoy him, in this manner)  
+imaiyOr – for them (nithyasUris)  
+adhipadhiyE – \[adhipathi\] having the supremacy to control them
+
+(revealing such enjoyability)  
+adu – being the one who eliminates the enemies of devotees  
+puL – periya thiruvadi (garudAzhwAn)  
+kodiyA  – as flag  
+udaiyAnE – one who is having  
+kOlam – having beauty etc which increase such enjoyability  
+kani – reddish like a ripened fruit  
+vAy – having beautiful lips  
+perumAnE – having greatness of unlimited enjoyability
+
+(the hurdles of such enjoyment)  
+sedi – like bush  
+Ar – dense  
+vinaigaL – sins  
+thIr – to eliminate  
+marundhE – being the best medicine  
+thiruvEngadaththu – residing on thirumalA  
+em – me  
+perumAnE – oh one who accepted as servitor!  
+una – your  
+pAdham – divine feet  
+kANa – to see  
+nOlAdhu – without any effort
+
+(as someone who has put in efforts being made to wait for the result)  
+nodi – a fraction  
+Ar – of  
+pozhudhu – moment  
+ARREn – cannot bear.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is eternally enjoyable for me to approach and experience him; he is having the supremacy to control the nithyasUris; he is having garudAzhwAn who eliminates the enemies of devotees, as his flag; he is having beautiful lips which are like reddish ripened fruit with beauty etc which increase such enjoyability and is having greatness of such unlimited enjoyability; oh one who is residing on thirumalA, being the best medicine to eliminate the dense bush like sins of mine, and who accepted me as your servitor! While I have not put in any effort to see your divine feet, I cannot bear even a fraction of a moment \[without seeing them\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *adiyEn mEvi amarginRa amudhE* – This \[nectar\] is unlike the salt
+  water of dhEvas; and it is not enjoyed in groups collectively \[it is
+  enjoyed by me\]; this is the nectar which is enjoyed by the exclusive
+  devotees of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)!
+- *imaiyOr adhipadhiyE* – There is a group waiting to accompany while
+  enjoying this nectar there \[in paramapadham\].
+- *kodiyA adu puL udaiyAnE* – Oh one who is having periya thiruvadi who
+  has eliminating the enemies as a natural quality, as your flag!
+- *kOlak kani vAyp perumAnE* – Oh one who mesmerized and captured me by
+  showing the reddish complexion of your beautiful, ripened lips!
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was captured
+  by his lips \[or just the physical beauty\]. It appears that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  hoisted the garuda flag to let his devotees enjoy his beauty.
+- *sedi Ar vinaigaL thIr marundhE* – sedi – sin; Oh one who is the
+  medicine to remove the sorrows caused by vices which are filled with
+  sins! Eliminating the hurdles to let one enjoy his beauty. Alternative
+  explanation – Oh one who is the medicine for the karma (vices) which
+  are dense and deep! The nectar itself is the medicine. There is no
+  medicine other than him as said in [mUnRAm thiruvandhAdhi
+  4](https://divyaprabandham.koyil.org/index.php/2018/02/munram-thiruvandhadhi-4/)
+  “*marundhum poruLum amudhamum thAnE*” (He (his divine feet) is the
+  medicine, wealth and nectar) and in thiruvAimozhi 9.3.4 “*marundhE
+  nangaL bOga magizhchchikku*” (He is the medicine for our enjoyment);
+  he is as said in periyAzhwAr thirumozhi 5.3.6 as “*maruththuvanAy
+  ninRa mAmaNivaNNan*” (The great maNivaNNan, who is a doctor).
+- *thiruvEngadaththu emperumAnE* – For those who consume that nectar, it
+  is like a medicine from the mountain.  For those who consume that
+  nectar, it remains like a jar (from which water is poured from the
+  top) which is nicely placed on a high position.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “Being the lord of nithyasUris, having garuda as his flag, being the
+  medicine for deep/dense sins, being the lord of thirumalA, being the
+  one with reddish, beautiful, ripened lips – Oh the nectar who is
+  approached and enjoyed by me!”. When bhattar was asked “in
+  \[[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s\]
+  nithya grantham \[a grantham describing the home
+  [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html)
+  process\], when it says ‘while offering food to emperumAn, recite
+  these sthOthrams (verses in praise), which pAsurams/SlOkams are
+  indicated there?”, he mercifully explains “Recite pAsurams such as
+  ‘*adiyEn mEvi amarginRa amudhE*‘, [thirumAlai
+  2](https://divyaprabandham.koyil.org/index.php/2016/08/thirumalai-2-part-2/)
+  ‘*pachchai mA malai pOl mEni*‘ etc”.
+- *nodi Ar pozhudhum* – Even the moment which can be filled with a
+  second.
+- *una pAdham kANa nOlAdhu ARREnE* – While I have not pursued any means
+  to see your divine feet, I cannot bear even for a moment \[not seeing
+  them\]. I am in anguish as if I have pursued the means and am waiting
+  for the result.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is in agony
+  due to not having any means on his own \[such as karma, gyAna, bhakthi
+  yOgas\]. For a person who pursued other means \[than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself\], he can remain patient thinking “Once I complete the
+  process, I will get the result” or “Due to the shortcomings in the
+  pursuit, the result is being delayed”; but for AzhwAr who considers
+  emperumAn only as the means, when the result is delayed, he becomes
+  frightened thinking “Am I so unfortunate that even his mercy is not
+  flowing on me successfully!”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I have not pursued any means to attain you, I cannot sustain even for a moment without experiencing your enjoyability”.
+
+*adiyEn mEvi amarginRa amudhE! imaiyOr adhipadhiyE!*  
+*kodiyA adu puL udaiyAnE! kOlak kani vAyp perumAnE!*  
+*sediyAr vinaigaL thIr marundhE! thiruvEngadaththu emperumAnE!*  
+*nodiyAr pozhudhum una pAdham kANa nOlAdhARREnE.*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is eternally enjoyable for me to approach and experience him; he is having the supremacy to control the nithyasUris; he is having garudAzhwAn who eliminates the enemies of devotees, as his flag; he is having beautiful lips which are like reddish ripened fruit with beauty etc which increase such enjoyability and is having greatness of such unlimited enjoyability; oh one who is residing on thirumalA, being the best medicine to eliminate the dense bush like sins of mine, and who accepted me as your servitor! While I have not put in any effort to see your divine feet, I cannot bear even a fraction of a moment \[without seeing them\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। ऎल्लोरुक्कुम् आऩन्दत्तैक् कॊडुक्कुम् उऩ्ऩै अऩुबविक्कु ऎन्द सादऩत्तैयुम् अऩुष्टिक्कामल् इरुन्दुम् अऩुष्टित्तुप् पलम् कालम् ताऴ्त्तिक् किडैप्पदैप्पोले ऎऩ्ऩाल् पॊऱुक्कमुडियविल्लै ऎऩ्गिऱार्।
+
+*अडियेऩ् मेवि अमर्गिऩ्ऱ अमुदे! इमैयोर् अदिबदिये!*  
+*कॊडिया अडु पुळ् उडैयाऩे! कोलक् कऩि वाय्प् पॆरुमाऩे!*  
+*सॆडिया विऩैगळ् तीर् मरुन्दे! तिरुवेङ्गडत्तु ऎम्बॆरुमाऩे!*  
+*नॊडियार् पॊऴुदुम् उऩ पादम् काण नोलादाऱ्ऱेऩे*
+
+इयऱ्कैयाऩ अडिमैत्तऩत्तैयुडैय नाऩ्, उऩ्ऩैक् किट्टि निरन्दर अऩुबवम् पण्णुम्बडियाऩ अमुदमे! नित्यसूरिगळुक्कुत् तलैवऩे!  
+अडियार्गळिऩ् विरोदिगळै अऴिप्पवऩाऩ पॆरियदिरुवडियैक् कॊडियाग उडैयवऩे! अऴगिय कऩिन्द पऴत्तैप्पोऩ्ऱ सिवन्द तिरुवदरत्तै उडैयवऩे! सॆडिबोले सॆऱिन्द पाबङ्गळै तीर्क्कुम् मरुन्दे! तिरुवेङ्गडत्तिल् इरुक्कुम् ऎऩ् स्वामिये! ऎन्द नोऩ्बैयुम् नोऱ्कामल् इरुन्दुम्, उऩ्ऩै अडैयामल् इरुक्कुम् ऒरु नॊडिप्पॊऴुदैक्कूड ऎऩ्ऩाल् ताङ्गमुडियविल्लै।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ नानु निन्नन्नु सेरलु याव मार्गवन्नू हॊंदिल्ल. आदरू नानु निन्न आनंदवन्नु अनुभविसदे ऒंदु क्षण कूडा इरलारॆ”  
+***अडियेन् मेवि अमर्गिन्‍ऱ अमुदे इमैयोर् अदिपतिये,  
+कॊडिया अडु पुळ् उडैयाने कोलक्कनिवाय् प्पॆरुमाने,  
+शॆडि आर् विनैगळ् तीर् मरुन्दे तिरुवेङ्गडत्तॆम्बॆरुमाने,  
+नॊडियार् पॊऴुदुम् उनपादम् काण नोलादाट्रेने ॥***  
+ऎंपॆरुमानरु सन्निहितवागलु मत्तु अनुभव पडॆयलु शाश्वतवागि आनंदमयरागिद्दारॆ. नित्यसूरिगळिगॆल्ला अधिपतियू नियंत्रकरू आगिद्दारॆ. भागवतर वैरिगळन्नु निर्मूलनॆ माडुव गरुडाळ्वान् अन्नु ध्वजवागि पडॆदिद्दारॆ. अवर तुटिगळु कॆंपाद हण्णिनंतॆ इद्दु, आ सुंदरतॆयु अवरन्नु हॆच्चु आनंदिसल्पडुत्तदॆ. अवरु आ रीतिय अपरिमित आनंदवन्नुंटुमाडुव अनेक सौकर्‍यगळन्नु हॊंदिद्दारॆ. दट्टवाद पॊदॆय हागॆ बॆळॆदिरुव नन्न पापराशियन्नु दूरमाडलु औषधियागिरुव तिरुमलदल्लि नॆलॆसिरुववने! नीनु निन्न सेवकनागि नन्नन्नु अनुग्रहिसिरुवुदक्कॆ नानु एनू प्रयत्न माडलिल्ल. ऒंदु क्षणवू निन्न दिव्य पादकमलगळिंद दूरवागि इरलारॆ. \[नोडदे इरलारॆ\] ऎंदु हाडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** “निन्नु चेरडानिकि ए विधमैन इतर मार्गालनु अनुसरिंचलेदु, नी परमानंदान्नि अनुभविंचकुंडा नेनु इक ऒक्क क्षणं कूडा उंडलेनु” अनि आळ्वारु अंटुन्नारु.
+
+अडियेन्‌ मेवि अमर्गिन्ऱ अमुदे! इमैयोर्‌ अदिबदिये!  
+कॊडिया अडु पुळ्‌ उडैयाने !कोल क्कनिवाय्‌ प्पॆरुमाने!  
+शॆडियार्‌ विनैगळ्‌ तीर्‌ मरुंदे ! तिरुवेंगडत्तु ऎम्पॆरुमाने!  
+नॊडियार्‌ पॊळुदुं उन पादं काण नोलादाऱ्ऱेने
+
+भगवानुडिनि चेरि अनुभविंचडं नाकु नित्यमु परमानंदकरमैनदि; अतनु नित्यसूरुलनु नियंत्रिंचे आधिपत्यान्नि कलवाडु; गरुडाळ्वान् नित्यमु भगवानुडि वद्द उंडि, ध्वज रूपमुगा भक्तुल शत्रुवुलनु पारद्रोलुताडु; ऎर्रगा पंडिन पंडुवले अंदमैन अधरमुलतो नित्यानंदान्नि कलिगिंचे गॊप्पतनमु कलिगि उन्नवाडु अतडु;  दट्टमैन पॊदलला पॆरिगिन ना पापालनु तॊलगिंचगल उत्तम औषधमुला तिरुमललो कॊलुवै उन्न ओ भगवानुडा! नन्नु दासुनिगा स्वीकरिंचगल वाडवु नीवॊक्कडिवे. नी दिव्य चरणालनु दर्शिंचुकोवालनि नेनु ऎटुवंटि प्रयत्नं चेयकपोयिना, वाटिनि चूडकुंडा ऒक्क क्षणं कूडा नेनु उंडलेकपोतुन्नानु.
+</details>
 </details>
 </details>

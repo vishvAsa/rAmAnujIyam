@@ -1,7 +1,6 @@
 +++
 title = "०४ नाळेलरियेन् ऎनक्कुळ्ळन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५३ - ०४</summary>
 
 नाळेलरियेन् ऎनक्कुळ्ळन नानुम्  
@@ -157,5 +156,106 @@ The Āḻvār longs to render service unto the Lord, all the time, even as the �
 There are frequent references, in this decad. to the Divine Mother. Nampiḻḷai’s admirable elucidation of this position is as follows:
 
 “The sojourner, who is heading towards his home town, after years of wandering, keeps thinking of his mother and kith and kin, quite often. Even so, the Āḻvār, who is nearing the end of his journey to Heaven, the Eternal Land, keeps ruminating over the Divine Mother and the grand assembly of devotees over there.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is becoming restless saying “For you who are present along with nappinnaip pirAtti in thirunAvAy which has divine gardens which are suitable to accept all service, when will I who am accepted by you to perform true service, engage in service of your divine feet”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIL – tall  
+Ar – full  
+malar – having flower  
+sOlaigaL – gardens  
+sUzh – surrounded  
+thirunAvAy – in thirunAvAy  
+vAL Ey – having huge radiance like sword  
+thadam kaN – having expansive eyes  
+madappinnai – for nappinnaip pirAtti who is complete in all qualities  
+maNALA – Oh perfect enjoyer!
+
+(like nithyasUris)  
+nAnum – I am also  
+mILA adimaip paNi seyya – to perform eternal kainkaryam without any break  
+pugundhEn – engaged;
+
+(for that)  
+enakku – for me  
+uLLana – ordained  
+nAL El – the day  
+aRiyEn – I don’t know (them).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh perfect enjoyer of nappinnaip pirAtti who is complete in all qualities, who is having expansive eyes with huge radiance like sword, residing in thirunAvAy surrounded with gardens having tall and full flowers! I am also engaged to perform eternal kainkaryam without any break; I don’t know the day which is ordained for me to perform such kainkaryam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nALEl aRiyEn enakku uLLana* – He is saying “I don’t know the day when
+  I will get this opportunity”; or saying “I don’t know as to how long I
+  need to wait for this”.
+
+When asked “While the result is guaranteed, why the anxiety?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *nAnum mILA adimaip paNi seyyap pugundhEn* – Did I not engage in the
+  true service which is performed by nithyasUris?  Am I remaining
+  relaxed as a person who would seek any benefit? Or am I remaining
+  relaxed due to not knowing the taste of servitude?
+- *nILAr malarch chOlaigaL* – The abode where the gardens have tall,
+  well blossomed flowers. The abode which has no shortage of flowers etc
+  which are useful in service; alternative meaning – The abode where
+  nappinnaip pirAtti and
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) can
+  pluck the flowers and enjoy them fully.
+- *vAL Ey thadam kaN* – Radiant, expansive eyes; expansive eyes which
+  are like sword in destroying others; one who has beautiful eyes which
+  will make him fully exist for her.
+- *madappinnai maNALA* – Oh beloved consort of nappinnaip pirAtti who
+  not only has phyiscal beauty but also internal qualities which will
+  immerse you in her! Just as a son who went to a different town, while
+  returning to the home town, as the home town gets closer, will think
+  about the mother,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too thinks
+  about the pirAttis individually and together, as the prApya dhESam
+  (the apt destination) gets closer.
+</details>
 </details>
 </details>

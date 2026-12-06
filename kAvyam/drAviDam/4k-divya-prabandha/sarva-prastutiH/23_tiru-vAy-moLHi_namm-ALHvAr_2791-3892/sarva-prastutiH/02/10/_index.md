@@ -1,7 +1,6 @@
 +++
 title = "+१० श्रीः श्रियै"
 +++
-
 श्रीः
 
 श्रियै नमः
@@ -69,5 +68,105 @@ title = "+१० श्रीः श्रियै"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the last decad, the Āḻvār stressed the need for quick action on the part of the Lord, while praying that He should take service from him, at all times. The Āḻvār’s agitation for expeditious result was, however, construed by the Lord as the Āḻvār’s desire to serve in this body itself and He, therefore, directed the Āḻvār to serve Him in His Iconic Form in Tirumāliruñcōlai malai (very near to Maturai in the South), a nice, quiet place, abounding in lovely hills and beautiful orchards. The Āḻvār accordingly enjoys alike the pilgrim centre and the Lord enshrined there, his predilections extending even to the other hills, in and around, and the very route leading thereto.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/)
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+kiLaroLi – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys thirumalai (divine hill of thirumAlirunjOlai, a beautiful dhivya dhESam located near madhurai) where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully united with him is mercifully standing.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth decad – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully agrees to bestow the purushArtham (goal) that was prayed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in *emmA vIdu* (previous decad); AzhwAr prays to emperumAn that he bestow that result while he is in his current body itself. emperumAn seeing AzhwAr’s great desire, shows thirumalai (thirumAlirunjOlai) to accept his service there; seeing that, AzhwAr becomes greatly pleased and says “Do I even need to serve you? This divine abode of thirumalai is my ultimate goal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the tenth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) settled on the ultimate goal which is kainkaryam (service) in line with pArathanthriyam (total dependence) on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); emperumAn not desiring  to delay fulfilling his desire, revealed his presence in south thirumalai (thirumAlirunjOlai) \[thiruvEnkadam – thirumalA thiruppathi is called as north thirumalai\]; AzhwAr becomes very blissful and highlights the following aspects:
+
+- azhagar’s radiance
+- his most matching form
+- his magnanimity
+- his nature of being the saviour/protector
+- the tools which he uses to protect
+- his great love for his devotees
+- his nature of helping during dangers
+- his favourable attitude towards his devotees
+- his ability to destroy the enemies/obstacles
+- his character of bestowing knowledge
+
+Explaining these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) establishes that thirumAlirunjOlai which is dear to such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the ultimate goal and instructs his enjoyable nature to his own heart in the first five pAsurams and to other worldly people in the next five pAsurams.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[thirumAlai ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan/) said that [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) mercifully explained this decad as 
+“[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) approaching thirumalai (thirumAlirunjOIai) to achieve the goal that was established in the previous decad of ‘*emmA vIdu*‘”.
+
+But [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) says that it is not like that and explains it further. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) observed in the previous decad that AzhwAr highlighted in each pAsuram his urgency to attain the goal by saying “*ollai*” (immediately), “*kAlak kazhivu seyyEl*” (don’t delay) etc; he thinks “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) already informed his desire to me and I have also already agreed to fulfil his desire saying ‘it will be fulfilled at the end of this body for you’; looking at his urgency, he seems to want to have this goal fulfilled while being in this body itself; so, let me find a nice abode where he can serve me”  and went through different places and made his presence in thirumalai thinking “this looks like a nice and secluded place”; he then said to AzhwAr “I have arrived here and am standing here to be friendly with you; you can come here and enjoy with me to your full satisfaction” and manifested his presence in south thirumalai to AzhwAr. AzhwAr too, meditated upon that and thought “if bhagavAn is the goal, the abode he resides is also equally enjoyable” and thus enjoyed the thirumalai, its surroundings,  his own full desire to enjoy thirumalai – all as part of the goal and becomes blissful.
+
+\[[ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s explanation is focussing on thirumalai being the prApakam (the means/process to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)); [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s explanation is focussing on thirumalai being the prApyam (the goal which is as good as emperumAn himself).\]
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-1-kilaroli-ilamai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-2-sadhirila-madavar/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-3-payanalla-seydhu/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-4-karumavan-pasam/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-5-thiramudai-valaththal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-6-kiriyena-ninaimin/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-7-nalamena-ninaimin/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-8-valam-seydhu/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-9-vazhakkena-ninaimin/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-10-sudhenru-kalavum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-11-porul-enru/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr desired for the kainkaryam which is pleasing to emperumAn. emperumAn thought about thirumAlirunjOlai which is known as theRkuth thirumalai (southern sacred hill) and showed his presence there to AzhwAr and said “I have arrived here for you and you can come and engage in all kinds of kainkaryam here”. Hearing that, AzhwAr fully enjoys the sacred hill and becomes pleased.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+आळ्वार एम्पेरुमान के ओर सारे प्रियतम कैंकर्य करना चाहे। एम्पेरुमान “तेर्क्कु तिरुमलै” (दक्षिण दिव्यदेश ) नाम से पहचाने जाने वाले तिरुमालिरुन्चोलै में आळ्वार को दर्शन देकर कहे, “मैं तुम्हारे लिए यहाँ आया हूँ, तुम यहीं मेरे प्रति सर्वत्र कैंकर्य समर्पण कर सकते हो।” इससे अत्यंत संतुष्ट होकर आळ्वार तिरुमालिरुन्चोलै दिव्यदेश को अनुभव करतें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऴ्वार्, ऎम्बॆरुमाऩ् उगन्द कैङ्गर्यत्तै आसैप्पड ऎम्बॆरुमाऩुम् तॆऱ्कुत् तिरुमलै ऎऩ्ऱु सॊल्लप्पडुम् तिरुमालिरुञ्जोलै स्तलत्तै ऎण्णित् ताऩ् अङ्गे इरुक्कुम् इरुप्पै आऴ्वारुक्कुक् काट्टिक् कॊडुत्तु “नाम् उमक्काग इङ्गे वन्दुळ्ळोम्, नीर् इङ्गे वन्दु ऎल्ला विदमाऩ कैङ्गर्यङ्गळिलुम् ईडुबडलाम्” ऎऩ्ऱु सॊल्ल, आऴ्वारुम् तिरुमलैयै मुऴुवदुमाग अऩुबवित्तु इऩियरागिऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+\<\< [1.2 **वीडुमिन्**](https://divyaprabandham.koyil.org/index.php/2020/10/thiruvaimozhi-1-2-kannada-simple/)
+
+आऴ्वार् ऎंपॆरुमानिगॆ इष्टवाद कैंकर्यवन्नु माडलु बयसिदरु. आग, ऎंपॆरुमान् ‘ तॆर्कु तिरुमलै'( दक्षिणदल्लिरुव पवित्र बॆट्ट) ऎन्नुव तिरुमालिरुन्जोलैय बग्गॆ योचिसि, अल्लि आऴ्वारिगॆ दर्शनवन्नु नीडि “निनगागि नानिल्लि बंदिरुवॆनु.इल्लि नीनु ऎल्ला रीतिय कैंकर्यगळन्नू माडु” ऎंदु हेळिदरु. अदन्नु केळि आऴ्वार् अत्यंत तृप्तिगॊंडरु हागु पवित्रवाद तिरुमालिरुन्जोलैयन्नु आनंदवागि अनुभविसिदरु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+भगवानुडिकि प्रीति कलिगिंचे कैंकर्यान्नि आळ्वार् कोरुकुन्नारु. भगवान् तॆऱ्कुत्तिरुमल अनि पिलुवबडे तिरुमालिरुंजोलैलो तानु वासमुन्नाडनि आळ्वार्कि चूपिंचि, “नेनु मी कोसं इक्कडकु वेंचेशानु, नीवु इक्कडकु वच्चि अन्नि रकाल कैंकर्यालनु नाकंदिंचु” अनि अंटारु. अदि विन्न आळ्वार् पवित्रमैन कॊंडनु अनुभविंचि आनंदिस्तारु.
+</details>
 </details>
 </details>

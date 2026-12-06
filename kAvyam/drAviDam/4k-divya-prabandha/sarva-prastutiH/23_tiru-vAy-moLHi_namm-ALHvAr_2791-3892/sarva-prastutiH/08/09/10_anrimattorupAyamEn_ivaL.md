@@ -1,7 +1,6 @@
 +++
 title = "१० अन्रिमत्तोरुपायमॆन्? इवळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६६० - १०</summary>
 
 अन्रिमत्तोरुपायमॆन्? इवळ् तण्डुलाय् कमळ्दल्  
@@ -164,5 +163,105 @@ In cluster grand; what other reason can I, for this, tell?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mate now adduces yet another evidence which conclusively establishes the fact of the Nāyakī’s contact with the Lord at Tiruppuliyūr. The fragrance of tulaci, the Nāyakī’s person exudes, is the tell-tale, betraying her contact with the Lord, who wears the aromatic tuḻaci garland on His crown, chest and shoulders. “Could there at all be any other reason for this special aroma on the Nāyakī’s person?”, the Mate emphatically asks.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Is his greatness limited to our speech? It is most amazing” and highlights the signs of her union with him to convince them.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kunRam – like a hill  
+mA – best  
+maNi – filled with precious gems  
+mAdam – mansions’  
+mALigai – palaces’  
+kOlam – attractive  
+kuzhAngaL – rows  
+malgi – densely present  
+then thisai – for the southern direction  
+thiladham purai – decoration like a thilak (a beautiful symbol on the forehead)  
+kuttanAttuth thiruppuliyUr – in kuttanAttuth thiruppuliyUr  
+ninRa – standing  
+mAyap pirAn – amazing lord’s  
+thiruvaruLAm – divine mercy only  
+ivaL – she  
+nErpattadhu – attained;  
+anRi – other than (that)  
+ivaL – she  
+am – beautiful  
+thaN – cool  
+thuzhAy – thiruththuzhAy (divine thuLasi)  
+kamazhdhal – to have that fragrance on her  
+maRRu – any  
+Or – a  
+upAyam – means  
+en – what?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) attained the divine mercy of the amazing lord who is standing in kuttanAttuth thiruppuliyUr which is a decoration like thilak for the southern direction, which has densely located, beautiful rows of hill like mansions and palaces which are filled with best precious gems. What other means is there for her who is having the fragrance of beautiful, cool thiruththuzhAy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *anRi maRRu Or upAyam en ivaL am thaN thuzhAy kamazhdhal* – Can there
+  be any other reason for this beautiful, cool thiruththuzhAy’s
+  fragrance on her? Would anyone have the fragrance of the sandalwood
+  paste, without embracing the prince? Is my body or your body having
+  this fragrance of thiruththuzhAy? Inner, true meaning – this “*andhaN
+  thuzhAy kamazhdhal*” implies their acknowledgement of the union of
+  [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
+  and thiruppuliyUr
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *kunRam …* – Having attractive, abundant collection of mansions and
+  palaces which are as tall as hills, being built with precious gems.
+  The amazing lord who is standing in kuttanAttuth thiruppuliyUr which
+  looks like a thilak for the southern direction. He is with great
+  qualities to be said as “she is not a match for him”. You are thinking
+  that he is not a good match for her; but the residents of this town
+  think that she is not a good match for him.
+- *thiruvaruLAm ivaL nErpattadhE* – She attained him by his divine
+  mercy. When asked “Is his divine mercy the only sign for their union?
+  Is there any other sign?” [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says
+  “*anRi maRROr upAyamen ivaL andhaN thuzhAy kamazhdhal*“.
+</details>
 </details>
 </details>

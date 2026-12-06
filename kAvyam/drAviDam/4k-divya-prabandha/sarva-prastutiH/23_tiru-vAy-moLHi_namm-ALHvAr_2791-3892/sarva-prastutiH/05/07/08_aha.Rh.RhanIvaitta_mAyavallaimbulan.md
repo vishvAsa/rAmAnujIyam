@@ -1,7 +1,6 @@
 +++
 title = "०८ अहऱ्ऱनीवैत्त मायवल्लैम्बुलन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०६ - ०८</summary>
 
 अगऱ्ऱ नीवैत्त मायवल् लैम्बुलङ्गळाम्  
@@ -192,5 +191,183 @@ The Āḻvār pleaded, in the preceding song, that He should not be despised by 
 
 ता॥ अनाश्रितरन्नु दूरदल्लि त्यजिसुवुदक्कागि नीनु उण्टु माडिरुव मायामयवाद बलिष्ठवाद पञ्चेन्द्रियगळ व्यापार गळन्नु नानु तिळिदु इदेनॆ. हीगॆ तिळिदिरुव नन्नन्नू कूड नीनु दूरदल्लि त्यजिसलु दुस्तरवाद विषयामृुधियल्लि मग्ननागुवन्तॆ माडुत्तीयो ? तेजमयवाद मणिखचित प्रासादगळिन्द कूडिद श्री वरमङ्गलनगरद स्वामिये ! इतररिगॆ आश्रयिसलु अशक्यनाद नन्न तन्दॆये ! बकवक्कदारकने ! (नन्नन्नु नीनु कै बिडबेड ऎन्दु तात्सर). 
 सप्तम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Did I banish you?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+agaRRa – to banish (those who are turning away from you)  
+nI vaiththa – those which are created by you  
+mAyam – having amazing nature (of not mixing with each other)  
+val – not defeatable (by anyone)  
+aim pulangaL Am avai – the five senses  
+nangu – (truly) well  
+aRindhanan – understood;  
+ennaiyum – me too (who understand these and am fearful about these)  
+agaRRi – pushing away (from you)  
+nI – you  
+aru – difficult (to recoup and escape)  
+sERRil – mud (of worldly pleasures)  
+vIzhththi kaNdAy – am fearing that you are pushing me into \[that mud\];  
+pagar – shining  
+kadhir – having light  
+maNi – carbuncles  
+mAdam – mansions  
+nIdu – tall  
+sirIvaramangai – for sirIvaramangai dhivyadhESam  
+vANanE – controller
+
+(for those who are not considered by you)  
+enRum – ever  
+pugaRku – to enter  
+ariya – difficult  
+endhAy – being my lord  
+puLLin – bakAsura’s (who was a hurdle for those gOpikAs who are dear to you)  
+vAy – beak  
+piLandhAnE – Oh one who tore!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you;  am fearing that you are pushing me away into the difficult mud; Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light. Oh one who being my lord, tore bakAsura’s beak; and who is difficult to enter. Implies that – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “though [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is omnipotent in this manner, he did not help me and is pushing me away”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *agaRRa nI vaiththa* – You who are omnipotent, have placed this as
+  said in [SrI bhagavath gIthA
+  7.14](http://githa.koyil.org/index.php/7-14/) “*mama mAyA
+  dhurathyayA*” (my creation is difficult to crossover) for those who
+  are not attached to you.
+- *mAya aim pulangaL Am avai* – The five senses which will capture
+  everyone and which will engage all people of the world. You who are
+  the
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  have placed these to drive away those who are not attached to you.
+
+When asked “How did you know these?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+
+- *nangu aRindhanan* – Since I received unblemished knowledge and
+  devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*“, I
+  have understood this well.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “If I kept them to banish those who are not devoted me, why does it bother you?”, AzhwAr says,
+
+- *agaRRi ennaiyum nI arum sERRil vIzhththi kaNdAy* – You seem to be
+  intent on separating me from you and pushing me too who cannot sustain
+  myself without you into this worldly pleasure without any option to
+  escape. Why is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is
+  seeking help from emperumAn, blaming emperumAn and highlighting him as
+  a cruel person? AzhwAr thinks – those who are merciful \[i.e.,
+  emperumAn\] will help eventually thinking “this is going to cause
+  great harm for my reputation”. While I have no connection
+  \[attachment\] with my body, are you trying to keep me here and
+  pushing me away from you?
+- *pagark kadhir* – pugar and pagar mean radiance/splendour. Oh leader
+  of sirIvaramangai dhivyadhESam which is having tall mansions having
+  great radiance, and precious gems studded in them.
+- *pagaRkadhir* – If said this way, this line will mean – the mansions
+  which rise upto the sun and having radiant gems. pagal – Adhithya –
+  sun.
+- *enRum* … – Oh one who is unreachable for those who are not devoted to
+  you. You banish those who are not devoted to you, and also destroy
+  them!
+- *endhAy* – Do you have to do this to me who am distinguished \[i.e.,
+  having distinguished relationship with you\]?
+- *puLLin vAy piLandhAnE* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  asks “What is stopping you from reaching me?” and
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As you
+  destroyed bakAsuran, you mercifully destroy my connection to this
+  world as well”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Did I banish you?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”
+
+*agaRRa nI vaiththa mAya val aim pulangaL Am avai nangaRindhanan*  
+*agaRRi ennaiyum nI arunjERRil vIzhththi kaNdAy*  
+*pagark kadhir maNi mAda nIdu sirIvaramangai vANanE! enRum*  
+*pugaRkariya endhAy puLLin vAy piLandhAnE!*
+
+I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you. I am fearing that you are pushing me away into the difficult mud. Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light! Oh one who being my lord, tore bakAsura’s beak and who is difficult to enter! Implies that – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “though [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is omnipotent in this manner, he did not help me and is pushing me away”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। उऩ्ऩै विट्टुप् पिरिवदऱ्कुक् कारणमाऩ पुलऩ्गळ् नडैयाडुम् संसारम् उऩक्कुक् कीऴ्प् पडिन्दिरुक्क, अदिले ऎऩ्ऩै वैत्तदु ऎऩ्ऩै अगऱ्ऱुवदऱ्कागवो ऎऩ्गिऱार्।
+
+*अगऱ्ऱ नी वैत्त माय वल् ऐम् पुलऩ्गळ् आम् अवै नऩ्गऱिन्दऩऩ्*  
+*अगऱ्ऱि ऎऩ्ऩैयुम् नी अरुञ्जेऱ्ऱिल् वीऴ्त्ति कण्डाय्*  
+*पगऱ्क्कदिर् मणि माड नीडु सिरीवरमङ्गै वाणऩे! ऎऩ्ऱुम्*  
+*पुगऱ्करिय ऎन्दाय् पुळ्ळिऩ् वाय् पिळन्दाऩे!*
+
+उऩ्ऩिडत्तिल् ईडुबाडु इल्लादवर्गळै अगऱ्ऱुवदऱ्काग नी उण्डाक्कि वैत्तवैयाय्, आच्चर्यत् तऩ्मैयै उडैयदाय्, वॆल्ल अरिदाऩ ऐम्बुलऩ्गळै नऩ्ऱाग अऱिन्देऩ्। नी ऎऩ्ऩैयुम् उऩ्ऩिडत्तिल् इरुन्दु अगऱ्ऱि अरिदाऩ सेऱ्ऱिले तळ्ळिविट्टाय् ऎऩ्ऱु निऩैत्तु अञ्जुगिऩ्ऱेऩ्। विळङ्गुगिऱ ऒळियैयुडैय माणिक्कङ्गळैयुडैय माडङ्गळ् ओङ्गि इरुक्कुम् सिरीवरमङ्गैक्कुत् तलैवऩाय्, ऒरु नाळुम् उळ्ळे पुग मुडियाद ऎऩ् स्वामियाय्, पगासुरऩ् वायैप् पिळन्दवऩे! नी इप्पडि सक्तियुडऩ् इरुन्दुम् ऎऩ् विरोदिगळैप् पोक्कविल्लैये ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 8**  
+आऴ्वाररन्नु ऎंपॆरुमानरु केळुत्तारॆ “नानु निन्नन्नु बहिष्करिसिद्देनॆये?” ऎंदु , अदक्कॆ आऴ्वाररु हेळुत्तारॆ “शब्द मुंताद लौकिक आनंदगळुळ्ळ ई संसारदल्लि नन्नन्नु इट्टिद्दीय. इदु नन्नन्नु बहिष्करिसिदंतल्लवे? “ऎंदु.  
+  
+***अगत्त नी वैत्त माय वल् ऐम्बुलन्‍गळामवै नन्गु अऱिन्दन्दन्  
+अगत्ति ऎन्नैयुम् नी अरुम् शेत्तिल् वीऴ्‍त्तिकण्डाय्,  
+पगल् कदिर् मणिमाड नीडु शिरीवरमङ्गै वाणने , ऎन्‍ऱुम्  
+पुगऱ्कु अरिय ऎन्दाय् पुळ्ळिन् वाय् पिळन्दाने॥***
+
+निन्निंद सृष्टिसल्पट्ट मत्तु आश्चर्‍यकर प्रवृत्तियन्नु हॊंदिरुव सोलिसलु साध्यवागद , ऒंदक्कॊंदु मिलनवागद निन्निंद दूरवागलु प्रयत्निसिदवरन्नु बहिष्करिसुव ई इंद्रियगळन्नु नानु निजवागि बहु चॆन्नागि अर्थैसिकॊंडिद्देनॆ. नन्नन्नु एळलारद कॆसरिनल्लि तळ्ळबेड. ओ! कॆंपुरत्नगळिंद कूडिद मिनुगुव दॊड्ड दॊड्ड बंगलॆगळन्नु हॊंदिरुव श्रीवरमंगल दिव्यदेशदल्लि वासवागिरुव नन्न स्वामिये! बकासुरन कॊक्कन्नु मुरिदु कॊंद प्रवेशिसलु कष्टवागिरुव ऎंपॆरुमानरे! नीवु ऎल्लॆल्लियू इद्दीरि! आदरॆ ननगॆ सहाय माडदे नन्नन्नु दूर तळ्ळुत्तिरुविरि! ऎंदु आऴ्वाररु मॊरॆयिडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “नेनु निन्नु बहिष्करिंचाना?” अनि ऎंबॆरुमान् अडुगुतुन्नारु. दानिकि आळ्वारु “शब्दमु मॊदलैन प्रापंचिक सुखालु अति चुरुकुगा पनिचेसे ई संसारंलो नीवु नन्नु उंचारु; इदि बहिष्करिंचुट कादा?” अनि समाधानमिस्तुन्नारु.
+
+अगऱ्ऱ नी वैत्त माय वल् ऐम्बुलंगळ् आं अवै नन्गऱिंदनन्  
+अगऱ्ऱि ऎन्नैयुं नी अरुंजेऱ्ऱिल्‌ वीळ्ति कंडाय्‌  
+पगर् क्कदिर्‌ मणि माड नीडि शिरीवरमंगै वाणने ऎन्ऱुं  
+पुगऱ्करिय ऎंदाय्‌  पुळ्ळिन् वाय्‌ पिळंदाने ! (8)
+
+नी नुंडि दूरमय्ये वारिनि बहिष्करिंचडानिकि, नीवु सृष्टिंचिन जयिंचलेनि इंद्रियालनु नेनु बागा अर्थं चेसुकुन्नानु. नीवु नन्नु कष्टकरमैन बुरदलोकि नॆट्टिवेस्तुन्नावेमोननि नेनु भयपडुतुन्नानु. ओ! दगदग मॆरिसे माणिक्यमुलतो निर्मिंचबडिन ऎत्तैन भवनमुलुन्न सिरीवरमंगै दिव्य देश नियामकुडा! बकासुरुनि मुक्कुनु चील्चिन ओ ना स्वामी!  “ई विधंगा ऎंबॆरुमान्  सर्वशक्ति संपन्नुडु अयिनप्पटिकी, अतडु नाकु सहाय पडकुंडा नन्नु दूरंगा नॆट्टिवेस्तुन्नाडु” अनि आळ्वारु भाविस्तुन्नारु.
+</details>
 </details>
 </details>

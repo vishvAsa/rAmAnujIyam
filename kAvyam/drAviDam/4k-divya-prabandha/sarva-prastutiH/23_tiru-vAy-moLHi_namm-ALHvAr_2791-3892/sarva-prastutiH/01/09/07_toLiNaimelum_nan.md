@@ -1,7 +1,6 @@
 +++
 title = "०७ तोळिणैमेलुम् नन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८५ - ०७</summary>
 
 तोळिणैमेलुम् नऩ्मार्बिऩ्मेलुम् सुडर्मुडिमेलुम्,  
@@ -281,5 +280,144 @@ To the proclamation, ‘His radiant feet, He wears the cool and the beautiful ga
 > devotees, where their salvation lies.
 
 \(iii\) *Peerless Lord*: That the Lord is of incomparable excellence is brought out succinctly, later on, in III-1-2, the comparisons with lotus, gold etc., touching only a fringe of the subject. The things with which the Lord is compared actually suffer in comparison and lag far behind Him, rather pale into insignificance.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तोळिणैमेलुम् नऩ्मार्पिऩ्मेलुम् चुटर्मुटिमेलुम्  
+ताळिणैमेलुम् पुऩैन्त तण्णन्तुऴायुटैयम्माऩ्  
+केळिणैयॊऩ्ऱुमिलाताऩ् किळरुम् चुटर् ऒळि मुमूर्त्ति  
+नाळणैन्तॊऩ्ऱुम् अकलाऩ् ऎऩ्ऩुटैनाविऩुळाऩे.  
+
+tOLiNai mElum nan mArbin mElum SuDar muDi mElum tALiNai mElum punainda taNNan tuzhAi uDai ammAn kELiNai onRum ilAdAn kiLarum SuDar oLi mUrti nAL aNaindu onRum agalAn ennuDai nAvil uLAnE.
+
+"ennuDai nAvil uLAnE - He is in my tongue - BhagavAn who wears the cool and fragrant tuLasI garlands on His broad shoulders, on His vaksha sthalam - chest, on His head and on His feet, has no equal to Him in any sense, and has the tirumEni that radiates incomparable effulgence, will never leave me once He has mingled with me, and is permanently seated in my tongue."
+
+svAmi DeSikan describes the gist of this pASuram with the words 'tALu simhAsanastham' - He who is seated on my tongue as His simhAsanam. tALu means jaw or tongue. SrI UV notes that the meaning is like that of 'cAru jihvAsanastham' - cAru - beautiful, jihvA - tongue, Asanastham - seated. The word 'Asana' indicates that He is physically seated; it does not refer to His being the antaryAmI of vAk or speech, which is true also. Here it means that [[P227]] BhagavAn took a seat in the tongue that sings His praise superbly. His physical presence is what is sung here - BhagavAn is aghaTita ghaTanA sAmarthyan. He is seated with tirut-tuzhAi (tuLasI) decorating His broad shoulders with which He embraces AzhvAr, His chest on which PirATTi who makes Him embrace the devotee is seated (in Her role of purushakArattvam), His crown which shows His Seshittvam or Lordship over all, and His Feet where the devotee surrenders and which reinforces His Supreme Lordship. This order is also as if a hero garlands his weapons first, then his wife, then himself, and then gives the garland to his servant. BhagavAn decorates Himself with the tuLasI garlands as AzhvAr sings of Him, and is seated in his tongue now, with the determination that He won't be separated from AzhvAr.
+
+Just as the nAyakan decorates himself attractively when he comes to see his nAyaki, BhagavAn is enhancing His natural beauty with tuLasI garlands decorating all parts of His tirumEni and comes to AzhvAr. SrI PBA comments that since AzhvAr keeps repeatedly referring to 'taNNam tuzhAi' when he sings about PerumAL in tiruviruttam, BhagavAn decided to come to AzhvAr fully decorated with taNNam tuzhAi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To unite with me, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has decorated his divine form with thuLasi and entered my tongue”. It can also be explained as AzhwAr saying “he came to be praised by me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the most enjoyable [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) became permanently seated in my tongue”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) decorated himself to my delight and entered my tongue”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thOLiNai mElum – On the divine shoulders (which) give protection)  
+nal – that which is desirable for the beloved  
+mArbin mElum – on the divine chest  
+sudar – having radiance indicating the lordship  
+mudi mElum – on the divine head  
+thALiNai mElum – on the divine, lotus feet which are held by the servitors  
+punaindha – worn  
+thaN am thuzhAy udai – having cool/beautiful thuLasi  
+ammAn – being the master  
+kEL –  matching (such decoration)  
+iNai – comparable example  
+onRum – even in a single aspect  
+ilAdhAn – having none  
+kiLarum sudar – having abundant radiance (natural radiance and the radiance of thuLasi added)  
+oLi mUrththy – having a resplendent divine form  
+nAL – everyday  
+aNaindhu – approached  
+onRum – even a little  
+agalAn – being inseparable  
+en udai nAvinuLAn – entered my tongue
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is wearing cool/beautiful thuLasi on his divine shoulders, divine chest, divine head and divine lotus feet, being the master, having none comparable to him even in a single aspect, having an abundantly radiant resplendent divine form, approached me forever, being inseparable from me and entered my tongue.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thOLiNai* … – When one goes to meet his beloved, he would decorate
+  himself to please her. Similarly when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  goes to visit
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), he wears
+  thuLasi everywhere. AzhwAr desires for thuLasi and emperumAn too gives
+  him that. Many pAsurams are quoted citing
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s love for
+  emperumAn wearing thuLasi and his presenting that to AzhwAr.
+- *thOLiNai mElum* – As explained in srIvishNu purANam 5.18.2 “*…sugAdam
+  parishasvajE*” (krishNa embraced akrUra tightly), those shoulders
+  which make one long for their embrace.
+- *nal mArbin mElum* – divine chest where the one who facilitates such
+  embrace ([srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))
+  resides
+- *sudar mudi mElum* – After the embrace, if we lift up the face and
+  look up, (on) the crown which indicates
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  lordship
+- *thALiNai mElum punaindha thaNNan thuzhAyudai ammAn* – sarvEsvaran
+  whose lordship is established by his divine lotus feet and who is
+  wearing thuLasi in all these parts of his divine form.
+- For this section,
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) gives
+  a nice explanation. Brave men would first decorate their weapons. So,
+  he placed thuLasi on his divine shoulders. Those who are in love would
+  decorate their beloved. So, he placed thuLasi on his divine chest
+  where his dearest consort lives. After giving to the weapons and
+  beloved, they would decorate themselves. So, he wore it on his crown.
+  The remnants are given to adiyArs (dual meaning – lotus feet and
+  devotees). So he gives thuLasi to his lotus feet. It is those devotees
+  who come for the rescue when one is in danger. Just as  his divine
+  lotus feet protect us, they protect him too (when sakataAsura came to
+  attack krishNa, krishNa’s feet kicked him to death and protected him).
+- *kEL iNai onRum ilAdhAn* – When kEL is treated as kEzh, kEzh and iNai
+  both mean comparable. In this case, it means there is none comparable
+  to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  individually or even collectively. Alternatively, kEL means Sadhrusam
+  (like) and iNai means comparable. In this case, it means there is none
+  like him to compare with him.
+- *kiLarum* – raising like a flood
+- *sudar oLi* – having unlimited resplendent, auspicious form
+- *mUrththi* – having a form which does not need any additional
+  decorations which were described previously
+- *nAL aNaindhu* – Will not give up until he is with me every day
+  (eternally, ever after)
+- *ennudai nAvinuLAnE* – Became an identity to be praised by me; became
+  the controller of my speech.
+</details>
 </details>
 </details>

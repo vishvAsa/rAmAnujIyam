@@ -1,7 +1,6 @@
 +++
 title = "०५ विण् मीदिरुप्पाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४३५ - ०५</summary>
 
 विण्मीदिरुप्पाय्। मलैमेल् निऱ्पाय्। कडल्सेर्प्पाय्,  
@@ -191,5 +190,131 @@ Which You pervade; should you hide yourself after stimulating my mind?
 ता॥ परमपददल्लू, पर्वतदमेलू, समुद्रदल्लि, भूमिय मेलू (निन्न अवतारगळल्लि) वासमाडुत्त, ई लोकदल्लि सकल वस्तु गळल्ल अन्नरात्मनागि मरॆसिकॊण्डु इरुववनागि, असङ्ख्यातवाद बहिरण्यगळल्लि वासमाडुव नीनु नन्न अःकरणदल्लि ऒळगॆ सञ्चार माडुत्तिद्दु, निन्न रूपवन्नु ननगॆ तोरिसदॆ मरॆसुत्तीयो ? 
 104 
 षष्ठ शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While you are present everywhere, and are shining in my heart brightly too, can I sustain myself if you are not visible to my eyes?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Should you, who are letting your devotees enjoy you in the [five forms starting with parathvam](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-parathvadhi.html), hide your form from my eyes while revealing the same in my heart?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(being enjoyed by the eternal followers)  
+viN mIdhu – in paramapadham (which is the ultimate manifestation of his supremacy)  
+iruppAy – residing there (superior to everyone)
+
+(to present himself for the inferior ones)  
+malai mEl – in thirumalA (which is the ultimate manifestation of his simplicity)  
+niRpAy – standing there (in archA (deity) form)
+
+(to be the refuge for brahmA et al)  
+kadal – in thiruppARkadal (kshIrAbdhi – milky ocean)  
+sErppAy – reclining mercifully (assuming the anirudhdha form)
+
+(to attract the ignorant ones through his beauty, appearing in forms such as rAma, krishNa et al)  
+maN mIdhu – incarnating on earth  
+uzhalvAy – roaming around (along with the mortals there)  
+ivaRRuL – in this universe  
+engum – in all objects  
+maRaindhu – being invisible to the senses (being the antharAthmA (in-dwelling super-soul))  
+uRaivAy – residing  
+eN – count  
+mIdhu – beyond  
+iyanRa – to go  
+puRam – other  
+aNdaththAy – you who are present in oval shaped universes  
+enadhu – my  
+Avi uL – in the heart (which is the abode for prANa (vital air))  
+mIdhAdi – after being fully present  
+uru – form  
+kAttAdhE – not making visible for my eyes  
+oLippAyO – why are you hiding \[from me\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) are residing in paramapadham; standing in thirumalA; reclining mercifully in thiruppARkadal; incarnating on earth and roaming around; residing in all objects in the universe being invisible to the senses; why are you, who are present in the other countless oval shaped universes, after being fully present in my heart, not making your form visible for my eyes and hiding from me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *viN mIdhu iruppAy* – This is how he presents himself to those who see
+  him constantly. For
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), emperumAn’s
+  presence in paramapadham appears before his presence here \[in
+  samsAram\].
+- *malai mEl niRpAy* – The abode where nithyasUris (eternal residents of
+  paramapadham) and nithyasamsAris (bound souls) worship him together
+  without any distinction. Being the one who initiates taste (towards
+  himself) to make the residents of this world realise his greatness. He
+  is said as in periya thirumozhi 2.1.9 “*vEngadaththAdu kUththan*” (one
+  who dances in thiruvEngadam hill).
+- *kadal sErppAy* – Reached thiruppArkadal and reclined there for the
+  benefit of brahmA, rudhra et al who are able to access this abode. By
+  saying *viN mIdhu iruppAy*,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) highlighted
+  his majestic sitting posture; and by *malai mEl niRpAy*, the
+  distinguished standing posture is highlighted by him.
+- *kadal sErppAy* – the reclining beauty rests in the milky ocean.
+- *maN mIdhu uzhalvAy* – Oh one who descends and roams around in front
+  of the samsAris (worldly people) who cannot reach such abodes!
+- *uzhalvAy* – This samsAram has those favourable ones and unfavourable
+  ones who bind him as said in periya thiruvandhAdhi 18 “*thAmbAl
+  AppuNdAlum aththazhumbu thAn iLagap pAmbAl AppuNdARRalum*” (He toiled
+  by the binding of kALiya snake to make the binding by yaSOdhA look
+  insignificant).
+- *ivaRRuL engum maRaindhu uRaivAy* – For those who show their anger
+  when seeing him with their eyes, Oh one who resides within them
+  without their being able to see you! Like a mother who would engage
+  someone dear to her son who is interested only in worldly matters and
+  says “I won’t be with you”, to care for him. That is – even when
+  SiSupAla et al show their envy towards him, he resides inside them as
+  their antharyAmi and protects them.
+- *eN mIdhu iyanRa puRa aNdaththAy* – Oh one who resides in the other
+  countless such oval shaped universes! It is said in SrIvishNu purANam
+  2.7.97 “*kOti kOti Sathanicha*” (there are hundreds and hundreds  of
+  crores of such universes).
+- *enadhu Avi uL mIdhAdi* – Saying “Roaming around in my heart without
+  any shortcoming”; alternatively saying “roaming inside and outside my
+  heart”.
+- *uruk kAttAdhE oLippAyO* – When not seeing your form, I cannot forget
+  you and sustain myself too. Only for those who sustain themselves with
+  the knowledge about his qualities, sustenance without seeing his form
+  is possible!
+</details>
 </details>
 </details>

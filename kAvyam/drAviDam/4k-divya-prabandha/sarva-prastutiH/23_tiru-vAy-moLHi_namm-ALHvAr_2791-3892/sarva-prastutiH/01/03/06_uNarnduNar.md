@@ -1,7 +1,6 @@
 +++
 title = "०६ उणर्न्दुणर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८१८ - ०६</summary>
 
 उणर्न्दुणर् दिऴिन्दहन्ऱु उयर्न्दुरुवियन्दविन्निलैमै,  
@@ -285,5 +284,156 @@ The followers of Nammāḻvār ask, ‘Oh! the great saint!, you advise us to wo
 [[P30]]
 
 **ता।** ओ चेतनरे ! निमगॆ ज्ञातृत्ववे स्वभाववादुदरिन्द नीवु सर्व-दिक्कुगळल्लियू ज्ञान-प्रसरदिन्द [[आत्मवस्तुव|आत्म-वस्तुवु]] जड-वस्तुविगिन्त [[निलक्षणवादुदॆन्दु|विलक्षणवादुदॆन्दु]] चॆन्नागि परिशीलिसि, श्रवण-मनन-योग (निदिध्यासन) गळिन्द आत्म-साक्षात्कारवं पडॆदाग्यू, सर्वेश्वरनु सृष्टि-संहार-कर्तराद ब्रह्म-रुद्रर नडुवॆ [[गुप्तगागि|गुप्तनागि]] ([[रक्षणकतनागि|रक्षण-कर्तनागि]]) निन्तिरुव स्थितियु (निमगॆ) तिळियलशक्यवादुदु. आदुदरिन्द [[हरि, अ हर|हरि, अज, हर]]-ऎम्बी [[P31]] मूवर गुण-विभूत्यादिगळन्नॆल्ला नीवु चॆन्नागि परिशीलिसि शास्त्र-प्रमाणगळन्नू चिर-काल पठनमाडि विचारिसि, ई मूवरल्लि इवने सर्वेश्वरनॆन्दु निर्णयिसि इवन गुण-विग्रहादिगळन्ने [[अनुसन्मानमाडुत्त|अनुसन्धान माडुत्त]], इवन [[नन्न नामस्तोत्रादिगळन्ने|?? नाम-स्तोत्रादिगळन्ने]] पारायणमाडुत्त, इवनन्नॆ भजिसिरि.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P101]] उणर्न्तुणर्न्तिऴिन्तकऩ्ऱु उयर्न्तुरुवियन्त इन्निलैमै  
+उणर्न्तुणर्न्तुणरिलुम् इऱैनिलै उणर्वरितु उयिर्काळ्!  
+उणर्न्तुणर्न्तुरैत्तुरैत्तु अरिययऩरऩॆऩ्ऩुम् इवरै  
+उणर्न्तुणर्न्तुरैत्तुरैत्तु इऱैञ्चुमिऩ् मऩप्पट्टतॊऩ्ऱे.  
+
+uNarndu uNarndu izhindu aganRu uyarndu uruviyanda in'nilaimai uNarndu uNarndu uNarilum iRai nilai uNarvadu aridu uyirgAL ! uNarndu uNarndu uraittu uraittu ari ayan aran ennum ivarai uNarndu uNarndu uraittu uraittu iRai'njumin manappaTTadu onRE. uyirgAL! uNarndu uNarndu izhindu aganRu uyarndu uru viyanda in'nilaimai uNarndu uNarndu uNarilum, iRai nilai uNarvadu aridu; uNarndu uNarndu ari, ayan, aran ennum ivarai uraittu uraittu, manap paTTadu onRu uNarndu uNarndu uraittu uraittu iRai'njumin - Oh you jIva-s! The tattvam (true nature) of the Supreme Lord is not easy to grasp, even though it may be possible to grasp the subtle nature of your soul as different from the body through acquisition of knowledge, your own different experiences, intense analysis involving both depth and breadth, etc. Therefore, using all the available scriptural evidence, thoroughly analyse the tri-mUrti-s - brahmA, VishNu and Siva, with an unbiased mind, analyze, discuss, re-analyze and discuss over and over again their complete personality, traits, attributes, etc., and then come to a firm
+
+## conclusion over who is Supreme among the three, and then surrender to this
+
+one Supreme Deity unconditionally.
+
+svAmi DeSikan identifies the main guNa reflected in this pASuram by the phrase - khyAta abhikhyA Adi cihnAt (uNarndu uNarndu etc.) - Because He stands out through His well-known actions and the associated fame. (khyAta - well-known, renowned; abhikhyA - splendor, beauty, luster). His name - [[P102]] NArAyaNa, His infinite kalyANa guNa-s, His wondrous acts of protecting the other gods at their times of trouble, His infinite Mercy towards His devotees, etc., are all well-known, and clearly show Him to be the Supreme Deity over and above all the other gods. However, for the non-discerning souls, the arguments such as the tri-mUrti sAmyam - equality between the tri-mUrti-s etc., are presented to confuse their mind. AzhvAr advises us to make an effort to understand the significance behind BhagavAn's nAma-s, His actions, etc., based on a thorough, sincere, unbiased, and serious effort to understand these based on pramANa-s, and realize who the Supreme Deity is, and then surrender to Him.
+
+Note that AzhvAr is not coming out and declaring the parttvam of SrIman NArAyaNan in this pASuram explicitly; instead, he gives us a clear direction on how we should be able to find out the answer to who among the tri-mUrti-s is the Supreme Deity, if only we take the time to look at the existing pramANa-s, and think about it in an unbiased way. He does not want to ask us to just accept his word on this. In future pASuram-s, he will make it clear what his conclusive position is on who the Supreme Deity is.
+
+There are eight occurrences of the word uNanrndu in this pASuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+Even though one can realise one’s own [self](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which is gyAna svarUpam (being gyAnam), having gyAnam and free (different) from matter, one cannot easily understand [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who descends into many different forms to accept his devotees. One will be always confused as to whether this supreme lord is brahmA, rudhran or [srIman nArAyaNan](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). How to understand the truth in such a case?
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+In this 6th pAsuram, when [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme lord) assumes a form amidst brahmA and rudhran (like them) to manifest his simplicity, that itself becomes the cause of confusion to determine as to who is the supreme lord. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) clarifies that by clearly explaining mUrthy thrayam (three forms) and eliminates the difficulty in establishing his supremacy.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+Subsequently, the first avathAram (incarnation as [vishNu](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) amidst brahmA and rudhran will lead to considering him as the same as the other two – it is difficult to understand the truth, so you contemplate it and approach the right person.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)! you said approach [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s incarnations. It is explained in srIrangarAja sthavam 2.81 “*madhyE virincha girisam prathamAvathAra:*” (your first incarnation that was in-between brahmA and rudhra…). Each of those 3 is engaged in equivalent roles (srushti – creation, sthithi – sustenance, samhAram – annihilation). In this situation, it is difficult to determine – “Are all these 3 primary? Is there one among the three who is primary? Is there another one who is higher than these 3?” and approach the right person. Can you not establish the supreme person so that we can approach him? [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) replies “Instead of considering the body as [self](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), considering that the [self](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is different from body is difficult to achieve. Even if this is understood after trying very hard, it is even more difficult to understand the true nature of [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has brahmA, rudhran, et al as his body. Thus, try to understand him properly though this manner (as explained in the pAsuram) and approach him”. He explains as to who is the approachable object and how to approach him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNarndhu uNarndhu – Since [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is naturally knowledgeable, being the one who realises oneself constantly  
+izhindhu aganRu uyarndhu – since that gyAnam (knowledge) is unlimited in its pure form, pervading in all directions  
+uru – unlike [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) which can be in a form/shape  
+viyandha – being distinct  
+innilaimai – the state of such [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+uNarndhu – realising it through hearing  
+uNarndhu – further, realising it through contemplation  
+uNarilum – Even when realised through yOgam  
+iRai nilai – the nature of [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is concealing his supremacy and presenting himself in between brahmA and rudhran  
+uNarvaridhu – difficult to understand  
+uyirgAL – Oh [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who have the ability to discriminate between different aspects and understand the same!  
+ari ayan aran ennum ivarai – those who are popularly known as [hari](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), ajan (brahmA) and rudhran (siva)  
+uNarndhu uNarndhu – analysing their qualities, wealth, nature etc  
+uraiththu uraiththu – reading through those pramANams which reveal their qualities, wealth etc.  
+manappattadhu onRu – whoever is understood as [ISwara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+uNarndhu uNarndhu – meditating on such person’s guNa (qualities), vigraha (forms) etc., constantly  
+uraiththu uraiththu – reciting manthrams and nAmams (names) of such [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) constantly  
+iRainjumin – you perform worship
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who have the ability to discriminate between different aspects and understand the same! Since [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is naturally knowledgeable and that knowledge in its pure form is unlimited and expanding in all directions, one can understand that the AthmA is different from body by hearing and meditating and realise the self. Even if that is accomplished, it will be difficult to understand the nature of sarvEsvaran who descends amidst brahmA and rudhran in a concealed manner. Knowing the three popular dhEvathAs brahmA, vishNu and rudhran, analysing their qualities, abilities etc., through the pramANams which reveal them, understand the supreme being amongst them. Having understood that, meditating on his qualities, abilities, etc and reciting the manthrams and his names, approach him and worship him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+Similar to simple translation based on [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s commentary.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *uNarndhu* – AzhwAr uses the term “*uNarndhu*” (knowing/realising)
+  instead of “*uNarvu*” (knowledge/gyAnam) – this rejects the philosophy
+  of yOgAchAra (baudhdha school) “knowledge only exists and there is no
+  knower”. The repetition “*uNarndhu uNarndhu*” rejects the philosophy
+  of naiyAyika/vaisEshika “conciousness is accidental (not natural). On
+  liberation,
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  will become like stone etc., without any consciousness” – insisting
+  that gyAnam is a natural attribute of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which exists always – even in liberated state. Since “gyAthruthvam
+  nithyam” is given (being knowledgable is eternal), this also rejects
+  the philosophy of kriyAvAdhi (a school which believes in
+  action/results) “knowing is the cause of action, since there is
+  beginning and end for action, the cause of such action which is
+  knowledge, is also not eternal”.
+- *izhindhu aganRu uyarndhu* – spread in all directions. nampiLLai says
+  “*ISwaran svarUpaththAlE engum vyApiththirukkumApOlE gyAnaththAlE
+  engum vyApiththirukkum*” (Just
+  as [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has
+  pervaded naturally himself everywhere,
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) has
+  pervaded through his gyAnam).
+- *uru viyandha innilaimai* – this nature of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  being different from
+  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  which is with form. It is also explained as *“uruvu iyantha*” –
+  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is beyond what is seen
+  ([achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)).
+  In any case, the self is different from the body. Though this can be
+  understood by hearing, meditating on such matters (from sAsthram), one
+  may personally try hard and realise it through yOga sAsthram.
+- *iRainilai uNarvaridhu* – Even if the self is truly realised through
+  difficult
+  means, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  being the antharyAmi for brahmA, rudhran et al cannot be understood
+  easily.
+- *uyirgAL* – Oh the conscious ones! Are you like
+  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  (which lacks knowledge) to miss out on understanding this? Being a
+  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  the objective should be achieved – if not, its not worth having
+  knowledge.
+- *ari ayan aran ennum ivarai* *uNarndhu uNarndhu uraiththu uraiththu* …
+  – One person is the destroyer of enemies and protector
+  ([hari](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)),
+  one person was born directly from the navel of vishNu (brahmA), one
+  person is in-charge only for annihilation (rudhra). By neutrally
+  analysing the authentic texts which explain about them and reciting
+  them, you can understand who is truly superior. Instead of siding with
+  one person just as it is done in (the beginning of) linga purANam
+  “please give me a text that will explain the glories of lingam” (and
+  then the rishi explains the glories of lingam in that purANam), you
+  should analyse the svarUpam (true nature) and svabhAvam (attributes)
+  of these persons. If that is done, you will understand that one person
+  is supreme among the three. You can then hear about him and meditate
+  on him and finally approach him to accomplish the ultimate goal (of
+  being accepted by him to render service to him).
+</details>
 </details>
 </details>

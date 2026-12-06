@@ -1,7 +1,6 @@
 +++
 title = "१० पिरियादाळ्चॆय्यॆन्रु पिरप्परुत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८४७ - १०</summary>
 
 पिरियादाळ्चॆय्यॆन्रु पिरप्परुत्तु आळरक्कॊण्डान्  
@@ -173,5 +172,119 @@ Unto those that remain as vassals of the great ones.
 \(i\) The Āḻvār’s great gains, far exceeding even the dreamiest of his expectations are: The Lord’s own utterance from His coral lips, inviting the Āḻvār to render unto Him unremitting service in close proximity and actually taking service from him; He has also halted the dreadful cycle of birth and death. Gains of this magnitude cannot be secured by one’s own efforts, however long and strenuous and only the Lord’s spontaneous grace, totally unrelated to one’s merit, can shower such immense benefits which the text of the song, as in the original, terms as the *attainment of unattainable gains*. And now, the Āḻvār even goes to the length of bringing within the purview cf this special category of gains, each one of the Lord’s past incarnations, as Ari [Naraśiṅga (Man-Lion) etc.] as if they were all directed towards salving the Āḻvār and catering to his exclusive enjoyment.
 
 \(ii\) It has been clearly elucidated in the episode of Kṣatrabandhu, occurring in ‘Viṣṇudharma’, how those blest by the ‘Mahātmās’, the great ones, are doled out rich benefits of rare magnitude. These mighty donors are not weighed down by considerations of either the pettiness of their recipients or the greatness of the benefits granted to them. In other words, these great souls do not shrink back and withhold their bounty, looking at the rich, intrinsic value of their gifts vis-a-vis the poor stature of the donees. As a matter of fact, even Prahlāda did not enjoy the proud privilege, conferred by the Lord on the Āḻvār, of singing ‘Tiruvāymoḻi’. Little wonder then, the Āḻvār deems it an unattainable gain attained by him, a rare piece of service, graciously assigned to him by the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Great personalities when approached, will grant based on their standards instead of that of those who are requesting; this principle is manifested by the nAyanAr (lord) in thiruvAttARu towards me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+piriyAdhu – without separating forever  
+Atchey – perform kainkaryam  
+enRu – saying  
+piRappu – connection with birth, which is a hurdle for that (such kainkaryam)  
+aRuththu – eliminate  
+aRa – fully  
+AtkoNdAn – accepting my kainkaryam  
+anRu – long ago (when prahlAdha was tormented by his own father)  
+ariyAgi – incarnated as narasimha  
+iraNiyanai – hiraNya’s  
+Agam – body  
+kINdAn – one who tore  
+vari – stripes  
+vAL – having radiance  
+vAy – having many faces  
+aravu aNai mEl – on the divine serpent mattress  
+vAttARRAn – one who mercifully rests in thiruvAttARu  
+periyArkku – for great personalities  
+AtpattakkAl – when became servant  
+peRAdha – difficult to attain  
+payan – results  
+peRum ARu – the means to get  
+kAttinAn – showed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn who incarnated as narasimha and tore hiraNya’s body long ago, who is mercifully resting in thiruvAttARu on the divine serpent mattress which is having stripes and many radiant faces, said “Perform kainkaryam forever without separating”, fully eliminated my connection with birth, which is a hurdle for such kainkaryam and accepted my kainkaryam. He also showed the means to get results which are difficult to attain and which are attained when one becomes servant of great personalities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *piriyAdhu …* – Mercifully saying “Serve me without separating”,
+  eliminating my hurdles, he accepted my eternal service; he fulfilled
+  our prayer which was in [thiruvAimozhi
+  2.9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/)
+  “emmA vIdu” where we asked him to say in [thiruvAimozhi
+  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
+  “*enakkE Atchey*” (serve me only). He eliminated my birth as we prayed
+  in thiruviruththam 1 “*poynninRa gyAnam*“, where we said “*inninRa
+  nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly life anymore).
+  He fully accepted our service as we prayed in [thiruvAimozhi
+  2.9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/)
+  “emmA vIdu” saying in [thiruvAimozhi
+  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
+  “*thanakkEyAga*” (exclusively for him).
+- *ariyAgi …* – AzhwAr is recollecting emperumAn’s previous favour for
+  him. \[AzhwArs think about favours done to other devotees as favours
+  done to them\]
+- *ariyAgi* – As SrI narasimha, he effortlessly tore apart hiraNya’s
+  rough body.
+- *anRu* – He did it that way back then; now he is doing it this way. As
+  said in SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*”
+  (lakshmaNa to SrI rAma – order me in what should be done), eliminating
+  my hurdles, he accepted my eternal service. He also prayed saying in
+  thiruvAimozhi 8.5.7 “*mugappE kUvip paNi koLLAy*” (you should call me
+  and mercifully engage me in service in your divine presence).
+- *periyAr …* – The principle that one will get results which are
+  difficult to attain by surrendering unto great personalities, was
+  manifested towards me by vAttARRAn (emperumAn in thiruvAttARu) who is
+  mercifully resting on striped, radiant, many faced serpent mattress.
+  vishNu purANam kshathrabandhu upAkyAnam “*mahAthmanAm samSrayam
+  abhyupEthO naivAvasIdhathyathi dhurgathOpi*” (Oh vishNu! I have
+  endured great suffering; show your mercy upon me; one who is ignorant
+  and who has reached great personalities will not have any worries) –
+  it is seen in the world that, after surrendering unto great
+  personalities, such great personalities will not act seeing the
+  lowliness of those who accept and the greatness of themselves who are
+  granting; he manifested that towards me. Did he make prahlAdha et al
+  to sing his glories? \[That opportunity was only granted to me\]
+</details>
 </details>
 </details>

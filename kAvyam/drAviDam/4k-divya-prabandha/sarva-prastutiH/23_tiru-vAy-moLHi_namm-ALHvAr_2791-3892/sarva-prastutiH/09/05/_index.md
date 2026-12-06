@@ -1,7 +1,6 @@
 +++
 title = "+०५ इन्नुयिर्च्चेवलुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -68,5 +67,63 @@ The Lord pulled the Āḻvār out of his erstwhile dejection, by reminding him o
 In his present love-smitten mood, the Āḻvār is like unto a female-lover, separated from the Lord after their erstwhile union, trying to sustain herself in the sweet environments of a lovely garden. But there, the warbling koel and the blue peacock remind the forlorn lover of the Lord’s sweet accents and charming complexion and she at once concludes that the Lord has set these creatures on her, just to make her collapse, pining for Him. She, therefore, asks them why they are at such great pains to put an end to her life which she would as well part with, at her own volition. Even so, the Nāyakī manages to pull through, recounting, in this decad, the Lord’s auspicious traits.
 
 Here is an interesting anecdote, revealing how fascinating this decad was for Saint Rāmānuja. Once a misunderstanding arose between him and the temple minstrel-in-chief, Āḻvār Tiruvaraṅkapperumāḷ Araiyar, resulting in the Saint’s discontinuance of his visits to the Temple of Lord Raṅganātha at Śrīraṅgam. The Araiyar, who was anxious to appease Rāmānuja, hit upon a special device whereby the Saint could be brought round and made to visit the temple. News was sent to the Saint that, on a certain day, this particular decad would be featured in the day’s service at the temple. Rāmānuja promptly attended the service and peace between him and the Araiyar was thus restored. So great was the hold, this decad had on the Saint.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-maiyar/)
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the fifth decad, previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saw and enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in his mind and due to that, acquired the desire for external experience and highlighted the following aspects of sarvESvaran who is to be enjoyed:
+
+1.  his ASritha saulabhyam (easy approachability for his devotees) 2.  his sauSeelyam (simplicity) 3.  his attractive nature due to such qualities 4.  his having amazing qualities 5.  his act of making everyone ananyArha (not existing for anyone else) 6.  his enjoyable, beautiful limbs 7.  his beautiful form which will cause heart-break 8.  his names which lead to exhaustion 9.  his enjoyable lotus-eyed nature 10. his presence in the apt abode
+
+Meditating upon these,  on top of the suffering of not being able to unite with such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as per his desire, all the worldly entities which are present remind [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) about emperumAn’s qualities, forms etc. He became weakened and sustained himself by meditating upon emperumAn’s qualities due to lack of any other refuge. This is mercifully explained by AzhwAr through the words of a divine consort \[parAnguSa nAyaki\] who was separated from the lord; due to her sorrow in separation, she desired thinking “let me see worldly entities such as birds etc and spend the time”; when she observed those birds being united with their mates and enjoying, she was reminded with her own union with emperumAn, his form and speech; being immersed in the similes, due to lack of any other option, she remembers his qualities and sustains herself.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who became joyful saying in [thiruvAimozhi 9.4.9](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-9-kandu-kondu/) “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I composed these garlands of words for the pleasure of the devotees), is now falling at the feet of animals/birds to save his own life. As he acquired full understanding about bhagavAn as said in [thiruvAimozhi 9.4.8](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-8-uruvagiya/) “*dhEvargatkellAm karuvAgiya kaNNanaik kaNdu koNdEnE*” (I have seen krishNa who is the origin of all dhEvas), he desired to have external union with bhagavAn. ISvara thought “I should increase his desire further and then only appear in front of him” and did not fulfil his desire immediately. Due to not having his desire fulfilled immediately, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became weak. He thought “let me divert the attention towards worldly entities and sustain myself” and “let me look at the entities which are similes to him and sustain myself”. He started looking at the worldly entities. Instead of pacifying him, they reminded him about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and caused more hurt. While seeing any entity, since those entities cannot exist without emperumAn, those entities reflect him only.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking through the words of someone else about how he is hurt on seeing the worldly entities which remind him about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and torment him. A pirAtti (divine consort) who united with emperumAn and subsequently separated, due to her distress, thought “let me look at his similes and sustain myself” and went to the garden due to that distress. There, the cuckoo, peacock etc remind her about emperumAn’s speech and form, and torment her;  she thinks “they have no enmity towards me to torment me; there should be a reason for their acts in tormenting me; it looks like emperumAn is trying to finish me; knowing that our separation is the means for that, and since separation does not happen without union, he first united with me and then separated from me; after separating, I did not perish; in this distressed state, he thought ‘let me show her my similes and finish her’ and sent them here”. She tells them \[animals/birds\] “if this is your thought, do you need to have such anxiety?” and sustains with grief thinking “only if I see myself \[my sins\], I will suffer in this manner; if I see him \[his qualities\], I need not suffer” and completes the decad.
+
+\[In arumpadham it is highlighted that, [AzhwAr thiruvarangap perumAL araiyar](http://acharyas.koyil.org/index.php/thiruvarangapperumal-araiyar) would say “as this decad emphasises that for a mumumkshu, worldly pleasures will cause pain, this decad is greatly cherished by [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)“.\]
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-1-innuyirch-chevalum/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-2-iththanai-venuvadhu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-3-avan-kaiyadhe/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-4-kukkural-kettum/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-5-andharam-ninru/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-6-nangenni/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-7-kuttundu-ningiya/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-8-uyirkkadhu-kalan/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-9-panbudai-vandodu/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-10-ezha-nanni/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-5-11-inbam-thalaippeydhu/)
 </details>
 </details>

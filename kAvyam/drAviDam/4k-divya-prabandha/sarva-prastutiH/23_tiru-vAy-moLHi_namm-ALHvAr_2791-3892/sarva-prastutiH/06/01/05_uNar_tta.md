@@ -1,7 +1,6 @@
 +++
 title = "०५ उणर् त्त"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३४७ - ०५</summary>
 
 उणर्त्त लूड लुणर्न्दुडऩ् मेयुम् मडवऩ्ऩङ्गाळ्,  
@@ -164,6 +163,164 @@ Conches converge and worship Him, on my behalf also, with folded hands.
   
 ऊडल् उणर्दल् पुणर्दल् इवै मूऩ्ऱुम् कामप्पयऩ् ऎऩ्बर् तमिऴर्। ऊडलावदु कादलि तऩ् पिरियऩैक् कूडिऩबोदु ऎऩ्ऩै विट्टिरुन्दुम् स्ऩाऩम् पुष्पम् मुदलियवऱ्ऱिले नोक्कु उडैयऩायिरुन्दाये' ऎऩ्ऱु किलाय्त्तुक् कूऱुदल्। उणर्दलावदु उणर्त्तल्। ‘उऩ्ऩुडऩ् कूडुवदऱ्के नाऩ् अवऱ्ऱै विरुम्बिऩेऩ्' ऎऩ्ऱवाऱु अवऩ् उणर्त्तुवदाम्। पिऱगु इरुवरुक्कुम् पुणर्दल् कलवियाम्। पिरिन्दवर्गळिडम् ऊडलुक्कुम् उणर्त्तलुक्कुमे पोदु अदिगमागच् चॆल्लुम्। पुणर्दलिऩ् कालम् कुऱैयुम्। आगवे पिरियलागादॆऩ्ऱु - मूऩ्ऱुक्कुमाम् कालत्तै पुणर्दलुक्कुक् कॊळ्ळुम् पाक्यम् सिलर्क्के वाय्क्कुम्। इङ्गुच् चॊऩ्ऩ अऩ्ऩङ्गळ् ऎप्पोदुम् उडऩ् मेयुमवैयॆऩ्ऩलाम्। अऩ्ऱि, सेर्न्देयिरुक्कुम् सिल अऩ्ऩङ्गळै विट्टु, ऊडलुम् उणर्त्तलुम् सॆय्दु समरसमागि निलैमैयै उणर्न्दु इऩिप् पिरियलागादॆऩ्ऱु सेर्न्द अऩ्ऩङ्गळै नेरिऱ् कण्डु, इवऱ्ऱोडे सॊल्वदु नलमॆऩ निऩैत्तुच् चॊल्वदुमाम्। कुविन्द वण्डल्गळिले सङ्गुगळ् पिरियामऱ् सेरुगिऩ्ऱ वण्णम् नीङ्गळुम् सेर्न्दु विळङ्गुगिऩ्ऱीर्गळ्। नीङ्गळ् पुणर्त्त पून्दण् तुऴाय् मुडियऩाऩ पॆरुमाऩैक् काणुम् पोदु, नायगियै विट्टुप् पिरिन्द निलैयिले इव्वण्णम् ऒप्पित्तिरुप्पवऩ् नायगियिऩ् इडरै नोक्कुवाऩो ऎऩ्ऱु निऩैक्कवेण्डा। अवऩ् नम्बॆरुमाऩ्। ऎऩक्काग ऒप्पऩै सॆय्दु कॊण्डु वरुन्दरुणत्तिल् इरुप्पवऩ्। इदै नीङ्गळ् उणर्न्दीर्गळागिल् अवऩदु कल्याण कुणत्तिल् ईडुबट्टु उङ्गळुक्कागवे नीङ्गळ् पुणर्त्त कैयिऩरावीर्गळ्। अन्दप् परबरप्पिले मऱक्कामल् ऎऩक्कागवुम् प्रणामम् - सॆय्दु, ‘ऊडलुणर्त्तल्गळुक्कु इडमळिक्कुम् मऩैवियैप् पोलल्लेऩ् नाऩ्' ऎऩ्बदै अवऩ् अऱियुमाऱु पोऱ्ऱुङ्गोळ् ऎऩ्ऱबडि।  
 पत्ताम् पाट्टैप्पोल् इत् तिरुवाय्मॊऴियिऩ् पाट्टुक्कळॆल्लाम्, अवऩ् तऩ्ऩैप् पिरिन्दु मऱन्दाऩे ऎऩ्ऱ इऩ्ऩाप्पाले सॊल्लुम् सॊऱ्कळागवे यामॆऩ्ऱु पट्टर् निर्वहिप्पराम्। इङ्गे पुणर्त्त पून्दुऴाय् मुडि ऎऩ्ऱदु तऩ्ऩै विट्टिरुन्दु ऒप्पित्तिरुक्किऱाऩे ऎऩ्ऱु करुत्तिऩालागुम्। इप्पडि इत्तुऴाय् मुडियिऩालल्लवो नाम् ऎल्लोरैयुम् वसीगरिप्पदॆऩ्ऱु पॆरुमैयुडऩ् इरुक्कुमवऩै नीङ्गळ् अङ्गे वणङ्गिऩाल्, पगैवरुम् अवशाः प्रतिपेदिरे ‘अवसा: प्रदिबेदिरे' ऎऩ्ऱु ऎऴुन्दु मरियादै पण्णुम् पडियाऩ निलैमैयिऩाले इव्वऩ्ऩङ्गळ् वणङ्गिऩ वल्लदु नम्मिडत्तिल् पक्तियिऩालल्ल ऎऩ्ऱु अवऩ् निऩैत्तुविडुवाऩ्। आगवे नीङ्गळ् इङ्गिरुन्दे (पुणर्त्त कैयिऩरागच् चॆऩ्ऱु कण्डु पोऱ्ऱुमिऩ्, ऎऩ्गिऱाळॆऩ्ऱु पाट्टुक्कु विरिवागक् करुत्तुरैप्पर्। इऩ्ऩाप्पिऩ्ऱिये पासुरङ्गळुक्कुप् पॊरुळ् कॊळ्वदु पूर्वर्गळिऩ् निर्वाहम्। पल विबूदिगळैयुडैयवऩ् पिऱ कार्यङ्गळिलिऴिवदु अवसियमावदाल् अप्पोदु अन्दप्पुरत्तै मऱन्दिरुक्कवागुम्। अप्पोदु, स्मारये त्वां न शिक्षये 'स्मारये त्वाम् न सिक्षये' ऎऩ्ऱु निऩैप्पूट्ट वेण्डुम्। अवऩ् नम्मिडत्तिल् तिरस्कारमाय् वेऱिडत्तिल् नोक्कुडऩ् इरुप्पाऩॆऩ्ऩवागादु ऎऩ्ऱु कॊण्डु नायगि नविलुम् पासुरङ्गळ् इवै एदेऩुम् कारणम् कूऱि विलगप् पार्क्कुमिवै नामुम् अवऩिडम् कुऱ्ऱम् कूऱिऩाल् तूदु सॆल्ला ऎऩ्ऱ करुत्तालुम् अवऩिडम् तोऱ्ऱुमवऱ्ऱै यॆल्लाम् कुणमागक् काट्टि अवऩै वसप्पडुत्त मुयल्गिऱाळ् ऎऩवुम् पूर्वर्गळ् करुदिऩर् पोलुम्। इदऩ्बडि पॊऴिप्पुरै वरैन्दोम्। ऒव्वॊऩ्ऱिलुम् रसमुण्डु। (५)
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some swans “thiruvaNvaNdUr will make those who enter there forget everything else, and so, while you enter there, remember me too”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sends some more swans towards the supreme lord who is complete in enjoyability and lordship.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uNarththal – the difficulty in communicating to the spouse \[after a quarrel\]  
+Udal – the suffering in romantic quarrel  
+uNarndhu – realising  
+udan – without separating  
+mEyum – grazing  
+madam – having attachment towards each other  
+annangAL – oh swans!  
+thiNarththa – well grown  
+vaNdalgaL mEl – on the sand banks  
+sangu – conches  
+sErum – reaching  
+thiruvaNvaNdUr – in thiruvaNvaNdUr  
+puNarththa – strung  
+pU – beautiful  
+thaN thuzhAy – having fresh divine thuLasi  
+mudi – one who is wearing divine crown  
+nam – our  
+perumAnai – lord  
+kaNdu – on seeing  
+puNarththa – performing anjali (joining the palms)  
+kaiyinarAy – having hands  
+adiyEnukkum – on behalf of me who am servitor for you  
+pORRumin – offer some words in praise of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans who are having attachment towards each other, grazing without separating, after realising the difficulty in communicating to the spouse and the suffering in romantic quarrel! Our lord is the one who is wearing divine crown having beautiful fresh divine thuLAsi strung around it and is residing in thiruvaNvaNdUr where the conches reach the well grown sand banks. On seeing such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), 
+performing anjali with your hands, on behalf of me who am servitor for you, offer some words in praise of him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uNarththal* … – Realising well the nature of communication between
+  them and romantic quarrels, the swans are roaming together. They are
+  roaming together knowing well the sufferings in separation. Now, the
+  way of enjoyment is in three forms. They are: thamizh scholars
+  explained three results in love as said in thirukkuRaL 1109 “*Udal
+  uNardhal puNardhal ivai kAmam kUdiyAr peRRa payan*” (romantic quarrel,
+  compromising by sweet talks and reunion are the results obtained in
+  love). In this Udal is – incidental fights when being united with the
+  spouse. That is as seen in “You bathed without me, you looked at the
+  flower without me, your body is having nice fragrance \[may be due to
+  uniting with some one else\] and so on”. uNarththal is – sweet talks
+  to resolve the quarrel such as “I bathed just for you”, “I looked at
+  the flower to pick it up for you”, “I decorated myself just for you”
+  and so on. Subsequent to these too is kalavi (puNardhal, reunion).
+  These are seen in her lord too.
+- *uNarththal Udal uNarndhu udan mEyum* – thinking “who can separate,
+  who can suffer in separation and who can try to compromise”, they roam
+  around without separating. Their philosophy is “Only if one commits a
+  mistake, one needs to try and correct it”.
+- *udan mEyum* – They said as in SrI rAmAyaNam kishkindhA kANdam 1.88
+  “*idham mEthyam idham svAdhu*” (this is pure and this is relishable).
+  Among the three viz Udal, uNarththal and puNardhal, these swans are
+  only engaged in puNardhal.  They are so close that they eat from the
+  same vessel and will never eat in separation from each other. I did
+  not realise what is coming. That is – when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  said “this separation will improve our union”, I did not stop him
+  saying “only for those who are capable of handling separation, such
+  desire for enhanced enjoyment can exist”. These swans who lack
+  intelligence are acting smartly, but I who have intelligence \[being
+  blessed by emperumAn himself with unblemished knowledge\] did not act
+  smartly.
+- *mada annangAL* – Their forms reveal the fatigue which came about due
+  to enjoyment in union.
+- *uNarththal* … – Should those who are knowledgeable about the future
+  and avoid the separation, not help those who are not knowledgeable and
+  get caught in separation. By this, it is understood that Udal
+  (romantic quarrel) is present in a subdued manner.
+- *thiNarththal* … – His not coming is not his fault. On raised sand
+  banks. The conches reach the sand banks when the water bothers them.
+- *sangu sErum* – This town is so enjoyable that even achEthana
+  (nonsentient) objects are so attached to it.
+- *sErum* – Not having any other refuge. Reaching the state of no return
+  as said in chAndhOgya upanishath “*na cha punar AvarthathE*” (there is
+  no return). The tenderness and coolness make one not to think about
+  anything else.
+- *sangu sErum* – The town which retains even those who are not bound by
+  SAsthrams \[conches don’t have any knowledge to understand and abide
+  by SAsthram\]. The nature of the town which attracts even the veLLai
+  \[veLLai, white which means both conch and detached persons\].
+- *puNarththa …* – On seeing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is wearing the crown which has the attractive, invigorating thuLasi
+  which is strung as a garland, and who made me exist exclusively for
+  him. All you need to do is to go and inform me, he has already
+  decorated and is ready to come to me. Alternative explanation
+  \[[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)‘s
+  view\] – one who manifests his supremacy of captivating me by wearing
+  garland on his crown.
+- *pUm thaN thuzhAy mudi nam perumAnaik kaNdu* – On seeing the one who
+  manifests his decoration and supremacy to us.
+- *puNarththa kaiyinarAy* – \[In line with
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)‘s
+  view\] Instead of waiting to worship him after reaching there, start
+  performing anjali (joining your palms) before reaching there. Perform
+  anjali even while being on the way; otherwise, as said in
+  mAhAbhAratham sabhA parvam “*avaSA: prathibEthirE*” (being emotionally
+  charged, without their knowledge, they performed anjali etc \[persons
+  in the court of dhritharAshtra, worshipped krishNa even after
+  dhuryOdhana stops them from doing so\]), he will consider you also to
+  be like them.
+- *adiyEnukkum pORRuminE* – Don’t forget me like he did; after reaching
+  there, do remember me. That is – since that town will captivate all
+  who enter there and engage them in it, there is no reason for you to
+  think about me. It remains as explained in chAndhOgya upanishath
+  8.12.3 “*nOpajanam smaran idham SarIram*”
+  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  will not contemplate about the material body after reaching the
+  spiritual realm).
+- *adiyEnukkum pORRuminE* – You should inform about my purpose too to
+  him.
 </details>
 </details>
 </details>

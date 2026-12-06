@@ -1,7 +1,6 @@
 +++
 title = "०२ पोनाय् मामरुदिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३४ - ०२</summary>
 
 पोऩाय् मामरुदिऩ् नडुवेयॆऩ्पॊल् लामणिये,  
@@ -237,5 +236,162 @@ The Divine child (Kṛṣṇa) was tied to a pounder by the Mother, as a punishm
 494 
 पम शतक, 
 आ उक्तिगळन्नु यथार्धवॆन्दु भाविसि, नन्न अभिमानदॊळगॆये तानु तन्न लीलाविभूति-नित्य विभूत्यादि परिवारसहितनागि सेरिकॊण्डु ननगॆ अनुभाव्यवागिरुत्तानॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I was unfriendly towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), and spoke the words of those *asthAnEbhayaSankis* (those who fear for his safety even after him being the most supreme), he who is sarvESvara along with his wealth/opulences, entered me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – having huge bodies, being possessed by demon, and was well prepared to kill  
+marudhin – \[two\] marudha (arjuna) trees  
+naduvE – in between  
+pOnAy – Oh one who went!
+
+(due to the radiance acquired after destroying them)  
+pollA – not pierced  
+en maNiyE – (having great radiance like a precious gem) who attracted me with your form!  
+thEnE – Oh one who is having an enjoyable and beautiful form like honey!  
+in amudhE – Oh one who saves (me who lost my existence due to thinking about the strength of the enemy), like a nectar!  
+enRu enRE – individually in this manner  
+sila – few which are spoken (out of great love)  
+kURRu – words  
+solla – speaking repeatedly with emotions  
+em – for me  
+perumAn – one who is the lord  
+avan – him  
+thAnEl – what he did  
+en – in my care  
+Agi ozhindhAn – came to be;  
+vAn – sky  
+mAnilam – the five great elements starting with bhUmi (earth) and the whole leelA vibhUthi (material realm) which is an effect of those elements  
+maRRum – nithyavibhUthi (spiritual realm) which is having incomprehensible glory  
+muRRum – all  
+en – me  
+uLLana – conducted from being within.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who went in between the \[two\] marudha (arjuna) trees which were having huge bodies, being possessed by demons, and was well prepared to kill! Oh one who attracted me with your form which resembles a precious gem which is not pierced! Oh one who is having an enjoyable and beautiful form like honey! Oh one who saves me like a nectar! In this manner, individually I spoke about different aspects with emotions as spoken by your loving devotees. What did my lord do to me for that? He came to exist in my care/disposal; he conducted the five great elements starting with bhUmi (earth) and the whole leelA vibhUthi (material realm) which is an effect of those elements, nithyavibhUthi (spiritual realm) which is having incomprehensible glory and all, from being within me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pOnAy mA marudhin naduvE* – I repeated the deeply emotional words of
+  mother yaSOdhA who was witnessing the incident of krishNa going in
+  between the yamaLArjuna trees, without such emotions. Due to
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s knowledge
+  being well blossomed, he does not realize that, this incident happened
+  in the past. The full expansion of knowledge became the cause for
+  worrying for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *mA marudhin naduvE* – They are demons with huge forms who are
+  standing there \[as the trees\]. Knowing his childishness, they stand
+  there with huge, stout and attractive forms, talking to each other
+  \[knowing the intent clearly\], without leaving any gap between them.
+  He went through them as if he went through a single tree. SrIvishNu
+  purANam 5.6.16 “*yamaLArjunayOr madhyE jagAma*” (He went through the
+  arjuna trees) is highlighting the danger.
+- *en pollA maNiyE* – As said in SrIvishNu purANam 5.6.18 “*thatha:
+  katakatASabdhasamAkarNathathpara: – jagAmakamalEkshaNa:*” (Hearing the
+  noise of the tree falling apart, the cowherd boys came joyfully
+  running to see that), having escaped them and hearing the falling tree
+  and seeing the unseen vision,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine appearance with reddish and broadly expanded eyes. He is
+  explained as in periya thirumozhi “*puNar marudham iRa nadandha
+  poRkunRinai*” (krishNa, the golden hillock, who walked through the
+  arjuna trees breaking them). \[Why is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying
+  “pollA” (crazy/wild) instead of saying “azhagiya” (beautiful)?\] To
+  highlight the difference between worldly beauty and emperumAn’s
+  beauty, he is saying “pollA maNi”; another explanation – he is
+  condemning krishNa so that the evil eyes of the worldly people
+  \[looking at krishNa’s divine beauty\] will be cancelled out by the
+  condemning of AzhwAr. Another explanation – *pollal* – piercing;
+  *pollA maNi* – unpierced gem; the gem which was never enjoyed by
+  anyone. This too – mother yaSOdhA’s words in krishNa’s presence.
+- *thEnE* – When she came and picked him up, due to coming in contact
+  with him and the childish blabbering, she is praising krishNa.
+- *in amudhE* – Words which came out of enjoyment at that moment. Also,
+  that which is enjoyable forever, and the nectar, which can bring back
+  lost life. As said in iraNdAm thiruvanthAdhi 85 “*amudhenRum thEn
+  enRum AzhiyAn enRum*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who is like nectar, honey and having divine chakra), being infinitely
+  enjoyable.
+- *enRu enRE* – Could I stop myself after saying these once thinking “Oh
+  I have committed a mistake of reciting emperumAn’s glories”?
+- *sila kUththuch cholla* – kUththu means one person performing the
+  thoughts and actions of another person. I who don’t have the affection
+  of mother yaSOdhA, am saying her loving words.
+- *thAnEl emperumAn* – He is, sarvagya (omniscient) and sarva niyanthA
+  (controller of all). He is not the one who does not know the inner
+  heart of all \[he knows the inner heart of all\], and having known, he
+  can abandon \[those who lie\].
+- *avan* – Such omniscient and omnipotent lord.
+- *en Agi ozhindhAn* – He is fully at my disposal. One who owns me
+  became owned by me. The roles have reversed – the owner has become
+  owned. What did his wealth do? As said in mahAbhAratham udhyOga parvam
+  “*yasyaithE thasya thadhdhanam*” (to the one who owns a person, his
+  property also belongs to the same owner), he made his wealth also to
+  be at my disposal. He entered me along with all his wealth.
+- *vAnE mAnilamE* – upalakshaNam (sample) for pancha bhUthams (five
+  great elements).
+- *maRRum* – The effects of the five great elements, that is, the oval
+  shaped universes.
+- *muRRum* – nithya vibhUthi (spiritual realm) too.
+- *en uLLanavE* – He managed both spiritual and material realms from
+  being within me.
+
+Another explanation:
+
+- *vAnE* … – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  is saying “the wealth of spiritual and material realms came to me”.
+  Just as one who is attached to worldly pleasures thinks that his
+  object of liking is every wealth in this world, AzhwAr is thinking
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  every wealth for him. As said in [thiruvAimozhi
+  4.3.3](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-3-eka-murththi/)
+  “*un AgamuRRum agaththadakki*” (consumed and enjoyed all your
+  beautiful form).
+</details>
 </details>
 </details>

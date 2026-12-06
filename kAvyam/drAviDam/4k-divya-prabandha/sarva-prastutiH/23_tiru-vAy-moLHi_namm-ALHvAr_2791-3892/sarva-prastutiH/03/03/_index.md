@@ -1,7 +1,6 @@
 +++
 title = "+०३ ऒऴिविल् कालमॆल्लाम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -68,5 +67,118 @@ title = "+०३ ऒऴिविल् कालमॆल्लाम्"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 The Āḻvār prayed to the Lord that his body, the material shackle, which stood in the way of his enjoyment of the Lord, be cut out. But then, the Lord pacified the Āḻvār by pointing out that this body of the Āḻvār in which the Lord eventually got hold of him was by-no-means an impediment, as he thought it to be. On the other hand, He literally coveted him, in that very body, and very much desired to take service from him, in his present embodied state. And so, the Lord beckoned the Āḻvār to serve Him in His Arcā Form at Tiruvēṅkaṭam. Against this background the Āḻvār seeks to render blemishless service unto the Lord at Tiruvēṅkaṭam in ever so many ways, without break, even as a person, feeling the pinch of hunger and with the food packet in hand, sets the table as soon as he comes across a suitable spot with shade and water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-munnir/)
+
+[![srinivasan
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third decad – 
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “you should eliminate my material body which is a hurdle to experience you”; emperumAn replies “your body is not a hurdle, infact it is useful (being a tool) in our engagement; I have arrived here with great desire to accept your service with your present body” and shows AzhwAr how he who is fully known only by vEdham is mercifully standing in thirumalA (thiruvEnkatam); AzhwAr becomes very pleased on such sight and longs to perform all kinds of kainkaryams to his divine feet.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In third decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays that his bodily connections that are hurdles for his servitude, be eliminated and ISwaran manifests his presence in periya thirumalai (great thiruvEnkatam hill) saying “I am present here to accept the service of those nithyasUris who are free from hurdles”; AzhwAr establishes that performing all kinds of service to such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the natural duty of a servitor (1st pAsuram) and wanting to engage in such service, highlights the following aspects:
+
+1.  the supremacy of
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    who is the recipient of such service 2.  such master’s distinguished qualities, forms etc 3.  the servitude of nithyasUris (eternal residents of paramapadham)
+    towards such distinguished master 4.  such supreme lord’s simplicity 5.  such simple lord’s sweet/enjoyable nature 6.  he being easily approachable to achieve him and enjoy him 7.  that, the thirumalai, where he is standing (his abode), in itself
+    can bestow sAmyApaththi mOksham \[liberation where the
+    [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+    will acquire eight qualities of lord\] 8.  that, by enjoying such thiruvEnkata hill, one’s hurdles will
+    naturally disappear 9.  due to the relationship with the thirumalai,
+    [Iswaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    who is the dhESika (one who shows the true path) becomes the remover
+    of undesirable aspects 10. thirumalai, his divine abode, is the ultimate goal
+
+Mercifully explaining these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that service towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the resident of this divine abode is the naturally fulfilling goal for the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), after saying “[*nilaippeRRu en nenjam peRRadhu nIduyir*](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-2-10-thalaippey-kalam/)” (my broken heart stabilized and my AthmA became eternal) on approaching him established his own nature,  desires for the natural servitude that fits the nature of the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), in this decad. AzhwAr worries, thinking upon the limitations of his senses due to his relationship with the material body and not being able to engage with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as he desired and says “Right in the beginning, emperumAn eliminated this bondage and provided many ways to engage with him. But I missed out on all of those ways. I missed the incarnations. I missed acknowledging and pursuing the in-dwelling super soul. Having lost all these options, is there anything like approaching him for me? I have lost it completely” and decides to give up. At that time, emperumAn manifests his presence in thirumalai and pacifies AzhwAr saying “Come on AzhwAr! I have descended to thirumalai just for you. I have come here to enjoy you with your present body. Whatever vision you would have in paramapadham, I am going to show you right here. Having said this, your body is not a hurdle for you in our engagement. If you are worried about the limitations of the senses, even those who have no such limitations (nithyasUris) would be bewildered when they experience me. This place is where even those nithyasUris would come and enjoy me. So, you too serve as you desire, with this present body itself”.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too becomes pacified and thinks “Since dharmi (the original entity – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) is the same and all his manifestations being complete, if we can perform all kinds of services right here without any limitation as it can be done after reaching the distinguished abode of paramapadham, if my body is suitable for service instead of being a hurdle, if the auspicious qualities such as Seelam (simplicity) that are clearly manifested here and that are to be glorified/experienced in parampadham as said in thaiththiriya upanishath “*sOSnuthE sarvAn kAmAn*” ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) enjoys all the auspicious qualities of bhagavAn, along with him), if those nithyasUris themselves come here to serve him, let us also go and serve him there”, greatly longs to serve [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) like a man \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\] who would long to eat \[serve\] if he is hungry \[bhakthi\], is having food \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\] right in front of him and there is nice water bodies and shade giving trees \[thirumalai filled with gardens\]. For those who are desirous to serve emperumAn, it is natural for them to crave for such kainkaryam before actually doing it. iLaiya perumAL’s (lakshmaNa) nature was as explained in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (Let me serve you in all ways). AzhwAr’s longing/craving for kainkaryam resembles a person who craves for a feast well ahead of time \[arumpadham – a humorous incident is narrated – Once, a person went to a brAhmaNa’s house to invite him to partake the feast in a SrAdhdham \[annual ritual done for departed persons\]. Since the brAhmaNa was not present, the person informs his wife about the date of the event and leaves. The brAhmaNa’s wife completely forgets about it and just remembers about it at the morning of the event. She informs her husband at the last moment only. Hearing that, the brAhmaNa becomes very upset with his wife saying ‘Why did you inform so late? I would have meditated upon the grand feast all these days? How can I do that now?’ and becomes very sad.” – Here, it is explained that our service to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too should be meditated upon well ahead of time with great joy\].
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-2-endhai-thandhai/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-3-annal-mayan/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-4-isan-vanavarkku/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-5-sodhiyagi/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-6-venkatangal/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-7-sumandhu-mamalar/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-8-kunram-endhi/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-9-oyumuppu/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-10-vaiththa-nal/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-11-thal-parappi/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+![srinivasan
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+AzhwAr prays to emperumAn “Kindly eradicate this body which is a hindrance to engage in the kainkaryam to your holiness”. emperumAn responds to AzhwAr “We are present in Northern thirumalai (thiruvEngadam hill) to accept your kainkaryam through your present body. Hence you can come here and enjoy”. AzhwAr becomes joyful and requests emperumAn to grant him eternal kainkaryam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+![srinivasan
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+एम्पेरुमान (भगवान श्रीमन्नारायण) से आऴ्वार् प्रार्थना करते हुए कहतें हैं, “देवरीर(आप) के प्रति किए जाने वाले कैंकर्य में बाधा स्वरूप इस शरीर को मिटाने की कृपा करें”।आऴ्वार् को अनुग्रह करते हुए कहतें हैं, “देवरीर(आप) के इसी शरीर के संग कैंकर्य स्वीकार करने हेतु ही हम उत्तर तिरुमलै में दर्शन उपकार कर रहें हैं। अत: आप हमे यहीं अनुभव करें”। इस से अत्यंत प्रसन्न हुए आऴ्वार्, एम्पेरुमान से निरंतर कैंकर्य अनुग्रह करने की प्रार्थना करतें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+![srinivasan
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+“तेवरीरुक्कुक् कैङ्गर्यम् सॆय्वदऱ्कुत् तडैयाग इरुक्कुम् सरीरत्तैप् पोक्कियरुळ वेण्डुम्” ऎऩ्ऱु आऴ्वार् ऎम्बॆरुमाऩिडम् वेण्ड, ऎम्बॆरुमाऩुम् “उम्मुडैय इन्द सरीरत्तुडऩ् कैङ्गर्यम् पॆऱ्ऱुक् कॊळ्ळत्ताऩ् वडक्कुत् तिरुमलैयिल् वन्द सेवै सादिक्किऱोम्। आगैयाल् इङ्गे वन्दु नीर् नम्मै अऩुबविक्कलाम्” ऎऩ्ऱु सॊल्ल, आऴ्वार् मिगवुम् मगिऴ्न्दु, ऎम्बॆरुमाऩिडम् तऩक्कु निरन्दरमाऩ कैङ्गर्यत्तैत् तन्दरुळुमाऱु प्रार्त्तिक्किऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+![srinivasan
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+आऴ्वाररु ऎंपॆरुमानर हत्तिर प्रार्थिसुत्तारॆ- निन्न पवित्र कैंकर्‍यवन्नु माडुवुदक्कॆ तॊंदरॆयुन्नुंटु माडुव ई देहवन्नु दयविट्टु तॆगॆदु हाकु (निर्मूलनॆ माडु) ऎंदु.
+
+अदक्कॆ ऎंपॆरुमानरु : नावु उत्तरदिक्किन तिरुमलैयल्लि तिरुवेंगडम् बॆट्टदल्लि प्रतिष्ठितरागिद्देवॆ. अल्लि निम्म कैंकर्‍यवन्नु ईगिरुव देहदॊंदिगे स्वीकरिसुत्तेवॆ. आद्दरिंद नीवु अल्लिगॆ बंदु आनंददिंद सेवॆ सल्लिसबहुदु. ऎंदु उत्तरिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+![srinivasan
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+“पावनमैन नी पवित्र कैंकर्यंलो विरोधमय्ये ई शरीरान्नि तॊलगिंचु” अनि भगवंतुडिनि नम्माळ्वार् प्रार्थिस्तुन्नारु. “नी ई शरीरंतो  कैंकार्यान्नि स्वीकरिंचडानिकि नेनु उत्तर तिरुमल (तिरुवेंगडं) लो वेंचेसि उन्नानु, इक्कडिकि वच्चि परमानंदान्नि पॊंदु” अनि भगवान् स्पंदिचगा आळ्वार् संतोषिंचि तनकु नित्य कैंकार्यान्नि प्रसादिंचमनि वेडुकुंटुन्नारु.
+</details>
 </details>
 </details>

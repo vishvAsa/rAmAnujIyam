@@ -1,7 +1,6 @@
 +++
 title = "११ मुगिल्वण्णनडियैयडैन्दु अरुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७४ - ११</summary>
 
 मुगिल्वण्णनडियैयडैन्दु अरुळ् शूडि उय्न्दवन् मॊय्पुनल् पॊरुनल्  
@@ -227,5 +226,212 @@ And immersed in eternal joy remain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is quite clear from this song that the entire hymnal, comprising a thousand songs, is in adoration of Lord Raṅganātha, enshrined in Tiruvaraṅkam (Śrīraṅgam in Tamilnadu). The invocatory song (serial number 4), cited at the beginning of this hymnal, also highlights this fact. No doubt, particular decads have been dedicated to the Lord enshrined in other pilgrim centres as well. This is like portions from the main dedication, doled out like holy food first offered to Lord Raṅganātha being divided out and distributed among the minor deities in the chapels around, as Nampiḷḷai would put it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who practice this decad will not be tormented like me and will reach paramapadham \[spiritual realm\] where they will remain with infinite bliss, surrounded by nithyasUris”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mugil vaNNan – periya perumAL who is having magnanimity as his nature, as a cloud, his  
+adiyE – divine feet only  
+adaindhu – attained
+
+(the reason for that)  
+aruL – his mercy  
+sUdi – beholding  
+uyndhavan – one who got  uplifted  
+moy – abundant  
+punal – having water  
+porunal – the divine thAmirabharaNi river, its  
+thugil – rich cloth  
+vaNNam – like the complexion  
+thU – very pure  
+nIr – having water  
+sErppan – having as abode, at the banks of  
+vaN – with greatness of having honey, flowers etc  
+pozhil – by gardens  
+sUzh – surrounded  
+vaN – with infinite opulence  
+kurugUr – the leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+mugil – like a dark cloud  
+vaNNan – infinitely beautiful periya perumAL  
+adi mEl – on the divine feet  
+sonna – mercifully spoken  
+sol – having words  
+mAlai – garlands  
+Ayiraththu – among the thousand pAsurams  
+ippaththum – this decad  
+vallAr – one who can practice with the true emotions
+
+(due to being in the shadow of SrIvaikuNtanAthan, the lord of paramapadham)  
+mugil – dark bluish like cloud  
+vaNNam – having complexion  
+vAnaththu – paramapadham  
+imaiyavar – nithyasUris  
+sUzha – to be surrounded  
+pEr inba veLLaththE – in the infinite ocean of bliss  
+iruppar – will remain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The divine thAmirabharaNi river is filled with abundant, pure water which is having the complexion of a rich cloth; infinitely opulent AzhwArthirunagari is on the banks of this river and is surrounded by gardens which have the greatness of having honey, flowers etc; nammAzhwAr, the leader of such AzhwArthirunagari, got uplifted by attaining the divine feet of periya perumAL who has the qualities of generous cloud; he mercifully spoke this decad in the thousand pAsurams as garlands of words, on the divine feet of infinitely beautiful, cloud-like periya perumAL; one who can practice this decad with the true emotions will remain in the infinite ocean of bliss in the paramapadham which is dark-bluish coloured, to be surrounded by the nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mugil vaNNan …* –  AzhwAr who reached the divine feet of periya
+  perumAL and attained uplifting with his mercy. As AzhwAr had even lost
+  his existence in the previous state, here the word “*uyndhavan*”
+  (attained uplifting) is used. *moy* indicates abundance and strength.
+  Here, the strength acquired by the flow of water is considered. One
+  who owns the abode on the banks of thAmirabharaNi which is having
+  water with strong currents and purity of a rich cloth. sErppan –
+  thuRaivan (owner); the chieftain of *neydhal* (area near water body)
+  land. While saying water with strong currents, it is also said as thU
+  nIr (pure water), since the water remains clear even with the strong
+  currents in it. The chief of the magnanimous AzhwArthirunagari which
+  is having beautiful gardens as said in SrI rAmAyaNam bAla kANdam 2.5
+  “*ramaNIyam prasannAmbu san manushya manOyathA*” (Look at this pure,
+  clear water which resembles the heart of great people).
+- *mugil* … – Those who can practice with true emotions, this decad
+  which is among thousand pAsurams in the form of garlands made of
+  words, on periya perumAL who appears infinitely beautiful like a dark
+  cloud. nampiLLai mercifully said “All the thousand pAsurams in
+  thiruvAimozhi were submitted at the divine feet of periya perumAL. And
+  then, it was distributed to other dhivya dhESams as said in
+  ‘thirumOgUrkkIndha paththu’ (decad submitted to thirumOgUr),
+  ‘*thiruvEngadaththukkivai paththu*‘ (this decad submitted to
+  thiruvEngadam) and so on; this is similar to bhOgam (food to be
+  offered) first placed for periya perumAL and subsequently allocated to
+  emperumAns of other dhivya dhESams”.
+- *mugil vaNNa vAnaththu* – Explaining that due to the shade of the
+  emperumAn (who has dark complexion) who is present there, the
+  \[spiritual\] sky is also dark in colour; alternatively, it is
+  explained as the sky of of mugil vaNNan (emperumAn who has dark
+  complexion).
+- *imaiyavar …* – To compensate for the suffering of \[those who also
+  became anguished\] seeing the mother cry out while the daughter
+  remained unconscious, they will be made to be present with joy and
+  without any responsibility \[other than eternal service\] amidst the
+  group of nithyasUris and enjoy there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who practice this decad will not be tormented like me and will reach paramapadham \[spiritual realm\] where they will remain with infinite bliss, surrounded by nithyasUris”.
+
+*mugil vaNNan adiyai adaindharuL sUdi uyndhavan moy punal porunal*  
+*thugil vaNNath thUnIrch chErppan vaN pozhil sUzh vaN kurugUrch chatakOpan*  
+*mugil vaNNan adi mEl sonna sol mAlai Ayiraththip paththum vallAr*  
+*mugil vaNNa vAnaththu imaiyavar sUzha iruppar pErinba veLLaththE*
+
+The divine thAmirabharaNi river is filled with abundant, pure water which is having the complexion of a rich cloth; infinitely opulent AzhwArthirunagari is on the banks of this river and is surrounded by gardens which have the greatness of having honey, flowers etc; nammAzhwAr, the leader of such AzhwArthirunagari, got uplifted by attaining the divine feet of periya perumAL who has the qualities of generous cloud; he mercifully spoke this decad in the thousand pAsurams as garlands of words, on the divine feet of infinitely beautiful, cloud-like periya perumAL; one who can practice this decad with the true emotions will remain in the infinite ocean of bliss in the paramapadham which is dark-bluish coloured, to be surrounded by the nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴियैक् कऱ्ऱवर्गळ् परमबदत्तिल् नित्यसूरिगळुक्कु नडुवे आऩन्दत्तुडऩ् इरुप्पार्गळ् ऎऩ्ऱु पलत्तै अरुळिच्चॆय्गिऱार्।
+
+*मुगिल् वण्णऩ् अडियै अडैन्दरुळ् सूडि उय्न्दवऩ् मॊय् पुऩल् पॊरुनल्*  
+*तुगिल् वण्णत् तूनीर्च् चेर्प्पऩ् वण् पॊऴिल् सूऴ् वण् कुरुगूर्च् चडगोबऩ्*  
+*मुगिल् वण्णऩ् अडि मेल् सॊऩ्ऩ सॊल् मालै आयिरत्तिप् पत्तुम् वल्लार्*  
+*मुगिल् वण्ण वाऩत्तु इमैयवर् सूऴ इरुप्पर् पेरिऩ्ब वॆळ्ळत्ते*
+
+वळ्ळल् तऩ्मैयुडैय मेगत्तैप्पोऩ्ऱ पॆरियबॆरुमाळिऩ् तिरुवडिगळैये अडैन्दु अदुक्कडियाऩ अवरुडैय क्रुबैयै तलैयिल्सूडि उज्जीवित्तवराय् मिगुदियाऩ नीरैयुडैय तिरुप्पॊरुनल्लिऩ् तुगिलिऩ् वण्णम्बोऩ्ऱ परिसुत्तमाऩ नीरैयुडैय इडत्तुक्कु अरुगिल् इरुक्कुम् सिऱन्ददाऩ पॊऴिल्गळाले सूऴप्पट्ट, सॆल्वम् मिगुन्द तिरुनगरिक्कुत् तलैवराऩ आऴ्वार्, काळमेगम्बोले मिगवुम् अऴगैयुडैय पॆरियबॆरुमाळ् तिरुवडिगळ् विषयमाग अरुळिच्चॆय्द आयिरम् पामालैगळिल्, इप्पत्तैयुम् उण्मैयाऩ पावत्तुडऩ् सॊल्लवल्लवर्गळ् मेगत्तैप्पोऩ्ऱ निऱत्तैयुडैय परमबदत्तिल् नित्यसूरिगळ् सूऴ ऎल्लैयिल्लाद आऩन्दक् कडलिल् इरुप्पार्गळ्।
+
+अडियेऩ् सारदि रामाऩुज तासऩ्
+
+वलैत्तळम् – 
+[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
+
+प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
+प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
+प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
+श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 11:  
+आळ्वाररु हेळुत्तारॆ, “ यारु ई हत्तु पासुरगळन्नु अभ्यास माडुत्तारो, अवरिगॆ नानु अनुभविसिद याव नरळाटगळू इल्लदॆ, परमपदवन्नु हॊंदुत्तारॆ. अल्लि अवरु अपरिमितवाद आनंदवन्नू, सुत्तलू नित्यसूरिगळन्नू हॊंदुत्तारॆ.  
+**मुगिल्‍वण्णन् अडियै अडैन्दु अरुळ् शूडि उय्‍न्दवन् मॊय् पुनल् पॊरुनल्  
+तुगिल्‍वण्ण त्तू नीर् शेर्प्पन् वण् पॊऴिल् शूऴ् वण् कुरुगूर् च्चडगोपन्,  
+मुगिल्‍वण्णन् अडिमेल् शॊन्न शॊल्‍मालै आयिरत्तिप्पत्तुम् वल्लार् ,  
+मुगिल्‍वण्ण वानत्तिमैयवर् शूऴ इरुप्पर् पेर् इन्बवॆळ्ळत्ते ॥**  
+दिव्य तामिरभरणि नदियु अगाधवाद , स्वच्छ नीरिनिंद तुंबिकॊंडु, रेष्मॆ बट्टॆय बण्णवन्नु हॊंदिदॆ. अपरिमितवागि संपद्भरितवाद आळ्वार् तिरुनगरियु इंतह नदिय तीरदल्लि इद्दु, जेनु, हूवुगळिंद तुंबिद तोटगळिंद आवरिसल्पट्टिदॆ. अंतह आळ्वार्‍‌तिरुनगरिगे नायकराद नम्माळ्वाररु , धाराळतॆयिरुव मेघगळ गुणवन्नु हॊंदिरुव पॆरिय पॆरुमाळर दिव्य पादगळन्नु सेविसि, अभिवृद्धिगॊंडरु. अवरु अपार करुणॆयिंद ई हत्तु पासुरगळन्नु ऒट्टु मॊत्त साविर पासुरगळल्लि शब्दगळ मालॆयंतॆ , अपरिमितवागि सुंदरवाद, मेघदंतॆ इरुव पॆरिय पॆरुमाळर दिव्य पादगळल्लि हेळिद्दारॆ. यारु ई हत्तु पासुरगळन्नु निजवाद भावनॆयिंद (अर्थदिंद) हेळुत्तारो, अवरु अपरिमितवाद आनंदद समुद्रदल्लि, गाढवाद नीलिय बण्णद , नित्यसूरिगळिंद आवरिसल्पट्ट परमपददल्लि इरुत्तारॆ.  
+  
+अडियेन् कुमुदवल्लि रामानुज दासि
+
+मूल : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-7-2-simple/>
+
+आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
+
+प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
+प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
+प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
+श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-** “ई पदिगान्नि पठिंचे वारु ना लांटि हिंसकु गुरिकाकुंडा, परमपदमु चेरुकुंटारु, अक्कड नित्यसूरुल समूहमुलो   अनंतमैन परमानंदंतो चिरकालमु उंटारु”, अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+मुगिल्वण्णन्‌ अडियै अडैंदरुळ्‌ शूडि उय्‌ंदवन् मॊय्‌ पुनल्‌ पॊरुनल्  
+तुगिल्‌ वण्ण त्तूनीर्‌ च्चेर् प्पन्‌ वण्‌ पॊळिल्‌ शूळ्‌ वण् कुरुगूर् च्चडगोपन्  
+मुगिल्वण्णन्‌ अडिमेल्‌ शॊन्न शॊल्‌ मालै आयिरत्तिप्पत्तुं वल्लार्  
+मुगिल्‌ वण्ण वानत्तिमैयवर्‌ शूल इरुप्पर्‌ पेरिन्ब वॆळ्ळत्ते
+
+स्वच्छमैन नीटितो समृद्धिगा निंडि उन्न दिव्य ताम्रपरिणि नदि  दिव्य पीतांबर वस्त्रमुला मॆरुस्तुंदि; चुट्टू पूलु तेनॆलु मॊदलैन अनेक तोटलतो अनंत सुसंपन्नमैन आळ्वार्तिरुनगरि, ई नदि ऒड्डुन उंदि; अटुवंटि आळ्वार्तिरुनगरिकि नायकुडु नम्माळ्वार्लु, नीलमेघमु वले उदार स्वरूपुडैन पॆरिय पॆरुमाळ्ळ दिव्य तिरुवडिनि पॊंदि विमुक्तुलैनारु. वारु पाडिन वेयि पाशुरमुल पदमाललो  ई पदिगान्नि मेघ सौंदर्यमु कलिगि उन्न पॆरिय पॆरुमाळ्ळ दिव्य चरणालपै पाडारु; निष्ठतो ई दशकान्नि अनुसंधानमु चेसिनवारु नील वर्णमुलो उन्न अनंतमैन आनंद सागरमु परमपदमुलो नित्यसूरुल मध्य  उंटारु.
+
+अडियेन् श्रीदेवि रामानुजदासि
+
+मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-7-2-simple/>
+
+पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
+
+प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
+प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
+प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
+श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
+</details>
 </details>
 </details>

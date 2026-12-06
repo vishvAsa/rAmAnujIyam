@@ -1,7 +1,6 @@
 +++
 title = "११ शोलैत्तिरुक्कडित्तानत्तु उरैतिरु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२८ - ११</summary>
 
 शोलैत्तिरुक्कडित्तानत्तु उरैतिरु  
@@ -199,5 +198,101 @@ Unto the exalted Heaven with delight great.
 \(i\) These ten songs will, by themselves, elevate their chanters to the high Heavens, on the ground that the Lord shall not brook separation from them even for a trice. This, of course, means that the Lord will be greatly delighted to hear these songs and, in the exuberance of His joy, instantly lift the chanters up to His heavenly abode.
 
 \(ii\) The songs relate the glory of the great Lord and their author is no less than His most beloved Saint Nam-māḻvār. The text, in the original, says that these songs are delicious like the milk porridge (rice boiled in milk and neatly spiced); the Lord constitutes the milk and the Āḻvār’s songs, the other ingredients, put together—a delightful combination of diction and subject-matter and manner of expression.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad, by itself, will carry those who learn it, to paramapadham”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sOlai – having gardens  
+thirukkadiththAnaththu – in thirukkadiththAnam  
+uRai – eternally residing  
+thirumAlai – to surrender unto Sriya:pathi (divine consort of SrI mahAlakshmi)  
+madhiL – having fort (which is a protection)  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+sol – word
+
+(due to the sweetness in the union of the words and the meanings)  
+pAlOdu amudhu anna – resembling a mixture of milk and nectar  
+Ayiraththu – among thousand pAsurams  
+ippaththum – this decad  
+mElai – high abode  
+vaigundhaththu – in paramapadham
+
+(those who have connection with this decad)  
+viyandhu – being pleased  
+iruththum – will make them stay put.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This decad among the thousand pAsurams which resemble a mixture of milk and nectar, composed by the words of [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of the fortified [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), to surrender unto Sriya:pathi who is eternally residing in thirukkadiththAnam which is having gardens, will make those who have connection with this decad to stay put, being pleased, in the high abode of paramapadham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sOlai …* – Sriya:pathi who is eternally residing in
+  thirukkadiththAnam which is having invigorating, attractive gardens.
+- *madhiL kurugUr* –
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is
+  surrounded by fort which stops the sorrows of this samsAram from
+  entering inside.
+- *satakOpan sol* – As said in SrI rAmAyaNam bAla kANdam “*raghuvara
+  charitham muni praNItham*” (History of SrI rAghava (SrI rAma) spoken
+  by the sage vAlmIkI bhagavAn \[who only speaks about SrI rAma\]). The
+  thousand pAsurams which resemble a mixture of milk and nectar; or this
+  decad which resemble a mixture of milk and nectar. This indicates the
+  proper match between the words and the meanings.
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s
+  explanation – pAl (milk) indicates [thirumAl (SrIman
+  nArAyaNa)](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  resides in thirukkadiththAnam. amudhu (nectar) indicates
+  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s words.
+- *ippaththum viyandhu mElai vaigundhaththu iruththum* – This decad
+  would think “It is amazing that in this samsAram (materialistic world)
+  there is someone who recites this decad” and will place that person in
+  the supreme abode, SrIvaikuNtam. It will place such person in the
+  supreme abode where one need not go through the suffering as in
+  previous decad “*mAyakkUththA*” and will grant eternal experience to
+  such person.
+</details>
 </details>
 </details>

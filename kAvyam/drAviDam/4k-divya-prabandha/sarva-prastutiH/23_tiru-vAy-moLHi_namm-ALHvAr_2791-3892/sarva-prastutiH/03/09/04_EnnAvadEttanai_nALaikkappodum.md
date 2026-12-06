@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎन्नावदॆत्तनै नाळैक्कप्पोदुम्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१०४ - ०४</summary>
 
 ऎऩ्ऩाव तॆत्तॆऩै नाळैक्कुप् पोदुम् पुलवीर्गाळ्,  
@@ -208,5 +207,142 @@ Besides, you will from further births be freed.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 To the question put by the Āḻvār what the Earthly poets would gain by praising the petty humans, the poets say that their patrons do give them gifts, in appreciation of their composition. The Āḻvār, however, questions them again and asks them how long the wealth, they so obtain, will last. As a matter of fact, it takes the scholar quite some time to write out a book or compose a poem in adoration of these mortals and just when he sets out to meet the prospective donor, the shocking news comes of the latter having passed away. Even otherwise, the poets themselves do not live to enjoy the fruits of their labour and if they live long the gifts bestowed on them by the earthly patrons do not last long. Is it not therefore clear that the scholars should shift their base and concentrate on the glory of the Lord of the ‘Nityā Sūris’ (Eternal Heroes) in Heaven? The Lord, the one and only Giver, there being no gift beyond Him. will bestow on the hymnographers the choicest gift of eternal service unto Him and cut out the material body to sustain which they went about praising the frail mortals. The Lord has the unique reputation of elevating the subjects on a par with Him—the great giver with no restraint!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Instead of praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who would give a reward which is comparable to himself to those who praise him, singing mortal humans who have limited life span will yield petty reward only”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr says “What is the benefit of praising mortal humans instead of the superior lord of all?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pulavIrgAL – Oh poets (who know words and their meanings)!  
+mannA – impermanent (they are not even guaranteed to live until you complete your praises)  
+manisarai – humans  
+pAdi – singing their praises  
+padaikkum – achieve as great reward  
+perum poruL – of great wealth (based on your desire)  
+eththanai nALaikkup pOdhum – how long will they be of use?  
+min Ar – having great radiance  
+maNi mudi – one who is having precious gem studded crown  
+viNNavar thAdhaiyai – the supreme lord who is the cause of sustenance for nithyasUris  
+pAdinAl – if you sing  
+thannAgavE koNdu – considering you to be fully existing for him  
+sanmam seyyAmaiyum – eliminate birth (which leads to praising others)  
+koLLum – will acknowledge
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh poets! How long will the great reward of great wealth which was achieved by singing the praises of impermanent humans, be of use? If you sing \[praises of\] the supreme lord who is the cause of sustenance for nithyasUris, who is having radiant precious gem studded crown, he will acknowledge the elimination of birth, considering you to be fully existing for him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en Avadhu* – Nothing will come out \[of praising mortal beings\]. Are
+  you not praising with expectation of some benefit? But, whatever you
+  desire will not be achieved. So, what is achieved? You will only
+  achieve the lowly nature which was explained in previous pAsuram.
+- *en Avadhu* – You think that you are getting some reward; I think that
+  you are becoming lowly;
+
+How do you say there is no benefit? Don’t you see people singing praises and people rewarding in return for such praises?
+
+- *eththanai nALaikkup pOdhum* – It is as good as not getting anything
+  \[since the reward won’t last long\]. If we analyze “the reward was
+  forcefully acquired for the praises”. The cost of bringing people
+  along while praising some one, the loans acquired during the time of
+  preparing/singing the praises \[until the reward was given\] etc
+  cannot be compensated by the reward.
+- *pulavIrgAL* – Does it match your intelligence? Should you not
+  yourselves know “this is the nature of the poem, this is the reward –
+  whether the poem and the reward match or not”?
+- *pulavIrgAL* – Ones who know the words and meanings \[and their
+  worth\]!
+- *mannA manisarai* – Should you at least not be getting some small
+  reward? The ones you praise should at least remain until you complete
+  your praises. When you go to submit your praises, some one will come
+  towards you saying as in periya thirumozhi 6.2.5 “*avarE mANdAr*”
+  (that person has already died).
+- *pAdip padaikkum perum poruL* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) accuses them
+  saying “Will Sriya:pathi not give you enough?”.
+- *min Ar* … – Those who praise him are crowned for their praises
+  towards
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
+  nithyasUris who have radiant crowns which are precious gem studded. As
+  said in rig vEdham \[vishNu sUktham\] “… *vipanyava:* …” (those who
+  are wise and have the nature of praising \[him\] constantly, reach
+  that supreme abode of vishNu). They \[nithyasUris\] are also the ones
+  who provide the assembly to those who praise
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  make emperumAn hear them. They are said in thiruvAimozhi 10.6.11 as
+  “*kEttArAr vAnavargaL*” (the residents of paramapadham will want to
+  hear thiruvAimozhi again and again as they are not satisfied just
+  hearing it once).
+- *viNNavar thAdhaiyaip pAdinAl* – If the leader of nithyasUris is
+  praised. If the crown is considered as an adjective for
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  it means “the crown which he adorns to reward the ones who praise
+  him”.
+- *pAdinAl* – This praising itself is a reward.
+
+Further,
+
+- *thannAgavE  koNdu* – accepting the praises for himself; Also
+  explained as
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  making the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  to resemble bhagavAn himself as said in [SrI bhagavath
+  gIthA](http://githa.koyil.org) 14.2 “*mama sAdharmyamAgathA:*”
+  (acquire my nature), muNdaka upanishath “*paramam sAmyamupaithi*”
+  (attain the supreme similarity) and periya thirumozhi 11.3.5
+  “*thammaiyE okka aruL seyvar*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will bless those who worship him to become similar to him).
+- *sanmam seyyAmaiyum koLLumE* – He will then eliminate the worldly
+  birth which makes one to be submissive and to praise others. The birth
+  in this material realm is the cause for praising worldly people. First
+  he gives the qualities/enjoyment of nithyasUris and then only he
+  removes the connection from this samsAram as an imprisoned prince is
+  first crowned and then his shackles are broken and as SrI
+  vibhIshaNAzhwAn was first crowned \[even before the war\] and then
+  rAvaNa was killed.
+</details>
 </details>
 </details>

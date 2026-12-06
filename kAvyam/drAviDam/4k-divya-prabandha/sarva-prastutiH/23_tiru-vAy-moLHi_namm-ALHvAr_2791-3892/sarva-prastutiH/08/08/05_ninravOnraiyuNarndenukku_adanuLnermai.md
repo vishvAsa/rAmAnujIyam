@@ -1,7 +1,6 @@
 +++
 title = "०५ निन्रवॊन्रैयुणर्न्देनुक्कु अदनुळ्नेर्मैयदुविदुवॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४४ - ०५</summary>
 
 निन्रवॊन्रैयुणर्न्देनुक्कु अदनुळ्नेर्मैयदुविदुवॆन्रु  
@@ -182,5 +181,134 @@ Neither by speech nor by any process of thought would it be possible to disclose
 The soul is thus, by itself, a unique entity (truth), characterised by its own special attributes of intelligence (jñāna) and bliss (ānanda).
 
 As the illustrious Ācārya Empār would put it, in the preceding songs, the soul was referred to as an appendage to the Lord, His dependent, an attribute (viśeṣaṇa), the Lord being the substance (viśeṣya); in the four songs commencing from this one, the soul is dealt with as a singular entity, characterised by its own attributes of intelligence (jñāna) and bliss (ānanda).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This [AthmA (self)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which I realised by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s prasAdham (mercy) cannot be known by anyone; even if known, it cannot be realised”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. embAr mercifully explains “Previously – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) was explained as [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s prakAram (form/attribute); from here onwards, just as the whiteness on a cloth will be explained separately using separate words, up to the pAsuram ‘*em pemmAnOdu*‘, AthmA’s distinctive nature is explained”. mudhaliyANdAn says “AthmA is explained as prakAram of  bhagavAn”. In the AthmA which is explained as “*ninRa onRai*“, it is highlighted by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “this AthmA which is seen by bhagavAn’s mercy, cannot be known by anyone and even if one knows about it with great efforts, one cannot see it”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Unlike achith (insentient objects) which are perishable and are in variegated forms)  
+ninRa onRai – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which is eternal (and made of knowledge only)  
+uNarndhEnukku – for me who saw it (as he showed as his prakAra (form))  
+adhanuL – its  
+nErmai – subtle, distinguished nature  
+onRum – any
+
+(in any form)  
+oruvarkku – even for those who are fully knowledgeable  
+adhu idhu enRu – to be in a particular manner
+
+(as realised or experienced as one among the same species)  
+uNaral AgAdhu – cannot be known (through SravaNam (hearing), mananam (meditation) etc);  
+uNarndhum – even if known (with great efforts)  
+mElum – even while gone upto the level of samAdhi (trance)  
+kANbu aridhu – will be difficult to see directly;
+
+(for me who saw him as he showed himself to me) (in body, senses, mind, vital air, knowledge)  
+param paramAy – going further over every entity  
+senRu senRu – passing through  
+yAdhum – with their nature (such as change)  
+inRi – without having  
+thEyndhu – being very subtle  
+aRRu – eliminating (their connection)  
+nanRu thIdhu – having virtues and vices (which occur based on their desires)  
+enRu – as  
+aRivu aridhu Ay – being difficult to know  
+nanRu Ay – having distinguished knowledge and bliss ( which is distinguished in all manners)  
+gyAnam – for the knowledge (which supports them)  
+kadandhadhu – beyond.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which is eternal and seen by me – its subtle, distinguished nature cannot be known  to be in a particular manner even for those who are fully knowledgeable; even if known and pursued up to the level of samAdhi, it will be difficult to see it directly; passing through and going further over every entity (namely body, senses, mind, vital air, knowledge), without having any change, being very subtle and eliminating the connection with such entities, being difficult to know as having virtues and vices, having distinguished knowledge and bliss, the AthmA remains beyond the reach of knowledge. In this pAsuram, the distinguished nature of AthmA is explained through the philosophy of sAnkhya.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ninRa onRai* – The
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is different from body, senses, mind, vital air and knowledge,
+  the one which remains alive in a singular form even when these perish,
+  being the controller for these, and distinguished.
+- *uNarndhEnukku* – For me who analysed. Since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is the one
+  who immersed in emperumAn’s auspicious qualities as said in
+  [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*uyarvaRa uyarnalam*” (most superior, auspicous qualities), he did
+  not focus on the nature of the self which appears like firefly in
+  front of emperumAn, until now; since his tools are gyAna in the form
+  of bhakthi, he did not have time to engage in self.
+
+When asked “How did you feel about it when you analysed it?” AzhwAr says,
+
+- *adhanuL nErmai* – It’s greatness.
+- *adhu idhu enRu* – It cannot be known as what is realised or
+  experienced.
+- *onRum oruvarkku uNaral AgAdhu* – Even for those with great knowledge,
+  the slightest aspect of it cannot be understood.
+- *uNarndhu mElum kANbaridhu* – As said in [SrI bhagavath gIthA
+  11.54](http://githa.koyil.org/index.php/11-54/) “*…* *gyAthum
+  dhrashtum cha thathvEna …*” (Oh arjuna! One who roasts the enemies!
+  Only with the assistance of bhakthi, I, like this, can be truly known,
+  seen and attained), it cannot be known, and even if known, it cannot
+  be seen.
+- *senRu senRu param paramAy* – Going step by step, being greater than
+  one after the other. Being beyond the different layers such as
+  annamaya (layer of body), prANamaya (layer of vital air) and manOmaya
+  (layer of mind).
+- *yAdhum inRith thEndhaRRu* – Not having any of their qualities \[such
+  as change etc\] and being totally disconnected from them.
+- *nanRu thIdhu enRu aRivaridhAy* – As senses are greater than body,
+  mind is greater than senses, vital air is greater than mind and so on,
+  it will be difficult to be comprehended as good or bad based on
+  material conceptions.
+- *gyAnam kadandhadhE* – Will be beyond the knowledge acquired through
+  senses. In achith (matter), though each entity is distinguished from
+  one another, they have equality in being perceivable by physical
+  senses; even that is not possible for
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
+  Thus, in this pAsuram, the manner in which the AthmA is described in
+  sAnkhya philosophy through entity numbering system, and the difficulty
+  in understanding the same are explained.
+</details>
 </details>
 </details>

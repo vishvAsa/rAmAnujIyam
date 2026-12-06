@@ -1,7 +1,6 @@
 +++
 title = "०७ मडन्दैयर् वाळ्तलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७७ - ०७</summary>
 
 मडन्दैयर् वाळ्तलुम् मरुदरुम् वशुक्कळुम्  
@@ -164,5 +163,166 @@ e
 \(i\) Not satisfied with what they did, in their respective areas, unto the distinguished marchers to Heaven, the ‘Maruth Gaṇas’ and ‘Aṣṭa Vasus’ went beyond their territorial limits, as far as they could, singing all the time the glory of these great souls on their upward journey. As a matter of fact, even these Devas, reputed for their rapid movements with immense speed, could not keep pace with the holy band on their heavenly ascent, as they were speeding fast towards the Lord in Heaven, Who would not brook separation from them, any longer.
 
 \(ii\) The Heaven-bound Śrī Vaiṣṇavas are adored and revered by the people *en route*, as the hereditary vassals of the Lord, enshrined in Tirukkuṭantai (Kumbakōṇam in Tamil Nādu), the ‘Insatiable Nectar’. So great was Nammāḻvār’s fascination for this holy centre where the Lord reclines on the serpent-bed, out of loving condescension that he could not lift his mind off it, even at this crucial stage. Tirumaṅkai Āḻvār, who closely followed in the foot-steps of Nammāḻvār, also began and wound up his grand hymnals by referring to the holy Tirukkuṭantai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Groups of maruthas and vasus even crossed their boundaries, went as far as they could and praised the SrIvaishNavas”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thodu kadal kidandha – mercifully resting in the deep ocean  
+em kEsavan – being kESava who is the creator of everyone such as people like me, dhEvas starting with brahmA, and nithyasUris
+
+(revealing his lordship which lets us enjoy him)  
+kiLar oLi – rising and radiant  
+maNi mudi – having the divine crown which has abundance of precious gems  
+kudandhaiyan – one who is mercifully resting in thirukkudandhai  
+kOvalan – for krishNa  
+kudi adiyArkku – on the servitors who are serving for generations  
+madandhaiyar – (respective) consort  
+vAzhththalum –  as they praised  
+marudharum – maruths  
+vasukkaLum – ashta vasus (eight vasus)
+
+(as they are travelling fast due to their urge in enjoying bhagavAn)  
+engum thodarndhu – following everywhere  
+thOththiram sollinar – uttered praises.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, mercifully resting in the deep ocean, being kESava who is the creator of everyone such as people like me, dhEvas starting with brahmA, and nithyasUris, having rising and radiant divine crown which has abundance of precious gems, is mercifully resting in thirukkudandhai as krishNa; the consorts of maruths and ashta vasus praised the servitors who are serving such emperumAn for generations; as they praised, the maruths and vasus followed the SrIvaishNavas everywhere and uttered praises. thodudhal – thONdudhal (digging) – indicates the depth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *madandhaiyar vAzhththalum …* – As the consorts of the dhEvathAs
+  praised the SrIvaishNavas, the groups of maruths and vasus.
+- *thodarndhu engum* – Going wherever they could, beyond their own
+  boundaries.
+- *thOththiram sollinar* – Praised. As they can travel from one world to
+  another within a moment, and as they were not satisfied with praising
+  them \[SrIvaishNavas\] within their boundaries, they followed them and
+  praised them. Why are the SrIvaishNavas travelling swiftly? This is
+  due to their remaining as said in thiruviruththam 47 “*kaNNan viNNUr
+  thozhavE sariginRana sangam*” (My bangles are slipping due to having
+  the desire to worship paramapadham which is the abode of krishNa),
+  [thiruvAimozhi
+  5.9.6](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-6-kanbadhu/)
+  “*kANbadhengyAnRukolO*” (When will the day of seeing him (arrive)?),
+  [thiruvAimozhi
+  9.3.7](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-7-agam-ser/)
+  “*mAga vaigundham kANbadhaRken manam EgameNNum*” (my heart without any
+  difference between night and day desired in a singular manner to see
+  SrIvaikuNtam which is the residence of such emperumAn) and
+  [thiruvAimozhi
+  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+  “*udan kUduvadhu engyAnRukolO*” (When will I become part of the
+  assemblies of nithyasUris?), and since they understand the thought of
+  emperumAn who said in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam
+  kshaNamapi vinAthAm asithEkshaNAm*” (SrI rAma says – I will not
+  survive even for a moment without seeing sIthA who has dark eyes).
+- *thodu kadal kidandha* – emperumAn who has paramapadham as his royal
+  assembly, leaving that, arrived and mercifully rested in
+  thiruppARkadal (milky ocean) to show his presence to brahmA et al.
+- *thodu kadal* – The ocean which was dug; deep ocean.
+- *em kEsavan …* – emperumAn who incarnated as krishNa for the sake of
+  his devotees and protected them.
+
+To ensure that those who are subsequent to his incarnation, do not miss out, one who is mercifully resting in thirukkudandhai,
+
+- *em kOvalan* – krishNa himself has come and is mercifully resting in
+  thirukkudandhai. maruths and vasus praise the SrIvaishNavas saying
+  that they are the results of emperumAn’s efforts.
+- *kiLar oLi maNi mudi* – The divine crown which is very radiant and
+  which reveals his supremacy over all. The dhEvathAs are showing
+  reverence towards the SrIvaishNavas considering that they have fully
+  submitted themselves along with their descendants, having been won
+  over by emperumAn’s simplicity in mercifully resting in
+  thirukkudandhai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Groups of maruthas and vasus even crossed their boundaries, went as far as they could and praised the SrIvaishNavas”.
+
+*madandhaiyar vAzhththalum marudharum vasukkaLum*  
+*thodarndhu engum thOththiram sollinar thodu kadal  
+kidandha engEsavan kiLaroLi maNi mudi  
+kudandhai engOvalan kudi adiyArkkE*
+
+emperumAn, mercifully resting in the deep ocean, being kESava who is the creator of everyone such as people like me, dhEvas starting with brahmA, and nithyasUris, having rising and radiant divine crown which has abundance of precious gems, is mercifully resting in thirukkudandhai as krishNa; the consorts of maruths and ashta vasus praised the servitors who are serving such emperumAn for generations; as they praised, the maruths and vasus followed the SrIvaishNavas everywhere and uttered praises. thodudhal – thONdudhal (digging) – indicates the depth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। तिरुप्पाऱ्कडलिल् सयऩित्तिरुप्पवऩाय् ऎल्लारुक्कुम् तलैवऩाय् अर्च्चावदारत्तिल् ऎळिमैयाऩावऩाय् इरुप्पवऩिऩ् अडियार्गळै मरुत् कणङ्गळुम् वसु कणङ्गळुम् पिऩ्दॊडर्न्दु स्तोत्रम् पण्णिऩ विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*मडन्दैयर् वाऴ्त्तलुम् मरुदरुम् वसुक्कळुम्*  
+*तॊडर्न्दु ऎङ्गुम् तोत्तिरम् सॊल्लिऩर् तॊडु कडल्*  
+*किडन्द ऎङ्गेसवऩ् किळरॊळि मणि मुडि*  
+*कुडन्दै ऎङ्गोवलऩ् कुडि अडियार्क्के*
+
+आऴमाऩ कडलिले सयऩित्तरुळि इरुप्पवऩाय्, ऎऩ्ऩैयुम् प्रह्मा मुदलियवर्गळैयुम् पडैत्तवऩाऩ केसवऩाय् किळर्न्द ऒळियुडैयवऩाय् मणिमयमाऩ किरीडत्तै अणिन्दवऩाय् तिरुक्कुडन्दैयिले सयऩित्तिरुप्पवऩाऩ क्रुष्णऩुक्कु परम्बरैयाग अडियार्गळाऩवर्गळै तेवस्त्रीगळ् वाऴ्त्तिऩवुडऩ् मरुदर्गळुम् वसुक्कळुम् ऎल्लाविडमुम् तॊडर्न्दु सॆऩ्ऱु स्तोत्रम् सॆय्दार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+एळनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “मारुतगळु मत्तु वसुगळु तम्म हद्दन्नु (गडियन्नु) मीरि, ऎष्टु दूरवागुत्तदॆयो अष्टु दूर बंदु श्रीवैष्णवरन्नु हॊगळुत्तारॆ.”  
+***मडन्दैयर् वाऴ्‍त्तलुम् मरुदरुम् वशुक्कळुम्,  
+तॊडर्न्दॆङ्गुम् तोत्तिरम् शॊल्लिनर्, तॊडुकडल्  
+किडन्द ऎम् केशवन् किळर् ऒळि मणिमुडि,  
+कुडन्दै अम् कोवलन् कुडियडियार्क्के ॥***  
+ऎंपॆरुमानरु करुणॆयिंद आळवाद समुद्रदल्लि विश्रमिसुत्तिद्दारॆ. केशवनागि नन्नंतह जनर, ब्रह्मनन्नु मॊदलुगॊंडु ऎल्ल देवतॆगळ , नित्यसूरिगळ ऎल्लर सृष्टिगॆ कारणनागिद्दानॆ. उन्नतवागिरुव मत्तु प्रज्वलिसुत्तिरुव अनेक रत्नगळन्नु हॊंदिरुव दिव्य किरीटवन्नु धरिसि कृष्णनागि तिरुक्कुडंदैयल्लि करुणॆयिंदलि विश्रमिसुत्तिद्दानॆ. अंतह ऎंपॆरुमानर सेवॆयन्नु परंपरॆयागि माडुव सेवकरन्नु मारुतरु मत्तु अष्ट वसुगळ मडदियरु प्रशंसिसुत्तिद्दारॆ. अवरु हॊगळुत्तिद्दागले, मारुतरु मत्तु अष्ट वसुगळु श्रीवैष्णवरन्नु ऎल्ला कडॆगू हिंबालिसि बंदु अवरन्नु हॊगळुत्तिद्दारॆ. तॊडुदल् – तोंडुदल् – आळवन्नु सूचिसुत्तदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु- **“मरुतुलु मरियु वसुवुलु समूहालुगा तम सरिहद्दुलनु दाटि तमकु साध्यमैनंत दूरमु वरकु वॆळ्लि, श्रीवैष्णवुलनु प्रशंसिंचारु”,  अनि आळ्वारु विवरिस्तुन्नारु.
+
+मडंदैयर्‌ वाळ् त्तलुं मरुदरुं वशुक्कळुं  
+तॊडर्ंदु ऎंगुं तोत्तिरं शॊल्लिनर्‌ तॊडुगडल्‌  
+किडंद ऎंकेशवन्‌ किळर्‌ ऒळि मणिमुडि  
+कुडंदै ऎंकोवलन्‌ कुडियडि यार्के
+
+अगाधमैन महासमुद्रंलो दयतो विश्रांति तीसुकुंटू, केशवुनिगा ब्रह्मतो प्रारंभिंचि, ना वंटि वारिनि नुंडि, नित्यसूरुल वरकु सृष्टिंचि, अमूल्यमैन रत्नाल किरीटान्नि धरिंचि कृपतो तिरुक्कुडंदैलो कृष्णुडिगा विश्रांति तीसुकुंटुन्नाडु; तरतरालुगा अटुवंटि भगानुडिकि सेव चेस्तुन्न सेवकुलनु मरुतुलु मरियु अष्ट वसुवुल पत्नुलु प्रशंसिंचारु; वारु प्रशंसिस्तुंडगा, मरुतुलु मरियु अष्ट वसुवुलु प्रति चोटा श्रीवैष्णवुलनु  अनुसरिंचि वारिकि प्रशंसलु पलिकारु. तॊडुदल् – तॊण्डुदल् (त्रव्वडं) – लोतुनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

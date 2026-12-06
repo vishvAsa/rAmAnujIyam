@@ -1,7 +1,6 @@
 +++
 title = "०१ वीडुमिन् मुऱ्ऱवुम्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८०२ - ०१</summary>
 
 वीडुमिऩ् मुऱ्ऱवुम्--वीडुसॆय्दु उम्मुयिर्  
@@ -270,5 +269,211 @@ The word, ‘surrender’ also refers to the mode of submission. That is, the Ā
 \(ii\) What is emphasised in this stanza is the sacrifice of the worldly appetites to the surpassing love and beauty of God, the supreme preference to God, as against the adulteration of the senses towards earthly disposition-
 
 If giving up has been mentioned first and surrender to the Lord next, one has to appreciate this sequence in the context of a child holding by the hand a live snake, and the elders around crying out: “*Drop it* down, *drop it* down, it is a snake!” Another example would be a passer-by, seeing a house on fire, exhorts the inmates of the house, “*Come out, come out*, your house is on fire”. The emphasis thus rests on that which is to be eschewed, it being obnoxious, the very antithesis of the Lord to whom we owe undivided allegiance.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+वीटुमिऩ् मुऱ्ऱवुम् वीटुचॆय्तु उम्मुयिर्  
+वीटुटैयाऩिटै वीटुचॆय्म्मिऩे.  
+
+vIDumin muRRavum vIDu Seidu um uyir vIDu uDaiyAniDai vIDu SeimminE.
+
+muRRavum vIDu Seidu um uyir viDumin; vIDu Seidu, vIDu uDaiyAniDai vIDu iSaimin.
+
+The guNam identified by svAmi DeSikan is svAmivAt - Lordship over all. The phrase that reflects this guNa in the pASuram is "um uyir vIDu uDaiyAn iDai vIDu SeitiDumin" - surrender your AtmA to Him whose abode it is"; or, vIDu uDaiyAn iDai - surrender to Him who has SrI vaikunTham as His abode. AzhvAr also tells us how to surrender to Him - vIDumin muRRavum - give up attachment in everything else, and surrender to Him alone as the only Object to be attained.
+
+[[P77]] (Remember the guNa at the daSakam level, sarva yogyan (sarva saman, sarva ArAdhyan), as we go through each pASuram. vIDu or moksham is available equally to everyone, without distinction. BhagavAn is sarva-saman, and is available for everyone to surrender to. SrI UV refers us to the Upanishad vAkyam - sarvasya SaraNam suhRt - He considers anyone who surrenders to Him unconditionally as extremely dear to Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) instructs us to give up attachments to all matters except bhagavath vishayam and submit oneself at the lotus feet of srIman nArAyaNan who is the master of everyone.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+In this padhigam (decad), in the first pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) orders everyone to perform Athma samarppaNam (submitting oneself) to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) with the prerequisite of giving up attachments to everything else.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) instructs to give up other matters and hold on to bhagavath vishayam which is appropriate for the nature of [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+muRRavum – All (self-centered) means which are hurdles to worship [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)  
+vIdumin – give up without any attachment; not only that  
+vIdu seythu – after giving up  
+um uyir – yourself  
+vIdu udaiyAnidai – the master who is the controller of mOksham (liberation)  
+vIdu seymmin – submit unto him. It is also said as “*vIdu isaiminE*” which means “Agree to submit unto him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Give up all self-centered means which are hurdles to worship [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), 
+After giving up, submit yourself unto the master who is the controller/giver of mOksham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+Give up the association of all matters which are different from bhagavath vishayam. Submit oneself as a servant. Surrender unto the master. samarppaNam (submitting) means communicating oneself that one is a servant to emperumAn.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)”s vyAkyAnam.
+
+- vIdumin – To highlight the importance of giving up that which is being
+  held on,
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  first says “give up”.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)”s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *vIdumin* – vIdumin itself can mean “give up”. It can also be said
+  that “vidumin” has been stretched to sound “vIdumin”. Why AzhwAr is
+  emphasising the “giving up” first without indicating what is to be
+  given up? When a small child gets hold of a snake, the mother (or
+  elders) out of fear will say “drop” first and then say “the snake”.
+  Similarly, when a house is on fire, onlookers may scream “get out”
+  first and then say that the house is on fire. Similarly, Azhwar says
+  “give up” first. Also, as seen in vibhIshaNa’s life in srI rAmAyaNam
+  yuddha kANdam, “*thaykthvA puthrAmscha dhArAmscha*” (Giving up the
+  sons and wife) and “parithyakthA mayA lankA” (lankA was fully given up
+  me) – first vibhIshaNa gave up everything and then surrendered to srI
+  rAma – AzhwAr is also instructing in the same order. “vIdumin” is a
+  plural world – It is not that someone who was distressed by the
+  worldly matters approached AzhwAr and asked him for advise. AzhwAr out
+  of his eagerness, instructs everyone to relieve them from the
+  suffering in this world.
+- *muRRavum* – Everything. When a chaNdALa’s (dog-eater) house is given
+  to a brAhmaNa, everything is cleared out and then given. Similarly,
+  while giving up, everything should be given up since all world
+  attachments are based on ahankAram (considering oneself as body) and
+  mamakAram (considering oneself as the owner).
+- *vIdu seythu* – The repetition here is to emphasise the importance of
+  “giving up”. When a prince somehow is imprisoned even before being
+  crowned, first being released from the prison would be the primary
+  goal. Similarly, giving up everything itself is important first.
+- *ummuyir vIdu udaiyAnidai* – There are several explanations for this.
+  - As explained in bruhadhAraNyaka upanishath “*yasya AthmA sarIram,
+    yasya pruthvi sarIram*” (all
+    [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+    are his body, earth is his body) –
+    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    is the owner of both the
+    [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+    and its *vIdu* (house – residing place) which is the body.
+  - The one who has yourself
+    ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+    as the residing place.
+  - The owner to whom yourself should be submitted.
+  - vIdu (mOkhsam – paramapadham) – The one who is the owner of
+    paramapadham.
+- *ummuyir* – yourself. I am suggesting for the well-being of yourself,
+  not your body. And it is not for the well-being of me but for you.
+- *udaiyAnidai* – Now, AzhwAr is using general term “Owner/master”. When
+  one develops taste towards bhagavath vishayam and asks “who is the
+  master?”, AzhwAr will say “*vaNpugazh nAraNan*” (the most glorious
+  [srIman
+  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))
+  at that time. As the owner, he is trying to protect you all along. You
+  too, accept his ownership without thinking “me, mine” and submit unto
+  him. Since he is the owner, we cannot argue with him.
+- manusmruthi 8.92 is explained in detail by nampiLLai “*yamO
+  vaivasvathO rAja ya sthavaisha hrudhi sthitha: \| thEna chEdhavivAdhas
+  thE mA gangAm mA kurUn gama: \|\|*” (The one who controls yama (the
+  controller of death), one who is born in the sun dynasty  or one who
+  is residing in the center of sun, the one who is liked by everyone,
+  the one who is explained popularly in antharyAmi brAhamaNam, he is
+  residing in your heart. If you give up arguing with him, that is
+  sufficient – you need not visit holy rivers and holy places). 
+  nampiLLai highlights that
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  is always within our heart to help us. Atonement without giving up
+  ahankAram and mamakAram is like packing a condemned material in a nice
+  package and offering it. Also,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the owner.
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  is the best object which is stolen by us (i.e., considering oneself to
+  be independent instead of being dependent on
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)).
+  Before atoning (submitting) one should give up the stolen object – but
+  that stolen object is oneself. But, there is no one else to submit.
+  So, you just submit yourself to the master. Submitting means agreeing
+  to his ownership and our servitorship.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) orders everyone to perform Athma samarppaNam (submitting oneself) to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) with the prerequisite of giving up attachments to everything else.
+
+*vIdumin muRRavum vIdu seydhu* *ummuyir  
+vIdu udaiyAn idai vIdu seymminE*
+
+Give up all self-centered means which are hurdles to worship [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). 
+After giving up, submit yourself unto the master who is the controller/giver of mOksham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**पहला पासुरम**: इस पासुरम में नम्माळ्वार सभी को सांसारिक और अन्य मोहबंधनों का त्याग कर, स्वयं को भगवान के प्रति समर्पण करने की आज्ञा दे रहे हैं।  
+
+*वीडुमिन् मुऱ्ऱवुम् वीडु सेय्दु उम्मुयिर्  
+वीडु उडैयान् इडै वीडु सेय्म्मिने*
+
+एम्पेरुमान की आराधना में बाधा बन रहे, निज स्वार्थ पुरक उपायों, विचारों को त्याग करना।
+
+इसके पश्चात, उन स्वामी के, जो मोक्ष के नियंता हैं, उनके श्रीचरणकमलों में स्वयं को समर्पित करना।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। मऱ्ऱ विषयङ्गळै विट्टु ऎम्बॆरुमाऩैप् पऱ्ऱप् पारुङ्गळ् ऎऩ्गिऱार्।
+
+*वीडुमिऩ् मुऱ्ऱवुम् वीडु सॆय्दु* *उम्मुयिर्  
+वीडु उडैयाऩ् इडै वीडु सॆय्म्मिऩे*
+
+ऎम्बॆरुमाऩै वऴिबडुवदऱ्कु विरोदियाऩ ऎल्लावऱ्ऱैयुम् अडियोडु विडुङ्गळ्। अवऱ्ऱै विट्टु, उम्मुडैय आत्मावै मोक्षत्तैक् कॊडुक्कक्कूडिय ऎम्बॆरुमाऩ् विषयत्तिले समर्प्पियुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 1 :**  
+मॊदलनॆय पासुरदल्लि नम्माऴ्वाररु ऎल्लरिगू आत्म समर्पणॆयन्नु माडलु आज्ञापिसुत्तारॆ. नम्मन्नु नावु संपूर्णवागि भगवंतनिगॆ समर्पणॆ माडलु , नावु मुंदॆये हॊंदिरुव लौकिक विषयगळ संबंधवन्नु बिडबेकु.  
+  
+**वीडुमिन् मुट्ट्रवुम् वीडु शॆय्दु , उम्मुयिर्  
+वीडुडैयानिडै वीडु शॆय्‌मिने॥**  
+  
+ऎल्ला रीतिय स्व-केंद्रित (स्वार्थ) दृष्टिय दारिगळन्नु बिडबेकु. ऎंबॆरुमानरन्नु आराधिसलु इवु तॊंदरॆयन्नुंटु माडुत्तवॆ. इवुगळन्नु बिट्ट मेलॆ , नम्मन्नु नावु मोक्षवन्नु कॊडुव भगवंतनिगे अर्पिसबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-**  भौतिकांशाल पट्ल अनुबंधमु वदुलुकोवाल्सिन कनीस अवसरं उन्न मनकि, भगवानुडिकि आत्म समर्पणं चेयमनि प्रति ऒक्करिनी नम्माळ्वार्  आदेशिस्तुन्नारु.
+
+वीडुमिन् मुऱ्ऱवुं वीडु शॆयु उम्मुयिर्  
+वीडुडै यानिडै  वीडु शॆय्‌म्मिने‌
+
+भगवत् आराधनकि अड्डंकुलुगा उन्न स्वार्थपु मार्गालन्नी वदिलि वेयंडि. वदिलिन तरुवात, मोक्षान्नि अनुग्रहिंचगल आचर्युलनु आश्रयिंचि तमनु तामु समर्पिंचुकोंडि.
+</details>
 </details>
 </details>

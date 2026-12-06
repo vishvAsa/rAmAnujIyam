@@ -1,7 +1,6 @@
 +++
 title = "०६ शूऴ् कण्डायॆन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१५ - ०६</summary>
 
 सूऴ्गण् डायॆऩ् तॊल्लै विऩैयै  
@@ -198,5 +197,185 @@ The Lord is unto the Āḻvār, the sum total of all things delicious, and he pr
 
 ता॥ उजीवितराद भक्तात्मरु वासमाडुव श्री कुम्भपुरियल्लि शयनमाडिरुववने ! नित्य सरीश्वरने ! वीणास्वरदन्तॆ भोग्यनागि रुव अमृतरूपने ! ज्ञानद फलरूपने ! सिंहश्रेष्ठदन्तॆ बलिष्ठने ! निन्न पादगळन्ने नानु सेरबेकॆम्बुदन्नु तिळिदु इद्दाग्यू नन्न अगाध वाद दुराशाकूपवन्नु दुर्विषयगळिन्द तुम्बि, नानु निन्नन्नु बिट्टु हीगॆ ऎष्टु दिनगळु इरबल्लॆनु ? नन्न अनादि पापवन्नु छेदिसि, नानु निन्न पादगळन्नु सेरुवुदक्कॆ उवायवन्नु कण्डुहिडि. (२) अरियेयॆम् पॊडरे शॆट्टण्‌णकरुमुकिले, ऎरिये पवळक्कुने नाटि हॊळॆनायुनदरुळे, पिरियावडिमॆ यॆन्नॆ कॊण्णाय कुडत्तिरुवाले तरियेनिनिर्यु शरणम् तर्न् तन्म कळ्ळियाये 
 598
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the th pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since I having been captivated in your enjoyable nature and cannot exist with other worldly aspects, you have to eliminate the hurdles for me in attaining you, and find out the means to attain you and mercifully see to making it work for me even without my knowledge”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAzh – due to enriched living (of experiencing bhagavAn)  
+thol – natural  
+pugazhAr – of those who are having glories  
+kudandhai – in thirukkudandhai  
+kidandhAy – mercifully resting (to be enjoyed by them)
+
+(in the same manner)  
+vAnOr – for nithyasUris  
+kOmAnE – being the controller (and enjoyed by them)  
+yAzhin – the musical instrument yAzh (an ancient string instrument, which is unlike the throat which may not function well at times)  
+isaiyE – like the tune (enjoyable to the ears)  
+amudhE – like the eternally enjoyable nectar, one who is enjoyable to the tongue through sthuthis (praising songs) etc.  
+aRivin payanE – being enjoyable to the mind, since you are the result of knowledge
+
+(though enjoyed by both external and internal senses in this manner)  
+ariyERE – like the best among the lions, one who is great and hence cannot be comprehended  
+(nAn) un – (I) your  
+adi – divine feet  
+sErum – to reach and exist exclusively for you  
+Uzh – ancient aspect  
+kaNdirundhE – having seen  
+thUrA – difficult to fill  
+kuzhi – the pit of inappropriate desires  
+thUrththu – dug (through inappropriate pleasures)  
+enai – how many  
+nAL – days  
+aganRu – being separate  
+iruppan – can I exist
+
+(the cause for such state)  
+en – my  
+thol vinaiyai – ancient sins  
+aRuththu – sever  
+unnadi sErumpadi – to reach your divine feet which is apt for my true nature  
+sUzhkaNdAy – mercifully do it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are mercifully resting in thirukkudandhai which is of those who are having natural glories due to enriched living (of experiencing bhagavAn); you are the controller for nithyasUris; you are like the most enjoyable tune of  the musical instrument yAzh; you are like the eternally enjoyable nectar, one who is enjoyable to the tongue through sthuthis; you are enjoyable to the mind, since you are the result of knowledge; still, you are like the best among the lions, one who is great and hence cannot be comprehended; (I) having seen the ancient aspect of reaching your divine feet and existing exclusively for you, how many more days do I have to exist separated \[from you\] in this pit of inappropriate desires which is difficult to fill and is dug (through inappropriate pleasures)? Mercifully sever my ancient sins and help me reach your divine feet which is apt for my true nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sUzh kaNdAy en thollai vinaiyai aRuththu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Please
+  sever my ancient sins with their traces and ensure that you mercifully
+  find out the means for me to reach your divine feet “. When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  says “I will do it in proper sequence/order”, AzhwAr asks “what is the
+  reason for that?”.
+- *un adi sErum Uzh kaNdirundhE* – Unlike the people of this world who
+  don’t know about you, I know the means (Uzh – path) to reach your
+  divine feet.
+- *thUrAk kuzhi thUrththu* – Feeding the sense organs which can never be
+  satisfied.
+- *enai nAL aganRiruppan* – How long do I have to be here? Will you give
+  a set date only for those who are like SrI bharathAzhwAn?
+- *vAzh thol pugazhAr kudandhaik kidandhAy* – Those who don’t have the
+  necessity to ask “how many days do we need to remain separated from
+  you?”. Having the great glory of living in his vicinity. *thol
+  pugazhAr* is also explained as “ancient glory”. When asked “Though
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and they
+  \[the residents of thirukkudandhai\] have equal exposure to worldly
+  pleasures, why is AzhwAr celebrating them to be living gloriously?”.
+  he explains that they need not call out for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  he is readily available for them.
+- *vAnOr kOmAnE* – nithyasUris are the residents of paramapadham which
+  is not controlled by time.
+- *yAzhin isaiyE* – The tune of yAzh is unlike the throat, which gets
+  troubled with infection etc at times due to one’s own karma. He is
+  already explained in [thiruvAimozhi
+  2.3.7](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-7-munnal-yazh/)
+  “*yAzh payil nUl narambin mudhir suvaiyE*” (unlimitedly enjoyable like
+  matured music played from the string of the musical instrument yAzh,
+  as per gIthA SAsthram (the set of sacred texts relating to music)).
+- *amudhE* – While he is pleasing to the ears, he is also enjoyable to
+  the tongue, so that one need not search for something else for the
+  tongue.
+- *aRivin payanE* – The joy which is the result of \[true\] knowledge.
+  Being enjoyable for the mind.
+- *ariyERE* – One who is great due to being different from all species.
+  Also explained as one who is having great enjoyability which cannot be
+  held by our eyes. While you are greatly enjoyable having given
+  yourself to those who are here (in thirukkudandhai) and there
+  (paramapadham), how long do I have to remain separated, feeding my
+  sense organs?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since I having been captivated in your enjoyable nature and cannot exist with other worldly aspects, you have to eliminate the hurdles for me in attaining you, and find out the means to attaining you and mercifully seeing to make it work for me even without my knowledge”.
+
+*sUzh kaNdAy en thollai vinaiyai aRuththu un adi sErum*  
+*Uzh kaNdirundhE thUrAk kuzhi thUrththu enai nAL aganRiruppan*  
+*vAzh thol pugazhAr kudandhaik kidandhAy vAnOr kOmAnE!*  
+*yAzhin isaiyE amudhE aRivin payanE ariyERE*
+
+You are mercifully resting in thirukkudandhai which is of those who are having natural glories due to enriched living (of experiencing bhagavAn); you are the controller for nithyasUris; you are like the most enjoyable tune of  the musical instrument yAzh; you are like the eternally enjoyable nectar, one who is enjoyable to the tongue through sthuthis \[words of praise\]; you are enjoyable to the mind, since you are the result of knowledge; still, you are like the best among the lions, one who is great and hence cannot be comprehended; (I) having seen the ancient aspect of reaching your divine feet and existing exclusively for you, how many more days do I have to exist separated \[from you\] in this pit of inappropriate desires which is difficult to fill and is dug (through inappropriate pleasures)? Mercifully sever my ancient sins and help me reach your divine feet which is apt for my true nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। नित्यसूरिगळाल् वणङ्गप्पडुम् मिगवुम् इऩिमैयै उडैयवऩाऩ नी ऎऩ् विरोदियैप् पोक्कि उऩ् तिरुवडिगळिले सेर्त्तुक्कॊण्डरुळ वेण्डुम् ऎऩ्गिऱार्।
+
+*सूऴ् कण्डाय् ऎऩ् तॊल्लै विऩैयै अऱुत्तु उऩ् अडि सेरुम्*  
+*ऊऴ् कण्डिरुन्दे तूराक् कुऴि तूर्त्तु ऎऩै नाळ् अगऩ्ऱिरुप्पऩ्*  
+*वाऴ् तॊल् पुगऴार् कुडन्दैक् किडन्दाय् वाऩोर् कोमाऩे!*  
+*याऴिऩ् इसैये अमुदे अऱिविऩ् पयऩे अरियेऱे*
+
+वाऴ्च्चियाले इयऱ्कैयाऩ पुगऴै उडैयवर्गळुक्कागत्ताऩ् तिरुक्कुडन्दैयिले सयऩित्तरुळिऩाय्। नित्यसूरिगळुक्कुम् तलैवऩाय् याऴिऩ् इसैबोले, ऎप्पॊऴुदुम् इऩिक्कुम् अमुदम्बोले, स्तुदिप्पदु मुदलाऩ सॆयल्गळाल् नाक्कुक्कु इऩियवऩाय्, मऩदुक्कुम् इऩियवऩाय् उयर्न्द सिङ्गत्तैप्पोऩ्ऱ पॆरुमैयै उडैयवऩे! उऩ् तिरुवडिगळैच् चेर्न्दु अदऱ्के आट्पट्टिरुक्कुम् पऴमैयाऩ निलैयैक् कण्डिरुन्दे, निरप्पमुडियाद आसै ऎऩ्ऩुम् कुऴियै तूर्त्तु ऎत्तऩै नाळ् अगऩ्ऱु इरुप्पेऩ्। ऎऩ् अनादिगाल पाबत्तै अऱुत्तु उऩ् तिरुवडिगळैच् चेरुम्बडिच् चूऴ्न्दरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 6:**  
+आळ्वाररु हेळुत्तारॆ, “ नानु निन्न आनंदमयवाद स्वरूपदिंद बंधिसल्पट्टिरुवुदरिंद मत्तु इतर लौकिक विषयगळ जॊतॆगॆ इरलु साध्यविल्लदिरुवुदरिंद , नीने नन्न तॊंदरॆगळन्नु निवारिसि (निन्नन्नु पडॆयलु ) मत्तु नीने करुणॆयिंद ननगे गॊत्तिल्लद रीतियल्लि मार्गवन्नु तोरिसबेकु.”  
+**शूऴ् कण्डाय् ऎन् तॊल्लै विनैयै अऱुत्तु उन् अडि शेरुम्  
+ऊऴ् कण्डिरुन्दे , तूरा क्कुऴि तूर्तु ऎनैनाळ् अगन्‍ऱिरुप्पन्,  
+वाऴ् तॊल् पुगऴार् कुडन्दै क्किडन्दाय् वानोर् कोमाने,  
+याऴिन् इशैये अमुदे अऱिविन्‍पयने अरियेऱे॥**  
+  
+भगवंतन अनुभवदल्ले सहजवागि संपन्नक्कॊळगाद वैभववन्नॊळगॊंड जनतॆगळिंद तुंबिरुव तिरुक्कुडंदैयल्लि नीनु विश्रमिसुत्तिरुवॆ. नीनु नित्यसूरिगळन्नु हिडितदल्लिट्टिरुवॆ. याऴ मत्तु इतर संगीत वाद्यगळिंद हॊरहॊम्मुव मधुरवाद नादवे नीनागिरुवॆ. नीनु निरंतरवागि आनंदिसल्पडुव अमृतदंतॆ, निन्नन्नु स्तुतिगळिंद (हॊगळिकॆगळिंद) आनंदिसबहुदागिदॆ. नीनु मनस्सिगॆ, बुद्धिगॆ आनंदपडुव वस्तुवागिरुवॆ. एकॆंदरॆ नीने ज्ञानद स्वरूपवागिरुवॆ. नीनु सिंहगळल्ले अति श्रेष्ठवागिरुवॆ. निन्नन्नु शब्दगळल्लि वर्णिसुवुदु असाध्यवागिदॆ. नानु पुरातन शैलियल्लि निन्न पादकमलगळन्नु हॊंदलु निनगागिये अस्तित्वदल्लिरुवॆ. इन्नू ऎष्टु दिनगळवरॆगू निन्निंद दूरवागि , बेर्पडिसिकॊंडु अस्तित्वदल्लिरबेकु? ई आळवाद संसारवॆंब हंदरदॊळगॆ सरियल्लद आसॆगळन्नु हॊंदि ? करुणॆयिंद नन्न पुरातनवाद पापगळन्नु बगॆहरिसि, नन्नन्नु निन्न पादकमलगळिगॆ सेरिसिको. इदे नन्न सहजवाद गुणक्कॆ सरियादुदु. (जीवात्मद सहजवाद स्वरूपवादुदु).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** “नेनु नीकु आकर्षितुडनै नी अनुभवमुलो मुनिगि उन्नंदुन, इतर प्रापंचिक व्यवहारमुललो नेनिक उंडलेनु,  काबट्टि निन्नु पॊंदडंलो नातोवलो उन्न अड्डंकुलनु तॊलगिंचालि, निन्नु चेरगल साधनालनु नाकु तॆलियकुंडाने नाकु अनुग्रहिंचि दयतो आ मार्गालु नाकु पनि चेसेला चूडु” अनि आळ्वारु अंटुन्नारु.
+
+शूळ् कंडाय्‌ ऎन्‌ तॊल्लै विनैयै अऱुत्तु उन्‌ अडि शेरुं  
+ऊट्‌ कंडिरुंदे तूराक्कुळि तूर्तु ऎनै नाळ्‌ अगन्ऱिरुप्पन्‌  
+वाळ्‌ तॊल्‌ पुगळार्‌ कुडंदै क्किडंदाय् वानोर्‌ कोमाने  
+याळिन्‌ इशैैये  अमुदे अऱिविन्‌ पयने अरियेऱे
+
+कृपतो तिरुक्कुडंदैलो शयनिस्तुन्न ओ भगवानुडा! नित्यसूरुल नियामकुडिवि नीवु; संगीत वायिद्यं ‘याळ्’ यॊक्क अति सुंदर रमनीयमैन रागमु नीवु; नित्यमू रुचिकरमैन तेनॆलांटिवडवु नीवु, स्तुतुलचे (प्रशंसलु) नालुककु आनंदकरमैनवाडवु नीवु;  ज्ञानं यॊक्क फलितमु कनुक नीवु  मनसुकि आह्लादकरमैनवाडवु नीवु; अयिनप्पटिकी, नीवु सिंहाललो उत्तमुडवु, अवगाहनकि अंदलेनि गॊप्पवाडवु; नी दिव्य चरणालनु चेरुकोवटानिकि प्राचीन मार्गालनि चूसिन तरुवात, केवलमु नी कॊरके वेचि उन्न नेनु, नाकु तगनि ई कोरिकल गॊय्यिलो निन्नु विडिचि इंका ऎन्नि रोजुलु उंडालि? ना पै कृपतो ना गत पापालनु नाशनमु चेसि, ना स्वरूपानिकि तगिनदैन नी दिव्य पादालनु चेरुकोवडानिकि नाकु सहायपडुमु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "११ कून्दल् मलर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९८ - ११</summary>
 
 कून्दल्मलर् मङ्गैक्कुम् मण्मडन् दैक्कुम्  
@@ -237,5 +236,149 @@ Unto Tirumāl’s votaries, for their due propitiation.
 ई आरनॆयदशकदल्लि- श्री शरारिमुनिवररु नायि, कावस्थॆयं पडॆदु सर्वॆश्वरनिन्द आविष्टॆयाद आ नायकियु ताने सर्वॆश्वरन कारगळन्नॆल्ला माडिदुदागि भाविसि, जगतृष्टि-स्थिति-लयादिगळन्नू अवतारगळल्लि अवनु माडिद अतिमानष कृत्यगळन्नू ताने माडिदु दागि हेळुत्ताळॆन्दु इवर तायियु लोकद जनरिगॆ हेळुवन्तॆ वर्णिसि इरुत्तारॆ. 
 578 
 पञ्चम शतक
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad, will serve SrIvaishNavas”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains being honoured by the whole world and being specifically born to serve bhAgavathas, as the result of those who learn this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kUndhal – having distinguished hair (as said in thiruvAimozhi 10.10.2 “*vAsam sey pUm kuzhalAL*“)  
+malar – being infinitely enjoyable due to having been born in the lotus flower  
+mangaikkum – for lakshmi (who is ever youthful)  
+maN madandhaikkum – for SrI bhUmip pirAtti (who is as distinguished in her beauty etc as SrI mahAlakshmi)  
+kulam – having high family heritage  
+Ayar – for cowherd clan  
+kozhundhukkum – for nappinnaip pirAtti (who is like a crown jewel)  
+kELvan thannai – towards [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is very dear  
+vAyndha – due to overwhelming emotions, having attained the mood of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+vazhudhi vaLa nAdan – leader of vazhudhi vaLa nAdu (region covering [AzhwArthirunagari](http://azhwarthirunagari.koyil.org))  
+mannu – firmly placed  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kuRREval – as confidential service  
+seydhu – performed  
+Ayndha – spoken after analysis  
+thamizh mAlai – garland in thamizh  
+AyiraththuL – among the thousand pAsurams  
+ivaiyum oru paththum – this distinguished decad which is hailed as “what a decad is this!”  
+vallAr – those who can meditate upon (with the same emotions)  
+ulagil – in this world  
+Endhu – to be held high  
+perum selvaththarAy – having the great wealth of SrIvaishNavaSrI  
+thirumAl – for [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is Sriya:pathi (lord of SrI mahAlakshmi)  
+adiyArgaLai – bhAgavathas who are servitors  
+pUsikka – to worship  
+nORRArgaL – fortunate to do.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is part of vazhudhi vaLa nAdu (a region covering AzhwArthirunagari), due to overwhelming emotions, having attained the mood of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), spoke after analysis, this distinguished decad.  This is hailed as “what a decad is this!” among the thousand pAsurams , which is on [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is very dear to lakshmi who is infinitely enjoyable having been born in lotus flower and who is having distinguished hair, to SrI bhUmip pirAtti and to nappinnai pirAtti who is the crown jewel of the cowherd clan which has high family heritage. Those who can meditate upon this decad, will be held high in this world, having the great wealth of SrIvaishNavaSrI and be fortunate to worship bhAgavathas who are servitors of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is Sriya:pathi.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kUndhal malar mangaikkum …* – periya pirAttiyAr who is the reason for
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  wealth. periya pirAttiyAr who is the wealth of sarvESvaran as said in
+  SrIvishNu purANam 1.8.17 “one who is the wealth of vishNu”. SrI bhUmip
+  pirAtti who is the land on which such wealth grows \[since she is
+  considered as mother earth, here she is celebrated in this manner\].
+  nappinnaip pirAtti (SrI nILA dhEvi) who is the resulting enjoyment of
+  such wealth. “*SriyA sArdham jagath pathi:*”
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  the lord of the universe, is graciously seated in SrIvaikuNtam along
+  with lakshmI \[includes bhUmi dhEvi and nILA dhEvi\]).
+- *kELvan thannai* – bhagavAn who is the lord of these divine consorts.
+  From this, we can understand that
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not just
+  enacting a particular avathAram (incarnation) of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  but is enacting the complete lord of ubhaya vibhUthi (spiritual and
+  material realm).
+- *vAyndha* – vAykkai – attaining. Implying about attainment of this
+  aspect of enacting
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *kuRREval seydhu* – Recital of these pAsurams are the confidential
+  service of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  at the divine feet of emperumAn. Service rendered in the form of
+  speech. How can this enacting be considered as a service? If the lord
+  who accepts it, considers it as service, what is inappropriate in
+  considering so? His pleasure is the goal of our service. emperumAn
+  will feel greatly joyful thinking “In this samsAram (material realm),
+  there is some one who enacts my pastimes and sustains himself during
+  separation from me”, and hence that will be considered as service to
+  him.
+- *Ayndha thamizh mAlai …* – Those who can practice this decad among the
+  thousand pAsurams in the form of a garland, which were spoken after
+  analysis.
+- *ulagil Endhu perum selvaththarAy* – Having SrIvaishNavaSrI (wealth of
+  kainkaryam) and be celebrated in this world itself by the people of
+  this world. Alternative explanation – like a pot which keeps rising up
+  from the well while fetching water, having infinite wealth in this
+  world as said in perumAL thirumozhi 5.9 “*ninnaiyEthAn vENdi nIL
+  selvam thAn vENdAdhAn thannaiyE thAn vENdum selvam*” (the wealth which
+  willingly reaches the one who desires no other wealth than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
+- *thirumAl adiyArgaLaip pUsikka nORRArgaLE* – They will get to worship
+  \[serve\] the divine children of
+  [SrImahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
+  and [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/). 
+  Worshipping the devotees of Sriya:pathi means – just as
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became dear
+  to SrIvaishNavas by his enacting of emperumAn, those who learn this
+  decad will also engage in activities that please SrIvaishNavas. That
+  is – reciting these pAsurams. AzhwAr himself said in thiruvAimozhi
+  9.4.9 “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I recited these
+  garlands of words, to have the devotees drink them as nectar).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

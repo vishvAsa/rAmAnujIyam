@@ -1,7 +1,6 @@
 +++
 title = "+०३ ऊनिल् वाऴुयिरे"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -23,6 +22,50 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 स्वात्म-न्यासार्ह-कृत्यं भजद्-अमृत-रसं भक्त-चित्तैक-भोग्यम् ।  
 सर्वाक्ष-प्रीणनार्हं स-पदि बहु-फल-स्नेहम् आस्वाद्य-शीलं  
 सभ्यैः साध्यैः समेतं **निरविशद्** अनघाशेष-निर्वेशम् ईशम् ॥ (2-3) 25
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+shlokam 25 tiruvAimozhi 2.3 - Unil
+
+चित्रास्वादानुभूतिं प्रियमुपकृतिभिः दास्यसारस्यहेतुं  
+स्वात्मन्यासार्हकृत्यं भजदमृतरसं भक्तचित्तैकभोग्यम्।  
+सर्वाक्षप्रीणनार्हं सपदि बहुफलस्नेहमास्वाद्यशीलं  
+सभ्यैः साध्यैः समेतं निरविशदनघाशेषनिर्वेशमीशम्॥  
+
+citra AsvAda anubhUtiM (2.3.1) priyam upakR^itibhiH (2.3.2) dAsya sArasya hetuM (2.3.3)
+
+svAtmanyAsArha kR^ityaM (2.3.4) bhajad amR^ita rasaM (2.3.5)
+
+bhakta cittaika bhogyam (2.3.6) ।  
+
+sarvAkSha prINanArhaM (2.3.7) sapadi bahu phala sneham (2.3.8) AsvAdya shIlaM (2.3.9)
+
+sabhyaiH sAdhyaiH sametaM (2.3.10) niravishad anagha
+
+asheSha nirvesham Isham (2.3) ॥  
+
+Let us recall the subject matter of the second pattu; it is 'prApyatvam' - that BhagavAn is the final goal to be attained; it has also been described as 'bhogyatvam' - that BhagavAn is the most enjoyable - ati-bhogyan, and as 'upeyam' - that BhagavAn is the ultimate Goal to be attained. In the current tiruvAimozhi, AzhvAr describes his union with emperumAn, and describes that this union gives all the rasa-s -- aspects of such a divine union - without anything remaining to be desired.
+
+sAkShAt svAmi identifies the guNam of 'milat sarvAsvAdatvam' (milanam - joining, meeting; AsvAdaH - taste, relish, joy) - One who yields all the joy one can think of in His association with the devotee - as the topic of this tiruvAimozhi. svAmi deshikan captures the guNam sung in this tiruvAimozhi with the phrase 'anagha asheSha nirvesham Isham' (anagha - blemishless, asheSham - complete, without anything left to be desired; nirvesham – joy, gaining, obtaining) - AzhvAr enjoying perfect, blemishless bliss without anything left to be desired in his union with emperumAn.
+
+This tiruvAimozhi is in a sense a continuation of the topic of the first tiruvAimozhi of this pattu, where AzhvAr was suffering from separation from emperumAn. Finally, in the tenth pAsuram (2.1.10 - vEvArA vETkai nOi…) of that tiruvAimozhi, BhagavAn presents Himself to AzhvAr, and [[P38]] AzhvAr is praying to Him never to be separated from him again ('ini emmaic cOrElE' - pAsuram 2.1.10). In the current tiruvAimozhi, AzhvAr is singing the joy that resulted in his union with Him.
+
+Summary of tiruvAimozhi 2.3: It may be recalled that the subject of this tiruvAimozhi is that BhagavAn bestows all aspects of joy to the devotee without exception while in this world, and it continues in shrI VaikuNTham in the company of the nitya sUri-s and mukta jIva-s. AzhvAr is enjoying perfect, blemishless bliss in his union with emperumAn in this world, and concludes this tiruvAimozhi by longing for his association with the nitya sUri-s in shrI VaikuNTham for the continued joy of eternal kainkaryam to Him.
+
+Union with Him gives all the pleasant experiences one can dream of, without any exception (2.3.1)
+
+BhagavAn endears Himself to us by providing us all the help in the form of our mother, father and AcAryan (2.3.2)
+
+BhagavAn bestows the taste (ruci) in kainkaryam to Him without the devotee even being aware that BhagavAn has given Him this great blessing of the taste in kainkaryam. Note that this is the third pleasant experience that AzhvAr is singing about in this tiruvAimozhi (2.3.3) BhagavAn who is the Self of our self, guides it such that it realizes its eternal servitude to Him, and offers itself for eternal kainkaryam to Him (which is the ultimate goal to be achieved). (2.3.4)
+
+[[P49]] BhagavAn is the insatiable and delightful nectar to the devotee who has taken refuge in Him (2.3.5)
+
+To those who have ultimately attained Him, BhagavAn gives the extreme joy that makes them feel that they have never ever been separated from Him (2.3.6) BhagavAn is the limitless source of delight for enjoyment through all the indriya-s (senses) (akSha = indriya-s, senses); in other words, He is parama bhogyan - One who is Supreme Delight in all ways (2.3.7)
+
+BhagavAn is so much attached to His devotee that He bestows all the benefits that are normally attained by others over several births of practicing intense and difficult bhakti yogam, in a very short time in this birth itself to His true devotee (2.3.8) BhagavAn is sheer delight for a devotee because of His infinite auspicious qualities, which remove all the sins and all the worries resulting from our bondage to our birth and life on this earth. (2.3.9)
+
+The full and complete uninterrupted enjoyment of emperumAn with all the aspects of the pleasant joy of experiencing Him without anything left to be desired, continues in shrI VaikuNTham in the company of the niyta sUri-s and the mukta jIva-s. (2.3.10) [[P50]] The Lord Who appeared as nR^isimha for the sake of His devotee prahlAda! shrI jvAlA nRsimhar - shrI ahobilam (Thanks: shrI Mukund Srinivasan)
 </details>
 
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
@@ -79,5 +122,82 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the first decad of this centum, we saw the Āḻvār in dire distress. Towards the end, the Lord, however, deigned to present Himself and once again, the Āḻvār is in rapturous rapport with the Lord. In this decad, he gives vent to the joy of reunion with the enchanting Lord. In strict sequence, this should have been the second decad instead of being the third. The Āḻvār’s immediate reaction, on seeing the Lord come back to him, was, however, that one of such super eminence, the overlord of the Celestials, should have at all deigned to mingle with one so low. And, therefore, he straightaway expatiated on the Lord’s transcendental glory, in the second decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-thinnan/)
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+In the third decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) bonded with him after mercifully appearing to uplift him.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third decad – After enjoying unlimited bliss of uniting with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which cannot be attained by the self-effort of even the most capable and which he got by the unconditional grace of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), since he cannot enjoy such blissful experience alone, to enjoy the same in the company of the residents of paramapadham who are most qualified to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  he asks “When am I going to reach them?”and completes the decad.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the third decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wanting to explain the divine bliss of the most elegant and tasteful [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), starts elaborating
+
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  being the giver of all tastes
+- his gratitude towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is tasteful
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  affection towards AzhwAr himself
+- his not having any ability to return such favour
+- accepting him by manifesting divine bliss
+- since this union is fitting the true nature (of AthmA), such union
+  being eternal
+- unable to bear oneself in separation due to the great bliss
+- his acquiring such bliss
+- the joy which arose in him due to the variegated experiences with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- his desire to enjoy such experience with the residents of paramapadham
+  who are eternally enjoying such bliss
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) also explains that such bliss of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is most enjoyable for the residents of paramapadham.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In this decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the union of emperumAn with him, which he greatly craved for in “[vAyum thiraiyugaL (thiruvAimozhi 2.1)](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)“. 
+In between that and this padhigam (decad), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy was discussed. He saw the greatness of the result he got; only if it was acquired based on his own effort, it will be limited; since it came by the grace of sarvESvaran, it was huge. All different tastes/flavours are present in his experience and there is no equal/greater experience to it.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplated who would accompany him in such great experience and found that there was none in this samsAram (material realm). He realizes that those nithyasUris (eternally free) and mukthAthmAs (liberated ones) – both of them residing in paramapadham, who are at par with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in being prApyam (the result to be accomplished), who constantly enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and who are leaders in such matters of experiencing emperumAn are the fit company for him and craves to be in their company as said in bhagavath gIthA 10.9 “*bOdhayantha: parasparam*” (having mutually relishable conversations) in the end.
+
+In “[vAyum thiraiyugaL (thiruvAimozhi 2.1)](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)“, while in separation, he took the company of ignorant animals/birds and insentient entities. Here while being overwhelmed with joy of communion with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he seeks out the company of the most intelligent nithyasUris.
+
+As explained in SrI rAmAyaNam bAla kANdam 77.26 “*rAmasthu sIthayA sArdham…*” (The best minded rAma with sIthA, being fully engaged in her, living in her heart always, spent many seasons enjoying with her), SrI rAma and sIthA were enjoying marital bliss for a long time. Before, he was glorified as “being an obedient son, the propagator of righteous principles, worshipped the dhEvathAs etc”. Such perumAL is now behaving like an expert in vAthsyAyana’s kAma SAsthram. The full SlOkam is further elaborated beautifully by nampiLLai to give us the context of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s emotions towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). *sIthayA sArdham* – Like a lavish prince, he took initiative and enjoyed sIthA who descended from paramapadham with all the freshness/youth; *vijahAra* – while enjoying like this, he did not apply any restraint in the bliss; *bahUn ruthUn* – Enjoyed with the appropriate objects matching each season (spring, summer etc); *manasvI* – He understood sIthA’s heart and fulfilled all her desires; *thadhgatha:* – just like jAthi (species) and guNam (qualities) are inseparable from an object, [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) mixed with [sIthA](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) – like water blending with water; *thasyA nithyam hrudhi samarpitha:* – Since [sIthA](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) fully knows [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s greatness, she too become engrossed in SrI rAma thinking “such great [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is playing this out; how amazing!” and became very much more attached to him and constantly craved for him. **It is this same experience [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in this decad**.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-1-unil-vazh/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-2-oththar-mikkarai/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-3-ariyak-kalaththulle/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-4-enadhu-aviyul/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-5-iniyar-gyanangalal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-6-serndhar-thivinaigatku/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-7-munnal-yazh/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-8-kurikkol-gyanangalal/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-9-kadivar-thannanthuzhay/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-3-11-kuzham-kol/)
 </details>
 </details>

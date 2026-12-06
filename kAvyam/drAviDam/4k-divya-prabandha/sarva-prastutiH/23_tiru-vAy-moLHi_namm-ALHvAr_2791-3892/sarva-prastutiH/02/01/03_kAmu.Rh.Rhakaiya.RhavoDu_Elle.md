@@ -1,7 +1,6 @@
 +++
 title = "०३ कामुऱ्ऱकैयऱवोडु ऎल्ले"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९०३ - ०३</summary>
 
 कामुऱ्ऱ कैयऱवो टॆल्ले इराप्पगल्,  
@@ -229,5 +228,177 @@ Destroyed Laṅkā? May you from grief be free and prosper!
 \(ii\) The sea roars and it is mere sound with no meaning, just like the indistinct sound coming from a throat, choked with grief. The Āḻvār is inclined to think that the poor thing is down with grief, too deep for words.
 
 \(iii\) The Āḻvār would appear to tell the sea: “Sītā was also a woman like me, and Śrī Rāma languished without food and sleep, bunded the Sea, a herculean task indeed, and got at her. He is, however, unmindful of me. Do you also feel tortured by His indifference, as I do?”
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+कामुऱ्ऱकैयऱवोटु ऎल्ले इराप्पकल्  
+नीमुऱ्ऱक् कण्टुयिलाय् नॆञ्चुरुकियेङ्कुतियाल्  
+तीमुऱ्ऱत् तॆऩ्ऩिलङ्कै ऊट्टिऩाऩ् ताळ् नयन्त  
+यामुऱ्ऱतुऱ्ऱायो? वाऴिकऩैकटले.  
+
+[[P11]] kAmuRRa kaiyaRavODu ellE! irAp pagal nI muRRak kaN tuyilAi ne'ncurugi E'ngudiyAl tI muRRat ten ila'ngai UTTinAn tAL nayanda yAm uRRadu uRRAyO? vAzhi kanai kaDalE.
+
+ellE! Azhi kanai kaDalE! irAp pagal muRRak kaN tuyilAi kAmuRRa kaiyaRavODu ne'ncu urugi E'ngudi. ten-ila'ngai muRRat tI mUttinAn tAL nayanda yAm uRRadu uRRayO? vAzhi – Oh my friend in the form of the deep and noisy ocean! You are not sleeping day or night because you have not been able to attain what you desire, and you are saddened and afraid both externally as well as deep inside your heart. You are suffering from longing for the divine feet of that Lord who set fire to the whole of the beautiful Lanka, just as I am suffering. I hope you are relieved of your suffering and live long.
+
+svAmi deshikan describes the bhagavad guNam sung in this pAsuram as 'ajasra samkShopakatvAt' - He who creates constant commotion (longing for Him) in His devotees (ajasra - constant, perpetual; samkShobhah - agitation, trembling; disturbance, commotion) - nI muRRak kaN tuyilAi ne'ncurugi E'ngudiyAl.
+
+shrImad ANDavan explains the analogy with the suffering of the ocean that AzhvAr refers to in this pAsuram in very moving words. He says the disturbance of the sea is that it is losing its gAmbhIryam (depth) in its sorrow, and tries to move towards the shore. But, unable to climb to the shore, it falls back into the sea again. And all along, meaningful words don't come out because of its deep sorrow from not attaining His feet, and so it is just muttering garbled sounds - all because of its sorrow. The ocean is not only not sleeping; it is loudly crying. AzhvAr says: Your desire for being united with His feet cannot compare with my desire to be united with His shoulders. So cheer up and be happy.
+
+shrI UV gives another dimension to the 'suffering' of the ocean. The ocean has witnessed personally that rAma whom the ocean helped by letting Him cross it through a bridge to la'nkA, completely fed agni - one of the five elements, by feeding it with the whole city of la'nkA; having seen that rAma is a sharaNAgata vatsalan - One who will certainly protect those who surrender to Him, the ocean is seeking His feet to surrender to so that He will satisfy the ocean's quest too - water being another one of the five elements. Disappointed in not getting to His feet, the ocean is restless and crying. The ocean - sAgaram, was first worried that by the sin of its being born in the sagara race, it was ignored by Him, but then it is hoping to attain His feet because He forgives others' sins readily.
+
+The shlokam in shrImad BhAgavatam that comes next in sequence to the one we saw in the last pAsuram, again conveys the same meaning as the current pAsuram - the third in a row in shrImad BhAgavatam that matches the message of AzhvAr's pAsuram in sequence and in meaning almost [[P12]] literally!
+
+भो भो सदा निष्टनसे उदन्वन्  
+अलब्धनिद्रोऽधिगतप्रजागरः।  
+किंवा मुकुन्दापहृतात्मलाञ्छनः  
+प्राप्तां दशां त्वं च गतो दुरत्ययाम्॥  
+
+bho bho sadA niShTanase udanvan
+
+alabdha-nidro'dhigata-prajAgaraH ।  
+
+kiM vA mukundApahR^itAtma-lAn’chanaH
+
+prAptAM dashAM tvaM ca gato duratyayAm ॥ --- BhAgav. 10.90.17  
+Meaning:  
+
+Dear ocean, you are always crying loudly, and not sleeping at day or night. Have you also, like us, lost to mukunda your natural gAmbhIryam (depth, majesty), your courage, etc., that are natural to you, and reached a state of utter despair like us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/), on seeing the sea with noisy tides asks “Did you also become captivated by the qualities of [srI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) and suffer due to that?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, on seeing the noisy sea, she tells “Did you also become like me who desired for the divine feet of the one who eliminates the enemies?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram – While feeling bad for the cry of ibis, she sees the sea which is a great entity, losing its composure, trying to reach the shore and retracting from there, and making noise which does not have any meaning, like a dumb-person’s speech, and asks “Are you also suffering like me after being captivated in the qualities of srI rAma?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAmuRRa – enjoyment that was desired for  
+kaiyaRavOdu – being sad for not accomplishing them  
+nI – you  
+irAp pagal – night and day  
+muRRa – fully  
+kaN thuyilAy – not sleeping  
+nenju – even inside your heart  
+urugi – melted  
+Engudhi – calling out  
+Al – thus  
+thennilangai – lankA  
+muRRa – fully  
+thI UttinAn – one who set fire  
+thAL – divine feet  
+nayandha – desired  
+yAm – us  
+uRRadhu – whatever happened  
+uRRAyO – did you also experience?  
+kanai – making noise  
+kadalE – Oh sea!  
+vAzhi – may you live long (after having your sorrow eliminated)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh noisy sea! Like one who did not accomplish his/her desires fulfilled, you are not sleeping night and day; you are also calling out from your heart; thus, I ask you “Like us, did you also desire for the divine feet of srI rAma who set fire in lankA and become affected by that?”. May you live long (after having your sorrows removed).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAmuRRa kaiyaRavOdu* – This is recited along with “*nenjurugi
+  EngudhiyAl*” (crying out from the heart since your desires did not
+  fructify). Feeling distressed for not having the desires fulfilled.
+  While both desires and distress for not having such desires fulfilled
+  are not applicable for the sea, since she, who quotes the sea as an
+  example for her state of mind, has that, she assumes that the sea too
+  has those aspects.
+- *ellE* – calling out – Since the state/behaviour of the sea looks
+  similar to her own with respect to making noise night and day,
+  [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
+  calls out the sea just like she would call her (girl) friend – this is
+  like friendship in jail (when two prisoners would share each other’s
+  agony) \[this samsAram (material realm) itself is like a prison\].
+  [thirumangai
+  AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) too
+  says in periya thirumozhi 9.4.9 “*Odhamum nAnum uRangAdhirundhEnE*”
+  (tides and I were not sleeping). Alternatively, “*ellE*” can also be
+  explained as “*ennE!*” as exclamation out of amazement.
+- *irAp pagal nI muRRak kaN thuyilAy* – in your case, we see no
+  distinction between night (which is meant for sleeping) and day (which
+  is meant for being awake).
+- *nI* – Where did **your** composure go? \[Sea is very composed without
+  tides inside and with tides at the shore\].
+- *nenjurugi EngudhiyAl* – When there is no sleep, obviously the heart
+  will melt.
+- *thI muRRath thennilangai UttinAn* – Oh poor thing! You did not desire
+  for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  parathvam (form in paramapadham) but for [srI
+  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) who could
+  not bear the separation of his wife. He burnt down lankA fully. But
+  what about vibhIshaNa’s palace? Was it not inside lankA? Just like
+  vibhIshaNa did not fit in the group of rAkshasa’s (even though he was
+  physically present there), his palace too did not belong in lankA
+  (though it was physically present there) – his palace is the place of
+  a servitor.
+- *thI muRRath thennilangai UttinAn* – Alternatively, Earlier, due to
+  fear for rAvaNa, agni (fire-god) did not function properly; but now
+  with [srI
+  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  arrival/strength, he fiercely acted upon lankA and burnt it down as
+  said in [periya
+  thirumozhi](https://divyaprabandham.koyil.org/index.php/periya-thirumozhi/)
+  10.9.1 “*oLLeri maNdi uNNa*” (shining fire pervades and consumes).
+  [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) quotes
+  “*sendhIyuNdu thEkkittadhE*” a phrase that resembles kamba rAmAyaNam,
+  sundhara kANdam, eriyUttup padalam 46th pAsuram – which highlights his
+  deep knowledge of thamizh literature.
+- *thAL nayandha yAm uRRadhu uRRAyO* – You too desired for the divine
+  feet of chakkaravarththi thirumagan (emperor’s son) who is most
+  attached to his wife. To be distressed in separation – it does not
+  matter if one desires for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  lotus feet or his shoulder. Both [sIthA
+  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) (who
+  desires [srI
+  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  embrace) and bharathAzhwAn (who wanted to serve srI rAma’s lotus feet)
+  felt equally distressed in separation.
+- *vAzhi* – you live long after this suffering is removed.
+- *kanai kadalE* – instead of calling out, you are stuttering in sorrow!
+  It is also explained as “sea which makes loud noise”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० मिक्कवुलहुहळ् तोऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५३ - १०</summary>
 
 मिक्क वुलगुगळ् तोऱुम्  
@@ -184,5 +183,90 @@ Here is the certain recipe for counteracting the trend of Kaliyuga, which detrac
 ऒन्दू इल्ल. (निमगॆ देवकार भजनदोषवॆल्ला होगि श्रीकृष्ण भक्तिये सर्वसमृमृद्धियन्नू उण्टुमाडुवुदॆन्दु भाववु.)
 
 ता॥ नग्ननाद रुद्रन ब्रह्मन इद्दरू, इतर देवतॆगळू गुम्पु गुम्पागि सेरि श्रीकृष्णन दिव्यमङ्गळ विग्रहवन्ने आश्रयिसि सेविसि, सर्वलोकगळल्लि सकल समृमृद्धियुळ्ळवरागिद्दारॆ. आदुद रिन्द इतरॆ विषयचपलराद नीवुगळॆल्लरू (निम्म चापल्यवन्नु बिट्टु) अवरॊडनॆ सेरि अवनन्ने सेविसलु सन्नद्दरादरॆ निमगॆ कलियुग दोषवु निश्लेषनष्टवागि होगुवुदु, नीवू भगवदनुग्रहदिन्द अवरन्तॆ सर्व समृमृद्धिय ० पडॆ युविरि ऎन्दु तात्पर.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The dhEvathAs whom you worship, attained their positions by surrendering unto emperumAn; so you too surrender unto emperumAn and be saved”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, after explaining the greatness of bhAgavathas who are servitors of [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who is greater than all, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to those who take shelter of other dhEvathAs for worldly benefits “if you surrender unto emperumAn as done by the dhEvathAs to fulfil their desires, the defects of this \[kali\] yugam which cause bewilderment of your intelligence will be rid of”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you do what the dhEvathAs,you have surrendered to, do, your defects coming from many ages will be rid of”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nakkan pirAnOdu – With ISvara (rudhra) who is nagna (naked)  
+ayanum – brahmA  
+indhiranum – indhra  
+mudhalAga – et al  
+thokka – together  
+amarar kuzhAngaL – groups of dhEvathAs  
+kaNNan – krishNa who is the shelter for all, his  
+thiru – divine  
+mUrththi – form  
+mEvi – taking shelter  
+mikka – having abundance of tools for enjoyment  
+ulagugaL thORum – in all worlds  
+engum – everywhere  
+parandhana – became possessed with great wealth;  
+thoNdIr – Oh ones who are desirous of worldly goals!  
+okka – if you too like them  
+thozha – worship  
+kiRRirAgil – are able to  
+kali yugam – the defect of kali yugam (which is the cause for such lowliness of attachment towards other dhEvathAs)  
+onRum – anything  
+illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Groups of dhEvathAs together with ISvara (rudhra) who is nagna (naked), brahmA, indhra et al, having taken shelter of the divine form of krishNa who is the shelter for all, became possessed with great wealth everywhere in all the worlds which are having abundance of tools for enjoyment; oh ones who are desirous of worldly goals! if you too are able to worship \[emperumAn\] like them \[those dhEvathAs\], none of the defects of kali yugam will be present. Implies that, in this kali yugam, the general public will be averse to worshipping [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and will mostly be following false doctrines.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mikka* … – Having krishNa’s distinguished form as the auspicious
+  shelter in all the vast worlds.
+- *nakkan* … – Having taken shelter of such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  all the groups of dhEvathAs starting with rudhra, brahmA, indhra et al
+  became located everywhere with great wealth.
+- *thoNdIr* … – Oh you all who are serving unsuitable \[worldly\]
+  aspects! if you too take shelter of
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  like them, not only will your defects be gone but also the defects
+  which are induced by the \[kali\] yugam will be gone.
+</details>
 </details>
 </details>

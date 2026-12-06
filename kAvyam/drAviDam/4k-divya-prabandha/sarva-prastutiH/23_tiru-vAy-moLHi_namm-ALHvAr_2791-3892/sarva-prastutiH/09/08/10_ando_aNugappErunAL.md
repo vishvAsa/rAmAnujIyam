@@ -1,7 +1,6 @@
 +++
 title = "१० अन्दो\\! अणुगप्पॆरुनाळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७५९ - १०</summary>
 
 अन्दो\! अणुगप्पॆरुनाळ् ऎन्रुऎप्पोदुम्  
@@ -154,5 +153,87 @@ Oh, Tirumāl, all the time, alas! will I join you at all?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is a love-intoxicated mind that gets agitated and, therefore, lacks clarity; it persists in calling Him repeatedly, even when there is no response from the other end, like unto the children, in their great ardour, calling their parents even when they are not near at hand. This is accentuated by the fact that the Lord has condescended to come and stay nearby, in Tirunāvāy, in all His heavenly splendour.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I don’t attain you after desiring for you, I will be bewildered and call out ‘thirumAlE!’ “.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kondhu Ar – filled with bunches  
+malarch chOlaigaL – gardens having flowers  
+sUzh – surrounded  
+thirunAvAy – in thirunAvAy  
+vandhE – (abandoning paramapadham etc) having arrived and standing here  
+uRaiginRa – one who is eternally residing  
+em mA maNivaNNA – Oh one who is having a divine form which resembles perfectly enjoyable blue gem!  
+andhO – alas!  
+aNugap peRu nAL enRu – asking “When will I reach you?”  
+eppOdhum – always  
+sindhai kalangi – with a bewildered heart  
+thirumAl enRu – saying “Oh SrImAn!”  
+azhaippan – I am calling out.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is having a divine form which resembles perfectly enjoyable blue gem, who has arrived and is eternally residing in thirunAvAy which is surrounded with gardens filled with bunches of flowers! Alas! Always asking “When will I reach you?”, I am calling out with a bewildered heart saying “Oh SrImAn!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *andhO aNugap peRu nAL enRu eppOdhum* – Due to lack of strength in
+  completing the sentence which he started,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  andhO (alas). He thought of saying “aNugap peRu nAL yavaikol”.
+- *eppOdhum* – Instead of giving up after trying to say it once and
+  becoming weakened, he keeps saying it always.
+- *sindhai kalangi …* – having his heart bewildered; just as an
+  anguished son will call out the names of his mother and father, I will
+  call out “*thirumAl*” (beloved lord of SrI mahAlakshmi).
+- *kondhu Ar …* – In thirunAvAy which is surrounded by gardens filled
+  with bunches of flowers. Since the abode has gardens in permanent
+  spring season, it can be said as perfectly enjoyable.
+- *vandhE uRaiginRa* – Oh one who is eternally residing here for the
+  sake of your devotees with the form that can be seen in paramapadham!
+  Implies “Until you show that form to me, your arrival is as good as
+  false”.
+</details>
 </details>
 </details>

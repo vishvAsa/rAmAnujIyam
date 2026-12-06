@@ -1,7 +1,6 @@
 +++
 title = "०८ नोलादाऱ्ऱेनुन पादम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४९ - ०८</summary>
 
 नोला ताऱ्ऱेऩ् नुऩ्पादम्  
@@ -186,5 +185,221 @@ Apprehending the possibility of the Lord keeping aloof, in view of the inadequac
 वनाय् पोले-बन्दन्तॆ, अडिय पाल-नन्न सविापक्कॆ, वाराम् (नीनु) बरबेकु.
 
 ता। निन्न पादगळन्नु नोडलु व्रताचरणव माडदॆ इद्दा नानु निन्न दर्शनक्कॆ विलवन्नु सहिसलारॆनु”-ऎन्दु सूक्ष्मदर्शि याद नीलकण्णनू, ज्ञानादि पूर्णनाद चतुर्मुखनू, इन्नूनू मानलोचनॆगळाद देवगळू - अनेकरु सुत्ति बन्दु (निन्न सेवॆ गागि) आश्रयिसुव श्रीवेङ्कटाद्रियल्लि नित्यवासमाडुव स्वामिये श्रीकृष्णरूपियागि नीनु ऎल्लरन्नू मोहपडिसि बन्दन्तॆ, ईग दास नाद नन्न समीपक्कॆ बा.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “When you have not put in any effort and say ‘I cannot bear’, would you get the result?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Didn’t brahmA et al who are with limited ability, get their desires fulfilled by citing their Akinchanyam (lack of anything in them)? So, kindly come and eliminate my sorrow”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+una – your  
+pAdham – divine feet  
+kANa – to see  
+nOlAdhu – without pursuing any means  
+ARREn – I am not able to bear  
+enRu – saying this  
+nuN uNarvil – since he is omniscient, being able to see subtle things
+
+(by the poison)  
+neela – black colour  
+Ar – fully  
+kaNdam – having throat  
+ammAnum – rudhra, who became important one in the universe due to that  
+niRai – being the father of such rudhra, and having complete knowledge to create etc  
+nAnmuganum – four-headed brahmA  
+indhiranum – indhra who has the wealth of three worlds (bhU:, bhuva: and svarga worlds)  
+sEl Ey – like a fish  
+kaNNAr – having eyes  
+palar -women folk such as umA (pArvathi), sarasvathI, Sachi (indhra’s wife) et al  
+sUzha – being in their proximity  
+virumbum – surrender with desire  
+thiruvEngadaththAnE – Oh one who is residing in thirumalA!  
+mAl Ay – having dark complexion
+
+(being krishNa)  
+mayakki – mesmerising everyone with the qualities and activities  
+vandhAy pOlE – like you came  
+adiyEnpAl – towards me who is exclusively devoted to you and cannot sustain without you  
+vArAy – you should come!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+rudhra who is omniscient, being able to see subtle things and hence became the important one in the universe and is having throat that is fully having black colour, four-headed brahmA who is the father of such rudhra, and having complete knowledge to create etc and indhra who has the wealth of three worlds say \[to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] “Even without pursuing any means to see your divine feet, I am unable to bear”;  Oh one who is residing in thirumalA and who is offered such prayers and surrendered with desire by such dhEvas along with their women folk such as umA (pArvathi), sarasvathI, Sachi et al who have fish like eyes, in their proximity! Just as you came \[as krishNa\] with dark complexion, mesmerising everyone with the qualities and activities, you should come towards me who is exclusively devoted to you and cannot sustain without you!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nOlAdhu …* – They (dhEvas) all individually say “I have not pursued
+  any means to see your divine feet, yet I cannot bear without you”.
+  When they \[Siva and others\] lose in a battle like the one \[of
+  krishNa\] with bANa, without any other refuge, they say like this.
+  \[Why do they behave in this contradictory manner?\] When rajas
+  (passion) and thamas (ignorance) are on the rise, they would consider
+  as in [SrI bhagavath gIthA
+  16.14](http://githa.koyil.org/index.php/16-14/) “*ISvarOham*” (I am
+  the lord); when they are defeated, they would praise him as in
+  SrIvishNu purANam 5.33.41 “*krishNa krishNa mahAbAhO jAnEthvAm
+  purushOththamam*” (krishNa! krishNa! Oh mighty armed! I know you as
+  the best among the men); SrIvishNu purANam 1.9.65 “*SaraNam thvAm
+  anuprApthAs samasthA dhEvathA gaNAm*” (Oh lord! all the dhEvas who
+  were defeated by the army of asuras are surrendering unto you with
+  folded hands). rudhra who considers himself as the primary entity in
+  the universe due to his power of holding the poison in his throat, the
+  four-headed brahmA who is the father of rudhra and who has even
+  greater knowledge and powers than rudhra, indhra who is the controller
+  of the three worlds; \[AzhwAr is following the pattern of vEdhAntham\]
+  nArAyaNa sUktham “*sa brahmA sa Sivas sEndhra:*” (he is brahmA, he is
+  Siva, he is indhra). When asked though they are like this, we
+  considered their words in ahirbudhnya samhithA as authentic
+  instructions, it is because they spoke those words when their sathva
+  guNam (goodness) was on the rise. Just because their words are
+  accepted, it does not mean that they are to be pursued; bhattar used
+  to explain mercifully “It is said by periyAzhwAr ‘*kAkkai vAyilum
+  katturai koLvAr*‘ (one would even hear from a crow)”.
+  - An AzhwAr \[thirumazhisai AzhwAr\] said in nAnmugan thiruvandhAdhi
+    84 “*pidhrumanam ilEn*” – I do not have a confused mind; “*pinjagan
+    thannOdu edhirvan*” – I am comparable to rudhra in his knowledge;
+    “*avan enakku nErAn*” – yet he is not a match for me \[in my
+    exclusive servitude to
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\];
+    why is that? “*adhirum …*” – for me who has placed my heart only in
+    matters related to bhagavAn, would rudhra who has his interest in
+    various matters, be comparable?
+  - \[Next, brahmA’s Akinchanyam is highlighted\] nAnmugan
+    thiruvandhAdhi 9 “*kuRai koNdu*” – having lack of anything in him,
+    as the tool; “*nAnmugan kuNdigai nIr peydhu*” – without brahmA’s
+    intention,
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+    divine feet reached there; he did not have any tool to worship them.
+    \[Hence\] dharma dhEvathA became the water in his pot; with that,
+    “*maRai koNda mandhiraththAl vAzhththi*” – praised emperumAn with
+    the portions of vEdhAntham \[such as purusha sUktham\] which sing
+    the glories of bhagavAn; “*kaRai koNda kaNdaththAn senni mEl ERak
+    kazhuvinAn*” – brahmA let that water flow on to the head of Siva,
+    just like a father would sprinkle SrIpAdha thIrtham (sacred water)
+    on his disobedient children \[to purify them\].
+- *nun uNarvil* – When sathvam is on the rise, they would only praise
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). It
+  is said in [SrI bhagavath gIthA
+  14.17](http://githa.koyil.org/index.php/14-17/) “*sathvAth sanjAyathE
+  gyAnam*” (sathva guNam leads to knowledge).
+- *neelAr kaNdaththu ammAnum* – rudhra who considers himself the lord
+  due to holding the poison in his throat.
+- *niRai nAnmuganum* – brahmA who is the father of such rudhra and who
+  is complete in knowledge.
+- *indhiranum* – Though he is not involved in creation or annihilation
+  similar to brahmA and rudhra, he is still counted along with them as
+  said in nArAyaNa sUktham “*sa brahmA sa Sivas sEndhra:*” (he is
+  brahmA, he is Siva, he is indhra).
+- *sEl Ey kaNNar …* – When some one has some greatness, he would not
+  remain humble in front of women; \[but\] when in danger they would
+  come along with their women folk and surrender unto him. They will
+  take shelter of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  along with their wives as seen in hari vamSam 279.15 “*umA sArdham
+  ISAna:*” (rudhra along with his wife umA, with joined palms, desired
+  to speak the glories of vishNu), SrIvishNu purANam 5.7.57 “*barthru
+  bikshA pradhIyathAm*” (wife of kAliya, the snake, prayed to krishNa
+  “spare my husband from your wrath”), samkshEpa rAmAyaNam 79
+  “*samudhras sarithAm pathi:*” (samudhrarAja, the lord of rivers
+  appeared) and SrI rAmAyaNam kishkindhA kANdam 33.40 “*kim kOpa mUlam*”
+  (thArA asked lakshmaNa “what is the cause of your anger?”).
+- *thiruvEngadaththAnE* – His presence in thirumalA which is easily
+  accessible for such persons \[who are looking for a refuge\].
+- *mAlAy mayakki* – mAl as per thamizh dictionary means “*mayangalum
+  kUdalum kalaviyum*” (bewilderment, moment before uniting, the union);
+  explained as AzhwAr saying “you should arrive to bewilder me”; or as
+  saying “you should arrive in a mesmerising form to make me mad”; but
+  these are not the correct meanings here. mAl indicates black, by which
+  AzhwAr thinks about krishNa. Just as you appeared as krishNa and made
+  those who were with you to become mad for you, you should come for me
+  too once; as said in nAchchiyAr thirumozhi 14.3 “*mAlAy piRandha
+  nambiyai, mAlE seyyum maNALanai*” (the complete one who was born as
+  krishNa, who caused madness in others).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “When you have not put in any effort and say ‘I cannot bear’, would you get the result?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Didn’t brahmA et al who are with limited ability, get their desires fulfilled by citing their Akinchanyam (lack of anything in them)? So, kindly come and eliminate my sorrow”.
+
+*nOlAdhARREn una pAdham kANavenRu nuNNuNarvin*  
+*neelAr kaNdaththammAnum niRai nAnmuganum indhiranum*  
+*sElEy kaNNAr palar sUzha virumbum thiruvEngadaththAnE!*  
+*mAlAy mayakki adiyEnpAl vandhAy pOlE vArAyE*
+
+rudhra who is omniscient, being able to see subtle things and hence became the important one in the universe and is having throat that is fully having black colour, four-headed brahmA who is the father of such rudhra, and having complete knowledge to create etc and indhra who has the wealth of three worlds say \[to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] “Even without pursuing any means to see your divine feet, I am unable to bear”.  Oh one who is residing in thirumalA and who is offered such prayers and surrendered to, with desire by such dhEvas along with their women folk such as umA (pArvathi), sarasvathI, Sachi et al who have fish like eyes, in their proximity! Just as you came \[as krishNa\] with dark complexion, mesmerising everyone with the qualities and activities, you should come towards me who is exclusively devoted to you and cannot sustain without you!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। तङ्गळै ईच्वरर्गळाग निऩैप्पवर्गळुम् नऩ्ऱाग वणङ्गुम्बडि सुलबऩाय् निऱ्किऱ नी, क्रुष्णऩाय् वन्ददैप्पोले ऎऩ्बक्कल् वरवेण्डुम् ऎऩ्गिऱार्।
+
+*नोलादाऱ्ऱेऩ् उऩ पादम् काणवॆऩ्ऱु नुण्णुणर्विऩ्*  
+*नीलार् कण्डत्तम्माऩुम् निऱै नाऩ्मुगऩुम् इन्दिरऩुम्*  
+*सेलेय् कण्णार् पलर् सूऴ विरुम्बुम् तिरुवेङ्गडत्ताऩे!*  
+*मालाय् मयक्कि अडियेऩ्बाल् वन्दाय् पोले वाराये*
+
+उऩ् तिरुवडिगळैक् काण्बदऱ्कु ऎन्द सादऩत्तैयुम् अऩुष्टियादिरुन्दालुम्, पॊऱुक्कमुडियविल्लै ऎऩ्ऱु सॊल्लि ऎल्लामऱिन्द नुणुक्कमाऩ ञाऩमुडैय कऱुत्तिरुक्कुम् कऴुत्तैयुडैयवऩाऩ जगत्तुक्कुत् तलैवऩाऩ रुत्रऩुम्, अवऩुक्कुम् तन्दैयाय् निऱैन्द ञाबत्तैयुडैय प्रह्मावुम् मूऩ्ऱुलोगङ्गळुक्कुत् तलैवऩाऩ इन्द्रऩुम्, इळम् मीऩ्गळैप्पोऩ्ऱ कण्गळैयुडैय पार्वदि, सरस्वदि, इन्द्राणि पोऩ्ऱ पॆण्गळुम् सूऴ, आसैयुडऩ् वन्दु वणङ्गुम् तिरुवेङ्गडत्ताऩे! करिय निऱत्तैयुडैय क्रुष्णऩाय् ऎल्लोरैयुम् मयक्कि वन्दाऱ्पोले अडियेऩ्बक्कल् नी वरवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम्-  
+ऎंपॆरुमानरु केळुत्तारॆ, “ नीनु याव प्रयत्नवन्नू माडदे , ननगॆ सहिसलागुत्तिल्ल ऎंदरॆ फलितांश सिक्कुवुदे?” अदक्कॆ आळ्वाररु हेळुत्तारॆ, “ ब्रह्म मुंतादवरु तमगॆ स्वल्पवे सामर्थ्यविद्दरू, आकिंचन्यम् नन्नु पठिसि अवर आसॆयन्नु पूरैसिकॊळ्ळलिल्लवे? आद्दरिंद दयविट्टु नन्नल्लिगॆ बंदु नन्न दुःखवन्नु परिहरिसु”.  
+***नोलादाट्रेन् उनपादम् काण ऎन्‍ऱु नुण् उणर्विन् ,  
+नीलार्‍‌कण्डत्तम्मानुम् निऱैनान्मुगनुम् इन्दिरनुम्,  
+शेलेय् कण्डार् पलर् शूऴ विरुम्बुम् तिरुवेङ्गडत्ताने,  
+मालाय् मयक्कि अडियेन् पाल् वन्दाय् पोले वाराये॥***  
+सर्वज्ञनाद(ऎल्ला बल्लवनाद) रुद्रनु सूक्ष्म संगतिगळन्नु नोडबल्लवनागिद्दरिंद इडी भूमंडलदल्लि मुख्यनादवनागि , तन्न कंठवन्नु कप्पागिसिकॊंडनु. नाल्कु तलॆय ब्रह्मनु इंतह रुद्रनिगॆ तंदॆयागिद्दुकॊंडु , सृष्टिसलु ऎल्ला ज्ञानवन्नू हॊंदिद्दनु. इंद्रनिगॆ मूरू लोकद संपत्तुगळिद्दरू, निन्न हत्तिर “ ननगॆ निन्नन्नु हॊंदलु याव मार्गगळू तिळिदिल्लवादरू, निन्नन्नु बिट्टिरलु असहनीयवागिदॆ.” ऎंदु हेळुत्तानॆ. तिरुमलदल्लि वासवागिरुव मत्तु ई रीतियागि प्रार्थनॆगळन्नु मत्तु शरणागतियन्नु स्वीकरिसुव मत्तु इंतह देवरुगळिंद मत्तु अवर हत्तिरदल्लिरुव मीनिनंतॆ कण्णुगळिरुव हॆण्णु देवतॆगळिंद (पार्वति, सरस्वति , शचि मुंतादवरिंद) आराधिसल्पडुवॆ. हेगॆ नीनु कृष्णनागि कप्पाद प्रभॆयुळ्ळ बण्णवन्नु हॊंदि ऎल्लरन्नू निन्न गुणगळिंद मत्तु चटुवटिकॆगळिंद मंत्रमुग्धरागि माडुत्तिद्दॆयो, हागॆये निन्नन्नु मात्र शरणु होगिरुव मत्तु निन्नन्नु बिट्टु बदुकलारॆनॆंब नन्नल्लिगू नीनु बरबेकु” ऎंदु हाडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** “नीवु ऎटुवंटि प्रयत्नं चेयनप्पुडु, ‘नेनु इक भरिंचलेनु’” अनि चॆबिते फलितं दॊरुकुना?” अनि भगवानुडु प्रश्निस्तुन्नारु.  आळ्वारु स्पंदिस्तू “मित सामर्थ्यमुलु उन्न ब्रह्म मरियु इतरुलु वारि अकिंचन्यं (वारिलो एमी लेकपोवडं) नु उदहरिंचि वारि वारि कोरिकलु नॆरवेर्चुकोवट्लेदा? दयचेसि वच्चि ना बाधलनु तॊलगिंपुमु”.
+
+नोलादाऱ्ऱेन्‌ उन पादं काणवॆन्ऱु नुण्णुणर्विन्  
+नीलार्‌ कंडत्तम्मानुं निऱै नान्मुगनुं इंदिरनुं  
+शेलेय्‌ कण्ञार्‌ पलर्‌ शूळ विरुंबुं तिरुवेंगडत्ताने!  
+मालाय् मयक्कि अडियेन्‌ पाल्, वंदाय्‌ पोले वाराये
+
+सर्वज्ञुडु, सूक्ष्ममैन विषयालनु कूडा गमनिंचगलिगेवाडु काबट्टि ई विश्वंलो प्रामुख्यत पॊंदि नीलकंठुडु अय्याडु, सृष्टिंचगल परिज्ञानमु उन्न चतुर्मुख ब्रह्म वीरिकि तंड्रि, मुल्लोकाल ऐश्वर्यमु तन यंदु उन्न इंद्रुडु, वीरंदरू आ भगवानुडिनि “नी दिव्य चरणालनु दर्शिंचुकोवालनि मेमु ऎटुवंटि प्रयत्नं चेयकपोयिना, वाटिनि चूडकुंडा ऒक्क क्षणं कूडा उंडलेकपोतुन्नामु” अनि प्रार्थिस्तुन्नारु. इटुवंटि देवतलु मीनमु वंटि नेत्रमु उन्न वारि पत्नुलु (पार्वति, सरस्वति, सचि मॊदलैन) लतो पाटु वारु अर्पिस्तुन्न शरणागतिनि, प्रार्थनलनु अंदुकुंटुन्न ओ तिरुमलवासा! नल्लनि कृष्णुडिगा वच्चि नी लीललतो प्रति ऒक्करिनी मंत्रमुग्दुलनु चेसिनट्ले, नीके अंकितमै नीवु लेकुंडा उंडलेनि ना वैपु नीवु ऒक चूपु चूडालि!
+</details>
 </details>
 </details>

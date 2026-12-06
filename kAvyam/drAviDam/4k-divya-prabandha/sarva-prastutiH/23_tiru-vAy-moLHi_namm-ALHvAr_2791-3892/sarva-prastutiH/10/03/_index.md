@@ -1,7 +1,6 @@
 +++
 title = "+०३ वेय्मरुतोळिणैमॆलियुमालो\\!"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -95,5 +94,116 @@ The Āḻvār, who longed, in the preceding song, for the felicity of divine ser
 This decad, however, ends on a jubilant note, with a sense of clarity induced by the Lord’s assurance to the Gopīs that He shall not depart from their midst. He tells them: “What indeed is the amazing extent of your love for Me! You should pine for Me, only when I am away from you but I am still by your side”. So saying, the Lord casts His bewitching smiles on the Gopīs, in token of His appreciation of the exuberance of their love for Him. Reference to the red lips, sporting this smile which is quite reassuring, is made in the tenth song of this decad. With this assurance, the Āḻvār’s misgivings also stand cleared up, a clarity induced by the Lord Himself.
 
 If our ancient preceptors referred to IX-9, as ‘Evening brawl they did label this decad, as ‘Morning squabble’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the third decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) eagerly desired to perform kainkaryam in thiruvananthapuram, but did not get the chance to do it, without delay; though he ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is residing in the heart to impress upon our intellect with his enjoyability, he being the apt goal, his eagerness in accepting service, since he is having the great fortune of being desired to serve due to our urge, AzhwAr highlights the following aspects about emperumAn:
+
+1.  he being lotus-eyed 2.  he being humble towards devotees 3.  he having beautiful form 4.  he being the protector of devotees 5.  he being united with devotees which is requested by them 6.  his deep/profound nature 7.  his beautiful easy approachability 8.  he having attractive limbs 9.  his distinguished lordship 10. he being enjoyable for devotees
+
+Meditating upon these, unable to bear the delay, unnecessarily doubting about separation, desiring “You, such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), should not leave me”, he presented his situation in front of emperumAn; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining this in the mood of a gOpikA (cowherd girl) who united with krishNa and feared for his separation doubting about it during the dawn, telling “the harmful aspects will torment with their presence; you should remain here to pacify me; also, when you go out, I am fearing for your safety if demoniac elements come there” on behalf of all cowherd girls in thiruvAyppAdi (SrI gOkulam) to stop the exit of krishNa who is present for all the girls there.*  *
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+As [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) could not perform service immediately in thiruvananthapuram, he ended up having to doubt unnecessarily.
+
+AzhwAr was eager to serve along with SrIvaishNavas; but he did not get to go and serve in that abode as he desired. AzhwAr is highlighting his state of his mind through the words of a pirAtti (consort of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)). due to
+
+- not being able to reach there
+- not being able to serve, matching his eagerness,
+- the impressions from lengthy separation from him and the fear acquired
+  in thinking about the connection with achith (matter/body) since time
+  immemorial,
+- the fear acquired in thinking about ISvara’s svAthanthriyam (freewill)
+  – that is, his freewill of giving himself to SiSupAla but refusing to
+  do so for SrI bharathAzhwAn, and
+- thinking that he does not have the bhakthi to have ISvara come and
+  accept him,
+
+The reasons (all of these listed here) for the removal of his fear previously, has now become the cause for his fear.
+
+- [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) need not
+  worry about not reaching there immediately. Since AzhwAr is of the
+  nature as said in [periya thiruvandhAdhi
+  34](https://divyaprabandham.koyil.org/index.php/2018/11/periya-thiruvandhadhi-34/)
+  “*pAlAzhi nI kidakkum paNbai yAm kEttEyum* *kAlAzhum nenjazhiyum kaN
+  suzhalum*” (When I hear about the beauty with which you are reclining
+  in the milk ocean, my legs become weak, my heart melts and my eyes
+  spin around) when he meditates upon
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), as
+  he cannot even take one more step due to overwhelming devotion.
+- AzhwAr need not fear for not getting to serve emperumAn immediately
+  since as said in [thiruvAimozhi
+  3.4](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-pugazhum/)
+  “*pugazhu nal oruvan*“, as emperumAn is of the nature of considering
+  anything said \[by his devotees\] as service rendered. He is of the
+  nature that whatever we think or say, will consider them as service
+  rendered unto him.
+- Now, prahlAdha who was treated inimically by his own father, was saved
+  by bhagavAn who remained closer to him than his father, only to become
+  inimical towards bhagavAn \[and eventually realised his mistake and
+  surrendered to bhagavAn again\]. Thus, AzhwAr feared for prakruthi
+  sambandham as said in [thiruvAimozhi
+  2.9.10](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-10-erel-ezhum/)
+  “*thEREl ennai*” (not having faith in me), as in the case of knowledge
+  acquired by one with body which is similar to clarity acquired by a
+  bewildered person; but he need not fear like that since he is having
+  his senses attached to bhagavAn as said in [thiruvAimozhi
+  2.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-mudiyane/)
+  “*mudiyAnE*“.
+- AzhwAr need not fear for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  svAthanthriyam since he remains the means to get rid of the hurdles as
+  well, as said in [SrI bhagavath gIthA
+  18.66](http://githa.koyil.org/index.php/18-66/) “*sarva pApEbhyO
+  mOkshayishyAmi*” (I will liberate you from all of your sins).
+- AzhwAr need not fear for not having bhakthi since he held prapaththi
+  (surrender) \[in turn bhagavAn himself\] as the means.
+
+Now, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is in this state due to not having the physical vision which will make him forget this samsAra as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) will not contemplate about the material body after reaching the spiritual realm). AzhwAr’s lengthy separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) makes him remain confused, to be separated even while being together \[In previous decad, AzhwAr enjoyed thiruvananthapuram as if being in paramapadham\], where emperumAn’s physical presence is of no use \[This can also be seen as AzhwAr speaking in the mood of a gOpikA who is with emperumAn, but still fearing separation\]. As the material body is present where there is scope for separation from emperumAn, AzhwAr is still tormented. This confusion in AzhwAr’s is due to being blessed by bhagavAn himself with unblemished knowledge and devotion, due to the mercy of bhagavAn himself, in the form of parabhakthi and which is a result of taste towards him. Now, AzhwAr’s confusion will be eliminated only if ISvara is placed with him in a place where he cannot move away.
+
+A pirAtti (consort, a gOpikA) who united with krishNa and subsequently separated for a long time, reunited with him again; while he was with her, during the dawn time when he previously separated from her, she observed many signs matching that time (period) of the day such as blowing of high winds, cuckoos singing, peacocks dancing, as the cows and calves start going towards the forest for grazing and thought “he won’t stop leaving now; as he needs to protect the cows, he will not remain here with us; hence, he must have left” and determined that he has left while he was with her there; in his presence, she started feeling the pain which she previously endured in his absence in [thiruvAimozhi 9.5](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-innuyir/) “*innuyirch chEval*” and [thiruvAimozhi 9.9](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-9-malligai/) “*malligai kamazh thenRal*” etc. This danger cannot be eliminated even by sarvaSakthi (omnipotent lord). That is – it is not that he is away and he can come and eliminate the danger; also it is not that he is planning to go and he drops that plan. Suffering in this manner, she says “You will certainly not avoid going to herd the cows; your separation is not to my liking; hence, I feel that I should stop you from leaving; my mouth is dry now; to remedy this situation, you should place your hand on my head; you should not go to herd the cows; I am fearing for you thinking ‘if you go to tend the cows in the dangerous forest, what will happen to you due to the asuras and rAkshasas (demoniac persons)?’ ” \[Will a gOpikA have such motherly affection?\] Now, as said in subhAla upanishath “*mAthA pithA brAthA nivAsa: SaraNam suhrudh gathir nArAyaNa:*” (nArAyaNa is mother, father, brother, residence, refuge, well-wisher, goal), since he remains as all types of relatives, when the AthmA acquires sambandha gyAnam (knowledge about the relationships with emperumAn), the AthmA will experience various types of separations as said in SrI rAmAyaNam ayOdhyA kANdam 18.68 “*yadhA yadhA hi*” (kausalyA assumed various moods such as servitor, friend, wife etc with dhaSaratha at appropriate times). Thus, as she suffers saying “I will not survive if you leave me”, he contemplates all of these and says “Alright. I won’t go” and makes her understand that and sustains her and completes this decad.
+
+With this, the ultimate stage of thAdharthyam (existing fully for bhagavAn) is explained. He determined the same in [thiruvAimozhi 2.9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/) “*emmA vIdu*” saying in [thiruvAimozhi 2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/) “*thanakkEyAga enaikkoLLum IdhE*” (to be fully dependent on him); this is even firmer than that. There, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “you should accept me \[for your pleasure, not mine\]”; but here AzhwAr is saying “you can be with me or you can be with others; all I need is your satisfaction”. There, when he said “*enakku*” (for me), it was said to make sure that it becomes purushArtham (which is desired by the individual). That is only to distinguish the self from achith (matter), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will not be the goal, if one does not desire for him and he too will not engage desirously with such person.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-3-1-vey-maru-thol-inai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-3-2-thagavilai/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-3-3-vivan-nin/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-4-thozhuththaiyom/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-5-pani-mozhi/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-6-adichchiyom/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-7-vem-emadhuyir/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-8-asurargal-thalaippeyyil/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-9-ugakku-nallavarodum/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-10-avaththangal-vilaiyum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-3-11-senganivay/)
 </details>
 </details>

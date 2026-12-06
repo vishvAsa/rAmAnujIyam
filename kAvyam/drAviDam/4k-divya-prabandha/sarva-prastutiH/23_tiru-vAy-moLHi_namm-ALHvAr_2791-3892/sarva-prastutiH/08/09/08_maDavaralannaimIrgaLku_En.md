@@ -1,7 +1,6 @@
 +++
 title = "०८ मडवरलन्नैमीर्गळ्कु ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५८ - ०८</summary>
 
 मडवरलन्नैमीर्गळ्कु ऎन् शॊल्लिच्चॊल्लुगेन्? मल्लैच्चॆल्व  
@@ -165,5 +164,118 @@ And envelop the home of the celestials in the region beyond.
 \(i\) “The Nāyakī would appear to have been attracted by the vedic rites and rituals, in full swing, in Tiruppuliyūr and gone in union with the presiding Deity of the place.” says the mate. The mate is not in a position to say anything more about the Nāyakī. Could it be said that the Nāyakī was subservient to her mate or that the mate was also a party to the excesses committed by the Nāyakī or that the Nāyakī defied her mate and got out of hand? No, none of these and the mate could do nothing better than writhing her hands disconcertingly. It is indeed surprising that the Nāyakī should describe, without any reserve, the very bed she shared with her Lord, overlooking the fact that her mate was standing beside.
 
 \(ii\) It is noteworthy that the Āḻvār, who is the author of the Tamil vedas, got attracted by the rituals performed according to the Sanskrit Vedas. These rituals of the Sanskrit Vedas propitiate the Lord, in His ‘Antaryāmi’ aspect, residing in all things and beings as the Internal Controller but not visible to the naked eye. The hymns of the Tamil vedas aim at service unto the Lord, in His ‘Arca’ or worshippable Form, being sung in front of Him, to His great delectation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “due to thiruppuliyUr [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s wonderful conduct, she is attracted towards him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+When said “Just being with great love is not sufficient. Our family is situated in good conduct as said in ‘*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:*‘ (Have janaka et al not attained the result of self-realisation through karma yOga only?) So thiruppuliyUr [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) should also have good conduct”, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Have you not heard about the conduct of the residents of thiruppuliyUr?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIrgatku – for you, mothers  
+en – what words  
+solli – by telling  
+solluvEn – will explain?
+
+(useful in the worship)  
+mallai – huge  
+selvam – having wealth  
+vadamozhi – samskrutham language (which is uttered during worship)  
+maRaivANar – experts in vEdham (which reveals the methods of worship), their  
+vELviyuL – in rituals such as yAgam (fire sacrifice) etc (which are forms of worship)  
+ney – the offerings made in the form of ghee etc  
+azhal – fire’s  
+vAn – huge  
+pugai – smoke  
+pOy – rising  
+thidam – firm  
+visumbil – in the sky  
+amarar – dhEvas’  
+nAttai – abode  
+maRaikkum – covering (like surrounding it with a screen)  
+thaN – invigorating  
+thiruppuliyUr – in thiruppuliyUr
+
+(as said in “*uthsIdhEyur imE lokA na kuryAm karma chEdh aham*“, as he is engaged in karma for the benefit of the world, depending on the activities of the residents of the town)  
+padam – having hoods (which are expanded due to coming in contact with him)  
+aravu aNaiyAn than – one who is resting on the mattress, thiruvananthAzhwAn (AdhiSEsha), to be worshipped by such rituals  
+nAmam – divine name  
+allAl – other than  
+ivaL madavaral – this obedient girl  
+paravAL – will not speak.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With what words will I explain to you, mothers? In the invigorating thiruppuliyUr, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is resting on the hooded thiruvananthAzhwAn, the mattress, to be worshipped by rituals such as yAgam (fire sacrifice) etc by the very wealthy experts in samskrutham language and vEdham, where the offerings made in the form of ghee etc by them in the fire gives rise to huge smoke which reaches the abode of dhEvas, in sky and covers it. This obedient girl will not speak about any name other than the divine name of such thiruppuliyUr emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *madavaral* – Her obedience; how she was obedient towards me; also
+  implies, she will not give up on whatever she holds on to.
+- *annaimIrgatku* – For you, who introduced her to me first.
+- *en sollich chollugEn* – Shall I say that she is following my advice?
+  Shall I say that she is obedient towards me?
+- *mallai …* – brAhmaNas who are having infinite wealth, who are experts
+  in samskrutha \[purANas etc\] and vEdham, engage in yAgam where they
+  offer ghee, which gives rise to smoke that goes up.
+- *thida visumbil amarar nAttai maRaikkum* – It will cover the
+  dhEvalOkam (abode of dhEvas) which is in the firmly remaining sky. It
+  will cover the vaimAnikas (pilots of the planes) in svargam (heaven)
+  and will stop the apsaras (damsels) from seeing their faces. It can
+  also be considered to be putting up a curtain for their enjoyment in
+  privacy.
+- *thaN thiruppuliyUr* – His nature is as said in [SrI bhagavath gIthA
+  3.24](http://githa.koyil.org/index.php/3-24/) “*uthsIdhEyur imE lokA
+  na kuryAm karma chEdh aham \|* *sankarasya cha karthA syAm upahanyAm
+  imA: prajA: \|\|*” (If I did not perform the actions, the residents of
+  this world (who follow my discipline) will be ruined; I would be the
+  one who caused mixture (impurity in the families of dedicated
+  followers); thus, I would be the cause for the downfall (in the future
+  too) of these people).
+- *pada aravu …* – She does not repeatedly utter any name other than the
+  divine name of thiruppuliyUr
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is resting on thiruvanthAzhwAn whose hoods are expanded due to being
+  in contact with emperumAn. While I am with her, she speaks about the
+  beauty of his mattress, which she enjoyed during her union with him.
+- *ivaL* – She who does not know to interact with anyone other than me.
+</details>
 </details>
 </details>

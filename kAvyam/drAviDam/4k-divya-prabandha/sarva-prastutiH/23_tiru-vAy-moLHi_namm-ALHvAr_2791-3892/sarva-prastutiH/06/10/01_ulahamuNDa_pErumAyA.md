@@ -1,7 +1,6 @@
 +++
 title = "०१ उलहमुण्ड पॆरुमाया"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४२ - ०१</summary>
 
 उलगम् उण्ड पॆरुवाया।  
@@ -201,5 +200,314 @@ To attain Your feet, Your grace I invoke with veneration.
 प्र उलकम्-लोकगळन्नॆल्ला, उण्ण-भक्षिसिद, परुवाया- महाववुळ्ळ, उलप्पिल्-अपारवाद कीर्ति-यशस्सुळ्ळ, अम्माने मिये, निलवु शुडर्‌ - स्वाभाविकौज्जल्यपूर्णवाद, ऒळि- प्रकाशवुळ्ळ, मूर्ति-दिव्यमङ्गळ निग्रहयुक्तनाद, नॆडियाय - महामहिमॆयुळ्ळ, अडिर्ये आरुयिरे- दासनाद ननगॆ पूर्णप्राण रूपने, उलकुक्कु - सर्वलोकगळिगू, तिलद माय्-तिलक प्राय नागि, निन्न निन्त, तिरुवे मत्तु ऎम्मॆरुमाने-तिरुपतियल्लिरुव नन्न स्वामिय, कुल-कुलक्रमवागि, तॊल् - अनादिसिद्धवाद, अडिय -दास्यवुळ्ळ नानु, उनपादम् - निन्न पादगळन्नु, कूडुमाति- सेरुव प्रकारवन्नु, कू-कृपॆयिट्टु हेळु.
 
 ता॥ सर्वलोकभक्षकनागियू, अपार कीर्तियुक्तनागियू, स्वाभाविक गुणल्य परिपूर्णवाद तेजोमूर्तियागियू, महामहिमॆयुळ्ळवनागियू, दासनाद ननगॆ प्राणरूपनागियू, सकललोक तिलकप्रायनागियू निन्तिरुव श्री वे टाश्वरने ! अनादिसिद्धवाद दास्यवु नानु निन्न पादगळन्नु सेरुव प्रकारवन्नु कृपॆयिन्द हेळु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should mercifully ensure that I who have no refuge other than you, to reach your divine feet”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are having the qualities to protect all the world and are present in thirumalA, should mercifully show the way to attain you to me who is having natural servitude towards you”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(During the danger of total deluge)  
+ulagam – the world  
+uNda – while consuming  
+peru – having great eagerness (more than the world which is to be protected)  
+vAyA – having divine lips/mouth which is the tool to protect
+
+(appropriate to his ability to protect)  
+ulappu – end  
+il – not having  
+kIrththi – glory (of all auspicious qualities such as gyAna, Sakthi etc)  
+ammAnE – being the one with natural lordship
+
+(the distinguished instruments for such protection)  
+nilavum sudar sUzh – revealing the complete radiance of natural beauty etc  
+oLi – filled with divine splendour  
+mUrththi – being with divine form  
+nediyAy – having unbounded glory (for the aforementioned nature, form, qualities and activities)
+
+(being with these five aspects)  
+adiyEn – for me (who is at your disposal)  
+Ar uyirE – being my perfectly complete vital air
+
+(unlike this [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who protects by hiding and not manifesting his form)  
+ulagukku – for the whole world  
+thiladham – like a thilak which is applied on the forehead in the form of UrdhvapuNdram (upwards pointing symbol)  
+Ay – being  
+ninRa – (firmly) stood  
+thiruvEngadaththu – on thirumalA  
+em – to me  
+perumAnE – Oh one who stood revealing your lordship!  
+kulam – coming in famous lineage  
+thol – ancient  
+adiyEn – I (servitor)  
+un – (lord, protector and enjoyable) your  
+pAdham – divine feet  
+kUdum – attaining  
+ARu – means  
+kURAy – mercifully tell!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having divine lips/mouth which is the tool to protect the world with great eagerness \[during deluge\] by consuming it! Oh the one with endless glory and natural lordship! Oh one who is having divine form filled with divine splendour, revealing the complete radiance of natural beauty etc and having unbounded glory! Oh one who is being my perfectly complete vital air (life)! Oh one who stood revealing your lordship to me on thirumalA like a thilak which is applied on the forehead in the form of UrdhvapuNdram for the whole world! For me, the servitor who is coming in an ancient lineage, mercifully tell the means to attaining your divine feet!
+
+\[Important aspects are implied here, with respect to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protecting the universe but not [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\]
+
+- Would you only protect from the danger of deluge! Can you not protect
+  from the danger of suffering in separation?
+- Would you only protect when the whole world is suffering! Can you not
+  protect if a single person is suffering?
+- Would you only protect those who don’t realise the sorrow! Can you not
+  protect the one who cried out in sorrow?
+- Would you only rescue those who have no desire to be protected! Can
+  you not rescue those who desire for protection?
+- Would you only protect by placing in the stomach? Can you not protect
+  by manifesting your form?
+- Would you only protect those who you desire for! Can you not protect
+  the one who desires you?
+- Would you only protect with your mouth! Can you not protect by
+  speaking a few comforting words?
+- Would you protect by hiding all your endless qualities! Can you not
+  protect by letting us enjoy those qualities?
+- Would you only protect the world which does not know your relationship
+  with it! Can you not protect the one who knows the relationship?
+- Would you only protect the world which does not know the greatness of
+  your form! Can you not protect the one who knows the greatness of your
+  form?
+- Would you only protect the world which does not know your greatness!
+  Can you not protect those who know your greatness?
+- Would you only protect those who sustain themselves in your separation
+  from you? Can you not protect those who cannot sustain in separation?
+- Would you only protect those who do not realise your simplicity! Can
+  you not protect those who know your simplicity?
+- Would you only protect those who are servitors of others! Can you not
+  protect those who are exclusively serving you?
+- Would you only protect those who have other refuge! Can you not
+  protect those who have no refuge other than you?
+- Would you only protect those who have ulterior goals \[other
+  benefits\]! Can you not protect those who consider “service to you” as
+  their only goal?
+- Would you only protect those who want to separate from you! Can you
+  not protect those who want to unite with you?
+- Would you only perform great acts \[like consuming the world\] and
+  protect! Can you not simply say “mA Sucha:” (do not grieve) and
+  protect?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ulagam uNda peru vAyA* – Would the danger of ten deluges match my
+  sorrow of not reaching the divine feet of your highness? Oh one who
+  has more eagerness \[to protect\] than those who wish to be protected!
+  Isn’t there a match between your eagerness and my agony? Aren’t you
+  the one who protects based on the relationship and the danger alone!
+  Would you only protect if the whole world is in danger! Would you not
+  protect if I am inflicted with the same danger that affected the whole
+  world? Would you only protect those who drowned in the ocean of
+  deluge! Would you not protect those who are drowning in the ocean of
+  samsAram (material realm) ? Would you only protect those who did not
+  request you to do so! Would you not help those who request you to do
+  so? Would you only protect when there is danger for the body! Would
+  you not protect when there is danger for the soul? Would you only
+  protect those who are caught in the deluge of water! Would you not
+  help those who are caught in the deluge of separation? Would you only
+  protect when endangered by others! Would you not protect when
+  endangered by you? Is there any rule that you only protect those who
+  have not surrendered! Would you not protect those who have
+  surrendered? For you who cannot relax even after protecting someone,
+  is it possible to not even think about protecting me? Aren’t you of
+  the nature that even after protecting those who were caught in the
+  danger of deluge, you will check with those who were present saying
+  “is there anything great I have done for them?”, and subsequently will
+  feel disturbed thinking “I have not done anything worthy for them” and
+  feel dejected!
+- *peru vAyA* – This is how the nature of the one who has more eagerness
+  \[to protect\] than those who wish to be protected is.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  the same amount of disregard for himself as the amount of eagerness in
+  protecting the universe.
+- *peru vAyA* – dhraupadhi said “SaraNam” (I take shelter of you) only
+  once. Having that in his divine heart, he eliminated the insult that
+  was to happen for her in the assembly, destroyed dhuryOdhana et al,
+  crowned dharamaputhra, and had her hairlock tied \[she vowed not to
+  tie her hair until dhuryOdhana et al were killed\]. Still being
+  unsatisfied as said in mahAbhAratham udhyOga parvam 58.22 “*ruNam
+  pravruththam iva mE*” (I feel like I owe you so much), while ascending
+  to paramapadham, he departed with a wounded heart as said in “*nAthis
+  svastha manA:*” (my heart is not in peace).
+- *ulappil kIrththi ammAnE* – I am not praising him considering that his
+  protection is an unnatural and occasional activity; this act of
+  protecting the world and acquiring endless glory as a result of that
+  is explained in thirunedundhANdagam 10 “*pozhilEzhum kAval pUNda
+  pugazh AnAy*” (He has the glory of protecting the 7 worlds). Oh
+  sarvESvara who is having glorious qualities! Your glory is not just
+  advised as said in “*thasya nAma mahathyaSa:*” (paramAthmA’s glory is
+  great), SrI rAmAyaNam kishkindhA kANdam 15.19 “*yaSasaSchaikabAjanam*”
+  (He is the abode of glory), but is even popularly celebrated in the
+  enemy’s camp as said in SrI rAmAyaNam sundhara kANdam 21.20
+  “*vidhitha:*” (he is well known)! Your commandment is such that the
+  one which is tortured \[sumukha, the snake\] is well protected in the
+  presence of the one who tortures \[garuda, the eagle\]! When he
+  desires, the torturer will care for the tortured.
+- *ulappil kIrththi ammAnE* – There is no end for his qualities which
+  are explained in SrI rAmAyaNam kishkindhA kANdam 15.21 “*guNAnAm AkarO
+  mahAn*” (one who is the abode for auspicious qualities), mAthsya
+  purANam “*thathA guNAhi ananthasya*” (His qualities are endless),
+  mahAbhAratham karNa parvam “*varshAyuthair yasya guNAnaSakyA:*” (Even
+  if spoken for ten thousand years, krishNa’s qualities cannot be
+  explained fully) and SrI rAmAyaNam ayOdhyA kANdam 2.26 “*bahavO nrupa
+  kalyANa guNA: puthrasya santhithE*” (Oh emperor! You son (SrI rAma)
+  has many auspicious qualities). If one tries to see the end of it,
+  they cannot; they will retract due to lack of intellect.
+  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became
+  captivated by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  not for his true nature but for his qualities.)
+- *nilavum sudar sUzh oLi mUrththi* – Even if he is a butcher instead of
+  a protector, his beautiful form will not let us leave him.
+- *nilavum* – It is not something which he acquires based on some karma,
+  and will lose it on exhausting of the same \[i.e. it is eternal\].
+- *sudar sUzh oLi mUrththi* – Instead of inside being dirt and outside
+  being radiant, he is made of radiant material as said in SrIvishNu
+  purANam 1.9.67 “*thEjasAm rASimUrjitham*” (collection of radiance);.
+  He is said as in [thiruvAimozhi
+  1.7.4](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-4-mayarvu-ara/)
+  “*uyarvinaiyE tharum oN sudark kaRRaiyai*” (one who bestowed me
+  increase in my knowledge, devotion, etc., and has a radiantly shining
+  form). Unlike forms which are made of rajas (passion) and thamas
+  (ignorance), his form is made of Sudhdha sathva (pure goodness),
+  unlimited radiance, and like boiled ghee \[which has a golden
+  colour\], full of luster both inside and outside. His divine form is
+  explained both as “*panchaSakthimayam*” (made of five divine elements
+  \[which are different from the five elements which make material
+  forms\]) and “*shAdguNya vigraham*” (form having six auspicious
+  qualities); but if analysed, his forms are made by five divine
+  elements only; but when said as “*shAdguNya vigraham*“, that is
+  because the divine form reveals those qualities unlike material forms
+  which conceal the qualities. His forms are as explained in SrI
+  rAmAyaNam sundhara kANdam 34.30 “*rUpavAn subakaS SrImAn gandharpa
+  ivamUrthimAn*” (He is having divine form like cupid and having
+  radiance) and in SrI bhAgavatham 10.32.2 “… *thAsAmAvirabUth …*” (He
+  appeared amidst the cowherd girls like the cupid for cupids).
+- *nediyAy* – Even if there is an end for the previously explained
+  qualities, one cannot see the end for his qualities such as
+  part-by-part beauty, wholesome beauty etc. As said in SrI rAmAyaNam
+  kishkindhA kANdam 15.20 “*mahAn*” (the great), every aspect of his
+  qualities is boundless.
+- *adiyEn Ar uyirE* – Oh one who manifested your physical beauty and
+  qualities and made me not sustain myself in separation! This should be
+  read along with “*thiruvEndaththemperumAnE*” (lord of thiruvEngadam
+  hill).
+- *thiladham ulagukkAy ninRa* – Just as some women become complete with
+  the thilak on their face, thirumalA is for the earth.
+- *adiyEn Ar uyirE* – Oh one who arrived and stood in thirumalA, taught
+  me my servitude towards you, and made me unsustainable without you!
+
+Until here, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s nature, and now he starts speaking about his own nature.
+
+- *kula thol adiyEn* – I, who am a servitor, since long, along with all
+  my ancestors. He is not highlighting his greatness, rather he is
+  highlighting his lack of any other refuge. When one exists for only
+  one person, no one else will protect that person.
+- *una pAdham kUdumARu kURAyE* – As my nature is this, you kindly ensure
+  that I attain the goal which fits my nature.
+- *adiyEn una pAdham kUdumARu* – When a servitor wants to unite with
+  you, it is expressed only as “uniting with your divine feet”.
+- *una pAdham kUdumARu* – This is how
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s sAyujyam
+  \[the aspect of liberation, where one remains eternally united with
+  the lord\] is.
+- *kURAyE* – Your one word leads to realising my true nature. When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  speaks a single word, AzhwAr’s confusions will be eliminated. \[AzhwAr
+  is asking\] You should say as in [SrI bhagavath gIthA
+  18.66](http://githa.koyil.org/index.php/18-66/) “*mA Sucha:*” (do not
+  grieve).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are having the qualities to protect all the world and are present in thirumalA, should mercifully show the way to attain you, to me who is having natural servitude towards you”.
+
+*ulagam uNda peru vAyA ulappil kIrththi ammAnE*!  
+*nilavum sudar sUzhoLi mUrththi nediyAy adiyEn AruyirE!*  
+*thiladham ulkagukkAy ninRa thiruvEngdaththu emperumAnE!*  
+*kula thol adiyEn una pAdham kUdumARu kURAyE*
+
+Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having divine lips/mouth which is the tool to protect the world with great eagerness \[during deluge\] by consuming it! Oh the one with endless glory and natural lordship! Oh one who is having divine form filled with divine splendour, revealing the complete radiance of natural beauty etc and having unbounded glory! Oh one who is being my perfectly complete vital air (life)! Oh one who stood revealing your lordship to me on thirumalA like a thilak which is applied on the forehead in the form of UrdhvapuNdram \[vertical identification mark\] for the whole world! For me, the servitor who is coming in an ancient lineage, mercifully tell the means to attaining your divine feet!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। ऎल्लोरैयुम् रक्षिक्कुम् तऩ्मैगळैक् कॊण्डु तिरुमलैयिले इरुक्कुम् उऩ्ऩै अडिमैयाऩ नाऩ् किट्टुम् वऴियै अरुळिच्चॆय्य वेणुम् ऎऩ्गिऱार्।
+
+*उलगम् उण्ड पॆरु वाया उलप्पिल् कीर्त्ति अम्माऩे!*  
+*निलवुम् सुडर् सूऴॊळि मूर्त्ति नॆडियाय् अडियेऩ् आरुयिरे!*  
+*तिलदम् उलगुक्काय् निऩ्ऱ तिरुवेङ्गडत्तु ऎम्बॆरुमाऩे!*  
+*कुल तॊल् अडियेऩ् उऩ पादम् कूडुमाऱु कूऱाये*
+
+प्रळय कालत्तिले उलगत्तै अमुदुसॆय्दबोदु, काप्पदऱ्कु उबगरणमाऩ पॆरिय पारिप्पैयुडैय तिरुवायैयुडैयवऩाय् मुडिविल्लाद कीर्त्तियै उडैय इयऱ्कैयाऩ स्वामिये! इयऱ्कैयाऩ अऴगु मुदलिय कुणङ्गळाल् ज्वलिक्कुम् पूर्णमाय् ऒळिमयमाऩ तिरुमेऩियैयुडैयवऩाय् अळवऱ्ऱ पॆरुमैयुडैयवऩाय् ऎऩक्कु प्राणऩाऩवऩे! ऎल्ला उलगुक्कुम् तिलगमाय् निऩ्ऱ तिरुमलैयिले ऎऩक्कु उऩ्ऩुडैय स्वामित्वत्तैक् काट्टिक्कॊण्डु निऩ्ऱवऩे! परम्बरैयागप् पऴैय अडियवऩाऩ नाऩ् उऩ् तिरुवडिगळैच् चेरुम् वऴियै नी अरुळिच्चॆय्यवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ “ तिरुमलदल्लि वासवागिरुव , इडी लोकवन्नु रक्षिसुव गुणवन्नु हॊंदिरुव नीनु , करुणॆयिंद निन्नन्नु हॊंदुव दारियन्नु सहजवाद सेवकत्ववन्नु हॊंदिरुव ननगॆ तोरिसु. “  
+  
+***उलगम् उण्ड पॆरुवाया उलप्पिल् कीर्त्ति अम्माने,  
+निलवुम् शुडर् शूऴ् ऒळि मूर्त्ति नॆडियाय् अडियेन् आरुयिरे,  
+तिलदमुलगुक्काय् निन्‍ऱ तिरुवेंगडत्तॆम्बॆरुमाने,  
+कुलतॊल् अडियेन् उन पादम् कूडु माऱु कूऱाये ॥***  
+ओह्! लोकवन्नॆल्ला कातुरदिंद रक्षिसलु हॊंदिरुव निन्न बायि/ तुटिगळु इडी भूमंडलवन्नु नुंगि (प्रळय कालदल्लि ) अदन्नु कापाडलु कादिवॆ. ओह्! कॊनॆयिल्लद प्रसिद्धतॆयन्नु मत्तु सहजवाद नायकत्ववन्नु हॊंदिरुववने! ओह्! दिव्यरूपदॊंदिगॆ दिव्य अद्भुतगळिंद तुंबिरुववने! निन्न सहजवाद कांतियन्नू, तेजस्सन्नू तोरिसुत्तिरुववने! ओह्! नन्न प्राणवायुवादवने (जीववागिरुववने) ओह्! तन्न हणॆय मेलॆ ऊर्ध्वपुण्ड्रम् (नेरवागिरुव तिलक ) धरिसि जगत्तिगॆल्ला नायकत्ववन्नु साधिसि, तिरुमलदल्लि निंतिरुववने! ननगॆ वंशयुक्तवागि बंदिरुव सेवकत्ववन्नु साधिसलु निन्न दिव्य पादकमलगळन्नु सेरलु माध्यमवन्नु तोरिसु. ऎंदु आळ्वाररु हाडुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “अन्नि लोकालनु रक्षिंचगलिगे लक्षणमु उन्न नीवु तिरुमललो वॆलसि उन्नावु. नीवु कृपतो, नी दासुडिनैन नाकु निन्नु पॊंदे मार्गान्नि चूपिंचुमु”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+उलगं उंड पॆरुवाया उलप्पिल्‌ कीर्ति अम्माने  
+निलवुं शुडर्‌ शूळ्‌ ऒळि मूर्ति नॆडियाय्‌ अडियेन्‌ आरुयिरे!  
+तिलदं उलगुक्काय्‌ निन्ऱ तिरुवेंगडत्तु ऎम्पॆरुमाने!  
+कुल तॊल्‌ अडियेन्‌ उन पादं कूडुमाऱु कूऱाये
+
+प्रळयकालमुलो गॊप्प आत्रुततो समस्थ लोकालनु तनलो दाचुकुनेंदु साधनमुगा वाडिन दिव्य अदरमुलु / नोरु कलिगि उन्न ओ भगवानुडा!  अंतुलेनि कीर्तिप्रतिष्ठ, सहज स्वामित्वमु उन्न ओ भगवानुडा!  दिव्य शोभतो निंडिन दिव्य स्वरूपमु उन्नवाडा!  सौंदर्यमु मॊदलैन वाटितो नित्यमु प्रकाशिस्तू अपरिमितमैन कीर्ति उन्नवाडा! नाकु संपूर्ण प्राणाधारमैन प्राण वायुवा!  नुदिटिपैन  तिलक रूपमुलो मॊत्तमु प्रपंचानिके उर्द्वापुंड्रमुल रूपंगा नी स्वामित्वान्नि नाकु वॆल्लडिचेस्तू तिरुमललो निलुचॊनि उन्न ओ ना भगवानुडा! अति प्राचीन परंपर नुंडि वस्तुन्न ई दासुडिकि नी दिव्य पादालनु चेरुकुने मार्गान्नि अनुग्रहिंचुमु.
+</details>
 </details>
 </details>

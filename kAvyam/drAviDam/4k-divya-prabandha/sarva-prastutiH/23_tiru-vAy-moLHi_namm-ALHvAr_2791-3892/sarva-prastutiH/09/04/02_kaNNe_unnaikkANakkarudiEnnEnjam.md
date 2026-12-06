@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्णे उन्नैक्काणक्करुदिऎन्नॆञ्जम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०७ - ०२</summary>
 
 कण्णे उन्नैक्काणक्करुदिऎन्नॆञ्जम्  
@@ -164,5 +163,126 @@ For, to attain You, I am fully deteimined.
 \(ii\) The many thoughts pondered over by the Āḻvār’s mind are but the different ways or facets of God-enjoyment, as set out by Saint Rāmānuja in ‘Śrī Vaikuṇṭha Gadya”, in the string of Ślokas from ‘Kadhā ahaṃ’, up to ‘āsām vartayitvā’. The Alvar’s mind cries out and thus discharges the function of the tongue as well.
 
 \(iii\) True it is, that the Lord is not easily attainable even by Brahmā and other Celestials and sages of the eminence of Sanaka, Sanandana etc. And yet, the Āḻvār is intent upon gaining access to the Lord, who could certainly break all precedents and get within the Āḻvār’s reach, even as He had dowered on him, out of His spontaneous grace, perfect knowledge, shorn of doubt, despair, discrepancies and deviations.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains his and his heart’s desire.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNE – Oh my vision (being the one who helps me see)!  
+unnai – you (who are the means) only  
+kANa – to constantly see and enjoy  
+karudhi – considered
+
+(being more desirous than I)  
+en nenjam – my heart  
+eNNE koNda – in many ways  
+sindhaiyadhAy – desiring
+
+(due to the eagerness in seeing, eliminating the hurdles and serving)  
+iyambum – will cry out;  
+nAn – I (who am the owner of the senses)  
+viNNOr – for brahmA et al  
+munivarkku – for sanaka et al  
+enRum – always  
+kANbu ariyAyai – you who are difficult to be seen  
+naNNAdhu ozhiyEn – will not give up before attaining  
+enRu – being determined  
+azhaippan – will call out (due to the great eagerness).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my vision! My heart will cry out only considering to see you and enjoy you, desiring in many ways. I will call up being determined and say “I will not give up before attaining you, who are always difficult to be seen by brahmA et al and sanaka et al”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNNE* – Oh my vision!
+- *unnaik kANak karudhi* – To see you who are greatly enjoyable.  He is
+  planning to see his eyes
+  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is his vision\] with his \[external\] eyes. He says that the means
+  to see
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  the object that is seen are both emperumAn himself; it is said in
+  subhAlOpanisath “*chakshuScha dhrashtavyancha nArAyaNa:*” (both the
+  eyes and the object which is seen are nArAyaNa).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is of the
+  nature to attain emperumAn through himself. For AzhwAr, just as there
+  is a norm for the goal which is attained, there is a norm for the
+  means as well.
+- *en nenjam* – The heart of samsAris will be the cause for bondage and
+  will remain too eager in worldly pleasures; the heart of those who
+  were blessed with divine knowledge and devotion by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam
+  aruLinan*“, will say as in thiruvAimozhi 1.1.1 “*thozhudhezhu*”
+  (worship and rise).
+- *eNNE …* – Having countless desires; having many desires such as “I
+  should see, I should have sorrows of not seeing him, removed and I
+  should serve him”.
+- *ninRu iyambum* – Will constantly call out. It \[mind\] is assuming
+  the actions \[of soul\] upon itself. By “*kaNNE*“, it is established
+  that he is the means; by “*unnaik kANa*“, it is established that he is
+  the goal; by “*eNNE koNda*“, the practice of a qualified person who
+  thinks “I should attain the goal through the means”, is explained.
+- *viNNOr …* – Am I giving up thinking that this is the situation only
+  for my heart? Will I not attain you who are always difficult to be
+  seen for brahmA et al and sanaka et al? I am calling out thinking “I
+  will certainly attain him”. How is he thinking that he will certainly
+  attain him? I am calling out thinking “Since they are living in
+  distinguished abodes and are having their own abilities, there is a
+  possibility for delay in attaining him; but for those who have no
+  abilities, will there be any delay?”
+- *naNNAdhu ozhiyEn* – I cannot sustain myself if I don’t attain him. 
+  This is AyththAn’s explanation.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is revealing
+  his mahAviSvAsam (unflinching faith) in “*naNNAdhu ozhiyEn*“. Since
+  they \[brahmA et al\] are residing in distinguished abodes, they can
+  be rescued through a proper process \[such as bhakthi yOgam, which
+  will take a long time to fructify\]; unlike them, AzhwAr who is caught
+  in samsAram, should be rescued quickly. I am in the place which is apt
+  for rescue; I also desired to be rescued; he is the saviour; if he
+  protected me, he will be the beneficiary; this being the situation,
+  what is the reason \[for me to suffer here\]?
+</details>
 </details>
 </details>

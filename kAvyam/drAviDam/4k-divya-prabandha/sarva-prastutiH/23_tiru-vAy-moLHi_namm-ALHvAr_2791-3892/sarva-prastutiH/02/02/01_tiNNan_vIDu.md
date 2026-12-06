@@ -1,7 +1,6 @@
 +++
 title = "०१ तिण्णन् वीडु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९१२ - ०१</summary>
 
 तिण्णऩ्वीडु मुदल्मुऴुदुमाय्,  
@@ -221,5 +220,151 @@ Who at once ate up all the worlds, for their sustentation.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār affirms that Lord Kṛṣṇa who enthralled him by His innumerable auspicious traits, is the Supreme Lord of the whole Universe, the granter of Mokṣa, the final bliss. During the period of deluge, He did sustain all the worlds by keeping them within His stomach and this is referred to here, as His having eaten them up. This ‘eating up’ actually connotes that the Lord sustains the worlds and their contents within His stomach with the same relish as one has for food. The minor deities, Brahmā, Rudra and others, are also among those, so sustained by the Lord. Need it be specifically said that the one who sustains is superior to those sustained?
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+तिण्णऩ् वीटु मुतल् मुऴुतुमाय्  
+ऎण्णिऩ् मीतियऩ् ऎम्पॆरुमायऩ्  
+मण्णुम् विण्णुमॆल्लामुटऩुण्ट, नङ्  
+कण्णऩ् कण्णल्लतिलैयोर् कण्णे.  
+
+tiNNan vIDu mudal muzhudumAi eNNin mIdiyan emperumAyan maNNum viNNum ellAm uDan uNDa, nam kaNNan kaN alladu illai Or kaNNE.
+
+vIDu mudal muzhudumAi, eNNin mIdiyan emperumAyan, maNNum viNNum ellAm uDan uNDa nam kaNNan kaN alladu Or kaN illai; tiNNanE – Absolutely and without question, it can be declared that there is no Supreme Deity other than our Lord KaNNan, who gives the ultimate Goal of Salvation, who is beyond reach of anyone's thoughts, who swallowed all the three worlds at the time of praLaya to protect all from the great deluge, and who took incarnation amongst us all for us to see and enjoy.
+
+svAmi deshikan captures the gist of the current pAsuram as 'pUrNa aishvarya avatAram' - BhagavAn took His incarnation as KaNNan, a cowherd among the cowherds, with all His Glory intact - nam KaNNan kaN alladu illai Or kaNNE. The word 'kaN' in this pAsuram is explained as 'nirvAhakan' - There is no one other than our KaNNan who qualifies as the Supreme Deity. He is One who gave mokSham to dadhipANDan and the like, showed the whole Universe to YashodA inside His mouth, and showed His vishva rUpam in its entirety to arjunan. shrI PBA comments that this pAsuram indicates that BhagavAn who protected all beings, including all the other deities, at the time of praLaya by swallowing them all and keeping them in His stomach, can be the only one who can qualify as the Supreme Deity, and not any of these other deities who had to be protected by Him in His stomach and then brought out later - nam kaNNan kaN alladu illai Or kaNNE.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says krishNa is the controller of the universe.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says krishNa is the only controller of everyone.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says krishNa, who is filled with auspicious qualities and who is the one who protects everyone during annihilation, is the controller.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+First pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) briefly explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s supremacy, which is further elaborated in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiN – having strength  
+nal – unique  
+vIdu – mOksham  
+mudhal – etc  
+muzhudhumAy – being the controller for all results  
+eNNin mIdhiyan – having incomprehensible nature that is beyond our thoughts  
+emperumAn – master who lorded me (by showing such supremacy)  
+maNNum – earth  
+viNNum – higher regions  
+ellAm – without missing anything  
+udan – in single effort (without discrimination)  
+uNda – protecting them by keeping them in the stomach  
+nam kaNNan – the most simple [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the form of krishNa who gave himself to us  
+kaN – the controller of the entire creation  
+alladhu – other than him  
+Or – one  
+kaN – controlling entity  
+illai – does not exist
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the controller of all results/goals such as the strong, unique mOksham (liberation) etc., whose incomprehensible nature is beyond our thoughts, my master who lorded me (by showing such supremacy) , who protected all by keeping everyone/everything in his stomach during annihilation, is the same krishNa who appeared and presented himself to us. He is the supreme controller for the universe and there is no other controlling entity that exists. kaN means kaLaigaN – protection. thiNNan is also explained as thiNNam (niSchitham – certainty).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thiNNan vIdu mudhal muzhudhumAy* – thiNNan means thiNNam, i.e.,
+  dhrudam – firm. Firmness is an adjective to vIdu (mOksham) which is
+  nithya vibhUthi (paramapadham – spiritual realm). Firmness here
+  indicates the absence of birth/death, creation/annihilation cycles
+  which are due to karma – but changes do happen due to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  desire in paramapadham. Even if there is some destruction it is not to
+  be seen like that – it is only part of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  sport since there are no defects which are based on karma (puNyam and
+  pApam of individuals) as seen in samsAram (material realm). mudhal –
+  etc. So,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the master of nithya vibhUthi and leelA vibhUthi. *vIdu mudhal
+  muzhudhumAy* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is having the quality of granting different goals such as
+  aiSwaryam (worldly wealth), kaivalyam (self-realisation and enjoyment)
+  and mOksham (vIdu – liberation) (explaining this one quality is a
+  sample for his multifarious qualities).
+- *eNNin mIdhiyan* – one who is having innumerable auspicious qualities.
+  If the previous phrase is explained in the context of vibhUthi
+  (spiritual and material realms), this is explained in the context of
+  auspicious qualities. If the previous phrase is explained in the
+  context of auspicious qualities, this is explained in the context of
+  vibhUthi. If “*vIdu mudhal muzhudhumAy”* is only explained for that
+  single quality, *eNNin mIdhiyan* explains the previously unspoken
+  auspicious qualities of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  “eNNin mIdhiyan” means beyond count.
+- *emperumAn* – one who became my master by showing such greatness.
+- *maNNum viNNum ellAm* – Since kaNNan (krishNa) is the natural owner,
+  when the great annihilation covers earth, sky etc, he picks them all
+  up and places them carefully in his stomach and protects them all at
+  once.
+- *udan uNda* – Since he cannot sustain himself without protecting his
+  subjects, “*uNda*” (ate) is used. If he was simply protecting (like a
+  king), using the word “kAkkum” (protection) could have been
+  sufficient.
+- *nam kaNNan kaN* – Did krishNa consume the universe? Yes – krishNa
+  only. As said in periyAzhwAr thirumozhi 1.1.6 “‘angAndhida vaiymEzhum
+  kaNdAL’iRE yaSOdhai” (mother yaSOdhA saw the entire creation when
+  krishNa opened his month). So, krishNa is the protector for the entire
+  creation. This is established in well known source of mahAbhAratham
+  bhIshma parvam “*krishNa Eva hi lOkAnAmuthpaththirap chApyaya: \|
+  krishNasya hi kruthE …*” (It is well known that all creation is done
+  by krikshNa, annihilation is also done by krishNa and the existence of
+  everything is for krishNa).
+- *alladhu illai Or kaNNE* – “*Or kaN*” (one \[unique\] protection) – if
+  we try to explain this in any other manner (that someone else is
+  protector) it will not make any sense, like the eyes in the peacock
+  feathers (which don’t see). \[for example, we see some other
+  controllers like brahmA et al, in this world\]. For those who see mAl
+  (SrIman nArAyaNan) as protector, others will be seen as dependents
+  only.  This is thiNNam – dhrudam – certain. Like it is said in
+  ithihAsams/purANams “*sathyam sathyam punas sathyam …*” (I declare the
+  truth again and again).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) declares
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  supremacy positively in “*nam kaNNan kaN*” and rejects others’
+  supremacy in “*alladhu illai*“.
+</details>
 </details>
 </details>

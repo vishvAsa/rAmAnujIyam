@@ -1,7 +1,6 @@
 +++
 title = "०६ उऩ्ऩैच् चिन्दै सॆय्दु सॆय्दु उऩ् नॆडु मा मॊऴि इसै पाडि आडि ऎऩ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६१ - ०६</summary>
 
 उऩ्ऩैच् चिन्दै सॆय्दु सॆय्दु उऩ् नॆडु मा मॊऴि इसै पाडि आडि ऎऩ्  
@@ -190,5 +189,132 @@ Lord: Oh, Āḻvār! is there anything more 1 can do for you?
 Āḻvār: Sire! what is there I haven’t got from you? My age-long sins have been rooted out, with a mind solely rivetted in you, I go on singing your great glory and dance in ecstasy. What more do I need?
 
 The Lord is more keen to reward people than to punish them. Even if one’s praise of Him is only lip-deep, the Lord generously takes it at its face value, without probing deeper and exposing the hollowness. His omniscience and omnipotence notwithstanding. On the other hand, when one throws affront at Him, He does not straightaway punish without probing whether the offence was really meant or only casual. That is why Lord Narasiṅka explored Hiraṇya kaśipu, limb by limb, joint by joint, whether there was in him any love lurking for Him anywhere inside the demon. Unfortunately, there was none and the demon had to be vanquished.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully asked [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “What more shall I do for you?” AzhwAr replies “Have I not acquired anything? I have acquired everything”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that by acquiring this servitude towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), all his desires are fulfilled.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being someone who would appear instantaneously on the request/vow of his devotee, do I have anything to do?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unnai – you (who are apt lord and helper)  
+sindhaiyinAl – by his heart/mind  
+igazhndha – ignored/insulted  
+iraNiyan – hiraNyakaSipu’s  
+agal – wide, spacious  
+mArvam – chest  
+kINda – one who effortlessly tore  
+en – my (who is the best example for wanting hurdles to be removed)  
+munnai – superceded (his devotee prahlAdha’s thoughts)  
+kOLariyE – Oh one who appeared as narasimha (half-lion half-man incarnation)!  
+unnai – you (who are helper of the needy, apt and sweet)  
+sindhai seydhu seydhu – constantly meditating upon  
+nedu – (out of such devotion) great  
+un – words that highlight your qualities  
+mozhi – thiruvAimozhi  
+mA – having greatness (matching it)  
+isai – with music  
+pAdi – singing  
+Adi – dancing (to the tunes of the singing)
+
+due to the joy acquired for all three senses (mind, speech and body),  
+en – my  
+munnaith thIvinaigaL – sins accumulated since time immemorial
+
+as said in chAndhOgya upanishath “*nOpajanam smaran*” (AthmA will not contemplate about the material realm)  
+yAn – I  
+muzhu vErarindhanan – eliminated completely from the root (once nature of self is realised as completely dependent on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), as the joy is for the AthmA, elimination of hurdles can also be attributed to self)  
+enakku – for me  
+mudiyAdhadhu – impossible  
+en – what is there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh you (who are apt lord and helper) who superceded your devotee prahlAdha’s thought and appeared as narasimha, effortlessly tore the wide chest of hiraNyakaSipu who insulted you with his heart! By constantly meditating upon your great qualities, (out of such devotion) I started singing the great thiruvAimozhi  which has the words which highlight your greatness with matching great music and dancing; by thus engaging all my three senses (mind – meditating, speech – singing, body – dancing), my sins which have been accumulated since time immemorial were eliminated completely from the root. For such me, what is impossible to achieve?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *unnaich chindhai seydhu seydhu* – meditating upon you without any
+  break due to your sweet nature
+- *unnai* – you, who iare enjoyable and apt \[master\] for me
+- *sindhai seydhu seydhu* – Instead of meditating upon you as a matter
+  of following orders in bruhadhAraNyaka upanishath
+  “*nidhidhyAsithavya:*“, I am constantly meditating upon you due to
+  your sweetness.
+- *un nedu mA mozhi isai* – greatness (indicated by nedu and mA) is
+  adjective to mozhi (pAsuram) and isai (tune) respectively. Greatness
+  of the poem and the tune are explained here. Singing the pAsuram where
+  the words and tune are boundless and such tune/words make one dance.
+- *en* … – I eliminated all my accumulated sins without any trace.
+  *muzhu vEr* – down to the root. It is also explained as eliminating
+  even along with the side roots (which grew along).
+- *arindhanan yAn* – though,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  eliminates those sins, since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is the
+  enjoyer of the result, he says he himself removed the hurdles too.
+- *unnai* … – Oh you who helped long ago!
+- *unnaich chindhaiyinAl igazhndha* – hiraNyakaSipu did not insult
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with words alone – deep down his heart, he insulted
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  From this, it can be understood that – to give up on someone,
+  emperumAn sees if they commit mistake from deep tinside heir heart;
+  but to pursue someone, he just looks for them even pretending as
+  friends.
+- *iraNiyan agal mArvam kINda* – Since the well-fed body of
+  hiraNyakaSipu is no match for narasimha’s nails, he effortlessly tore
+  hiraNya’s chest.
+- *en munnaik kOLariyE* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  incarnation as narasimha is to help him specifically. kOL – pride,
+  radiance. As said in narasimha dhyAna SlOkam “*mahAvishNum*“, it
+  indicates pride; as said in the same SlOkam “*jvalantham*“, it
+  indicates radiance. When one does not consider a favour done to
+  emperumAn’s devotees as something that was done to themselves, there
+  is no bhagavath sambandham (relationship with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+- *mudiyAdhadhu en enakkE* – When you are readily appearing to fulfil
+  the vow of your devotee, what is impossible for me? \[nothing is
+  impossible\].
+</details>
 </details>
 </details>

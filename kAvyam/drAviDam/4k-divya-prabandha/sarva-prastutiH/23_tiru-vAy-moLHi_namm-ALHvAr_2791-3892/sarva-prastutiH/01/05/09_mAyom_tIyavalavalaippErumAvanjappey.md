@@ -1,7 +1,6 @@
 +++
 title = "०९ मायोम् तीयवलवलैप्पॆरुमावञ्जप्पेय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८४३ - ०९</summary>
 
 मायोम् तीय अलवलैप्  
@@ -273,5 +272,130 @@ If asked, ‘who was great personality, who sucked the poisonous milk as it were
 Here is the continuation of the dialogue referred to in the preceding stanza. The Āḻvār observed that unlike the palatable butter, mixing with him, a terrible sinner, will be bitter like poison. But the Lord had a ready reply for this also. He pointed out that even the milk of the poisonous breast of Pūtaṉā, the evil-minded imposter of a mother, was sucked by Him, with great relish, as if it were nectar. So saying. He pounced upon the Āḻvār and got hold of him. The Āḻvār also responded by avowing that he will never again part from Him. The line in this song narrating that the Lord, typical of a tender babe, relished the poisonous milk tendered by Pūtaṉā like nectar, follows the text of ‘Harivaṃśa [Harivaṃśam]’.[^sm_01_05_1]
 
 [^sm_01_05_1]:  ‘sthanyaṃ tat viṣa sammiśraṃ rasyamāsīth jagad guro’.
+</details>
+
+<details><summary>Krishnamachari (en) (यान्त्रिक-पाठः)</summary>
+
+[[P163]] मायोम् तीय अलवलैप् पॆरुमा वञ्चप् पेय्वीय  
+तूय कुऴवियाय् विटप्पाल् अमुता अमुतु चॆय्तिट्ट  
+मायऩ्, वाऩोर् तऩित्तलैवऩ् मलराळ् मैन्तऩ् ऎव्वुयिर्क्कुम्  
+तायोऩ् तम्माऩ् ऎऩ्ऩम्माऩ् अम्मा मुमूर्त्तियैच् चार्न्ते.  
+
+mAyOm tIya alavalai peru mA-va'njap pEi vIya tUya kuzhaviyAi viDap pAl amudA amudu SeidiTTa mAyan, vAnOr tAnOr tanit-talaivan malarAL maindan evvuyirkkum tAyOn tammAn en-ammAn am-mA mUrtiyai SArndE.
+
+tUya kuzhaviyAi, tIya avalai peru mA-va'njap pEi vIya viDam pAl amudA amudu SeidiTTa mAyan, vAnOr tanit-talaivan, malarAL maindan, evvuyirkkum tAyOn, tammAn, en ammAn, am-mA mUrtiyai SArndu mAyOm – As an innocent child, with Your inscrutable wonders that drowned the deceitful action of the evil demoness in the form of pUtanA, You sucked the poison from her breasts and drank it, enjoying it as if it was nectar; You are the Lord of all the gods; You are the Eternal Person and the Consort of MahA Lakshmi; You are the Sustainer of all like their Mother; You are One with no Master above You; You are my own Lord; Having resorted to You, I will never again be separated from You.
+
+svAmi DeSikan captures the gist of this pASuram through the words "Slishyan nASa vyapohAt" – Because He drives away (vyapoha – driving away, expelling) the difficulties of those who resort to Him (Slish – to embrace) - 'ammA mUrtiyaic SArndE mAyOm' - The same truth is echoed by Sage vyAsa in SrI VishNu sahasra nAmam from the mahA bhArata - 'na te yAnti parAbhavam, na te yAnti parAbhavam' – 'Never do they meet with any disrespect, Never do they meet with any disrespect'.
+
+[[P164]] How does He remove the difficulties? - by converting the viDam to amudam (viDap pAl amudA amudu SeidiTTa mAyan) – He converts even the worst poison into the best of nectars. If we perform our actions with Him alone in mind, and if we dedicate the results of all our actions to Him, then the 'difficulties' will not be felt as difficulties at all. One is reminded about PrahlAda caritram – when hiranyakaSipu subjected the young child PrahlAda to untold difficulties including having him be bitten by the most poisonous snakes, rolling him down steep mountains, throwing him into the deep ocean, etc., the great devotee PrahlAda could only think of the poison as NArAyaNa, the steep mountain as NArAyaNa, etc., and thus not the slightest harm came to him. A few very fundamental points are worth noting in this pASuram. AzhvAr refers to the 'mUrti' of emperumAn – BhagavAn's divine tirumEni. This refutes the position of some philosophies that claim that the Supreme Being does not have a tirumEni at all, and that Brahman is only pure divine Bliss with no attributes etc. AzhvAr also describes Lord VishNu here as the Supreme Lord – as he does in all the other 1101 pASuram-s - malarAL maindan vAnor tanit talaivan. So there is no ambiguity on who the Supreme Deity is in AzhvAr's view, and also there is no ambiguity on whose Feet we have to resort to in order to be redeemed – so that we don't suffer a wasted life - mAyOm. The implication is that by resorting to any other devatA, we will be in the category of mAyvOm – we will die having wasted one precious birth. Thus, the anya devatA worship should be avoided at all costs for those who want to be redeemed – the mumukshu-s.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIya – having ill-intentions  
+alavalai – one who is a constant chatter  
+peru – beyond measurement  
+mA – big  
+vanjam – deceitful  
+pEy – devil  
+vIya – to finish her  
+thUya – unblemished  
+kuzhviyAy – being a child  
+vidappAl – poisonous milk  
+amudhA – accepting it as nectar  
+amudhu seydhitta – ate  
+mAyan – one with amazing nature  
+vAnOr – for the nithyasUris  
+thanith thalaivan – singular controller  
+malarAL – to SrI mahAlakshmi who resides in the lotus flower  
+maindhan – one who has most enjoyable youth  
+evvuyirkkum – for all [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s  
+thAyOn – having motherly affection  
+thammAn – being the controller of himself  
+en ammAn – my master who is not letting me leave him  
+ammA mUrththiyai – one who has that distinct and beautiful form  
+sArnthu – approached  
+mAyOm – cannot finish both [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and myself. If not separated, both [perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) can sustain themselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has an amazing nature where he being a pure hearted child, accepted  the poisonous milk of the devil pUthanA (who was having ill-intentions, who was constantly chattering, who was having immeasurable deceitfulness) as nectar to kill her. He is the singular controller of nithyasUris (eternally liberated), who has the enjoyable youth for SrI mahAlakshmi’s pleasure, who has motherly affection towards all beings and who is my master (for not failing me). I approached such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinct and great form, so both he and I can sustain ourselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAyOm* – Since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state is
+  “separation means death”, AzhwAr says we will not leave and die. Here
+  “we” (plural) indicates AzhwAr and his friends/relatives/dependents.
+  It can also refer to AzhwAr and
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  both of whom cannot bear the separation.
+- *thIya alavalaip perumA vanjap pEy vIya* – As explained in hari vamsam
+  53 “*sthanyam thadhvishasammisram rasyamAsIjjagadhgurO:*” (For the one
+  who killed pUthanA to save the universe and thus was called universal
+  preceptor (krishNa), the poisonous breast milk became nectar) –
+  pUthanA who came to kill krishNa, the root cause of everything (if
+  krishNa is killed the whole universe will cease to exist), who was
+  saying sweet words like yasOdhA – she disguised as yasOdhA with
+  ill-intentions and even made
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is svathassarvagya (naturally fully knowledegable) himself wonder
+  if she was yasOdhA herself.
+- *thUya kuzhaviyAy* – Even though he has all the wealth and opulence,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  behaved like an innocent child.
+
+But if he is an innocent child, why was not he killed by the poison?
+
+- *vidappAlamudhA* – The poison became nectarean to him – but his birth
+  itself causes destruction to the asuras.
+- *mAyan* – He is so amazing that he converts poison to nectar, protects
+  himself, thus protecting all of us (if he died, we also would have
+  died). Since pUthaNa was offering the poisonous milk purely for
+  krishNa (not for herself and not for others), it became nectar – since
+  anything that was offered exclusively to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  he will accept that happily.
+
+Who was the one who changed pUthanA’s poison to nectar?
+
+- *vAnOr thanith thalaivan* – The exclusive leader of ayarvaRum
+  amarargaL (nithyasUris)
+- *malarAL maindhan* – the divine couple who is served by nithyasUris as
+  explained in thiruvAimozhi 8.1.4 “d*hEvimArAvAr thirumagaL bhUmi Eva
+  maRRamarar AtcheyvAr*” (nithyasUris serve
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  with his divine consorts as ordered by them). maindhan indicates one
+  who is suitable for SrI mahAlakshmi. Due to his connection with her,
+  he is eternally youthful.
+- *evvuyirkkum thAyOn* – One who has motherly affection towards all
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s.
+- *thammAn* –
+  [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+- *ennammAn* – One who ensured that I did not leave him and give up my
+  life. Keeping me in a higher position than nithyasUris and all other
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  and giving me special blessings.
+- *am mA mUrththiyaich chArndhE* – surrendering unto such great
+  personality who has a distinctly beautiful form and thus be protected.
+</details>
 </details>
 </details>

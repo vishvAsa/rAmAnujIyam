@@ -1,7 +1,6 @@
 +++
 title = "११ कूमदल्वरुदल्शॆय्दिडायॆन्रु कुरैकडल्कडैन्दवन्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९४ - ११</summary>
 
 कूमदल्वरुदल्शॆय्दिडायॆन्रु कुरैकडल्कडैन्दवन्तन्नै  
@@ -204,5 +203,118 @@ Who once did all the three worlds span.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord, who exerted Himself a lot to meet the aspiration of the self-centred Devas and got them ambrosia from the depths of the Milk-ocean, will certainly fulfil the wishes of the selfless devotees like the Āḻvār. The chanters of this decad will also be capacitated to enshrine the Lord’s pair of feet in their hearts and meditate on them, without intermission.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this decad will perpetually enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(for dhEvas who are prayOjanAntharaparas (seek benefits other than kainkaryam))  
+kurai – having great noise  
+kadal – ocean  
+kadaindhavan thannai – savrvESvara who churned  
+kUvudhal – inviting me there  
+varudhal – coming (to where I am)  
+seydhidAy – do it  
+enRu – desired in this manner  
+mEvi – acquiring his acceptance
+
+(due to that)  
+nangu – well  
+amarndha – one who sustained  
+viyan – abundant  
+punal – having water  
+porunal – having divine porunal (thAmirabharaNi) river  
+vazhudhinAdan – leader of thiruvazhudhinAdu (AzhwArthirunagari and surroundings)  
+satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+nA iyal – activity of the tongue  
+pAdal AyiraththuLLum – in thousand pAsurams  
+Or – distinguished  
+ivaiyum paththum – this decad also  
+vallArgaL – experts  
+mUnRu ulagam – three worlds  
+aLandhAn – sarvESvaran, who measured  
+adi – divine feet  
+iNai – both  
+Ovudhal – ending  
+inRi – without  
+uLLaththu – in heart  
+OrvAr – will get to enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said to sarvESvara who churned the very noisy ocean “invite me there or come here”, desired to acquire his acceptance and sustained himself; he is the leader of thiruvazhudhinAdu (AzhwArthirunagari and surroundings) which has divine porunal/thAmirabharaNi river with abundance of water; those who are experts in this decad among the thousand pAsurams which are the result of the activity of such AzhwAr’s tongue, will get to endlessly enjoy in their heart, both the divine feet of sarvESvara who measured the three worlds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kUvudhal …* – AzhwAr said “*kurai kadal kadaindhavan thannai kUvudhal
+  varudhal seydhidAy*” (the one who churned the noisy ocean should
+  invite me there or arrive here). Either in proper manner or in
+  improper manner, the end result is to see him only.
+- *kurai kadal …* – He desired for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  undertook the trouble himself to churn the ocean and give the nectar
+  to those who did not have such desire.
+- *mEvi nangu amarndha* – Due to thinking about such nature of
+  emperumAn, AzhwAr remained firmly.
+- *viyan …* – AzhwAr, the leader of thirvazhudhinAdu which has
+  thirupporunal with amazing water.
+- *nA iyal pAdal* – AzhwAr spoke \[spontaneously\] without the help of
+  his mind.
+- *Ovudhal …* – One who got to perpetually enjoy the divine feet of the
+  one who is easily approachable by his devotees. All along, as AzhwAr
+  was saying to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  “You should mercifully glance with your divine eyes, you should
+  mercifully place your divine feet on my head; I should see the
+  merciful sitting posture of your highness; I should see the
+  togetherness of your consorts and your highness; I should see you walk
+  around; I should see your gentle smile” and desiring for them without
+  getting those desires fulfilled, it appears that, this longing desire
+  is the goal; even for those who recited this decad, this longing
+  desire will continue all along – says AzhwAr as said in jithanthE
+  sthOthram “*yadhinASam navindhEtha thAvadhAsmi kruthIsadhA*” (I will
+  remain satisfied forever, if my heart which is placed on you remains
+  the same forever).
+</details>
 </details>
 </details>

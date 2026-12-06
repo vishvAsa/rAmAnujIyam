@@ -1,7 +1,6 @@
 +++
 title = "०८ इडैयिल्लैयान् वळर्त्तकिळिगाळ्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८१ - ०८</summary>
 
 इडैयिल्लैयान् वळर्त्तकिळिगाळ्\! पूवैगळ्गाळ्\! कुयिल्गाळ्\! मयिल्गाळ्\!  
@@ -189,5 +188,117 @@ Of attachment unto things in the domain outside.
 \(ii\) The pets were reared up by the Nāyakī merely as ancillary to her God-enjoyment, by way of heightening the enjoyment and now, in her present state of separation from her beloved Lord, all these birds are of no avail and the Nāyakī doesn’t hesitate to sever her connection with these unwanted pets, in the same way as she stands apart from her mates and the elders who tempt her the wrong way. A doubt might, however, arise, at this stage, how these birds, which are said to denote the great preceptors (Ācāryas), as elucidated earlier, could at all be discarded notwithstanding their exalted position as the sure Guides to Heaven. As a matter of fact, in Saint Rāmānuja’s swan-song, ‘Śaraṇāgati gadya’, he specifically includes even the preceptors in the category of persons, dear and near, excluded by him, ‘Gurūn santyajya’. The idea behind this is that one’s parents, wife, sons, relations, friends and preceptor, loved and adored, as belonging to the Lord, have also to be eschewed, if they turned out to be inimical to God-enjoyment. Vide also aphorism 153 of ‘Ācārya Hṛdayam
 
 \(iii\) The Lord having forsaken the Nāyakī after His erstwhile union with her, He has simultaneously deprived her of her fair complexion, bangles, mind and all, which He has taken with Him to the yonder Heaven, thinking that it is much beyond the Nāyakī’s reach. But the Nāyakī is well aware that the Heaven is not that remote and unattainable, being, as a matter of fact, the destined Land, the ultimate destination of every one, which the Supersensitive Lord shall, however, make available only when the earthly desires and sensual pleasures are given up in toto and one loves Him exclusively. Mount Añcaṉam, mentioned in this song, is Mount Tiruvēṅkaṭam. This holy centre and the Milk-ocean are held on a par with Heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) highlights her detachment towards her playmates such as parrot, mynah etc.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will not be easily approachable for anyone other than those who are fully detached, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) after previously highlighting her detachment towards her relatives, is now speaking about her detachment towards her toys such as parrot, mynah etc.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAn – I  
+vaLarththa – raised  
+kiLigAL – oh parrots!  
+pUvaigaLgAL – Oh mynahs!  
+kuyilgAL – Oh cuckoos!  
+mayilgAL – Oh peacocks!
+
+(for you, near me)  
+idai – space/posture  
+illai – not there;  
+nammudaiya – our  
+mAmaiyum – complexion  
+sangum – bangles  
+nenjam – heart  
+onRum – a  
+ozhiya – to remain  
+ottAdhu – to not fit  
+koNdAn – one who captured  
+adaiyum – being present in the unreachable  
+vaigundhamum – paramapadham  
+pARkadalum – thiruppARkadal (milk ocean)  
+anjana veRpum – thirumalai (thiruvEngadam)  
+avai – those desirable, apt abodes  
+naNiya – there is no shortcoming in reaching and enjoying;  
+pAsangaL – worldly attachments (in other aspects)  
+kadaiyaRa – with the trace  
+vitta – leaving  
+pinnnai – after  
+anRi – otherwise  
+avan – the apt lord  
+avai – those enjoyable abodes  
+kAN kodAn – will not show us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh parrots who were raised by me! Oh mynahs! Oh cuckoos! Oh peacocks! There is no space for you near me! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who captured our complexion, bangles and heart to not fit with us and remain here, is present in the unreachable paramapadham, thiruppARkadal and thirumalai; there is no shortcoming in reaching and enjoying him in those desirable, apt abodes; if we don’t leave the worldly attachments without a trace, he, the apt lord, won’t show us those enjoyable abodes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)**
+
+- *idai illai* – You have no space with me.
+- *yAn vaLarththa kiLigAL* – Showing your familiarity with me, you are
+  trying to get close to me.
+- *pUvaigaL …* – These birds etc which were desirable for her
+  previously, will become part of his playmates as well; yet, she became
+  detached from all of them as well.
+- *udaiya …* – She is highlighting the reason for her detachment towards
+  everything else; he captured everything from us without leaving a
+  trace, both external aspects such as complexion, bangles and internal
+  aspects such as heart.
+- *adaiyum vaigundhamum* – paramapadham which is the abode he reaches.
+  She is saying “having captured everything from me, he is reaching the
+  abode which is unreachable for us and is celebrating his victory
+  there”.
+- *pARkadalum* – thiruppARkadal (kshIrAbdhi, the milk ocean) which is
+  \[relatively\] closer to such paramapadham.
+- *anjana veRpum* – thirumalai is also said to be comparable to
+  paramapadham.
+- *avai naNiya* – I have attained the desirable abodes.
+
+When asked “What stops you from enjoying it?” She responds “He is very possessive; when one has attachment towards other aspects as well, he will not grant his enjoyment”.
+
+- *kadai* … – Unless one’s worldly attachments are completely given up
+  without the trace, he will not manifest the enjoyable abodes.
+  Previously she gave up *prApaka AbhAsangaL* (false means) by saying
+  “*vaNangum ARu aRiyEn*“; he she is giving up *prApya AbhAsangaL*
+  (false goals).
+</details>
 </details>
 </details>

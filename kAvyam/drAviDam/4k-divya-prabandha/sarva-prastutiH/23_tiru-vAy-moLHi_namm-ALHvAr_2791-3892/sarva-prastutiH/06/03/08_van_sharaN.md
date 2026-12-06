@@ -1,7 +1,6 @@
 +++
 title = "०८ वन् शरण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७२ - ०८</summary>
 
 वऩ्सरण् सुरर्क्काय्  
@@ -172,5 +171,107 @@ And shelters the devout and leaves others in scorching heat.
 प्र॥ शुर‌ु - (अनुकूलराद देवतॆगळिगॆ, र्व(वल्) शरण्- प्रलवाद रक्षकवस्तुवागि, आम्म्-आगि, अशुरर् कु (प्रतिकूलराद) असुररिगॆ, वॆन- क्रूरवाद, कूमुम् आय्- मृत्युवागियू, उलकम्-अन्नह जनरन्नु, र्तशरण् निल् की - तन्न पादच्छायॆ यल्लि, वैत्तु व-(आश्रितरन्नु इट्टु कॊण्डू, वैयादु (अनाश्रित रन्नु इडदॆ, आ-इरुववनागि, तिरुविण्णकर्- श्रीदिव्य पुरियल्लि, शेर्-सेरिवासमाडुत्तिरुव, पिरा-स्वामियाद, ऎङ्कर्ण्ण-नन्न श्रीकृष्णनागि, ऎन्नॆ आळुडै-नन्नन्नु दासनागिमाडिकॊण्ड, ऎन्नप्पने नन्न स्वामिये, ऎशरण्-ननगॆ शरण्यनु.
 
 ता॥ देवतॆगळिगॆ शरण्यवागियू असुररिगॆ मृत्युवागियू, आश्रितरन्नु तन्न पादच्छायॆयल्लि इट्टु अनाश्रितरन्नु इडदॆ श्रीदिव्य पुरियल्लि वासमाडुत्तिरुव स्वामियाद नन्न श्री कृष्णरूपियाद भगवने नन्नन्नु दासनागि माडिकॊण्डिरुव नन्न शरण्यनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “thiruviNNagar emperumAn is not just my refuge but everything”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “krishNa, who is sarvESvaran and \[yet\] humble towards his devotees, who has certain aspects for both favourable and unfavourable ones, is the distinguished refuge for me”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+surarkku – for the dhEvas (celestial beings) who are favourable  
+van – indestructible  
+saraN – refuge  
+Ay – being  
+asurarkku – for the asuras (demoniac) who are unfavourable  
+vem – cruel  
+kURRamum – mruthyu (death)  
+Ay – being  
+ulagam – worldly humans who are classified in this manner  
+than – his  
+saraN nizhal kIzh – in the shadow of his divine feet  
+vaiththum – placing  
+vaiyAdhum – not placing  
+Ay – being  
+then thisaikku – for the southern direction  
+saraN – refuge  
+thiruviNNagar – in thiruviNNagar  
+sErndha – descended  
+pirAn – being sarvESvaran  
+en – to accept me  
+kaNNan – as krishNa  
+ennai – me  
+AL udai – accepting my service  
+ennappan – my lord
+
+(in all manners)  
+en – for me  
+saraN – natural refuge
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is the indestructible refuge for dhEvas and cruel death for asuras; he is placing and not placing the worldly humans who are classified in this manner, in the shadow of his divine feet; such sarvESvaran, who has descended into thiruviNNagar which is the refuge for the southern direction, accepted me as krishNa and accepted my service as my lord; he is the natural refuge for me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *van saraN surarkku Ay* – Being the strong protector for dhEvas, by
+  himself accepting the arrows shot at them.
+- *asurarkku vem kURRamum Ay –* For the demoniac people, he is the cruel
+  death personified as said in “*anthakan thaNNIr*” (yama (deity for
+  death) is cool, implying that he is more cruel than death itself).
+- *than saraN* … – Having the favourable ones such as arjuna et al in
+  the shadow of his divine feet, and pushing away the unfavourable ones
+  such as dhuryOdhana et al, though they have the same relationship with
+  him.
+- *then saraN thisaikku* – As said in SrI rAmAyaNam AraNya kANdam 11.82
+  “*dhakshiNA dhik kruthAyEna SaraNyA puNya karmaNA*” (The southern
+  direction which was made as a \[sacred\] abode, by that sage agasthya
+  who has an auspicious/virtuous history), the benefactor who descended
+  to thiruviNNagar, which is considered as the refuge for the southern
+  direction.
+- *en saraN* – my refuge.
+- en kaNNan – krishNa who is humble towards me.
+- *ennai AL udai* – one who is naturally qualified to accept my service
+- *en appan* – my benefactor.
+
+ulagam (world) indicates “the elders and the learned persons” who live there.
+</details>
 </details>
 </details>

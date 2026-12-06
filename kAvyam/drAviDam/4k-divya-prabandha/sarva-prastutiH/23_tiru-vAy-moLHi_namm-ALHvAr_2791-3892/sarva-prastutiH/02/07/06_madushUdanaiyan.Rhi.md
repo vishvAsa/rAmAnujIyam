@@ -1,7 +1,6 @@
 +++
 title = "०६ मदुशूदनैयन्ऱि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९७२ - ०६</summary>
 
 मदुसूदऩैयऩ्ऱिमऱ्ऱिलेऩॆऩ् ऱॆत्तालुम्गरुममिऩ्ऱि,  
@@ -210,5 +209,137 @@ Who took births alongside, to set me right, down the ages.
 The Āḻvār has passed through a staggering cycle of births. The Lord also incarnated every time, in order to get hold of the Āḻvār, but only now He could get hold of him and bring him up to the required standard. A pertinent question is asked at this stage as to why the Omnipotent Lord should not have grabbed at the Āḻvār straightaway if He was so keen on getting at him, instead of following such a tedious and time-absorbing process. No doubt, the Lord could have adopted the short-cut, suggested above, in His unbridled independence, for there is none to question Him. But an unreserved and unqualified amnesty would result in wholesale emancipation, *en masse*, which would cut across the very foundation of the Śāstras. The Lord is, therefore, on the look-out for some pretext or the other to reclaim the Subject through His extra-liberal standards. With this object, He also incarnated every time the Āḻvār was born but failed in His mission all along. Now, at long last, He has succeeded.
 
 We can take it that this song reveals either the Lord’s extreme grace or the Āḻvār’s extreme humility.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) out of his compassion worked hard, for a long time, to develop my devotion towards him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s binding to his compassion which is the trigger for the favours done by him, which caused him this great splendour.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+madhusUdhanai anRi – Other than madhusUdhanan (who removed my obstacles)  
+maRRu – any other goal  
+ilEn – I don’t have  
+enRu – saying thus  
+eththAlum – with anything  
+karumam – expectation for a result  
+inRi – not having  
+thudhi – in the form of sthOthram (praises)  
+sUzhndha – covering (his countless qualities)  
+pAdalgaLai – songs  
+ninRu – staying firm (without attachment for ulterior motives)  
+pAdi – sing  
+Adi – dance  
+Uzhi Uzhi thoRum – kalpa (a day of brahmA) after kalpa  
+enaiththu – many  
+Or – unique/distinct  
+piRappum – in births  
+edhir – to be friendly with me  
+sUzhal pukku – appearing with tricks  
+enakkE – exclusively for me  
+aruLgaL – favours (from initial merciful blessing to total devotion towards him)  
+seyya – to do  
+enakku – for me  
+El – position himself  
+ammAn – being my lord  
+thirivikkiramanai – thrivikrama  
+vidhi – mercy in the form of unavoidable destiny  
+sUzhndhadhu – wrapped
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Saying “I don’t have any goal other than madhusUdhanan (who removed my obstacles)” without any expectation for any results, I sing and dance covering his countless qualities in the form of sthOthrams (praises); to transform me to such state, he took many many distinct/unique births in kalpa (day of brahmA) after kalpa, assuming different forms to do different tricks to become friendly with me; such lord thrivikrama of mine who positioned himself to favour me exclusively, became overwhelmed/wrapped with mercy in the form of unavoidable destiny.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *madhusUdhanai anRi maRRu ilEn enRu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state is
+  such that he will not have anyone, other than the one who has the
+  quality of eliminating the hurdles, as his refuge.
+
+What is the difference between us who say the same thing when our mind is in sathva guNam (goodness) and AhwAr?
+
+- *eththAlum karumam inRi* – His actions would be in line with his
+  words. He would discard fake-goals and fake-means and would consider
+  that anything other than \[emperumAn\] himself is of no use to him.
+- *thudhi sUzhndha* … –  two explanations – songs in the form of
+  praises; songs which will consume his qualities which are to be
+  praised. He made me such that I sing his glories kalpa after kalpa.
+- *ninRu* – Instead of looking for favours in return as said in yajur
+  vEdham 1.8 “*dhEhimE …*” (you give me something and I will give you
+  something back) and leaving you, staying firmly.
+
+When asked “what is the reason for his favours?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “*vidhi sUzhndhadhAl*” (because he was wrapped with compassion):
+
+- *edhir sUzhal pukku* – When someone tries to catch a person, he would
+  come from the opposite direction; similarly, whenever
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) took birth
+  in this material realm,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too
+  appeared to catch him. AzhwAr was born due to his karma
+  (virtues/vices) and emperumAn was born due to his compassion. *sUzhal*
+  also means avathAram (incarnation). AzhwAr says “*enaiththOr piRappum
+  edhir sUzhal pukku enakkE aruLgaL seyya vidhi sUzhndhadhAl*” (all
+  these births of emperumAn while I was born is due to his being wrapped
+  in compassion and wanting to shower his mercy on me). vidhi means
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  krupA (mercy). Why is bhagavAn’s krupA said as vidhi (destiny)? This
+  is because he cannot avoid showing his compassion (he is bound by it);
+  like we cannot fulfil all our desires freely due to our karma, he too
+  cannot fulfil his desires due to his own compassion; SrI rAmAyaNam
+  sundhara kANdam 38.34 “*… vadhArhamapi kAkuthstha: krupayA
+  parypAlayath \|\|*” (SrI rAma who is a descendant of kakuthstha, saved
+  kAkAsura due to compassion) – their heritage is such that they will
+  protect others even at the cost of harming themselves. He even avoided
+  killing kAkAsura who was worthy to be killed \[Here it is explained
+  that though he wanted to kill kAkAsura (indhra’s demoniac son who
+  assumed the form of a crow) for hurting sIthA pirAtti, he was
+  overwhelmed with compassion and ended up forgiving kAkAsura\].
+- *enakkEl …* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  being
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  (lord of all), took birth as a dwarf, measured the worlds in three
+  feet and placed all the worlds under his lotus feet and mingled with
+  everyone; that act of simplicity looks like supremacy when compared to
+  his being wrapped with compassion to accept me.
+</details>
 </details>
 </details>
