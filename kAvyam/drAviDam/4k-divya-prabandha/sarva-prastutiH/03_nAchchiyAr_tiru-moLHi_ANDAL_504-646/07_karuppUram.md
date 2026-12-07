@@ -2,7 +2,301 @@
 title = "०७ करुप्पूरम् नाऱुमो"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+The eminence of ANdAL is greater than that of sIthAp pirAtti. sIthAp pirAtti had to ask a monkey, a species she had not known, as in SrI rAmAyaNam sundhara kANdam 35-4 “*kIdhruSam thasya samsthAnam rUpa rAmasya kIdhruSam* l *katham Uru katham bAhu lakshmaNasya cha Samsa mE* ll” (How is that SrI rAm’s physique? How is his divine form? How are his thighs? How would be the arms? In the same way, describe the similar limbs of lakshmaNa, to me). However, in this thirumozhi (divine words), did not ANdAL get the distinction of asking *SrI pAnchajanya AzhwAn* \[divine conch, held by emperumAn in his divine left hand\], who is her *purushakAram* (playing recommendatory role) for attaining emperumAn and the *dhESikar* (teacher) for guiding her in enjoying emperumAn ”*karuppUram nARumO kamalappU nARumO*” (Will emperumAn’s saliva have the fragrance of medicated camphor or the fragrance of lotus flower?) In the previous thirumozhi (6^(th) decad), ANdAL had dreamt of marrying emperumAn. In this thirumozhi (7^(th) decad) it is clear that she had also united with him. Otherwise, it would not be appropriate for her to ask here “*marupposiththa mAdhavan than vAychchuvaiyum nARRamum viruppuRRuk kEtkinREn*”. Since the experience which she had obtained in the previous decad was in her dream, it would have been only evanescent like the firefly flying and would not have got established in her mind firmly. However, since it was a dream regarding emperumAn, it would not have remained without having an impact on her mind. In the union, which followed subsequent to the dream, since he would have wanted to increase her urge \[to attain him ultimately\], he would have cut it \[union\] short at the beginning itself. Thus, there is no deficiency in her asking *SrI pAnchajanya AzhwAn* regarding the experience that she should have received. While there are many other nithyasUris (permanent dwellers of SrI vaikuNtam) such as garuda, vishvaksEnar et al, why did she ask *SrI pAnchajanya AzhwAn*? Following are the reasons:
+
+1.  When the emperor is in privacy with his beloved, in private quarters, there is permission for aged hunchback, dwarfs et al. Similar to them, SrI pAnchajanya AzhwAn is also a confidential attendant to him. 2.  He is also an expert in imbibing the taste of emperumAn’s divine mouth, just as she, his consort, is. 3.  Unlike her, who unites with emperumAn occasionally, he is always together with emperumAn. 4.  Even though the divine disc is also a constant confidential attendant of emperumAn, on occasions he has to leave emperumAn’s divine hand, when there is a need, just as it has been mentioned in thiruvAimozhi 10-6-8 “*karudhumidam porudhu kainninRa chakkaraththan*” (emperumAn has the divine disc which goes where his heart desires and returns, to stay on his divine hand). However, this *pAnchajanyan* has the affection to stay on emperumAn’s divine hand constantly; if there is a need, he will move out of his hand, embrace his divine mouth and start imbibing his nectar. Just as it has been mentioned in SrI vishNu purANam 5-3-11 “*upasamhara sarvAthman*! *rUpam Ethachchathurbhujam* l *jAnAthu mA’vathAram thE kamSOýam dhithijanmaja* ll” (Oh one who is all pervading! Please hide your divine form with four divine hands. Let not kamsan, the monster, know about your divine incarnation), the reason for its disappearance from the divine hand of emperumAn’s is also to ensure that inimical entities such as kamsan et al do not see him \[emperumAn\]. He will however, manifest himself to girls who are affectionate towards emperumAn. 5.  He will sit on the divine lips of emperumAn, make a triumphant roar, annihilating the enemies with that roar itself. 6.  When these girls enjoy the divine form of emperumAn, since he adds a beautiful contrast to the dark complexion of emperumAn’s divine form through his white complexion, it is only appropriate to meditate on him when thinking of emperumAn. Isn’t he one with *Sudhdha svabhAvam* (noble character) with his white complexion? Doesn’t ANdAL too constantly think of him, just as she had mercifully said in nAchchiyAr thirumozhi 11-1 “*thAm ugakkum tham kaiyil sangamE pOlAvO*” (Doesn’t emperumAn feel happy with the divine conch on his divine hand?), as in nAchchiyAr thirumozhi 5-2 “*veLLai viLisangu idangaiyil koNda vimalan*” (the supreme entity, who is pious, is having on the divine left hand, SrI pAnchajanyam (divine conch) which is having total purity as its nature, and which is calling out (to those who are interested in servitude)) and in thiruppAvai 26 “*pAlanna vaNNatthu un pAnchasanniyamE*” (Your divine conch which has milk-like complexion) 7.  If one were to listen to the sound of this *pAnchajanyam* it will be as sweet as listening to emperumAn’s divine words.
+
+For these reasons, she is enquiring of *SrI pAnchajanya AzhwAn* instead of other nithyasUris.
+
+- pAsuram 1 – karuppUram nARumO
+- pAsuram 2 – kadalil piRandhu
+- pAsuram 3 – thadavaraiyin mIdhE
+- pAsuram 4 – chandhira maNdalam
+- pAsuram 5 – unnOdu udanE
+- pAsuram 6 – pOyth thIrththamAdAdhE
+- pAsuram 7 – sengamala nANmalar
+- pAsuram 8 – uNbadhu sollil
+- pAsuram 9 – padhinARAm Ayiravar
+- pAsuram 10 – pAncha sanniyaththai
+
+Next, we will consider the 1^(st) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+nAchchiyAr thirumozhi
+
+Unlike sIthAp pirAtti who had to enquire about emperumAn’s experience from hanumAn who came that way, ANdAL has the fortune of enquiring about emperumAn’s experience from emperumAn’s confidential servitor, an AchArya (expert) in emperumAn’s experience. At the end of her dream, a union could have happened with emperumAn. This is the reason ANdAL, reminiscing about the nectar of emperumAn’s lips, is enquiring about it with sangaththAzhwAn the divine conch *pAnchajanyam*. The reasons for enquiring about the nectar of  emperumAn’s lips are:
+
+1.  Just as there are hunchbacks and dwarfs in the queen’s private quarters who exist for the happiness of the king and queen, the divine conch is always present with emperumAn, without separating, including during confidential times. 2.  Whenever emperumAn keeps the conch in his divine mouth to blow it, the conch always drinks the nectar from emperumAn’s mouth. 3.  The divine conch is always with emperumAn, never separating from him. In other words, emperumAn will release the divine disc to destroy his enemies, during which the divine disc separates from emperumAn \[for a short period of time\]. However, the divine conch will never separate from emperumAn. 4.  Moreover, since the white colour of the divine conch is in stark contract to the dark colour of emperumAn’s divine form, their union is worth experiencing.
+
+For these reasons, since talking to or enquiring with the divine conch is much similar to talking to or enquiring with emperumAn himself, ANdAL is enquiring with the divine conch.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+श्रीः श्रीमतेशठकोपाय नमः श्रीमतेरामानुजाय नमः श्रीमद्वरवरमुनये नमः
+
+नाच्चियार् तिरुमोऴि
+
+\<\< वारणम् आयिरम्
+
+जहाँ सीता पिराट्टि को भगवान के अनुभवों के बारे में वहाँ आए हुए हनुमान से पूछकर जानना पड़ा, इसके विपरित, आण्डाळ् (गोदाम्बा) को यह सौभाग्य प्राप्त है कि‌ वह भगवान के अनुभवों के विषय में स्वयं उनके अंतरंग सेवक पाञ्चजन्य शंख से पूछकर जान सकती है, जो कि एक आचार्य जैसे भगवान के अनुभवों को दर्शाता है। कदाचित आण्डाळ् के स्वप्न के अंत में भगवान से संयोग हुआ होगा। इसी कारण आणडाळ् भगवान के दिव्य अधरामृत के स्मरण में सङ्गत्ताऴ्वान् (पाञ्चजन्य शंख) से उसके बारे में पूछ रही है। भगवान के अधरों के रसामृत के बारे में जानने के कारण हैं:
+
+1.  जिस प्रकार एक रानी के अंतरंग कक्ष के कुब्ज और वामन लोग केवल राजा‌ और‌ रानी के सुख के लिए जीते हैं, उसी प्रकार यह दिव्य पाञ्चजन्य शंख सदैव भगवान के साथ उपस्थित रहता है, गोपनीय समय में भी बिना उन से अलग हुए। 2.  जब भी एम्पेरुमान् अपने दिव्य अधरों में रखकर शंखनाद करते हैं, तब शंख निरंतर भगवान के अधरामृत का सेवन करता है। 3.  यह दिव्य शंख सदैव भगवान के संग रहता है, बिना अलग हुए। दूसरे शब्दों में, एम्पेरुमान् अपने दिव्य चक्र से शत्रुओं का नाश करते समय चक्र \[अल्प काल के लिए\] भगवान से अलग होता है। परंतु उनका दिव्य शंख कभी भी भगवान से अलग नहीं होता। 
+4.  इसके अलावा, क्योंकि यह दिव्य‌ शंख शुभ्र है और भगवान श्रीमन्नारायण का दिव्य रूप कृष्ण है, इनका एक साथ दृश्य करना अनुभव के योग्य है।
+
+इन कारणों को देखकर,‌ शंख से बातें करना या पूछताछ करना, स्वयं भगवान से वार्तालाप या पूछताछ करने के समान है यह जानते हुए, गोदाम्बा दिव्य शंख से पूछताछ कर रही है। 
+
+पहला पासुरम्। आण्डाळ् दिव्य शंख से कहती है कि निरंतर भगवान के अधरामृत का अनुभव लेने के कारण तुम्हें उसका रस का ज्ञान होगा। वह पूछ रही है कि क्या वह उस रस के बारे में इसके पास प्रकट करेगा।
+
+*करुप्पूरम् नाऱुमो कमलप्पू नाऱुमो  
+तिरूप्पवळच् चॆव्वाय्दान् तित्तितिरुक्कुमो?  
+मरुप्पॊसित्त मादवन् तन् वाय्च् चुवैयुम् नाट्रमुम्  
+विरुप्पुट्रुक्केट्किन्ऱेन् सॊल्लाऴि वॆण्सङ्गे!*
+
+हे पाञ्चजन्याऴ्वान् (पाञ्चजन्य शंख) जो बड़े गंभीर से श्वेत रंग का है! मैं बड़ी इच्छा से तुम से कृष्ण जिसने कुवलयापीड हाथी के दन्त को तोड़ा, उसके अधर के रस और ‌सुगंध के बारे में पूछती हूँ। क्या मूँगे के भांति रक्तवर्ण अधरों के सुगंध भीमसेनी कपूर (खाया जानेवाले, सुगंधित कपूर) के जैसे है? या उसके सुगंध कमल पुष्प जैसे है? क्या वे बहुत मधुर हैं? तुम्हें मुझसे कहना ही होगा। 
+
+दूसरा पासुरम्। जिस प्रकार दुष्टों को दंडित किया जाता है, भक्तों का पालन करना आवश्यक है। वह दिव्य शंख से कहती है कि जिस प्रकार उसका \[शंख\] जन्म और बड़ा होना केवल दूसरों के लिए हुआ है, उसी प्रकार उसके गतिविधियाँ भी होनी चाहिए। 
+
+*कडलिल् पिऱन्दु करुदादु पञ्चसनन्   
+उडलिल् वळर्न्दु पोय् ऊऴियान् कैत्तलत्  
+तिडरिल् कुडियेऱित् तीय असुरर्   
+नडलैप् पडै मुऴङ्गुम् तोट्रत्ताय् नऱ्-चङ्गे*
+
+हे सुंदर पाञ्चजन्याऴ्वान्! तुम गहरे समुन्दर में पञ्चसनन् नामक दानव के शरीर में जन्म लेकर वहीं बड़े हुए हो। बिना इस बात‌ को महत्त्व दिए तुमने अत्यंत उचित स्थान अर्थात भगवान के दिव्य हस्त में प्रवेश किया। तुम में दानवों को निराश करने‌ योग्य शंखनाद करने की महानता है। इसलिए तुम्हें मेरे लिए यह उपकार करना होगा।
+
+तीसरा पासुरम्। वह सङ्गत्ताऴ्वान् के सौंदर्य का अनुभव ले रही है।
+
+*तडवरैयिन् मीदे सर‌ऱ्-काल चन्दिरन्   
+इडैयुवाविल् वन्दु ऎऴुन्दाले पोल् नीयुम्  
+वड मदुरैयार् मन्नन् वासुदेवन् कैयिल्   
+कुडैयेऱि वीट्रिरुन्दाय् कोलप् पेरुम् सङ्गे*
+
+हे सुंदर, बड़े पाञ्चजन्याऴ्वान्! जिस प्रकार शरद पूर्णिमा की रात में चन्द्र ऊंचे पहाड़ों के ऊपर उठकर आता है, उस प्रकार तुम उत्तर मथुरा के राजा वासुदेव के दिव्य हाथ में निवास करते हो, जैसे कि तुम्हारी पूरी महानता प्रकट हो। 
+
+चौथा पासुरम्। आणडाळ् उससे कहती है, जो गोपनीय विषय पर बात करने की क्षमता रखता है, कि वह भगवान से बात करे।
+
+*चन्दिर मण्डळम् पोल् दामोदरन् कैयिल्  
+अन्दरम् ऒन्ऱिन्ऱि एऱि अवन्‌ सॆवियिल्   
+मन्दिरम् कॊळ्वाये पोलुम् वलम्पुरिये!   
+इन्दरनुम् उन्नोडु सॆल्वत्तुक्कु एलाने* 
+
+हे शंख जो दाएँ ओर से घुंघराला है! तुम दामोदर भगवान के दिव्य हाथों में निरंतर रहते हो चंद्र मण्डल की भाँति, जैसे कोई गोपनीय बातें कर रहे हों। स्वयं इन्द्र भी जो धनवान है, दासत्व की संपत्ति में उसकी तुम से तुलना नहीं की जा सकती।
+
+पाँचवा पासुरम्। वह दिव्य शंख से कहती है कि अन्य शंख इसके समान नहीं हो सकते क्योंकि यह तो सर्वदा भगवान के अधरामृत का सेवन करते रहता है। 
+
+*उन्नोडु उड़ने ऒरु कडलिल् वाऴ्वारै   
+इन्नार् इनैयार् ऎन्ऱु ऎण्णुवार् इल्लै काण्  
+मन्नागि निन्ऱ मधुसूदन् वाय् अमुदम्   
+पन्नाळुम् उण्गिन्ऱाय् पाञ्चसन्नियमे!*
+
+हे पाञ्चजन्याऴ्वान्! तुम्हारे साथ समुद्र में रहने वाले अन्य शंखों का कोई भी सम्मान नहीं दे रहे हैं। केवल तुम ही एकमात्र ऐसे हो जो लंबे समय से भगवान के अधरामृत का सेवन किए आ रहा है। इसलिए केवल तुम ही भाग्यवान हो।
+
+छठा पाशुरम्। वह कह रही है कि यही केवल भाग्यवान हैं जो भगवान के अधर के दिव्य जल से स्नान करता है।
+
+*पोय्त् तीर्त्तम् आडादे निन्ऱ पुणर् मरुदम्   
+साय्त्तीर्त्तान् कैत्तलत्ते एऱिक् कुडिकॊण्डु   
+सेय्त्तीर्त्तमाय् निन्ऱ सॆन्गण्माल् तन्नुडैय   
+वाय्त्तीर्त्तम् पाय्न्दाड वल्लाय् वलम्पुरिये!*
+
+हे शंख जो दाएँ ओर से घुंघराला है! तुम्हें दूर चलकर गंगा आदि जैसे पुण्य नदियों में स्नान करने \[अपने आप को पवित्र कराने\] कि कोई आवश्यकता नहीं है। इसके बदले, तुम कृष्ण के दिव्य हाथ में चढ़ ग‌ए, जिसने नारद मुनि के श्राप से वृक्ष बनकर खड़े दो वृक्षों \[जिनमें दो दानव व्यापित थे\] को उखाड़ दिया। तुम्हारे पास सर्वेश्वर, जिनके नेत्र लाल हैं \[भक्तों के प्रति प्रेम से\], के दिव्य मुख के अन्दर स्थित होने का भाग्य है, और तुम सर्वदा वहीं स्नान करते हो।
+
+सातवां पासुरम्। वह श्री पाञ्चजन्याऴ्वान् के सौभाग्य की स्तुति करती है, जो भगवान के हाथ में लेटा है।
+
+*सॆङ्गमल नण्मलर् मेल् तेनुगरम् अन्नम् पोल्   
+सॆङ्गण् करुमेनि वासुदेवनुडैय   
+अङ्गैत् तलम् एऱि अन्नवसम् सॆय्युम्   
+सङ्गरैया! उन् सॆल्वम् साल अऴगियदे*
+
+एक नव उत्फुल्लित कमल पुष्प में निवास करते हुए उसके मधु का सेवन करने वाले हंस के जैसे, तुम ने कृष्ण भगवान, जिनके लाल नेत्र हैं और काला रूप है, के सुंदर हाथ में चढ़ लिया है, और वहीं लेटे हो। हे पाञ्चजन्य जो शंखों का अधिपति है! तुम्हारी दासत्व की सम्पदा पूर्णतः श्रेष्ठ है।
+
+आठवां पासुरम्। वह उस क्रोध का‌ उल्लेख कर रही है जो सारी लड़कियाँ श्री पाञ्चजन्याऴ्वान् के प्रति रखती हैं।
+
+*उण्बदन् सॊल्लिल् उलगळन्दान् वाय् अमुदम्   
+कण् पडै कॊळ्ळिल् कडल् वण्णन् कैत्तलत्ते   
+पॆण् पडैयार् उन् मेल् पॆरुम् पूसल् साट्रुगिन्ऱार्   
+पण् पल सॆय्गिन्ऱाय् पाञ्चसन्नियमे!*
+
+हे पाञ्चजन्य! तुम जो सेवन करते हो वह है भगवान का दिव्य अधरामृत, जिन्होंने सारे लोकों को नापा था! तुम जहाँ सोते हो वह स्थान है समुद्र के रंग के भगवान के दिव्य हाथ! क्योंकि तुम ऐसे हो, सारी लड़कियाँ तुम्हारे बारे में बड़ी चीत्कार कर रही हैं। हम सब को छोड़कर तुम बड़ा अन्याय कार्य कर रहे हो। क्या यह सही है?
+
+नौंवा पासुरम्। पिछले पासुरम् के जैसे इसमें भी वह कहती हैं कि कैसे सारी लड़कियाँ श्री पाञ्चजन्यम् से क्रोधित हैं।
+
+*पदिनाऱाम् आयिरवर् देविमार् पार्त्तिरुप्प   
+मदु वायिल् कॊण्डार्पोल् मादवन् तन् वाय् अमुदम्   
+पॊदुवाग उण्बदनैप् पुक्कु नी उण्डक्काल्   
+सिदैयारो उन्नोडु? सॆल्वप् पॆरुम् सङ्गे*
+
+हे पाञ्चजन्य जिसके पास सदैव भगवान को अनुभव करने की‌ समृद्धि है! सोला हजार देवियाँ \[भगवान की\] कृष्ण के अधरामृत को सोख लेने के लिए प्रतीक्षा कर रही हैं। यदि मात्र तुम ही बलपूर्वक इसे पीते रहे, तो क्या वे स्त्रियाँ न आएँगी तुमसे लड़ने?
+
+दसवा पासुरम्। वह इन दस पासुरम् को सीखने वालों को प्राप्त होने वाले लाभ का उल्लेख करते हुए इस दशक को पूर्ण करती है।
+
+*पाञ्चसन्नियत्तैप् पऱ्-पनाबनोडुम्   
+वाय्न्द पॆरुम् सुट्रम् आक्किय वण् पुदुवै   
+एय्न्द पुगऴ्प् पट्टर्पिरान् कोदै तमिऴ् ईरैन्दुम्   
+आय्नदेत्त वल्लार् अवरुम् अणुक्करे*
+
+आण्डाळ् ने इन दस पासुरम् के माध्यम से भगवान और श्री पाञ्चजन्य के बीच एक गहरा संबंध बनाया। वह श्रीविल्लिपुत्तूर् में अवतरित हुई। उसमें पूर्णतः प्रसिद्धि की महानता है और वह पॆरियाऴ्वार् (श्री विष्णुचित्त स्वामी) की पुत्री है। जो इन दस पासुरम् को सीखते हैं जिनकी आण्डाळ् ने दयापूर्वक रचना की, वे भी भगवान के निकट संबंधी हो जाएँगे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+[]()[]()[]()[]()[]()नाच्चियार् तिरुमॊळि
+
+आ दारियल्लि बंद हनुमान्‌निंद ऎंपॆरुमान्‌न अनुभववन्नु विचारिसबेकागिद्द सीता देविगिंत भिन्नवागि, ऎंपॆरुमान्‌न अनुभववन्नु अवन गौप्य सेवक, ऎंपॆरुमान्‌न अनुभवद आचार्यर (तज्ञ) बळि विचारिसुव भाग्य आंडाळ्‌गॆ इदॆ. अवळ कनसिन कॊनॆयल्लि, ऎंपॆरुमान् जॊतॆगॆ ऒक्कूटवु संभविसबहुदु. ऎंपॆरुमान् अवर तुटिगळ मकरंदवन्नु नॆनपिसिकॊळ्ळुत्ता आंडाळ् शंखत्ताळ्वान् ऎंब दिव्यवाद शंख पांचजन्यम्‌नॊंदिगॆ अदर बग्गॆ विचारिसुत्तिद्दळु. अवळु ऎंपॆरुमानन तुटिगळ मकरंदद बग्गॆ विचारिसलु कारणगळु-
+
+१. राज मत्तु राणिय संतोषक्कागि राणिय खासगि निलयदल्लि गूनियरु मत्तु कुळ्ळरु इरुवंतॆ, दैवीक शंखवु, गौप्य समयगळल्लू सेरिदंतॆ  ऎंपॆरुमान्‌निंद प्रत्येकगॊळ्ळदॆ यावागलू जॊतॆ इरुत्तदॆ.
+
+२. ऎंपॆरुमान् शंखवन्नु ऊदलु तन्न बायियल्लि इट्टुकॊंडरॆ, शंखवु यावागलू ऎंपॆरुमानन बायिंद अमृतवन्नु कुडियुत्तदॆ.
+
+३. दैवीक शंखवु ऎंपॆरुमान्‌नॊंदिगॆ ऎंदिगू बेर्पडदंतॆ इरुत्तदॆ.  बेरॆ रीतियल्लि हेळुवुदादरॆ, ऎंपॆरुमान् तन्न शत्रुगळन्नु नाशमाडलु दैवीक चक्रवन्नु बिडुगडॆ माडुत्तानॆ. ई समयदल्लि आ चक्रवु ऎंपॆरुमान्‌निंद (अल्प अवधियवरॆगॆ) बेर्पडुत्तदॆ. आदरॆ, दैवीक शंखवु ऎंपॆरुमान्‌निंद ऎंदिगू प्रत्येकगॊळ्ळुवुदिल्ल.
+
+४. इदल्लदे, दैवीक शंखद बिळि बण्णवु ऎंपॆरुमान्‌न दैवीक रूपद गाढ बण्णक्कॆ संपूर्ण विरोध हॊंदिकॆयिंदिरुवुदरिंद, अवर ऒक्कूटवु अनुभविसलु योग्यवागिदॆ.
+
+ई कारणगळिगागि, दैवीक शंखदॊंदिगॆ मातनाडुवुदु अथवा विचारिसुवुदु ऎंपॆरुमान् अवनॊंदिगॆ मातनाडुव अथवा विचारिसुवंतॆये इरुवुदरिंद, आंडाळ् दैवीक शंखदॊंदिगॆ विचारिसुत्तिद्दाळॆ.
+
+**मॊदलने पासुरं.** शंखवु ऎंपॆरुमान्‌न बायिय मकरंदवन्नु निरंतरवागि अनुभविसुत्तिरुवुदरिंद, अवनु आ रुचियन्नु तिळिदिद्दनु ऎंदु अवळु दैवीक शंखक्कॆ हेळुत्ताळॆ. अवनु अदन्नु तनगॆ बहिरंगपडिसुत्तानॆये ऎंदु अवळु शंखवन्नु केळुत्ताळॆ.
+
+कर्पूरम् नारुमो कमलप्पू नारुमो
+
+तिरुप्पवळं शॆव्वाय्तान् तित्तित्तिरुक्कुमो 
+
+मरुप्पॊशित्त माधवन् तन् वाय् शुवैयुं नाट्रमुम्
+
+विरुप्पुट्ट्रुकेट्किंड्रेन् शॊल्लाळि वॆण् शंगे
+
+ओह् गाढवाद श्वेतवर्णद  श्री पांचजन्यआळ्वान्! कंसन राज आनॆयाद कुवलयपीडंन दंतवन्नु कित्तुकॊंड कण्णपिरानन (श्री कृष्ण) दैवीक तुटिगळ रुचि मत्तु वासनॆय बग्गॆ नानु निम्मन्नु आसॆयिंद केळुत्तेनॆ. कॆंपु बण्णद आ ऎंपॆरुमानन दिव्य तुटिगळु औषधीय कर्पूरद वासनॆयन्नु हॊंदिरुत्तदॆये? अथवा अवरिगॆ कमलद हूविन वासनॆ इरुत्तदॆये? अवरु सिहि रुचियन्नु हॊंदिरुत्तारॆये? नीनु ननगॆ हेळबेकु.
+
+**ऎरडने पासुरं**. शत्रुगळन्नु नाशमाडुवंतॆये अनुयायिगळन्नू बॆळॆसबेकु. अवनु (शंख) हुट्टि बॆळॆदद्दु इतररिगागि मात्र, अवन चटुवटिकॆगळू कूड हागॆ इरबेकु ऎंदु अवळु दैवीक शंखक्कॆ हेळुत्ताळॆ.
+
+कडलिल् पिरंदु करुतादु पंचजनन्
+
+उडलिल् वळर्न्दु पोय् ऊळियान् कै तलत्तु
+
+इडरिल् कुडियेरि तीय आशुरर्
+
+नडलै प्पड मुळुन्गुम् तोट्रत्ताय् नर्शन्गे
+
+ओ सुंदर श्री पांचजन्यआळ्वान्! नीनु आळ समुद्रदल्लि राक्षस पंचासनन देहदल्लि हुट्टि अल्लिये बॆळॆदॆ. अदन्नु परिगणिसदॆ, नीनु ऎंपॆरुमान् अवर शाश्वतवागिरुव दिव्य हस्तद अत्यंत श्रेष्ठवाद स्थळवन्नु प्रवेशिसिद्दीय. राक्षसरु संकटपडुवंतॆ  गट्टियागि ऊदुव हिरिमॆ निन्नदु. आदुदरिंद नीनु ननगॆ ई उपकारवन्नु माडबेकु.
+
+**मूरने पासुरं.** अवळु शंगत्ताळ्वान् न सौंदर्यवन्नु आनंदिसुत्ताळॆ.
+
+तडवरैयिन् मीदे शरर्काल शंदिरन्
+
+इडैयुवाविल् वंदु ऎळुंदाले पोल्
+
+नीयुम् वड मधुरैयार् मन्नन् वाशुदेवन् कैयिल्
+
+कुडियेरि वीट्रिरुंदाय् कोल प्पॆरुं शंगे
+
+ओ सुंदर, बृहत् पांचजन्यआळ्वान्! हुण्णिमॆयंदु शरत्कालद समयदल्लि, एरुत्तिरुव पर्वतदिंद चंद्रनु उदयिसुवंतॆ, नीनु उत्तर मथुरा राजनाद वासुदेव ऎंपॆरुमान् अवर दिव्य हस्तदल्लि नॆलॆसि, निन्न ऎल्ला श्रेष्ठतॆयन्नु बहिरंगपडिसुत्तीयॆ.
+
+**नाल्कनॆय पासुरं**.  गौप्य विषयगळ बग्गॆ मातनाडलु समर्थनाद अवनिगॆ तन्न बग्गॆ ऎंपॆरुमानन बग्गॆ मातनाडलु हेळुत्ताळॆ.
+
+शंदिर  मंडलं पोल् दामोदरन् कैयिल्
+
+अंदरं ऒन्रिन्रि एरि अवन् शॆवियिल्
+
+मंदिरं कॊळ्वाये  पोलुं वलंपुरिये!
+
+इंदिरनुं उन्नोडु शॆल्वत्तक्कु एलाने
+
+ओ बलक्कॆ बागिरुव  शंखवे ! नीनु चंद्रन नक्षत्रपुंजदंतॆ दामोदर ऎंपॆरुमानन दिव्य हस्तद मेलॆ शाश्वतवागि नॆलॆसिद्दीय , रहस्य विषयगळन्नु मातनाडुवंतॆ तोरुत्तिद्दीय. ऐश्वर्यवंतनाद इंद्रनु कूड दास्यवॆंब निजवाद संपत्तिनल्लि निनगॆ सरिसाटियागुवुदिल्ल.
+
+**ऐदने पासुरं.** अवरु ऎंपॆरुमान्‌न बायिय मकरंदवन्नु निरंतरवागि सेविसुवुदरिंद इतर शंखगळु अवनिगॆ समानवागुवुदिल्ल ऎंदु अवळु दैवीक शंखक्कॆ हेळुत्ताळॆ.
+
+उन्नोडु उडने ऒरु कडलिल् वाळ्वारै
+
+इन्नार् इनैयार् ऎन्रु ऎण्णुवार् इल्लै काण्
+
+मन्नागि निन्र मदुशूदन् वाय् अमुदम्
+
+पन्नाळुं उण्गिन्राय्  पांचशन्नियमे!
+
+ओ पांचजन्यआळ्वान्! अदे सागरदल्लि निन्नॊंदिगॆ वासिसुव इतर शंखगळन्नु यारू गौरविसुवुदिल्ल. ऎंपॆरुमानन  बायिय अमृतवन्नु बहळ समयदिंद कुडियुत्तिरुववनु नीनु मात्र. आद्दरिंद नीनु मात्र अदृष्टवंतनु.
+
+**आरने पासुरं.** ऎंपॆरुमान्‌न बायिय नीरिनल्लि स्नान माडुव अदृष्टवंत शंख ऎंदु अवळु अवनन्नु हॊगळुत्ताळॆ.
+
+पोय् तीर्थं आडादे निन्र पुणर् मरुदम्
+
+शाय्तीर्तान् कैतलत्ते एरि कुडि कॊंडु
+
+शेय् तीर्थमाय् निन्र शॆंगण्माल् तन्नुडैय
+
+वाय् तीर्थं पाय्न्दु आडवल्लाय् वलंपुरिये
+
+बलभागदल्लि सुरुळियागिरुव ओ शंखवे! गंगा मॊदलाद पवित्र नदिगळल्लि स्नान माडलु (निन्नन्नु शुद्धीकरिसलु) नीनु दूरदवरॆगॆ नडॆयुव तॊंदरॆयन्नु तॆगॆदुकॊळ्ळबेकागिल्ल. बदलागि, नारद मुनिय शापदिंद मरगळागि निंतिद्द ऎरडु मरगळन्नु (इब्बरु राक्षसरिंद आवाहिसिरुव) कित्तुहाकिद कण्णन दिव्य हस्तक्कॆ नीनु हत्तिद्दीय. कॆंपाद कण्णुगळन्नु हॊंदिरुव (भक्तर मेलिन प्रीतियन्नु प्रतिबिंबिसुव) सर्वेश्वरन बायियॊळगिन नीरिनल्लि चॆन्नागि नॆलॆसुव भाग्यवन्नु नीनु पडॆदिद्दीयॆ मत्तु नीनु अल्लि शाश्वतवागि स्नान माडुत्तीयॆ.
+
+**एळने पासुरं**. ऎंपॆरुमान्‌न दिव्य हस्तद मेलिरुव श्री पांचजन्यं अवर अदृष्टवन्नु अवळु कॊंडाडुत्ताळॆ.
+
+शॆंगमल नाळ् मलर् मेल् तेन् नुगरुम् अन्नम् पोल्
+
+शेंगण् करुमेनि वासुदेवनुडैय
+
+अंगै तलम् एरि अन्नवशं शॆय्युम्
+
+शंगु अरैया उन् शॆल्वम् शाल अळगियदे
+
+हॊसदागि अरळिद कमलद हूविनिंद जेनन्नु नॆलॆसि कुडियुव हंसदंतॆ, कॆंपु कण्णुगळु मत्तु कप्पु रूपवन्नु हॊंदिरुव मत्तु अल्लि ऒरगिरुव कण्णन् ऎंपॆरुमान्‌न सुंदरवाद दिव्य हस्तवन्नु नीनु एरिद्दीयॆ. शंखगळल्लि नायकनाद पांचजन्यने! निन्न दास्य संपत्तु निखरवागि दॊड्डदु.
+
+**ऎंटनॆय पासुरं.** ऎल्ल हुडुगियरिगू श्री पांचजन्यं मेलॆ इरुव कोपद बग्गॆ अवळु हेळुत्ताळॆ.
+
+उण्बदु शॊल्लिल् उलगं अळंदान् वाय् अमुदम्
+
+कण् पडै कॊळ्ळिल् कडल् वण्णन् कैतलत्ते
+
+पॆण् पडैयार् उन् मेल् पॆरुम् पूशल् शाट्रुगिन्रार्
+
+पण् पल शॆय्गिन्राय् पांचशन्नियमे 
+
+ओ पांचजन्य! नीनु तिन्नुवुदु सकल लोकगळन्नु अळॆद ऎंपॆरुमान्‌न दिव्य बायियिंद बंद अमृतवन्नु! नीनु मलगुव स्थळवु सागरद मैबण्णवन्नु हॊंदिरुव ऎंपॆरुमान्‌न दिव्य हस्तदल्लिदॆ! नीनु हीगिरुवुदरिंद हुडुगियरॆल्ला निन्न बग्गॆ कूगुत्तिद्दारॆ. नम्मन्नॆल्ला बिट्टु ई अन्यायद कृत्यदल्लि तॊडगुत्तिद्दीयॆ. इदु सरिये?
+
+**ऒंभत्तने पासुरं.** हिंदिन पासुरंनल्लिरुवंतॆये, इदरल्लियू अवरु श्री पांचजन्यंगॆ हुडुगियरु हेगॆ कोपगॊळ्ळुत्तारॆ ऎंबुदर कुरितु मातनाडुत्तारॆ.
+
+पदिनाराम् आयिरवर् देविमार् पार्तिरुप्प
+
+मदु वायिल् कॊंडार् पोल् माधवन् तन् वाय् अमुदं
+
+पॊदुवाग उण्बदनै पुक्कु नी उंडक्काल्
+
+शिदैयारो उन्नोडु? शॆल्व प्पॆरुम् शंगे
+
+ऎंपॆरुमाननन्नु निरंतरवागि आनंदिसुव ऐश्वर्यवन्नु हॊंदिरुव ओ पांचजन्यम्! (ऎंपॆरुमान्‌न) हदिनारु साविर संगातिगळु कण्णन् ऎंपॆरुमान्‌न दिव्यवाद मकरंदवन्नु सेविसलु कायुत्तिद्दारॆ. ऎंपॆरुमान्‌न बायिय मकरंदवन्नु ऎल्ला संगातिगळु हंचिकॊळ्ळुव जेनुतुप्पवन्नु कुडियुवंतॆये नीनु मात्र आक्रमणकारियागि सेविसिदरॆ, आ हॆंगसरु निन्नॊंदिगॆ युद्धक्कॆ बरुवुदिल्लवे?
+
+**हत्तने पासुरं.** ई हत्तु पासुरंगळन्नु कलितवरिगॆ सिगुव फलवन्नु तिळिसुत्ता ई पधिगवन्नु अवळु पूर्णगॊळिसुत्ताळॆ.
+
+पांचजन्नियत्तै पर्पनाभनोडुम्
+
+वाय्न्द पॆरुम् शुत्तम् आक्किय वण् पुदुवै
+
+एय्न्द पुगळ् भट्टर् पिरान् कोदै तमिळ् ईरैन्दु
+
+आय्न्देत्त वल्लार् अवरुम् अणुक्करे
+
+आंडाळ्, ई हत्तु पासुरंगळ मूलक ऎंपॆरुमान् मत्तु श्री पांचजन्यं नडुवॆ आळवाद संबंधवन्नु सृष्टिसिदरु. अवळु श्रीविल्लिपुत्तूरिनल्लि अवतरिसिदळु. अवळु पॆरियाळ्वार् अवर मगळु मत्तु संपूर्ण श्रेष्ठतॆय ख्यातियन्नु हॊंदिद्दाळॆ. आंडाळ् करुणॆयिंद रचिसिरुव ई हत्तु पासुरंगळन्नु कलियुववरु ऎंपॆरुमान्‌गॆ निकट संबंधवन्नु हॊंदुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाच्चियार् तिरुमॊऴि
+
+सीदाप् पिराट्टियैप् पोले वऴियिले वन्द ऒरु कुरङ्गाऩ तिरुवडियिडम् (हऩुमाऩिडम्) ऎम्बॆरुमाऩुडैय अऩुबवत्तै विसारिक्क वेण्डादे ऎम्बॆरुमाऩिऩ् अन्दरङ्ग कैङ्गर्यबरराऩ, पगवदऩुबवत्तिल् तेसिगराऩवरिडम् (तेर्न्दवरिडम्) केट्कुम् पाक्यत्तैप् पॆऱ्ऱाळ् आण्डाळ्। स्वप्ऩत्तिऩ् मुडिविल् ऎम्बॆरुमाऩुडऩ् ऒरु कूडलुम् एऱ्पट्टिरुक्कवेण्डुम्। अदऩालेये ऎम्बॆरुमाऩिऩ् अदराम्रुदम् ऎप्पडि इरुक्कुम् ऎऩ्बदै निऩैत्तुप् पार्त्तु सङ्गत्ताऴ्वाऩिडम् (श्रीबाञ्जजऩ्यत्तिडम्) विऩवुगिऱाळ्। सङ्गत्ताऴ्वाऩिडम् ऎम्बॆरुमाऩिऩ् अदराम्रुदत्तैप्पऱ्ऱिक् केट्पदऱ्कुक् कारणङ्गळ् – १) ऒरु राणियिऩ् अन्दप्पुरत्तिलुम् कूऩर् कुळ्ळर् पोऩ्ऱवर्गळ् राजा मऱ्ऱुम् राणियिऩ् आऩन्दत्तुक्काग इरुप्पदैप् पोले, ऎम्बॆरुमाऩुडऩ् ऎप्पॊऴुदुम् पिरियामल् अन्दरङ्गत्तिलुम् उडऩ् इरुप्पदाल् २) ऎम्बॆरुमाऩ् ऎप्पॊऴुदॆल्लाम् विरुम्बिऩालुम् अवऩुडैय तिरुवायिल् वैत्तु ऊदुम्बॊऴुदु ऎम्बॆरुमाऩिऩ् अदराम्रुत्तत्तै इवऩ् परुगुवदाल् ३) ऎप्पॊऴुदुम् ऎम्बॆरुमाऩैप् पिरियाल् उडऩ् इरुप्पदाल् – अदावदु तिरुवाऴियै ऎय्दु ऎदिरिगळै अऴिप्पाऩ् आऩाल् तिरुच्चङ्गु ऎप्पॊऴुम् ऎम्बॆरुमाऩ् कैगऴलामल् इरुक्कुम्। मेलुम् ऎम्बॆरुमाऩिऩ् करिय तिरुमेऩिक्कुप् परबागमाग (ऎदिर्निऱमाग) वॆळुत्त निऱत्तिल् इरुप्पदाल्, इन्द सेर्त्ति मिगवुम् अऩुबविक्कत्तक्कदु। इप्पडि ऎल्लाम् इरुप्पदाल् सङ्गत्ताऴ्वाऩिडत्तिले पेसिऩालुम्/केट्टालुम्, अदु ऎम्बॆरुमाऩिडत्तिले पेसुवदु/केट्पदु पोलागैयाले, अवऩै विऩवुगिऱाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+नाच्चियार् तिरुमॊळि
+
+पॆरुमाळ्ळ कुशल क्षेमाल गुरिंचि वच्चिन हनुमानुनितो विचारिंचिन सीता पिराट्टि वलॆ काकुंडा, ऎंबॆरुमानुनि अंतरंग दासुडैन आचार्युनि (निपुणुडु) नुंडि, ऎंबॆरुमानुनि अनुभवं गुरिंचि अडिगे अदृष्टं आंडाळ्कि कलिगिंदि. आमॆकि कलिगिन स्वप्नमु चिवरलो, ऎंबॆरुमानुनितो आमॆ ऐक्यमै उंडवच्चु. अंदुकनि आंडाळ्, ऎंबॆरुमानुनि दिव्य अदर मकरंद स्मृतुलनु गुर्तुचेसुकुंटू, दिव्य पंचाजन्यमैन शंखत्ताळ्वान्तो  अडिगि तॆलुसुकुंटुंदि.  ऎंबॆरुमानुनि दिव्य अदरमुल मकरंदमु गुरिंचि तॆलुसुकोवडानिकि कारणालु इवि-
+
+1.  साधारणंगा राजु मरियु राणि सौकर्यमु कोसं राणि यॊक्क अंतःपुरंलो गूनुलु, मरुगुज्जुलु उन्नट्ले, दिव्य शंखं ऎंबॆरुमानुनि नुंडि ऎन्नडू वीडकुंडा वारि एकांत समयंलो कूडा वारितोने उंटारु. 2.  ऎम्पॆरुमानुडु शंखान्नि ऊदडानिकि तन दिव्य अदरमुल मध्य उंचिनप्पुडल्ला, शंखमु ऎम्पॆरुमानुडि अदरामृतान्नि नित्यमु तागुतुंदि. 3.  आ पांचजण्यमु ऎन्नडू वीडकुंडा ऎंबॆरुमानुडितोने उंटुंदि. मरो माटलो चॆप्पालंटे, ऎंबॆरुमानुडु तन शत्रु नाशनं चेयडानिकि सुदर्शन चक्रान्नि प्रयोगिस्तारु. ई समयंलो चक्रायुधमु ऒक स्वल्प कालं पाटु भगवानुनि नुंडि वीडि उंटुंदि. अयिते, दिव्य शंखं मात्रमु भगवानुनि नुंडि ऎन्नडू वीडदु. . 4.  अंतेकाक, नल्लनि भगवानुडि दिव्य स्वरूपमुपैन तॆल्लनि शंखमु यॊक्क संगममु आस्वादिंचयोग्यमैनदि अनुभविंचदगिनदि.
+
+ई कारणाल वल्ल, दिव्य शंखंतो माट्लाडि अडिगि तॆलुकोवडं अनेदि भगवानुनितो माट्लाडि अडिगि तॆलुकोवडं लांटिदि कनुक, आंडाळ् आ दिव्य शंखान्नि अडुगुतोंदि.
+</details>
 
 ## ०१ करुप्पूरम् नाऱुमो
 
@@ -159,6 +453,92 @@ Sol - You tell me. You are the prime source of the sound that emanates from His 
 सुवैयुम् नाऱ्‌ऱमुम् - वायिऩुडैय परिमळत्तैयुम् वायमुदत्तिऩुडैय रसत्तैयुम् ऎऩ्ग। आऴिवॆण्सङ्गे = आऴि ऎऩ्ऱु कडलुक्कुम् पेरादलाल्, कडलिल् निऩ्ऱु तोऩ्ऱिय वॆण्सङ्गे! ऎऩ्ऱुरैत्तलुमाम्। (“वॆण्सङ्गे!।) कैविडादे अनुबवियानिऱ्‌कच् चॆय्देयुम् उडम्बु वॆळुक्कुम्बडियिऱे इवऩुडैय आऱ्‌ऱामै“ ऎऩ्ऱ वियाक्याऩ श्रीसूक्तियिऩ् अऴगु काण्मिऩ्, सङ्गुक्कु वॆण्मै इयऱ्‌कैक् कुणमऩ्ऱुबोलुम्,
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Azhi veNsangE* – Oh SrI pAnchajanya AzhwAn, who is majestic and white!  
+*maruppu osiththa mAdhavan than* – one who snapped the tusk (of kamsan’s elephant, kuvalayApIdam), kaNNapirAn, his  
+*vAy* – divine mouth’s  
+*suvaiyum* – taste  
+*nARRamum* – and fragrance  
+*viruppuRRu* – with desire  
+*kEtkinREn* – I am asking (you)  
+*thiru pavaLa sem vAy thAn* – (that emperumAn’s) beautiful, reddish, like coral, divine mouth  
+*karuppUram* – like medicated camphor  
+*nARumO* – will it be fragrant?  
+(Or)  
+*kamalappU* – like a lotus flower  
+*nARumO* – will it be fragrant?  
+*thiththiththirukkumO* – will it have sweet taste?  
+*sol* – tell me (as to how it will be)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh SrI pAnchajanya AzhwAn, who is majestic and who is white in colour! I am asking you desirously about the fragrance and taste of the divine mouth of kaNNapirAn, who had snapped the tusks of the elephant *kuvalayApIdam*. Will his beautiful, reddish like coral, divine mouth be as fragrant as medicated camphor? Or, will it be as fragrant as lotus flower? Will it have sweet taste? You should tell me as to how it is.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**karuppUram nARumO kamalappU nARUmO** – The fragrance of medicated camphor will have the qualities of pungency and acridity. The fragrance of lotus flower will have the quality of coolness, which may not be fresh. The fragrance of \[emperumAn’s\] divine mouth will be without any of these deficiencies, and will have many times the completeness of their fragrances. chAndhOgya upanishath 3-14-2 says of emperumAn “*sarvagandha*: *sarvarasa*:” (he is the repository of all the good fragrances and all the good tastes). Isn’t his divine mouth a limb of such a divine form? Since no other entity has the eminences which this divine mouth has, she \[ANdAL\] is referring to a few entities \[such as medicated camphor and lotus\] which have a few of the eminences which his divine mouth has, and since his divine mouth does not have any of the deficiencies which those entities have, she is asking with a doubt whether it will be as fragrant as the other entities. Since the fragrances of entities such as medicated camphor, lotus flower etc could be experienced in this \[divine mouth\], it should be considered that she is citing a couple of those entities primarily, for confirmation.
+
+**nARumO** – She is saying “If you know which of those fragrances are present in \[his divine mouth\], are you capable of saying it?”
+
+**thiruppavaLach chevvAydhAn thiththiththirukkumO** – going beyond the fragrance which could be experienced due to proximity \[to the divine conch\], she is asking if the taste of the inner mouth, when experienced, would be sweet. As seen in the chAndhOgya upanishath 3-14-2 “*sarvagandha*: *sarvarasa*:”, doesn’t his divine form have all the sweet fragrances and the sweet tastes? While she had referred to two examples in the case of fragrance \[medicated camphor and lotus\], why has she not quoted any example, such as honey and sugar candy, here, for the sweetness of taste? Since this is like a stream entering the mouth, if someone were to enter it, they will get bewildered and would not be able to think of anything. Hence, she is not citing an example for taste.
+
+**thiruppavaLach chevvAy** – once the divine mouth became the target \[for her eyes\], it did not allow her to engage with anything else. Does it have such eminence? Since this is the repository for the most eminent *Sabdha sparSa rUpa rasa* and *gandha* senses (the five external sensory receptacles of sound, touch, form, taste and smell), isn’t this capable of nurturing all the five sensory organs?
+
+**marupposiththa mAdhavan than vAychchuvaiyum nARRamum** – just as sIthAp pirAtti, losing out to the valour of SrI rAma, embraced him after he had annihilated kara, dhUshaNa and other monsters in janmasthAn \[in dhaNdakAraNya forest\] as mentioned in SrI rAmAyaNam AraNya kANdam 30-40 “*tham dhrushtvA Sathru hanthAram maharshINAm sukhAvaham* l *babhUva hrushtA vaidhEhI bharthAram parishasvajE*” (sIthAp pirAtti, looking at her husband SrI rAma, who had annihilated his enemies and had given comfort to the sages, became very happy, and sustained herself. She tightly embraced her husband), \[his divine consorts\] losing out to the valour of kaNNa pirAn who had killed the elephant kuvalayApIdam, engaged deeply with him. Isn’t this the limb with which his divi9ne consorts engage deeply and from which they cannot come out easily?
+
+**vAych chuvaiyum nARRamum** – at the time of experiencing, though she had spoken about fragrance and then about taste \[of his divine mouth\] in the first two lines of the verse after coming out of the experience, while mentioning about it, due to the way it which it had got fixed in her mind, she enquires about the taste first and then about the fragrance.
+
+**viruppuRRuk kEtkinREn** – I am asking about the taste and fragrance of the divine mouth, with deep desire. bhagavath gIthA 9-1 says “*idham thu thE guhyathamam pravakshyAmyanasUyavE* l *gyAnam vigyAna sahitham yajgyAthvA mOkshyasE’SubhAth* ll” (I am instructing you, who are free from any jealousy, regarding this knowledge which is the most secretive and is in the form of devotion which is supplemented with distinguished knowledge). Unlike this situation, in my case \[ANdAL’s\] there is no need for absence of jealousy in the first place and then the manifestation of desire \[Desire is there from the beginning itself\]. Again, there is no need to caution her, unlike the way emperumAn cautioned arjuna, as mentioned in bhagavath gIthA 18-67 “*idham thE nAthapaskAya nAbhakthAya kadhAchana* l *na chASuSrUshavE vAchyam na cha mAm yO’byasUyathi*” (this sacred text, instructed to you (by me) is not fit to be instructed to anyone who is without devotion (towards me and you), who does not have desire in listening to it and who hates me). Alternatively, this could be construed as ANdAL telling SrI pAnchajanyam “I am requesting this, of you, with lot of desire”. Even though I, as his \[emperumAn’s\] consort, could ordain you, our servitor, and ask you to reveal to me, due to my present situation of helplessness, I am praying to you to reveal to me. Since SrI pAnchajanya AzhwAn is emperumAn’s servitor, isn’t he her servitor too? Aren’t servitors common to both husband and wife!
+
+**Azhi – sangE** – Oh divine conch, who has the expanse of an ocean!  The implied meaning is that the divine conch should behave in a broadminded manner, just like the ocean. Alternatively, this could be construed as – oh divine conch, who took birth in ocean! In that case, the implied meaning will be – just like the ocean, which is your place of birth, sustains all lives, you too should sustain me by answering my question.
+
+**veN sangE sol** – just as your white complexion entered my mind, your answer too should enter my mind. Alternatively, even as you are enjoying \[the divine fragrance and taste of emperumAn’s divine mouth\], you have become drained of colour \[and have become white\], due to your distress. Since you know my distress, you should tell me the information which I am asking of you.
+
+Next, we will consider the 2^(nd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. She tells the divine conch that since he is constantly experiencing the nectar of emperumAn’s mouth, he would have known that taste. She is asking him whether he would reveal that to her.
+
+*karuppUram nARumO kamalappU nARumO  
+thiruppavaLach chevvAydhAn thiththithirukkumO?  
+marupposiththa mAdhavan than vAych chuvaiyum nARRamum  
+viruppuRRukkEtkinREn sollAzhi veNsangE!*
+
+Oh SrI pAnchajanyAzhwAn who is profoundly white in colour! I ask you desirously about the taste and smell of the divine lips of kaNNapirAn (SrI krishNa) who snapped the tusk of *kuvalayApIdam*, the regal elephant of kamsa. Will that emperumAn’s divine lips which are reddish in colour have the smell of medicated camphor? Or will they have the smell of lotus flower? Will they have a sweet taste? You have to tell me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। ऎम्बॆरुमाऩिऩ् वागम्रुदत्तै ऎप्पॊऴुदुम् अऩुबविप्पदाल् अदऩ् सुवै उऩक्कुत् तॆरिन्दिरुक्कुमे। अदु ऎप्पडि इरुक्कुम् ऎऩ्ऱु ऎऩक्कुच् चॊल्लुवाया ऎऩ्ऱु अवऩैक् केट्किऱाळ्।
+
+*करुप्पूरम् नाऱुमो?* *कमलप्पू नाऱुमो?  
+तिरुप्पवळच् चॆव्वाय् ताऩ् तित्तित्तु इरुक्कुमो?  
+मरुप्पॊसित्त मादवऩ् तऩ् वाय्च् चुवैयुम् नाऱ्ऱमुम्  
+विरुप्पुऱ्ऱक् केट्किऩ्ऱेऩ् सॊल्लाऴि वॆण्सङ्गे!*
+
+कम्बीरमाय् वॆळुत्त निऱत्तिलिरुक्कुम् श्रीबाञ्जजन्याऴ्वाऩे! कुवलयाबीडम् ऎऩ्ऩुम् याऩैयिऩ् कॊम्बै मुऱित्त कण्णबिराऩिऩ् तिरुवदर रसत्तैयुम् वासऩैयैयुम् आसैयोडे उऩ्ऩैक् केट्किऩ्ऱेऩ्। अन्द ऎम्बॆरुमाऩिऩ् पवळम्बोऩ्ऱ सिवन्द तिरुवदरम् पच्चैक्कऱ्पूरम्बोऩ्ऱ वासऩै वीसुमो? अल्लदु तामरैप्पूप्पोऩ्ऱ वासऩै वीसुमो? इऩिप्पाऩ रसत्तैक् कॊण्डिरुक्कुमो? नी ऎऩक्कुच् चॊल्लु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- ** नित्यमु भगवानुनि दिव्य अदरामृतान्नि अस्वादिस्तुन्नंदुन, आ रुचि तॆलिसिन शंखान्नि, आ रुचि ऎला उंटुंदो तॆलपमनि वारिनि अडुगुतोंदि.
+
+करुप्पूरं नाऱुमो कमलप्पू  नाऱुमो  
+तिरुप्पवळ च्चॆव्वाय् दान् तित्ति त्तिरुक्कुमो?  
+मरुप्पॊशित्त मादवन् तन् वाय् च्चुवैयुं नाऱ्ऱमुं  
+विरुप्पुऱ्ऱुक्केट्किन्ऱेन् शॊल्लाळि वॆण् शंगे
+
+श्वेत रंगुलो उन्न ओ श्री पांचजन्यमा!  कंसुडि राचपु एनुगु अयिन कुवलयापीडं दंतान्नि विरिचिन श्री कृष्णुडि दिव्य पॆदवुल रुचि मरियु सुवासन ऎला उंटुंदनि आशतो नेनु मिम्मल्नि अडुगुतुन्नानु. ऎर्रटि रंगुलो उंडे आ ऎंबॆरुमानुनि दिव्य पॆदवुलु औषद कर्पूरंला सुवासन कलिगि उंटाया? लेदा तामर पुष्पपु सुवासन कलिगि उंटाया? तीपि रुचि कलिगि उंटाया? नुव्वु नाकु चॆप्पालि.
+</details>
+</details>
 </details>
 ## ०२ कडलिल् पिऱन्दु
 
@@ -291,6 +671,87 @@ naRcangE: pUrvAcAriyars (like SrI PVP) say that here, Sa’ngam is considered on
 ओरिडत्तिऱ्‌ पिऱन्दु ओरिडत्तिल् वळर्न्दु ओरिडत्तिऱ्‌ कुडियेऱिऩदागच् चॊल्लप्पट्टुळ्ळ इव्विडत्तिल् कण्णबिराऩुडैय निलैमै निऩैवुक्कु वरुम्। सङ्गु कडलिऱ्‌ पिऱन्ददु पोल अवऩ् यदुगुलत्तुप् पिऱन्दाऩ्, सङ्गु अरसऩुडैय उडलिल् वळर्न्ददु पोल अवऩ् असुरत्तऩ्मै पूण्डवऩाऩ् कंसऩुक्कुळ्ळाय् इऱैयिऱुत्तिरुक्किऱ तिरुवाय्बाडियिले वळर्न्दाऩ्, सङ्गु कैत्तलत्तिडरिऱ्‌ कुडियेऱियदुबोल अवऩ् कालयवनजरास्न्दादिगळुक्काप्पोय् श्रीमत्वारगैयैप् पडैवीडागच् चॆय्दु अङ्गे कुडियेऱिऩाऩ्। सङ्गु तीयवसुररै नडलैप्पडुत्तुवदुबोल अवऩ् तुर्योदऩादिगळै मण्णुण्णुम्बडि सॆय्दाऩ्। इप्पडिगळाले तिरुच्चङ्गाऩदु ऎम्बॆरुमाऩोडु परमसरम्यम् पॆऱ्‌ऱिरुक्किऩ्ऱदॆऩ्बदुम् आण्डाळदु कॊण्डाट्टत्तिल् उळ्ळुरै।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*kadalil piRandhu karudhAdhu panjasanan*  
+*udalil vaLarndhupOy UzhiyAn kaiththalath*  
+*thidaril kudiyERith thIya asurar*  
+*nadalaip padamuzhangum thORRaththAy naRsangE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nal sangE* – Oh beautiful conch!  
+(you)  
+*kadalil* – in the ocean  
+*piRandhu* – taking birth (from there)  
+*panjasanan udalil pOy vqaLarndhu* – going into the form of a monster, called as *panjasanan* and growing there  
+*karudhAdhu* – not thinking (of the place of birth and place of growing, like this)  
+*UzhiyAn* – emperumAn’s  
+*kai thalam thidaril* – in the eminent location of divine hand  
+*kudi ERi* – dwelling  
+*thIya asurar* – monsters who are cruel  
+*nadalai pada* – to suffer  
+*muzhangum thORRaththAy* – you remain as one who has the eminence of roaring.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, beautiful conch! You took birth in the ocean and went inside the form of *panjasanan*, a monster living in the sea. Not considering the lowliness of your place of birth and subsequent growth, you are dwelling on the eminent location of emperumAn’s divine hand. You remain as one who has the eminence of roaring in such a way that the cruel monsters suffer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kadalil piRandhu karudhAdhu panjasanan udalil vaLarndhu pOy UzhiyAn kaiththalath thidaril kudiyERi** – despite being born in an ocean and growing inside the physical form of a monster *panjasanan* who had only hatred towards emperumAn in his heart. Not considering the lowliness of your birth and growing up, you entered to dwell on the divine hand of emperumAn, who was the destroyer of everything except time, during the period of deluge, and who contained all the worlds within his divine form. We could consider the verse ‘*kadalil piRandhu*’ as not referring to the lowliness of ocean but to the fact that it \[ocean\] nurtures many species of entities to dwell within in. In that case, this could also mean that just as you \[ANdAL addressing the divine conch\] were born in the sea which helps everyone, you should help people like me too.
+
+**karudhAdhu ….. vaLarndhu** – the underlying meaning is that just as you grew up inside the physical form of the monster without considering his faults, you should also help us, without looking at our faults.
+
+**thIya asurar nadalaip pada muzhangum thORRaththAy** – you remained as the eminent one by roaring during the battles which emperumAn fought \[with the demons and the monsters\], such that they suffered. Just as he was born in the clan of *yadhu*, you were born in the ocean. Just as he grew up in thiruvAyppAdi \[SrI gOkulam\] which was under the reign of monster kamsan, you too grew up inside the body of monster *panjasanan*. Just as he shifted to dhwArakA, keeping it as his capital, in order to avoid invasion of entities such as *kAlayavanan*, *jarAsandhan* et al, you too shifted to the divine hand of emperumAn. Just as he destroyed wicked entities such as dhuryOdhana et al, you also roared, just as it has been mentioned in bhagavadh gIthA 1-19 “*sa ghOshO dhArtharAshtrANAm hrudhayAni vyadhArayath*” (the uproar of that pAnchajanyam broke the hearts of the sons of dhrutharAshtra), you also roared such that all those who had the nature of monsters perished, as mentioned in SrI vishNu purANam 5-21-29 “*yasya nAdhEna dhaithyAnAm balahAnirajAyatha*” (through the uproar of which divine conch, the strength of monsters was destroyed). It is not that there are many features where you are equivalent to emperumAn. She says that there is a special distinction for him over emperumAn.
+
+**nal sangE** – since emperumAn creates entities based on their karmas (past deeds), he would take into account both the faults and good deeds, reward the entities for their good deeds and punish them for the bad ones. Thus, he acts like an *irukaraiyar* (river which has banks on either side). However, the significant distinction for you, the divine conch, over emperumAn, is that you consider even the faults of those who are affectionate towards emperumAn as desired qualities and do good for them. Even emperumAn will not match you, on this, oh eminent conch! Here, the vyAkyAtha \[commentator\] of this prabandham, periyavAchchAn piLLai cites a narrative which signifies the *svApadhESam* \[distinguished meaning\] of pAnchajanyam being born in one place, growing up in one place and carrying out an activity. The narrative shows how a person should be born in *thirumanthram*, grow up in *dhvayam* and be firmly established in *dhvayArtham* (the meaning of *dhvayam*) \[*thirumanthram* and *dhvayam* are two out of the three esoteric principles which are very close to SrIvaishNavas\]. The narration is as follows: A person by name *mAdhavAchAr*, who was popularly known as *vEdhAnthi*, was living in *mElainAdu* (thirunArAyaNapuram), in an affluent manner, in an environment of enjoyment. He was won over in a debate by {parASara\] bhattar (son of kUraththAzhwAn) and became bhattar’s disciple. After some time, wishing in his divine mind that he should shift to SrIrangam and serve bhattar, he gave up all his wealth, gave up his relatives too and became a *sanyasi* (renunciate). He was called as *nanjIyar*, by bhattar, respectfully. ananthAzhwAn, a disciple of emperumAnAr (bhagavadh rAmAnujar) had heard of his earlier affluent life and his present *sanyAsam*. He asked nanjIyar in a sorrowful tone “Oh jIyar! If you had been enjoying all the pleasures of life such as betel leaves, sandalwood paste, flower etc and taken refuge under emperumAn, would you have been pushed out of paramapadham? Why did you renounce everything and become a sanyAsi?” Other SrIvaishNavas, who were there, on hearing this, felt sad. However, they consoled themselves, thinking that due to his firm belief in his AchArya, he had given up everything. At that time, ananthAzhwAn mercifully said “It is not eminent if one gives up *gruhasthASramam* (living life as a married person) and takes up new birth in *sanyASramam* (living life as a renunciate). By understanding well the meanings of the three parts of *thirumanthram*, being born as a *SrIvaishNavan* \[a person becomes a SrIvaishNavan when he or she attains an AchAryan and surrenders to emperumAn through the AchAryan, following five tenets\] is the true birth”. To emphasise this, he said thrice “Be born in *thirumanthram*”. He mercifully said “All that you need to do is to be born in *thirumanthram*, grow up in *dhvayam* and be firmly engaged with meaning of dhvayam”. The implied meaning of this is that “As said in *thirumanthram* you should have *svarUpagyAnam* \[the basic knowledge that we are servitors of emperumAn and his followers\] and as said in *dhvayam* we should consider emperumAn as our means to attain him”.
+
+Next, we will consider the 3^(rd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. Just as the enemies are destroyed, the followers must be nurtured. She tells the divine conch that just as he \[conch\] was born and he grew up only for the sake of others, his activities too should be like that only.
+
+*kadalil piRandhu karudhAdhu panchasanan  
+udalil vaLarndhu pOy UzhiyAn kaiththalath  
+thidaril kudiyERith thIya asurar  
+nadalaip padai muzhangum thORRaththAy naRchangE*
+
+Oh beautiful SrI pAnchajanyAzhwAn! You are were born in the body of a demon *panchasanan* in the deep sea and grew there. Without considering it, you entered the most eminent place of the divine hand of emperumAn who is there forever. You have the greatness of blowing soundly such that demons suffered. Hence you should do this favour for me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। ऎदिरिगळै अऴिप्पदुबोले अडियार्गळै वाऴवैक्कवुम् वेण्डुम्। नी ऎप्पडि मऱ्ऱवर्गळुक्कागवे पिऱन्दु वळर्न्दायो अव्वाऱे उऩ्ऩुडैय कार्यङ्गळुम् इरुक्कवेण्डुम् ऎऩ्गिऱाळ्।
+
+*कडलिल् पिऱन्दु करुदादु पञ्जसऩऩ्  
+उडलिल् वळर्न्दु पोय् ऊऴियाऩ् कैत्तलत्  
+तिडरिल् कुडियेऱित् तीय असुरर्  
+नडलैप्पड मुऴङ्गुम् तोऱ्ऱत्ताय् नऱ्सङ्गे!*
+
+अऴगिय श्रीबाञ्जजन्याऴ्वाऩे! नी कडलिल् पिऱन्दु पञ्जसऩऩ् ऎऩ्ऱ असुरऩुडैय उडलिले पोय् वळर्न्ददैक् करुदामल् ऎक्कालत्तिल् इरुक्कुम् ऎम्बॆरुमाऩुडैय तिरुक्कैत्तलम् ऎऩ्गिऱ उयर्न्द इडत्तिल् कुडिबुगुन्दु कॊडिय असुरर्गळ् तुऩ्बप्पडुम्बडि पॆरिय कोषत्तैच् चॆय्युम् मेऩ्मैयैक् कॊण्डुळ्ळाय्। आदलाल् ऎऩक्कुम् नी इन्द उबगारत्तैच् चॆय्य वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- **दुष्थुलु शिक्षिंपबडिनट्ले, भक्तुलु कूडा रक्षिंपबडालि. तानु पुट्टि पॆरिगिंदि परोपकारमु कॊरकु कनुक, तन पनुलु कूडा अलागे उंडालि अनि आमॆ दिव्य शंखमुतो अंटुंदि.
+
+कडलिल् पिऱंदु करुदादु पंचशनन्  
+उडलिल् वळर्ंदु पोय् ऊळियान् कैत्तल  
+त्तिडरिल् कुडियेऱि त्तीय अशुरर्  
+नडलैप्पड मुळंगुं तोऱ्ऱत्ताय् नऱ्चंगे
+
+ओ अंदमैन श्री पांचजन्यमा! नीवु समुद्रपु लोतुलो पंचशनुडु अने राक्षसुडि शरीरं नुंडि जन्मिंचि अक्कडे पॆरिगावु. कानी दानितो निमित्तं लेकुंडा, नीवु अक्कडे नित्य निवासुडैन ऎंबॆरुमानुडि दिव्य हस्तमु वंटि अत्यंत उन्नत दशकि चेरुकुन्नावु. नी ध्वनितो राक्षसुलनु भयपॆट्टे गॊप्पतनं नीकुंदि. काबट्टि ई उपकारं नीवु नाकु चेयालि.
+</details>
+</details>
 </details>
 ## ०३ तडवरैयिन् मीदे
 
@@ -412,6 +873,78 @@ vAsudevan - Refers to both para-vAsudevan - The Supreme Lord in SrI vaikuNTham, 
 
 सरत्कालत्तिल् ऎल्लाक्कलैगळुम् निरम्बिऩ पूरणसन्दिरऩ् उदयगिरियिऩ् मेल् वन्दु तोऱ्‌ऱिऩाऱ्‌पोले, श्रीबाञ्जजन्यमे! नीयुम् कण्णबिराऩदु, तिरुक्कैयिऩ् मेले अऴगाग वीऱ्‌ऱिरुन्दु तोऱ्‌ऱानिऩ्ऱाय्, उऩदु पॆरुमैये पॆरुमैयॆऩ्ऱु कॊण्डाडुगिऱाळ्।  
 ऎम्बॆरुमाऩुडैय तिरुक्कै तडवरैयागवुम्, तिरुच्चङ्गाऴ्वाऩ् सरत्काल सन्दिरमण्डलमागवुम् उरुवगप् पडुत्तप्पट्टिरुक्किऩ्ऱमै अऱिग। उवा ऎऩ्ऱु - अमावास्यैक्कुम् पौर्णमिक्कुम् पॆयर्, इङ्गु पौर्णमि विवक्षिदम्, इडै उवाविल् - उवाविडैयिल् - पौर्णमियिले ऎऩ्गै। इऩि, उवर् ऎऩ्ऱु कडलुक्कुम् पॆयरुण्डादलाल्, ‘कडलिलैयिल् निऩ्ऱुम् तडवरैयिऩ्मीदु ऎऴुन्दाऱ्‌पोल‘ ऎऩ्ऱुमुरैक्कलामायिऩुम् सुवैगुऩ्ऱुम्। सरऱ्‌काल सन्दिरऩ् - वडसॊल् तॊडर्। वासुदेवऩ् ऎऩ्ऱदु - वसुदेवरुडैय पुत्तिरऩ् ऎऩ्ऱुम् ऎङ्गुम् निऱैन्दुऱैयुङ् गडवुळ् ऎऩ्ऱुम् पॊरुळ्बडुम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kOlam perum sangE* – Oh, beautiful, huge conch!  
+*saraRkAlam chandhiran* – moon, during the period of autumn  
+*uvA idaiyil* – on the day of full moon  
+*thada varaiyin mIdhu vandhu ezhundhAl pOl* – rising up, coming on the huge mountain on the eastern side  
+*vada madhuraiyAr mannan vAsudhEvan kaiyil* – on the divine hand of vAsudhEvan, the king of those who are in vada madhurai \[mathurA\]  
+*nIyum kudiyERi* – you had also taken residence  
+*vIRRirundhAy* – you remained, manifesting all your eminence
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, beautiful, huge conch! On the day of full moon, during the time of autumn, just like the moon rises up on the mountain on the eastern side, you have also taken residence on the divine hand of vAsudhEvan, who is the king of the people of mathurA, manifesting all your eminence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thadavaraiyin mIdhE saraRkAla chandhiran idai uvAvil vandhu ezhiundhAlE pOl** – On the day of full moon, on top of the rising mountain, just like the full moon appears with all its sixteen parts shining brightly.
+
+**thadavarai** – did not her father, periyAzhwAr, too praise emperumAn’s shoulder, as in periyAzhwAr thirumozhi 5-4-4 “*thadavaraiththOL*” (shoulders which are like huge mountains)! The opinion here is that the way the divine conch sat on that divine shoulder was similar to the full moon rising on top of the mountain on the eastern side.
+
+**saraRkAla chandhiran** – during the time of autumn, the sky will be clear, not muddled by any cloud. Hence, she is citing the autumn moon as an analogy for the white, divine conch.
+
+**idai uvAvil vandhu ezhundhAlE pOl** – the term *uvA* refers both to new moon and full moon. Here, since moon has been cited as an analogy for conch, the term *uvA* would refer to full moon. The phrase *idai uvAvil* has got transformed into *uvA idaiyil* (during full moon).
+
+**nIyum vada madhuraiyAr mannan vAsudhEvan kaiyil kudiyERi vIRRirundhAy** – you had also taken residence atop the divine hand of kaNNapirAn, who is the soon of SrI vasudhEvar and who is the king of mathurA, inseparable from his divine hand, manifesting all your eminence. How great is your opulence! ANdAL shows through the phrase *vada madhuraiyAr mannan*, emperumAn’s greatness, through the word *vAsudhEvan*, his simplicity, and through the word *kaiyil*, his divine beauty. Isn’t this combination \[of eminence, simplicity and beauty\] one which the AzhwArs enjoy repeatedly!
+
+**kOlap perum sangE** – Oh, the divine conch which is famous for beauty! The implied meaning is that apart from your beauty, because of your eminence, emperumAn too has attained added beauty.
+
+Next, we will consider the 4^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. She enjoys the beauty of sangaththAzhwAn.
+
+*thadavaraiyin mIdhE saraRkAla chandhiran  
+idaiyuvAvil vandhu ezhundhAlE pOl nIyum  
+vada madhuraiyAr mannan vAsudhEvan kaiyil  
+kudiyERi vIRRirundhAy kOlap perum sangE*
+
+Oh beautiful, huge pAnchajanyAzhwAn! Just as moon rises, from the rising mountain, during the time of autumn on a full moon day, you are residing on the divine hand of vAsudhEvan emperumAn who is the king of north mathurA, revealing all your greatness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। सङ्गत्ताऴाऩिऩ् अऴगै अऩुबविक्किऱाळ्।
+
+तडवरैयिऩ् मीदे सरऱ्काल सन्दिरऩ्  
+इडैयुवाविल् वन्दु ऎऴुन्दाले पोल् नीयुम्  
+वडमदुरैयार् मऩ्ऩऩ् वासुदेवऩ् कैयिल्  
+कुडियेऱि वीऱ्ऱिरुन्दाय् कोलप् पॆरुम् सङ्गे!
+
+अऴगिय पॆरिय श्रीबाञ्जजन्याऴ्वाऩे! इलैयुदिर् कालत्तुच् चन्द्रऩ् पौर्णमि तिऩत्तिल् पॆरिय उदयगिरियिल् वन्दु ऎऴुन्दाऱ्पोले वडमदुरैयिल् उळ्ळार्क्कुत् तलैवऩाऩ वासुदेवऩ् ऎम्बॆरुमाऩ् तिरुक्कैयिल् नीयुम् कुडियेऱि उऩ् मेऩ्मैयॆल्लाम् तोऱ्ऱुम्बडि इरुक्किऩ्ऱाय्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-  **दिव्य पांचजन्य सौंदर्यान्नि आमॆ आस्वादिस्तुंदि.
+
+तडवरैयिन् मीदे शरऱ्काल चंदिरन्  
+इडैयुवाविल् वंदु ऎळुंदाले पोल् नीयुं  
+वड मदुरैयार् मन्नन् वासुदेवन् कैयिल्  
+कुडियेऱि वीऱ्ऱिरुंदाय् कोलप्पॆरुं शंगे
+
+ओ अंदमैन, ब्रह्मंडमैन श्री पांचजन्यमा! शरदृतुवु समयंलो पौर्णमि रोजुन, पर्वतालनुंडि चंद्रुडु उदयिंचिनट्लु, नी वैभवान्नंता  तॆलियजेस्तू, नीवु उत्तर मधुरकि राजु अयिन वासुदेव भगवानुडि दिव्य हस्तमुलो निलयमै उन्नावु.
 </details>
 </details>
 </details>
@@ -543,6 +1076,90 @@ How is Sa’nkham superior in wealth to that of indra? It is true that indra, be
 इन्दिरऩुम् ऎऩ्ऱ उम्मैयाल्, इन्दिरऩ् सॆल्वत्तल् सिऱन्दवऩॆऩ्ऱु विळङ्गुम्, अवऩिऩुम् विञ्जिय सॆल्वमुडैयार् पलरिरुक्क क्षुत्रऩाऩ अव्विन्दिरऩै उम्मैगॊडुत्तॆडुत्तदु ऎङ्ङऩेयॆऩिल्, इदऱ्‌कुप् पॆरियवाच्चाऩ्बिळ्ळै इरण्डुवगैयाग अरुळिच्चॆय्वर्, इन्दिरऩ् ताऩ् निऩैत्तबोदु मऴैबॆय्वित्तुम् अल्लादबोदु तविर्न्दुम् पोरुगैयाले ऐच्वर्यमुळ्ळदु अव्विन्दिरऩुक्के ऎऩ्ऱिरुप्पर्गळ् इडैयरुमिडैच्चिगळुम्। आऩदुप्पऱ्‌ऱियेयऩ्ऱो अवर्गळ् अव्विन्दिरऩुक्के आरादऩै सॆय्दुवन्दार्गळ्। इप्पोदु आण्डाळ् इडैप्पॆण् समादियिल् इरुक्किऩ्ऱाळादलाल् अव्विडैप्पॆण्गळिऩ् करुत्तिऩ्बडि अरुळिच्चॆय्गिऱाळ् ऎऩ्बदु मुदल् समादानम्। इरण्डावदु समादानम्, - इङ्गु इन्दिरऩ् ऎऩ्ऱदु साक्षात् परमात्मावैये सॊल्लिऱ्‌ऱागवुमाम्, वेद वेदान्ददात्परियङ्गळै निष्कल्मषमागत् तेर्न्दुणर्न्दुळ्ळ पॆरियाऴ्वारदु तिरुमगळादलाल्, इन्द्रादि सप्तङ्गळ् परमात्म वासगङ्गळॆऩ्ऱु वेदान्दसास्त्र सित्तान्मागैयाले अदऩैयडियॊऱ्‌ऱिक् कूऱिऩबडि। श्रीबाष्यत्तिल् मुदल् अत्यायत्तिऩ् मुदऱ्‌पादत्तिऩ् मुडिवु अदिगरणमागिय इन्द्रप्राणादिगरणत्तिल् इव्विषयम् विसदमागक् काणत्तगुम्। परमात्मावुम् उऩ्ऩोडु सॆल्वत्तुक्कु एलाऩ् ऎऩ्ऱदु - अवऩुडैय स्वादन्दिरियच् चॆल्वमाऩदु उऩ्ऩुडैय पारदन्दिरियच् चॆल्वत्तिऱ्‌कुत् तोऱ्‌ऱुप्पोय्विडुमॆऩ्गै। पारदन्दिरियत्तिऩ् ऎल्लैनिलत्तिल् निऱ्‌पवर्गळैयऩ्ऱो लक्ष्मीसम्बन्नरागच् चॊल्लिप्पोरुवदु। “अरसमर्न्दाऩडि सूडुमरसैयल्लाल् अरसागवॆण्णेऩ् मऱ्‌ऱरसुदाऩे“।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*chandhiramaNdalam pOl dhAmOdharan kaiyil*  
+*andharam onRinRi Eri avan seviyil*  
+*mandhiram koLvAyE pOlum valam puriyE*!**  
+*indhiranum unnOdu selvaththukku ElAnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*valam puriyE* – Oh conch, which has curled on the right side!  
+*dhAmOdharan kaiyil* – on the divine hand of kaNNa pirAn  
+*chandhira maNdalam pOl* – like the lunar region  
+*andharam onRu inRi Eri* – remaining without any break  
+*avan seviyil* – in his divine ears  
+*mandhiram koLvAy pOlum* – you appeared as if you were speaking secretive words  
+*indhiranum* – even indhra (who is famous for having lot of wealth)  
+*selvaththukku* – in matters of wealth  
+*unnOdu ElAn* – will not match you
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the divine conch which has curled on the right side! You are remaining on the divine hand of kaNNa pirAn, like a lunar region, without any break. You appear to be speaking secretive words with him. Even indhra, who is famous for being wealthy, will not match you in matters of wealth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**chandhira maNdalam pOL dhAmOdharam kaiyil Eri** – your seating on the divine hand of dhAmOdharan (emperumAn who has a scar on his midriff) appears like the lunar region. The way he his holding you in his divine hand, appears like princes who hold a flask of rosewater in order to treat themselves, when they suffer from cold.
+
+**dhAmOdharan kaiyil** – for those who see him, the scar on his stomach region would appear as if he had been very obedient to his mother yaSOdhAp pirAtti, when he allowed her to tie a rope around his stomach. The implied meaning here is that “if people see you \[addressing pAnchajanyam) should you not appear to be obedient to emperumAn and his followers and carry out our task?”
+
+**dhAmOdharan** – one who bears a scar on his stomach to indicate that he had been tied down by yaSOdhAp pirAtti with short ropes, joined together.
+
+**andharam onRu inRI ERi** – she expresses her amazement that he is continuously on his divine hand, without separating from him ever, unlike his consorts who had to leave him at some point of time or the other. Alternatively, it could be construed that she is praising him that he is always on the divine hands of emperumAn, without separating from him, unlike relatives who will be around when the person is doing well but will disappear when any misfortune befalls him. Even the divine disc, who is held by emperumAn on his right hand, has to leave his divine hand, just as it has been mentioned in thiruvAimozhi 10-6-8 “*karudhumidam porudhu – kainninRa chakkaraththan*” (emperumAn has the divine disc which goes where his heart desires and returns, to stay on his divine hand). You do not have such misfortune. The implied meaning is that even during the times of battle, you are residing on his hand or his mouth, without separating from him, ever.
+
+**avan seviyil mandhiram koLvAyE pOlum** – you appear to be whispering something secretive in his divine ears. It appears as if you are whispering in his divine ear “There are many consorts who are unable to sustain themselves, after separating from you”.  The implied meaning is that “Tell him about me also”. The term *mandhiram koLLugai* has transformed into *mandhiram kodukkai*, which refers to telling him secretive information.
+
+**valam puriyE** – while the other conches have curled towards the left side, in an anti-clockwise manner, and are termed as *idam puri* \[curled on the left side\], you have curled in a clockwise manner, towards the right and hence are called in a distinguished manner as *valam puri*. The meaning implied is that just as you have a distinguished name, having curled to the right, your action too should be distinguished, by uniting people like me, who are without any refuge, with him.
+
+**indhiranum unnOdu selvaththukku ElAnE** – even indhra \[lord of celestial entities\] who has the most distinguished wealth, will not equal you in matters related to *aiSwaryam* (opulence). Since she belongs to the clan of cowherds who think that indhra, who could make rains to pour down when he wishes to and deny rains when he wishes to, is a wealthy entity, she too considers him to be an example of wealthy person. Aren’t cowherds known for celebrating a festival for indhra, just as it has been mentioned in periya thirumozhi 2-3-4 “*indhiranukkenRu AyargaL eduththa ezhil vizhavu*” (the distinguished celebration undertaken by cowherds for the sake of indhra)? Alternatively, just as periyAzhwAr had mentioned in periyAzhwAr thirumozhi 4-3-11 “*vEdhAntha vizhupporuLin mElirundha viLakkai vittuchiththan viriththananE*” (mercifully explained by vishNuchiththar who spoke about emperumAn who is the most distinguished meaning among the eminent meanings mentioned in the upanishaths and who is effulgent), since she is the divine daughter of the most learned periyAzhwAr, who knows that terms such as *indhra, prANa* etc refer to emperumAn who remains their *antharyAmi* (indwelling soul) or even directly, we could consider the term *indhra* to refer to emperumAn himself. His wealth of *svAthanthryam* (being totally independent) will not match your wealth of *pArathanthryam* (being totally dependent on emperumAn). How is this possible? For a chEthana entity \[one with knowledge), once *prAthikUlyam* (unfavourable to emperumAn) which had been with him since time immemorial, gets destroyed and he becomes an *AnukUlya* entity (one who is favourable to emperumAn), emperumAn’s *svAthanthryam* gets destroyed. The *pArathanthryam* of a chEthana entity is always indestructible. Thus, the *pArathanthryam* of SrI pAnchajanyAzhwAn which lasts forever is better than emperumAn’s *svAthanthryam* which will get destroyed at some point of time. That chEthana’s *pArathanthryam* is highly distinguished has been shown in SrI rAmAyaNam bAlakANdam 18-28 “*sarvapriyakarasthasya rAmasyApi SarIratha*: l *lakshmanO lakshmisampannO bahi*: *prANa ivApara*: ll” (lakshmaNa, who has the wealth of servitude, was one who carried out all the affectionate deeds for SrI rAma, more than SrI rAma’s divine form, and was another *prANan* (soul) for SrI rAma, outside his physical form). SrI rAmAyaNam yudhdha kANdam 131-93 says “*sarvAthmanA paryanunIyamAnO yadhA na saumithrir upaithi yOgam* l *niyujyamAnO’pi cha yauvarAjyE thathO’bhyashinjath bharatham mahAthmanA* ll” (Despite being requested in all manner and despite being ordained, since lakshmaNa did not agree to being crowned as the *yuvarAja* (prince), SrI rAma, the most eminent entity, crowned bharatha as the *yuvarAja*). Such lakshmaNa, who refused to be crowned as the prince, despite a lot of compulsion, is fit to be called as *lakshmi sampannan* (one with lot of wealth) in the previous SlOkam \[SrI rAmAyaNam bAlakANdam 18-28\]. SrI rAmAyaNam sundhara kANdam 33-28 says “*prAgEva thu mahAbhAga*: *saumithrir mithranandhana*: l *pUrvajasyAnuyAthrArthE  dhrumachIrairalankrutha*: ll” (lakshmaNa, who is the most fortunate, who makes those who are favourable, to be happy and who is the son of sumithrA, decorated himself with clothes made of tree bark, in order to accompany his elder brother SrI rAma, even before SrI rAma). Thus, even when perumAL \[SrI rAma\] avoided coronating himself, did not iLayaperumAL \[lakshmaNa\] crown himself as the prince of *pArathanthryam*! Hence, it is clear that pAnchajanyan’s *pAathanthryam* which is unavoidable, is better than emperumAn’s *svAthanthryam* which is avoidable.
+
+Next, we will consider the 5^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. She tells him, who is capable of speaking about confidential matters, to talk about her to emperumAn.
+
+*chandhira maNdalam pOl dhAmOdharan kaiyil  
+andharam onRinRi ERi avan seviyil  
+mandhiram koLvAyE pOlum valampuriyE!  
+indhiranum unnOdu selvaththukku ElAnE*
+
+Oh conch who has curled to the right! You are staying forever on the divine hand of dhAmOdhara emperumAn like the galaxy of moon, appearing to speak secretive matters. Even indhra, who is opulent, will not match you in the true wealth of servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎम्बॆरुमाऩिडत्तिल् रहस्यम् पेसक्कूडिय नी ऎऩ्ऩैप्पऱ्ऱि अवऩुक्कुच् चॊल्लवेण्डुम् ऎऩ्गिऱाळ्।
+
+*सन्दिर मण्डलम् पोल् तामोदरऩ् कैयिल्  
+अन्दरम् ऒऩ्ऱिऩ्ऱि एऱि अवऩ् सॆवियिल्  
+मन्दिरम् कॊळ्वाये पोलुम् वलम्बुरिये!  
+इन्दिरऩुम् उऩ्ऩोडु सॆल्वत्तुक्कु एलाऩे*
+
+वलम्बुरिच्चङ्गे! तामोदरऩ् ऎम्बॆरुमाऩ् तिरुक्कैयिल् सन्द्र मण्डलम्बोले इडै विडामल् इरुन्दु कॊण्डु अवऩुडैय कादिल् रहस्यम् पेसुवदैप्पोले इरुक्किऩ्ऱाय्। सॆल्वत्तिल् मिगुन्द इन्द्रऩुम् उण्मैयाऩ कैङ्गर्यच् चॆल्वत्तिल् उऩक्कु ऒप्पागमाट्टाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-** अंतरंग विषयाल गुरिंचि माट्लाडे सामर्थ्यं उन्न अतडिनि, ऎंबॆरुमानुडितो तन गुरिंचि माट्लाडमनि आमॆ प्रार्थिस्तुंदि.
+
+चंदिर मंडलं पोल् दामोदरन् कैयिल्  
+अंदरं ऒन्ऱिन्ऱि एऱि अवन् शॆवियिल्  
+मंदिरं कॊळ्वाये पोलुं वलंपुरिये!  
+इंदिरनुं उन्नोडु शॆल्वत्तुक्कु एलाने
+
+कुडिवैपुकि मॆलिक तिरिगि उन्न ओ शंखमा! चंद्र मंडलमु वलॆ नीवु दामोदर भगवानुडि दिव्य हस्तमुलो मॆलिक तिरिगि नित्य निवासमु उंडि, आतनि चॆविलो रहस्य विषयालु माट्लाडुतुन्नट्लुगा कनिपिस्तुन्नावु. स्वर्गाधि पति अयिन इंद्रुडु कूडा निजमैन नी सेवा संपदकि सरितूगलेडु.
+</details>
+</details>
 </details>
 
 ## ०५ उन्नोडुडने ऒरुकडलिल्
@@ -665,6 +1282,91 @@ None of the other things that were born with you in the ocean got to be famous o
 ओ पाञ्जसऩ्ऩियमे! नी पिऱन्दविडत्तिल् उऩ्ऩैप्पोलप् पिऱन्दवर्गळ् ऎत्तऩैयोबेर्गळ् इरुक्किऱार्गळऩ्ऱे, अवर्गळै यारावदु नॆञ्जिलुम् निऩैप्पारुण्डा? अवर्गळुडैय स्वरूबम् इप्पडिप्पट्टदु, स्वबावम् इप्पडिप्पट्टदॆऩ्ऱु यारावदु अऱिय विरुम्बिऩारुण्डा? इल्लै, अप्पडियिरुक्क, उऩक्कॊरुत्तऩुक्कु मात्तिरम् वन्द वाऴ्च्चि ऎऩ्ऩे!, कण्णबिराऩुडैय तिरुवायिलमुदत्तै अल्लुम् पगलुम् अरुन्दुगिऩ्ऱाये! उऩ्ऩुडैय पाक्कियमे पाक्कियम् ऎऩ्ऱु कॊण्डाडुगिऩ्ऱाळ्।  
 इऩ्ऩार् इऩैयार् - इऩ्ऩ उरुवत्तै युडैयवर्गळ्, इऩ्ऩ इयऱ्‌कैयैयुडैयवर्गळ्। “इऩ्ऩारिऩियारॆऩ्ऱु“ ऎऩ्ऱ पाडमुम् ऒरुवाऱु ऎऩ्ऱु पॊरुळाय्, उऩ्ऩोडुडऩे ऒरुगडलिल् वाऴ्वारुडै नऩ्मैदीमैगळैप् पऱ्‌ऱिच् चिन्दिप्पारारुमिल्लै ऎऩ्ऱु करुत्तागलाम्।  
 पाञ्जसऩ्ऩियमे!-नाऩ् पॆरियाऴ्वार्बाडे वळर्न्दुम् पयऩऱ्‌ऱिरानिऩ्ऱेऩ्, नी पञ्जजनासुरऩ्बाडे वळर्न्दुम् ऒप्पऱ्‌ऱ पयऩ्बॆऱ्‌ऱिरानिऩ्ऱाय्, पिऱप्पिलुम् वळर्बिलुम् ऎऩ्ऩ इरुक्किऱदु? अत्रुष्टम् सॆव्वऩेयिरुत्तल् वेण्डुम्, अह्दु उऩक्कु नऩ्गु अमैन्ददुगाण् - ऎऩ्गिऱाळ् पोलुम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*unnOdu udanE oru kadalil vAzhvArai*  
+*innAr inaiyAr enR(u) eNNuvAr illai kAN*  
+*mannAgi ninRa madhusUdhan vAyamudham*  
+*pannALum uNginRay pAnchasanniyamE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pAnchasanniyamE*! – Oh, divine conch!  
+*oru kadalil* – in the same ocean  
+*unnOdu udanE* – along with you  
+*vAzhvArai* – many others who live  
+*innAr inaiyAr enRu eNNuvAr illai kAN* – see, no one respects as an entity  
+(Only you alone)  
+*man Agi ninRa* – one who is the lord of every one  
+*madhusUdhan* – kaNNapirAn’s  
+*vAy amudham* – nectar of the divine mouth  
+*pal nALum* – for a long time  
+*uNginRAy* – are drinking  
+(Hence, you alone are fortunate)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the divine conch! No one respects any of the many other conches, which live along with you in the same ocean, as an entity. You have been, for a long time, drinking the nectar from the mouth of madhusUdhanan, who is lord of all. How fortunate, are you!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**unnOdudanE ….. eNNuvArillai kAN** – In the same ocean where you lived, there are many other conches. But there is no one who has given a name to any of those conches. How great is it that you had lived a unique life! The implied meaning is that there is none who would think of the *svarUpam* (basic nature), referred to by the term *innAr* in the pAsuram or their characteristics, referred to by the term *inaiyAr* in the pAsuram, for all those other conches.
+
+**mannAgi ninRa** – One who is the head of all the worlds, as mentioned in mahAbhAratham ASva parvam 43-13 “*rAjAdhi rAjas sarvEshAm vishNur brahmamayO mahAn* l *ISvaram tham vijAnIma*: *sa pithA sa prajApathi* ll” (vishNu alone is the radiant entity who is the emperor of all the kings, who is eminent as *brahmasvarUpi* (with the nature of the supreme entity). We all know him alone as *ISvaran* (one who controls all). He alone is the father; he is also the progenitor).
+
+**madhusUdhan** – one who annihilated the monster, madhu. This (madhusUdhanan) is not merely a divine name, but implies that he has the nature of weeding out hurdles for his followers.
+
+**vAy amudham** – the nectar from the divine mouth of one who has such eminence
+
+**pannALum uNginRAy** – we, his consorts, are the ones who have to constantly drink in that nectar. However, you enjoy that always, making us to enjoy it on occasions only.
+
+**pAncha sanniyamE** – Oh, conch, born from the stomach of the monster, *panchasanan*! I, born to periyAzhwAr, am falling at your feet while you, born to a monster, are enjoying every day.
+
+Next, we will consider the 6^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. She tells the divine conch that other conchnes will not equal him since he is constantly imbibing emperumAn’s nectar of mouth.
+
+*unnOdu udanE oru kadalil vAzhvArai  
+innAr iNaiyAr enRu eNNuvAr illai kAN  
+mannAgi ninRa madhusUdhan vAy amudham  
+pannALum uNginRAy pAnchasanniyamE!*
+
+Oh pAnchajanyAzhwAn! No one respects the other conches who are living with you in the same ocean. You are the only one who is drinking the nectar of emperumAn’s mouth for a very long time. Hence only you are the fortunate one.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। ऎम्बॆरुमाऩिऩ् वागम्रुदत्तै नी ऎप्पॊऴुदुम् परुगिक्कॊण्डिरुप्पदाल् मऱ्ऱ सङ्गुगळ् उऩक्कु ओप्पागादु ऎऩ्गिऱाळ्।
+
+*उऩ्ऩोडु उडऩे ऒरु कडलिल् वाऴ्वारै  
+इऩ्ऩार् इऩैयार् ऎऩ्ऱु ऎण्णुवार् इल्लै काण्  
+मऩ्ऩागि निऩ्ऱ मदुसूदऩ् वाय् अमुदम्  
+पऩ्ऩाळुम् उण्गिऩ्ऱाय् पाञ्जसऩ्ऩियमे!*
+
+श्रीबाञ्जजन्याऴ्वाऩे! ऒरे कडलिल् उऩ्ऩोडु कूडवे वाऴ्गिऩ्ऱवर्गळाऩ सङ्गुगळ् मुदलाऩ मऱ्ऱुम् पलरै ऒरु पॊरुळागवुम् मदिप्पारिल्लै पार्! नी ऒरुवऩे ऎल्लोरुक्कुम् तलैवऩाऩ मदुसूदऩ् ऎम्बॆरुमाऩिऩ् वागम्रुदत्तैप् पल कालमागप् परुगिक् कॊण्डिरुक्किऱाय्। आगैयाल् नीये पाक्यवाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **इतर शंखालकि वारु समानंगा कारनि, ऎंदुकंटे वारु निरंतरं ऎंबॆरुमानुडि अधर मकरंदान्नि आस्वदिस्तारनि आमॆ पांचजन्यमुतो अंटुंदि.
+
+उन्नोडु उडने ऒरु कडलिल् वाळ्वारै  
+इन्नार् इणैयार् ऎन्ऱु ऎण्णुवार् इल्लै काण्  
+मन्नागि निन्ऱ मदुसूदन् वाय् अमुदं  
+पन्नाळुं उण्गिन्ऱाय् पांचशन्नियमे!
+
+ओ पांचजन्यमा! अदे समुद्रंलो नीतो निवसिस्तुन्न इतर शंखालनु ऎवरू पट्टिंचुकोरु गौरविंचरु.  ऎंतो कालंगा ऎंबॆरुमानुडि नोटि मकरंदमु नीवु मात्रमे तागुतुन्नारु. काबट्टि अदृष्टवंतुडिवि नीवे.
 </details>
 </details>
 </details>
@@ -831,6 +1533,95 @@ The term SEit-tIrtham - the purifying waters that are far, far away, only refers
 “वलम्बुरिये! (नी मऱ्‌ऱवर्गळैप्पोल्) पोय् तीर्त्तमाडादे - सॆङ्गण्माल् तऩ्ऩुडैय वाय्त्तीर्त्तम् पाय्न्दाडवल्लाय्“ ऎऩ्ऱु अन्वयक्रमम्। सेय्त्तीर्त्तमाय् निऩ्ऱ ऎऩ्ऱ अट्मॊऴि सॆङ्गण्मालुक्कु मागलाम्, सॆङ्गण्माल् तऩ्ऩुडैय वाय्त्तीर्त्तत्तुक्कुमागलाम्। सेय्त्तीर्त्तम् ऎऩ्ऱदु - नॆडुन्दूरत्तिलुळ्ळ तीर्त्तमॆऩ्ऱबडियाय्, अदऩाल् अरुमै काट्टप्पट्टदाय्, अदऩाल् मिक्कसिऱप्पु काट्टप्पट्टदामॆऩ्ग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*pOyththIrththamAdAdhE ninRa puNarmarudham*  
+*sAyththIrththAn kaiththalaththE ERik kudikoNdu*  
+*sEyththIrththamAy ninRa sengaNmAl thannudaiya*  
+*vAyththIrththam pAyndhAda vallAy valam puriyE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*valam puriyE*! – Oh, the conch which has curled on the right side!  
+*pOy* – going for a long distance  
+*thIrththam* – in rivers such as gangA etc  
+*AdAdhE* – without having to undergo difficulties for taking a bath  
+*ninRa* – standing as two trees, due to the curse of sage nAradha  
+*puNar marudham* – twin marudha trees \[a species of tree, Indian laurel\]  
+*sAyththu IrththAn* – kaNNa pirAn who felled them, breaking them into two, his  
+*kaiththalam ERi* – going on to this divine hand  
+*kudi koNdu* – residing (there) permanently  
+*sEy thIrththam Ay ninRa* – the most sacred water for the entire world  
+*sem kaN mAl thannudaiya* – kaNNapirAn, who has lotus-like eyes, his  
+*vAy thIrththam* – in the water, which is in his divine mouth  
+*pAyndhu* – settling  
+*Ada vallAy* – you have the fortune of having a bath
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the divine conch which has curled on the right side! For taking a bath you do not have to walk a long distance and face difficulties in having a bath in rivers such as gangA etc. You can get on to the divine hand of kaNNapirAn, who snapped the twin *marudha* trees \[by going between then\], reside permanently there and have a bath in the most sacred water for the entire world, which is in the divine mouth of kaNNa pirAn, who has lotus-like eyes. How fortunate are you!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pOyth thIrththamAdAdhE** – people in the world walk for thousands of miles in order to immerse themselves in salty waters and brackish waters. While such is the situation, while staying in the same place where you are residing, you are immersing yourself in the most sacred, most enjoyable water; how to call your fortunate situation!
+
+**ninRa puNar marudham sAyththu IrththAn kaiththalaththE** – two celestial entities, *naLa* and *kUbara*, due to a curse by sage nAradha, became marudha trees. A monster, set upon krishNa by kamsa, pervaded those trees which hardly had any gap between them. Creating a space between those two marudha trees, kaNNa pirAn went between those two trees, dragging a mortar to which he had been tied, by yaSOdhA. When the mortar went between them, the trees snapped and fell down. Hearing that noise, emperumAn turned back, with a childish face. On the divine hand of such emperumAn…
+
+**ERik kudikoNdu** – Just as it has been mentioned in SrI vishNu purANam 5-3-11 “*upasamhara sarvAthman*! *rUpam Ethachchathurbhujam* l *jAnAthu mA’vathAram thE kamSO’yam dhithijanmaja* ll” (Oh one who is all pervading! Please hide your divine form with four divine hands. Let not kamsan, the monster, know about your divine incarnation), SrI pAnchajanyAzhwAn had seen the danger which came when he hid himself, along with the divine disc, in order to fulfil the command of parents, when born as a human entity. Hence, he firmly decided “From now onwards, we should never separate ourselves from emperumAn”. Hence, he dwells continuously on emperumAn’s hand, without ever separating from him.
+
+**sEyth thIrththamAy ninRa** – remaining as the sweetest and most sacred water. This term could be taken as an adjective for *vAyththIrththam* and also for *sengaNmAl*. SrI rAmAyaNam uththara kANdam 82-9 says “*pAvanas sarvalOkAnAm thvamEva rughunandhana*” (Oh raghunandhana! \[SrI rAma\] You are the one who purifies all the worlds); mahAbhAratham vana parvam thIrthayAthrA 88-26 says “*pavithrANAm hi gOvindha: pavithram param uchyathE* l *puNyAnAmapi puNyOsau mangalAnAncha mangaLam* ll” (Among the pure entities, gOvindha is considered as the purest; among the virtuous entities, he is the most virtuous; among the auspicious entities, he is the most auspicious). thiruvAimozhi 2-8-6 says “*thIrththan ulagaLandha sEvadi..*” (the divine feet of the purest entity who measured all the worlds..). As seen from these pramANams (authentic texts), when he is spoken of as the most pious entity, is it needed to say that the divine nectar from his mouth is the most distinguished one!
+
+**sengaNmAL thannudaiya** – chAndhOgya upanishath says that emperumAn has divine eyes which are like lotus, just then blossomed by sUrya (sun). Such sarvESvaran’s ….
+
+**vAyththIrththam pAyndhAda vallAy** – just like one immerses in that portion of the sea where nectar is available, you are capable of immersing in the nectar of his divine mouth which is the most pious. Are you not standing near the entrance to that divine mouth and having your bath!
+
+**valam puriyE** – just as you have a distinction in your enjoyment, you have a distinction in your physical feature too, by curling on the right side, says ANdAL, praising him.
+
+Next, we will consider the 7^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. She is praising him saying that he is fortunate to have a bath in the divine water of emperumAn’s mouth.
+
+*pOyth thIrththam AdAdhE ninRa puNar marudham  
+sAyththIrththAn kaiththalaththE Erik kudikoNdu  
+sEyth thIrththamAy ninRa sengaNmAl thannudaiya  
+vAyth thIrththam pAyndhAda vallAy valampuriyE!*
+
+Oh conch which has curled on the right side! You do not have to take the trouble of walking long distances in order to take a bath in sacred rivers such as gangA etc \[in order to purify yourself\]. Instead, you climbed on to the divine hand of kaNNan who uprooted two trees \[which had been possessed by two demons\] which had stood as trees due to sage nAradha’s curse. You have got the fortune of settling well in the water inside the mouth of sarvESvaran, who has reddish eyes \[reflecting affection towards devotees\] and you take your bath there forever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। ऎम्बॆरुमाऩुडैय वाय्त्तीर्त्तत्तिलेये नीराडुम् पाक्यम् पॆऱ्ऱवऩे ऎऩ्ऱु कॊण्डाडुगिऱाळ्।
+
+*पोय्त्तीर्त्तम् आडादे निऩ्ऱ पुणर् मरुदम्  
+साय्त्तीर्त्ताऩ् कैत्तलत्ते एऱिक् कुडि कॊण्डु  
+सेय्त्तीर्त्तमाय् निऩ्ऱ सॆङ्गण्माल् तऩ्ऩुडैय  
+वाय्त्तीर्त्तम् पाय्न्दाड वल्लाय् वलम्बुरिये!*
+
+वलम्बुरिच्चङ्गे! वॆगुदूरम् नडन्दु पोय् कङ्गै मुदलिय पुण्य नदिगळिले नीराड वेण्डिय कष्टङ्गळैप्पडामल् नारद साबत्ताले मरमाय् निऩ्ऱ इरट्टै मरुद मरङ्गळैच् चाय्त्तुत् तळ्ळिऩ कण्णबिरऩुडैय तिरुक्कैत्तलत्तिऩ् मेलेऱि अङ्गेये निरन्दरमाग वासम् सॆय्दुगॊण्डु मिगवुम् उयर्न्द तीर्त्तमागिय (पुण्णिय नीरागिय) सिवन्द कण्गळैयुडैय सर्वेच्वरऩुडैय वायिलुळ्ळ तीर्त्तत्तिले नऩ्ऱागप् पडिन्दु नीराडुम् पाक्यत्तैप् पॆऱ्ऱुळ्ळाय्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **ऎम्पॆरुमानुडि नोटिलोनि दिव्य जलमुलो स्नानमाडे अदृष्टान्नि पॊंदिनंदुकु आमॆ अतडिनि कीर्तिस्तुंदि.  
+
+पोय् त्तीर् त्तं आडादे निन्ऱ पुणर् मरुदं  
+शाय् त्तीर् त्तान् कैत्तलत्ते एरिक्कुडिकॊंडु  
+शेय् त्तीर् त्तमाय् निन्ऱ शॆंगण्माल् तन्नुडैय  
+वाय् त्तीर् त्तं पाय्ंदाड वल्लाय् वलंपुरिये!
+
+कुडि वैपुन मॆलिक तिरिगिन ओ शंखमा! निन्नु नीवु शुद्धि चेसुकोवडानिकि गंगा मॊदलैन पवित्र नदुललो स्नानं माडेंदुकु दूर दूरं वेल्लाल्सिन अवसरं नीकु लेदु. बदुलुगा, नारदुनि शापं कारणंगा वृक्ष रूपमुलो निलबडि उन्न राक्षसुलनि कूल्चि नेलमट्टं चेसिन कृष्णुडि दिव्य हस्थान्नि अधीष्थिंचावु. ऎर्रटि नेत्रमुलु \[भक्तुल पट्ल आप्यायतनु प्रतिबिंबिस्तुंदि\] उन्न सर्वेश्वरुनि नोटि मकरंदमुलो स्थिरमै उंडे अदृष्टान्नि नीवु पॊंदावु, नीवु नित्य स्नानं अक्कडे चेसे अदृष्टान्नि पॊंदावु.
+</details>
+</details>
 </details>
 ## ०७ शॆङ्गमलनाण् मलर्
 
@@ -977,6 +1768,92 @@ Se’n_kamala nAN malar mEl tEn nugarum annam pOl - like a swan that is drinking
 आऴ्वाऩरुळिच्चॆय्द, सुन्दरबाहुस्तवत्तिल् - “श्रीमत्वान्रिबदि पाणिदरलाप्जयुक्मम् आरूडयोर् विमलसङ्गरदाङ्गयोस्तु - एगोप्जमाच्रिद इवोत्तमराज हंस्, पत्मप्रियोर्क्क इव तत्स्मिदो त्विदीय“ ऎऩ्ऱ स्लोगत्तिल् तिरुच्चङ्गैप्पऱ्‌ऱि वरुणित्तिरुप्पदिल् इप्पाट्टिऩ् करुत्तु अमैक्कप्पट्टिरुक्किऩ्ऱमै अऱियत्तक्कदु
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*sengamala nANmalarmEl thEn nugarum annam pOl*  
+*sengaN karumEni vAsudhEvanudaiya*  
+*angaiththalam Eri anna vasam seyyum*  
+*sangaraiyA*! *un selvam sAla azhagiyadhE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nAL* – just then blossomed  
+*sem kamala malar mEl* – on a reddish lotus flower (settling down)  
+*thEn* – honey  
+*nugarum* – drinking  
+*annam pOl* – like the bird swan  
+*sem kaN karumEni vAsudhEvanudaiya* – kaNNa pirAn, who has reddish divine eyes and dark  
+divine form, his  
+*am kaiththalam ERi* – climbing on to his beautiful, divine hand  
+*anna vasam seyyum* – one who is reclining  
+*sangu araiyA*! – Oh pAnchajanyam, the best among the conches!  
+*un selvam* – your wealth  
+*sAla* – to a great extent  
+*azhagiyadhu* – see, it is eminent
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Just like a swan which is drinking honey from a reddish lotus flower that had just then blossomed, you have climbed on to the beautiful, divine hand of vAsudhEvan, who has reddish divine eyes and dark, divine physical form. Oh pAnchajanyam, the best among the conches! Your wealth of reclining on the divine hand of emperumAn is the most eminent.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sengamala nANmalar mEl thEn nugarum annam pOl** – The way SrI pAnchajanyAzhwAn is sitting on the reddish lotus-like divine hand of emperumAn is similar to a swan sitting on a just then blossomed lotus flower and drinking its honey.
+
+**sengaN karumEni vAsudhEvanudaiya angaiththalam ERi** – thaiththirIya upanishath bhruguvalli 10-4 says “*aham annam aham annam aham annam* l *aham annAdhO’ham annAdhO’ham annAdha*: ll” (\[the soul, when it reaches parama padham, says\] I am enjoyable, like food \[for emperumAn\]; this is repeated two more times. I eat the food \[which is the happiness of emperumAn (when he eats me)\]. This is also repeated two more times). As mentioned in this, due to the contact with pAnchajanyan, who is enjoyable like food for the hungry, emperumAn’s divine eyes manifest the noble quality of *vAthsalyam* (forbearance) and his cool, divine physical form removes the anguish of the beholder. Climbing on to the divine hand of such vAsudhEvan…
+
+**annavasam seyyum** – just as those who wish to sleep, recline on mattresses and keep tossing from side to side in order to get the food digested, pAnchajanyAzhwAn also reclines. Just as nammAzhwAr had said in thiruvAimozhi 9-7-3 “*chekkamalaththalar pOlum kaN kai kAl senganivAy, akkamalaththilai pOlum thirumEniyadigaLukkE*” (eyes, hands, divine feet and divine lips which are like reddish blossomed lotus flower, and a contrasting divine dark form like a dense leaf) emperumAn has his divine limbs which are like lotus flowers, which hide the pond in which the lotus flowers have bloomed. His divine form is like a green leaf which shows up amongst the lotus flowers. Swans reach that place in order to drink honey from the lotus flowers. ANdAL enjoys the whitish complexion and the great beauty of SrI pAnchajanyAzhwAn who adds colour to the divine form and divine limbs of emperumAn.
+
+**sangaraiyA** – Oh, the king of conches! SrI rAmAyaNam bAlakANdam 1-61 says “*thathO vAnararAjEna vairAnugathanam prathi* l *rAmAyAvEdhitham sarvam praNayAth dhu:kkithEna cha* ll” (Subsequently, sugrIva, the king of monkeys, who was in great distress, informed SrI rAma with affection, all that happened, while giving information to SrI rAma about how enmity developed with vAli). Just as sugrIva was the king of monkeys, SrI pAnchajanyAzhwAn was the king of conches. In the SlOkam cited above, it is to be relished that vAlmIki referred to sugrIva as the king of monkeys even before he was coronated, since SrI rAma had decided in his divine mind that sugrIva is the king of monkeys. Just as SrI rAma had decided in his divine mind that sugrIva is the king of monkeys, he had also decided that jatAyu is the king of vultures, as mentioned in SrI rAmAyaNam AraNya kANdam SlOkam 68-23 ”*grudhrarAjyam parithyajya pithrupaithAmaham mahath* l *mama hEthOrayam prANAn mumOcha pathagESvara*: ll” (Giving up the huge kingdom of vultures which came to him through his ancestors, this jatAyu, the king of vultures, gave up his life for my cause). Since he has qualified the kingdom of vultures as huge, through the term *mahath* (*pithru paithAmaham mahath grudhrarAjyam parithyajya*), perumAL \[SrI rAma\] thinks in his divine mind that the kingdom which jatAyu gave up for him was much bigger than his *ikshvAku* kingdom which he gave up when he left ayOdhyA.
+
+**sangaraiyA** – just as vAlmIki had referred to sugrIva as the king of monkeys and jatAyu as the king of vultures, considering their closeness and affection towards perumAL, ANdAL too refers to pAnchajanyAzhwAn as the king of conches, considering his closeness and affection towards emperumAn. The implied meaning is that his wealth is such great that all the conches fall at his feet and accept him as their emperor.
+
+**un selvam sAla azhagiyadhE** – she says that his wealth is very distinguished, more than the way in which she had described his wealth in the fourth pAsuram of this decad when she said “*indhiranum unnOdu selvaththukku ElAnE*”.
+
+Next, we will consider the 8^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. She praises the good fortune of SrI pAnchajanyam who is lying on the divine hand of emperumAn.
+
+*sengamala nANmalar mEl thEnugarum annam pOl  
+sengaN karumEni vAsudhEvanudaiya  
+angaith thalam ERi annavasam seyyum  
+sangaraiyA! un selvam sAla azhagiyadhE*
+
+Just like swan which settles and drinks the honey from a freshly blossomed lotus flower, you have climbed on the beautiful divine hand of kaNNan emperumAn who has reddish eyes and black form and are reclining there. Oh pAnchajanya who is the leader among conches! Your wealth of servitude is absolutely great.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। ऎम्बॆरुमाऩ् तिरुक्कैगळिलेये सयऩित्तिरुक्कुम् श्रीबाञ्जजन्यत्तिऩ् पाक्यत्तैक् कॊण्डाडुगिऱाळ्।
+
+*सॆङ्गमल नाण्मलर् मेल् तेऩुगरुम् अऩ्ऩम् पोल्  
+सॆङ्गट् करुमेऩि वासुदेवऩुडैय  
+अङ्गैत् तलम् एऱि अऩ्ऩ वसम् सॆय्युम्  
+सङ्गरैया! उऩ् सॆल्वम् साल अऴगियदे*
+
+पुदिदाग मलर्न्द सॆन्दामरैप्पूविल् पडिन्दु तेऩै नुगरुम् अऩ्ऩप्पऱवैबोऩ्ऱु सिवन्द तिरुक्कण्गळैयुम् करिय तिरुमेऩियैयुम् उडैय कण्णऩ् ऎम्बॆरुमाऩिऩ् अऴगिय तिरुक्कैत्तलत्तिऩ् मेलेऱि सयऩित्तिरुक्किऱ सङ्गुगळिऩ् तलैवऩाऩ श्रीबाञ्जजन्यमे! उऩ्ऩुडैय कैङ्गर्यच् चॆल्वमाऩदु मिगवुम् सिऱन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-**  ऎंबॆरुमानुडि दिव्य हस्तमुलो निलयुडै उन्न दिव्य श्री पांचजन्यमु यॊक्क अदृष्थान्नि आमॆ कीर्तिस्तुंदि.
+
+शॆंगमल नाण्मलर् मेल् तेनुगरुं अन्नन् पोल्  
+शॆंगण् करुमेनि वासुदेवनुडैय  
+अंगैत्तलं एऱि अन्नवशं शॆय्यिं  
+शंगरैया! उन् शॆल्वं शाल अळगियदे
+
+ताजागा विकसिंचिन तामर पुष्पमु नुंडि तेनॆलनु त्रागे हंसलागे, नीवु ऎर्रटि नेत्रमुलु मरियु नल्लनि स्वरूपमुन्न कृष्ण भगवानुडि अंदमैन दिव्य हस्थान्नि अधीष्थिंचावु. शंखाललो प्रमुखुडिवैन ओ पांचजन्यमा! नी सेवा संपद अपारमैनदि.
+</details>
+</details>
 </details>
 ## ०८ उण्बदु शॊल्लिल्
 
@@ -1098,6 +1975,90 @@ ANDAL is saying - “What you (pA’ncajanyam) do is patently unjust. Those who 
 पाञ्जसऩ्ऩियमे! = नी नल्लगुडियिऱ्‌ पिऱन्दु वळर्न्दिरुप्पायागिल् "वाऴाट्पट्टु निऩ्ऱीरुळ्ळीरेल् वन्दु मण्णुम् मणमुङ्गॊण्मिऩ्" ऎऩ्ऱुम् “नीराडप् पोदुवीर् पोदुमिऩो'' ऎऩ्ऱुम् ऎङ्गळैप्पोले परसम्रुत्तिक्कु आसैप्पडुवाय्; उप्पुक्कुऴियिले पिऱन्दु असुरऩ् वयिऱ्‌ऱिले वळर्न्दवऩागलाल् पिऱरैत् तुऩ्बप्पडुत्तुवदिलेये रुसियुडैयैयायिरा निऩ्ऱाय् ऎऩ्ऱ उट्करुत्तुत् तोऩ्ऱप् पाञ्जसऩ्ऩियमे! ऎऩ्गिऱाळ् पोलुम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*uNbadhu sollil ulagaLandhAn vAyamudham*  
+*kaNpadai koLLil kadalvaNNan kaiththalaththE*  
+*peNpadaiyAr un mEl perum pUsal sARRuginRAr*  
+*paNbala seyginRAy paNchasanniyamE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pAnchasanniyamE*! – Oh, conch!  
+*uNbadhu sollil* – to say about what you eat  
+*ulagu aLandhAN vAy amudham* – nectar from the divine mouth of emperumAn who measured all the worlds  
+*kaN padai koLLil* – to talk about where you sleep  
+*kadal vaNNan kaiththalaththE* – on the divine hand of that emperumAn who has the complexion of ocean  
+(Since your food and sleep are in that manner)  
+*peN padaiyAr* – all the womenfolk  
+*un mEl* – on matters related to you  
+*perum pUsal sARRuginRAr* – \[they\] are protesting loudly (that you are robbing them of their sustenance)  
+*paNbu ala seyginRay* – you are carrying out unreasonable act (such that they are distressed)  
+(says that this is not appropriate for you)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, conch! You eat the nectar from the divine mouth of emperumAn who measured all the worlds. You sleep on the divine hand of that emperumAn, who has the complexion of ocean. Since this is the way that you eat and sleep, all the womenfolk are protesting loudly, in matters related to you. You are carrying out unreasonable acts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**uNbadhu sollil ulagaLandhAn …… kaiththaththE** – wealthy people in the world would be only eating and sleeping. You too are eating the most distinguished food which is the nectar from the divine mouth of one who measured the worlds and sleeping on his divine hand, which is softer than lotus flower. This is how distinguished are your eating and sleeping activities.
+
+**vAyamudham kaiththalaththE** – your wealth is such that even after partaking of your food, there will still be plenty left on hand. The wealth, which is common to all followers of emperumAn’s, is the kingdom of donning his divine feet on the head. Your wealth is not common, like that. It is the wealth of eating the nectar from emperumAn’s divine mouth which is exclusive to his consorts. You eat, as emperumAn feeds you, glance at his divine form which removes the ennui and recline on his divine hand. You are like the devotees who eat to their heart’s content, the most enjoyable, divine foods which are available in temples, don the garland given in the evening and rest in the small rooms in the temple, in comfort.
+
+**peN padaiyAr un mEl perum pUsal sARRuginRAr** – All those born as women, for whom that nectar and the divine form would be the sustenance, are blaming you.
+
+**peN padaiyAr** – the implied meaning is that all the women in thiruvAyppAdi (SrI gOkulam) and all the women in mathurA, have joined together as a huge army and are blaming you.
+
+**paNbu ala seyginRAy** – you are indulging in unreasonable act which is not at all well-mannered. The act which you are indulging in, is not one which the most devoted followers of emperumAn, who engage with matters related to emperumAn and who desire more interaction with other devotees of emperumAn, would do. Those who are close to emperumAn would not enjoy anything for only self, but enjoy along with other followers.
+
+**pAnchasanniyamE** – this act appears to be appropriate for you, who had been born from a monster. She finds fault with pAnchajanyam since both her father, periyAzhwAr, who had said as in thiruppallANdu 3 “*vAzhAtpattu ninRIr uLLeerEl* ”, and she herself, who had said in thiruppAvai 1 “*pOdhuvIr pOdhuminO*”, have only enjoyed emperumAn along with other followers of emperumAn.
+
+Next, we will consider the 9^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. She is mentioning about the anger that all the girls have towards SrI pAnchajanyam.
+
+*uNbadhu sollil ulagaLandhAn vAy amudham  
+kaN padai koLLil kadal vaNNan kaiththalaththE  
+peN padaiyAr un mEl perum pUsal sARRuginRAr  
+paN pala seyginRAy pAnchasanniyamE!*
+
+Oh pAnchajanya! What you eat is the nectar from the divine mouth of emperumAn who measured all the worlds! Where you sleep is on the divine hand of that emperumAn who has the complexion of ocean! Since you are like this, all the girls are screaming about you. Leaving us all aside, you are indulging in this unjust act. Is this correct?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। पॆण्गळ् ऎल्लोरुम् श्रीबाञ्जजन्यत्तिडम् कोबप्पडुवदैच् चॊल्लुगिऱाळ्।
+
+*उण्बदु सॊल्लिल् उलगळन्दाऩ् वाय् अमुदम्  
+कण्बडै कॊळ्ळिल् कडल्वण्णऩ् कैत्तलत्ते  
+पॆण्बडैयार् उऩ् मेल् पॆरुम् पूसल् साऱ्ऱुगिऩ्ऱार्  
+पण्बल सॆय्गिऩ्ऱाय् पाञ्जसऩ्ऩियमे!*
+
+श्रीबाञ्जजन्यमे! नी उण्बदो तिरुवुलगळन्दरुळिऩ ऎम्बॆरुमाऩुडैय तिरुवायिलुळ्ळ अमिर्दम्। नी सयऩित्तुक्कॊळ्वदो कडल्बोऩ्ऱ निऱत्तै उडैयवऩाऩ अन्द ऎम्बॆरुमाऩुडैय तिरुक्कैयिले। इप्पडि इरुप्पदाले पॆण् कुलत्तवर्गळ् ऎल्लोरुम् उऩ् विषयमाग पॆरिय कूच्चल् पोडुगिऩ्ऱऩर्। ऎङ्गळै विट्टु नी मट्टुम् ऎम्बॆरुमाऩै अऩुबविक्कुम् अनियायमाऩ कार्यत्तैच् चॆय्गिऱाय्। इदु सरिया?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** श्री पांचजन्यं पट्ल अम्मायिलंदरिकी उन्न कोपं गुरिंचि आमॆ प्रस्ताविस्तुंदि.
+
+उण्बदु शॊल्लिल् उलगळंदान् वाय् अमुदं  
+कण् पडै कॊळ्ळिल् कडल् वण्णन् कैत्तलत्ते  
+पॆण् पडैयार् उन् मेल् पॆरुं पूशल् शाऱ्ऱुगिन्ऱार्  
+पण् पल शॆय्गिन्ऱाय् पांचशन्नियमे!
+
+ओ पांचजन्यमा! समस्थ लोकालनु कॊलिचिन ऎंबॆरुमानुडि दिव्य नोटि मकरंदमु नीकु आहारमु वंटिदि. समुद्रमु वलॆ नील वर्णुडैन आ ऎंबॆरुमानुडि दिव्य हस्तमु नीवु निद्रिंचे चोटु. नीवु नित्यमु आतडि अदरमुलपै लेदा आतनि हस्तमुलो उंटावु. नीवु इला उन्नावु काबट्टि, अम्मायिलंदरू नीपै ईर्श पडुतुन्नारु.  मम्मल्नंदरिनी पक्कन पॆट्टि ई अन्यायमैन पनि चेयुट नीकु न्यायमा? इदि सरॆౖनदेना?
+</details>
+</details>
 </details>
 ## ०९ पदिनारामायिरवर् देविमार्
 
@@ -1213,6 +2174,82 @@ Selvap perum Sa’ngE! - Behave yourself in a responsible way so that you can co
 
 पॆरुञ्जॆल्वम् पडैत्त सङ्गे! नी अल्लुम्बगलुम् उण्गिऱ कण्णबिराऩ् तऩ् वायमुदमाऩदु उऩक्कॊरुवऩुक्के उरिमैप्पट्टदऩ्ऱु, अक्कण्णबिराऩुक्कु वाऴ्क्कैप्पट्ट पदिऩाऱायिरम् पॆण्गळ् इव्वमुदत्तैप् परुगुवदऱ्‌कुप् पङ्गुडैयवर्गळ्। अऩ्ऩवर् इदऩै अनुबविक्क अवसरम् पार्त्तिरुक्क नी ऒरुवऩे मेल् विऴुन्दु पुजित्ताल् अवर्गळ् उऩ्ऩोडु पिणङ्गादिरुक्कमुडियुमो? अवर्गळुडैय मऩवरुत्तत्तिऱ्‌कु नी आळाऩायागिल् उऩ्ऩै सादुगोष्टियिल् मदिप्पारुण्डो? ऎऩ्गिऱाळ्।  
 नरगासुरऩ् ताऩ् मणञ्जॆय्दु कॊळ्ळवेणुमॆऩ्ऱु अङ्गङ्गिरुन्दु तॆरिन्दु पॊऱुक्किक् कॊण्डु वन्दु तिरट्टि वैत्तिरुन्द कऩ्ऩिगैगळ् पदिऩाऱायिरम् पेरैयुम् कण्णबिराऩ् अव्वसुरऩैक् कॊऩ्ऱॊऴित्तुत् ताऩे मणञ्जॆय्दुगॊण्डाऩ् ऩॆऩ्बदु अऱियत्तक्कदु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*padhinARAm Ayiravar dhEvimAr pArththiruppa*  
+*madhuvAyil koNdARpOl mAdhavan than vAyamudham*  
+*podhuvAga uNbadhanaip pukku nI uNdakkAl*  
+*sidhaiyArO*? *unnOdu selvap perum sangE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*peru selvam sangE* – Oh, conch, which has huge wealth!  
+*padhinARAm Ayiravar dhEvimAr* – sixteen thousand consorts  
+*pArththu iruppa* – while they were expecting (to drink the nectar of the divine mouth of kaNNa pirAn)  
+*podhuvAga uNbadhu mAdhavan than vAy amudhaththai* – nectar of that emperumAn’s divine mouth which is to be consumed by all the followers, as a common food  
+*nI pukku* – you alone, seizing  
+*madhu vAyil koNdAl pOl uNdakkAl* – if you imbibe, just as beetles imbibe honey  
+*unnOdu sidhaiyArO* – will (the others) not argue with you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, conch, who has a huge wealth! While sixteen thousand consorts (of kaNNapirAn) were waiting (to desirously drink the nectar of that emperumAn’s divine mouth), you seized it for only yourself. That nectar is common to all the followers of emperumAn. If you were to drink that nectar like beetles drink honey, will the others not argue with you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**padhinARAm Ayiravar dhEvimAr pArthiruppa** – should you eat all the food while sixteen thousand consorts \[of emperumAn\] are made to fast?
+
+**padhinARAmAyiravar ….. uNdakkAl** – just as it has been said in SrI vishNu purANam 31-17 & 18 “*thA*: *kanyA narakENAsan sarvathO yAs samAhruthA*: l *EkasminnEva gOvindha*: *kAlE thAsAm mahAmunE* ll *jagrAha vidhivath pANIn pruthag gEhEshu dharmatha*: l *shOdhaSasthrI sahasrANi SathamEkam thathO’dhikam* ll (Oh sage! krishNa, at the same time, married all the sixteen thousand one hundred women, who were imprisoned by the monster *naraka,* individually, at their respective house (by taking as many forms)). While sixteen thousand consorts were waiting for a suitable time to drink the nectar of his divine mouth, if you alone were to consume it, which is common for all, just like beetles drink honey….
+
+**sidhaiyArO unnOdu** – if all the consorts join together and ostracise you, saying “He is outside our assembly”, will you not lose the wealth of drinking the nectar of his divine mouth and reach the level of having to eat soil and sand? What will you do if they decide to keep you away, just as my \[ANdAl’s\] father periyAzhwAr said in thiruppallANdu 3 “*kUzhAtpattu ninRIrgaLai engaL kuzhuvinil pugudhalottOm*” (we will not allow those who go after materialistic wealth, to enter our assembly)? Aren’t they ones who enjoy emperumAn only after getting consent from followers of emperumAn, just as periyAzhwAr had said in periyAzhwAr thirumozhi 3-6-11 “*sAdhu kOttiyuL koLLappaduvArE*” (they will be allowed to come into the assembly of emperumAn’s followers)?
+
+**selvap perum sangE** – Are you not carrying out this activity because of the arrogance of your wealth? Isn’t your wealth superior to our wealth, which is the basis of his \[emperumAn’s\] wealth!
+
+Next, we will consider the last pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. Just as in the previous pAsuram, in this too she speaks about how the girls are getting angry with SrI pAnchajanyam.
+
+*padhinARAm Ayiravar dhEvimAr pArththiruppa  
+madhu vAyil koNdARpOl mAdhavan than vAy amudham  
+podhuvAga uNbadhanaip pukku nI uNdakkAl  
+sidhaiyArO unnOdu? selvap perum sangE*
+
+Oh pAnchajanyam who has the opulence to constantly enjoy emperumAn! Sixteen thousand consorts \[of emperumAn\] are waiting to imbibe the divine nectar of kaNNan emperumAn. If you alone aggressively imbibe, just like drinking honey, the nectar of emperumAn’s mouth which is to be shared by all the consorts, will those ladies not come for fighting with you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। सॆऩ्ऱ पासुरत्तैप्पोले, इदिलुम् पॆण्गळ् ऎल्लोरुम् श्रीबाञ्जजन्यत्तिडम् कोबप्पडुवदैच् चॊल्लुगिऱाळ्।
+
+*पदिऩाऱाम् आयिरवर् तेविमार् पार्त्तिरुप्प  
+मदुवायिल् कॊण्डाऱ्पोल् मादवऩ् तऩ् वाय् अमुदम्  
+पॊदुवाग उण्बदऩैप् पुक्कु नी उण्डक्काल्  
+सिदैयारो उऩ्ऩोडु?* *सॆल्वप् पॆरुम् सङ्गे!*
+
+ऎम्बॆरुमाऩै ऎप्पॊऴुदुम् अऩुबविक्कुम् पॆरुञ्जॆल्वत्तैप् पॆऱ्ऱुळ्ळ श्रीबाञ्जजन्यमे! पदिऩाऱायिरम् तेविमार्गळ् कण्णऩ् ऎम्बॆरुमाऩिऩ् वागम्रुदत्तैप् परुगलाम् ऎऩ्ऱु पार्त्तिरुक्क, ऎम्बॆरुमाऩिऩ् अडियार्गळ् ऎल्लोरुम् पगिर्न्दुण्णवेण्डिय अन्द ऎम्बॆरुमाऩिऩ् वागम्रुदत्तै, नी ऒरुवऩे आक्रमित्तुत् तेऩै उण्बदुबोल् उण्डाल् मऱ्ऱ पॆण्गळ् उऩ्ऩुडऩ् वादम् सॆय्य माट्टार्गळो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- **मुनुपटि पाशुरमुलो मादिरिगाने, ई पाशुरमुलो कूडा श्री पांचजन्यमुपैन अम्मायिलंदरू कोपं ऎला पॆंचुकुंटुन्नारो, आ विषयमु गुरिंचि आमॆ प्रस्ताविस्तुंदि.
+
+पदिनाऱूं आयिरवर् देविमार् पार् त्तिरुप्प  
+मदु वायिल् कॊण्डाऱ्पोल् मादवन् तन् वाय् अमुदं  
+पॊदुवाग उण्बदनैप्पुक्कु नी उण्डक्काल्  
+शिदैयारो उन्नोडु? शॆल्वप्पॆरुं शंगे
+
+निरंतरं ऎंबॆरुमानुडिनि अनुभविंचे संपद कलिगिन ओ पांचजन्यमा! पदहारु वेल मंदि भार्यलु (भगवानुडि) कृष्ण भगवानुडि दिव्य मकरंदान्नि आस्वादिंचालनि वेचि उन्नारु. आ भार्यलंदरितो पंचुकोवाल्सिन ऎंबॆरुमानुडि अदरामृतान्नि आत्रमुगा नीवॊक्कडिवे अनुभविस्ते, आ स्थ्रीलु नीपै दाडिकि रारा?
 </details>
 </details>
 </details>
@@ -1375,6 +2412,80 @@ In rAmAvatAram, sItA sends hanumAn, who knew vyAkaraNams established by indiran 
 
 इत्तिरुमॊऴि कऱ्‌ऱार्क्कुप् पलञ्जॊल्लि मुडिक्किऱाळ् इदिल्। श्री पाञ्ज जन्यत्तै नोक्कि “मादवऩ्ऱऩ् वाय्च्चुवैयुम् नाऱ्‌ऱमुम् विरुप्पुऱ्‌ऱुक् केट्किऩ्ऱेऩ् सॊल्“ ऎऩ्ऱमैयाल् इच्चङ्गुदाऩ् ऎम्बॆरुमाऩुक्कुक् किट्टिऩ वुऱवुडैयदु ऎऩ्ऱु आण्डाळुडैय करुत्तायिरुन्ददु, अदुदोऩ्ऱ अरुळिच्चॆय्गिऱाळ् - “पाञ्जसऩ्ऩियत्तैप् पऱ्‌पनाबऩॊडुम् वाय्न्दबॆरुञ्जुऱ्‌ऱमाक्किय“ ऎऩ्ऱु नॆरुङ्गिऩ पन्दुत्व मुडैयदागक् कॊण्डु सॊऩ्ऩ ऎऩ्ऱबडि। आक्किय ऎऩ्ऱ अडैमॊऴि कोदैक्कुमागलाम्। कोदै तमिऴ्क्कुमागलाम्। “एय्न्दबुगऴ्“ ऎऩ्ऱ अडैमॊऴि पट्टर्बिराऩिडत्तु अन्वयिक्कत्तगुमायिऩुम् कोदैयिडत्तु अन्वयित्तरुळिऩर् पॆरियवाच्चाऩ्बिळ्ळै। तमिऴ् - तमिऴालागिय पासुरङ्गट्टु आगुबॆयर्।  
 आय्न्दु एत्तवल्लारवरुम् - इत्तिरुवाय्मॊऴि मुऴुवदुम् पाञ्जजन्यत्तैप् पऱ्‌ऱिच् चॊल्लिऱ्‌ऱेयऩ्ऱि ऎम्बॆरुमाऩैप्पऱ्‌ऱि इदिल् ऒऩ्ऱुमिल्लैयेयॆऩ्ऱु करुदिविडामल् इदुवुम् ऎम्बॆरुमाऩुडैय पॆरुमैयिल्दाऩ् सॆऩ्ऱु मुडिगिऩ्ऱदॆऩ्ऱु आराय्न्दु अनुस्तिक्कवल्लवर्गळ् ऎऩ्ऱबडि। ऎम्बॆरुमाऩुडैय तिरुवायमुगत्तिऩ् इऩिमैयुम् अवऩुडैय आच्रिदबक्षबादमुम् इत्तिरुमॊऴियिल् विळङ्गक्काण्ग। अणुक्कर् - अऩ्बुडैयार्, अन्दरङ्गर्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pAnchasanniyaththai* – conch  
+*paRpanAbanOdum* – with emperumAn  
+*vAyndha perum suRRam Akkiya* – one who created great relationship with emperumAn  
+*oN pudhuvai* – one who mercifully incarnated in the beautiful SrIvillipuththUr  
+*Eyndha pugazh* – one who has complete eminence  
+*battar pirAn kOdhai* – AndAL, the divine daughter of periyAzhwAr  
+(mercifully composed)  
+*thamizh Ir aindhum* – these ten pAsurams in thamizh language  
+*Ayndhu* – meditating upon  
+*Eththa vallAr avarum* – those who could worship (emperumAn, with these)  
+*aNukkar* – will be confidantes of emperumAn (just like me, ANdAL)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+ANdAL created great relationship for the conch, pAnchajanyam, with emperumAn; she mercifully incarnated in the beautiful SrIvillipuththUr; she has complete eminence and is the divine daughter of periyAzhwAr; she composed these ten pAsurams in thamizh language. Those who could worship emperumAn, with these pAsurams, will become confidantes of emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pAnchasanniyaththaip paRpanAbanOdum vAyndha perum suRRamAkkiya kOdhai** – the meaning implied in this is that since ANdAL says “kOdhai \[ANdAL\] made a great relationship for pAnchajanyam with padhmanAbhan \[emperumAn\]” it is clear that SrI pAnchajanyam did not respond to ANdAL’s queries in this decad, due to which she severed her relationship with him and made him related only to emperumAn.
+
+**paRpanAbanOdum** – by bringing in the word *paRpanAban* (padhmanAbhan), which refers to one who has navel which looks like lotus flower, she speaks about the beauty of emperumAn’s divine form. Through the usage of this term, she tells pAnchajanyam “Just as you alone enjoy, with unfettered liberty, the divine nectar of emperumAn’s divine mouth which is food for us, who have nowhere else to go, you alone enjoy the divine beauty of his divine form too, which is to be enjoyed by everyone”.
+
+**oNpudhuvai Eyndha pugazhp pattar pirAn kOdhai** – ANdAL incarnated in the radiant SrIvillipuththUr and is the divine daughter of periyAzhwAr who has overfilling eminence. If some were to ask “Could ANdAL be angry with SrI pAnchajanyAzhwAn who is a confidante of emperumAn?” the response would be “Since she is the divine daughter of periyAzhwAr, she has the right to get angry with SrI pAnchajanyAzhwAn and it is appropriate that she is angry with him”. She has fame throughout the world for this. The terms *oN pudhuvai* and *Eyndha pugazh* could also be considered as speaking about the fame of periyAzhwAr. In this case, *Eyndha pugazh* would refer to periyAzhwAr getting the fame of making emperumAn to manifest himself to him when periyAzhwAr established the supremacy of emperumAn \[in response to the pANdiya king’s doubt\], and he was praised by the pANdiya king.
+
+**kOdhai thamizh Iraindhum AyndhEththa vallAr** – those who are capable of reciting this thirumozhi (divine words in this decad) mercifully composed by ANdAL, along with meditating on their meanings…..
+
+**avarum aNukkarE** – they will also become very close to emperumAn, just like me, ANdAL, such that they too can get angry with SrI pAnchajanyAzhwAn.
+
+Next, we will consider the pravESam of the eighth decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. She completes the decad by mentioning about the benefit to those who learn these ten pAsurams.
+
+*pAnchasanniyaththaip paRpanAbanOdum  
+vAyndha perum suRRam Akkiya vaN pudhuvai  
+Eyndha pugazhp pattar pirAn kOdhai thamizh Iraindhum  
+AyndhEththa vallAr avarum aNukkarE*
+
+ANdAL, through these ten pAsurams created a deep relationship between emperumAn and SrI pAnchajanyam. She had incarnated in SrIvillipuththUr. She has absolute greatness of fame and is the daughter of periyAzhwAr. Those who learn these ten pAsurams which have been mercifully composed by ANdAL will also bcome closely related to emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। इन्दप् पत्तुप् पासुरङ्गळैक् कऱ्ऱवर्गळुक्कुप् पलम् सॊल्लि मुडिक्किऱाळ्।
+
+*पाञ्जसऩ्ऩियत्तैप् पऱ्पनाबऩोडुम्  
+वाय्न्द पॆरुम् सुऱ्ऱम् आक्किय वण्बुदुवै  
+एय्न्द पुगऴ्प् पट्टर्बिराऩ् कोदै तमिऴ् ईरैन्दुम्  
+आय्न्देत्त वल्लार् अवरुम् अणुक्करे*
+
+श्रीबाञ्जजन्यत्तै ऎम्बॆरुमाऩोडे पॆरिय उऱवै उडैयवऩाग आक्कियवळुम् अऴगिय श्रीविल्लिबुत्तूरिल् अवदरित्तवळुम् निऱैन्द पुगऴै उडैयवळुम् पॆरियाऴ्वार् तिरुमगळुमाऩ आण्डाळ् (नाऩ्) अरुळिच्चॆय्द इन्दत् तमिऴ्प् पासुरङ्गळ् पत्तैयुम् पाडि इदैक् कॊण्डु ऎम्बॆरुमाऩैत् तुदिक्क वल्लवर्गळुम् ऎऩ्ऩैप्पोले ऎम्बॆरुमाऩुक्कु नॆरुङ्गिय उऱवुडैयवर्गळ् आवर्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- **ई पदि पाशुरमुलनु नेर्चुकॊनि पठिंचिन वारिकि लभ्यमैय्ये फलितमु गुरिंचि तॆलुपुतू आमॆ ई पदिगान्नि मुगिस्तुंदि.
+
+पांचशन्नियत्तै प्पऱ्पनाबनोडुं  
+वाय्ंद पॆरुं शुऱ्ऱं आक्किय वण् पुदुवै  
+एय्ंद पुगळ् प्पट्टर्पिरान् कोदै तमिळ् ईरैंदुं  
+आय्ंदेत्त वल्लार् अवरुं अणुक्करे
+
+श्री पांचजन्यमु मरियु भगवानुडि मध्य लोतैन संबंधान्नि आंडाळ् ई पदि पाशुरमुल द्वारा स्पष्ठीकरिंचिंदि. आमॆ श्रीविल्लिपुत्तुर्लो अवतरिंचिंदि. आमॆ पॆरियाळ्वार्ल मुद्दु बिड्ड, गॊप्प कीर्तिवंतुरालु. आंडाळ् दयतो कूर्चिन ई पदि पाशुरालनु नेर्चुकुन्नवारु भगवानुडिकि निकट संबंधुलु अवुतारु.
 </details>
 </details>
 </details>

@@ -2,7 +2,39 @@
 title = "०३ मॆय्यिल् वाऴ्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+perumAL thirumozhi
+
+**pravESam (Introduction)**
+
+In the second decad, AzhwAr had mercifully said that the engagement that he had towards emperumAn extended to his followers too and that it had taken to him to a stage where he could not sustain without them, just as thirumangai AzhwAr had mercifully said in periya thirumozhi 7-4-4 “*pErALan pErOdhum periyOrai oru kAlum pirigilEn*” (I can never separate from those great people who recite the divine names of emperumAn). This characteristic is typical of a prapannan (one who has surrendered to emperumAn) to have a natural trait of *AnukUyla sankalpam* (vowing to engage in activities which are pleasing to favourable ones (emperumAn and his followers),
+
+Now, the subject dealt with by AzhwAr in the 3^(rd) decad is *prAthikUlya varjanam* (avoiding the unfavourable ones; desisting from carrying out activities inimical to emperumAn) which is another trait of prapannan. Those who are engaged with bhagavath, bhAgavatha vishayam (matters relating to emperumAn and his followers) should not have any engagement with those who, due to the predominance of *thamO guNam* (ignorance and laziness), do not have this engagement with emperumAn and his followers. thirumangai AzhwAr, in his periya thirumozhi 11-6-7 has mercifully said “*eNNAdha mANidaththai eNNAdhapOdhellAm iniyavARE*” (it does me great good if I do not think of those people who do not think of emperumAn and his followers) and in periya thirumozhi 11-7-6 “*mAnidar allar enRu en manaththE vaiththEn*” (I decided in my mind that those who do not think of emperumAn and his followers are not humans at all). nammAzhwAr, in his thiruvAimozhi 8-5-8 mercifully says “*piththar enRE piRar kURa*” (followers of emperumAn, who keep reciting his divine names, are spoken of as being mad, by those who have no engagement with emperumAn). Thus, these AzhwArs too have said that this characteristic is a necessity for prapannars. For the *AnukUlya sankalpam* which was dealt with in the previous decad, it is sufficient for one to take a vow that (s)he will be servile to followers of emperumAn. Only if the followers consent, could this be transposed into action and one can carry out services to them.
+
+In the meaning conveyed in this third decad that one should stay away from those who are not involved with emperumAn and his followers, it is not sufficient to take a vow. One should, in practice, necessarily reject them. While those, who do not have affection for emperumAn and his followers, also inhabit the same leelA vibhUthi (materialistic realm) possessed by emperumAn and are part of his wealth, is it proper to reject them? While SAsthras say that all the wealth of emperumAn in leelA vibhUthi is to be enjoyed just as one enjoys his auspicious qualities, it has been said in ahirbhudhnya samhithai 37-27 “*prAthikUlyasya varjanam*” (giving up those which are not favourable to emperumAn and by extension, his followers), people with knowledge should necessarily reject them. Is it not due to knowledge that we accept emperumAn and his followers and reject those who are not involved with them? Since these people have a predominance of thamO guNam, they are fit to be given up.
+
+SrI prahlAdhAzhwAn (son of demon hiraNya kashyap) who saw the entire world to be fully pervaded by emperumAn who was his *antharyAmi* (indwelling soul), said, as in SrI *vishNu* purANam 1-19-85 “*sarvagathvAdha nandhasya sa EvA’hamavasthitha*: l *maththa*: *sarvam aham sarvam mayi sarvam sanAthanE* ll” (Since ananthan (emperumAn who is without an end) pervades everywhere, I am like himself. Everything originates from me, I am everything. Everything is within me, the *sanAthanam* (that which has been there since time immemorial)).
+
+When hiraNyan tried to push him into the ocean to kill him, he sought emperumAn’s mercy to protect his father, hiraNyan, as said in SrI vishNu purANam 1-20-21 “*mayi dhvEshAnubhandhO’bhUth samsthuthAvudhyathE thava* l  
+*mathpithus thathkrutham pApam dhEva thasya praNaSyathu* ll” (Oh lord! (My father) Developed hatred towards me since I was engaging with you and worshipping you constantly. Let the sin, which he begets due to this, get removed). Later, when hiraNyan’s hatred towards emperumAn crossed all limits, did he not give him up and let narasingap perumAn to annihilate him!
+
+In the same way, SrI vibhIshaNAzhwAn too made all efforts to persuade his elder brother, rAvaNan, to return sIthAp pirAtti to SrI rAma. Since rAvaNa was not willing to listen to his words, did he not leave rAvaNa and take refuge under SrI rAma, just like a person leaves a place which is burning, when all his efforts to put out the fire fail? Since the bad deeds of rAvaNa would turn out to be his nemesis, didn’t SrI vibhIshaNAzhwAn too leave him as otherwise, the unfavourable attitude of rAvaNa would have affected hm too? *prAthikUlyam* is the thought that the body is AthmA \[and carrying out deeds to satisfy that body\]. It is the act of engaging with *SabdhAdhi vishayam* (matters related to five senses such as sound, sight etc). It is that which does not know that there is AthmA and paramAthmA which are different from the physical body. Thus, there are several ways to define *prAthikUlyam*.
+
+AzhwAr says in this decad that he does not have any involvement with those who have such *prAthikUlyam*.
+
+- pAsuram 3.1
+- pAsuram 3.2
+- pAsuram 3.3
+- pAsuram 3.4
+- pAsuram 3.5
+- pAsuram 3.6
+- pAsuram 3.7
+- pAsuram 3.8
+- pAsuram 3.9
+
+We will take up the first pAsuram of this decad in the next article.
+</details>
 
 ## ०१ मॆय्यिल् वाऴ्
 
@@ -123,6 +155,51 @@ Having laid down the kainkaryas to be performed and the type of behavior to adop
 ऎम्बॆरुमाऩिडत्तु उण्डाऩ प्रावण्यमाऩदु अवऩळविले निऱ्‌क माट्टामल् अवऩडियारळवुञ् जॆऩ्ऱु करै पुरण्डबडियै अरुळिच्चॆय्दार् कीऴ्त् तिरुमॊऴियिल्। अप्पडि पागवदप्रावण्यम् अळविऱन्दु विळैन्दवाऱे सांसारिगर् पडियिल् मिक्क वॆऱुप्पु उण्डागि, अवर्गळैक् काण्बदुम् अवर्गळोडु सहवासञ् जॆय्वदुम् असह्यमाम्बडि ऒरु तसाविसेषम् पिऱक्कुमे; अन्द निलैमै तमक्कुप् पिऱन्दबडियै अरुळिच् चॆय्गिऱार् - इत्तिरु मॊऴियिल्। अवरवर्गळ् पडैत्तिरुक्कुम् नच्वरमाऩ सरीरत्तिऩ् सम्बन्दमडियाग इहलोगत्तिल् निगऴ्गिऩ्ऱ प्राक्रुद पोगङ्गळ् यावुम् मिऩ्ऩल् पोल् मिळिर्क्तु मऱैयक्कूडियवैये यऩ्ऱि नित्तियमागच् चॆल्लक्कूडियवै यल्ल; उण्मै इङ्ङऩमिरुन्दुम् अनित्यमाऩवऱ्‌ऱै नित्यमाग मयङ्गि ऐहिग पोगङ्गळुक्के उऴऩ्ऱु तिरिगिऩ्ऱ इन्द प्राक्रुद मनुष्यर्गळिऩ् प्रक्रियै ऎऩक्कु ईषत्तुम् सहिक्क मुडियादिरुप्पदाल् इवर्गळुडऩ् नाऩ् कूडियिरुक्क माट्टेऩ्; ऎऩ्ऱु सॊऩ्ऩ आऴ्वारै नोक्किच् चिलर् ॥ ऎङ्गळैक् काट्टिलुम् उमक्कु ऎऩ्ऩ वैलक्षण्ब मुण्डागिविट्टदु?" ऎऩ्ऱु केट्क, अदऱ्‌कु उत्तरमुरैक्किऩ्ऱार् पिऩ्ऩडिगळाल्, ओ संसारिगळे! उमक्कुम् नमक्कुम् उळ्ळवासि वाक्किले तॆरियविल्लैया? नीङ्गळ् ऎप्पोदुम्, ‘सोऱु, कासु तुणि, तुप्पु' ऎऩ्ऱु वाय् पिदऱ्‌ऱुगिऱाप्पोलवो नाऩ् वाय्बिदऱ्‌ऱुवदु, ऎप्पोदुम् नाऩ् पगवन्नामङ्गळैये वाय् वॆरुविक्कॊण्डिरुप्पदै नीङ्गळ् काणविल्लैया? अऩ्ऱियुम्, ' कॊण्ड पॆण्डिर् , मक्कळ्, उऱ्‌ऱार्, सुऱ्‌ऱत्तवर्' ऎऩ्ऱु नीङ्गळ् आबासबन्दुक्कळिऩ् पेरैच्चॊल्लि अवर्गळ् तिऱत्तु मोहित्तुक् किडप्पदु पोलवा नाऩ् मो त्तुक् किडक्किऱेऩ्? ऎप्पोदुम् नाऩ् पगवत् विषयत्तिलेये पित्तेऱिक्किडप्पदै नीङ्गळ् काणविल्लैया? इदुवे उमक्कुम् नमक्कुम् उळ्ळ वासि ऎऩ्गिऱार्। मॆय्यिल् वाऴ्क्कै=मॆय् इल् ऎऩ्ऱु पिरित्तु, ‘पॊय्यागिय वाऴ्वै' ऎऩ्ऱु उरैत्तलुमाम्। अऩ्ऱि, मॆय्यिल् ऎऩ्बदै ऎऴाम् वेऱ्‌ऱुमैयागक् कॊण्डु, मङ्गळवारमॆऩ्ऱु पेर्बॆऱ्‌ऱ अमङ्गळवारम् पोल् मॆय्यॆऩ्ऱु [विबरीद लक्षणैप् पॆयरैप् पॆऱ्‌ऱुळ्ळ पॊय्न्निलत्तिले पॊरुन्दि वाऴ्दलै ऎऩ्ऱुमाम्। वैयम् ऎऩ्ऱ पूमिप्पॆयर् इङ्गु, पूमियिलुळ्ळारैक् कूऱुदलाल् इडवागु पॆयर्। मैयल् ऎऩ्ऱुम्, मयल् ऎऩ्ऱुम् मोहत्तुक्कुप् पॆयर्। '' (ऎऩ्ऱऩ् मालुक्के) अवऩ् ऎऩक्कुप् पित्तेऱिऩ पडि कण्डु नाऩुम् अवऩुक्कुप् पित्तऩाऩेऩ्” ऎऩ्ऱ व्याख्यानसुक्ति नोक्कुग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says “I do not mingle with those ignorant people who think that this unstable life (in samsAram) is stable. I am affectionate towards emperumAn who is very affectionate towards me”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*meyyil vAzhkkaiyai* – life on this earth which is unstable  
+*meyyanak koLLum* – considering it as stable  
+*ivvaiyam thannodum* – with the people of this world  
+*yAn kUduvadhu illai* – I do not mingle  
+*aiyanE* – Oh my relative (without any reason)!  
+*arangA* – Oh SrI ranganAtha!  
+*enRu azhaikkinREn* – I am calling out, like this.  
+*en than mAlukkE* – towards emperumAn who is affectionate with me  
+*maiyal koNdu ozhindhEn* – I remain affectionate
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not unite with those people who consider this unstable life on earth as a stable one. I am deeply affectionate towards SrI ranganAthan, my lord and who is my relative without there being any reason for that relationship; he is affectionate towards me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**meyyil vAzhkkaiyai meyyenak koLLum** – the term *ivvaiyam* is a distinguished term for this world. This world considers that life, which is unstable, is very much stable. The meaning for the term *meyyil vAzhkkai* is not the falseness which is the belief of baudhdhas \[those who do not believe in vEdhams\] and *mAyAvAdhis* \[those who think that life is illusory; those who interpret vEdhas wrongly\]; this is so because other pAsurams of this AzhwAr are completely different from those philosophies. Thus, the term *mey* here refers to stable entity and the term *meyyil vAzhkkai* refers to unstable life on earth. This world believes in holding on to *achEthana* entities (those which do not have knowledge) while entities such as *AthmA* (souls) and *paramAthmA* (supreme entity; emperumAn) are stable.  Alternatively, the term *mey* could be taken as referring to physical body. This would then refer to all the worldly pursuits which are enjoyed by the body, which in itself, is a transformation of *mUlaprakruthi* (primordial matter).
+
+**ivvaiyam thannodum kUduvadhillai yAn** – I do not have any connection with those who consider that “*Body is AthmA*”.
+
+Through the last two lines AzhwAr says that he is aware of *paramAthmA* who is the indwelling soul of *AthmA*, who in turn, is different from the physical body.
+
+**aiyanE** – one who is naturally related to me, unlike other relatives who are related because of *karma* (effect of previous deeds).
+
+**arangA** – that emperumAn is naturally related to us is not through hearing from SAsthras (sacred texts) but through his physical presence in SrI rangam where he has taken residence in order to uplift all *chEthanas* (those who have power to think) and is easily approachable.
+
+**enRu azhaikkinREn** – without considering any other benefit by calling out to him, I am reciting his divine name considering that in itself, as the benefit.
+
+**maiyal koNdu ozhindhEn endhan mALukkE** – considering that he is deeply affectionate towards me, I too am deeply affectionate towards him.
+
+Next, we will take up the second pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०२ नूलिनेरिडैयार् तिऱत्तेनिऱ्
 
@@ -223,6 +300,48 @@ and I suffer with love for you:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 ऎम्बॆरुमाऩुडैय ऒप्पुयर्वऱ्‌ऱ वडिवऴगिले ईडुबडामल् मिऩ्ऩिडै मडवारागिऱ कॊडियवलैयुळ् पट्टु - इवर्गळुडैय इडैयऴगिरुन्दबडि यॆऩ्! मुलैयऴगिरुन्दबडि यॆऩ्! तलैयऴगिरुन्दबडि यॆऩ्!' ऎऩ्ऱु काबेयमाग वरुणित्तुक्कॊण्डु अलैगिऩ्ऱ नीसरोडु ऎऩक्कुप् पॊरुन्दादु। तगाद विषयत्तिले इप्पाविगळ् पडुम् पाडॆल्लाम् वगुत्त विषयत्तिले नाऩ् पडुवदाल् इवर्गळिऱ्‌ काट्टिल् नाऩ् परमविलक्षण ऩल्लेऩो? आऩ पिऩ्बु इवर्गळोडुऱवु ऎऩक्कुप् पॊरुन्दादु ऎऩ्गिऱार्। आलिया, अऴैया=' सॆय्या' ऎऩ्ऩुम् वाय्बाट्टु विऩैयॆच्चम्; आलित्तु अऴैत्तु ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram that he does not involve with those who are involved in worldly pursuits. He involves himself with emperumAn alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nUlin nEr idaiyAr thiRaththE niRkum*– being involved with ladies who have slender waist, like a thread  
+*gyAlam thannodum* – with the people of this world  
+*yAn kUduvadhillai* – I do not mingle  
+*AliyA* – (with overflowing affection) dancing  
+*arangA enRu* – reciting the divine names of periya perumAL  
+*azhaiyA* – calling out  
+*en than mAlukkE* – towards emperumAn who is affectionate towards me  
+*mAL ezhundhu ozhindhEn* – I developed affection
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not unite with the people of this world who are involved with ladies who have slender waist. Instead, I dance, with overflowing affection, call out the divine names of periya perumAL and develop affection towards him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nUlinEr idaiyAr thiRaththE niRkum** – those who are involved with ladies who have thread-like slender waist.
+
+**niRkum** – this term (meaning ‘remaining’) indicates that once they are involved with one limb of a person’s physical form, they would remain involved with that limb and not move on further to other limbs of the form.
+
+**gyAlam thannodum kUduvadhillai yAn** – AzhwAr says that he does not have any connection with those who, instead of showing involvement with the ordained *bhagavath vishayam* (matters relating to emperumAn), show involvement with matters which are not congruent with their *svarUpam* (basic nature – being totally subservient to emperumAn alone).
+
+In the subsequent two lines, AzhwAr says that he shows involvement, which the others show towards worldly pursuits, towards the ordained matter.
+
+**AliyA arangA enRu azhaiyA** – due to excessive joy, being unable to remain in one place, dancing; reciting the divine name *arangA* of periya perumAL, even if it is in a disorderly manner.
+
+**mAl ezhundhozhindhEn endhan mAlukkE** – just as it has been mentioned in SrI rAmAyaNam ayOdhyA kANdam 16-16 “*sarvEshAm hi sa dharmAthmA varNAnAm kuruthE dhayAm* l *chathurNAm hi vaya:sthAnAm thEna thE thamanuvrathA*: ll” (that SrI rAma, who is the personification of righteousness, showers his mercy on the four classes of people (*brAhmaNa* (priests)*, kshaththriya* (warriors)*, vaiSya* (business people)and *SUdhra* (workers)) in four stages of their lives (*SaiSava* (infant), *bAlyam* (playing), *yauvanam* (youthful) and *vArdhAnam* (old)); hence they too are affectionate towards him), seeing the affection that emperumAn has towards me, I too developed affection towards him.
+
+We will take up the 3rd pAsuram of this decad, next.
 </details>
 </details>
 </details>
@@ -328,6 +447,49 @@ I am crazy for him.
 ऎम्बॆरुमाऩुडैय सार्ङ्गमॆऩ्ऩुम् विल्लुक्कुत् तोऱ्‌ऱुप् पणि सॆय्गिऱ ऎऩ्बडियिऩ्ऱि, मऩ्मदऩुडैय विल्लुक्कुत् तोऱ्‌ऱु इन्दिरिय कैङ्गर्यम् पण्णित्तिरिगिऱ इव्वुलगत्तारोडु ऎऩक्कु ऎऩ्ऩ उऱवु? ऎऩ्गिऱार्। “पारिऩारॊडुम्” ऎऩ्ऱु ऒरुसॊल्लागक् कॊण्डु, ' इप्पूमियि लुळ्ळारोडु' ऎऩ्ऱु उरैक्कप्पट्टदु: अऩ्ऱि '' पारिलारोडुम्” ऎऩ्ऱु पाडमाय्, ' पारिल् आरॊडुम्' ऎऩ्ऱु पिरित्तु, मऩ्मदऩुडैय विल्लुक्कुप् पणिसॆय्गिऩ्ऱ इप्पूमियिल् ऎन्द मऩिदरोडुम् नाऩ् कूडमाट्टेऩ् ऎऩ्बदाग उरैत्तलुमाम्। नरगान्दगऩ्- नागासुरऩैक् कॊऩ्ऱवऩ् ऎऩ्ऱुमाम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr says that he does not mingle with the people of this world who roam around, under the thumb of cupid (lord of love). He says that he is affectionate towards emperumAn alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mAranAr* – manmathan’s (cupid’s)  
+*vari vem silaikku* – for the beautiful, cruel bow  
+*AL seyyum* – those who roam around, under its control  
+*pArinArodum* – with the people of this world  
+*yAn kUduvadhillai* – I do not mingle  
+*Aram mArvan* – one who has chains (of pearl) on his divine chest  
+*arangan* – having the divine name of Sri ranganAthan  
+*ananthan* – one who cannot be known through any measurement  
+*nal nArANan* – distinguished abode for jIvAthmAs (souls) to attain  
+*naragAndhagan* – one who protects his followers from falling into hell  
+*piththanE*– I have developed affection
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not mingle with the people of this world, who roam around under the control of the beautiful, but cruel, bow of cupid’s. I have developed affection towards SrI ranganAtha, who has chains of pearl on his chest, who cannot be estimated in any way, who is the final abode for his followers and who protects his followers from falling into hell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mAranAr vari venjilaikku Atcheyyum pArinArodum kUduvadhillai yAn** – this could be construed in two ways: *parinArodum* (with the people of this world) and *pAril Arodum* (with anyone in this world). In the first case, the meaning would be – I do not move with the people of the world who are roaming around, being won over by the beautiful, and cruel, but inescapable bow of cupid’s. In the second case, the meaning would be – I do not move with anyone in this world, who is roaming around, being won over by the beautiful, and cruel, but inescapable bow of cupid’s. In the explanatory notes for this pAsura vyAkyAnam, it has been mentioned that the term *pAril Arodum* refers to lowly people who do not have any place of their own.
+
+**Ara mArvan arangan** – emperumAn who dons various divine ornaments such as chains etc in order to attract everyone. This term *Aram* (chain) is representative of other divine ornaments such as crown etc
+
+**ananthan** – when emperumAn incarnated as a human being such as SrI rAma, krishNa et al, he showed his quality of *parathvam* (supreme entity). In the same way, even in the form of *archai* (form of *vigraha* or idol form) while he manifests his quality of simplicity, he shows his quality of inestimable superiority.
+
+**nal nAraNan** – The term *nAraNan* refers to his quality of showering his affection towards the collection of human beings who are his possession. Since he is one who will not give up on his possession, even if they are born with faults, and shows affection towards them, he is referred to as *nal nAraNan* (the good emperumAn).
+
+**naragAndhagan** – this can be construed as one who annihilated narakAsuran (a demon) or as one who protects his followers from falling into hell. periyAzhwAr in his periyAzhwAr thirumozhi 4-4-4 says, of emperumAn, “*naraga nAsanai*” (one who prevents the entry of his followers into hell). thirumangai AzhwAr says in his periya thirumozhi 10-9-4 “*naraganaith tholaiththa karadhalaththamaidhiyin karuththO*” (is it due to the strength in your hands to kill the demon, narakan?), following similar meaning. The opinion here is that when emperumAn, who is nAraNan, having *vAthsalyam* (motherly forbearance) towards jIvAthmAs, his possession, falls on them to protect them, all hurdles will disappear.
+
+**piththanE** – AzhwAr says that he is affectionate towards one who is like this.
+</details>
+</details>
 </details>
 ## ०४ उण्डिये उडैये
 
@@ -430,6 +592,51 @@ and I am crazy for Rangan, the lord of the world:
 ‘श्रीरामायणम् ऎङ्गु उबन्यसिक्किऱार्गळ्? श्री पागवदम् ऎङ्गु उबन्यसिक्किऱार्गळ्? पगवत्सेवै ऎङ्गे किडैक्कुम्? पागवदसेवै ऎङ्गे किडैक्कुम्? ’ ऎऩ्ऱु कादुम् कण्णुम् तिऩवॆडुत्तु ओडिक्कळिक्कवेण्डियदु स्वरूबमायिरुक्क, अह्दॊऴिन्दु ‘सोऱु कॊडुप्पदु ऎङ्गे?  कूऱै किडैप्पदु ऎङ्गे?’ ऎऩ्ऱु वाय्वॆरुविक् कॊण्डु पऱन्दोडुगिऩ्ऱ इप्पाविगळोडु ऎऩक्कुप् पॊरुन्दादु।  विरोदिगळैप् पोक्कित् तऩ्ऩै अरुळ्गिऩ्ऱ ऎम्बॆरुमाऩ् कुणङ्गळैये निऩैन्दु नैन्दु उळ्ळुरैन्दुरुगुमवऩ् नाऩ् ऎऩ्गिऱार्। पेय्मुलै युण्ड वरलाऱु: कंसऩ् तऩ्ऩैक् कॊल्लप्पिऱन्द तेवगि पुत्तिरऩ् ऒळित्तु वळर्दलैयऱिन्दु अक्कुऴन्दैयै नाडि उणर्न्दु कॊल्लुम् पॊरुट्टुप् पल असुरर्गळै एव, अवर्गळिल् ऒरुत्तियाऩ पूदऩै यॆऩ्ऩुम् राक्षसि नल्ल पॆण्णुरुवत्तोडु इरविले, तिरुवाय्प्पाडिक्कु वन्दु, अङ्गुक् तूङ्गिक्कॊण्डिरुन्द कण्णऩागिय कुऴन्दैयै ऎडुत्तुत् तऩदु विषम् तीऱ्‌ऱिय मुलैयैक् कॊडुत्तुक्कॊल्ल मुयल, पगवाऩाऩ कुऴन्दै अव्वरक्कियिऩ् तऩङ्गळैक् कैगळाल् इऱुगप्पिडित्तुप् पालुण्णुगिऱ पावऩैयिले अवळु यिरैयुम् उऱिञ्जि अवळैप् पेरिरैच्चलिट्टुक् कदऱुम्बडियुम् उडम्बु नरम्बुगळिऩ् कट्टॆल्लाम् नीङ्गि विऴुन्दु इऱक्कुम्बडियुम् सॆय्दऩऩ् ऎऩ्बदाम्॥
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says that he does not mingle with people who run after food and clothes. He says that he is one who is involved with emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*uNdiyE* – food  
+*udaiyE* – and clothes  
+*ugandhu Odum* – desirously running after  
+*immaNdalaththodum* – with the people of this world  
+*yAn kUduvadhu illai* – I do not mingle  
+*aNdavANan* – being the lord of all those who are in this universe  
+*van pEy mulai uNda vAyan* – one who has the mouth with which he drank (life) from the bosom of pUthanA, who had a cruel heart  
+*arangan than* – in the matter of SrI ranganAthan  
+*unmaththan kANminE* – I am having mad affection.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not mingle with the people of this world who are running after food and clothes. Instead, I am having deep affection for SrI ranganAthan, who is the lord of all the people in this universe and who, during krishNAvathAram, drank the life out of pUthanA’s bosom, with his divine mouth.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**uNdiyE udaiyE ugandhodum** – In order to worship and to meditate on emperumAn, the physical body should be in a sound condition. Hence, in order to sustain the body, there is nothing wrong in desiring these (food and clothes). However, since most of the people in the world spend on food and clothes, after selling off their possessions, AzhwAr calls them as *uNdiyE udaiyE ugandhodum immaNdalam* (people who run after food and clothes).
+
+**immaNdalaththodum kUduvadhillai yAn** – The meaning for this is that he does not mingle with the people of this world. nammAzhwAr says in his thiruvAimozhi 6-7-1 “*uNNum sORu parugu nIr thinnum veRRilaiyum ellAm kaNNan*” – nithyavibhUthi (spiritual realm) considers emperumAn to be sustaining, nurturing and enjoyable entity. In a similar vein, the lowly leelA vibhUthi (materialistic realm) considers the worldly pursuits as everything to live for. AzhwAr calls them as *immaNdalam*. Instead of mingling with them, AzhwAr says that he is like nammAzhwAr, considering kaNNan (emperumAn) as everything.
+
+In the last two lines, he says that he is involved fully with emperumAn.
+
+**aNdavANan** – lord of those who are in this universe, inside leelAvibhUthi.
+
+**arangan** – instead of remaining in SrI vaikuNtam, ruling over this materialistic realm, he has entered this, as a simple entity for everyone, residing in SrI rangam, close to us.
+
+**van pEy mulai uNda vAyan than unmaththan kANminE** – emperumAn drank the life out of the bosom of the demon pUthanA, who had a cruel heart \[to kill infant krishNa\]. AzhwAr says that he has deep affection towards that emperumAn. This episode of annihilation of pUthanA manifests his nature of incarnating here and removing the hurdles of his followers.
+
+**than unmaththan kANminE** – AzhwAr says that just as it is difficult to extricate those who are immersed in the pleasures of this world, it is difficult to extricate him who is madly involved with the auspicious qualities and amazing activities of emperumAn, and to unite him with those who are searching for food and clothes.
+
+We will next take up the 5th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०५ तीतिल् नन्नॆऱिनिऱ्
 
@@ -529,6 +736,51 @@ seated on a beautiful lotus:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 'आऴ्वीर्! ऎम्बॆरुमाऩुक्कु अडिमैप्पडादवर्गळोडु ताऩे उमक्कुप् पॊरुन्दमुडियादु, ऎम्बॆरुमाऩुक्कु अडिमैप्पट्टवर्गळोडु पॊरुन्दत् तडैयिल्लैये' ऎऩ्ऱु सिलर् केट्क, आम्, अदिल् तडैयिल्लै' ऎऩ्ऱु आऴ्वार् विडैगूऱ, ऐच्वरियत्तुक्कागवुम् आत्मप्राप्ति (कैवल्यत्तु)क् कागवुम् ऎम्बॆरुमाऩ् कैबार्त्तिरुक्कुम् अदिगारिगळ् सिलर् उळर्; अवर्गळ् ऎम्बॆरुमाऩुक्कु अडिमैप् पट्टवर्गळ् ताऩे, अवर्गळोडु उमक्कुप् पॊरुन्दत् तडैयिल्लैये ऎऩ्ऱु केट्क; संसारिगळोडु पॊरुन्दिऩालुम् ऒरुगाल् पॊरुन्दुवेऩ्; अवर्गळोडु ताऩ् ऒरुनाळुम् पॊरुन्दमाट्टेऩ् ऎऩ्गिऱार्। तेवदान्दरङ्गळैप् पऱ्‌ऱुगै, तीयनॆऱि , ऎम्बॆरुमाऩै स्वयम् प्रयो जमागप् पऱ्‌ऱुगै, नल्ल नॆऱि; ऐच्वरियम् मुदलिय क्षत्रबुरुषार्त्तङ्गळै विरुम्बि अवऱ्‌ऱुक्काग ऎम्बॆरुमाऩैप् पऱ्‌ऱुगै, तीमैयोडु कलसिय नल्ल नॆऱि - ऎऩ्ऱु कण्डुगॊळ्ग, अनन्य प्रयोजगमाग ऎम्बॆरुमाऩैप् पऱ्‌ऱुगै यागिऱ पामयमात्तमार्क्कत्तै विट्टिट्टु, इरविले नायगऩोडु सम्च्लेषित्तु, पॊऴुदु विडिन्दवाऱे अदऱ्‌कुक् कूलि केट्कुम् पत्तिऩियैप् पोले स्वरूब विरुत्तमाग ऒऴुगुगिऩ्ऱवर्गळोडु ऎऩक्कुप् पॊरुन्द माट्टादॆऩ्गिऱार्,
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says that he does not mingle with those who are desirous of lowly benefits and engage in improper activities, and that he developed affection only for emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thIdhil nanneRi niRka* – while there are proper paths without any fault  
+*allAdhu sey nIdhiyArodum* – those who have taken a vow to keep desiring lowly benefits  
+*yAn kUduvadhillai* – I do not mingle  
+*Adhi* – being the causative factor for all the worlds  
+*Ayan* – incarnating as krishNa and being easy to approach for all  
+*am thAmarai pEdhai mA maNavALan* – being the consort of periya pirAttiyAr (SrI mahAlakshmi) who resides on a beautiful lotus flower  
+*arangan than*– in matters related to SrI ranganAthan  
+*piththanE* – I remained infatuated
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr says that he does not mingle with those who have taken a vow to desire only lowly benefits even though there are proper paths which are without any fault, for them to follow. Instead, he says that he is infatuated with SrI ranganAthan, who is the consort of periya pirAttiyAr, who dwells on a beautiful lotus flower. He is the causative factor for all the worlds and was easy to approach, during his incarnation as krishNa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thIdhil nanneRi niRka** – there are many ways which are without any fault, to attain emperumAn in this world, and to lead a righteous life. However, there are many people who observe various methods in order to attain benefits other than emperumAn himself. While looking at the benefits that they attain, it would appear that it would be better not to attain such benefits, and to refrain from indulging in such activities.
+
+**allAdhu sey nIdhiyArodum kUduvadhillai yAn** – I do not mingle with those people who are pursuing such lowly benefits and who think that those benefits would uplift them.
+
+In the next two lines, AzhwAr says that it is because of his infatuation with emperumAn that he was not mingling with such people.
+
+**Adhi** – one who is the cause for all the worlds. atharvaSikai says “*kAraNanthu dhyEya*:” (only that entity who is responsible for the creation of all the worlds is apt to be meditated upon). emperumAn is the one who is apt to be worshipped upon, since he is the causative factor.
+
+**Ayan** – though he is apt to be meditated upon, instead of remaining in *paramapadham* (SrI vaikuNtam) and being difficult to be seen, he incarnated as SrI rAma, krishNa et al and was easily accessible to all.
+
+**arangan** – while incarnating, he did not make himself accessible only to those who were there during those times and leave back for *paramapadham* such that those who came in later times could not get any benefit. Instead, he took residence in SrI rangam so that even those who came in later times could worship him and get the benefit of his presence.
+
+**andhAmaraip pEdhai mAmaNavALan than piththanE** – I became infatuated with emperumAn who is the loving consort of periya pirAtti, who dwells on a beautiful lotus and who is the decorative entity for all women. The verse *andhAmaraip pEdhai mA maNavALan* indicates the unique greatness of periya pirAtti. If the jIvAthmA (soul born in the materialistic realm) takes one step towards emperumAn (viz. if he becomes a little bit favourable), she magnifies it and removes the hurt caused in emperumAn’s heart by the faulty activities of the jIvAthmA, by being the *purushakArabhUthai* (one who recommends the jIvAthmA to paramAthmA). It is pertinent to recall SrI rAmAyaNam AraNya kANdam SlOkam 37-18 here: “*apramEyam hi thaththEjO yasya sA janakAthmajA* l *na thvam samarthas thAm harthum rAmAchApASrayAm vanE* ll”  
+((mArIchan tells rAvaNan) that splendour of SrI rAma, who, pirAtti, the divine daughter of janaka maharAja belongs to, is inestimable. You are not capable of bringing here that pirAtti who lives under his bow). The implied meaning here is that emperumAn acquires greatness because he is the sweet consort of such pirAtti. AzhwAr says that he does not mingle with the others because he is infatuated with matters relating to that emperumAn.
+
+We will next take up the 6th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -642,6 +894,48 @@ of my dear god of the gods of divine Srirangam:
 "पॊय्न्निऩ्ऱ ञाऩमुम् पॊल्ला वॊऴुक्कु मऴुक्कुडम्बु मिन्निऩ्ऱ नीर्मैयिऩियामुऱामै" ऎऩ्ऱु हेयसम्बन्दम् कऴिवदऱ्‌कुम्, “ऒऴिविल् कालमॆल्लामुडऩाय् मऩ्ऩि वऴुविलावडिमै सॆय्यवेण्डु नाम्” ऎऩ्ऱु नित्य सम्बत्तागिय कैङ्गरिय श्रीयैप् पॆऱुवदऱ्‌कुम् पारित्तिरुक्किऩ्ऱ ऎऩ्बोलऩ्ऱि, इन्द ऊऩ्मल्गुमोडु परुक्कवेणुमॆऩ्ऱुम्, विषयान्दरङ्गळैयुम् क्षत्र पुरुषार्त्तङ्गळैयुम् अनुबविक्कवेणुमॆऩ्ऱुम् पारित्तु नाक्कै नीट्टिक् कॊण्डिरुक्किऩ्ऱवर्गळोडु ऎऩक्कुप् पॊरुन्दादु। संसारत्तिल् वॆऱुप्पुम् कैङ्गरियत्तिल् विरुप्पुम् इल्लैयागिल् प्रह्मादिगळिऩ् सम्बत्तेयागिलुम् अदै नाऩ् त्रुणमागवे निऩैप्पेऩ्; नित्यसूरिगळॆल्लाम् अनुबविक्कुमाबोले संसारिगळुम् इऴवामल् अनुबविक्कुम्बडि कोयिलिले वन्दु सुलबरागक् कण्वळर्न्दरुळुमवरुडैय इन्द नीर्मैयै निऩैत्तु ‘इदु ऎत्तिऱम्!’ ऎऩ्ऱु मोहिप्पदे ऎऩक्कुत् तॊऴिलायिरुक्कु मॆऩ्गिऱार्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says in this pAsuram “Not only do I not mingle with the people of this world, I do not consider the wealth of *dhEvalOkam* (land inhabited by celestial entities) as material to be coveted. Irrespective of the number of births that I take, I will remain infatuated with emperumAn alone”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em baraththar allArodum* – those who do not carry out service like I do \[to emperumAn\]  
+*kUdalan* – (I) will not mingle  
+*umbar vAzhvai* – the opulence of celestial entities  
+*onRu Aga* – as a material  
+*karudhilan* – will not consider  
+*amararkku thambirAn* – controller of nithyasUris (permanent dwellers of spiritual realm)  
+*aranga nagar* – one who has taken residence inside the temple  
+*empirAnukku* – in matters related to periya perumAL, my swAmy (lord)  
+*ezhumaiyum* – at all times  
+*piththanE* – will be infatuated
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I do not mingle with those who do not carry out service to emperumAn. I do not consider the opulence of celestial entities as anything worthwhile. I am infatuated, at all times, with my swAmy who has taken residence inside the temple in SrI rangam and who is the controller of nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**embaraththar allArodum kUdalan** – AzhwAr refers to those who are like himself as *embaraththar*. I will not get attached to those who do not have a system of life similar to mine. nammAzhwAr had said in thiruviruththam 1 “*inninRa nIrmai iniyAm uRAmai*” (we do not wish to suffer all these sorrows which we have to endure once we are born); he had also said in thiruvAimozhi 3-3-1 “*vazhuvilA adimai seyyavENdum nAm*” (we wish to carry out faultless service (to emperumAn)). Thus, AzhwAr says that he does not have any attachment towards those who do not have detachment towards worldly pursuits and who do not engage in service for emperumAn.
+
+**umbar vAzhvai onRAgak kurudhilan** – even if I not develop detachment towards samsAram and attachment towards *bhagavath kainkaryam* (service to emperumAn) and even if I were to get the wealth of brahmA et al, I will consider that to be equivalent to grass.
+
+**thambirAn amararkku** – just as nammAzhwAr had mercifully said in thiruvAImozhi 1-1-1 “*ayarvaRum amarargaL adhipathi*” (the lord of nithyasUris who do not have any ennui), he is the lord of nithyasUris too.
+
+**aranganagar empirAnukku** – to ensure that the enjoyment which the nithyasUris experience is not denied to samsAris, emperumAn has taken residence in the huge temple inside SrI rangam, as the epitome of simplicity.
+
+**ezhumaiyum piththanE** – irrespective of the number of births that I have, I will be infatuated to that emperumAn, being won over by his simplicity.
+
+We will take up the 7th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०७ ऎत्तिऱत्तिलुम् यारॊडुम्
 
@@ -740,6 +1034,55 @@ and I become crazy for you, my beloved: :
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 आऴ्वीर्! अयलारोडु पॊरुन्दामैक्कडियाऩ नऩ्मै उमक्कु वन्दबडिएऩ्?’ ऎऩ्ऱु सिलर् केट्क; इदु नाऩे सम्बादित्तुक् कॊण्डदल्ल; सर्वेच्वरऩदु अरुळडियागक् किडैत्तदॆऩ्गिऱार्। ‘ऒरु अवैष्णवऩोडु पेसिऩाल् सगल पुरुषार्त्तङ्गळुम् कॊळ्ळैगॊळ्ळैयागक् किडैक्कुम्’ ऎऩ्ऱु ऒरु आप्तऩ् सॊऩ्ऩबोदिलुम् अप्पोदुम् अवर्गळै त्रुणमागक् करुदि, श्रीरङ्गनादा! श्रीरङ्गनादा!’ ऎऩ्ऱे ऎप्पोदुम् वाय्वॆरुविक् कॊण्डिरुक्कुमाऱु ऎम्बॆरुमाऩ् ऎऩक्कु अरुळ्बुरिन्द पाक्कियम् मऱ्‌ऱैयोर्क्कुक् किडैक्कुमा ऎऩ्गिऱार्। ऎम्बॆरुमाऩ् ऎऩ्ऩै ऒरुदडवै कुळिरक् कडाक्षित्त मात्तिरत्तिले इन्द पाक्कियम् वाय्त्तदु ऎऩ्बार् “सॆङ्गण्माल्।” ऎऩ्गिऱार्। '' कण्णाले कुळिरनोक्कित् तऩ् व्यामोहत्तैक् काट्टिप् पिऱरोडु मनस्सु पॊरुन्दादबडि पण्णिऩाऩ्' ऎऩ्ऱ वियाक्कियाऩ सुक्ति काण्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+When asked “How did you get this greatness of not mingling with others?” AzhwAr says “This did not happen due to me; it was only emperumAn who created this in me”
+
+*eththiRaththilum yArodum kUdum ach*  
+*chiththam thannaith thavirththanan sengaNmAl*  
+*aththanE*! *arangA*! *enRu azhaikkinREn*  
+*piththanAyozhindhEN empirAnukkE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*eththiRaththilum* – to attain whatever I desire  
+*yArodum* – with any person  
+*kUdum achchiththam thannai* – my mind which will get ruined  
+*sengaN mAl*– one with lotus-like eyes  
+*thavirththanan* – mercifully removed  
+*aththanE* – Oh lord who controls me!  
+*arangA* – Oh SrI ranganAtha!  
+*enRu azhaikkinREn* – I called out this way  
+*empirAnukkE* – for my lord (who removed my involvement with worldly pursuits)  
+*piththanAy ozhindhEn* – I became infatuated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn removed the thought in my mind by which I could attain whatever I desired, with any person \[even if they are not followers of emperumAn\]. I called out to that emperumAn by crying out “Oh my lord, who controls me! Oh SrI ranganAthA!” and became infatuated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**eththiRaththilum** – even if I am told “By mingling with those who are not followers of emperumAn, you would attain all the benefits that you desire”, I will not have any desire in talking to such people.
+
+**yArodum kUdum** – even if I do not get the desired benefit, if I am told that I will attain all the eminence by mingling with *avaishNavas* (those who are not followers of emperumAn), I will consider that mingling to be inferior to even the dust on my feet.
+
+**achchiththam thannai thavirththanan sengaNmAl** – by looking at me with his reddish, lotus-like eyes, with a comforting glance and displaying his affection towards me, emperumAn made my mind to be incongruent with such avaishNavas.
+
+**aththanE** – Oh one who is my swAmy (lord)!
+
+**arangA enRu azhaikkinREn** – I am calling out to him by saying “Oh one who is residing in SrI rangam in order to make it clear that you are the owner and that I am your possession!”
+
+**piththanAy ozhindhEn empirAnukkE** – I became infatuated with the great benefactor who removed my involvement with worldly pursuits and who removed my connection with those who are involved in worldly pursuits.
+
+We will take up next, the 8th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -842,6 +1185,57 @@ and I become crazy for you, my dear lord:
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 "तिगम्बर॥॥अवान्दर: '" (कोमणम् कट्टाद ऊरिल् कोमणम् कट्टुवाऩॊरुवऩ् पैत्तियक्कारऩ् पोल् परिहसिक्कत्तक्कवऩावऩ्) ऎऩ्ऱ पऴमॊऴियिऩ्बडि - लोगविजादियाऩ नीर् पैत्तियक्कारर् ऎऩ्ऱु ऎल्लारालुम् इगऴक्कूडियवरा यिरुक्किऩ्ऱीरे! ऎऩ्ऱु आऴ्वारै नोक्किच् चिलर् कूऱ, अवर्गळुक्कु विडै कूऱुगिऩ्ऱार्। ‘निलैनिऩ्ऱ महाबुरुषार्त्तत्तै विट्टु अस्तिरमाय् अऱ्‌पमाऩ पराक्रुद पोगङ्गळै विरुम्बुगिऱार्गळे इवर्गळ्' ऎऩ्ऱु उलगत्तवर्गळैप् पेयराग नाऩ् निऩैक्किऱेऩ्; ' कण्णाल् काण्बदु तविर वेऱे ऒऩ्ऱु उण्डॆऩ्ऱु इव्वाऴ्वार् मयङ्गिक् किडक्किऱारे! इवर् पेयायिरानिऩ्ऱार् ' ऎऩ्ऱु अवर्गळ् ऎऩ्ऩैप् पैत्तियक्कारऩाग निऩैक्किऩ्ऱार्गळ्। इदैप्पऱ्‌ऱि विरिवागक् सॊल्ल ऎऩक्कु इष्टमिल्लै। सास्तिरङ्गळिऱ्‌ कूऱप्पट्टुळ्ळवै यावुम् मॆय्दा ऩॆऩ्ऱु कण्डऱियुम्बडि क्रुष्णऩाय् वन्दवदरित्तुत् तऩ्बडिगळै यॆल्लाम् ऎऩक्कुक् काट्टित् तन्दवऩायुम्, अवदारङ्गळिल् इऴन्दवर्गळ् अव्विऴवोडु मुडियादबडि कोयिलिलेवादु कण् वळर्न्दरुळि अऩैवर्क्कुम् पोक्यमाग सेवै सादित्तरुळ्बवऩायु मिरानिऩ्ऱ ऎम्बॆरुमाऩदु तिरुनामङ्गळैच् चॊल्लिक् कदऱादिऩ्ऱ नाऩ् पैत्तियक्कारऩागवे यागुग; इदु कारणमाग ऎऩ्ऩै उबेक्षिप्पवर्गळ् ताराळमाग उबेक्षिक्कला मॆऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous pAsurams, AzhwAr had said that he does not mingle with *avaishNavas* (those who are not followers of vishNu, emperumAn). When queried “Even if he \[AzhwAr\] gives them all up and does not mingle with them, there may be some among them who would compulsively hold on to him; are there people like that?” AzhwAr says in this pAsuram “I made myself such that all of them would give up on me”.
+
+*pEyarE enakku yAvarum yAnum Or*  
+*pEyanE evarkkum idhu pEsi en*?  
+*AyanE*! *arangA*! *enRu azhaikkinREn*  
+*pEyanAy ozhindhEn empirAnukkE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*yAvarum* – all the people of this world (who desire the evanescent worldly pursuits)  
+*enakku* – for me (who desires the eminent benefit)  
+*pEyarE* – mad only  
+*yAnum* – I too  
+*evarkkum* – for all (of them)  
+*pEyanE* – am a mad person only  
+*idhu pEsi en* – what is the purpose of discussing this elaborately?  
+*AyanE* – Oh krishNa who incarnated as cowherd!  
+*arangA* – Oh SrI ranganAtha!  
+*enRu azhaikkinREn* – I am calling out this way  
+*empirAnukkE* – in matters relating to the supreme entity  
+*pEyanAy ozhindhEn* – I became mad
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To me, all the people of this world are mad only. I too am mad for those people. What is the purpose of speaking about this? I am calling out to the supreme entity as “Oh krishNa, who incarnated as cowherd!” “Oh SrI ranganAtha!” I became mad in matters relating to my lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pEyarE enakku yAvarum** – I gave up on the people of the world, thinking “Leaving aside the permanent benefit of *bhagavath kainkaryam* (carrying out service to emperumAn), these people are desirous of worldly pursuits such as *Sabdham* (sensory perceptions such as sound, sight etc). They are mad”.
+
+**yAnum Or pEyanE evarkkum** – those people also gave up on me saying “Instead of enjoying all the worldly materials which can be seen, he is firmly believing that there is an entity which is supreme, which has not been seen by anyone, and is infatuated with it. He is verily mad”.
+
+**idhu pEsi en** – what is the purpose of talking elaborately about this?
+
+**AyanE** – He came in person by incarnating as kaNNan (krishNa, the cowherd) to make everyone see him bodily, disproving the belief that only the wise people, with their spiritual vision, can see the form of emperumAn. He manifested his *svarUpam* (basic nature) and his *svabhAvam* (basic characteristics) to me.
+
+**arangA enRu azhaikkinREn** – to ensure that even those who were not present during his times of incarnation could enjoy him subsequently, he came and reclined in the huge temple at SrI rangam. I called out to such periya perumAL.
+
+**pEyanAy ozhindhEn empirAnukkE** – I transformed myself such that others would think “This person who is mad about the supreme entity, who cannot be seen, is not apt for us, who believe that what is seen is perceptible. He is fit to be given up”.
+
+We will take up the last pAsuram of this dead, next.
 </details>
 </details>
 </details>
@@ -961,6 +1355,52 @@ Lord of Thiruvenkaṭam hills
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इत्तिरुमॊऴि कऱ्‌ऱार्क्कुप् पलञ्जॊल्लित् तलैक् कट्टुगिऱार्। पॆरुमाळ् तिरुवडिगळुक्कुप् पुऱम्बु पोक्किडमिल्लामैयाल् अत्तिरुवडिगळिलेये तङ्गिय सिन्दैयैयुडैयराय्, ' पगवत्विषयत्तिल् पित्तेऱिऩ मुदलाऴ्वार्गळुम् नम्माऴ्वारुङ्गूड इवर्क्कु ऒव्वार्" ऎऩ्ऩुम्बडि अत्विदीयमाऩ पगवन्मोहत्तै युडैयराऩ श्रीगुलसेगरप्पॆरुमाळरुळिच् चॆय्द इप्पासुरङ्गळै ओदवल्लवर्गळुक्कु अवैष्णव संसर्क्कत्ताल् वरुम् तुक्कमादल्, पगवत्प्रावण्यत्तिल् कुऱैयाल् वरुम् तुक्कमादल् ऒऩ्ऱुम् नेरादॆऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr says that for those who learn this decad, there will be no hurdle in attaining emperumAn, and brings the decad to an end.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*am kai Azhi* – having thrivAzhi AzhwAn (divine sudharSana chakram, the weapon, disc) on his beautiful, divine hand  
+*arangan* – SrI ranganAthan, his  
+*adi iNai* – for the two divine feet  
+*thangu sindhai* – having an engaging mind  
+*thani perum piththanAy* – having deep affection  
+*kongar kOn* – being the lord of the western direction  
+*kulasEkaran* – kulaSEkhara AzhwAr  
+*sonna* – mercifully said  
+*sol* – these pAsurams  
+*vallavarkku* – those who have learnt  
+*ingu* – in this world  
+*Edham onRu illai* – no hurdle will happen (in *bhagavath anubhavam*)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+kulaSEkhara AzhwAr has an engaging mind as well as deep affection towards the divine feet of SrI ranganAthan, who has the divine disc on his beautiful, divine hand. No hurdle will come, in this world \[for experiencing that emperumAn\], in the way of those who have learnt these pAsurams, mercifully composed by kulaSEkhara AzhwAr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**am kai Azhi arangan adiyiNai** – towards the divine feet of azhagiya maNavALap perumAL (uthsavar vigraham in SrI rangam temple) who is holding the divine disc in his beautiful, divine hand
+
+**thangu sindhai** – since this word is in the present tense ‘*thangum sindhai*’, it indicates that AzhwAr has a mind which will always take refuge at the divine feet of emperumAn, not having any other place to go to.
+
+**thanip perum piththanAy** – he is having such infatuation towards that emperumAn that it could be said that there is none who is as much affectionate towards that emperumAn as AzhwAr is and that he cannot be removed from the divine feet ever.
+
+**kongar kOn kulasEkaran sonna sol** – this divine prabandham which has been mercifully composed by kulaSEkharap perumAL who is the king of chEra nAdu which is on the western side of thamizh nAdu.
+
+**ingu vallavarkku Edham onRu illaiyE** – for those who learn this decad, with its meanings, there is no hurdle in this world. Here the term *Edham* (hurdle) refers to union with *avaishNavas* (those who are not followers of emperumAn) and shortcoming in the involvement \[of those who learn this decad\] with emperumAn. Until they live in this world, no such hurdle will come their way.
+
+**ingu illai** – such hurdles will happen on their own in this world, normally. However, for those who learn this decad, with the meanings, such hurdles will not occur in this world too.
+
+We will take up the 4th decad, next.
 </details>
 </details>
 </details>

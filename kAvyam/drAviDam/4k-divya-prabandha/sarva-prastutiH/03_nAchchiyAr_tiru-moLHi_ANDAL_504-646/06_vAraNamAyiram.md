@@ -2,7 +2,6 @@
 title = "०६ वारणमायिरम् शूऴवलञ्जैदु"
 
 +++
-
 <details><summary>Shobha Char (en)</summary>
 
 *By Shobha Char (`sadagopan.org`, SV042, English).*
@@ -36,6 +35,193 @@ I am thankful for all of the information available by scholars such as Swamy Sad
 Hope you enjoy reading the book.
 
 Shobha Char Fb/insta: @scripturepeek
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the previous decad, despite praying to the cuckoo “You should call out to emperumAn such that he comes” it did not do like that. Had it called, he would have come immediately. Since he did not come, she realised that it had not called out to him. She is not the type who would wait, saying “Let him come when he wishes to”. Since she could not sustain herself without his coming immediately, she became very distressed. He too did not come immediately, appropriate to her status. However, it could not be said that “He does not know her suffering”. He thought “Let her craving to attain me grow further; after that we will manifest ourselves to her”. Did he not mercifully do this to nammAzhwAr too? Despite showering nammAzhwAr with knowledge and devotion without any trace of ignorance, just as nammAzhwAr had mercifully said in thiruvAimozhi 1-1-1 “*mayarvaRa madhinalam aruLinan*” (he showered knowledge without any trace of ignorance and devotion), nammAzhwAr did not get the benefit at the beginning itself, which he received from emperumAn only at the end of thiruvAimozhi 10-10-1 “*muniyE nAmuganE*” (One who meditates upon ways of creation and who has four-headed brahmA as his body, creating various worlds). Even though nammAzhwAr had the distress at the beginning itself “We should attain him”, emperumAn gradually nurtured his *Arthi* (urge), taking it from *parabhakthi* (knowledge about emperumAn) through *paragyAnam* (ability to see emperumAn) to *paramabhakthi* (inability to sustain oneself without being with emperumAn constantly) finally. Only after he had taken nammAzhwAr to the stage of *paramabhakthi* did he give him refuge. Just as one gradually applies dye to a white sari \[to impart a colour to it\], only after attaining the state of *paramabhakthi* in this world, gradually, would a *mumukshu* (one who is desirous of mOksham) be able to properly enjoy the experience in parama padham after reaching it. If one were to ask “ANdAL is the incarnation of bhUmi dhEvi; unlike nammAzhwAr, right at the time of birth itself, she had *paramabhakthi*. What is the reason for emperumAn to delay manifesting himself to her?”, the reason is – even though *paramabhakthi* had been present right at the time of birth, wouldn’t the urge \[to attain emperumAn\] keep overflowing only with passage of time? When periya pirAttiyAr (SrI mahAlakshmi) incarnated as sIthAp pirAtti, even though she had the urge to unite with him soon after separation, did she not draw a boundary for waiting for emperumAn, saying that she would not be able to sustain herself beyond a month, just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 36-67? “*jIvitham dhArayishyAmi mAsam dhaSarathAjmaja*! l *Urdhvam mAsAn na jIvEyam sthyEnAham bravImi thE* ll” (Oh, the great one! I will sustain my life for only one month; I take a vow in your name that I will not be alive for more than a month). Did not emperumAn too say mercifully “I will not be able to sustain myself \[in separation from her\] for more than a moment”, just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 66-10? “*chiram jIvathi vaidhEhi yadhi mAsam dharishyathi* l *na jIvEyam kshaNamapi vinA thAmasithEkshaNAm* ll” (If sIthai could sustain herself for one month, she would be considered as having sustained herself for a very long time; without her, who has dark eyes, I will not sustain myself for more than a moment). Hence, though the desire was there \[to immediately unite with emperumAn\], the ordainment that the benefit could be granted when *paramabhakthi* matures over a period of time, would apply to ANdAL too. Thus, he delayed manifesting himself to her. She became much anguished, due to this delay. Seeing her condition, emperumAn thought “If I go immediately and show myself up to her, she would not be able to bear that; hence, we shall grant her the experience of marrying us in her dream, giving her sustenance for the present and then grant her the benefit, over a period of time”.
+
+This *thirumozhi* (divine words of the 6^(th) decad) narrates that experience which she had in her dream. There is a distinction for ANdAL over sIthAp pirAtti in this. While sIthAp pirAtti thought that she could sustain herself by seeing emperumAn in her dream, he did not grant her that experience. Did she herself not mention this in SrI rAmAyaNam sundhara kANdam 34-21? “*svapnEpi yadhyaham vIram rAghavam saha lakshmaNam* l *paSyEyam yadhi jIvEyam svapnO’pi mama mathsarI* ll” (Even if I could envision in my dream, the valorous SrI rAma along with lakshmaNa, I would be able to sustain myself; (however) even dream is inimical to me). She showed through the verse *vIram* (valorous) that perumAL is valorous enough to remove her distress even if she sees him in her dream. She had separated both from SrI rAma and lakshmaNa, when she separated from them; hence, she desired to see both of them together, even in her dream. Since *mArIchan* \[rAvaNa’s uncle\] had separated SrI rAma and lakshmaNa when he appeared in the form of a deer, she has a doubt whether they got back together. In order to rid herself of that doubt, she desires to see them together in her dream. In the SrI rAmAyaNa SlOkam seen above, since sIthAp pirAtti puts forward her opinion “Is it not enough that I am suffering because he \[SrI rAma\] is not showing his face such that I could sustain myself? Should this dream too be inimical to me such that I am unable to see them?” From this, it is clear that emperumAn did not grant her wish in her dream. How did she then sustain herself? Even though she could not see him in her dreams, through the words of *thrijatA* and others \[who were good ladies among the demons\] she sustained herself. Since ANdAL is not the type who could sustain herself based on some other person’s words, thinking in his divine mind that he should make her sustain herself and that he should subsequently enjoy her, emperumAn gave her experience in her dreams and sustained her. This thirumozhi mercifully mentions that.
+
+Both in upanishaths, just as in kata upanishath 2-5-8, and in brahma sUthram sandhyAdhikaraNam, it has been said that emperumAn, keeping himself aware, creates a few materials for jIvAthmAs (entities with knowledge), based on their *karmas* (past deeds) to experience during their dreams “*Esha supthEshu jAgarthi kAmam kAmam purushO nirmimANa*:” (when these jIvAthmas sleep, the supreme entity creates certain materials (which could be enjoyed by them in their dreams) and is awake). The experience in dream which emperumAn gave ANdAL is unlike the experience which he gives to other jIvAthmAs, which are based on their *karma*. Since she desires that she should “enjoy emperumAn in full measure” emperumAn gives her that without any cause. Thus, she experiences every event without any deficiency, whether it is *kaiththalam paRRudhal* (holding his hands), *thIvalam seydhal* (going around the sacred *agni* (fire, in the receptacle for invoking *agni*, the lord of fire), *ammi midhiththal* (stepping on to a stone to get the toe-ring fixed) etc. She experiences all these events which are conducted during a marriage, fully, and shares her experiences with her friend, in this *thirumozhi*.
+
+- pAsuram 1 – vAraNam Ayiram
+- pAsuram 2 – nALai vadhuvai
+- pAsuram 3 – indhiran uLLitta
+- pAsuram 4 – nARRisaith thIrtham
+- pAsuram 5 – kadhiroLi dhIpam
+- pAsuram 6 – maththaLam kotta
+- pAsuram 7 – vAy nallAr
+- pAsuram 8 – immaikkum EzhEzh
+- pAsuram 9 – varisilai vANmugaththu
+- pAsuram 10 – kungumam appi
+- pAsuram 11 – AyanukkAgath thAn
+
+Next, we will consider the 1^(st) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+nAchchiyAr thirumozhi
+
+ANdAL had prayed to the cuckoo to unite her with emperumAn. She was very distressed since that did not happen. emperumAn, on the other hand, was waiting for her affection towards him to grow further, in order to unite with her. Even though he had granted knowledge and devotion to nammAzhwAr right at the beginning itself, emperumAn granted him permanent service in paramapadham only after taking him through the stages of *parabhakthi* (knowledge about emperumAn) and *paragyAnam* (envisioning emperumAn). Even sIthAp pirAtti had said “I will wait up to one month for the arrivial of perumAL”. But perumAL had said “I cannot stay separated from pirAtti even for a moment”. People such as *thrijadai* had good dreams about emperumAn and told sIthAp pirAtti about those dreams due to which she was able to sustain herself. On the other hand, ANdAL could sustain herself only if she had the dreams on her own. SAsthras say that emperumAn, remaining awake, gives happiness to people by giving them good dreams when they are asleep. In the same way, he gave her dreams about her marriage with him so that she is able to sustain herself by narrating the dreams to her friend.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+[]()[]()[]()[]()[]()[]()[]()[]()नाच्चियार् तिरुमॊळि
+
+आंडाळ् तन्नन्नु ऎंपॆरुमान् जॊतॆ ऒंदागिसलु कोगिलॆयन्नु प्रार्थिसिदळु. अदु आगद कारण अवळु तुंबा नॊंदिद्दळु. मत्तॊंदॆडॆ, ऎंपॆरुमानननु, अवळॊंदिगॆ ऒंदागलु, अवळल्लि तन्न मेलिन प्रीति मत्तष्टु बॆळॆयलु कायुत्तिद्दनु. नम्माळ्वार्‌गॆ अवनु प्रारंभदल्लिये ज्ञान मत्तु भक्तियन्नु नीडिद्दरू सह, ऎंपॆरुमानननु  अवरन्नु परभक्ति (ऎंपॆरुमान् बग्गॆ भक्ति) मत्तु परज्ञान (ऎंपॆरुमानन कल्पनॆ, अरिवु) हंतगळ मूलक करॆदॊय्द नंतरवे अवरिगॆ परमपददल्लि शाश्वत सेवॆयन्नु नीडिदनु. सीता देवियू कूड, “नानु पॆरुमाळ् आगमनक्कागि ऒंदु तिंगळवरॆगॆ कायुत्तेनॆ” ऎंदु हेळिद्दरु. आदरॆ पॆरुमाळ् “नानु देवियिंद ऒंदु क्षणवू प्रत्येकवागिरलु साध्यविल्ल” ऎंदु हेळिद्दनु. त्रिजडैयंतह जनरु ऎंपॆरुमान् बग्गॆ ऒळ्ळॆय कनसुगळन्नु कंडरु मत्तु आ कनसुगळ बग्गॆ सीता देविगॆ हेळिदरु, इदरिंदागि अवळु तन्नन्नु उळिसिकॊळ्ळलु साध्यवायितु. मत्तॊंदॆडॆ, आंडाळ् तन्नदे आद कनसुगळन्नु कंडाग मात्र तन्नन्नु तानु उळिसिकॊळ्ळबहुदुदागित्तु. ऎम्पॆरुमान्, ऎच्चरवागिद्दु, जनरु मलगिरुवाग ऒळ्ळॆय कनसुगळन्नु नीडुव मूलक अवरिगॆ संतोषवन्नु नीडुत्तानॆ ऎंदु शास्त्रगळु हेळुत्तवॆ. अदे रीतियल्लि, अवनु तन्नॊंदिगॆ अवळ मदुवॆय बग्गॆ कनसुगळन्नु कॊट्टनु, इदरिंद अवळु तन्न स्नेहितॆगॆ कनसुगळन्नु विवरिसुव मूलक तन्नन्नु उळिसिकॊळ्ळलु साध्यवागुत्तदॆ.
+
+**मॊदलने पासुरं.** मौनवागि उळियदे, नानु नंतर संतोषगॊळ्ळुवॆ ऎन्नुव बदलु, अवळु अवन आगमनद बग्गॆ योचिसुत्तिद्दाळॆ, अवनु बंद क्षणदिंदले आनंद हॊंदलु.
+
+वारणं आयिरं शूळ वलं शॆय्दु
+
+नारण नंबि नडक्किन्रान् ऎन्रॆदिर्
+
+पूरण पॊर्कुडम् वैत्तु पुरमॆंगुं
+
+तोरणम् नाट्ट कना क्कंडेन् तोळी! नान्
+
+ओ नन्न प्रिय स्नेहितॆ! ऎल्ला गुणगळल्लियू परिपूर्णनाद श्रीमान् नारायणनु, साविर आनॆगळिंद सुत्तुवरिदु , स्थळक्कॆ  प्रदक्षिणाकारवागि बरुत्तिद्दानॆ. बंगारद पूर्ण कुंभगळन्नु (अतिथिगळन्नु स्वीकरिसुव सांप्रदायिक विधान, नीरिनिंद पूर्ण तुंबिद चॊंबन्नु माविन ऎलॆगळु मत्तु तॆंगिनकायियिंद मुच्चलागिरुत्तदॆ) अवन ऎदुरु इरिसलागिदॆ. इडी पट्टणवन्नु कमानुगळु मत्तु कंबगळिंद अलंकरिसलागिदॆ. नन्न कनसिनल्लि नानु इवॆल्लवन्नू आनंदिसिदॆ.
+
+**ऎरडने पासुरं.** मदुवॆय चप्पर (अलंकृत मदुवॆय मेलावरण) प्रवेशिसुत्तिरुव कण्णनन्नु तानु नोडिदॆ ऎंदु अवळु हेळुत्ताळॆ.
+
+नाळै वदुवै मणम् ऎन्रु नाळ् इट्टु
+
+पाळै कमुकु परिशुडै पंदल् कीळ्
+
+कोळरि माधवन् गोविंदन् ऎन्बान् ओर्
+
+काळै पुगुद कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! नाळॆय मदुवॆय शास्त्रक्कॆ शुभ मुहूर्त निगदियागिदॆ. नन्न कनसिनल्लि, नरसिंहन्, माधवन्, गोविंदन् ऎंब दैवीक नामगळन्नु हॊंदिरुव युवकनॊब्ब, अडिकॆ गिडद हण्णिन कवचदिंद अलंकरिसल्पट्टिरुव मदुवॆय चप्परद आवरणवन्नु प्रवेशिसुवुदन्नु नानु नोडिदॆ.
+
+**मूरने पासुरं.** मदुवॆय वस्त्रगळु मत्तु हारवन्नु धरिसिद अनुभववन्नु अवळु हंचिकॊंडिद्दाळॆ.
+
+इंदिरन् उळ्ळिट्ट देवर् कुळाम् ऎल्लाम्
+
+वंदु इरुंदु ऎन्नै मगळ् पेशि मन्तिरित्तु
+
+मन्दिर क्कोडि उडुत्ति मणमालै
+
+अंदरि शूट्ट कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! इंद्र मत्तु इतर देवरुगळु इल्लिगॆ बंदु मदुवॆय व्यवस्थॆगळ बग्गॆ वधुवाद नन्नॊंदिगॆ चर्चिसिदरु. नन्न कनसिनल्लि, दुर्गॆयु (नन्न गंडन सहोदरि) नन्नन्नु मदुवॆय सीरॆ मत्तु परिमळयुक्त मालॆगळन्नु धरिसुवंतॆ माडुवुदन्नु नानु नोडिदॆ.
+
+**नाल्कनॆय पासुरं**. मदुवॆय विधि विधानगळ आरंभदल्लि मणिकट्टिगॆ कट्टुव  पवित्र रक्षणात्मक ऎळॆयन्नु धरिसिद अनुभववन्नु अवळु हंचिकॊंडिद्दाळॆ.
+
+नाल् दिशै तीर्थं कॊणर्न्दु ननि नल्गि
+
+पार्पन च्चिट्टर्गळ् पल्लार् ऎडुत्तेत्ति 
+
+पूप्पुनै कण्णि  पुनिदनोडु ऎन् तन्नै
+
+काप्पु नाण् कट्ट कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति ! अनेक हिरिय ब्राह्मणरु नाल्कु दिक्कुगळिंद पवित्र नीरन्नु तंदिरुवुदन्नु नानु नन्न कनसिनल्लि नोडिदॆ. अवरु पवित्र नीरन्नु सुत्तलू चिमुकिसिदरु, ऎत्तरद स्वरदल्लि वेद मंत्रगळन्नु पठिसिदरु. हूविन मालॆगळन्नु हाकिद्द ऎंपॆरुमान् कण्णन जॊतॆगॆ अवरु नन्न कैगॆ रक्षणात्मक ऎळॆयन्नु कट्टुत्तिरुवुदन्नु नानु नोडिदॆ.
+
+**ऐदने पासुरं.**  ऎंपॆरुमाननु मदुवॆय स्थळद आवरणवन्नु प्रवेशिसिद मत्तु दीप मत्तु पूर्णकुंभदॊंदिगॆ अवनन्नु स्वागतिसिद अनुभववन्नु अवळु हंचिकॊंडिद्दाळॆ.
+
+कदिरॊळि दीपम् कलशम् उडन् एन्दि
+
+शदिर् इळ मंगैयर् ताम् वंदु ऎदिर्गॊळ्ळ 
+
+मदुरैयार् मन्नन् अडिनिलै तॊट्टु
+
+ऎंगुम् अदिर प्पुगुद कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! सुंदर युवतियरु सूर्यन बॆळकिनंतॆ प्रकाशिसुव मंगळकरवाद दीपगळन्नु मत्तु चिन्नद कुंभगळन्नु (पूर्णकुंभ)  हिडिदुकॊंडु बंदु उत्तर मधुरॆय राज ऎंपॆरुमान् नन्नु आह्वानिसिदरु. नन्न कनसिनल्लि अवनु पादुक (दैवीक पादरक्षॆ) धरिसि करुणामयियागि नडॆयुत्तिद्दनु हागू अवन पादगळ कॆळगॆ भूमि प्रतिध्वनिसुत्तित्तु.
+
+**आरने पासुरं**. ऎंपॆरुमान् मधुसूदननु पाणिग्रहण (अवन कैयिंद, अवळ कैयन्नु हिडिदुकॊंडु, मदुवॆयन्नु संकेतिसुव) नडॆसुव अनुभववन्नु अवळु हंचिकॊळ्ळुत्ताळॆ.
+
+मत्तळं कॊट्ट वरिशंगं निन्रु ऊद
+
+मुत्तुडै तामम्  निरै ताळ्न्द पंदल् कीळ्
+
+मैत्तुनन् नंबि मधुसूदन् वंदु
+
+ऎन्नै कै तलम् पत्त कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! मधुसूदननु (ऎंपॆरुमान्) ऎल्ला मंगळकर गुणगळ संपूर्णतॆयन्नु हॊंदिद्दानॆ. नन्न कनसिनल्लि नन्न अत्तॆय मग (मधुसूदन) नन्न कैयन्नु कैयल्लि हिडिदु पाणिग्रहणवन्नु माडिकॊंडु, नन्नन्नु मदुवॆयागलु हॊरटिद्दनु.
+
+**एळने पासुरं**. अवळु ऎंपॆरुमान् जॊतॆगॆ अग्नि (संप्रदायद अग्नि) प्रदक्षिणॆ माडुव अनुभववन्नु हंचिकॊळ्ळुत्ताळॆ.
+
+वाय् नल्लार् नल्ल मरै ओदि मन्तिरत्ताल्
+
+पाशिलै नाणल् पडुत्तु परिदि वैत्तु
+
+काय्शिनं मा कळिरु अन्नान् ऎन् कै पत्ति
+
+ती वलम् शॆय्य कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! मुत्तुगळिंद माडिद मालॆगळिंद अलंकरिसल्पट्ट मदुवॆय चप्परद कॆळगॆ वेदपारंगतरु सरियाद उच्चारणॆयॊंदिगॆ श्रेष्ठ वेद मंत्रगळन्नु पठिसुत्तिद्दरु. अवरु हसिरु ऎलॆगळ पवित्र धर्बॆगळन्नु हरडुत्तारॆ मत्तु समित्तुगळॊंदिगॆ अग्नि (बॆंकि) अन्नु पोषिसुत्तारॆ. नन्न कनसिनल्लि कण्णन् ऎंपॆरुमान्, काडानॆयंतॆ संभ्रमदिंद नन्न कै हिडिदुकॊंडु अग्नि प्रदक्षिणॆ माडुवुदन्नु कंडॆ.
+
+**ऎंटनॆय पासुरं. ** ऎंपॆरुमान् सन्निधियल्लि वधुविन दृढतॆय प्रतीकवागि मदुवॆगळल्लि बळसलागुव अम्मिय (अरॆयलु बळसुव समतलवाद कल्लु, संकटद समयदल्लि वधुविगॆ इरबेकाद कल्लु मनद रीति) मेलॆ हॆज्जॆ हाकुव अनुभववन्नु अवरु हंचिकॊळ्ळुत्तारॆ.
+
+इम्मैक्कुम् एळेळ् पिरविक्कुम् पत्तावान्
+
+नम्मै उडैयवन्  नारायणन् नंबि
+
+शॆम्मैयुडैय तिरुक्कैयाल्  ताळ् पत्ति
+
+अम्मि मिदिक्क कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! ऎंपॆरुमान् ईजन्मदल्लि मत्तु मुंदिन ऎल्ला जन्मगळल्लि नमगॆ आश्रयवागिद्दानॆ. अवनु नम्म प्रभु, ऎल्ला मंगळकर गुणगळल्लि संपूर्णनु. आ नारायण, कण्णन् ऎंपॆरुमान्, तन्न
+
+महान् दिव्य हस्तदिंद (अवनु तन्न अनुयायिय पादगळन्नू सह हिडिदिट्टुकॊळ्ळुत्तानॆ), नन्न पादवन्नु हिडिदु अम्मिय मेलॆ इडुवुदन्नु नानु कनसिनल्लि कंडॆनु.
+
+**ऒंभत्तने पासुरं.** लाज होमवन्नु (अग्निगॆ पुरियन्नु अर्पिसुव आचरणॆ) नडॆसुव अनुभववन्नु अवरु हंचिकॊंडिद्दारॆ.
+
+वरिशिलै वाळ् मुगत्तु ऎन् ऐमार् ताम् वंदिट्टु
+
+ऎरि मुगम् पारित्तु ऎन्नै मुन्ने निरुत्ति
+
+अरिमुगन् अच्चुतन् कै मेल् ऎन् कै वैत्तु
+
+पॊरि मुगंदु अट्ट कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! धनुस्सन्नु होलुव हुब्बुगळन्नु हॊंदिरुव मत्तु कांतियुतवाद मुखगळन्नु हॊंदिरुव नन्न सहोदररन्नु नानु कनसिनल्लि नोडिदॆनु, अवरु अग्नियन्नु पोषिसुत्तिद्दरु मत्तु नन्नन्नु अग्निय मुंदॆ निल्लुवंतॆ माडिदरु. अवरु भव्यवाद सिंहदंतह मुखवन्नु हॊंदिरुव ऎंपॆरुमान् अच्युतन दिव्य हस्तद मेलॆ नन्न कैयन्नु इरिसुवुदन्नु मत्तु नन्न कैयल्लि पुरियन्नु(अग्निगॆ अर्पिसलु) सेरिसुवुदन्नु नानु नोडिदॆ.
+
+**हत्तने पासुरं**. अवळु ऎंपॆरुमान् जॊतॆगॆ आनॆय मेलॆ कुळितु सुत्ताडुव अनुभववन्नु, मत्तु इतररु परिमळयुक्त नीरिनल्लि स्नान माडि सुव अनुभवनन्नु हंचिकॊळ्ळुत्ताळॆ.
+
+कुंगुमम् अप्पि कुळिर् शांदं मट्टित्तु
+
+मंगल वीदि वलं शॆय्दु मणनीर्
+
+अंगवनोडुम् उडन् शॆन्रु अंगानै मेल्
+
+मंजनं आट्ट कना क्कंडेन् तोळी! नान्
+
+ओ गॆळति! नन्न कनसिनल्लि कुंकुमवन्नु देहद मेलॆ पूसलागिदॆ ऎंदु नानु नोडिदॆ; तण्णनॆय श्रीगंधद द्रव्यवन्नु सह लेपिसलागिदॆ; ऎंपॆरुमान् मत्तु नानु आनॆय मेलॆ अलंकरिसिद बीदिगळल्लि पट्टणवन्नु सुत्तिदॆवु. नाविब्बरु परिमळयुक्त नीरिनिंद स्नान माडुवुदन्नु नानु नोडिदॆ.
+
+**हन्नॊंदने पासुरं**. पठिसुववरिगॆ सिगुव फलवन्नु तिळिसुव मूलक अवळु ई पदिगवन्नु पूर्णगॊळिसुत्ताळॆ.
+
+आयनुक्काग तान् कंड कनाविनै
+
+वेयर् पुगळ् विल्लिपुत्तूर् कोन् कोदै शॊल्
+
+तूय तमिळ् मालै ईरैन्दुम् वल्लवर्
+
+वायुम् नल् मक्कळै पॆट्रु मगिळ्वरे
+
+पॆरियाळ्वार् अवरन्नु ब्राह्मणर कुलदल्लि जनिसिदवरु स्तुतिसुत्तारॆ. अवरु श्रीविल्लिपुत्तूरिन नायक. पॆरियाळ्वार् अवर मगळाद आंडाळ् अवरु करुणामयवागि ऎंपॆरुमान् कण्ण्णन् तन्न कनसिनल्लि कंडंतॆ विवाहदल्लि अवळन्नु हेगॆ पडॆदरु ऎंबुदन्नु विवरिसि रचिसिद्दारॆ. ई पदिगवन्नु कलियुववरु पॆरियाळ्वार् अवरंतह, ऎंपॆरुमान्गॆ संबंधिसिद विषयगळल्लि संपूर्णवागि तॊडगिसिकॊळ्ळुव मत्तु श्रेष्ठ गुणगळन्नु हॊंदिरुव मक्कळन्नु पडॆयुवरु हागू शाश्वतवागि संतोषवन्नु पडॆयुवरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाच्चियार् तिरुमॊऴि
+
+कुयिलिडत्तिले तऩ्ऩै ऎम्बॆरुमाऩुडऩ् सेर्त्तुवैक्कुमाऱु प्रार्त्तित्ताळ्। अदु नडक्काददाल् मिगवुम् वरुत्तमुऱ्ऱाळ्। ऎम्बॆरुमाऩो इवळुक्कु इऩ्ऩमुम् तऩ् मीदाऩ प्रेमत्तै अदिगरिक्कवैत्तु पिऩ्बु वरलाम् ऎऩ्ऱु कात्तिरुन्दाऩ्। नम्माऴ्वारुक्कुम् मुदलिले मयर्वऱ मदिनलम् अरुळिऩालुम्, परबक्ति तॊडक्कमाग परमबक्ति निलै ईऱाग वरवऴैत्ते परमबदत्तिल् नित्य कैङ्गर्यत्तैक् कॊडुत्ताऩ्। सीदाप् पिराट्टियुम् ऎम्बॆरुमाऩैप् पिरिन्दिरुन्द निलैयिल् “नाऩ् ऒरु मादम् वरै पॆरुमाळिऩ् वरवुक्कुक् कात्तिरुप्पेऩ्” ऎऩ्ऱु सॊऩ्ऩाळे। आऩाल् पॆरुमाळो “ऒरु क्षणमुम् ऎऩ्ऩाल् पिराट्टियैप् पिरिन्दिरुक्कमुडियादु” ऎऩ्ऱाऩे। अङ्गे त्रिजडै पोऩ्ऱवर्गळ् नल्ल स्वप्ऩम् कण्डु अदै सीदाप् पिराट्टिक्कुच् चॊल्ल अवळ् तरित्तिरुन्दाळ्। आण्डाळो ताऩे स्वप्ऩम् कण्डाल् मट्टुमे तरित्तिरुक्कक्कूडियवळ्। ऎम्बॆरुमाऩ् सिलर् उऱङ्गुम्बोदु ताऩ् उऱङ्गामल् इरुन्दु अवर्गळुक्कु स्वप्ऩत्तिल् आऩन्दत्तैक् कॊडुक्कुम्बडि इरुक्किऱाऩ् ऎऩ्ऱु सास्त्रम् सॊल्लुगिऱदु। अप्पडिये इवळुक्कुम् तऩक्कुम् नडक्कुम् तिरुक्कल्याण वैबवत्तै ऎम्बॆरुमाऩ् इवळुक्कु स्वप्ऩत्तिल् काट्टिक्कॊडुक्क अदैत् ताऩ् अऩुबवैत्तबडियैत् तऩ् तोऴिगळुक्कुच् चॊल्लित् तरित्तुक्कॊळ्गिऱाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+नाच्चियार् तिरुमॊळि
+
+तननि ऎंबॆरुमानुडि वद्दकि चेर्चमनि आंडाळ् कोकिलनि प्रार्थिंचिंदि. अला जरगनंदुन आमॆ बाधलो उंदि. आमॆ प्रेम तन पट्ल परिपक्वं कावालनि, अयिन वॆंटने तन वद्दकि चेर्चुकुंदामनि मरोवैपु ऎंबॆरुमान् वेचि चूस्तुन्नाडु. नम्माळ्वार्लकि भगवानुडु प्रारंभंलोने भक्ति मरियु ज्ञानान्नि प्रसादिंचिनप्पटिकी, आळ्वार्नि परभक्ति (भगवत् ज्ञानं) मरियु परज्ञानं (भगवानुडि मानसिक दर्शनमु) वंटि दशलनु दाटिंचिन तरुवात मात्रमे वारिकि परमपदंलो नित्य सेवनु अनुग्रहिंचारु. सीता पिराट्टि कूडा “पॆरुमाळ्ळ राक कोसं नेनु ऒक नॆल वरकु वेचि उंटानु” अनि चॆप्पिंदि. कानी पॆरुमाळ् मात्रं “नेनु पिराट्टि नुंडि ऒक्क क्षणं कूडा वीडि उंड लेनु” अनि अन्नाडु. त्रिजड वंटि वाळ्ळकि पॆरुमाळ्ळु स्वप्नमुलो दर्शनमिच्चेवारु, आमॆ आ कलल गुरिंचि सीता पिराट्टिकि चॆप्पि, पिराट्टिकि ओदार्पुनि कलिगिंचेदि. मरोवैपु, आंडाळ् तनुकि स्वयंगा भगवानुडि स्वप्नदर्शनमु कलिगितेने तननु तानु निलुपुकोगलदु. लोकमंता निद्रलो उन्नप्पुडु प्रजलंदरिकी मंचि कललनु चूपिंचि आनंदान्नि प्रसादिंचेंदुकु ऎंबॆरुमानुडु तानु मेलुकॊनि उंटाडनि शास्त्रमु चॆबुतुंदि. अदे विधंगा, तनतो कळ्याणमु जरिगिनट्लु आमॆ स्वप्नंलो दर्शिंपजेसि, आ स्वप्नमु गुरिंचि तन स्नॆहितुराल्लकि वर्णिस्तू  तानु तृप्तिपडेला ऎंबॆरुमानुडु चेशारु.
 </details>
 
 ## ०१ वारणमायिरम् शूऴवलञ्जैदु
@@ -168,6 +354,86 @@ vAraNam Ayiram: Even though periyAzhvAr doesn't have so much wealth as to provid
 पुरमॆङ्गुम् - पुरम् - वडसॊल्, पट्टणम् ऎऩ्ऱु पॊरुळ्, अदावदु - श्रीविल्लिबुत्तूर्। “पुऱमॆङ्गुम्“ ऎऩ वल्लिऩऱगरप्पाडङ्गॊव्वारु मुळर्, ऎल्लाविडङ्गळिलुमॆऩ्ऱबडि। तोरणम् - वडसॊल्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI* – Oh, my dear friend!  
+*nambi* – one who is complete in all the auspicious qualities  
+*nAraNan* – SrIman nArAyaNan  
+*Ayiram vAraNam sUzha* – surrounded by a thousand elephants  
+*valam seydhu nadakkinRAn enRu* – is mercifully coming in the clockwise direction (affirmed by the music from nAdhaswaram \[a type of wind instrument, similar to flute\])  
+*edhir* – opposite \[to his direction of arrival\]  
+*pon pUraNa kudam vaiththu* – keeping golden pots filled with water \[as a mark of welcome\]  
+*puram engum* – throughout the town  
+*thOraNam nAtta* – welcome arches being erected  
+(this situation)  
+*kanAk kaNdEn* – I enjoyed in my dream
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my dear friend! I saw in my dream that SrIman nArAyaNan, complete in all the auspicious qualities was coming in a clockwise direction, surrounded by a thousand elephants. He was received with due respect, by being offered water in golden pots. Throughout the town, welcome arches have been erected \[to celebrate his arrival\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vAraNam Ayiram sUzha valam seydhu** – in thiruvAyppAdi \[SrI gOkulam\], only cows and calves are roaming. Where did elephants come from? Since ANdAL herself has mercifully said in thiruppAvai pAsuram 18 “*undhu madhakaLiRRan*”, with nandhagOpar \[head of cowherds and father of krishNa\] coming on elephants to oppose his enemies, there is no issue in his son coming, surrounded by a thousand elephants. It is also well known that SrI nandhagOpar often roams around the place, riding an elephant. How did nandhagOpar get an army of elephants? Just as SrI rAma had accepted sugrIva as a dear friend, as mentioned in SrI rAmAyaNam kishkindhA kANdam 5-18 “*thvam vayasyO’si mE hrudhyO hyEkam dhu:kkam sukhancha nau* l *sugrIvam rAghavO vAkyam ithyuvAcha* *prahrushtavath* ll” (SrI rAma told sugrIva, with lot of happiness “You have become a very dear friend to me. For the two of us, happiness and sorrow will be the same, henceforth”) since vasudhEvar and nandhagOpar are close friends, the wealth of nandhagOpar’s cows was also the wealth of vasudhEvar’s and the wealth of vasudhEvar’s army of elephants and horses was also the wealth of nandhagOpar’s. During the time when vasudhEvar was imprisoned by kamsan, it is possible that his elephants were left with nandhagOpar. Moreover, for children taken in adoption, there is a right on the wealth of both parents \[the one who had sired and the one who nourished\]. Hence, by this manner also, there is no issue with elephants coming with kaNNan, during his marriage. What is the reason for saying “*a thousand elephants*”? Just as it has been said in periyAzhwAr thirumozhi 3-1-1 “*thannEr Ayiram piLLaigaLOdu thaLar nadai ittu varuvAn*” (kaNNan will come together with his thousand friends who are like him, after grazing the cows), since kaNNan would not bear any \[even unintentional\] slighting of his friends, he would have organised for a thousand elephants such that each of those thousand friends too could sit atop an elephant. thirumangai AzhwAr had mercifully said in periya thirumozhi 11-3-5 ”*thammiaiyE nALum vaNangith thozhuvArkkuth thammaiyE okka aruL seyvar*” (emperumAn will mercifully make those who worship him every day, to be like him). Isn’t emperumAn one who grants eminence to those who worship him constantly, matching his?
+
+**nAraNa nambi** – when kaNNan, who is the leader of thiruvAyppAdi and mathurA, came, it appeared that it was SrIman nArAyaNan, the lord of both nithya vibhUthi (spiritualistic realm) and leelA vibhUthi (materialistic realm) who was coming.
+
+**nambi** – one who is complete with all auspicious qualities. In his supreme state, being the lord of both nithya vibhUthi and leelA vibhUthi, we have heard from SAsthrams \[sacred texts\] that he is full of auspicious qualities. But we have not enjoyed those qualities. It is only during *vibhavAvathAram* (incarnations such as SrI rAma, krishNa et al) that we could enjoy those qualities. Moreover, in paramapadham, where he lets nithyasUris and mukthAthmAs (those who had got liberated from samsAram and had reached parama padham) to enjoy his auspicious qualities, his qualities such as *saulabhyam* (easy approachability), *sauSeelyam* (simplicity, where a superior entity becomes friendly with a lowly entity) etc do not get manifested. These qualities shine explicitly only when he offers himself to the deficient samsAris, just like a bright lamp lights up a dark room. His qualities such as honesty etc can be seen only in samsAram, with those who do not have honesty, since in paramapadham, there is no dishonest person. Thus, the word *nambi* indicates the completeness of qualities in vibhavAvathAram.
+
+**nadakkiRAn enRu** – Just as it has been said in mahAbhAratham udhyOga parvam 73-1 “*kuSasthalE nivasathi sa cha prAtharihEshyathi*” (bhagavAn krishNan has mercifully reached kuSasthalam (an intermediate place) today. He will mercifully come here tomorrow morning), the news about his arrival to those who are favourable towards him, will be an aid in their sustaining themselves. Unlike viSvAmithrar, who was capable of carrying out any task as mentioned in the verse ”*SApAdhapi SarAdhapi*” ((I am capable of completing a task) through curse or arrows), had to bring SrI rAma towards sIthAp pirAtti, without the need for anyone like that, kaNNan came on his own towards ANdAL.
+
+**edhir pUraNa poRkudam vaiththu** – keeping pots with water, opposite to him \[to welcome him\]
+
+**puram engum thOraNam nAtta** – just as it has been mentioned in thiruvAimozhi 10-9-2 “*thOraNam niRaiththu engum thozhudhanar*” (people erected welcome arches everywhere and worshipped), when mukthAthmAs ascend to paramapadham, those who are already in paramapadham will erect arches and celebrate their arrival. In the same way, when the head of paramapadham comes here, people here will erect welcome arches. *puram* – town. If the text is considered as *puRam*, it would refer to orchards at the periphery of the town.
+
+**kanAk kaNdEn** – during the time when we are awake, there are many matters which keep coming to us through our five sensory perceptions for us to enjoy, just like window in the house which allows rays of sun to come inside the house. However, since there are many matters to be dealt with simultaneously by the sensory organs, it is difficult to enjoy them properly. However, in a dream, only one matter comes to us and hence it is possible to enjoy it in a focussed manner. ANdAL says that she saw this \[kaNNan coming to the town in a grand manner\] happening in her dream and enjoyed it.
+
+**kaNdEn** – instead of hearing from affectionate mothers or from you, my dear friend, I saw it myself such that I could reveal it to you.
+
+Next, we will consider the 2^(nd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. Instead of staying quietly, saying “Let him come; we will then enjoy” she is thinking of his arrival so that she can enjoy from the moment of his arrival.
+
+*vAraNam Ayiram sUzha valam seydhu  
+nAraNa nambi nadakkinRAn enRedhir  
+pUraNa poRkudam vaiththup puRamengum  
+thOraNam nAttak kanAk kaNdEn thOzhI! nAn*
+
+Oh my dear friend! SrIman nArAyaNa, who is complete in all qualities, is coming around the place in a clockwise fashion, surrounded by a thousand elephants. Golden *pUrNa kumbhams* (a traditional method of receiving guests with water in pots, covered with mango leaves and coconut) have been placed opposite him. The entire town has been decorated with arches and pillars. I enjoyed all these in my dream.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। अवऩ् वन्द पिऱगु अऩुबवित्तुक् कॊळ्ळलाम् ऎऩ्ऱिल्लामल् अवऩ् वरवु तॊडक्कमाग अऩुबविक्क वेण्डुम् ऎऩ्ऱु अवऩ् वरवैच् चिन्दिक्किऱाळ्।
+
+*वारणम् आयिरम् सूऴ वलम् सॆय्दु  
+नारण नम्बि नडक्किऩ्ऱाऩ् ऎऩ्ऱॆदिर्  
+पूरण पॊऱ्कुडम् वैत्तुप् पुरम् ऎङ्गुम्  
+तोरणम् नाट्टक् कऩाक् कण्डेऩ् तोऴी!* *नाऩ्*
+
+ऎऩ् उयिर्त्तोऴिये! ऎल्ला कुणङ्गळिलुम् पूर्णऩाऩ श्रीमन्नारायणऩ् आयिरम् याऩैगळ् सूऴ्न्दु वर, प्रदक्षिणमाग वरुगिऱाऩ् ऎऩ्ऱु ऎदिरे पॊऩ्ऩालाऩ पूर्ण कुम्बङ्गळै वैत्तु नगरम् मुऴुवदुम् तोरण स्तम्बङ्गळै नाट्ट, इवऱ्ऱै ऎल्लाम् नाऩ् ऎऩ् कऩविल् अऩुबवित्तेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-** “आतडु रानी, वच्चाक मेमु आनंदिद्दामु” अनि चॆप्पि कुदुरुगा उंडकुंडा, आतडु वच्चिन क्षणं नुंडे अनुभवमु पॊंदालनि आमॆ आतनि राक कोसं दीर्घालोचन चेस्तोंदि.
+
+वारणं आयिरं शूळवलं शॆय्दु   
+नारण नंबि नडक्किन्ऱान् ऎन्ऱॆदिर्  
+पूरण पॊऱ्कुडं वैत्तुप्पुऱमॆंगुं  
+तोरणं नाट्ट क्कनाक्कंडेन् तोळी! नान् 
+
+ओ ना प्रियमैन मित्रमा! अन्नि शुभ लक्षणाललो परिपूर्णुडु अयिन श्रीमन्नारायणुडु वॆय्यि एनुगुलतो वस्तुन्नाडु. बंगारु पूर्ण कुंभालु (अतिथुलनु निंडु कलशालतो स्वागतिंचे सांप्रदाय पद्धति) आतनि ऎदुट उंच बड्डायि. पट्टणं मॊत्तं तोरणालु मरियु स्तंभालतो अलंकरिंचबडिंदि. स्वप्नंलो इवन्नी चूसि नेनु अनुभविंचानु.
+</details>
+</details>
 </details>
 ## ०२ नाळै वदुवै
 
@@ -289,6 +555,94 @@ The muhUrttam for the wedding has been fixed, and it has been decided that “to
 “नाळैयदिऩम् कण्णाबिराऩुक्कुम् आण्डाळुक्कुम् कल्याणमहोत्सवम्“ ऎऩ्बदाग मुहूर्त्त निर्णयम् पण्णिऩ पिऩ्बु, विवाहत्तिऩ्। मुऩ्ऩाळिऱ्‌ सॆय्यवेण्डुञ सडङ्गुगळ् सॆय्दऱ्‌कागक् कण्णबिराऩ् अलङ्गारप् पन्दलिऩ्गीऴ् ऎऴुन्दरुळक् कऩाक्कण्डेऩॆऩ्गिऱाळ्।  
 ‘पत्तुनाळ् कऴिन्दबिऩ् मुहूर्त्तम्‘ ऎऩ्ऱु नाळिट्टाल् अत्तऩै विळम्बम् सहिक्क मुडियादागैयालुम्, ‘इऩ्ऱैक्के मुहूर्त्तम्‘ ऎऩ्ऱु नाळिट्टाल् अदिग सन्दोषमुम् ताङ्गवॊण्णामऱ्‌ केडुविळैयुमादलालुम् * नाळै वदुवै मणमॆऩ्ऱु नाळिट्टबडि। तुक्कम् असह्मावदुबोल् असिन्दिदमागक् कैमेले वरुगिऱ परमाऩन्दमुम् असह्यमायिरुक्कुमॆऩ्बदु इदिहास सित्तम्। वदुवै - कलियाणम्, मणम् - उत्सवम्।  
 कल्याणप्पन्दल्गळिल् पाळैगळोडु कूडिऩ परक्कुमारङ्गळैक् कॊण्डु वन्दु नाट्टि अलङ्गारम् सॆय्दल् मुऱैमैयॆऩ्ग। परिसु ऎऩ्ऱु अलङ्गारत्तुक्कुम् पॆरुमैक्कुम् सम्माऩत्तुक्कुम् पेर्। पाळैगळ् निऱैन्द कमुगळागिय अलङ्गारम् अणिन्दबन्दलिऩ् कीऴ् ऎऩ्गै। “पन्दऱ्‌कीऴ्“ ऎऩ्ऱुम् “पन्दर्क्कीऴ्“ ऎऩ्ऱुम् पाडबेदङ्गळ्। पन्दल्, पन्दर् - कडैप्पोलि। कोळरि - मिडुक्कैयुडैत्ताऩ सिङ्गम्, “कोळरि मादवऩ् कोविन्दऩ्“ ऎऩ्ऱु अडुक्कियरुप्पदऱ्‌किणङ्गप् पॆरियवाच्चाऩ्बिळ्ळै अरुळिच् चॆय्दुळ्ळ रसमयमाऩ अर्त्त विसेषम् रसिगर्गळिऩ् नॆञ्जैयुरुक्कुम्, कोळरि - कण्णबिराऩ् कल्याणप्पन्दलुक्कु नडन्दुवरुम्बोदु नाट्टुप् पुऱत्तुप् पैयल्गळैप् पोलल्लामल् तऩ्बॆरुमैयॆल्लाम् तोऱ्‌ऱ मिडुक्कोडे नडन्दबडियैच् चॊल्लुगिऱदु। “अप्रमेयम्हिदत्तेज,“ ऎऩ्ऩुम्बडियाऩ मिडुक्कु नडैयिले तोऩ्ऱुमे। मादवऩ् - परमरसिगऩ् ऎऩ्ऱु तोऩ्ऱुमाऱु नडन्दुवन्दबडियैच् चॊल्लुगिऱदु। मा - पिराट्टिक्कु, तवऩ् - कॊऴुनऩ्, ऎऩ्ऱाल् परमासिगऩ् ऎऩ्ऱु ताऩे पॊरुळ्बडुम्। (कोविन्दऩ्) (च्रेयर्मसिबहुविक्नानि) ऎऩ्ऱबडि नऱ्‌कारियङ्गळुक्कु इडैयूऱुगळ् मिडैदरुमादलाल् इन्द विवाह महोत्सवत्तुक्कु याराल् ऎऩ्ऱ इडैयूऱु नेर्न्दुविडुमो ऎऩ्ऱु अञ्जि ऒरुवरैयुम् विरोदित्तुक् कॊळ्ळामल् ऎल्लारुम् कैयाळाय् मुगङ्गॊडुत्तुक्कॊण्डु वन्दबडियैच् चॊल्लुगिऱदु। कोविन्दऩॆऩ्ऱालुम् सर्वसुलबऩॆऩ्ऱालुम् पर्यायमॆऩ्ऱु कॊण्मिऩ्। काळै - नल्ल इळैमैप्परुवम् वाय्न्दवऩॆऩ्गै, काळैये ऎरुदु पालैक्कदिबऩ् नल्लिऩैयोऩ् पेराम्“ ऎऩ्बदु निगण्डु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*nALai vadhuvai maNamenRu nALittu*  
+*pAlai kamugu parisudaip pandhaRkIzh*  
+*kOLari mAdhavan gOvindhan enbAn Or*  
+*kALai pugudhak kanAk kaNdEn thOzhI*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI*! – Oh, my friend!  
+*nALai* – tomorrow  
+*vadhuvai maNam enRu nAL ittu* – establishing the *muhUrtham* (auspicious time) for the grand wedding celebration  
+*pALai kamugu parisu udai pandhal kIzh* – under the *maNappandhal* \[decorated dais for conducting the marriage\] which has decorations of areca plants with spathes in them  
+*kOLari mAdhavan gOvindhan enbAn Or kALai* – a youth having divine names such as *narasimhan, mAdhavan* and *gOvindhan*  
+*pugudha* – to enter  
+*nAn kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my friend! The auspicious time for the wedding has been fixed for tomorrow. In my dream, I saw a youth, known by divine names such as narasimhan, mAdhavan and gOvindhan, entering the *maNappandhal*, decorated with areca plants, which have spathes in them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nALai vadhuvai maNam enRU nALittu** – fixing the grand wedding function for tomorrow. What is the underlying opinion for not fixing the marriage either today or after four \[few\] days, but fixing it for tomorrow? If it is after a long time \[in ANdAL’s opinion, four \[few\] days is a long time\], she would not be able to tolerate the delay. If it is said that if it is held today, due to excessive ecstasy, she may not be able to sustain herself, just like a thirsty man gulps down water in a hurry and dies due to choking. Just as it has been said in SrI rAmAyaNam yudhdha kANdam 116 -15 & 16 “*praharshENAvarudhdhA sA vyAjahAra na kinchana* l *abravIchcha hariSrEshta*: *sIthAmaprathijalpathIm* ll *kim thvam chinthayasE dhEvi kinnu mAm nAbhibhAshasE* ll” ((after hearing about SrI rAma’s victory from hanuman), sIthAp pirAtti, overcome by excessive ecstasy, did not utter a word. Looking at her, hanuman said “Oh dhEvi \[divine consort of SrI rAma\]! What are you thinking? Why are you not saying anything to me?” Thinking that only if he reduced her happiness to a certain extent, would she be able to sustain herself, hanuman further said “Did my telling you that SrI rAma has become victorious, not to your liking?”) As soon as she heard hanuman’s words, her flood of happiness receded by half. Sustaining herself, did she not say “Since my happiness choked my throat, I could not utter a word”
+
+**nALittu** – all the activities for the marriage could be conducted only if the day fixed for the marriage is an auspicious one. The opinion here is that after comparing their \[ANdAL’s and kaNNa pirAn’s\] birth stars, the date for the marriage was finalised.
+
+**pALai kamugu parisudaip pandhal kIzh** – under the decorated shed \[where the wedding ceremony was to be held\] which was further decorated by planting areca tree with spathes in them.
+
+**parisudaip pandhal** – the term *parisu* would refer both to eminence and beauty. The areca plant appeared as if it had grown there, from the time it sprouted and not as if it had been transplanted from elsewhere. It was very beautiful.
+
+**kOLari** – this speaks about the arrival of a mighty lion. mArIcha tells rAvaNa, in SrI rAmAyaNam AraNya kANdam 37-38 \[when rAvaNa seeks his help in abducting sIthAp pirAtti\] “*apramEyam hi thaththEjO yasya sA janakAthmajA* l *na thvam samarthas thAm harthum rAmachApASrayam vanE* ll” (The effulgence of that SrI rAma, with whom sIthAp pirAtti, the daughter of janaka, is together, is beyond one’s imagination. You are not capable of abducting her, who has taken refuge under SrI rAma’s bow, in the forest). Just as it has been said here about the effulgence which SrI rAma had, kaNNan entered that *pandhal* \[decorated dais\] with a swagger, displaying with pride that he is the consort of SrI mahAlakshmi.
+
+**mAdhavan** – the divine lord of periya pirAtti \[SrI mahAlakshmi\]. The opinion here is that since he had been together with her always, he came manifesting his quality of being a connoisseur.
+
+**gOvindhan** – one who makes himself amenable to the lowly cows and cowherd people. The opinion here is that since no one would know as to when or from whom any hurdle would come during the wedding event, he moved with all in a respectful manner.
+
+**enbAn**– the opinion here is that these divine names are known throughout the world \[and that he is that famous\].
+
+**Or kALai** – even if he did not have any of the eminences mentioned until now, he came with the unique stature of a bull, such that people fell head over heels, on seeing him. None of the friends, mothers or relatives of the bride could say “We cannot say that the bridegroom is no match for the bride”
+
+**kALai pugudhak kanAk kaNdEn thOzhi nAn** – \[addressing her friend, ANdAL says\] earlier, did you not take efforts to make me realise that he is of appropriate age for me and is qualified for me to deepen my love for him? Now, I am taking the effort to make you realise that he is the most apt person for me.
+
+Next, we will consider the 3^(rd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. She says that she saw kaNNan entering the wedding pandhal (decorated wedding canopy).
+
+*nALai vadhuvai maNam enRu nALittu  
+pALai kamugu parisudaip pandhaRkIzh  
+kOL ari mAdhavan gOvindhan enbAn Or  
+kALai pugudhak kanAk kaNdEn thOzhI! nAn*
+
+Oh friend! The auspicious time for the wedding ritual has been fixed for tomorrow. In my dream, I saw a youth who has divine names such as narasimhan, mAdhavan, gOvindhan entering the wedding canopy, which is decorated with areca nut plant with its fruit-sheath.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। मणप्पन्दलिल् कण्णऩ् पुगुन्ददैक् कण्डेऩ् ऎऩ्गिऱाळ्।
+
+*नाळै वदुवै मणम् ऎऩ्ऱु नाळ् इट्टु  
+पाळै कमुगु परिसुडैप् पन्दऱ् कीऴ्  
+कोळ् अरि मादवऩ् कोविन्दऩ् ऎऩ्बाऩ् ओर्  
+काळै पुगुदक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी! नाळै विवाह महोत्सवम् ऎऩ्ऱ मुहूर्त्तम् निर्णयित्तु, पाळैगळोडु कूडिय पाक्कु मरङ्गळागिऱ अलङ्गारङ्गळै उडैय तिरुमणप् पन्दलिऩ् कीऴे नरसिम्हऩ् ऎऩ्ऱुम् मादवऩ् ऎऩ्ऱुम् कोविन्दऩ् ऎऩ्ऱुम् तिरुनामङ्गळ् कॊण्ड ऒरु इळैञऩ् प्रवेसिप्पदै नाऩ् ऎऩ् कऩविल् कण्डु अऩुबवित्तेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- **कृष्णुडु पॆळ्ळि पंदिरिलोकि प्रवेशिंचडं तानु चूसाननि आमॆ तॆलुपुतुंदि. 
+
+नाळै वदुवै मणं ऎन्ऱु नाळिट्टु  
+पाळै कमुगु परिशुडैप्पंदऱ्कीळ्  
+कोळरि मादवन् गोविंदन् ऎन्बानोर्  
+काळै पुगुद क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! कळ्याणानिकि अनुकूलमैन शुभ मुहुर्तमु रेपु निर्णयिंचबडिंदि. ना स्वप्नंलो, नरसिंह, माधव, गोविंद अने सहस्र दिव्य नामालु उन्न ऒक युवकुडु, मंगळ करमैन वक्क चॆट्टु कोशमुतो अलंकरिंचबडिन पॆळ्ळि पंदिरिलोकि प्रवेशिंचडं नेनु चूशानु.
 </details>
 </details>
 </details>
@@ -437,6 +791,93 @@ magaL pESudal: “Please give this girl as a bride” (tArai vArttal). mandirutu
 अन्दरि - ‘तुर्क्कैक्कुप् पॆयर्, इवळ् कण्णाबिराऩुक्कु उडऩ्बिऱन्दाळादलाल् आण्डाळुक्कु नात्तऩाराऩाळ्। अन्दरत्तिले (आगायत्तिले) अन्दर्त्तानमाय्प् पोऩमैयाल् अवळुक्कु अन्दरि ऎऩ्ऱु पेरायिऱ्‌ऱॆऩ्ग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*indhiran uLLitta dhEvar kuzhAm ellAm*  
+*vandhirundhu ennai magaL pEsi mandhiriththu*  
+*mandhirak kOdi uduththi maNamAlai*  
+*andhari sUttak kanAk kaNdEn thOzhI*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*indhiran uLLitta dhEvar kuzhAm ellAm* – all the assemblies of celestial entities, including indhiran  
+*vandhu irundhu* – coming (to this earth itself)  
+*ennai magaL pEsi* – conversing, treating me as the bride  
+*mandhiriththu* – (beyond that, in terms of arrangements which are to be made between the two sides, the bride’s and the bridegroom’s) consulting and finalising  
+(subsequently)  
+*andhari* – sister-in-law, ‘dhurgai’  
+*mandhirak kOdi uduththi* – making me wear the wedding sari  
+*maNam mAlai sUtta* – decorating \[me\] with fragrant flowers  
+*thOzhI*! – Oh, dear friend!  
+*kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, dear friend! In my dream, I saw all the assemblies of celestial entities, including indhran, coming to our place, conversing \[with my relatives here\], treating me as the bride. They consulted with the elders on both the bride’s side and the bridegroom’s side, finalising various wedding arrangements. I saw my sister-in-law, dhurgai, making me wear the wedding sari and decorating me with fragrant flowers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**indhiran uLLitta dhEvar kuzhAm ellAm vandhirundhu** – In SrI rAmAyaNam, SrI rAma identified himself as a human being and as the son of emperor dhaSaratha, just as it has been said in SrI rAmAyaNam yudhdha kANdam 120-11 “*abravIth thridhaSaSrEshtAn rAmO dharmabhruthAm vara*: l *AthmAnam mAnusham manyE rAmam dhSarathAthmajam* ll” (SrI rAma, the most supreme among noble people, addressing the distinguished celestial entities said “I consider myself as rAman, a human entity, the son of dhaSarathan”). Unlike that incarnation, for the divine wedding between kaNNan and ANdAL, all the celestial entities including indhran, had come. The same indhran, at the hermitage of sage Sarabhanga had said \[of SrI rAma\] “It will not be apt for me to show myself to this person who is manifesting himself as a human entity” and left the hermitage, without even standing on the earth, saying “We shall meet after rAvaNa is annihilated”. Unlike that incarnation, in krishNAvathAram, emperumAn manifested his qualities of both human and ISvara forms; hence celestial entities such as indhran et al, came to earth and were taking care of the wedding arrangements, running hither and thither.
+
+**dhEvar kuzhAm ellAm vandhu irundhu** – the assemblies of celestial entities came in large strength, firmly resting their feet on earth, going beyond their norms. They were firm in their belief “We will not leave until the wedding activities are completed”
+
+**ennai magaL pEsi** – speaking with the understanding that I am the bride. Speaking about the eminence of the clan, starting with brahmA and ending with periyAzhwAr \[ANdAL’s divine father\].
+
+**mandhiriththu** – discussing about all the activities to be undertaken and finalising them. All the elders left the wedding hall, discussed about the activities to be undertaken for the bride and the bridegroom and reached a consensus.
+
+**mandhirakkOdi uduththi** – Discussing various facets of the marriage, including what will happen if the wedding were delayed by a few days. In line with the saying “*SrEyAmsi bahuvignAni bhavanthi*” (for eminent events, many hurdles will occur) fearful that postponing the marriage will create hurdles later, deciding that the wedding should be completed before hurdles come in, it is evident that everyone had come prepared with the wedding sari, garlands etc.
+
+**mandhirak kOdi uduththi** – making me, the bride, to wear the wedding sari which has been purified by reciting vEdhams
+
+**maNamAlai andhari sUtta** – being born as the daughter of yaSOdhAp pirAtti \[and exchanging places with krishNa when vasudhEvar brought krishNa in the middle of night from mathurA to SrI gOkulam\], in krishNAvathAram, dhurgA became \[krishNa’s sister and\] my sister-in-law. Thinking that she should carry out the tasks during her brother’s wedding, she decorated ANdAL with a garland which was strung with the most fragrant flowers. Since she was kaNNan’s sister, when she touched ANdAL, she \[ANdAL\] felt her touch to be second only to kaNNan’s touch. She tells her friend “I was decorated with garland by his sister!” The word *anthari* refers to dhurgai, who wanders in the *AkASam* (sky) which is also called as *antharam*. kaushIdhakI upanishath 1-34 says of the way mukthAthmAs are decorated when they reach parama padham “*tham panchaSatha anyaprasarasAm prathi dhAvanthi Satham mAlAhasthA*:*, Satham anjanahasthA*:*, Satham chUrNahasthA*:, *Satham vAsOhasthA*:, *Satham paNahasthAs tham brahmAlankArENAlankurvanthi* ll” (Five hundred women with moon-like faces go towards that mukthAthmA \[one who has got liberated from samsAram and has reached parama padham\]. One hundred women with garlands in their hands, one hundred women with black pigment \[for the eyes\], one hundred women with fragrant powder, one hundred women with dress and one hundred women with ornaments decorate him like the supreme entity). Just like mukthAthmA is decorated by the women with moon-like faces, who are nithyasUris, here ANdAL was decorated by dhurgai, at the time of her marriage.
+
+**kanAk kaNdEn thOzhi! nAn** – she tells her friend that she enjoyed all the events of the wedding, without any deficiency.
+
+Next, we will consider the 4^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. She shares her experience of donning the wedding dress and garland.
+
+*indhiran uLLitta dhEvar kuzhAm ellAm  
+vandhirundhu ennai magaL pEsi mandhiriththu  
+mandhirak kOdi uduththi maNamAlai  
+andhari sUttak kanAk kaNdEn thOzhI! nAn*
+
+Oh friend! Celestial entities such as indhra et al came here and discussed the wedding arrangements, with me as the bride. I saw in my dream dhurgA (sister of my husband) making me wear the wedding sari and the fragrant garlands.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। कूऱैप् पुडवै, मणमालै आगियवैगळै अणिन्दुगॊळ्ळुम् अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+*इन्दिरऩ् उळ्ळिट्ट तेवर् कुऴाम् ऎल्लाम्  
+वन्दिरुन्दु ऎऩ्ऩै मगळ् पेसि मन्दिरित्तु  
+मन्दिरक् कोडि उडुत्ति मण मालै  
+अन्दरि सूट्टक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी! इन्द्रऩ् मुदलाऩ तेवर्गळ् ऎल्लारुम्, इङ्गे वन्दु इरुन्दु ऎऩ्ऩै मणप्पॆण्णणागप् पेसि, तेवैयाऩ एऱ्पाडुगळै आलोसित्तु, तुर्क्कै ऎऩ्गिऱ ऎऩ्ऩुडैय नात्तऩार् (कणवऩिऩ् सहोदरि) कल्याणप् पुडवैयै नाऩ् उडुत्तुम्बडि सॆय्दु, नऱुमणम् मिगुन्द मालैगळैयुम् सूट्टुम्बडि नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-**पॆळ्ळि बट्टलु वर माललु धरिंचिन तन अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+इंदिरनुळ्ळिट्ट देवर्कुळां ऎल्लां  
+वंदिरुंदु ऎन्नै मगळ् पेशि मंदिरत्तु  
+मंदिरक्कोडि उडुत्ति मणमालै  
+अंदरि शूट्ट क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! इंद्रुडु मरियु इतर देवलोक वासुलंदरू इक्कडकु वच्चि पॆळ्लि एर्पाट्ल गुरिंचि, वधुवुगा नातो चर्चिंचारु. दुर्गा (ना भर्त सोदरि) नाकु पॆळ्लि चीर कट्टडं, सुगंध पूरितमैन पुष्पमाललु वेयडं नेनु ना स्वप्नमुलो चूसानु.
+</details>
+</details>
 </details>
 ## ०४ नाऱ्ऱिशैत्तीर् त्तङ्कॊणर्न्दु
 
@@ -565,6 +1006,91 @@ pUppunaik kaNNi: kaNNi itself denotes mAlai; since the flowers have been arrange
 पूप्पुऩैगण्णि - कल्याणप् पॆण्णुक्कु उयर्न्द सेलैयालुम् सिऱन्द पूष्णङ्गळालुम् अलङ्गारम् पण्णिऩाल्, कल्याणप्पिळ्ळैक्कु अवैयॆल्लाम् वेण्डादे ऒरु पुष्पसरत्ताले अलङ्गारम् अमैन्दबडि पुऩिदऩ् - परिसुत्तऩ् ऎऩ्ऱबडि, स्नानम् पण्णिक् कैयुम् पवित्तिरमुमाय् वैदिगवेषम् पूण्डु ऒरुवर्मेलुम् पडामल् मिक्क आसारसीलऩायिरुक्कु मिरुप्पुत् तोऱ्‌ऱप् पुऩिदम् ऎऩ्गिऱाळ्। आसारम् सिऱिदु कुऱैन्दालुम् पॆरियाऴ्वार् पॆण्बिळ्ळैयैक् कॊडुक्कमाट्टार्गळॆऩ्ऱु कण्णबिराऩ् मिक्क आसारङ्गॊण्डाडुगिऱबडि। पुऩिदऩोडु ऎऩ्ऱऩ्ऩै - पुऩिदऩुक्कुम् ऎऩक्कुम् ऎऩ्ऱबडि। काप्पुनाण् - मङ्गळार्त्तमाऩ कङ्गणसूत्रम्। काप्पुनाण् कट्टुगै। पुरोहिदरुडैय कारियमॆऩ्ब।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*nARRisaith thIrtham koNarndhu nani nalgi*  
+*pArppanach chittargaL pallAr eduththEththip*  
+*pUppunai kaNNip punidhanOdu enRannaik*  
+*kAppu nAN katta kanAk kaNdEn thOzhi*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhi* – Oh, dear friend  
+*pArppanach chittargaL* – many eminent brAhmaNas  
+*nAl thisai* – from the four directions  
+*thIrtham* – sacred waters  
+*koNarndhu* – bringing them  
+*nani nalgi* – sprinkling well  
+*eduththu Eththi* – reciting in a high pitch, carrying out *mangaLASAsanam* (blessing the thread)  
+*pU punai kaNNi punidhanOdu* – with kaNNapirAn (krishNa) who is the most sacred entity, donned with garlands which have been strung with (many types of) flowers  
+*en thannai* – me  
+(together)  
+*kAppu nAN katta* – to tie the sacred thread  
+*nAn kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, dear friend! Many eminent brAhmaNas brought sacred waters from the four directions and sprinkled the water around the wedding arena. They recited hymns in a high pitch and blessed the sacred thread which is to be tied on the wrist. I dreamt that they tied the thread, uniting me with kaNNapirAn, who is the most sacred and who had donned garlands strung with many types of flowers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nARRisaith thIrtham koNarndhu** – just as the army of monkeys brought water from oceans in all four directions during the coronation ceremony of SrI rAma pirAn, bringing sacred water from the four directions.
+
+**nani nalgi** – sprinkling well. Since they \[eminent brAhmaNas\] firmly believe in the saying of SAsthras (sacred texts) that sprinkling sacred water around the wedding arena forebodes long life and other such benefits, they sprinkled the sacred water all around.
+
+**pArppanach chittargaL pallAr eduththEththi** – not only are they brAhmaNas due to their clan of birth, but they are also celebrated by everyone as having learnt to recite vEdham and having good conduct and qualities. These brAhmaNas, who are experts in conducting marriage events, bless the bride and bridegroom in high pitch. Instead of *pallAr eduththEththi*, there is a variation in the text as *pallANdu eduththEththi* \[meaning is the same as in the earlier one\].
+
+**pUppunai kaNNip punidhanOdu** – unlike ANdAL, the bride, who is decorated extensively during the time of wedding, for kaNNa pirAn, the bridegroom, only one garland was used. After taking a bath, he kept telling everyone who came near him “Don’t come too close to me”, ensuring that a distance was maintained between him and the others, coming to the wedding arena with purity and *AchAram* \[observing good conduct\]. Does kaNNan have such *AchAram*? \[being a cowherd, he normally moves with plenty of his friends through the day, and is not known to observe such *AchAram*\] It appears that since he was going to marry the divine daughter of periyAzhwAr, unless he showed that he followed all the tenets of *AchAram*, he will not be allowed to marry ANdAL; hence, he voluntarily brought in these *AchAram*.
+
+**en thannai kAppu nAN katta** – though I did not get to touch him, the way I desired, I had the fortune to touch the *purOhit* (the priest who conducts the wedding ceremony) who, in turn, had touched kaNNan. Even as the *kangaNam* was tied to my wrist, I went in the proximity of emperumAn, through his thoughts.
+
+**thOzhI nAn** – there is no benefit greater than being thought of by him. Once I went in his thoughts, oh my friend, what I had to attain was readily available. In other words, the meaning conveyed is that both the means and the benefit are through his thoughts only.
+
+Next, we will consider the 5^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. She shares the experience of wearing the protective thread which is tied to the wrist at the beginning of the wedding rituals.
+
+*nAl thisaith thIrththam koNarndhu nani nalgi  
+pArppanach chittargaL pallAr edhuththEththi  
+pUppunaik kaNNip punidhanOdu en thannai  
+kAppu nAN kattak kanAk kaNdEn thOzhi nAn*
+
+Oh friend! I saw in my dream that many brAhmaNa elders had brought sacred water from the four directions. They sprinkled the sacred water all around, chanted vEdhic hymns in high pitch.  I saw them tying the protective thread on my hand along with emperumAn kaNNan who had flower garlands on him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। विवाह अऩुष्टाऩ क्रमत्तिऩ् आरम्बत्तिल् सॆय्यप्पडुम् काप्पुक् कट्टिक्कॊळ्ळुम् अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+*नाल् तिसैत् तीर्त्तम् कॊणर्न्दु नऩि नल्गि  
+पार्प्पऩच् चिट्टर्गळ् पल्लार् ऎडुत्तेत्ति  
+पूप्पुऩै कण्णिप् पुऩिदऩोडु ऎऩ्दऩ्ऩै  
+काप्पु नाण् कट्टक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी!  पॆरियोर्गळाऩ पल प्राह्मणर्गळ् नाऩ्गु तिसैगळिलुम् इरुन्दु पुऩिद नीरैक् कॊण्डु वन्दु नऩ्ऱागत् तॆळित्तु उयर्न्द स्वरत्तिल् मङ्गळङ्गळैच् चॊल्लिप् पूक्कळाल् कट्टप्पट्ट मालैयै अणिन्दवऩाऩ परम पवित्रऩाऩ कण्णऩ् ऎम्बॆरुमाऩुडऩ् ऎऩ्ऩैच् चेर्त्तुक् काप्पुक् कयिऱैक् कट्टुवदै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- **कळ्याणानिकि मुंदु जरिगे कंकण धारण अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+नाल् तिशै त्तीर् त्तं कॊणर्ंदु ननि नल्गि  
+पार्पनच्चिट्टर्गळ् पल्लार् ऎडुत्तेत्ति  
+पूप्पुनैक्कण्णि प्पुनिदनोडु ऎन् तन्नै  
+काप्पु नाण् कट्ट क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! अनेक मंदि ब्राह्मनोत्तमुलु नालुगु दिक्कुल नुंडि पवित्र जलालनु तॆच्चिनट्लु नेनु स्वस्पमुलो चूशानु. वारु वेद मंत्रालनु उच्चरिस्तू आ ध्वनुल मध्य आ पवित्र जलालनु अन्नि चोट्ला चल्लडं चूशानु. पूमाललु धरिंचिन कृष्णुडिकि, वारितो पाटु ना चेतिकि रक्षण कंकणान्नि वारु कट्टडं नेनु चूशानु.
+</details>
+</details>
 </details>
 ## ०५ कतिरॊळिदीफम् कलशमुडनेन्दि
 
@@ -689,6 +1215,92 @@ aDi nilai toTTu - The bridegroom is wearing the sandals that are given by the br
 “ऎङ्गुवदिरप्पुगुद“ ऎऩ्ऱविडत्तिऱ्‌कु संवादमाग ऒरुऐदिह्य मरुळिच्चॆय्वर् - मुऩ्बु महाबलि यज्ञबूमियिले श्रीवामनऩ् नडन्द पोदु पूमि नॆळिन्ददॆऩ्ऱु ऒरु क्रन्दत्तिले, किडक्कक्कण्डु ‘इदऱ्‌कु ऎऩ्ऩबॊरुळ्?‘ ऎऩ्ऱु सिलमुदलिगळ् सर्च्चैप्पण्णुगैयिल् “सर्वेच्वरऩऩ्ऱो अवऩ् नडन्दाल् पूमिनॆळियच् चॊल्लवेणुमा?“ ऎऩ्ऱु ऒरु स्वामि सॊल्ल, पट्टररुळ्सिसॆय्युमदु केट्कवेणुमॆऩ्ऱु नञ्जीयर् पट्टरैक् केट्क, “यासग व्रुत्तियिल् पदऱ्‌ऱत्ताले अडियिट्टबडियाल् पूमि नॆळिन्ददु काणुम्“ ऎऩ्ऱु पट्टर् अरुळिच्चॆय्दाराम्। ऒरु पूमिक्काग अप्पडि पदऱिवन्दवऩ्, पॆयरियाऴ्वार् तिरुमगळैप् पॆऱुगैक्कु ऎङ्ङऩे पदऱमाट्टाऩ्!।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*kadhir oLi dhIpam kalasam udan Endhi*  
+*sadhir iLa mangaiyar thAm vandhu edhir koLLa*  
+*madhuraiyAr mannan adi nilai thottu engum*  
+*adhirap pugudhak kanAk kaNdEn thOzhi*! nAn
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI*! – Oh, dear friend!  
+*sadhir iLa mangaiyar thAm* – beautiful, young girls  
+*kadhir oLi dhIpam* – auspicious lamps which were having the effulgence of sUrya (sun)  
+*kalasam* – golden pots  
+*udan Endhi* – holding in their hands  
+*vandhu edhir koLLa* – coming to receive him  
+*madhuraiyAr mannan* – kaNNa pirAn, the lord of those who live in mathurA  
+*adi nilai thottu* – wearing his wooden sandals  
+*engum adhira* – with the entire earth quivering  
+*pugudha* – to enter mercifully  
+*nAn kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, dear friend! Even as beautiful, young girls, holding the auspicious lamps which were as effulgent as sUrya, and golden pots containing sacred water, came to receive him, kaNNa pirAn, who is the king of mathurA, wearing his sandals, entered the wedding dais, with the earth quivering. I saw this, in my dream.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kadhir oLi dhIpam kalasam udan Endhi** – considering that if there is any deficiency in the auspicious lamps or in the *pUrNa kumbham*, it would be deficiency in the marriage arrangements, they came with auspicious lamps which were as effulgent as sUrya, along with equally splendorous golden pots containing sacred water. Who came with these?
+
+**sadhir iLa mangaiyar** – just as it has been mentioned in thiruvAimozhi 10-9-10 *“niRai kuda viLakkamum madhimugamadandhaiyar Endhinar vandhE*” (ladies with faces shining like moon, came holding *pUrNa kumbham* and auspicious lamps), women came to receive kaNNan, similar to young, beautiful women coming to receive mukthAthmA in paramapadham.
+
+**thAm vandhu edhir koLLa** – they were of such age and beauty that everyone would look at them; they came forward to receive kaNNan, bowing their heads and looking at the floor, as they walked.
+
+**madhuraiyAr mannan** –isn’t being called as the king of mathurA, which he chose to come to desirously after leaving paramapadham, more eminent than being called as parama padha nAthan (lord of paramapadham)? Even ANdAL, in her thiruppAvai 5 had desired to address him as “*mannu vada madhurai maindhanai*” (king of mathurA, in the north, which has ever present connection with matters related to bhagavAn). That emperumAn much desired this divine name is evident in the following narration: a SrIvaishNava, consecrated the idol of a krishNa, dancing for butter. He was wondering as to which divine name he could give for this vigraham. emperumAn came in his dream and told him “Instead of calling me in any other manner, call me as *madhurai mannan*”.
+
+**adi nilai thottu** – donning the divine sandals.
+
+**engum adhirap pugudha** – mercifully entering the wedding dais such that all the places in the dais trembled. vishNu dharmam 43-31 says “*yasmin prayAthE’sura bhUbhruthO’dhvaram nanAma kEdhAdhavanis sasAgarA* l *sa vAmanas sarvajaganmayas sadhA mamAsthu mAngaLya vivrudhdhayE hari*: ll” (Let that vAmanan, incarnation of emperumAn hari, who made the earth which is together with ocean to tremble when he walked to the *yagya* \[rituals\] arena of mahAbali, the king of monsters, multiply my auspiciousness always). Some people, who read this, asked some wise men as to what is the meaning of the term “Earth trembled”. The wise men responded, saying “Since he is the lord of all, when he walked, should we wonder why the earth trembled?” nanjIyar, who had heard of this, asked his AchAryan, bhattar whether this meaning was apt. bhattar replied saying “emperumAn is one who is used to giving everything to his followers. Since he came to take alms from someone, due to his anxiety, he came in such a manner that the earth trembled”. For the sake of three steps of land, if he could come with such anxiety, is it any wonder that he came with anxiety to marry ANdAL!
+
+**kanAk kaNdEn thOzhi nAn** – the opinion here is that even though it was I who had dreamt of these, aren’t you the one who is happier than I, in this matter?
+
+Next, we will consider the 6^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. She shares her experience of emperumAn entering the wedding canopy and being welcomed with lamp and *pUrNa kumbham*.
+
+*kadhiroLi dhIpam kalasam udan Endhi  
+sadhir iLa mangaiyar thAm vandhu edhir koLLa  
+madhuraiyAr mannan adi nilai thottu engum  
+adhirap pugudhak kaNak kaNdEn thOzhI! nAn*
+
+Oh friend! Beautiful young girls, holding auspicious lamps which were radiant like sun’s light and golden pots (*pUrNakumbham*) came and invited emperumAn, the king of north madhurA. I saw him in my dream, wearing *pAdhuka* (divine footwear) and walking mercifully, with the earth reverberating under his feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। तीबम्, पूर्ण कुम्बम् आगियवऱ्ऱुडऩ् मणप्पन्दलुक्कुळ् वरवेऱ्कप्पट्टु ऎम्बॆरुमाऩ् ऎऴुन्दरुळुम् अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+*कदिरॊळि तीबम् कलसम् उडऩ् एन्दि  
+सदिर् इळमङ्गैयर् ताम् वन्दॆदिर् कॊळ्ळ  
+मदुरैयार् मऩ्ऩऩ् अडि निलै तॊट्टु ऎङ्गुम्  
+अदिरप् पुगुदक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी! अऴगिय इळम् पॆण्गळ् सूर्यऩुडैय ऒळि पोऩ्ऱ प्रगासिक्कुम् मङ्गळ तीबत्तैयुम् पॊऱ्कलसङ्गळैयुम् (पूर्णगुम्बम्) कैयिल् एन्दिक्कॊण्डु, ऎदिर् कॊण्डु अऴैक्क, वडमदुरै मऩ्ऩऩाऩ कण्णऩ् ऎम्बॆरुमाऩ् पादुगैगळै अणिन्दुगॊण्डु पूमि मुऴुवदुम् अदिरुम्बडि ऎऴुन्दरुळियदै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-**  ऎंबॆरुमानुडिनि मंगळ दीपालतो पूर्ण कुंभमुलतो स्वागतिंचडं, आतडु पॆळ्ळि पंदिरिलोकि प्रवेशिंचे अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+कदिरॊळि दीपं कलश मुडनेंदि  
+शदिरिळ मंगैयर् ताम् वंदॆदिर् कॊळ्ळ  
+मदुरैयार् मन्नन् नडिनिलै तॊट्टु ऎंगुं  
+अदिर प्पुगुद क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा!  सूर्य कांतुल वंटि मंगळ दीपालनु, स्वर्ण कलशालनु (पूर्णकुंभं) अंदमैन कन्यलु पट्टुकॊनि उत्तर मधुरकि राराजैन ऎंबॆरुमानुनि स्वागतिंचारु. आतडु पादुकलु धरिंचि, अतनि पादाल क्रिंद भूमि प्रतिध्वनिस्तुन्नट्लु गंभीरंगा नडुस्तुंडटं नेनु ना स्वप्नमुलो चूशानु.
+</details>
+</details>
 </details>
 
 ## ०६ मत्तळङ्काघ्कॊट्ट वरिशङ्गम्
@@ -808,6 +1420,87 @@ mattaLam koTTa vari Sangam ninRu Uda - The mattaLam etc. start when the bridegro
 
 म्रुदङ्गम् मुदलिय पलवगै वात्तियङ्गळ् अडिक्कवुम् सङ्गुगळूदवुम् इप्पडि मङ्गळवात्यगोषम् मुऴङ्गानिऱ्‌क, कण्णबिराऩ् मुत्तुप्पन्दलिऩ् कीऴे ऎऴुन्दरुळिप् परणिक्रहणम् पण्णियरुळक् कऩाक्कण्डेऩॆऩ्गिऱाळ्।  
 “निऩ्ऱूद“ ऎऩ्ऱविडत्तु निऩ्ऱु ऎऩ्ऱदु वार्त्तैप्पाडु। मैत्तुऩऩ् - अत्तै मैन्दऩ्। मामऩ् मगळै मणक्कुम् मुऱैयै पऱ्‌ऱि। नप्पिऩ्ऩैप् पिराट्टिक्कुक् कण्णबिराऩ् मैत्तुऩऩादलाल् आण्डाळुम् अन्द सम्बन्दत्तै आसैप्पट्टु “मैत्तुऩऩ् नम्बि“ ऎऩ्गिऱाळॆऩ्ब। मदुसूदऩ्-मदु ऎऩ्ऱ असुरऩैक् कॊऩ्ऱवऩ्, विरोदि निरसनत्तिल् वल्लवऩ् ऎऩ्ऱबडि। इङ्गे व्याख्यानश्रीसूक्ति- (मदुसूदऩ्) मऱ्‌ऱुम् मैत्तुऩमैमुऱैयुण्डॆऩ्ऱु। आरेऩुम् वन्दु कैप्पिडिक्कप् पार्क्किल् अवर्गळैयऴियच्चॆय्दु ताऩे स्वीगरिक्कवल्लवऩाय्त्तु, तऩ्ऩुडैमैयैप् पिऱर् ‘ऎऩ्ऩदु‘ ऎऩ्ऩुम्बोदु अवर्गळैयऴियच्चॆय्दु कैक्कॊळ्ळवल्लऩाय्त्तु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*maththaLam kotta varisangam ninRu Udha*  
+*muththudaith thAmam nirai thAzhndha pandhaRkIzh*  
+*maiththunan nambi madhusUdhan vandhennai*  
+*kaiththalam paRRa kanAk kaNdEn thOzhI*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI*! – Oh, dear friend!  
+*maththaLam kotta* – even as the percussion instruments were being played  
+*vari sangam ninRu Udha* – even as the conches, with lines, were being blown for a long time  
+*maiththunan nambi madhusUdhan* – kaNNa pirAn, who is complete with all the auspicious qualities and who has the relationship with ANdAL to marry her  
+*muththu udai thAmam nirai thAzhndha pandhal kIzh vandhu* – coming under the wedding  
+dais, decorated with garlands having pearls  
+*ennai kaiththalam paRRa* – to mercifully carry out *pANigrahaNam* (holding my hand)  
+*nAn kanAk kaNdEN* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, dear friend! I dreamt that even as various drums were being played and the conches with lines on them were being blown for a long time, kaNNa pirAn, who is complete with all the auspicious qualities and who has the relationship to marry me, came under the wedding dais, which was decorated with garlands having pearls, to mercifully hold my hand.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maththaLam kotta varisangam ninRu Udha** – sounding auspicious musical instruments such as drums and conch, which are usually played during weddings of people belonging to regal clans. Instead of saying “He held my hand with the recital of *vEdha manthrams* (incantations from sacred texts)” is it proper to say “He held my hand with the sounding of auspicious musical instruments”? periyavAchchAn piLLai, the *vyAkyAthA* (commentator) for this prabandham, says that it is possible that kaNNan had married her before he went to sage sAndhIpini’s hermitage for learning. According to historical facts, kaNNan had grown up in thiruvAyppAdi (SrI gOkulam) for a long time and then only went to sAndhIpani to learn vEdham. Thus, it is only apt that he had married ANdAL, who is imagining herself as a cowherd girl, before he learnt vEdham.
+
+**muththudaith thAmam nirai thAzhndha pandhaRkIzh** – under the wedding dais where rows of garlands with pearls have been hung such that they were touching the heads \[of people coming under the dais\].
+
+**maiththunan nambi** – kaNNan, who is the emperumAn, has the required relationship, in order to marry her. Hasn’t ANdAL transformed herself into a cowherd girl so that she could be termed as a relative of kaNNa pirAn, eligible to marry him, just like nappinnaip pirAtti!
+
+**madhusUdhan** – one who annihilated enemies such as madhu et al. The meaning hinted here is that if someone else were to come to marry ANdAL saying that he is also related to ANdAL, he \[kaNNan\] has the capability to destroy him and to hold her hand. Isn’t he one who will destroy those who come to take control of any of his possessions, falsely claiming ownership, just as he had destroyed madhu?
+
+**vandhennai kaiththalam paRRa** – isn’t she the divine daughter of periyAzhwAr, who had *upAya adhyavasAyam* \[the firm belief in the means\] that only he \[emperumAn\], who is the owner \[of the soul\], is apt to come and take charge of the owned? Thus, she says that emperumAn himself came and held her hand.
+
+**kaiththalam paRRa** – did not sithAp pirAtti reminisce in SrI rAmAyaNam yudhdha kANdam 119-16 “*na pramANIkrutha*: *pANi*: *bAlyE bAlEna pIditha*: l” (that hand of mine, when I was young, which was held very tightly by you, when you too were young, is not being thought of \[today\]) reminding an incident to hanuman “Even if he forgets me, could he forget himself? Did he forget that he had held my hand \[in marriage\] when he was twelve years of age?” Some disciples asked embAr, their AchAryan “Instead of using the term *pANigrahaNam* why was the term *pIditha* used by pirAtti in the SlOKam stated above?” embAr replied, saying “Just as it has been said in thiruvAimozhi 9-6-6 ‘*angaNNanuNda ennAruyikkOdhidhu*‘ (with desire, he \[emperumAn) consumed my soul which is faulty), with his firm grip on her hand, he indicated that the firm grip is only for his sake. To emphasise this, the term *pIditha* has been used”. Here, the vyAkyAthA, periyavAchchAn piLLai, explains in detail the term *pANigrahaNam* taken from SrI rAmAyaNam bAlakANdam SlOkam 73-26 “*iyam sIthA mama suthA saha dharmacharI thava* l *prathIchcha chainAm bhadhram thE pANim gruhNIshva pANinA* ll“ (This sIthai is my daughter; she will accompany you in all the righteous deeds; accept her. May you have all auspicious bodings. Hold her hand with your hand). *iyam sIthA* – you were in your mother’s womb for 12 months. Unlike that, she did not come out of a mother’s womb. Just as it has been mentioned in amaram 2-9-14 and in vaijayanthI bhUmi-vaiSya 30, “*sIthA lAngala padhdhadhi*:” (the path of the plough is known as sIthai), \[when king janaka\] ploughed the field, since she appeared as *ayOnija* \[one not born from a womb\], she was called as sIthai. Isn’t it eminent for you to attain her? *mama suthA saha dharmacharI thava* – Since she is my daughter, when I had been treating protection of citizens as the path of righteousness, if you take a vow to protect those who have been tortured, she is capable of going to lankA ahead of you and being imprisoned to free celestial ladies \[who had been imprisoned there\]. *prathIchcha chainAm* – just as people are given wages in order to eat sugarcane, am I not falling at your feet, asking you to accept her hand! *bhadhram thE* – just as it has been mentioned in thiruppallANdu 2 “*vadivAy nin valamArbinil vAzhginRa mangaiyum pallANdu*” (*mangaLASAsanam* (praises) to the divine beautiful pirAttis who are dwelling on the right side of your divine chest), janaka sings pallANdu to the togetherness of SrI rAma and sIthA. When the bow was broken and king janaka offered his daughter to SrI rAma, perumAL said “When my father and the people of the town have not come, how could I hold her hand?” manifesting the eminence of his auspicious qualities, declining to hold her hand. janaka said “It was appropriate to decline her hand then. Now that your father and others have come, hold her hand with your hand”. After saying “*prathIchcha*” (accept her) he said “*pANim gruhNIshva*” (hold her hand). The meaning for this could only be that unlike the earlier occasion when you had declined to hold her hand, please hold her hand.
+
+Next, we will consider the 7^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. She shares the experience of emperumAn madhusUdhanan carrying out *pANigrahaNam* (holding her hand, symbolising marriage with his hand).
+
+*maththaLam kotta varisangam ninRu Udha  
+muththudaith thAmam nirai thAzhndha pandhaRkIzh  
+maiththunan nambi madhusUdhan vandhu ennaik  
+kaiththalam paRRak kanAk kaNdEn thOzhI! nAn*
+
+Oh friend! madhuSudhanan (emperumAn) has completeness of all auspicious qualities. I saw in my dream my aunt’s son (madhusUdhanan) who was going to marry me, carrying out pANigrahaNa, holding my hand in his hand, under the wedding canopy, which was decorated with garlands made of pearls
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। मदुसूदऩऩ् ऎम्बॆरुमाऩ् तऩ्ऩैप् पाणिक्रहणम् सॆय्दु कॊण्ड अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+मत्तळम् कॊट्ट वरि सङ्गम् निऩ्ऱूद  
+मुत्तुडैत् तामम् निरै ताऴ्न्द पन्दऱ्कीऴ्  
+मैत्तुऩऩ् नम्बि मदुसूदऩ् वन्दु ऎऩ्ऩैक्  
+कैत्तलम् पऱ्ऱक् कऩाक् कण्डेऩ् तोऴी! नाऩ्
+
+तोऴी! मत्तळङ्गळ् कॊट्टवुम्, रेगैगळै उडैय सङ्गुगळ् नीण्ड नेरम् ऊदवुम् ऎऩ्ऩै मणम् पुरियुम् मैत्तुऩऩ् (अत्तै मगऩ्) मुऱैयै उडैय कुण पूर्त्तियै उडैय मदुसूदऩऩ् ऎम्बॆरुमाऩ्, मुत्तुक्कळै उडैय मालै अलङ्गारङ्गळ् तॊङ्गुम् पन्दलिऩ् कीऴे वन्दु ऎऩ्ऩैप् पाणिक्रहणम् सॆय्दु कॊण्डदै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **  मधुसूधन भगवानुडु पाणी ग्रहणमु चेस्तुन्न अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+मत्तळं कॊट्ट वरिशंगं निन्ऱु ऊदु  
+मुत्तुडैत्तामं निरै ताळ्ंद पंदऱ्कीळ्  
+मैत्तुनन् नंबि मदुसूदन् वंदु ऎन्नै  
+क्कैत्तलं पऱ्ऱ  क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा!  सर्व गुण परिपूर्णुडैन वाडु मधुसूदनुडु (ऎंबॆरुमानुडु). अनेक मुत्यपु दंडलतो अलंकरिंचि उन्न  पॆळ्ळि पंदिरिलो, तन चेतिलो ना चेतिनि उंचि, पाणिग्रहणमु चेस्तू नातो परिणयमाडबोतुन्न ना अत्त कॊडुकु (मधुसूदनुडु) नि नेनु ना स्वप्नंलो चूशानु.
 </details>
 </details>
 </details>
@@ -938,6 +1631,95 @@ vAi nallAr - refers to the chanting of veda mantra-s by those who chant correctl
 वायिल् नल्वेदमोदुम् वेदियर्गळ् कर्मगाण्डङ्गळैच् चॊल्लुगैयऩ्ऱिक्के परप्ह्म स्वरूबबरङ्गळाऩ पुरुषसूक्तम् उबनिषत्तु मुदलाऩ वेदङ्गळै ओद, अदिगम्बीर नडैयैयुडैयऩाऩ कण्णबिराऩ् समन्दरगमाग अक्निगारियङ्गळै नडत्ति, ऎऩ् कैयैप्पिडिडत्तुक्कॊण्डु होमाक्नियै प्रदक्षिणमागच् चुऱ्‌ऱिवरक् कऩाक्कण्डेऩॆऩ्गिऱाळ्।  
 मुदलडियिल्, ओदि ऎऩ्ऱदु ऎच्चत्तिरिबु, ओद ऎऩ्ऱबडि वाय्नल्लार्नल्ल मऱैयोद, काय्सिऩमागळिऱऩ्ऩाऩ् मन्दिरत्ताल् पासिलैनाणऱ्‌पडुत्तुप् परिदिवैत्तु, ऎऩ्गैबऱ्‌ऱित् तीवलञ्जॆय्यक् कणाक्कण्डेऩ्।  
 वेदरासियिल् तेवदान्दर प्रसंसाबरङ्गळाऩ पागङ्गळुम् उळ्ळमैयाल् “नस्मर्त्तव्यो विसेषेण वेदमन्द्रोप्यवैष्णव“ ऎऩ्ऱबडि अवऱ्‌ऱै उबेक्षित्तु वैष्णवङ्गळाऩ वेदबागङ्गळै ओदिऩार्गळॆऩ्गैक्काग “नल्ल मऱैयोदि“ ऎऩ्ऩप्पट्टदु। “मन्द्र:“ ऎऩ्ऱ वडसॊल् मन्दिरमॆऩत् तिरिन्ददु। परिदि - वडसॊल्, नाणऱ्‌पडुत्तुवदुम् परिदिवैप्पदुम् अक्नि कारियङ्गळ्। आण्डाळैक् कैप्पिऴक्कप् पॆऱ्‌ऱमैयालुण्डाऩ सॆरुक्कुक्कुक् काय्सिऩमागळिऱ्‌ऱिऩ् सॆरुक्कु ऒक्कुम्। ऎऩ्गै पऱ्‌ऱित् तीवलञ्जॆय्य-तिरुमङ्गलियदारणत्तिऱ्‌कुप् पिऱगु तीवलञ्जॆय्दल् मुऱैमैयॆऩ्ब। तम्बदिगळ् तङ्गळुडैय अऩ्बै अक्निसाक्षिगमाक्कुगिऱबडि। इन्दत् तीवलञ्जॆय्दल् सप्तबदी ऎऩवुम्बडुम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*vAy nallAr nalla maRaiyOdhi mandhiraththAl*  
+*pAsilai nANal paduththup paridhivaiththuk*  
+*kAysina mAkaLiRannAn en kaip paRRith*  
+*thIvalam seyya kanAk kaNdEn thOzhi*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI*! – Oh, my friend!  
+*vAy nallAr* – vaidhikas (those who follow vEdhams) who recite \[vEdhams\] well  
+*nalla maRai Odhi* – reciting eminent vEdha vAkyams \[text from vEdhams\]  
+*mandhiraththAl* – with hymns (appropriate for various events)  
+*pAsu ilai nANal paduththu* – spreading reed grass which has green leaves  
+*paridhi vaiththu* – placing pieces of wood  
+*kAy sinam mA kaLiRu annAn* – kaNNapirAn, who was arrogant like an angry elephant, in exult  
+*en kai paRRi* – holding my hand  
+*thI valam seyya* – circumambulating the ritualistic fire  
+*kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, dear friend! Those who are capable of reciting vEdham were reciting them, after spreading reed grass which had green leaves, around the ritualistic fire. They stacked pieces of wood on the fire. I dreamt that kaNNa pirAn, who was arrogant like an angry elephant which was in exultation, held my hand and circumambulated the ritualistic fire.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vAy nallAr** – those who are capable of intonating hymns from vEdhas
+
+**nalla maRai Odhi** – to qualify as good vEdham, are there two types of vEdhams – a good one and not a good one? In the first part of the vEdhams, it will mention about *yagyams* (rituals) which are conducted for emperumAn who is the *antharyAmi* (indwelling soul) for celestial entities such as indhra et al. In the second part of vEdhams which contain purusha sUktham \[eloquently describing emperumAn\] etc, the *svarUpa* (basic nature)*, rUpa* (divine form), qualities of emperumAn will be mentioned. Considering the distinction of the latter over the former, ANdAL calls this as the eminent part of vEdham.
+
+**mandhiraththAl** – while the greatness of emperumAn has been vividly described in purusha sUktham itself, reciting hymns appropriate for various events such as spreading the reed grass around ritualistic fire, applying the wooden sticks, circumambulating ritualistic fire etc.
+
+**pAsilai nANal paduththu** – spreading reed grass, containing green leaves, around the ritualistic fire.
+
+**paridhi vaiththu** – applying the wooden sticks
+
+**kAysina mAkaLiRannAn en kai paRRi** – kaNNan, who came walking like an arrogant elephant, which was in exultation, held my hand
+
+**thI valam seyya …. kaLiRannAn** – when he walked in circumambulation around the fire, he walked slowly, like an elephant. yajur ashtakam 3, praSna-7, panjAthi-89 says “*EkamishE vishNus thvA’nvEthu* l *dhvE UrjE vishNus thvA’nvEthu* l …… *sakhya: sapthapadhA abhUma* ll” (this is the hymn which the bridegroom will say, holding on to the bride’s hand ‘may vishNu lead you by one step…….after taking seven steps, may you be my companion”) ANdAL refers to this event, when kaNNan goes around the ritualistic fire, holding her hand
+
+**kaippaRRi** – when he came as an elephant in exultation, and held her hand, it appeared that the female elephant was imprisoned by the male.
+
+**thI valam seyya** – since they had held hands with *agni* (lord of fire) as the witness, he cannot let go of her hand and she too cannot let go his hand.
+
+Next, we will consider the 8^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. She shares her experience of circumambulating *agni* (ritualistic fire) along with emperumAn.
+
+*vAy nallAr nalla maRai Odhi mandhiraththAl  
+pAsilai nANal paduththup paridhi vaiththu  
+kAysina mA kaLiRu annAn en kaip paRRi  
+thI valam seyyak kaNAk kaNdEn thOzhI! nAn*
+
+Oh friend! Experts in vEdhas were chanting the great vEdhic hymns, with correct pronunciation. They spread the holy reed grass with fresh leaves and nourished *agni* (fire) with dry twigs. I saw in my dream kaNNan emperumAn, proud like a wild elephant in exultation, holding my hand and circumambulating *agni*.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। ऎम्बॆरुमाऩुडऩ् सेर्न्दु अक्ऩियै वलम् वरुम् अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+वाय् नल्लार् नल्ल मऱै ओदि मन्दिरत्ताल्  
+पासिलै नाणल् पडुत्तुप् परिदि वैत्तु  
+काय्सिऩमा कळिऱु अऩ्ऩाऩ् ऎऩ् कैप् पऱ्ऱि  
+ती वलम् सॆय्यक् कऩाक् कण्डेऩ् तोऴी! नाऩ्
+
+तोऴी! नऩ्गु कऱ्ऱुत् तेर्न्द वैदिगर्गळ् सिऱन्द वेद वाक्यङ्गळै उच्चरित्तु तगुन्द मन्द्रङ्गळैक् कॊण्डु, पसुमैयाऩ इलैगळुडऩ् कूडिय नाणऱ्पुल्लैप् परप्पि वैत्तु समित्तुक्कळैक् (सुळ्ळिगळ्) कॊण्डु, पॆरुम् कोबत्तैयुडैय मत्तगजम्बोले सॆरुक्कै उडैय कण्णऩ् ऎम्बॆरुमाऩ् ऎऩ् कैयैप् पिडित्तुक्कॊण्डु अक्ऩियै वलम् वन्ददै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु- ** ऎंबॆरुमानुडितो तानु चेसिन अग्नि प्रदक्षिणल अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+वाय् नल्लार् नल्ल मऱै ओदि मंदिरत्ताल्  
+पाशिलै नाणल् पडुत्तु प्परिदिवैत्तु  
+काय्शिनमा कळिऱन्नान् ऎंकै प्पऱ्ऱि  
+तीवलं शॆय्य क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! स्पष्ठमैन उच्छारणतो वेद निपुणुलु वेद मंत्रालु पठिस्तुन्नारु. वारु लेत आकुलतो उन्न पवित्रमैन गड्डिनि परिचि, ऎंडु कॊम्मलनि अग्निकि समर्पिंचिरि. निंडुगा अलंकरिंचि उन्न महा गजमु वलॆ कृष्ण भगवानुडु  आनंदंतो ना चेयि पट्टुकुनि अग्नि प्रदक्षिणलु चेयुट नेनु स्वप्नंलो चूशानु.
 </details>
 </details>
 </details>
@@ -1072,6 +1854,98 @@ paRRu AvAn: While I am holding (paRRu) on to His feet as His belonging; now He i
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 “उऩ्ऱऩ्ऩोडुऱ्‌ऱोमेयावो मुऩक्के नामाट्चॆय्वोम्“ ऎऩ्ऱबडि कालदत्वमुळ्ळदऩैयुम् नम्मुडैय पणिविडैगळै एऱ्‌ऱुक्कॊण्डु नम्मै नोक्कुमवऩाऩ कण्णबिराऩ् तऩदु सॆन्दामरै मलर्बोऩ्ऱ तिरुक्कैयाले ऎऩ्गालैप् पिडित्तु अम्मिमिदिप्पिक्कक् कऩाक्कण्डेऩॆऩ्गिऱाळ्।इदु अच्मारोहणम् ऎऩप्पडुम्। मणवाळप्पिळ्ळै मणवाट्टियिऩ् कालैप्पिडित्तुक्कॊण्डु पोय् अम्मियै मिदिक्कच् चॆय्वदु मुऱैमैयो?पॆण् पिळ्ळैयिऩ् कालै आण् पिळ्ळै वन्दु पिडिप्पदु पॊरुन्दुमो? इदु सास्त्र मरियादैक्कुच् चेरुमो? अप्पडि प्रमाणन्दाऩुण्डो वॆऩ्ऱु पल पेर्क्कु इदिले विसिगित्सै पिऱक्कुम्, तिरुक्कैयाल् ताळ्बऱ्‌ऱुगैयॆऩ्बदु असास्त्रीयमाऩ कारियमॆऩ्ऱु सिलर् क्रन्दमुम् ऎऴुदियिरुक्किऱार्गळ्। आऩाल् अवर्गळ्, पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियाऩवैगरियिऩ् स्वारस्यत्तै आरायप्पॆऱ्‌ऱिलर् पोलुम्, वियाक्कियमाऩ श्रीसूक्ति वरुमाऱु “(सॆम्मै युडैयदिरुक्कैयाल् ताळ्बऱ्‌ऱि) पिळ्ळैयुऱवु मुऱैयार् वेण्डा वॆऩ्बर्गळ्, पॆण्बिळ्ळैयुऱवु मुऱैयार् वेणुमॆऩ्ऩानिऱ्‌पर्गळ्, इप्पडि इरण्डु तलैयिलुळ्ळारुम् वार्त्तै सॊल्लानिऱ्‌कच् चॆय्दे ताऩेवन्दु कालैप् पिडिक्कक् कणिसियानिऱ्‌कुमाय्त्तु अदावदु आच्रिदर्गळ् पिडिक्कवॆऩ्ऱाल् इऱायाद कैयाय्त्तु। उबदेसगालत्तिऱ्‌ पोलऩ्ऱिऱे परिमाऱ्‌ऱत्तिलिरुप्पदु, उबदेसिप्पदु अवऩ् कालैप् पिडिक्कक्कडवदाग, परिमाऱ्‌ऱत्तिलिरुप्पदु, अवऩ्ऱाऩ् काल् पिडिक्कुम्बडियाग वाय्त्तिरुप्पदु। (तोऴी! नाऩ्) अवऩ्सवबावम् नी सॊल्लक् केट्टबडिये अनुबविक्कप्पॆऱ्‌ऱेऩ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*immaikkum EzhEzh piRavikkum paRRAvAn*  
+*nammai udaiyavan nArAyaNan nambi*  
+*semmai udaiya thirukkaiyAl thAL paRRi*  
+*ammi midhikkak kanAk kaNdEn thOzhI*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI*! – oh, dear friend!  
+*immaikkum* – for this birth  
+*Ezh Ezh piRavikkum* – for all the births to be taken in future  
+*paRRu AvAn* – he remains as our refuge  
+*nammai udaiyavan* – as our *SEshi* (being our lord)  
+*nambi* – being complete with all the auspicious qualities  
+*nArAyaNan* – kaNNa pirAn, who is SrIman nArAyaNan  
+*semmai udaiya thirukkaiyAl* – with his reddish, divine hands  
+*thAL paRRi* – holding (my) foot  
+*ammi midhikka* – to keep atop the grinding stone  
+*nAn kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my dear friend! kaNNapirAn, who is SrIman nArAyaNan, is our refuge for this birth as well as for all the births which we may take in the future. He is our lord, and is complete with all the auspicious qualities. I dreamt that such kaNNa pirAn, with his reddish, divine hands, held my foot and placed it on top of the grinding stone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**immaikkum EzhEzh piRavikkum paRRAvAn** – In the previous pAsuram, ANdAL had said that since the two of them held their hands with *agni*, the lord of fire as the witness, each cannot let the other go. In this pAsuram, she says that even if that *agni* himself attempts to separate them, kaNNan is one who will not let go of us. Not only in this birth, irrespective of the number of births which we take, isn’t he the one who is our refuge!
+
+**EzhEzh piRavikkum** – the meaning implied here is that if we are able to attain him and enjoy him without any break, there will be no deficiency in our taking births repeatedly. Didn’t she pray to him, as in thiruppAvai 29 “*EzhEzh piRavikkum unRannOdu uRROmEyAvOm*” (for all the births in the future, we will be related to you)?
+
+**EzhEzh piRavikkum paRRAvAn** – if a ritual called as *kArIri* is observed in order to get benefits such as rains etc, there will be heavy rains, once. SrI rAma *charama SlOkam* (ultimate hymn) says “*sakruth Eva prapannAya*” (take refuge under me once), where he says that if he is taken refuge of once, the experience with the supreme entity will last for eternity. ANdAL refers this to *EzhEzh piRavikkum*. In his thiruvAimozhi pAsuram 9-1-7 “*kuRRamil sIr kaRRu vaigal vAzhdhal kaNdIr guNamE*” (His auspicious qualities are such that if we meditate upon his auspicious qualities which are opposite to all defects, we will live happily forever), nammAzhwAr implied this meaning for the word *vaigal* (forever).
+
+**nammai udaiyavan** – one who remains as our *swAmy* (lord). Even if we do not get the benefit of enjoying him for eternity, just as mentioned a little earlier, where could we go, leaving him, our *swAmy*? We cannot even think “If we do not have any refuge, we are there, for ourselves”. mahAbhAratham udhyOga parvam 42-35 says “*yO’nyathA santhamAthmAnam anyathA prathipadhyathE* l *kim thEna na krutham pApam chOrENa Athma apahAriNA* ll (When a person considers AthmA \[soul\], which is the possession of bhagavAn, as his own, is there any sin which has not been committed by that thief?) Thus, isn’t considering AthmA, which is emperumAn’s property, as one’s own property, a huge theft?
+
+**nArAyaNan** – isn’t this the divine name which refers to the qualities which are denoted by the verse “*nammai udaiyavan*” (he is our lord) and to the qualities which are denoted by the verse “*paRRAvAn*” (he is our refuge)?
+
+**nambi** – He is complete with auspicious qualities which do not have any boundary.
+
+**semmai udaiya thirukkaiyAl thAL paRRi** – when the bride steps on to *ammi* (flat, grinding stone), he holds the foot of the bride with his reddish, divine hand, which indicates his quality of *ASritha pArathanthryam* (he is dependent on his followers for his sustenance). While we did not show any interest since time immemorial, in holding on to his divine foot when he is our ordained lord, his *ASritha pArathanthryam*, by which he shows great zeal in holding the foot of his follower, explains the meaning for the term *semmai* in this verse. During the event of marriage, the relatives of the bridegroom will tell him “Do not hold on to her foot” while the relatives of the bride will tell him “You have to hold on to her foot”. While the two sides keep arguing about this \[in jest\], ANdAL shows that he displayed great zeal in holding her foot, through the term *semmai*. While instructing the person who wishes to take refuge under him, emperumAn says “*mAm Ekam SaraNam vraja*” (Take refuge under me alone); however, once he attains the follower and enjoys him, he holds on to the foot of the follower. That is the affection which he shows towards his follower.
+
+**ammi midhikkak kaNAk kaNdEn** – I saw in my dream that he made me step on to the *ammi*, by reciting the hymn “*aSmEva thvam sthirA bhava*” (Be firm like this stone, while being my servitor), through which he instructed *achithvath pArathanthryam* (being dependent like an achith, an entity which has no knowledge).
+
+**ammi midhikka** – it appears that she was afraid as to what will happen if his foot touches the stone while he was keeping her foot on top of it. What will happen if his foot touches the stone? She was afraid that this stone too would get up, just like ahalyA did in SrI rAmAyaNam!
+
+**thOzhi! nAn** – Oh, dear friend! Haven’t you realised how soft is my foot, when you had touched it? By holding my foot, he too realised that! Alternatively, ANdAL tells her friend – I enjoyed his *ASritha pArathanthryam* which you had told me about.
+
+Next, we will consider the 9^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. She shares the experience of stepping on the *ammi* (a horizontal stone for grinding, used in weddings as symbolic of firmness in the bride to face all issues in married life) in the presence of emperumAn.
+
+*immaikkum EzhEzh piRavikkum paRRAvAn  
+nammai udaiyavan nArAyaNan nambi  
+semmai udaiya thirukkaiyAl thAL paRRi  
+ammi midhikkak kaNAk kaNdEn thOzhI! nAn*
+
+Oh friend! emperumAn is our refuge in this as well as in all the births to come. He is our lord, complete in all the auspicious qualities. I saw in my dream, that nArAyaNan, kaNNan emperumAn, with his great divine hand (which will hold on to his follower’s feet too), hold my foot and keep it on top of the *ammi*.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। ऎम्बॆरुमाऩ् मुऩ्ऩिलैयिल् अम्मि मिदिक्कुम् अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+*इम्मैक्कुम् एऴ् एऴ् पिऱविक्कुम् पऱ्ऱावाऩ्  
+नम्मै उडैयवऩ् नारायणऩ् नम्बि  
+सॆम्मै उडैय तिरुक्कैयाल् ताळ् पऱ्ऱि  
+अम्मि मिदिक्कक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी! इप्पिऱविक्कुम् मेलुळ्ळ ऎल्ला पिऱविगळुक्कुम् पुगलिडमाय् इरुप्पवऩाय्, नमक्कुत् तलैवऩाय्, ऎल्लाक् कल्याण कुणङ्गळिलुम् पूर्णऩाय् नारायणऩाऩ कण्णऩ् ऎम्बॆरुमाऩ् तऩदु (अडियार्गळ् कालैयुम् पिडिक्कुम्) सिऱप्पुवाय्न्द तिरुक्कैयाल् ऎऩदु कालैप् पिडित्तु अम्मियिऩ् मेल् ऎडुत्तुवैप्पदै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु- ** तनु ऎंबॆरुमानुडि समक्षंलो सन्नि कल्लु (रुब्बु रायि) तॊक्किन अनुभूतिनि अनुभवान्नि, आमॆ पंचुकुंटुंदि.
+
+इम्मैक्कुं एळेळ् पिऱविक्कुं पऱ्ऱावन्  
+नम्मै उडैयवन् नारायणन् नंबि  
+शॆम्मै उडैय तिरुक्कैयाल् ताळ् पऱ्ऱि  
+अम्मि मिदिक्क  क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! ई जन्मलोने काक राबोये अन्नि जन्मललो कूडा मनकु एकैक आश्रयं ऎंबॆरुमानुडु. सर्व गुण परिपूर्णुडैन आतडे मनकु स्वामि.  आ नारायणुडु, कृष्ण भगवानुडु, आतडि दिव्य हस्तमुतो (अतनि अनुचरुल पादालनु कूडा पट्टुकोगल), ना पादान्नि पट्टुकुनि सन्नि कल्लुपैन उंचडं नेनु ना कललो चूशानु .
 </details>
 </details>
 </details>
@@ -1214,6 +2088,96 @@ vAn mukattu: (vAL mugattu) – with bright faces. Since kOdai succeeded in her e
 मुगन्दु अट्टुदल् - ऎडुत्तु प्रक्षेबित्तल्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*varisilai vANmugaththu ennaimAr thAm vandhitt(u)*  
+*erimugam pAriththu ennai munnE niRuththi*  
+*arimugan achchuthan kaimmEl en kai vaiththup*  
+*porimugandhu attak kanAk kaNdEn thOzhI*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thOzhI*! – Oh, dear friend!  
+*vari silai vAL mugam* – having eyebrows which were like a beautiful bow and having radiant faces  
+*en aimAr thAm* – my brothers  
+*vandhittu* – coming there  
+*eri mugam pAriththu* – making *agni* (fire) to glow well  
+*munnE ennai niRuththi* – making me stand in front of that *agni*  
+*ari mugan* – one who had the face of a lion  
+*achchuthan* – kaNNapirAn’s  
+*kai mEl* – on top of his hand  
+*en kai vaiththu* – keeping my hand  
+*pori* – puffed paddy grains  
+*mugandhu atta* – to serve fully  
+*nAn kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, my dear friend! I dreamt that my brothers, having their eyebrows like beautiful bows and with radiant faces, came \[to the wedding dais\]. They made the fire to glow resplendently and made me stand in front of that fire. They kept my hand on top of the hand of kaNNa pirAn, who had the divine face of a lion. They filled my hand with puffed paddy grains.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**varisilai vAL mugaththu ennaimAr thAm** – the implied meaning is that my brothers came to the wedding dais with the proclamation “We have the right to conduct this *lAja hOmam*” written on their brows which appeared like bows and on their radiant faces such that everyone could see.
+
+**vandhittu erimugam pAriththu** – coming to the dais where the marriage is held and making the *agni* (ritual fire) to glow well.
+
+**enai munnE niRuththi** – since I was overcome by shyness, a typical feminine trait, and refused to come forward, they forced me and made me to stand in front of *agni*.
+
+**arimugan** – one who had the face like a lion’s. If my brothers, who are his brothers-in-law, tried to indulge in playful activities to tease him and make him laugh, he made himself such eminent that they could not get close to him.
+
+**achchuthan** – one who does not let go of. Even after they \[brothers\] had dropped the puffed paddy grains in *agni*, he did not let go of my hand. Through this, it is said that he would never let go of her.
+
+**kaimmEl en kai vaiththu** – keeping my hand on top of his hand. The sequence *kaimmEl en kai vaiththu* indicates that when it comes to giving protection to the followers, her hand is superior to emperumAn’s hand.
+
+**pori mugandhu attak kanAk kaNdEn** – I saw in my dream that my brothers filled my hand with puffed paddy grains and offered that to *agni*.
+
+**thOzhI! nAn** – Don’t you know the tenderness of my hand? I became fortunate that now he also realises that.
+
+Next, we will consider the 10^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. She shares the experience of carrying out *lAja hOmam* (ritual in which puffed rice is offered to *agni*).
+
+*varisilai vAL mugaththu ennaimAr thAm vandhittu  
+eri mugam pAriththu ennai munnE niRuththi  
+ari mugan achchudhan kai mEl en kai vaiththu  
+pori mugandhu attak kaNAk kaNdEn thOzhI! nAn*
+
+Oh friend! I saw in my dream my brothers, who had their eye brows similar to bow and who had radiant faces, nurture *agni*, and making me stand in front of *agni*. I saw them placing my hand on top of the divine hand of emperumAn *achyuthan* who had a face like a majestic lion and adding puffed rice in my hand (for offering to *agni*)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। सास्त्रत्तिले काट्टप्पट्ट “लाजहोमम्” (नॆल्लैप् पॊरिक्कुम् होमम्) सॆय्द अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+*वरिसिलै वाळ् मुगत्तु ऎऩ्ऩैमार् ताम् वन्दिट्टु  
+ऎरि मुगम् पारित्तु ऎऩ्ऩै मुऩ्ऩे निऱुत्ति  
+अरि मुगऩ् अच्चुदऩ् कैम्मेल् ऎऩ् कै वैत्तु  
+पॊरि मुगन्दु अट्टक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी! अऴगिय विल्लैप्पोऩ्ऱ पुरुवत्तैयुम् ऒळिबॊरुन्दिय मुगत्तैयुम् उडैयवर्गळाऩ ऎऩदु अण्णऩ्गळ् वन्दु अक्ऩियै नऩ्ऱाग वळर्त्तु अङ्गे अक्ऩियिऩ् मुऩ्बु ऎऩ्ऩै निऱुत्ति सिङ्गम्बोऩ्ऱ तिरुमुगत्तैक्कॊण्ड अच्चुदऩ् ऎम्बॆरुमाऩुडैय तिरुक्कैयिऩ्मेले ऎऩ्ऩुडैय कैयै वैत्तु पॊरिगळै अळ्ळिप् परिमाऱियदै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** लाज होमामु (होममुलो पेलालु समर्पिंचे आनवायिति) यॊक्क अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+वरिशिलै वाळ् मुगत्तु ऎन्नैमार् तां वंदिट्टु  
+ऎरि मुगं पारित्तु ऎन्नै मुन्ने निऱुत्ति  
+अरि मुगन् अच्चुदन् कैमेळ् ऎंकै वैत्तु  
+पॊरिमुगंदु अट्ट क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! विल्लुलांटि वारि कनुबॊम्मलु मरियु दिव्य तेजस्सु गल मुखालुन्न ना सोदरुलु अग्नि समक्षमुन नन्नु निलबॆट्टि अग्निहोमादुलु गाविंचडं,  नेनु स्वप्नंलो  चूशानु. गंभीरमैन सिंहं लांटि मुखारविंदमु कलिगिन अच्युतुडि दिव्य हस्तान्नि ना चेति पैन उंचि, पेलालु (मुरमुरालु) ना चेतिलो उंचडं,  नेनु स्वप्नंलो  चूशानु.
+</details>
+</details>
 </details>
 ## १० कुङ्गुममप्पिक्कुळिर् शान्दम्माट्टित्तु
 
@@ -1326,6 +2290,90 @@ ku’nkumam appi kuLir Sandam maTTittu: Till the Sesha homam is done, the bride 
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कण्णबिराऩुम् ताऩुमाग अक्नि समीबत्तिले सिल नाऴिगै इरुक्क नेर्न्दमैयाल् अप्पोदुण्डाऩ वॆप्पम् पॊऱुक्क मुडियाददाग, अदऱ्‌कुप् परिहारमागक् कुळिर्न्द कुङ्गुमक् कुऴम्बैयुम् सन्दऩच्चेऱ्‌ऱैयुम् तिरुमेऩियॆङ्गुम् अप्पि इन्दत् तिरुवीदि वलंवन्दु, पिऱगु वसन्दजलत्तिले मञ्जऩमाट्टप् पॆऱ्‌ऱदागक् कऩाक्कण्डेऩॆऩ्गिऱाळ्। पच्चैक् कल्याणत्तऩ्ऱिरवु नडैबॆऱुम् वसन्दस्नानम् इप्पाट्टिऱ्‌ कूऱप्पट्टदॆऩ्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*kungumam appik kuLir sAndham mattiththu*  
+*mangalavIdhi valam seydhu maNa nIr*  
+*angavanOdum udan senRu angu Anai mEl*  
+*manjanam Attak kanAk kaNdEn thOzhI*! *nAn*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*angu* – in that place  
+*thOzhI*! – Oh, dear friend!  
+*kungumam* – vermillion paste  
+*appi* – applying all over the physical form  
+*kuLir sAndham* – cool sandalwood paste  
+*mattiththu* – applying heavily \[in large measure\]  
+*angu Anai mEl* – on top of an elephant, there  
+*avanOdum udan senRu* – being together with that kaNNa pirAn  
+*mangalam vIdhi* – (for the marriage) in the streets shining with decorations  
+*valam seydhu* – going around the town  
+*maNam nIr* – with fragrant water  
+*manjanam Atta* – being given divine bath (for the two of us)  
+*nAn kanAk kaNdEn* – I dreamt
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, dear friend! I dreamt that in that place, we were applied with vermillion paste all over our physical forms, along with a heavy layer of sandalwood paste. We were taken on an elephant, in that place, around the well decorated streets. We were given divine bath with fragrant water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kungumam appik kuLir sAndham mattiththu** – In the fourth pAsuram \[of this decad\] *“pUppunai kaNNip punidhanOdu en thannaik kAppu nAN katta*” it was mentioned that kaNNa pirAn had just a single garland to decorate himself with, when he was to tie the sacred thread around her wrist. Since in the pAsurams which were recited subsequently, other events of the marriage were described, he would have had several other garlands and decorations. With such exhaustive decorations, would it not have been unbearable to sit in front of *agni* \[ritual fire\], with his tender form? Hence, removing all those grand decorations, cool and comfortable vermillion paste was applied all over the divine physical form, as a relief from the warmth of *agni*. Further, sandalwood paste, which was kept under the ground for maturing, was also applied heavily on the divine physical form.
+
+**angu maNa nIr mangala vIdhi valam seydhu** – Taking all the materials for giving a divine bath, going in a procession around the streets which had been decorated for the marriage.
+
+**angu Anai mEl avanOdum udan senRu** – In the first pAsuram, “*vAraNam Ayiram sUzha valam seydhu*”, it was mentioned that before the wedding commenced, he came with his friends atop elephant, around the streets. This verse now says that after the wedding, she and he sat atop an elephant to go around the streets, in a procession.
+
+**manjanamAttak kanAk kaNdEn** – I dreamt that in order to rid ourselves of all the ennui that we had experienced during various events of the wedding, we were seated together and were given a divine bath.
+
+**thOzhI! nAn** – Since it was in my dream, I saw all these events. The meaning hinted here is that the friend did not get to see them.
+
+Next, we will consider the last pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. She shares the experience of going around on top of an elephant along with emperumAn, and others bathing them in fragrant water.
+
+*kungumam appik kuLir sAndham mattiththu  
+mangala vIdhi valam seydhu maNa nIr  
+angu avanOdum udan senRu angu Anai mEl  
+manjanam Attak kaNAk kaNdEn thOzhI! nAn*
+
+Oh friend! I saw in my dream that vermillion was applied on the body; cool sandalwood paste was also applied; emperumAn and I went around the town, on top of an elephant, through the decorated streets. I saw the two of us being bathed with fragrant water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। ऎम्बॆरुमाऩुडऩ् आऩैमेलेऱि वलम् वन्द, मऱ्ऱुम् इरुवरैयुम् मऱ्ऱवर्गळ् वासऩै ऊट्टप्पट्ट नीरिऩाल् तिरुमञ्जऩम् सॆय्द अऩुबवत्तैप् पगिर्गिऱाळ्।
+
+*कुङ्गुमम् अप्पिक् कुळिर्सान्दम्मट्टित्तु  
+मङ्गल वीदि वलम् सॆय्दु मण नीर्  
+अङ्गु अवऩोडुम् उडऩ् सॆऩ्ऱु अङ्गु आऩै मेल्  
+मञ्जऩम् आट्टक् कऩाक् कण्डेऩ् तोऴी! नाऩ्*
+
+तोऴी! कुङ्गुमत्तै उडम्बॆल्लाम् पूसि कुळिर्न्द सन्दऩत्तैयुम् नऩ्ऱागत् तडवि, अङ्गुळ्ळ आऩैयिऩ् मेले ऎम्बॆरुमाऩुडऩ् सेर्न्दिरुन्दु अलङ्गरिक्कप्पट्ट वीदिगळिले ऊर्वलम् वन्दु वासऩै ऊट्टप्पट्ट नीरिऩाल् ऎङ्गळ् इरुवरैयुम् तिरुमञ्जऩम् पण्णुवदै नाऩ् कऩाक् कण्डेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** ऎंबॆरुमानुडितो एनुगु अंबारि ऎक्कि अंदरितो पण्णीरु चल्लिंचुकुन्न अनुभूतिनि अनुभवान्नि आमॆ पंचुकुंटुंदि.
+
+कुंगुमं अप्पि क्कुळिर् शांदं मट्टित्तु  
+मंगल वीदि वलं शॆय्दु मण नीर्  
+अंगु अवनोडुं उडन् शॆन्ऱु अंगु आनै मेल्  
+मंजनमाट्ट क्कनाक्कंडेन् तोळी! नान् 
+
+ओ मित्रमा! ना शरीरमुपै कुंकुम पूवुतो कूडिन नलुगु, चल्लनि चंदन लेपनमु चेशारु, एनुगुपैन ऎंबॆरुमानुडितो पाटु नेनु दिव्यंगा अलंकरिंचबडिन वीधुल गुंडा पट्टणं चुट्टू  वॆळ्ळानु. मा इरुवुरिकी सुगंध जलालतो स्नानं गाविंचडं नेनु ना स्वप्नंलो चूशानु.
 </details>
 </details>
 </details>
@@ -1503,6 +2551,79 @@ After her dream about her wedding with kaNNan, godA is expecting another dream t
 तमिऴ्मालैक्कुत् तूय्मैयावदु - अनुबवत्तिऩ् परीवाहरूबमागप् पुऱप्पट्टदायिरुक्कै। कवनसादुरियत्तैक् काट्टुवदऱ्‌कॆऩ्ऱे कविबण्णु वारैप्पोलऩ्ऱे आण्डाळ्।  
 वायुम् नऩ्मक्कळै - “मायऩ् मणिवण्णऩ् ताळ्बणियुम् मक्कळैप् पॆऱुवर्गळे“ ऎऩ्ऱार् पॆरियाऴ्वारुम्।  
 इक्कालत्तिल् कल्याणम् नडक्कुमिडत्तु, पच्चैक्कल्याण तिऩत्तिऩऩ्ऱु अत्याबगर्गळ् इत्तिरुमॊऴियै ओदिच् चीर्बाडल् पाडुम्बोदु, “सीर्बाडि कळिमण्बाडप्पोमे“ ऎऩ्ऱु नीट्टुवदैप् पॆरुम्बालुम् अऩैवरुम् केट्टिरुप्पार्गळ्। अन्दवाक्कियत्तिऩ् उण्मैयाऩ आनुबूर्वि ऎप्पट्टदॆऩ्ऱु पलर् विमर्सिप्पर्गळ्, “तळिर्बण्बडुप्पोमे“ ऎऩ्ऱिरुक्कवेणुमॆऩ्ऱु सिलर् तिरुत्तुवर्, “तळुवम् पिडिप्पोमे“ ऎऩ्ऱिरुक्कवेणुमॆऩ्ऱु सिलर् तिरुत्तुवर्गळ्; (ऒव्वॊरु सीर्बाडलुक्कुम् अत्याबगर्गळ् तळुवम् पिडित्तुत् ताम्बूलम् पॆऱुदुल् सिलवूर्गळिल् वऴक्कमाम्।) “सीर्बाडिक् कळिमिऩ् कळिप्पोमे“ ऎऩ्बदुदाऩ् उण्मैयाऩ वाक्कियमॆऩ्ऱु अऴगिय मणवाळच्चीयर् अरुळिच्चॆय्यक् केट्ऴरुक्कै। सीर्बाडल्बाडि नीङ्गळ् सन्दोषियुङ्गळ्, नाङ्गळुम् सनदोषिक्किऱोम् ऎऩ्ऱबडि। इन्द वाक्कियत्तै इसैयिले नीट्टि सॊल्लुम्बोदु “कळिमिऩ्गाळिप्पोमे“ ऎऩ्ऱु सॊल्लिक्कॊण्डुवन्दार्गळ् मुऩ्ऩोर्; नाळडैविल् ‘कळिमण्बा‘ वागवुम् ‘टप्पोमे‘ यागवुम् विगारत्तैप् पॆऱ्‌ऱॊऴिन्ददु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vEyar pugazh* – being praised by those who came in the clan of brAhmaNas  
+*villipuththUrk kOn* – the head of SrIvillipuththUr, periyAzhwAr, his  
+(divine daughter)  
+*kOdhai* – AndAL  
+*thAn AyanukkAga kaNda kanAvinai* – regarding the manner in which she became krishNa’s consort, in her dream  
+*sol* – mercifully composed  
+*thUya* – sacred  
+*thamizh mAlai Iraindhum* – these ten pAsurams which are garlands in thamizh  
+*vallavar* – those who are capable of reciting  
+*vAyum* – having distinguished qualities  
+*nal makkaLaip peRRu* – siring eminent children  
+*magizhvar* – they will be joyous
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+ANdAL is the divine daughter of periyAzhwAr, who is the head of SrIvillipuththUr and who is praised by those who came in the clan of brAhmaNas. She had mercifully composed ten pAsurams, which are garlands in thamizh, which describe the events which she had dreamt of, conducted during her marriage with krishNa. Those who are capable of reciting these ten pAsurams will get eminent children with distinguished qualities and will be happy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**AyanukkAath thAN kaNda kanAvinai** – the dream in which she became the ordained consort of cowherd kaNNa pirAn. Alternatively, just as she had mercifully said in thiruppAvai 29 “*unakkE nAm AtseyvOm*” (We shall be subservient only to you), this could be considered as her dream in which she became instrumental to be the benefit for him. just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 66-10 “*chiram jIvathi vaidhEhi yadhi mAsam dharishyathi* l *na jIvEyam kshaNamapi vinA thAmasithEkshaNAm* ll” (If sIthai could sustain herself for one month, she would be considered as having sustained herself for a very long time; without her, who has dark eyes, I will not sustain myself for more than a moment), isn’t this the benefit for emperumAn who could not live without her even for a moment! Isn’t it emperumAn’s benefit to attain his follower since he cannot sustain himself without her even for a moment? He is not capable of living for a month in separation, just as pirAtti did, as mentioned in SrI rAmAyaNam thsundhara kANdam 36-67 “*jIvitham dhArayishyAmi mAsam dhaSarathAjmaja*! l *Urdhvam mAsAn na jIvEyam sthyEnAham bravImi thE* ll” (Oh, the great one! I will sustain my life for one month; I take a vow in your name that I will not be alive for more than a month).
+
+**vEyar pugazh villipuththUr kOn kOdhai sol** – periyAzhwAr is praised by the brAhmaNas in SrIvillipuththUr as “Most trustworthy person who speaks only the truth”. The divine verses composed by his divine daughter, ANdAL
+
+**thUya thamizh mAlai** – She had visualised these events, through her mind, in her dream. The experiences which she had, translated into verses, are like pure garland in thamizh. These are not like the other poems which are sung after attempting to join words formed in the mind.
+
+**Iraindhum vallavar, vAyu nanmakkaLaip peRRu magizhvarE** – If those who recite these ten pAsurams, knowing their meanings, are ladies with the same age as ANdAL, they will attain husbands who are beautiful, like kaNNan. If they are married women or men, they will beget children or disciples, like periyAzhwAr did, who have deep devotion towards emperumAn. Didn’t periyAzhwAr too mercifully say in periyAzhwAr thirumozhi 1-7-11 “*mAyan maNivaNNan thAL paNiyum makkaLaip peRuvargaLE*” (They will beget children who are capable of worshipping the divine feet of emperumAn who has amazing activities and who has a bluish gemstone like divine form)!
+
+Next, we will consider the pravESam (introduction) for the seventh decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. She completes the decad by revealing the benefit to those who recite it.
+
+*AyanukkAgath thAn kaNda kanAvinai  
+vEyar pugazh villipuththUrk kOn kOdhai sol  
+thUya thamizh mAlai Iraindhum vallavar  
+vAyu nan makkaLaip peRRu magizhvarE*
+
+periyAzhwAr is praised by those born in the clan of brAhmaNas. He is the leader of SrIvillipuththUr. Those who learn this decad, which was mercifully composed by ANdAL, the daughter of periyAzhwAr, which describes how emperumAn kaNNan attained her in marriage, as seen by her in her dreams, will beget children like periyAzhwAr, fully engaged in matters relating to emperumAn, having great qualities and will attain happiness forever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इन्दप् पदिगत्तैक् कऱ्ऱवर्गळुक्कुप् पलम् सॊल्लि मुडिक्किऱाळ्।
+
+*आयऩुक्कागत् ताऩ् कण्ड कऩाविऩै  
+वेयर् पुगऴ् विल्लिबुत्तूर्क् कोऩ् कोदै सॊल्  
+तूय तमिऴ् मालै ईरैन्दुम् वल्लवर्  
+वायु नऩ्मक्कळैप् पॆऱ्ऱु मगिऴ्वरे*
+
+अन्दणर् कुलत्तवराल् पुगऴप्पट्टवराय् (अदऩाल् नम्बत्तगुन्दवराय् इरुक्कुम्) श्रीविल्लिबुत्तूर्क्कुत् तलैवराऩ पॆरियाऴ्वारुडैय तिरुमगळाऩ आण्डाळ् (नाऩ्) ताऩ् कण्णऩ् ऎम्बॆरुमाऩैक् कैप्पिडित्तदैक् कऩविल् कण्डबडि अरुळिच्चॆय्द परिसुत्तमाऩ इन्दत् तमिऴ् मालैयाऩ पत्तुप् पासुरङ्गळैयुम् नऩ्ऱागच् चॊल्ल वल्लवर्गळ् पॆरियाऴ्वारैप्पोले पगवत् विषयत्तिलेये ईडुबट्टिरुक्कुम् नल्ल कुणङ्गळ् अमैन्द उयर्न्द पिळ्ळैगळैप् पॆऱ्ऱु आऩन्दत्तै अडैवार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-**  ई पदि पाशुरमुलु सेविंचिन वारिकि लभिंचे फलितान्नि विवरिस्तू ई पदिगान्नि पूर्ति चेस्तुंदि.
+
+आयनुक्कागत्तान् कंड कनाविनै  
+वेयर् पुगळ् विल्लिपुत्तूर् क्कोन् कोदै शॊल्  
+तूय तमिळ् मालै ईरैंदुं वल्लवर्  
+वायु नन् मक्कळै प्पॆऱ्ऱु मगिळ्वरे 
+
+ब्राह्मनोत्तमुलचे कीर्तिंचबडिन वारु पॆरियाळ्वार्लु. वारु श्रीविल्लिपुत्तूर्कि नायकुडु. पॆरियाळ्वार्ल कुमार्तॆ अयिन आंडाळ् कृष्ण भगवानुनि तन स्वप्नंलो ऎला परिणयमु आडिंदो आमॆ दयतो वर्णिंचिन ई पदि पाशुरमुलनु नेर्चुकुन्न वारिकि गॊप्प गुणालतो, भगवत् विषयमुललो निमग्नमै उंडे पॆरियाळ्वार्ल वंटि संतानमु पॊंदि ऎल्ल कालमु संतोषमुगा जीविस्तारु.
 </details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "+०२ तिरुप्पावै आण्डाळ् ४७४-५०३"
 +++
-
 <details><summary>रामभद्र-ताताचार्यः (Ta) - अवतारिका</summary>
 
 Srl ANDAL's
@@ -3063,6 +3062,2578 @@ By “Inburuvar” the “PrayOjana VailakshaNytam” (the result of acquiring t
 Warli at by Malathy Balaji Sri Aandaal Thiruvadigalae Saranam
 </details>
 
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*anju kudikkoru santhathiyAy*  
+*AzhwArgaL thamseyalai vinji niRkum thanmaiyaLAy*  
+*pinjAyp pazhuththALai ANdALap paththiyudan nALum*  
+*vazhuththAy manamE maghizhnthu*
+
+*அஞ்சு குடிக்கொரு சந்ததியாய்*  
+*ஆழ்வார்கள்* *தஞ்செயலை விஞ்சிநிற்கும் தன்மையளாய்*  
+*பிஞ்சாய்ப்* *பழுத்தாளை ஆண்டாளைப் பத்தியுடன் நாளும்*  
+*வழுத்தாய் மனமே மகிழ்ந்து.*
+
+**About translation to English**
+
+When some sishyas approached emperumAnAr and requested him to do one more round (uru) of kAlakshEpam of thiruppAvai, he said that only ANdAL can fully *explain* its meanings, only little gOpikAs whom krishNan loved can better understand its meanings, and only ANdAL can fully *know* its meanings. So, for the rest of us, we could somewhat explain and somewhat understand the meanings of thiruppAvai, if we tried.
+
+Of course, whatever adiyOngaL are able to write can only be an introduction, because the best source to understand the meanings of thiruppAvai or of any other dhivya prabandham is one’s AchAryan. With AchAryan’s blessings adiyOngaL would like to write here a little about the meanings of thiruppAvai. If you are interested in knowing more, kindly approach your AchAryan.
+
+This effort of translating into English the vyAkyAnams (meanings) from our pUrvAchArya granthams is to spread the awareness of the sweet existence of them, and to popularize them among all srivaishNavas of all ages.
+
+This is not a one-to-one translation of the vyAkyAnam, but tries to bring at least the essence of them.
+
+If you see any important points missing in this effort, kindly let us know so that we could add them as appropriate.
+
+Please continue reading and provide your feedback and comments.
+
+**About the vyAkyAnams for thiruppAvai
+
+vyAkyAnams for thiruppAvai** have been provided by several pUrvAchAryas.
+
+**3000 padi** – by periyavAchan piLLai. (with 3 works by others that provide meanings for difficult words (padha urai))
+
+**6000 padi** – by azhagiya maNavALa perumAL nAyanAr
+
+**2000 padi** and **4000 padi** – by thirunArAyanapuram Ay jananyAchArya
+
+There are also **svApadEsa vyAkyAnams** (actual inner meanings) available, done by thirunArAyanapuram Ay jananyAchArya , ponnadikkAl jIyar and sudhdha sathvam dhOddachAryar. A list of pramANams (proof/quotes) from vEdham, etc., have also been compiled by our pUrvAchAryas.
+
+**aithihya nirvAgam** for thiruppAvai have been compiled by several swamis. This is about incidents in our pUrvAchAryas time that are related to meanings of thiruppAvai pAsurams *(example: when sishyas approached emperumAnAr to do one round (uru) of kAlakshEpam on thiruppAvai, he replied, ‘Even if anyone would be able to do that for thiruppallANdu, it would be hard to find one for providing meanings of thiruppAvai’.)*
+
+**vyAkyAnam for thaniyans** have been provided by piLLai lOkam jIyar.
+
+Without **puthUr swAmi’s** additional efforts to provide meanings for hard-to-understand parts of the vyAkyAnam, one would not be able to understand the original vyAkyAnams at this day and age.
+
+There are a couple of other sources which were helpful in doing the translation.
+
+**– ThiruppAvai viLakka urai** – by AzhvArgaL amudha nilaiyam which is plain thamizh translation of the 3000padi vyAkyAnam for the most part.
+
+**– vaiNava urai nadai varalARRu muRaith thamizhp pEr agarAdhi** – by santhi sAdhana – publishers, 125 Chamiers Road, Chennai 600 028, which is a GREAT resource to know the translation of sanskrit words occurring in our granthams. It is in thamizh. (If interested publisher’s contact number is *9940019804* in Chennai. (we are not associated with them n any way other than as buyers))
+
+Related aricles on thiruppAvai:
+
+- thiruppAvai sAram by azhagiya maNavALa perumAL nAyanAr – <http://ponnadi.blogspot.in/2012/12/thiruppavai-saram-by-nayanar.html>
+- thiruppAvai – artha panchakam – <http://ponnadi.blogspot.in/2013/01/thiruppavai-artha-panchakam.html>
+
+Our efforts cannot match all of their efforts to bring us this wonderful dhivya prabandham. **With our AchAryas’ blessings we initiate this effort, for the granthams to be more useful for various srIvaishNavas.**
+
+English translation by Raghuram Srinivasa dasan
+
+------------------------------------------------------------------------
+
+- thaniyans
+- Introduction
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
+- pAsuram 12
+- pAsuram 13
+- pAsuram 14
+- pAsuram 15
+- pAsuram 16
+- pAsuram 17
+- pAsuram 18
+- pAsuram 19
+- pAsuram 20
+- pAsuram 21
+- pAsuram 22
+- pAsuram 23
+- pAsuram 24
+- pAsuram 25
+- pAsuram 26
+- pAsuram 27
+- pAsuram 28
+- pAsuram 29
+- [pAsuram 30 and vAzhi thirunAmam]( "thiruppAvai – 30 – vangak kadal kadaindha (and vAzhi thirunAmam, etc.)")
+
+---
+
+Difference between rishis and samsAris is like the difference between a mountain and a tiny pebble; that much is the difference between AzhwArs and rishis; that much is the difference between periyAzhwAr and other AzhwArs; that much is the difference between ANdAL and periyAzhwAr – Compared to other AzhwArs who were all males, ANdAL being a female had a more natural love towards perumAL; she being the only female, she is like a child to all AzhwArs who are ready to give all their wealth(bhakthi) to get her married to emperumAn; *(srIranganAthan is giving respect to his father-in-law by having sayanam facing the South – that is srIvilliputhUr (but a son-in-law would be shy to accept that fact, so it is widely known that He is facing south in order to honor vibhIshaNan).*
+
+thiruppAvai is about praying to perumAL to give us the ability to serve Him as much as possible, because that is the natural state for us. For that, ANdAL re-enacts the nOnbu that the little gopikAs conducted in AyarpAdi to reach krishNan.
+
+(Is it okay to pretend doing nOnbu (fasting, etc.,) when she is really not doing that? Would it not amount to a lie? Since it is for getting krishNan’s thiruvadi, and as she is saying she is repeating what the gopikAs did in AyarpAdi, it is acceptable to do that, similar to how it is acceptable when trying to get someone married, or when there is something life-threatening.)
+
+As a child ANdAL learned so much from periyAzhwAr about perumAL.  As a girl she naturally felt love for emperumAn.
+
+With so much love she went to the sannidhi of vadaperungkOil udaiyAn, to be with Him (perumAL in the srIvillipuththUr temple). But he did not seem to reciprocate her affection.
+
+As a little child she then thought she could meet krishNan himself and be with Him. But, as she learned, He came and lived in this world several thousand years ago, so it is not an option now.
+
+Then she wondered whether any one has had the opportunity to be with krishNan and enjoyed him. She got the answer that the small gopikAs in AyarpAdi got that opportunity; but again that was long ago.
+
+She then thought that at least she could touch the sacred sand where He walked, be around the trees and cows which He was playing with, and touch the river yamunA where he took bath – the kumkum and manjaL would still be mixed in that water, and see the gOvardhana mountain which he lifted with his little finger, and touch the cows whose ascendant-parents krishNan would have touched and played with. But all these were in a faraway place in the North (India), and as a small girl from a small Brahmin family there was no way for her to go there.
+
+==\> At that time an upanyAsakar who visited srIvilliputhUr narrated what once happened in AyarpAdi:
+
+Once, the gopikAs in AyarpAdi played and enjoyed with krishNan so much that krishNan thought that excessive experience of him might cause trouble for the gopikAs; so he hid himself away from them. Because they missed him so much, they started playing among themselves, with one girl pretending to be krishNan, another girl pretending to be kALingan, and so on, and they enacted krishNan, kAlingan and so on. They did nOnbu to be with krishNan and enjoy him.
+
+==\> When ANdAL heard this story, she got a wonderful idea! She pretended srIvilliputhUr to be thiru AyppAdi (gOkulam), her friends in her neighborhood to be the gopikAs of AyarpAdi, with herself to be one among them, vadaperungkOil to be the house of nandagOpan, and the perumAL vataperunkOyiludaiyAn (vatapathrasAyi) to be her krishNan. Her mind started living this and she pretended to be living in AyarpAdi. Her walk, her speech, her hair, all became one that of a cowherd girl; and what a wonder, her body odour changed to that of a cowherd girl – what with those mixed odour of milk, butter, ghee and so on! (முடை நாற்றம்)
+
+==\> In AyarpAdi, all the gopikAs were always playing and enjoying with krishNan so much. When they reached their young age, their parents said that krishNan is playing with all these little ones all the time, and the elders thought that they should stop this. **They put all the girls inside their homes and did not allow them to go out and play with krishNan. They also hid all the Butter away from krishNan. — So, the two most important ones for krishNan were not available to him.**
+
+==\> (Because of this) as there was no rain for a long time the gOpar of AyarpAdi decided to get the little girls to do nOnbu (fasting, etc., in a prescribed way) and pray for getting rain for their well-being. For this the elders determined that krishNan should help the little girls by arranging for all the necessary items for the nOnbu. They approached krishNan. At first krishNan disagreed (pretended?). They pleaded and compelled him and then he agreed to help. The parents brought out all the gopikAs and told them to do the nOnbu and be with krishNan to get his help. Day before the start of nOnbu, as krishNan was with all the girls, he told them that since this is nOnbu nobody should doubt about us so please go to your homes, come back Very early in the morning next day to start the nOnbu. He went to nILA dhEvi’s (nappinnai) house to sleep (‘nILA thunga sthanagiri thatI’ during the next morning).
+
+==\> The gOpikAs also went to their homes, but because of the excitement they could not sleep, so even though they went to bed they were lying awake thinking about krishNan. Early next morning, the gOpikAs who were able to wake up early went around to other houses and woke up the other gOpikAs also, and finally went to nandagOpar’s thirumALigai to wake up krishNan and announce to him about their subservience to him.
+
+==\> ANdAL is enacting this same story and doing the same in her 30 pAsurams of thiruppAvai created during 30 days of mArgazhi, and explaining what happened on that whole nOnbu day.
+
+During thirty days in the month of mArgazhi, she created the thirty pAsurams of thiruppAvai.
+
+In thiruppAvai she enacts committing to do the nOnbu, gathering all her friends, going to nandagOpan’s thirumALigai, waking up nandagOpan and others, waking up krishNan’s wife nILa dhEvi (nappinnai), and finally waking up krishNan Himself. She ends with asking krishNan to give mOksham and the opportunity to be always subservient to him, and that too for His enjoyment and happiness. (In the next month of Thai, she created the prabandham nAchiAr thirumozhi).
+
+perumAn asked that she be brought to srIrangam. She was brought in a palanquin to srIrangam. At one point near the temple, the palanquin suddenly felt very light. Feeling that something is happening, periyAzhwAr checked inside and found that ANdAL was absent there. He pleaded to perumAn to know her whereabouts. The place this happened is now called veLi ANdAL sannidhi. periyAzhwAr then saw ANdAL kneeling before arangan and vanishing from there into Him. ANdAL went to srI vaikuNtam as a pirAtti (wife) of perumAn.
+
+sthala purANam at srIvilliputhUr adds that periyAzhwAr prayed to perumAn that He wed ANdAL in srIvilliputhUr, and perumAn agreed and came there and married her on a panguni uthiram. In srIvilliputhuUr there is no separate sannidhi for ANdAL (thAyAr), but only a sannidhi where perumAn and thAyAr are present together, along with garudAzhvAn who is getting pirAn and pirAtti to be married. If this happened in srIvilliputhUr, shouldn’t the sthala purANam say that vatapathrasAyi married ANdAL? Why then is ranaganAthan said to be married to ANdAL? AzhwAr saw Him as rangan only; as he also sang ‘*வெண்ணை உண்ட வாயன் அணி அரங்கன்*’ – one who ate butter, the one in arangam.
+
+ramAnujar was devoted to understanding the meanings of thiruppAvai, so much so that he was also called ‘thiruppAvai jIyar’.
+
+perumAL gave ‘*மயர்வற மதிநலம்*‘ (blemishless knowledge) to the AzhwArs because of which they (without any effort of their own) wrote such wonderful divya prabandhams. But, ANdAL, She **gave** ‘*மயர்வற மதிநலம்*‘ to perumAL, by waking him up and letting him understand about her subservience to him!!
+
+==\> lakshmaNan and most AzhwArs are of one type who wanted the experience of perumAL and were devoted to perumAL.
+
+bharathan and periyAzhwAr are of one type whose aim was the well-being of perumAL!!
+
+BUT, chathrugnan, madhurakavi AzhwAr, and ANdAL are of a different type and of a higher level because their aim was doing kainkaryam to bhAgavathas (to Devotees). chathrugnan was devoted to bharathan, madhurakavi to nammAzhwAr, and ANdAL to her father periyAzhwAr as he is the one who taught her about perumAn – if her father had asked her to fall on someone else’s feet then that is what she would have done – she knew only how to follow periyAzhwAr.
+
+ANdAL, with the front of doing nOnbu, wanted to reach perumAL – as reaching Him and doing uninterrupted kainkaryam to Him is the natural state of an AthmA.
+
+Whereas nammAzhwAr spoke of association with bhAgavathas (Devotees) only in the later parts of his 1000 pAsurams, ANdAL spoke of it in the first pAsuram itself, “*nIrAdap pOdhuvIr*” (Requesting other devotees to join to go to krishNa).
+
+Near the last pAsuram of thiruppAvai she says “*unakkE nAm At cheivOm*” \[kainkaryam\] (upEyam) and she allotted the in-between time for ‘dhEha yAthirai (spending the remaining time in this world doing kainkaryam to him)’.
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम्</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+thiruppAvai
+
+*nILA thunga sthanagiri thatIsuptham udhbOdhya krishNam  
+pArArthyam svam Sruthi Satha Siras sidhdham adhyApayanthI  
+svOchchishtAyAm sraji nigaLitham yA balAth kruthya bhungthE  
+gOdhA thasyai nama idham idham bhUya Ev’sthu bhUya*
+
+kaNNa (SrI krishNa) sleeps on the bosom of nappinnaippirAtti, who is the incarnation of nILA dhEvi (one of the consorts of emperumAn). Her bosom is like the slope of a mountain. ANdAL has imprisoned that kaNNa with the garland that she had donned earlier. She wakes up kaNNa and informs him about her *pArathanthriyam* (being totally dependent on emperumAn) which has been clearly shown in *vEdhAnthams* which are the end portions of vEdhams. Let my salutations to her, who forcefully goes to emperumAn and enjoys him, be there forever.
+
+*annavayal pudhuvai ANdAL arangaRkup  
+pannu thiruppAvaip palpadhiyam – innissiyAl  
+pAdik koduththAL naRpAmAlai pUmAlai  
+sUdik koduththALaich chollu*
+
+ANdAL nAchchiyAr, who incarnated in SrIvillipuththUr which is surrounded by fields having swans roaming around, mercifully composed the prabandham *thiruppAvai* with sweet notes and offered it to SrI ranganAtha as a garland of verses. She also submitted garland made of flowers, after donning it herself, first. Sing about that great ANdAL.
+
+*sUdik koduththa sudark kodiyE tholpAvai  
+pAdi aruLa valla pal vaLaiyAy – nAdi nI  
+vEngadavaRku ennai vidhi enRa immARRam  
+nAm kadavA vaNNamE nalgu*
+
+Oh one who submitted garland of flowers after donning it herself first and who is like a shiny creeper! Oh one who mercifully sang about *pAvai nOnbu* (a ritual followed by girls) which is being observed for a very long time and who has donned bangles on her divine hand! You had beseeched *manmatha* (cupid) to make you as a servitor to emperumAn at thiruvEngadam. You should mercifully shower us with your grace so that we do not have to tell him.
+
+---
+
+thiruppAvai
+
+First pAsuram. Praising time, cow-herd girls and emperumAn, who is both the means and the end result, ANdAL resolves that she will observe *mArgazhi nOnbu* (a fasting or religious penance observed in the thamizh month of *mArgazhi*) so that she could have *krishNAnubhavam* (enjoying krishNa).
+
+*mArgazhith thingaL madhi niRaindha nannALAl  
+  nIrAdap pOdhuvIr pOdhuminO nErizhaiyIr  
+sIr malgum AyppAdich chelvach chiRumIrgAL  
+  kUrvEl kodum thozhilan nandhagOpan kumaran  
+Er Arndha kaNNi yasOdhai  iLam singam  
+  kAr mEnich chengaN kadhir madhiyam pOl mugaththAn  
+nArAyaNanE namakkE paRai tharuvAn  
+  pArOr pugazhap padindhu ElOr embAvAy*
+
+Oh young girls in thiruvAyppAdi (SrI gOkulam) who have the wealth of *krishNa kainkaryam* (service to krishNa)! Oh those who are wearing great ornaments! It is an auspicious day on this full moon day of *mArgazhi*. kaNNan is the obedient son of nandhagOpar, who has a sharp spear which will destroy creatures which could harm kaNNan; kaNNan is the lion cub of yaSOdhAppirAtti who has beautiful eyes. kaNNan has a divine form which has the complexion of dark cloud, has reddish eyes and has a face like sun and moon. He is nArayaNa, emperumAn, and will give us all, his servitors, *kainkaryam* (service to him). Come together.
+
+Second pAsuram. She lists the do’s and don’ts while engaging in *krishNAnubhavam*. She says that for us who have surrendered to emperumAn, the conduct of *pUrvAchAryas* (preceptors) is the guideline.
+
+*vaiyaththu vAzhvIrgAL nAmum nam pAvaikkuch  
+  cheyyum kirisaigaL kELIrO pARkadaluL  
+paiyathth thuyinRa paraman adipAdi  
+  neyyuNNOm pAluNNOm nAtkAlE nIrAdi  
+mai ittu ezhudhOm malar ittu nAm modiyOm  
+  seyyAdhana seyyOm thIkkuRalai chenRu OdhOm  
+aiyamum pichchaiyum Andhanaiyum kaikAtti  
+  uyyumAReNNi ugandhu ElOr embAvAy*
+
+Oh those who have been born to live in this world! Listen to the activities which we should perform, happily after understanding the path to uplift ourselves. We will praise the divine feet of the supreme entity who is reclining in *thiruppARkadal* (milky ocean). We will not consume ghee (clarified butter) and milk. We will wake up early in the morning and have a bath. But we will not apply the decorative pigment to the eyes and neither would we wear flower on our tresses. We will not carry out activities prohibited by our elders. We will not indulge in back-biting. We will donate to the apt people and offer alms to the needy to the extent that we are capable of giving.
+
+Third pAuram. ANdAL prays that benefits should accrue to all the people who are in brindhAvan who had given her permission to enjoy *krishNAnubhavam* (the experience of krishNa). The implied meaning is that everyone should get *krishNAnubhavam*.
+
+*Ongi ulagu aLandha uththaman pEr pAdi  
+  nAngaL nam pAvaikkuch chARRi nIrAdinAl  
+thInginRi nAdu ellAm thingaL mummAri peydhu  
+  Ongu perum sennel Udu kayal ugaLa  
+pUnguvalaip pOdhil poRi vaNdu kaN paduppa  
+  thEngAdhE pukku irundhu sIrththa mulai paRRi  
+vAngak kudam niRaikkum vaLLal perum pasukkaL  
+  nIngAdha selvam niRaindhu ElOr embAvAy*
+
+We will recite the divine names of the supreme entity who grew huge in his form and measured all the worlds. We will have a bath since we are observing *nOnbu*. If we do that, rain will fall three times in the month, throughout the country, without any harm. Due to that, carp fish will leap through the reddish paddy crops which have grown tall. Spotted beetles will sleep on the blue Indian water lily flower. People could go without hesitation to the well grown cows in that place, which are magnanimous, and they will give milk which will overflow the container in which it is received. The place will be full of such indelible opulence.
+
+Fourth pAsuram. ANdAL orders *parjanya dhEva* (deity for rain) to precipitate three times in a month (for the brAhmaNas, for the king and for chaste women) so that people in brindhAvan can live prosperously and engage in *krishNAnubhavam*.
+
+*Azhi mazhaik kaNNA onRu nI kai karavEl  
+  AzhiyuL pukku mugandhu kodu Arththu ERi  
+Uzhi mudhalvan uruvam pOl mey kaRuththu  
+   pAzhiyam thOLudaip paRpanAbhan kaiyil  
+Azhi pOl minni valampuri pOl ninRu adhirndhu  
+  thAzhAdhE sArngam udhaiththa saramazhaipOl  
+vAzha ulaginil peydhidAy nAngaLum  
+  mArgazhi nIr Ada magizhndhu ElOr embAvAy*
+
+Oh varuNa, the lord for rain, who has the quality of depth just like the sea! You should not hide anything. Entering the ocean, you should absorb the water from it and roaring thunderously, you should climb on to the sky. Becoming dark, just like the divine form of emperumAn who is the lord of time and other such entities, you should be splendorous like the divine disc which is held on his divine hand by emperumAn, who has a divine, lotus-like, navel. You should blow steadily, like the divine conch which is on the other divine hand of emperumAn. Without any delay, you should precipitate rain like a rain of arrows which emerge from *SArngam*, the divine bow of emperumAn, so that the people in this world could get uplifted and we, who are observing the nOnbu, could happily bathe in the month of mArgazhi .
+
+Fifth pAsuram: ANdAL shows that all the *karmas* (deeds which result in both virtue and sin) will disappear if one involves continuously in the recitation of emperumAn’s divine names. The deeds of past will get burnt out like cotton which has been put in fire, the deeds in future will leave without getting attached, just like water on a lotus leaf. An important feature to be noted here is that emperumAn removes all the deeds of past. He will remove the (bad) deeds which may be performed unknowingly in future; however he ensures that we experience the result of (bad) deeds which may perform knowingly in future .
+
+*mAyanai mannu vada madhurai maindhanaith  
+  thUya perunIr yamunaith thuRaivanai  
+Ayar kulaththinil thOnRum aNiviLakkai  
+  thAyaik kudal viLakkam seydha dhAmOdharanai  
+thUyOmAy vandhu nAm thUmalarth thUvith thozhudhu  
+  vAyinAl pAdi manaththinAl sindhikka  
+pOya pizhaiyum pugu tharuvAn ninRanavum  
+  thIyinil thUsAgum seppu ElOr embAvAy*
+
+dhAmOdharan has amazing activities; he is the king of the resplendent mathurA in the north; he plays on the banks of river yamunA which runs deep with water; he is like an auspicious lamp, who incarnated in the clan of cow-herds and who brought fame to the divine stomach of SrI yaSOdhA. If we approach him with purity, worship him with flowers, meditate on him through our mind and recite about him through our mouth \[worshipping him through all three faculties of mind, speech and body\], all our bad deeds of the past as well as sins which we may indulge in, in the future, will disappear just like a piece of cotton thrown into fire. Hence, sing about him.
+
+Thus, through the first five pAsurams, emperumAn’s *para* (SrIman nArAyaNa in SrIvaikuNtam), *vyUha* (lord of thiruppARkadal), *vibhava* (thrivikrama), *antharyAmi* (as the indwelling soul of varuNa) and *archchai* (emperumAn at vadamadhura) forms were mentioned.
+
+---
+
+thiruppAvai
+
+Now, from  the sixth to fifteenth pAsuram, ANdAL nAchchiyAr wakes up ten cow-herd girls as representative of waking up the five lakh cow-herd girls in *thiruvAyppAdi* (SrI gOkulam). These pAsurams have been organised in such a way that she wakes up ten devotees who are experts in vEdham.
+
+---
+
+thiruppAvai
+
+In the sixteenth and seventeenth pAsurams, ANdAL is waking up in samsAram, representatives of nithyasUris such as *kshEthrapAlas* (guards of the town), *dhvArapAlas* (guards at the entrance), AdhiSEshan et al.
+
+In the sixteenth pAsuram, she wakes up the guards at the entrance of nandhagOpar’s divine mansion and the guards at the entrance of his room.
+
+*nAyaganAy ninRa nandhagOpanudaiya  
+  kOyil kAppAnE kodiththOnRum thOraNa  
+vAyil kAppAnE Manikkadhavam thAL thiRavAy  
+  Ayar siRumiyarOmukku aRai paRai  
+mAyan maNivaNNan nennalE vAy nErndhAn  
+  thUyOmAy vandhOm thuyil ezhap pAduvAn  
+vAyAl munnamunnam mARRAdhE ammA nI  
+  nEya nilaikkadhavam nIkku ElOr embAvAy*
+
+Oh the one who is guarding the divine mansion of our swAmy (lord) nandhagOpan! Oh the one who is guarding the arch which has flags! You should remove the latch of the door which is embedded with gem stones. kaNNa, who has amazing activities and who has the divine complexion of bluish gem stone, has promised us yesterday itself that he will give us the resounding drum. We have come with purity in our hearts, to wake him up. Oh our lord! Without rejecting this request, you, who are affectionate towards kaNNa, should open this door.
+
+Seventeenth pAsuram: In this, she wakes up SrI nandhagOpan, yaSOdhA and nambi mUththa pirAn (balarAman).
+
+*ambaramE thaNNIrE sORE aRanjeyyum  
+  emperumAn nandhagOpAlA ezhundhirAy  
+kombanArkkellAm kozhundhE kulaviLakkE  
+  emperumAtti yaSOdhAy aRivuRAy  
+ambaram Udu aRuththu Ongi ulagu aLandha  
+  umbar kOmAnE uRangAdhu ezhundhirAy  
+sembon kazhal adich chelvA baladhEvA  
+  umbiyum nIyum uRangu ElOr embAvAy*
+
+Oh our swAmy (lord) nandhagOpa who donates vasthram (dress), water and food! Please wake up. Oh one who is the head of the cowherd girls who have slender frames! Oh one who is the beacon of the clan of cowherd girls! Oh yaSOdhAp pirAtti, our leader! Be aware. Oh the king of celestial entities who pierced through the sky to rise up and measure all the worlds! You should wake up from your sleep. Oh one who has the victorious anklets made of reddish gold on his divine feet, balarAma! Both you and your brother kaNNan should wake up from your divine sleep.
+
+In the eighteenth, nineteenth and twentieth pAsurams: ANdAL thinks that there is some shortcoming in waking up kaNNan emperumAn. She realises that she has not had the recommendatory role from nappinnaip pirAtti. In these three pAsurams she  celebrates the greatness of nappinnaip pirAtti, the intimacy between her and kaNNan emperumAn, her unlimited enjoyability, her youthfulness, her beautiful divine form, her quality of being his sweetheart and her recommendatory role \[in requesting emperumAn to shower his mercy on chEthanas\]. Our pUrvAchAryas would say that desiring only emperumAn and forgetting about pirAtti is similar to the state of sUrpaNakA and desiring only pirAtti, leaving aside emperumAn, is similar to the state of rAvaNa.
+
+Eighteenth pAsuram: Since emperumAn did not wake up however much she tried, she thinks that she could wake him up if she tried through the *purushakAram* (recommendatory role) of nappinnaip pirAtti, and does that. This pAsuram is one which emperumAnAr was very fond of.
+
+*undhu madha kaLiRRan OdAdha thOL valiyan  
+  nandha gOpAlan marumagaLE nappinnAy  
+gandham kamazhum kuzhalee kadai thiRavAy  
+  vandhu engum kOzhi azhaiththana kAN mAdhavip  
+pandhal mEl palgAl kuyil inangaL kUvina kAN  
+  pandhAr virali un maiththunan pEr pAda  
+sendhAmaraik kaiyAl sIr Ar vaLai olippa  
+  vandhu thiRavAy magizhndhu ElOr embAvAy*
+
+Oh the daughter-in-law of SrI nandhagOpa, who has the strength of an elephant and strength of shoulders such that he does not have to step back from a battle! Oh nappinnaip pirAtti! Oh one who has fragrant tresses! Open the entrance door. See how the hens are chirping, from all directions! Look at the flock of cuckoo birds which are chirping from the shed put up for creepers. Oh one who has fingers holding on to a ball of flowers! Open the door with happiness, with the bangles on your beautiful hands resounding well, with your divine hand which is like a reddish lotus.
+
+Nineteenth pAsuram: In this, she wakes up kaNNa and nappinnaip pirAtti, alternatively.
+
+*kuththu viLakku eriyak kOttukkAl kattil mEl  
+  meththenRa panjasayanaththin mEl ERi  
+koththu alar pUnguzhal nappinnai kongaimEl  
+  vaiththuk kidandha malar mArbA vAy thiRavAy  
+maiththadam kaNNinAy nI un maNALanai  
+  eththanai pOdhum thuyil ezha ottAy kAN  
+eththanaiyElum pirivu ARRagillAyAl  
+  thaththuvam anRu thagavu ElOr embAvAy*
+
+Oh one who is sleeping, keeping your broad divine chest on the divine bosoms of nappinnaip pirAtti whose tresses are well decorated with bunches of blossomed flowers! You have got on top of the cot whose legs are made of elephant’s tusks, with the lamp burning. Please open your divine mouth and speak a word \[to us\]. Oh one who has her eyes decorated with black pigment! You are not allowing your consort to wake up even for a moment. Wouldn’t you be away from him even for a moment? Not letting him to come near us is neither apt for your *svarUpam* (basic nature) nor for your *svabhAvam* (basic character).
+
+Twentieth pAsuram: In this, she wakes up both nappinnaip pirAtti and kaNNa and tells nappinnaip pirAtti “You should unite kaNNa with us and help us to enjoy him”
+
+*muppaththu mUvar amararkku mun senRu  
+  kappam thavirkkum kaliyE thuyil ezhAy  
+seppam udaiyAy thiRal udaiyAy seRRArkku  
+  veppam kodukkum vimalA thuyil ezhAy  
+seppanna men mulai sevvAych chiRu marungul  
+  nappinnai nangAy thiruvE thuyil ezhAy  
+ukkamum thattu oLiyum thandhu un maNALanai  
+  ippOdhE emmai nIrAttu ElOr embAvAy*
+
+Oh emperumAn kaNNa who has the strength to remove the hurdles of thirty three and a crore celestial entities by acting ahead! Wake up. Oh one who has the honesty to protect devotees! On who has the strength to protect! Oh one who has the purity to trouble the enemies! Wake up. Oh nappinnaip pirAtti who has divine bosom like golden dome, who has reddish mouth and slender waist! Oh one who is like periya pirAtti (SrI mahAlakshmi)! Wake up. You should bestow on us materials for our *nOnbu* such as circular fan made of palm leaves, mirror as well as your husband kaNNa and you should bathe us immediately.
+
+---
+
+thiruppAvai
+
+nappinaip pirAtti joins the group of ANdAL saying “I am one among you in enjoying emperumAn”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+श्रीः  श्रीमते शठकोपाय  नमः   श्रीमते रामानुजाय  नमः   श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+***नीळा तुङ्ग स्तनगिरि तटीसुप्तम् उद्बोद्य कृश्णम्*
+
+*पारार्त्यम् स्वम् श्रुति शत शिरस् सिद्दम् अद्यापयन्ती*
+
+*स्वोच्चिश्टायाम् स्रजि निगळितम् या बलात् क्रुत्य भुन्ग्ते*
+
+*गोदा तस्यै नम इदम् इदम् भूय एवास्तु भूय:।***
+
+भगवान श्रीकृष्ण ,नैप्पीनै पिराट्टि (जो भगवान श्रीमन् नारायण् की एक सहचरी नीळा देवी की अवतार है) के वक्षस्थल, जो पहाड़ की ढलान की तरह है, उन पर सर रख सो रहे है।
+
+आण्डाळ् उन्ही श्रीकृष्ण को, स्वयं पहनी हुयी माला पहनाकर अपने बंधन में बाँध लिया है। वह उन्हें जगाकर, जैसे वेदांत (वेदों के अंतिम भाग) में बतलाया गया, वैसे अपने पारतन्त्रियम् (पूर्ण रूप से एम्पेरुमान पर निर्भर), होने के बारे में बतलाती है।
+
+आण्डाळ् जो हठपूर्वक एम्पेरुमान के पास जाकर, उन्हें अपना बनाकर आनंदित हो सदा उन्ही के पास रह गयी, ऐसी देवी को मेरा अभिवादन।
+
+***अन्नवयल् पुदुवै आण्डाळ् अरन्गर्कुप्*
+
+*पन्नु तिरुप्पावैप् पल्पदियम् – इन्निसैयाल्*
+
+*पाडिक् कोडुत्ताळ् नऱ्पामालै पूमालै*
+
+*सूडिक् कोडुत्ताळैच् चोल्लु।***
+
+आण्डाळ् नाच्चियार्, हरे भरे खेतों से घिरे, जिनके चारों ओर  हंस घूम रहे है ऐसे श्रीविल्लिपुत्तूर में अवतरित हुयी है।
+
+कृपा करते हुये अपने मधुर कंठ से इस तिरुप्पावै पाशुर रूपी माला को भगवान श्री रंगनाथजी को समर्पित की और पहले स्वयं धारण की हुयी पुष्प माला भी अर्पित की\| उस् महान् आन्डाळ् के गुण् गायें 
+
+***सूडिक् कोडुत्त सुडर्क् कोडिये तोल्पावै*
+
+*पाडि अरुळ वल्ल पल् वळैयाय् – नाडि नी*
+
+*वेन्गडवर्कु * ***एन्नै विदि एन्र इम्माट्रम्*
+
+*नाम् कडवा वण्णमे नल्गु***
+
+वह जो स्वयं धारण की हुयी माला अर्पितकरने वाली, जो एक अमरलता है!
+
+वह जो कृपा कर, पावै नोन्बु (एक अनुष्ठान जो लड़कियां करती है) के बारे में गान किया, व्रत जो लम्बे समय तक रखा जाता है।
+
+वह जो अपने दिव्य हाथों में चूड़ियां धारण करती है। वह जिसने मन्मथ (कामदेव) से तिरुवेंगड़म में एम्पेरुमान की सेविका बनाने की प्रार्थना की।
+
+आप हम पर अनुग्रह कीजिये ताकि हमें उसे बताना न पड़े\|
+
+अडियेन श्याम सुन्दर रामानुज दास
+
+---
+
+श्रीः  श्रीमते शठकोपाय  नमः   श्रीमते रामानुजाय  नमः   श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+\<\< तनियन्
+
+**पहला पाशुर:**
+
+एम्पेरुमान और ग्वालिनों के गुणानुगान का समय :
+
+एम्पेरुमान उपाय और उपेय दोनों ही है, आण्डाळ् ने निश्चय कर लिया कि कृष्णानुभव के लिये, वह मार्गळि नोन्बु (( जो तमिल माह मार्गळि में रखे जाने वाली धार्मिक व्रतानुष्ठान)  (उत्तर भारतीय माह मार्गशीर्ष ) रखेगी।
+
+    ***  मार्गळित् तिङ्गळ् मदि निऱैन्द नन्नाळाल्*  
+*       नीराडप् पोदुवीर् पोदुमिनो नेरिळैयीर्*  
+*      सीर् मल्गुम् आय्प्पाडिच् चेल्वच् चिऱुमीर्गाळ्*  
+*       कूर्वेल् कोडुम् तोळिलन् नन्दगोपन् कुमरन्*  
+*      एर् आर्न्द कण्णि यसोदै  इळम् सिन्गम्*  
+*      कार् मेनिच् चेन्गण् कदिर् मदियम् पोल् मुगत्तान्*  
+     *नारायणने नमक्के पऱै तरुवान्*  
+     *पारोर् पुगळप् पडिन्दु एलोर् एम्बावाय्***
+
+ओ ! तिरुवाय्प्पाडि (श्री गोकुल) की युवा लड़कियों तुम्हारे पास तो कृष्ण कैंकर्य की संपत्ति है।
+
+ओ ! सुन्दर बड़े आभूषण धारण करने वाली, आज शुभ दिवस है, देखो आज मार्गळि माह की पूर्णिमा है।
+
+श्री कृष्ण (कण्णन्) नन्दगोप के आज्ञाकारी पुत्र है।
+
+नन्दगोप के पास एक भाला है, जिससे वह कन्नन को हानि पहुँचाने वाले को ख़त्म कर देते है।
+
+कन्नन यशोदाप्पिराट्टि के शेर के शावक की तरह है जिनके नेत्र अति सुन्दर है।
+
+कन्नन का वर्ण घने काले बादलों सा है उनकी आँखें थोड़ी लालिमा लिये है, उनका मुख सूर्य चंद्र की भांति है।
+
+वह स्वयं नारायण एम्पेरुमान है, वह हमें अपना कैंकर्य प्रदान कर सेवा का अवसर देंगे।
+
+**दूसरा पाशुर:**
+
+इस पाशुर में देवी अपनी सखियों को कृष्णानुभव के लिये क्या करना चाहिये क्या नहीं करना चाहिये का  नियम पालन बतला रही है।
+
+देवी यहाँ यह कहती है की एम्पेरुमान (भगवान) की शरणागत हुयी हम सबको हमारे पूर्वाचार्यों के उपदेश ही मार्गदर्शक है।
+
+***वैयत्तु वाळ्वीर्गाळ् नामुम् नम् पावैक्कुच्*  
+*  चेय्युम् किरिसैगळ् केळीरो पार्कडलुळ्*  
+*पैयत् तुयिन्ऱ परमन् अडिपाडि*  
+*  नेय्युण्णोम् पालुण्णोम् नाट्काले नीराडि*  
+*मै इट्टु एळुदोम् मलर् इट्टु नाम् मुडियोम्*  
+*  सेय्यादन सेय्योम् तीक्कुऱळै चेन्ऱु ओदोम्*  
+*ऐयमुम् पिच्चैयुम् आन्दनैयुम् कैकाट्टि*  
+*  उय्युमाऱेण्णि उगन्दु एलोर् एम्बावाय्***
+
+हे सखियों ! हमें इस संसार में रहकर जीने के लिये जीवन मिला है। हम अपने उद्धार के लिये, भगवत प्राप्ति के लिये किये जाने वाले व्रत में हमें क्या करना चाहिये, क्या न करना चाहिये इसे समझते है।
+
+हम सब तिरुप्पाऱ्कडल्  (क्षीर सागर) में शेष शैया पर शयन कर रहे, भगवान के दिव्य श्रीचरणों में प्रार्थना करेंगी।
+
+हम घृत (घी) और दूध का सेवन नहीं करेंगी।
+
+हम सुबह जल्दी उठकर स्नान करेंगी। 
+
+हम अपनी आंखों में काजल नहीं लगायेंगी और न ही हम अपने बालों में फूल लगायेंगी।
+
+हम ऐसा कोई कार्य नहीं करेंगी जो हमारे बड़ों ने निषिद्ध किया है।
+
+हम किसी की चुगली नहीं करेंगी, हम अपनी सक्षमतानुसार जरूरतमंद को दान करेंगी। 
+
+आण्डाळ् प्रार्थना करती है की, कृष्णानुभव की अनुमति देने वाले सभी बृन्दावन वासियों को लाभ मिले, यहाँ इसका अर्थ सभी को लाभ मिले ऐसा लिया है।
+
+***ओन्गि उलगु अळन्द उत्तमन् पेर् पाडि*  
+*  नान्गळ् नम् पावैक्कुच् चाऱ्ऱि नीराडिनाल्*  
+*तीन्गिन्ऱि नाडु एल्लाम् तिन्गळ् मुम्मारि पेय्दु*  
+*  ओन्गु पेरुम् सेन्नेल् ऊडु कयल् उगळ*  
+*पून्गुवलैप् पोदिल् पोऱि वण्डु कण् पडुप्प*  
+*  तेन्गादे पुक्कु इरुन्दु सीर्त्त मुलै पऱ्ऱि*  
+*वान्गक् कुडम् निऱैक्कुम् वळ्ळल् पेरुम् पसुक्कळ्*  
+*  नीन्गाद सेल्वम् निऱैन्दु एलोर् एम्बावाय्***
+
+हम व्रतधारिणी है इसलिये स्नान कर, हम सब उन भगवान् जो विशाल त्रिविक्रम स्वरुप धारण कर सारे ब्रह्माण्ड को नाप लिये,उनके दिव्य नामो का गुणानुवाद करेंगे।
+
+ऐसा करने से बिना कोई हानि पहुंचाये सारे देश में, माह में तीन बार वर्षा होगी, जिससे धान के खेत लहलहा उठेंगे, उन खेतों में, मछीलियाँ कूदती दिखेंगी, चित्तीदार भृंग नीलकमल पर मंडराएंगे , लोग बेहिचक अपनी गायें के पास जाकर उन्हें दुहेंगे, वह इतना दूध देंगे की, दूध पात्रों से बाहर  बहेगा, देश अमिट ऐश्वयों से भरपूर होगा।
+
+ब्राह्मण , राजा और सतियों के लिये, आण्डाळ् पर्जन्यदेव को माह में तीन बार बरसने की आज्ञा देती है, जिससे बृन्दावन निवासी सम्पन्नता से रहते हुए, कृष्णानुभव करते रहे।
+
+***आळि मळैक् कण्णा ओन्ऱु नी कै करवेल्*  
+*  आळियुळ् पुक्कु मुगन्दु कोडु आर्त्तु एऱि*  
+*ऊळि मुदल्वन् उरुवम् पोल् मेय् कऱुत्तु*  
+*   पाळियम् तोळुडैप् पऱ्पनाभन् कैयिल्*  
+*आळि पोल् मिन्नि वलम्पुरि पोल् निन्ऱु अदिर्न्दु*  
+*  ताळादे सार्न्गम् उदैत्त सरमळैपोल्*  
+*वाळ उलगिनिल् पेय्दिडाय् नान्गळुम्*  
+*  मार्गळि नीर् आड मगिळ्न्दु एलोर् एम्बावाय्***
+
+ओ वरुण देव, आप में समुद्र सी गहराइयाँ है, आप समुद्र से पानी लेकर भारी गर्जना करते हुये,  भगवान, जो समय के स्वामी है, जिनकी नाभि,  कमल के समान है, उनके वर्ण की तरह नीलमेघ वाले बन, अपने में कुछ न छिपाते हुये, भगवान के एक दिव्य हाथ में धारण किये हुये, चक्र की भव्यता से, उनके दूसरे हाथ में धारण किये शंख की तरह, तेजीसे गूंजते हुये, उनके सार्ङ्ग  धनुष से होती बाणों की वर्षा की तरह बरसो।
+
+जिससे इस संसार के लोग कृष्णानुभव करते प्रसन्नता से रहे, और हम व्रत धारिणी भी इस मार्गळि माह में स्नान करें।
+
+इस पाशुर में आण्डाळ् कहती है की नित्य भगवान के नाम स्मरण से हमारे कर्मानुसार किये हुये पाप और पुण्य कर्म धूमिल हो जाते है।
+
+पाप कर्म अग्नि में जलती हुयी रुई की तरह जल कर भस्म हो जाते है, भविष्य में अनजाने में किये दुष्कर्म, कमल के पत्तों पर पानी की तरह,  बिना किसी निशान के मिट जाते है।
+
+विशेष बात यह है की भगवान आप के सारे गत कर्म मिटा देते है, और भविष्य में भी अनजाने में हुये गलत कर्मो को मिटा देते है, पर साथ ही जानकारी रख कर किये हुये दुष्कर्मों के दुष्फल भी देते है।
+
+***मायनै मन्नु वड मदुरै मैन्दनैत्*  
+*  तूय पेरुनीर् यमुनैत् तुऱैवनै*  
+*आयर् कुलत्तिनिल् तोन्ऱुम् अणिविळक्कै*  
+*  तायैक् कुडल् विळक्कम् सेय्द दामोदरनै*  
+*तूयोमाय् वन्दु नाम् तूमलर्त् तूवित् तोळुदु*  
+*  वायिनाल् पाडि मनत्तिनाल् सिन्दिक्क*  
+*पोय पिळैयुम् पुगु तरुवान् निन्ऱनवुम्*  
+*  तीयिनिल् तूसागुम् सेप्पु एलोर् एम्बावाय्***
+
+उत्तर में मथुरा के देदीप्यमान राजा है दामोदर, उनकी अद्भुत लीलायें है, वह गहरी बहती हुयी यमुना किनारे खेलते है,  ग्वालकुल में अवतीर्ण माँ यशोदा को धन्य करने वाले कुलदीपक है।
+
+हम पवित्रता से उन्ही का ध्यान धरते हुये, मुख से उन्ही के नामो का उच्चारण करते हुये, पुष्पों से उनकी आराधना सेवा करेंगे, (याने हम मन बुद्धि कर्म से उनकी आराधना करेंगे) ।
+
+भविष्य में हमसे अनजाने में हुये दुष्कर्मों को भगवान मिटा देते है, ऐसे ही जैसे अग्नि रुई को भस्म कर देती है, इसलिये सदा उन्ही के नामों का गुणगान करते रहो।   
+
+ऐसे आण्डाळ् ने इन पांच पासुरों में भगवान के विभिन्न व्यूहों को सम्बोधित करते हुये प्रार्थना की।
+
+भगवान का पर स्वरुप (श्रीवैकुंठम में भगवान श्रीमन्नारायण) ।
+
+व्यूह स्वरुप (क्षीरसागर में शयन कर रहे भगवान) ।
+
+विभव स्वरुप (भगवान त्रिविक्रम) ।
+
+अंतर्यामी स्वरुप (वरुणदेव में वसित भगवान श्रीमन्नारायण) ।
+
+और अर्चा स्वरुप (मथुरा  में विराजित भगवान)।
+
+अडियेन श्याम सुन्दर रामानुज दास
+
+---
+
+।।श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः।।
+
+तिरुप्पावै
+
+**अब पाशुर छः – से पन्द्रह तक, आण्डाळ् नाच्चियार् उन १० ग्वालिनों को जगाती है, जो गोकुल की सारी ५००००० ग्वालिनों का प्रतिनिधित्व करती हुयी बतलाया है।
+
+इन पाशुरों को कुछ इस व्यवस्थित ढंग व  ऐसे भावों से युक्त किया है कि, ऐसे प्रतीत होता है, देवी उन दस भागवतों को जगा रही है, जो वेद में विशेषज्ञ हैं।
+
+छठवां पाशुर:**
+
+इस पाशुर में देवी आण्डाळ् कृष्णानुभव में रत नव गोपिका को जगाती है। यह गोपिका स्व-कृष्णानुभव से संतुष्ट है। यह भगवद अनुभव में निष्ठा का प्रथम पड़ाव है। ऐसे ही कोई अन्य भागवतों (भक्तो) के संग भगवद अनुभव करना चाहे तो वह चरमपर्व निष्ठा होती है।
+
+**पुळ्ळुम् सिलम्बिन काण् पुळ् अरैयन् कोयिल्  
+  वेळ्ळै विळिसन्गिन् पेररवम् केट्टिलैयो  
+पिळ्ळाय् एळुन्दिराय् पेय् मुलै नन्जु उण्डु  
+  कळ्ळच् चगडम् कलक्कु अळियक् काल् ओच्चि  
+वेळ्ळत्तु अरविल् तुयिल् अमर्न्द वित्तिनै  
+  उळ्ळ्ळत्तुक् कोण्डु मुनिवर्गळुम् योगिगळुम्  
+मेळ्ळ एळुन्दु अरि एन्ऱ पेर् अरवम्  
+  उळ्ळम् पुगुन्दु कुळिर्न्दु एलोर् एम्बावाय्**
+
+इस पाशुर में आण्डाळ् सखी से कह रही है, क्या तुझे पक्षियों की चहचहाहट सुनाई नहीं दे रही है? पक्षीराज गरुड़ के नाथ ,भगवान् (कण्णन्)  के मदिर से आ रही सफ़ेद शंखों के शंखनाद की ध्वनि नहीं सुनायी दे रही है?
+
+हे छोटी सखी (नयी सखी) उठ, भगवान कृष्ण ने माँ बनकर आयी राक्षसी पूतना के स्तनों से लगे विष के साथ साथ उसके प्राण भी पी लिये।
+
+अपने चरण उठाकर धोके से आये दैत्य शकटासुर को भी खंडित कर दिये, वही क्षीरसागर में शेष शैया पर शयन कर रहे है।
+
+वह इस जगत के कारक है।
+
+मुनि जो सदा इनके ध्यान में रहते है, योगी लोग जो प्रातः इनकी सेवा कर इनके ध्यान में रहते है।
+
+वह अपने मन में बसे भगवान को कोई तकलीफ दिये बगैर, प्रातः उठकर हरी हरी नाम का उच्चारण कर रहे, उनके यह शब्द हमारे मन में उतर, हमें सुख प्रदान कर रहे है ।
+
+**सातवां पाशुर :**
+
+इस पाशुर में आण्डाळ् दूसरी ग्वाल सखी को उठा रही  है।
+
+यह सखी कृष्णानुभव में प्रवीण है, पर आण्डाळ् और उसकी सखियों की आवाज़ सुनने घर के अंदर बैठी है।
+
+**कीसु कीसु एन्ऱु एन्गुम् आनैच्चात्तन् कलन्दु  
+  पेसिन पेच्चरवम् केट्टिलैयो पेय्प्पेण्णे  
+कासुम् पिरप्पुम् कलकलप्पक् कै पेर्त्तु  
+  वास नऱुम् कुळल् आय्च्चियर् मत्तिनाल्  
+ओसै पडुत्त तयिर् अरवम् केट्टिलैयो  
+  नायगप् पेण्पिळ्ळाय् नारायणन् मूर्ति   
+केसवनैप् पाडवुम् नी केट्टे किडत्तियो  
+  तेसम् उडैयाय् तिऱ एलोर् एम्बावाय्**
+
+हे अबोध सखी (कृष्ण भक्ति से सरोवर होते हुये भी उसका भान न करने वाली), क्या तुझे पक्षियों की  चहचहाहट “किसु किसु”  चारों ओर  सुनायी नहीं दे रही?
+
+क्या तुम ग्वालिनों द्वारा दही मंथने की आवाज़ नहीं सुन रही? ग्वालिनों जिनके सुन्दर केशों से भीनी भीनी महक आ रही है, जिनके दही मंथते समय हिल रहे, उनके स्वर्ण और चाँदी के आभूषणों के बजने की मधुर आवाज आ रही है\|
+
+हे! ग्वालिनों की नायिका, हम नारायण के अवतार कृष्ण के गीत गा रहे है, क्या तुम ऐसे ही सोये रहेगी?
+
+उठ दरवाजा खोल।
+
+**आठवाँ पाशुर :**
+
+इस पाशुर में देवी ऐसी सखी को जगा रही है, जिसे कण्णन् (भगवान कृष्ण) बहुत पसंद करते है, और सखी, इसी बात से बहुत गुमान में रहती है।
+
+**कीळ् वानम् वेळ्ळेन्ऱु एरुमै सिऱु वीडु  
+  मेय्वान् परन्दन काण् मिक्कुळ्ळ पिळ्ळैगळुम्  
+पोवान् पोगिन्ऱारैप् पोगामल् कात्तु उन्नैक्  
+कूवुवान् वन्दु निन्ऱोम् कोदुकलम् उडैय  
+पावाय् एळुन्दिराय् पाडिप् पऱै कोण्डु  
+  मावाय् पिळन्दानै मल्लरै माट्टिय  
+देवादि देवनैच् चेन्ऱु नाम् सेवित्ताल्  
+  आवा एन्ऱु आराइन्दु अरुळ् एलोर् एम्बावाय्**
+
+हे! कृष्ण की प्यारी सखी, पूर्व दिशा में आकाश में अँधेरा हल्का हो रहा है, बैल जिन्हे थोड़े समय के लिये बाहर चरने के लिये छोड़ें है, वे  इधर उधर घूम रहे हैं । 
+
+स्नान करने के लिये जाती सखियों को रोक कर, हम तेरे द्वार , तुझे साथ ले जाने के लिये,आये हैं , जिससे सभी पर कृपा हो। 
+
+उठ ! हम केसी का मुख फाड़ने वाले, कंस के धनुरोत्सव में मल्लों को मारने वाले, और  जो नित्यसूरियों  के नायक है, उसकी उपासना करेंगे तो ,वह हमारी गल्तियों का ध्यान न कर, हम पर कृपा करेंगे।
+
+**नवां  पाशुर:**
+
+इस पाशुर में देवि आन्डाल्,  ऐसी ग्वाल सखी को जगाती है, जो यह विश्वास रखती है की, एम्पेरुमान को पाने के लिये एम्पेरुमान ही उपाय है।
+
+वह एम्पेरुमान के साथ सुहावने अनुभव का आनंद लेती है।
+
+यह सखी का विश्वास सीता पिराट्टी जैसा है, जिन्होंने  ने हनुमानजी से कहा था, कि मुझे स्वयं राम ही आकर ले जायेंगे।
+
+**तूमणि माडत्तुच् चुऱ्ऱुम् विळक्केरिय  
+  दूपम् कमळत् तुयिल् अणै मेल् कण् वळरुम्  
+मामान् मगळे मणिक्कदवम् ताळ् तिऱवाय्  
+   मामीर् अवळै एळुप्पीरो? उन् मगळ्दान्  
+ऊमैयो अन्ऱिच् चेविडो अनन्दलो?  
+  एमप् पेरुन्दुयिल् मन्दिरप्पट्टाळो?  
+मामायन् मादवन् वैगुन्दन् एन्ऱु एन्ऱु  
+  नामम् पलवुम् नविन्ऱु एलोर् एम्बावाय्**
+
+हे मामा की बेटी, जो इस रत्नों से सुसज्जित, दिव्य दीपकों से जगमगाते, मंद भीनी सुगंध से महकते महल में  आराम से सो रही हो, उठो, इन बड़े रत्नों से सज़े  दरवाजो की कुण्डी खोलो।
+
+हे मामी! अपनी पुत्री को जगाओ ! क्या तुम्हरी पुत्री गूंगी बहरी है, या वह थक गयी है, क्या वह किसी के संरक्षण में है, या देर से सोने के लिये कोई वचन से बंधी है ?
+
+हमने भगवान् नारायण के कई नाम को उच्चारा है , जैसे  मामायन्  (जिनके कृत्य आश्चर्यजनक होते है) , माधवन् (महालक्ष्मी के भर्ता),  वैकुण्ठन् ( श्री वैकुण्ठनाथ)  और कई,. पर वह अब तक उठी नहीं! ।
+
+**दसवां पाशुर:**
+
+इस पाशुर में देवि आन्डाल् एक ऐसी ग्वाल सखी को जगा रही है, जो कान्हा को प्रिय है, इस सखी को दृढ़ विश्वास है की, भगवान को प्राप्त करने का साधन भगवान् स्वयं ही है ।
+
+इसलिये वह उसीमे दृढ़ता से लगी हुयी है, और उसकी इसी लगन के कारण कान्हा उसे चाहते है ।
+
+**नोऱ्ऱुच् चुवर्क्कम् पुगुगिन्ऱ अम्मनाय्  
+  माऱ्ऱमुम् तारारो वासल् तिऱवादार्  
+नाऱ्ऱत् तुळाय् मुडि नारायणन् नम्माल्  
+  पोऱ्ऱप् पऱै तरुम् पुण्णियनाल् पण्डु ओरु नाळ्  
+कूऱ्ऱत्तिन् वाय् वीळ्न्द कुम्बकरुणनुम्  
+ तोऱ्ऱुम् उनक्के पेरुम् तुयिल् तान् तन्दानो?  
+आऱ्ऱ अनन्दल् उडैयाय् अरुम् कलमे  
+  तेऱ्ऱमाय् वन्दु तिऱ एलोर् एम्बावाय्**
+
+हे सखी!  तुमने तो स्वर्ग की अनुभूति प्राप्त करने के लिये तपस्या भी की है ।
+
+द्वार खुला नहीं है, पर फिर भी जो अंदर है वह आवाज़ तो दे सकते है ।
+
+क्या  पहले के समय में   कुम्भकरण ,जो भगवान् के हाथो यमपुरी पहुँच गया ,जिस भगवान् नारायण का हम सदा गुणगान करते है,जो सदा साथ रहकर हमें कैंकर्य प्रदान करते है , वह  तुमसे हारकर अपनी निंदिया तुम्हे दे दी?
+
+हे आराम से निद्रा लेने वाली अनमोलरत्न ,उठो निद्रा त्याग कर किवाड़ खोलो।
+
+**ग्यारवां पाशुर:**
+
+इस पाशुर में देवि आन्डाल् ऐसी ग्वाल सखी को उठा रही है जिसे, कान्हा की तरह  सारा वृन्दावन चाहता है।
+
+इस पाशुर में वर्णाश्रम धर्म का पालन बतलाया है।
+
+**कऱ्ऱुक् कऱवैक् कणन्गळ् पल कऱन्दु  
+  सेऱ्ऱार् तिऱल् अलियच् चेन्ऱु सेरुच् चेय्युम्  
+कुऱ्ऱम् ओन्ऱु इल्लाद कोवलर् तम् पोऱ्कोडिये  
+  पुऱ्ऱरवु अल्गुल् पुनमयिले पोदराय्  
+सुऱ्ऱत्तुत् तोळिमार् एल्लारुम् वन्दु निन्  
+  मुऱ्ऱम् पुगुन्दु मुगिल् वण्णन् पेर् पाड  
+सिऱ्ऱादे पेसादे सेल्वप् पेण्डाट्टि नी  
+  एऱ्ऱुक्कु उऱन्गुम् पोरुळ् एलोर् एम्बावाय्**
+
+हे! स्वर्णलता सी सखी, तुम जनम लेने वाली कुल के  ग्वालें   गायें दुहते हैं , शत्रुओं के गढ़ में जाकर उनका नाश करते हैं\| तुम जिसकी कमर बिल में रह रहे सर्प के फन की तरह है और  अपने निवास में मोर की तरह है,अब तो बाहर  आओ\|
+
+हम सब तुम्हारी सखियाँ, जो तुम्हारी  रिश्तेदारों की तरह है , सभी तुम्हारे आँगन में खड़े, मन मोहन मेघश्याम वर्ण वाले भगवान् कृष्ण के दिव्य नामों का गुणगान कर  रहें हैं । तुम क्यों अब तक  बिना  हिले डुले, बिना कुछ बोले निद्रा ले रही हो?
+
+**द्वादश पाशुर :**
+
+इस पाशुर में आण्डाल एक ऐसी सखी को जगा रही है, जिसका भाई कण्णन् (भगवान् कृष्ण) का ख़ास सखा है, जो वर्णाश्रम धर्म का पालन नहीं करता।
+
+जब पूर्ण निष्ठा और श्रद्धा से भगवान का कैंकर्य करते है, तब वर्णाश्रम धर्म के पालन का महत्व नहीं रहता।
+
+पर जब कैंकर्य समाप्त कर लौकिक कार्य में लग जाता है, तब वर्णाश्रम धर्म का पालन महत्वपूर्ण हो जाता है।
+
+**कनैत्तु इळन्गऱ्ऱु एरुमै कन्ऱुक्कु इरन्गि  
+  निनैत्तु मुलै वळिये निन्ऱु पाल् सोर  
+ननैत्तु इल्लम् सेऱाक्कुम् नऱ्चेल्वन् तन्गाय्  
+  पनित्तलै वीळ निन् वासल् कडै पऱ्ऱि  
+सिनत्तिनाल् तेन् इलन्गैक् कोमानैच् चेऱ्ऱ  
+  मनत्तुक्कु इनियानैप् पाडवुम् नी वाय् तिऱवाय्  
+इनित्तान् एळुन्दिराय् ईदु एन्न पेर् उऱक्कम्  
+  अनैत्तु इल्लत्तारुम् अऱिन्दु एलोर् एम्बावाय्**
+
+भैंसे जिनके छोटे छोटे बछड़े है, अपने बछड़ों के लिये, उनके बारे में सोंचते हुये अपने थनो में दूध अधिक मात्रा में छोड़ रही है, उनके थनो से बहते दूध से सारा घर आँगन में कीचड़ सा हो गया।
+
+हे ! ऐसे घर में रहने वाली, भगवान् कृष्ण के कैंकर्य धन से धनि ग्वाल की बहन, हम तेरे घर के प्रवेश द्वार पर खड़ी है, ओस की बुँदे हमारे सर पर गिर रही है।
+
+हम भगवान राम,  जिन्होंने  सुन्दर लंका के अधिपति रावण पर क्रोध कर उसे मार दिया, जिनका नाम आनन्ददायक है,उनका  गुण गा रहे हैं ।
+
+हे! सखी ! कुछ बोल नहीं रही हो, कितनी लम्बी निद्रा है तुम्हारी, अब तो उठो,  तिरुवाय्प्पाडि  (गोकुल} के सभी वासी तुम्हारी निद्रा के बारे में जान गये है।
+
+**तेरहवां पाशुर:**
+
+इस पाशुर में आण्डाल उस सखी को जगा रही है, जो स्वयं एकांत में अपने नेत्रों की सुंदरता का बखान करती है।
+
+नेत्र ज्ञान के परिचायक है, इसलिये ऐसे भी कह सकते है की यह सखी एम्पेरुमान (भगवान्) के बारे पूर्ण ज्ञान रखती है।
+
+भगवान् कृष्ण को अरविन्दलोचनन् (कमल सी अँखियों   वाले) नाम से भी सम्बोधित करते है।
+
+सखी स्वयं की अँखियों  की तुलना भगवान कृष्ण के नेत्र से करती हुयी, विश्वास करती है कि  स्वयं कृष्ण उसे ढूंढते हुए यहाँ आयेंगे।        
+
+**पुळ्ळिन् वाय् कीण्डानैप् पोल्ला अरक्कनै  
+  किळ्ळिक् कळैन्दानैक् कीर्त्तिमै पाडिप्पोय्  
+पिळ्ळैगळ् एल्लारुम् पावैक्कळम् पुक्कार्  
+  वेळ्ळि एळुन्दु वियाळम् उऱन्गिऱ्ऱु  
+पुळ्ळुम् सिलम्बिन काण् पोदरिक्कण्णिनाय्  
+  कुळ्ळक् कुळिरक् कुडैन्दु नीरडादे  
+पळ्ळिक् किडत्तियो? पावाय् नी नन्नाळाल्  
+  कळ्ळम् तविर्न्दु कलन्दु एलोर् एम्बावाय्**
+
+व्रत धारिणी सभी सखियाँ, व्रत के लिये निश्चित स्थान पर पहुँच गयी है।
+
+सभी सखियाँ सारस के स्वरुप में आये बकासुर का वध करने वाले भगवान कृष्ण और सभी को कष्ट देने वाले रावण का नाश करने वाले भगवान् श्रीरामजी का गुणानुवाद कर रही है।
+
+आकाश मंडल में शुक्र ग्रह उदित हुये है, और बृहस्पति अस्त हो गये है। पंछी सब विभिन्न दिशाओं में दाना चुगने निकल गये।
+
+हे! बिल्ली और हरिणी जैसे आँखों वाली, प्राकृतिक स्त्रीत्व की धनी!  क्या आज के इस शुभ  दिवस पर भी, हमारे साथ शीतल जल में स्नान न कर, हमारे साथ भगवद गुणानुवाद न कर, अकेली  अपनी शैया पर भ्रम में भगवान् सुख भोगती रहोगी ?
+
+**चौदहवाँ पाशुर**
+
+इस पाशुर में देवी उस सखी को जगा रही है, जिसने सभी सखियों को इस व्रत अनुष्ठान के लिये जगाने की जिम्मेदारी ली थी, पर स्वयं अभी अपने घर में निद्रा ले रही है।
+
+**उन्गळ् पुळैक्कडैत् तोट्टत्तु वावियुळ्  
+  सेन्गळुनीर् वाय् नेगिळ्न्दु आम्बल् वाय् कूम्बिन काण्  
+सेन्गल् पोडिक्कूऱै वेण् पल् तवत्तवर्  
+  तन्गळ् तिरुक्कोयिल् सन्गिडुवान् पोदन्दार्  
+एन्गळै मुन्नम् एळुप्पुवान् वाय् पेसुम्  
+  नन्गाय् एळुन्दिराय् नाणादाय् नावुडैयाय्  
+सन्गोडु चक्करम् एन्दुम् तडक्कैयन्  
+  पन्गयक् कण्णानैप् पाडु एलोर् एम्बावाय्**
+
+ओह ! वह जो सभी प्रकार से पूर्ण है, वह जिसने प्रातः सभी को निद्रा से जगाने की जिम्मेदारी ली है,वह जो निसंकोच है, वह जो सुन्दर बातें बतियाती है।
+
+अपने घर के पिछवाड़े के तालाब में प्रातः की सुचना देते नीलकमल मुरझा गये है, लाल कमल दल खिल रहे है, सन्यासी काषाय वस्त्र धारण किये, जिनके मुख की धवल दन्त पंक्ति दृष्टिगोचर हो रही है, मंदिर की तरफ प्रस्थान कर रहे है, मंदिर के किवाड़ खुलने के प्रतिक में शंखनाद कर रहे है।
+
+उठो ! कमलनयन सा नेत्रों में मंद लालिमा लिये, अपने दोनों दिव्य हस्तों में दिव्य शंख  चक्र धारण किये भगवान् के गुणानुवाद करो ।
+
+**पन्द्रहवाँ पाशुर**
+
+इस पाशुर में देवी आण्डाल ऐसी सखी को जगा रही है, जो आण्डाल और उनकी सखियों को आते हुये निहारने के लिये उत्सुक है।
+
+**एल्ले इळम् किळिये इन्नम् उऱन्गुदियो  
+  चिल्लेन्ऱु अळियेन्मिन् नन्गैमीर् पोदर्गिन्ऱेन्  
+वल्लै उन् कट्टुरैगळ् पण्डे उन् वाय् अऱिदुम्  
+  वल्लीर्गळ् नीन्गळे नानेदान् आयिडुग  
+ओल्लै नी पोदाय् उनक्कु एन्न वेऱु उडैयै  
+  एल्लारुम् पोन्दारो पोन्दार् पोन्दु एण्णिक्कोळ्  
+वल् आनै कोन्ऱानै माऱ्ऱारै माऱ्ऱु अळिक्क  
+  वल्लानै मायनैप् पाडु एलोर् एम्बावाय्
+
+(इस पाशुर का अर्थ, देवी अपनी सखियों के संग जगाने आयी एक सखी के द्वार पर खड़ी,  बाहर** खड़ी सखियों और भीतर की सखी के मध्य वार्तालाप के अनुरूप दिया है।)
+
+** बाहर खड़ी सखी :** हे ! युवा तोते जैसी नवयौवना, मधुर वार्तालाप वाली, हम सब तेरे द्वार पर खड़ी हैं, और तुम निद्रा ले रही हो ?
+
+**अन्दर की सखी :** हे! भगवद प्रेम में परिपूर्ण सखियों, इतने क्रोध में न बोलो, मैं  अभी आ रही हूँ ।
+
+** बाहर  खड़ी सखी** : तुम वार्ता में बहुत चतुर हो, हम सब हम आपके अशिष्ट शब्दों के साथ-साथ आपके मुंह को भी  बहुत पहले से जानते हैं।
+
+।**अन्दर की सखी:** तुम सब भी बहुत होशियार हो,  मैं जो  भी करती  हूं वह गलत होने दो, अब मुझे क्या करना है कहो ?
+
+** बाहर खड़ी सखी:**  जल्दी उठो , क्या तुम्हे नहीं उठने में कुछ विशेष लाभ है.?
+
+**अन्दर की सखी:** क्या वो सब आ गए हैं, जिन्हें आना चाहिए था या  कोई और आना बाकी  है ?
+
+**बाहर खड़ी सखी:** सभी आ गये है , तुम  बाहर  आकर गिन सकती हो।
+
+**अन्दर की सखी:** बाहर आकर क्या करूँ ?
+
+**बाहर  खड़ी सखी:** कुवलयापीड़ हाथी को मारनेवाले, अपने शत्रुओं का बल हरने वाले, अद्भुत गतिविधियां करने वाले भगवान् कृष्ण के गुणानुवाद करेंगे।
+
+अडियेन श्याम सुन्दर रामानुज दास
+
+---
+
+।।श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः।।
+
+तिरुप्पावै
+
+इस सोलहवे पाशुर  में देवी आन्डाळ् नित्यसुरियों के लौकिक प्रतिनिधियों, जैसे क्षेत्रपाल द्वारपाल, आदिशेष आदि… को जगा रही है।
+
+**सोलहवाँ पाशुर:**
+
+इस सोलहवे पाशुर में देवी नन्दगोप के महल और नन्दगोप के कमरे के द्वारपाल को जगा रही है।
+
+**नायगनाय् निन्ऱ नन्दगोपनुडैय  
+  कोयिल् काप्पाने कोडित्तोन्ऱुम् तोरण  
+वायिल् काप्पाने मणिक्कदवम् ताळ् तिऱवाय्  
+  आयर् सिऱुमियरोमुक्कु अऱै पऱै  
+मायन् मणिवण्णन् नेन्नले वाय् नेर्न्दान्  
+  तूयोमाय् वन्दोम् तुयिल् एळप् पाडुवान्  
+वायाल् मुन्नमुन्नम् माऱ्ऱादे अम्मा नी  
+  नेय निलैक्कदवम् नीक्कु एलोर् एम्बावाय्**
+
+हे ! हमारे नायक नन्दगोप के  दिव्य महल की रक्षा करने वाले द्वारपालकों।
+
+हे ! हमारे ध्वज लगे मेहराबों की रक्षा करने वालों, तुम्हे रत्नजड़ित द्वार की कुण्डी खोल देनी चाहिये।
+
+कृष्ण जिनकी दिव्य अद्भुत गतिविधियां है, जिनका रंग नीलमणि जैसा है, उन्होंने कल हमें वचन दिया था की वह नाद करने वाले ढोल हमें देंगे।
+
+हम सभी शुद्ध पवित्र मन से उन्हें जगाने आयी हैं ।
+
+हे मेरे स्वामी! आप जिन्हे कृष्ण से मोह, प्रेम है आपको द्वार खोल देने चाहिये।
+
+**सत्रहवाँ पाशुर:**
+
+सत्रहवें पाशुर में देवी आण्डाळ्  नन्दगोपन्, माँ यशोदा और बलरामजी को जगा रही है।
+
+**अम्बरमे तण्णीरे सोऱे अऱन्जेय्युम्  
+  एम्पेरुमान् नन्दगोपाला एळुन्दिराय्  
+कोम्बनार्क्केल्लाम् कोळुन्दे कुलविळक्के  
+  एम्पेरुमाट्टि यसोदाय् अऱिवुऱाय्  
+अम्बरम् ऊडु अऱुत्तु ओन्गि उलगु अळन्द  
+  उम्बर् कोमाने उऱन्गादु एळुन्दिराय्  
+सेम्बोन् कळल् अडिच् चेल्वा बलदेवा  
+  उम्बियुम् नीयुम् उऱन्गु एलोर् एम्बावाय्\`**
+
+ओह ! वस्त्र अन्न जल दान करने वाले, हे नाथ नन्दगोप उठो, हे ! छरहरे बदन वाली ग्वालकुल की नायिका, हे! ग्वालकुल की दीपस्तम्भ, ओ ! यशोदा पिराट्टी अवगत हो जाइये! हे !आकाशीय गृह तारों के राजा! जिन्होंने  आकाश को चीरते  हुए सारे संसार को मापते हुए  ऊपर उठे ,आपको अब नींद से  जागना चाहिए \| हे लाली लिये स्वर्णिम पायल धारण करने वाले बलराम ! आप दोनों भाइयों को अब उठ जाना चाहिये।
+
+अट्ठारवें , उनीसवें और बीसवें पाशुर में देवी गोदाम्बाजी को यह आभास होता है की, भगवान कृष्ण को जगाने में कहीं कोई कमी रह गयी, उन्हें लगता है की भगवान् कृष्ण को जगाने में उन्हें देवी नप्पिन्नै पिराट्टी का पुरुषकार  लेना चाहिये।
+
+इसलिये इन तीन पाशुरों में देवी आण्डाळ् , नप्पिन्नै पिराट्टी की महानता का उल्लेख करती है।
+
+जैसे नप्पिन्नै पिराट्टी की भगवान् कृष्ण के साथ अंतरंगता, उनके दिव्य चिर यौवन की बात कहती है, कैसे भगवान् के साथ रह आनंद लेती है और उनके गुण जिससे वह भगवान की इतनी प्रिय हो गयी, का बखान करती है।
+
+भगवान को चेतन जीवों पर कृपा करने के लिये बाध्य करने के गुण की भी प्रशंसा करती है।
+
+हमारे पूर्वाचार्य कहते है की पिराट्टी को भूल, सिर्फ भगवान् को प्राप्त करने की इच्छा, शूर्पणखा की इच्छा की तरह है, जो सीताजी को छोड़ उनके सम्मुख ही रामजी को पाने की इच्छा रखती थी।
+
+भगवान् को छोड़, पिराट्टी को पाने की ही इच्छा रखे तो उसकी इच्छा रावण की इच्छा की तरह है, जो भगवान रामजी को छोड़ सीताजी की ही कामना करता था।
+
+**अट्ठारवाँ पाशुर :**
+
+अट्ठारवें पाशुर में , देवी के बहुत जगाने पर भी भगवान निद्रा से नहीं उठे, देवी सोंचती है उसे नप्पिन्नै पिराट्टी की अनुशंसा (पुरुषकार) लेकर सतत प्रयास करते रहना चाहिये ।
+
+ **यह पाशुर भगवद रामानुज स्वामीजी को अति प्रिय था।
+
+उन्दु मद कळिऱ्ऱन् ओडाद तोळ् वलियन्  
+  नन्द गोपालन् मरुमगळे नप्पिन्नाय्  
+गन्दम् कमळुम् कुळली कडै तिऱवाय्  
+  वन्दु एन्गुम् कोळि अळैत्तन काण् मादविप्  
+पन्दल् मेल् पल्गाल् कुयिल् इनन्गळ् कूविन काण्  
+  पन्दार् विरलि उन् मैत्तुनन् पेर् पाड  
+सेन्दामरैक् कैयाल् सीर् आर् वळै ओलिप्प  
+  वन्दु तिऱवाय् मगिळ्न्दु एलोर् एम्बावाय् !**
+
+ओ ! हाथी से बलवान, चौड़े कांधो वाले,  जो युद्ध में कभी पीछे नहीं हटते, ऐसे नन्दगोप की पुत्रवधु।
+
+ओ ! नप्पिन्नै  पिराट्टी, ओ ! सुगन्धित केशों वाली, द्वार खोलो, देखो चहुँ और चिड़ियाँ चहक रही है, कोयल लताओं से घिरे मचान से कुक रही है।
+
+अपने उँगलियों से  पुष्प गेंद से खेलने वाली, अपने लाली लिये कमल के समान, दिव्य सुन्दर हाथों में पहनी चूड़ियों को खनकाते प्रसन्नता से द्वार खोलो । 
+
+**उनीसवाँ पाशुर :**
+
+इस पाशुर में देवी ,कृष्णजी और नप्पिन्नै  पिराट्टी को बारी बारी से जगाने का प्रयत्न कर रही है ।
+
+**कुत्तु विळक्कु एरियक् कोट्टुक्काल् कट्टिल् मेल्  
+  मेत्तेन्ऱ पन्जसयनत्तिन् मेल् एऱि  
+कोत्तु अलर् पून्गुळल् नप्पिन्नै कोन्गैमेल्  
+  वैत्तुक् किडन्द मलर् मार्बा वाय् तिऱवाय्  
+मैत्तडम् कण्णिनाय् नी उन् मणाळनै  
+  एत्तनै पोदुम् तुयिल् एळ ओट्टाय् काण्  
+एत्तनैयेलुम् पिरिवु आऱ्ऱगिल्लायाल्  
+  तत्तुवम् अन्ऱु तगवु एलोर् एम्बावाय्**
+
+ओ ! चिराग से प्रकाशमान अपने कमरे में , हाथी दन्त से बने सुसज्जित पलंग पर,नप्पिन्नै पिराट्टि के संग, जिसके केशपाश सलीके से सुन्दर फूलों से सजे हुये है, के विकसित वक्षस्थल पर सोने वाले ।
+
+हे नाथ ! अपने दिव्य मुख से कुछ तो हम को कहो ।
+
+ओह ! अपनी आँखों को काजल से सजाने वाली, क्या तुम अपने पति को एक पल के लिये भी उठने नहीं दे रही ? क्या तुम उनसे एक पल भी दूर नहीं रह सकती, हमारे नज़दीक आने से उन्हें रोकना आपके स्वभाव और स्वरुप के अनुकूल नहीं लगता है ।
+
+**बीसवाँ पाशुर :**
+
+इस पाशुर में देवी आन्डाळ् नप्पिन्नै पिराट्टि और भगवान् कृष्ण दोनों को जगा रही है ।
+
+नप्पिन्नै पिराट्टि से कहती है कि , तुम्हे हम सबको कृष्ण से मिलाना चाहिये, हमें उनके मिलन के आनंद का अनुभव लेने में सहायक होना चाहिये ।
+
+**मुप्पत्तु मूवर् अमरर्क्कु मुन् सेन्ऱु  
+  कप्पम् तविर्क्कुम् कलिये तुयिल् एळाय्  
+सेप्पम् उडैयाय् तिऱल् उडैयाय् सेऱ्ऱार्क्कु  
+  वेप्पम् कोडुक्कुम् विमला तुयिल् एळाय्  
+सेप्पन्न मेन् मुलै सेव्वाय्च् चिऱु मरुन्गुल्  
+  नप्पिन्नै नन्गाय् तिरुवे तुयिल् एळाय्  
+उक्कमुम् तट्टु ओळियुम् तन्दु उन् मणाळनै  
+  इप्पोदे एम्मै नीराट्टु एलोर् एम्बावाय्**
+
+३३ कोटि देवताओं के कष्ट निवारण का सामर्थ्य रखने वाले हे कृष्ण , उठों !भक्तों की रक्षा करने वाले , शत्रुओं का संहार करने वाले उठो! मुख पर लालिमा लिये, स्वर्ण कान्ति लिये विकसित उरोजों वाली, पतली कमर वाली हे नप्पिन्नै पिराट्टी ! आप तो माता महालक्ष्मी सी लग रही हो, उठिये. आप हमें हमारे व्रत अनुष्ठान के लिये, ताड़पत्र से बने पंखे, दर्पण और आपके स्वामी  कण्णन् आदि प्रदान कर , हमें स्नान करवाइये ।
+
+अडियेन श्याम सुन्दर रामानुज दास
+
+---
+
+।।श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः।।
+
+तिरुप्पावै
+
+**इस पाशुर से देवी यह अनुभव करवा रही है कि , भगवान् कृष्ण के प्रेम में मग्नता के, आनंद का अनुभव प्राप्त करने, नप्पिन्नै  पिराट्टी भी देवी के व्रतनुष्ठान में सम्मिलित हो जाती है ।
+
+इक्कीसवाँ पाशुर :**
+
+इस पाशुर में देवी नन्द गोप के यहाँ, गोप कुल में भगवान् कृष्ण के जन्म का उत्सव मना रही है ।
+
+वेदों के माध्यम से उनकी सर्वोच्चता और उनकी गुणवत्ता को महसूस कर रही है ।
+
+**एऱ्ऱ कलन्गळ् एदिर् पोन्गि मीदळिप्प  
+  माऱ्ऱादे पाल् सोरियुम् वळ्ळल् पेरुम् पसुक्कळ्  
+आऱ्ऱप् पडैत्तान् मगने अऱिवुऱाय्  
+  ऊऱ्ऱम् उडैयाय् पेरियाय् उलगिनिल्  
+तोऱ्ऱमाय् निन्ऱ सुडरे तुयिल् एळाय्  
+  माऱ्ऱार् उनक्कु वलि तोलैन्दु उन् वासल् कण्  
+आऱ्ऱादु वन्दु उन् अडि पणियुमा पोले  
+  पोऱ्ऱि याम् वन्दोम् पुगळ्न्दु एलोर् एम्बावाय्**
+
+उदार प्रवर्ति वाली, सदा लगातार दूध देने में सक्षम, जिससे दुग्ध के भंडारण के लिये रखे , सभी बर्तन दूध से भर भर कर बह जाता है, ऐसी गायें के अपार समूह के धनि, नन्द गोप के सूत अपनी गहरी दिव्य निद्रा से जागो ।
+
+हे ! सर्वोच्च प्रामाणिक वेदों में वर्णित अपार शक्तियों के धनि । 
+
+हे! ,वह जो महान है !  
+
+हे , वह जो वैभवशाली है,
+
+हे! वह जो इस दुनिया में सबके सामने खड़े है ।  
+
+उठो ,  हम सब आपका गुणानुवाद करते, आपके द्वार पहुँच गये हैं  ।
+
+वैसे ही जैसे आपके शत्रु परास्त होने के बाद, और कोई सहारा न देख , आपके दिव्य चरणों की शरण में आ जाते है ।
+
+**बावीसवाँ पाशुर:**
+
+इस पाशुर में आण्डाळ्  भगवान् से कहती है की, मझे और मेरी सखियों को आपके सिवाय और कोई सहारा नहीं है ।
+
+हम आपके सामने विभीषण की तरह ही आयी हैं, जो शरणागत होकर रामजी के पास आया था ।
+
+वह यह भी कहती है की, वह सब सारी इच्छायें का त्याग कर सिर्फ तुमको (कृष्ण) को पाने की ही इच्छा  रखते हैं ।
+
+**अन्गण् मा ग्यालत्तु अरसर् अभिमान  
+  बन्घमाय् वन्दु निन् पळ्ळिक् कट्टिल् कीळे  
+सन्गम् इरुप्पार् पोल् वन्दु तलैप्पेय्दोम्  
+  किण्किणि वाय्च् चेय्द तामरैप् पूप् पोले  
+सेम् कण् सिऱुच् चिऱिदे एम् मेल् विळियावो  
+  तिन्गळुम् आदित्तियनुम् एळुन्दाऱ् पोल्  
+अम् कण् इरण्डुम् कोण्डु एन्गळ् मेल् नोक्कुदियेल्  
+  एन्गळ् मेल् साबम् इळिन्दु एलोर् एम्बावाय्**
+
+हम सुन्दर और विशाल वसुधा के भूभाग पर शासन करने वाले राजाओं की तरह अपना अभिमान त्याग कर आपके छत्र के निचे एकत्र हुये है ।
+
+क्या आप हम पर कृपा कटाक्ष नहीं डालोगे ?  आपके मुख कमल की चमक. झिलमिलाते आभूषणों की तरह है, अर्ध- खिले कमल के फूल के समान  हैं \|
+
+हे ! कमलनयन अपने सूर्य और चंद्र जैसे नेत्रों से हमें देखभर लोगे, तो हमारे सारे दुःख दूर हो जायेंगे ।
+
+**तेवीसवाँ पाशुर:**\`
+
+इस पाशुर में भगवान् कृष्ण, देवी आण्डाळ्  के इतने दिनों के व्रत को देख, उन्हें इतने दिनों तक इंतज़ार करवाने के बाद पूछ रहे है, क्या इच्छायें है?
+
+आण्डाळ कहती है आप अपनी शैया से उठिये, राजदरबार में, राजसी शान से सिंहासन पर विराजमान हो सभी दरबारियों के सम्मुख मेरी इच्छा पूछिये ।
+
+**मारि मलै मुळैन्जिल् मन्निक् किडन्दु उऱन्गुम्  
+  सीरिय सिन्गम् अऱिवुऱ्ऱुत् ती विळित्तु  
+वेरि मयिर् पोन्ग एप्पाडुम् पेर्न्दु उदऱि  
+  मूरि निमिर्न्दु मुळन्गिप् पुऱप्पट्टु  
+प्Oदरुमा पोले नी पूवैप् पूवण्णा  
+  उन् कोयिल् निन्ऱु इन्गने पोन्दु अरुळिक् कोप्पु उडैय  
+सीरिय सिन्गासनत्तु इरुन्दु याम् वन्द  
+  कारियम् आराय्न्दु अरुळ् एलोर् एम्बावाय्**
+
+वह, जिनका रंगरूप नील लोहित रंग सा है, वह, जो वर्षा काल में अपनी गुफा में सो रहे सिंह की मानिंद,  जागने पर, अपनी पैनी आँखों से चहुँ  ओर देखते हुये, अपने शरीर को ऐसे फैलाता है की, उसकी सुगन्धित अयाल चहुँ  ओर फ़ैल जाती है , जो 
+
+दहाड़ते हुये, अपनी शाही चाल से बहार आता है, आप उसी तरह अपनी निद्रा त्याग, बाहर  आपके महल के इस स्थान तक आइये , अपने प्रतिष्ठित सिंहासन पर बिराज, हम पर कृपा बरसाते हुये हमें हमारे यहाँ आने का उद्देश्य पूछिये ।
+
+**चौबीसवाँ पाशुर:**
+
+पेरिया आळ्वार की पालित पुत्री है, इस परिवार का ध्येय ही सदा भगवान का मंगलाशासन रहा है ।
+
+भगवान को सिंह सी चाल से चलते हुये अपने सिंहासन पीठ पर विराजमान देख, देवी और उनकी सखियों ने भगवान का  मंगलाशासन किया ।
+
+यहाँ देवी, सीता पिराट्टी, दंडकारण्य के ऋषि मुनि, पेरिया आळ्वार की तरह आत्मग्लानि  भी महसूस करती है कि  , भगवान् के इतने सुकोमल पाँव है, हमारे कारण उन्हें चलकर आना पड़ा ।
+
+**अन्ऱु इव्वुलगम् अळन्दाय् अडि पोऱ्ऱि  
+  सेन्ऱु अन्गुत् तेन्निलन्गै सेऱ्ऱाय् तिऱल् पोऱ्ऱि  
+पोन्ऱच् चगडम् उदैत्ताय् पुगळ् पोऱ्ऱि  
+  कन्ऱु कुणिला एऱिन्दाय् कळल् पोऱ्ऱि  
+कुन्ऱु कुडैया एडुत्ताय् गुणम् पोऱ्ऱि  
+  वेन्ऱु पगै केडुक्कुम् निन् कैयिल् वेल् पोऱ्ऱि  
+एन्ऱु एन्ऱु उन् सेवगमे एत्तिप् पऱै कोळ्वान्  
+  इन्ऱु याम् वन्दोम् इरन्गु एलोर् एम्बावाय्**
+
+इस पाशुर के द्रविड़ शब्द पोऱ्ऱि (पोररी) का अर्थ “चिरायु हो” होता है, जो मंगलाशासन में कहते है ।
+
+हे! बहुत पहले देवों के लिये अपने चरणों से तीनों लोकों  को नापने वाले, आप चिरायु हो ।
+
+हे! रावण की स्वर्ण लंका में जाकर उसे नष्ट करने वाले, आपका बल सदा बना रहे ।
+
+हे! शकटासुर को लात मारकर मारने वाले .आपका यश सदा बना रहे । 
+
+हे!  धेनुकासुर को उठाकर जंगली बासों में फेंक उसे और जंगल में रहने वाले राक्षस का संहार करने वाले , आपके  चरण सदा  चिरायु  हो । 
+
+हे ! गिरी गोवेर्धन को छत्र की तरह धारण करने वाले, आपमें  शुभ गुण सदा विराजमान रहे ।
+
+हे !  उस चक्रराज का भी मंगल हो, जो आपके हाथ में शोभित है, जो आपके दुश्मनो का नाश करता है ।
+
+देवी  ने कहा हम यहाँ आपके वीरत्व सौम्यत्व करुणा का गुणानुवाद और मंगलाशासन करने आयी हैं , हम पर कृपा करते हुये, आपके कैंकर्य में रत रहने की शक्ति हमें प्रदान करिये ।
+
+**पच्चीसवां पाशुर:**
+
+इस पाशुर में भगवान् पूछते हैं  क्या उन्हें व्रत के लिये कोई वस्तु चाहिये?  वह कहती है आपके मंगलाशासन करने से उनके सारे दुःख कष्ट दूर हो गये, बस सिर्फ कैंकर्य की इच्छा बाकि है ।
+
+**ओरुत्ति मगनाय्प् पिऱन्दु ओर् इरविल्  
+  ओरुत्ति मगनाय् ओळित्तु वळरत्  
+तरिक्किलानागित् तान् तीन्गु निनैन्द  
+  करुत्तैप् पिळैप्पित्तुक् कन्जन् वयिऱ्ऱिल्  
+नेरुप्पेन्न निन्ऱ नेडुमाले उन्नै  
+  अरुत्तित्तु वन्दोम् पऱै तरुदि आगिल्  
+तिरुत्तक्क सेल्वमुम् सेवगमुम् याम् पाडि  
+  वरुत्तमुम् तीर्न्दु मगिळ्न्दु एलोर् एम्बावाय्**
+
+घनघोर अँधेरी रात में देवकी के यहाँ अवतार लेकर, यशोदा के पुत्र बन पलते रहे, पर कंस यह बर्दाश्त न कर ,अपनी दुर्बुद्धि लगाकर आपको मारने के कई यत्न किये । आप उसकी पेट की अग्नि बन, उसके विचार और उसको ही नष्ट कर दिये । हम यहाँ आपके पास अपनी इच्छित वस्तु प्राप्त करने आयी हैं  ।
+
+आप हमारी  प्रार्थना सुन उसे पूर्ण करोगे तब हम आपके लिये, ऐसा मंगलाशासन करेंगी कि , पिराट्टी भी उसे पसंद करेंगी, हम भी आपसे बिछडाव के दुःख से दूर हो जायेंगी ।
+
+**छब्बीसवाँ पाशुर :**
+
+पहले पाशुर में भगवान् के पूछने पर कुछ नहीं होना कहती है, पर इस पाशुर में देवी उन सभी वस्तुओं की मांग करती है, जो उन्हें उनके व्रत में चाहिये थी ।
+
+जैसे भगवान की सेवा में रत पाञ्चजन्य जैसा शंख, जिससे मंगलाशासन का नाद कर सके ।
+
+एक दीपक जिससे भगवान का मुख निहार सके ।
+
+एक ध्वजा जो भगवान की उपस्तिथिति निश्चित करता है ।
+
+एक छत्र जिससे भगवान को धुप, हवा पानी में, इसकी ओट में रह सके ।
+
+हमारे पूर्वाचार्यों ने इन पाशुरों का अनुभव करते कहते है की, देवी ने कृष्णानुभव करने इन सब चीजों की मांग रखी थी ।
+
+**माले मणिवण्णा मार्गळि नीर् आडुवान्  
+  मेलैयार् सेय्वनगळ् वेण्डुवन केट्टियेल्  
+ग्यालत्तै एल्लाम् नडुन्ग मुरल्वन  
+  पाल् अन्न वण्णत्तु उन् पान्चसन्नियमे  
+पोल्वन सन्गन्गळ् पोय्प्पाडु उडैयनवे  
+  सालप् पेरुम् पऱैये पल्लाण्डु इसैप्पारे  
+कोल विळक्के कोडिये विदानमे  
+  आलिन् इलैयाय् अरुळ् एलोर् एम्बावाय्**
+
+हे ! भक्तों के प्रति स्नेह रखने वाले ।
+
+हे ! नील रत्न के समान रंगवाले ।
+
+हे ! प्रलयकाल में वटपत्र पर वटपत्रशायि बन शयन करने वाले ।
+
+अगर आप पूछ रहे है, हमें मार्गशीर्ष माह में व्रत के लिये क्या क्या चाहिये , तो हमें पूर्वजो ने जैसे किये वैसे ही हम करना चाहती है ।
+
+हमें वैसे ही दूधिया श्वेत पाञ्चजन्य जैसे, नाद करनेवाले शंख चाहिये, जिसके नाद से संसार कम्पित हो जाये ।  हमें ऐसे बजाने वाले यन्त्र चाहिये जो बड़े और विशाल हो ।
+
+हमें ऐसे परिकर चाहिये जो तिरुप्पल्लाण्डु गाये ।
+
+हमें दीपक, ध्वजा और छत्र चाहिये ।
+
+**सत्ताइसवें और अट्ठाईसवें पाशुर में देवी यह प्रमाणित करती है की, स्वयं एम्पेरुमान (भगवान) ही एक मात्र उपेय और उपाय है । भगवद कैंकर्य कर उन्हें प्राप्त करना ही एक मात्र लक्ष्य है ।
+
+सत्ताईसवाँ पाशुर :**
+
+आण्डाळ्  इस पाशुर में  एम्पेरुमान (भगवान) के, अनुकूल और प्रतिकूल दोनों ही प्रकार के जीवों को अपनी ओर आकर्षित करने के विशिष्ट गुण बतलाती है ।
+
+कहती है की परम पुरुषार्थ सायुज्य मोक्ष (बिना बिछुड़े सदा भगवान की नित्य सनिद्धि में, उनके कैंकर्य में रहना) की प्राप्ति है ।
+
+**कूडारै वेल्लुम् सीर्क् गोविन्दा उन्दन्नैप्  
+  पाडिप् पऱै कोण्डु याम् पेऱु सम्मानम्  
+नाडु पुगळुम् परिसिनाल् नन्ऱाग  
+  सूडगमे तोळ् वळैये तोडे सेविप्पूवे  
+पाडगमे एन्ऱु अनैय पल् कलनुम् याम् अणिवोम्  
+  आडै उडुप्पोम् अदन् पिन्ने पाल् सोऱु  
+मूड नेय् पेउदु मुळन्गै वळिवार  
+  कूडि इरुन्दु कुळिर्न्दु एलोर् एम्बावाय्**
+
+हे गोविन्द ! न मानने वालों के भी मन को जीत  लेने का आपका यह गुण, आपके ऐसे गुणों के गुणानुवाद से हमें सम्मान मिलता है ।
+
+आपके कैंकर्य से हमें भांति भांति के आभूषण धारण को मिलते है, जैसे कंगन, बाजूबन्द, कुण्डल, कान में ऊपर की तरफ पहना जाने वाला आभूषण , पायल और भी अन्य, जो नप्पिन्नै  पिराट्टी और आप हमें प्रसादित करते है ।
+
+हम सब आप द्वारा प्रसादित वस्त्र धारण कर, हम सभी घी से तर अक्कारवड़ीसल (एक मीठा अन्न जो चांवल, दूध, गुड़ और घी के मिश्रण से बनता है) पायेंगे, जिसे पाते समय घी, हथेलियों से निकल कोहनियों से बहा रहा होता है ।
+
+**अट्ठाईसवाँ पाशुर:**
+
+इस पाशुर में देवी आण्डाळ् अकारणकरुणावरुणालय का जीवात्मा से सम्बन्ध समझा रही है ।
+
+देवी का अन्य उपाय से परे होकर, भगवान् की वृन्दावन की गायों की तरह बिना किसी द्वेष के, सब के उत्त्थान के गुण बतला रही है ।
+
+**कऱवैगळ् पिन् सेन्ऱु कानम् सेर्न्दु उण्बोम्  
+  अऱिवु ओन्ऱुम् इल्लाद आय्क्कुलत्तु उन्दन्नैप्  
+पिऱवि पेऱुन्दनैप् पुण्णियम् याम् उडैयोम्  
+  कुऱै ओन्ऱुम् इल्लाद गोविन्दा उन् तन्नोडु  
+उऱव्Eल् नमक्कु इन्गु ओळिक्क ओळियादु  
+  अऱियाद पिळ्ळगळोम् अन्बिनाल् उन्दन्नैच्  
+चिऱु पेर् अळैत्तनवुम् सीऱि अरुळादे  
+  इऱैवा नी ताराय् पऱै एलोर् एम्बावाय्**
+
+हे सर्व मंगलकारी गोविन्द ! हम गायों के पीछे पीछे वन में जायेंगे,वहाँ उन्हें चराकर, संग संग भोजन पायेंगे ।
+
+हे! भगवान, इस ज्ञान  हीन् गो-कुल में आपका जन्म हमारा सौभाग्य है ।
+
+हमारा आपसे जो रिश्ता है, उसे न तो तुम तोड़ सकते है और न हम।
+
+हमसे नाराज़ मत होना क्योंकि, हमने अपने स्नेह के वश आपको तुच्छ नामों से पुकारा है।
+
+जो हम चाहते हैं हमें प्रसादित कर, हमें अनुग्रहित करें।  
+
+**उन्तीसवाँ पाशुर:**
+
+इस पाशुर में देवी यह कहती है की कैंकर्य वह अपनी ख़ुशी के लिये नहीं बल्कि एम्पेरुमान की ख़ुशी के लिये करना चाहती है।
+
+बतलाती है, कृष्णानुभव की तीव्र इच्छा के चलते ही, बहाने से  इस व्रत को धारण किया है।
+
+**सिऱ्ऱम् सिऱु काले वन्दु उन्नैच् चेवित्तु उन्  
+  पोऱ्ऱामरै अडिये पोऱ्ऱुम् पोरुळ् केळाय्  
+पेऱ्ऱम् मेय्त्तु उण्णुम् कुलत्तिल् पिऱन्दु नी  
+  कुऱ्ऱेवल् एन्गळैक् कोळ्ळामल् पोगादु  
+इऱ्ऱैप् पऱै कोळ्वान् अन्ऱु काण् गोविन्दा  
+  एऱ्ऱैक्कुम् एळेळ् पिऱविक्कुम् उन्दन्नोडु  
+उऱ्ऱोमे आवोम् उनक्के नाम् आट् सेय्वोम्  
+  मऱ्ऱै नम् कामन्गळ् माऱ्ऱु एलोर् एम्बावाय्**
+
+हे गोविन्द ! आप सुनिये, हम सब प्रातः ही, यहाँ आकर आपके वांछनीय स्वर्ण कमल जैसे दिव्य चरणों को नमन कर मंगलाशासन करती हैं । 
+
+गो-कुल में जन्म लेने वाले हे गोविन्द, हमारी गायों को चराकर प्रसाद पाते हो आपको हमारी सेवायें प्राप्त करनी चाहिये।
+
+हम यहाँ वाद्य यंत्र, और ढोल लेने नहीं आयी हैं । 
+
+चाहे कोई भी  जन्म रहा हो, आपका हमारा अनादिकाल से सम्बन्ध है।
+
+हम सिर्फ आपका ही कैंकर्य चाहती  हैं ।
+
+आप यह कदापि न सोंचे, यह सब कुछ हमारी ख़ुशी के लिये कर रही  हैं । 
+
+आप हम पर ऐसी कृपा करें, यह  कैंकर्य केवल आपको प्रसन्न करने के लिये ही है।
+
+**तीसवाँ पाशुर:**
+
+भगवान के इच्छापूर्ति का वचन देने के बाद, देवी गोदा गोकुल की गोपिका का भाव छोड़  स्वयं के लिये यह पाशुर गाती है।
+
+यहाँ देवी आण्डाळ्  कहती है कि जो कोई भी इन पाशुरों का गायन, भाव या अ-भाव में भी करेगा वह, गोदा की तरह भगवान का कैंकर्य प्राप्त करेगा, बिलकुल उसी तरह जैसे गोप बालिकाएं वृन्दावन में कृष्ण के साथ रहती थी।
+
+देवी आण्डाळ् ने श्रीविल्लिपुत्तूर को ही गोकुल/वृन्दावन मान गोपिका भाव से रह रही थी।
+
+पराशर भट्टर (कुरेश स्वामीजी, भगवत रामानुज स्वामीजी के प्रमुख शिष्य के पुत्र)  ने कहा जैसे गाय भूसा भरे अपने मृत बछड़े को देख कर भी दूध दे देती है, वैसे ही यह तीस पाशुर भगवान् को अति प्रिय है इस कारण इन्हे गाने वाले को वही फल प्राप्त होगा जो फल भगवान के प्रिय जनों   को मिलता है। 
+
+देवी आण्डाळ् प्रबंध को समुद्र मंथन की एक घटना का जिक्र करते हुये संपन्न करती है।
+
+ग्वाल बालिकाओं ने भगवान को प्राप्त करना चाहा, भगवत प्राप्ति के लिये पिराट्टी का पुरुषकार अनिवार्य है। भगवान ने समुद्र मंथन, माता महालक्ष्मीजी को समुद्र से बाहर लाकर उन्हें वरने के लिये किये थे।
+
+इस तरह इस घटना को कहते हुये देवी आण्डाळ् अपना प्रबंध सम्पूर्ण करती है।
+
+देवी आण्डाळ् आचार्याभिमान को जतलाते स्वयं को भट्टरपिरान् की पुत्री कह बतलाती है।
+
+**वन्गक् कडल् कडैन्द मादवनै केसवनै  
+  तिन्गळ् तिरु मुगत्तुच् चेळियार् सेन्ऱिऱैन्जि  
+अन्गप् पऱै कोण्ड आऱ्ऱै अणि पुदुवैप्  
+  पैन्गमलत् तण् तेरियल् भट्टर्पिरान् कोदै सोन्न  
+सन्गत् तमिळ्मालै मुप्पदुम् तप्पामे   
+  इन्गु इप्परिसु उरैप्पार् ईरिरण्डु माल् वरैत् तोळ्  
+सेन्गण् तिरुमुगत्तुच् चेल्वत् तिरुमालाल्  
+  एन्गुम् तिरुवरुळ् पेऱ्ऱु इन्बुऱुवर् एम्बावाय्**
+
+सागर मंथन करवाने वाले भगवान् केशवन (एम्पेरुमान) जो इस ब्रह्माण्ड की सर्वोच्च शक्ति है।
+
+चंद्रमुखी सी ग्वालबालायें, विशिष्ट आभूषण धारण कर उन भगवान की पूजा कर , उसका फल  गोकुल में पाती है।
+
+देवी आण्डाळ्,  पेरियाळ्वार की पुत्री, जिनके पास कमल पुष्पों की माला है। श्रीविल्लिपुत्तूर में अवतरित हो, कृपा करते हुये भगवान कृष्ण का अनुभव प्राप्त करती गोपबालिकाओं की कथा कही है।
+
+इन पाशुरों को संगोष्ठियों में, इस तरह गायन से उन भगवान् जिनके विशाल पर्वतों की तरह दिव्य कंधे हैं, लालिमा लिये दिव्य नेत्रों वाला एक दिव्य चेहरा है (आँखों की लालिमा भक्तों के प्रति स्नेह को दर्शाती हैं)  ऐसे लोग हर जगह आनंदित रहेंगे।
+
+अडियेन श्याम सुन्दर रामानुज दास
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+तिरुप्पावै
+
+*नीळा तुङ्ग स्तऩगिरि तडी सुप्तम् उत्पोत्य क्रुष्णम्  
+पारार्त्यम् स्वम् च्रुदि सद सिरस् सित्तम् अत्याबयन्दी* *\|  
+स्वोसिष्टायाम् च्रजिनिगळिदम् याबलात्क्रुत्य पुङ्ग्ते  
+कोदा तस्यै नम इदम् इदम् पूय एवास्तु पूय: \|\|*
+
+श्री नीळा तेवियिऩ् अवदारमाऩ श्री नप्पिऩ्ऩैप् पिराट्टियिऩ् तिरुमुलैत्तडङ्गळागिऱ मलैच्चारलिले सयऩित्तुक् कॊण्डिरुप्पवऩुम्, ताऩ् सूडिक्कळैन्द मालैयाले विलङ्गिडप्पट्टुळ्ळवऩुमाऩ कण्णऩ् ऎम्बॆरुमाऩैत् तिरुप्पळ्ळियुणर्त्ति वेदङ्गळिऩ् इऱुदिप्पगुदियाऩ वेदान्दङ्गळिले तॆळिवागक् काट्टप्पट्टुळ्ळ तऩ्ऩुडैयदाऩ पारदन्द्रियत्तै (ऎम्बॆरुमाऩुक्के आट्पट्टु इरुक्कुम् तऩ्मैयै) अऱिविप्पवळाय्, निर्बन्दमागच् चॆऩ्ऱु अवऩै अऩुबविप्पवळाऩ श्री आण्डाळ् नाच्चियारुक्कु इन्द नमस्कारमाऩदु कालम् उळ्ळवरै आगवेण्डुम्।
+
+* *
+
+*अऩ्ऩवयल्* *पुदुवै* *आण्डाळ्* *अरङ्गऱ्कुप्  
+पऩ्ऩु* *तिरुप्पावै* *पल्बदियम्* *–* *इऩ्ऩिसैयाल्  
+पाडिक्* *कॊडुत्ताळ्* *नऱ्पामालै* *पूमालै  
+सूडिक्* *कॊडुत्ताळैच्* *चॊल्लु*
+
+अऩ्ऩङ्गळ् उलावुम् वयल्गळैयुडैय श्रीविल्लिबुत्तूरिल् अवदरित्त आण्डाळ् नाच्चियार् तिरुप्पावै ऎऩ्ऩुम् प्रबन्दत्तै अरुळिच्चॆय्दु, अदै इऩिय इसैयुडऩ् पाडि श्रीरङ्गनादऩुक्कु अऴगिय पामालैयाग समर्प्पित्ताळ्। पूक्कळाल् आऩ मालैयैयुम् ताऩ् मुदलिल् सूडि पिऩ्बु अन्द ऎम्बॆरुमाऩुक्कु अदै समर्प्पित्ताळ्। अप्पडिप्पट्ट पॆरुमैयै उडैय आण्डाळ् नाच्चियारैप् पाडु।
+
+* *
+
+*सूडिक्कॊडुत्त सुडर्क् कॊडिये! तॊल्बावै  
+पाडियरुळ वल्ल पल्वळैयाय् – नाडि नी  
+वेङ्गडवऱ्कु ऎऩ्ऩै विदियॆऩ्ऱ इम्माऱ्ऱम्  
+नाङ्गडवा वण्णमे नल्गु*
+
+पूक्कळाल् आऩ मालैयैत् ताऩ् सूडिप् पिऩ्बु ऎम्बॆरुमाऩुक्कु समर्प्पित्त ऒळि विडुम् कॊडियैप् पोऩ्ऱवळे! पलगालमाग अऩुष्टिक्कप्पडुम् पावै नोऩ्बैत् तिरुप्पावै मूलमाग अरुळिच्चॆय्द, तिरुक्कैगळिल् वळैयल्गळै अणिन्दिरुप्पवळे! नी मऩ्मदऩैक् कुऱित्तु “ऎऩ्ऩैत् तिरुवेङ्गडमुडैयाऩुक्कु आट्पडुत्त वेण्डुम्” ऎऩ्ऱु कूऱियदै, नाङ्गळ् अवऩिडत्तिले कूऱ वेण्डादबडि नीये ऎङ्गळुक्कु अरुळ्बुरिवायाग।
+
+---
+
+तिरुप्पावै
+
+---
+
+तिरुप्पावै
+
+इऩि, ६आम् पासुरम् मुदल् १५आम् पासुरम् वरै, आण्डाळ् नाच्चियार्, पञ्जलक्षम् कुडुम्बङ्गळैक् कॊण्ड तिरुवाय्प्पाडियिल् इरुक्कुम् कोबिगैगळै ऎऴुप्पुवदैक् काट्टुम् वगैयिल् पत्तु कोबिगैगळै ऎऴुप्पुगिऱाळ्। वेदम् वल्लार्गळाऩ अडियार्गळै ऎऴुप्पुम् क्रमत्तिल् इन्दप् पत्तु पासुरङ्गळ् अमैन्दुळ्ळऩ।
+
+आऱाम् पासुरम्। इदिल् क्रुष्णाऩुबवत्तुक्कु पुदियवळाऩ ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। इवळ् कण्णऩैत् ताऩे अऩुबविप्पदिलेये त्रुप्ति अडैगिऱाळ् – इदु प्रदम पर्व निष्टै – मुदल् निलै। पागवदर्गळुडऩ् कूडि इरुप्पदै उणर्न्दाल्, अदु सरम पर्व निष्टैक्कुक् (इऱुदि निलै) कॊण्डु सॆल्लुम्।
+
+*पुळ्ळुम् सिलम्बिऩ काण् पुळ्* *अरैयऩ् कोयिलिल्  
+   * *  वॆळ्ळै विळि सङ्गिऩ् पेर्* *अरवम् केट्टिलैयो?  
+पिळ्ळाय् ऎऴुन्दिराय् पेय्मुलै नञ्जु उण्डु  
+      कळ्ळच् चगडम् कलक्कु अऴियक् काल् ओच्चि  
+वॆळ्ळत्तु अरविल् तुयिल् अमर्न्द वित्तिऩै  
+      उळ्ळत्तुक् कॊण्डु मुऩिवर्गळुम् योगिगळुम्  
+मॆळ्ळ ऎऴुन्दु अरि ऎऩ्ऱ पेर्* *अरवम्  
+      उळ्ळम् पुगुन्दु कुळिर्न्दु एलोर् ऎम्बावाय्*
+
+पऱवैगळुम् कूविक्कॊण्डु सॆल्गिऩ्ऱऩ पार्! पऱवैगळुक्कु राजावाऩ करुडाऴ्वारिऩ् तलैवऩाऩ ऎम्बॆरुमाऩिऩ् कोयिलिल्, वॆण्मैयाऩदुम् मऱ्ऱवर्गळै अऴैप्पदुमाऩ सङ्गत्तिऩुडैय पॆरिय ऒलियैक् केट्कविल्लैयो? सिऱु पॆण्णे (पुदियवळे)! ऎऴुन्दिरु! ताय् वडिविल् वन्द पूदऩै ऎऩ्ऩुम् पेयिऩ् मुलैयिल् इरुन्द विषत्तैयुम् अवळ् उयिरैयुम् उण्डु, वञ्जऩै पॊरुन्दिय सगडासुरऩै कट्टुक् कुलैयुम्बडि तिरुवडिगळै नीट्टि, तिरुप्पाऱ्कडलिल् आदिसेषऩागिय पडुक्कैयिल् सयऩित्तरुळिय, इन्द उलगत्तुक्के कारणमाऩ ऎम्बॆरुमाऩै, त्याऩम् सॆय्युम् मुऩिवर्गळुम्, कैङ्गर्यम् सॆय्युम् योगिगळुम् ह्रुदयत्तिले अन्द ऎम्बॆरुमाऩै त्याऩित्तु, ह्रुदयत्तिल् इरुक्कुम् ऎम्बॆरुमाऩुक्कु च्रमम् कॊडुक्कामल् मॆदुवाग ऎऴुन्दिरुन्दु, “हरि: हरि:” ऎऩ्ऱु ऎऴुप्पुम् पॆरिय ऒलि ऎङ्गळुडैय नॆञ्जिल् पुगुन्दु, ऎङ्गळ् नॆञ्जम् कुळिर्न्ददु।
+
+एऴाम् पासुरम्। इदिल् क्रुष्णाऩुबवत्तिल् तेर्न्दवळाऩ ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। इवळो आण्डाळ् मऱ्ऱुम् तोऴिगळिऩ् इऩिय कुरलैक् केट्पदऱ्काग उळ्ळे कात्तिरुक्किऱाळ्।
+
+*कीसु कीसु ऎऩ्ऱु ऎङ्गुम् आऩैच्चात्तऩ् कलन्दु  
+      पेसिऩ पेच्चु* *अरवम् केट्टिलैयो?* *पेय्प् पॆण्णे  
+कासुम् पिऱप्पुम् कलगलप्पक् कैबेर्त्तु  
+      वास नऱुङ्गुऴल् आय्च्चियर् मत्तिऩाल्  
+ओसै पडुत्त तयिर्* *अरवम् केट्टिलैयो?  
+      नायगप् पॆण्बिळ्ळाय् नारायणऩ्* *मूर्त्ति  
+केसवऩैप् पाडवुम् नी केट्टे किडत्तियो?  
+     तेसम् उडैयाय् तिऱ* *एलोर् ऎम्बावाय्*
+
+(क्रुष्ण पक्ति इरुन्दुम् अदै उणरामल् इरुक्कुम्) अऱिविलिये! ऎल्ला तिसैगळिलुम् परत्वाज पक्षियिऩ् कीसु कीसु ऎऩ्ऱु कलन्दु पेसिय पेच्चिऩ् ऒलियैक् केट्कविल्लैयो? वासऩै मिगुन्द अऴगिय कून्दलै उडैय इडैच्चिगळुडैय अच्चुत्तालि मुळैत्तालि पोऩ्ऱ आबरणङ्गळ् कल कल ऎऩ्ऱु ओसै एऱ्पडुम्बडि कैगळै असैत्तु मत्तिऩाले ओसै एऱ्पडुत्तिय तयिरिऩ् ओसैयै नी केट्कविल्लैयो? कोबिगैगळुक्कुत् तलैवियाय् इरुप्पवळे! नारायणऩिऩ् अवदारमाऩ कण्णऩै नाङ्गळ् पाडवुम्, इप्पडिये नी किडक्कलामो? ऒळि पडैत्तवळे! कदवैत् तिऱ।
+
+ऎट्टाम् पासुरम्। इदिल् कण्णऩाल् मिगवुम् विरुम्बप्पडुवळुम् अदऩाल्  मिगुन्द पॆरुमैयै उडैयवळुमाऩ ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्।
+
+*कीऴ्वाऩम् वॆळ्ळॆऩ्ऱु ऎरुमै सिऱु वीडु  
+      मेय्वाऩ् परन्दऩ काण् मिक्कु उळ्ळ पिळ्ळैगळुम्  
+पोवाऩ् पोगिऩ्ऱारैप् पोगामल् कात्तु उऩ्ऩैक्  
+      कूवुवाऩ् वन्दु निऩ्ऱोम् कोदुगलम् उडैय  
+पावाय् ऎऴुन्दिराय् पाडिप् पऱै कॊण्डु  
+      मा वाय् पिळन्दाऩै मल्लरै माट्टिय  
+तेवादि तेवऩैच् चॆऩ्ऱु नाम् सेवित्ताल्  
+  आवा ऎऩ्ऱु आराय्न्दु अरुळ्* *एलोर् ऎम्बावाय्*
+
+क्रुष्णऩाल् विरुम्बप्पडुम् पॆण्णे! किऴक्कुत् तिक्किल् आगासम् वॆळुत्तदु। ऎरुमैगळ् मेय्गैक्काग, सिऱिदुनेरम् वॆळियिल् विडप्पट्टु, उलाविऩ। नीराडप् पोवदैये प्रयोजऩमागक् कॊण्डु पोगुम् मऱ्ऱ पॆण्गळ् अऩैवरैयुम् पोगामल् तडुत्तु, उऩ्ऩै अऴैप्पदऱ्काग, उऩ् इल्लत्तु वासलिल् वन्दु निऩ्ऱुळ्ळोम्। ऎऴुन्दिरु! कुदिरै वडिविल् वन्दु केसि ऎऩ्ऩुम् असुरऩिऩ् वायैप् पिळन्दवऩुम्, कंसऩिऩ् विल् विऴाविल् मल्लर्गळैक् कॊऩ्ऱवऩुम् नित्यसूरिगळिऩ् तलैवऩुमाऩ  कण्णऩै नाम् सॆऩ्ऱु वणङ्गिऩाल्, अवऩ् नम् कुऱैगळै आराय्न्दु, मिगवुम् वेगमाग नमक्कु अरुळ् सॆय्वाऩ्।
+
+ऒऩ्बदाम् पासुरम्। इदिल् ऎम्बॆरुमाऩे उबायम् ऎऩ्ऱ विच्वासत्तुडऩ्, ऎम्बॆरुमाऩुडऩ् सेर्न्दु पल रसङ्गळै अऩुबविक्कुम् ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। इवळ् सीदाप् पिराट्टि हऩुमाऩिडम् “श्रीरामऩे वन्दु ऎऩ्ऩैक् काप्पार्” ऎऩ्ऱु उऱुदियुडऩ् इरुन्ददैप् पोले इरुप्पवळ्।
+
+*तूमणि माडत्तुच् चुऱ्ऱुम् विळक्कु ऎरियत्  
+      तूमम् कमऴत् तुयिल्* *अणै* *मेल् कण्वळरुम्  
+मामाऩ् मगळे मणिक् कदवम् ताळ् तिऱवाय्  
+      मामीर् अवळै ऎऴुप्पीरो?* *उऩ् मगळ् ताऩ्  
+ऊमैयो?* *अऩ्ऱिच् चॆविडो?* *अऩन्दलो?  
+      एमप् पॆरुन्दुयिल् मन्दिरप् पट्टाळो?  
+मा मायऩ् मादवऩ् वैगुन्दऩ् ऎऩ्ऱु ऎऩ्ऱु  
+      नामम् पलवुम् नविऩ्ऱु एलोर् ऎम्बावाय्*
+
+इयऱ्कैयिले तोषम् इल्लाद रत्ऩङ्गळाल् इऴैक्कप्पट्ट माळिगैयिल्, सुऱ्ऱिलुम् मङ्गळ विळक्कुगळ् ऒळिविड, वासऩै मिक्क पुगै मणम् वीस, सौगरियमाऩ पडुक्कैयिऩ् मेल् तुयिल्बवळाऩ मामऩ् मगळे! माणिक्कक् कदवुगळिऩ् ताळ्गळैत् तिऱन्दु विडु। मामिये! नीङ्गळ् उङ्गळ् मगळैत् तुयिलॆऴुप्पुङ्गळ्। उङ्गळ् मगळ् वाय् पेसाद ऊमैया? अल्लदु कादु केळाद सॆविडिया? अल्लदु कळैप्पाग इरुक्किऱाळा? कावलिल् वैक्कप्पट्टाळा? नॆडुनेरम् तूङ्गुम्बडि मन्द्रत्ताल् कट्टप्पट्टाळा? नाङ्गळ् मामायऩ् (आच्चर्यमाऩ सॆयल्गळ उडैयवऩ्), मादवऩ् (लक्ष्मीबदि), वैगुन्दऩ् (श्रीवैगुण्डनादऩ्) ऎऩ्ऱु ऎम्बॆरुमाऩिऩ् तिरुनामङ्गळ् पलवऱ्ऱैच् चॊल्लिविट्टोम्। इरुन्दुम् अवळ् ऎऴविल्लैये!
+
+पत्ताम् पासुरम्। इदिल् कण्णऩुक्कुप् पिरियमाऩ ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। इवळ् ऎम्बॆरुमाऩे उबायम् ऎऩ्बदिल् उऱुदियुळ्ळ सित्त सादऩ निष्टै, इदऩाल् अवऩाल् मिगवुम् विरुम्बप्पडुबवळ्।
+
+*नोऱ्ऱुच् चुवर्क्कम् पुगुगिऩ्ऱ अम्मऩाय्  
+ * *    माऱ्ऱमुम् तारारो वासल् तिऱवादार्?  
+नाऱ्ऱत् तुऴाय् मुडि नारायणऩ् नम्माल्  
+      पोऱ्ऱप् पऱै तरुम् पुण्णियऩाल् पण्डु ऒरुनाळ्  
+कूऱ्ऱत्तिऩ् वाय्वीऴ्न्द कुम्बगरणऩुम्  
+      तोऱ्ऱुम् उऩक्के पॆरुन्दुयिल्दाऩ् तन्दाऩो?  
+आऱ्ऱ अऩन्दल् उडैयाय् अरुङ्गलमे  
+      तेऱ्ऱमाय् वन्दु तिऱ* *एलोर् ऎम्बावाय्*
+
+नोऩ्बु नोऱ्ऱु स्वर्गत्तै इडैविडामल् अऩुबविक्कुम् पॆण्णे! कदवैत्ताऩ् तिऱक्कविल्लै, उळ्ळिरुन्दु ऒरु पदिल् वार्त्तैयावदु पेस माट्टार्गळो? नऱुमणम् वीसुम् तिरुत्तुऴाय् मालैयै तऩ् किरीडत्तिले सूडियुळ्ळवऩुम्, नारायणऩ् ऎऩ्ऱ तिरुनामत्तै उडैयवऩुम्, नम्माल् पल्लाण्डु पाडप्पट्टु नमक्कुक् कैङ्गर्यत्तैक् कॊडुप्पवऩुमाऩ् ऎम्बॆरुमाऩाले मुऱ्कालत्तिल् यमऩ् वायिल् विऴुन्द (मरणम् अडैन्द) कुम्बगर्णऩुम् उऩ्ऩिडत्तिल् तोऱ्ऱु तऩ्ऩुडैय पॆरुन्दूक्कत्तै उऩक्कुक् कॊडुत्ताऩो? अऴगिय उऱक्कत्तै उडैयवळे! किडैत्तऱ्करिय आबरणम् पोऩ्ऱवळे! तॆळिन्दु वन्दु कदवैत् तिऱ।
+
+पदिऩोऱाम् पासुरम्। इदिल् कण्णऩैप् पोले व्रुन्दावऩत्तिलेये मिगवुम् विरुम्बप्पडुम् ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। इप्पासुरत्तिल् वर्णाच्रम तर्मङ्गळ् मुऱैयागक् कडैबिडिक्कप्पड वेण्डिय अवच्यम् काट्टप्पट्टुळ्ळदु।
+
+*कऱ्ऱुक् कऱवैक् कणङ्गळ् पल कऱन्दु  
+      सॆऱ्ऱार् तिऱल् अऴियच् चॆऩ्ऱु सॆरुच् चॆय्युम्  
+कुऱ्ऱम् ऒऩ्ऱु इल्लाद कोवलर्दम् पॊऱ्कॊडिये  
+ * *    पुऱ्ऱरवु* *अल्गुल् पुऩमयिले पोदराय्  
+सुऱ्ऱत्तुत् तोऴिमार् ऎल्लारुम् वन्दु निऩ्  
+      मुऱ्ऱम् पुगुन्दु मुगिल्वण्णऩ् पेर् पाडच्  
+चिऱ्ऱादे पेसादे सॆल्वप् पॆण्डाट्टि नी  
+      ऎऱ्ऱुक्कु उऱङ्गुम् पॊरुळ्?* *एलोर् ऎम्बावाय्*
+
+इळमै माऱाद पसुक्कळिऩ् पल कूट्टङ्गळैयुम् कऱप्पवर्गळाय्, ऎदिर्प्पवर्गळुडैय पलम् अऴियुम्बडि अवर्गळिडत्तुक्के पोय् पोर् पुरिबवर्गळाय् कुऱ्ऱमऱ्ऱवर्गळाऩ इडैयर्गळुडैय कुलत्तिल् पिऱन्द पॊऱ्कॊडियैप् पोऩ्ऱवळे! पुऱ्ऱिल् इरुक्कुम् पाम्बिऩ् पडम्बोले विरिन्दिरुक्कुम् इडै प्रदेसत्तै उडैयवळाय्, तऩ् निलत्तिले इरुक्कुम् मयिल् पोऩ्ऱवळे! वॆळिये पुऱप्पट्टु वा। उऩक्कु उऱविऩर्गळाऩ तोऴिगळ् ऎल्लोरुम् वन्दु उऩ् माळिगैयिऩ् मुऱ्ऱत्तिले पुगुन्दु नील मेग वण्णऩाऩ कण्णऩ् ऎम्बॆरुमाऩुडैय तिरुनामङ्गळैप् पाडियुम् ऎङ्गळ् अऩ्बुक्कुप् पात्तिरमाऩ नी असैयामलुम् पेसामलुम् उऱङ्गुवदु ऎदऱ्कागववो?
+
+पऩ्ऩिरण्डाम् पासुरम्। इदिल् कण्णऩ् ऎम्बॆरुमाऩुक्कु नॆरुङ्गिय तोऴऩुम् वर्णाच्रम तर्मङ्गळै अऩुष्टिक्काद ऒरु इडैयऩुमाऩ ऒरुवऩिऩ् तङ्गैयाऩ ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। ऒरुवऩ् ऎम्बॆरुमाऩुक्के ऎप्पॊऴुदुम् अऩ्बुडऩ् कैङ्गर्यम् सॆय्दु कॊण्डिरुन्दाल् अवऩुक्कु वर्णाच्रम तर्मङ्गळ् मुक्यमऩ्ऱु। आऩाल् ऎप्पॊऴुदु कैङ्गर्यत्तै मुडित्तुत् तऩ् सॆयल्गळै आरम्बिक्किऱाऩो अप्पॊऴुदु अवऩुक्कु मीण्डुम् वर्णाच्रम तर्मङ्गळ् मुक्यत्तुवम् पॆऱुम्।
+
+*कऩैत्तु इळङ्गऱ्ऱु* *ऎरुमै कऩ्ऱुक्कु इरङ्गि  
+      निऩैत्तु मुलै वऴिये निऩ्ऱु पाल् सोर  
+नऩैत्तु इल्लम् सेऱु आक्कुम् नऱ्सॆल्वऩ् तङ्गाय्  
+ * *    पऩित् तलै वीऴ निऩ् वासल् कडै पऱ्ऱि  
+सिऩत्तिऩाल् तॆऩ् इलङ्गैक् कोमाऩैच् चॆऱ्ऱ  
+      मऩत्तुक्कु इऩियाऩैप् पाडवुम् नी वाय् तिऱवाय्  
+इऩित् ताऩ् ऎऴुन्दिराय् ईदु ऎऩ्ऩ पेर् उऱक्कम्  
+  अऩैत्तु इल्लत्तारुम् अऱिन्दु* *एलोर् ऎम्बावाय्*
+
+इळङ्गऩ्ऱुगळै उडैय ऎरुमैगळाऩवै कदऱिक्कॊण्डु तम् कऩ्ऱुगळिडम् इरक्कम् कॊण्डु अक्कऩ्ऱुगळै निऩैत्तु तम् मुलैगळिल् पालैप् पॆरुक्क, अदऩाले वीडु मुदुवदुम् ईरमागि सेऱाक्कुम्बडि इरुक्कक्कूडिय, क्रुष्ण कैङ्गर्यम् ऎऩ्गिऱ उयर्न्द सॆल्वत्तै उडैयवऩिऩ् तङ्गैये! ऎङ्गळ् तलैयिले पऩि पॆय्युम्बडिक्कु उऩ्ऩुडैय् वीट्टिऩ् वासलैप् पिडित्तुक्कॊण्डु, अऴगियदाऩ इलङ्गैक्कुत् तलैवऩाऩ रावणऩै कोबत्ताले कॊऩ्ऱवऩाय्, मऩदुक्कु इऩिमैयैक् कॊडुप्पवऩाऩ रामऩ् ऎम्बॆरुमाऩै नाङ्गळ् पाडियबोदुम् नी पेसविल्लै। इऩियावदु ऎऴुन्दिरु। इदु ऎऩ्ऩ ऒरु पॆरिय उऱक्कम्? तिरुवाय्प्पाडियिल् उळ्ळ अऩैत्तु वीट्टिल् इरुप्पवरुम् उऩ्ऩुडैय तूक्कत्तै अऱिन्दु कॊण्डुविट्टऩर्।
+
+पदिमूऩ्ऱाम् पासुरम्। इदिल् तऩ् कण्गळिऩ् अऴगैत् ताऩे एगान्दत्तिल् रसित्तुक्कॊळ्ळुम् ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्। कण्गळ् पॊदुवाग ञाऩत्तैक् कुऱिक्कुम् ऎऩ्बदाल् इवळ् ऎम्बॆरुमाऩ् विषयत्तिल् पूर्ण ञाऩम् उडैयवळ्। इवळ् कण्णऩ् ताऩे इवळैत् तेडि वरुवाऩ् ऎऩ्ऱु निऩैत्तिरुक्किऱाळ्। कण्णऩ् अरविन्दलोसऩऩ् ऎऩ्ऱु सॊल्लप्पट्टिरुप्पदाल् इवळ् अवऩुक्कुत् तगुदियाऩ कण्णऴगु पडैत्तवळ्।
+
+*पुळ्ळिऩ् वाय् कीण्डाऩैप् पॊल्ला अरक्कऩैक्  
+     किळ्ळिक् कळैन्दाऩैक् कीर्त्तिमै पाडिप् पोय्  
+पिळ्ळैगळ् ऎल्लारुम् पावैक्कळम् पुक्कार्  
+ * *   वॆळ्ळि ऎऴुन्दु वियाऴम् उऱङ्गिऱ्ऱु  
+पुळ्ळुम् सिलम्बिऩ काण् पोदु* *अरिक् कण्णिऩाय्  
+  * *  कुळ्ळक् कुळिरक् कुडैन्दु नीराडादे  
+पळ्ळिक् किडत्तियो?* *पावाय् नी नऩ्ऩाळाल्  
+     कळ्ळम् तविर्न्दु कलन्दु* *एलोर् ऎम्बावाय्*
+
+कॊक्कु वडिविल् वन्द पगासुरऩुडैय वायैक् किऴित्तुक् कॊऩ्ऱवऩुम् तीमैगळुक्कु इरुप्पिडमाऩ रावणऩै विळैयाट्टाग अऴित्तवऩुमाऩ ऎम्बॆरुमाऩुडैय वीरच्चॆयल्गळैप् पाडिक्कॊण्डु सॆऩ्ऱु, ऎल्लाप् पॆण्गळुम् नोऩ्बु नोऱ्कक् कुऱित्त इडत्तुक्कुच् चॆऩ्ऱु पुगुन्दऩर्। सुक्रऩ् मेलॆऴुन्दु, कुरु अस्तमित्तदु। पऱवैगळुम् इरै तेडच् चिदऱिच्चॆल्गिऩ्ऱऩ। पूवैयुम् माऩैयुम् ऒत्त कण्णै उडैयवळे! इयऱ्कैयागवे पॆण्मैयैप् पॆऱ्ऱवळे! नी इन्द नऩ्ऩाळिल् कळ्ळत्तै (ऎम्बॆरुमाऩैत् तऩिये अऩुबविप्पदु) विट्टु, ऎङ्गळोडु सेर्न्दु मिगवुम् कुळिर्न्दिरुक्कुम् नीरिल् नऩ्ऱाग नीराडामल्, पडुक्कैयिल् पडुत्तु उऱङ्गुगिऩ्ऱायो?
+
+पदिऩाऩ्गाम् पासुरम्। इदिल् ताऩ् वन्दु ऎल्लोरैयुम् ऎऴुप्पुवेऩ् ऎऩ्ऱु वाक्कळित्तु अदै मऱन्दु तऩ् वीट्टिलेये पडुत्तिरुक्कुम् ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्।
+
+*उङ्गळ् पुऴैक्कडैत् तोट्टत्तु वावियुळ्  
+      सॆङ्गऴुनीर् वाय् नॆगिऴ्न्दु आम्बल् वाय् कूम्बिऩ काण्  
+सॆङ्गऱ्पॊडिक् कूऱै वॆण्बल् तवत्तवर्  
+      तङ्गळ् तिरुक्कोयिल् सङ्गिडुवाऩ् पोदन्दार्  
+ऎङ्गळै मुऩ्ऩम् ऎऴुप्पुवाऩ् वाय् पेसुम्  
+      नङ्गाय् ऎऴुन्दिराय् नाणादाय् नावुडैयाय्  
+सङ्गॊडु सक्करम् एन्दुम् तडक्कैयऩ्  
+      पङ्गयक् कण्णाऩैप् पाडु* *एलोर् ऎम्बावाय्*
+
+ऎङ्गळै मुऩ्ऩदाग वन्दु ऎऴुप्पुवदाग वायाले सबदम् सॆय्द परिबूर्णैये! वॆट्कमऱ्ऱवळे! नऩ्ऱागप् पेसक् कूडियवळे! उङ्गळ् पुऴैक्कडैयिल् इरुक्कुम् तोट्टत्तिल् इरुक्कुम् कुळत्तिऩुळ् सॆङ्गऴुनीर् पुष्पङ्गळ् मलर्न्दु करुनॆय्दल् पुष्पङ्गळ् कुविन्दुगॊण्डऩ पार्! कावि उडैयै अणिन्दवरुम् वॆळुत्त पऱ्कळैयुम् उडैय तबो वेषत्तै उडैय सन्यासिगळुम् तङ्गळुडैय तॆय्व सन्निदिगळिल्, सङ्गु ऊदुगैक्कागप् पोगिऩ्ऱऩर्। तिरुवाऴियैयुम् तिरुच्चङ्गैयुम् अऴगाग तरिक्कुम् पॆरिय कैगळै उडैयवऩाय्, अऴगिय सॆन्दामरैक् कण्गळै उडैयवऩाऩ सर्वेच्वरऩै पाडुवदऱ्काग ऎऴुन्दिरु।
+
+पदिऩैन्दाम् पासुरम्। इदिल् आण्डाळुम् अवळ् तोऴिगळुम् तऩ् तिरुमाळिगैक्कु वरुवदाऩ अऴगिय काट्चियैक् काण आवलुडऩ् कात्तिरुक्कुम् ऒरु कोबिगैयै ऎऴुप्पुगिऱाळ्।
+
+*ऎल्ले इळङ्गिळिये इऩ्ऩम् उऱङ्गुदियो  
+ * *   सिल् ऎऩ्ऱु अऴैयेऩ्मिऩ् नङ्गैमीर् पोदर्गिऩ्ऱेऩ्  
+वल्लै उऩ् कट्टुरैगळ् पण्डे उऩ् वाय् अऱिदुम्  
+ * *   वल्लीर्गळ् नीङ्गळे नाऩे ताऩ् आयिडुग  
+ऒल्लै नी पोदाय् उऩक्कु ऎऩ्ऩ वेऱु उडैयै?  
+     ऎल्लारुम् पोन्दारो?* *पोन्दार् पोन्दु ऎण्णिक्कॊळ्  
+वल् आऩै कॊऩ्ऱाऩै माऱ्ऱारै माऱ्ऱु अऴिक्क  
+      वल्लाऩै मायऩैप् पाडु* *एलोर् ऎम्बावाय्*
+
+वॆळिये इरुप्पवर्गळ्: इळमै पॊरुन्दिय किळि पोऩ्ऱिरुप्पवळे! ऎऩ्ऩे उऩ् पेच्चिऩ् इऩिमै! इङ्गु ऎल्लोरुम् वन्द पिऩ्बुम्, नी उऱङ्गुगिऱायो?
+
+उळ्ळे इरुप्पवळ्: परिबूर्णैगळाऩ पॆण्गळे! इप्पडिक् कोबत्तुडऩ् अऴैक्कादीर्गळ्। इप्पॊऴुदे पुऱप्पट्टु वरुगिऩ्ऱेऩ्।
+
+वॆळिये इरुप्पवर्गळ्: नी पेच्चिल् सिऱन्दवळ्। उऩ्ऩुडैय कडुंवार्त्तैगळैयुम् उऩ्ऩुडैय वायैयुम् नॆडुङ्गालमागवे नाङ्गळ् अऱिवोम्।
+
+उळ्ळे इरुप्पवळ्: नीङ्गळे पेच्चिल् वल्लवर्गळ्! नाऩ् सॆय्वदे तवऱाग इरुक्कट्टुम्। नाऩ् इप्पॊऴुदु ऎऩ्ऩ सॆय्य वेण्डुम्।
+
+वॆळिये इरुप्पवर्गळ्: नी विरैविल् ऎऴुन्दिरु। उऩक्कु मट्टुम् ऎऩ्ऩ वेऱु ऒरु तऩिप् पलऩा?
+
+उळ्ळे इरुप्पवळ्: वरवेण्डियवर्गळ् ऎल्लोरुम् वन्दायिऱ्ऱा?
+
+वॆळिये इरुप्पवर्गळ्: ऎल्लोरुम् वन्दायिऱ्ऱु। नीये वन्दु ऎण्णिप् पार्त्तुक् कॊळ्।
+
+उळ्ळे इरुप्पवळ्: नाऩ् वॆळियिल् वन्दु ऎऩ्ऩ सॆय्य?
+
+वॆळिये इरुप्पवर्गळ्: वलिय आऩैयैक् कॊऩ्ऱवऩुम्, ऎदिरिगळै वलिमै अऱ्ऱवर्गळागच् चॆय्य वल्लवऩुम् आच्चर्यमाऩ सॆयल्गळैयुम् उडैयवऩाऩ कण्णऩै पाडुवदऱ्काग ऎऴुन्दिरुन्दु वॆळिये वा।
+
+---
+
+तिरुप्पावै
+
+इऩि, १६ मऱ्ऱुम् १७म् पासुरङ्गळिल्, नित्यसूरिगळाऩ क्षेत्र पालगर्गळ्, त्वार पालगर्गळ्, आदिसेषऩ् पोऩ्ऱोर्गळुक्कु इव्वूरिल् प्रदिनिदिगळाय् इरुप्पवर्गळै ऎऴुप्पुगिऱाळ्
+
+पदिऩाऱाम् पासुरम्। इदिल् नन्दगोबऩ् तिरुमाळिगै वायिल् कावलर्गळैयुम्, अवर् अऱैयिऩ् कावलर्गळैयुम् ऎऴुप्पुगिऱाळ्।
+
+*नायगऩाय् निऩ्ऱ नन्दगोबऩुडैय  
+      कोयिल् काप्पाऩे कॊडित् तोऩ्ऱुम् तोरण  
+वायिल् काप्पाऩे मणिक्कदवम् ताळ् तिऱवाय्  
+     * *आयर् सिऱुमियरोमुक्कु अऱै पऱै  
+मायऩ् मणिवण्णऩ् नॆऩ्ऩले वाय्नेर्न्दाऩ्  
+      तूयोमाय् वन्दोम् तुयिलॆऴप् पाडुवाऩ्  
+वायाल् मुऩ्ऩमुऩ्ऩम् माऱ्ऱादे अम्मा नी  
+      नेय निलैक् कदवम् नीक्कु एलोर् ऎम्बावाय्*
+
+ऎङ्गळुक्कु स्वामियाय् इरुक्कुम् नन्दगोबऩुडैय तिरुमाळिगैयैक् काप्पवऩे! कॊडिगळ् इरुक्कुम् तोरण वायिलैक् काप्पवऩे! रत्ऩङ्गळ् पदिक्कप्पट्ट कदविऩुडैय ताळै नीक्कवेण्डुम्। इडैप् पॆण्गळाऩ ऎङ्गळुक्कु आच्चर्यमाऩ सॆयल्गळै उडैयवऩुम् नील रत्ऩम् पोऩ्ऱ तिरुनिऱत्तै उडैयवऩुमाऩ कण्णऩ्, नेऱ्ऱे ऎङ्गळुक्कु ओसैयॆऴुप्पुम् पऱैयैक् कॊडुप्पदाग वाक्कळित्ताऩ्। अवऩैत् तिरुप्पळ्ळि उणर्त्तुवदऱ्काग उळ्ळत् तूय्मैयुडऩ् वन्दुळ्ळोम्। स्वामि! मुदलिल् उङ्गळ् वायाल् मऱुक्कामल्, कण्णऩिडत्तिल् अऩ्बु कॊण्ड इन्दक् कदवै नीङ्गळे तिऱक्कवेण्डुम्।
+
+ 
+
+पदिऩेऴाम् पासुरम्। इदिल् श्री नन्दगोबऩ्, यसोदै मऱ्ऱुम् नम्बिमूत्त पिराऩै (पलरामऩ्) ऎऴुप्पुगिऱाळ्।
+
+*अम्बरमे तण्णीरे सोऱे अऱञ्जॆय्युम्  
+      ऎम्बॆरुमाऩ् नन्दगोबाला ऎऴुन्दिराय्  
+कॊम्बऩार्क्कु ऎल्लाम् कॊऴुन्दे कुल विळक्के  
+ * *    ऎम्बॆरुमाट्टि यसोदाय् अऱिवुऱाय्  
+अम्बरम् ऊडु अऱुत्तु ओङ्गि उलगु अळन्द  
+      उम्बर् कोमाऩे उऱङ्गादु ऎऴुन्दिराय्  
+सॆम्बॊऱ् कऴलडिच् चॆल्वा पलदेवा  
+   * *  उम्बियुम् नीयुम् उऱङ्गु एलोर् ऎम्बावाय्*
+
+वस्त्रत्तैयुम् नीरैयुम् सोऱ्ऱैयुमे तर्मम् सॆय्युम् ऎङ्गळ् स्वामियाऩ नन्दगोबरे! ऎऴुन्दिरुम्। वञ्जिक्कॊम्बु पोऩ्ऱ इडैप्पॆण्गळुक्कॆल्लाम् तलैवियाग इरुप्पवळे! आयर् कुलत्तुक्कु ऒळि विळक्काय् इरुप्पवळे! ऎङ्गळ् तलैवियाऩ यसोदैप्पिराट्टिये! उणर्न्दॆऴुवाय्। वाऩत्तैत् तुळैत्तुक्कॊण्डु उयर्न्दु ऎल्ला उलगङ्गळैयुम् अळन्दरुळिय तेवादि तेवऩे! उऱक्कत्तै विट्टु ऎऴुन्दिरुक्कवेण्डुम्। सिवन्द पॊऩ्ऩाल् सॆय्द वीरक्कऴल्गळै अणिन्द तिरुवडिगळैयुडैय सॆल्वऩे! पलरामऩे! नीयुम् उऩ् तम्बियाऩ कण्णऩुम् तिरुप्पळ्ळि उणर्न्दरुळ वेण्डुम्।
+
+ 
+
+१८, १९ मऱ्ऱुम् २०म् पासुरङ्गळिल् – कण्णऩ् ऎम्बॆरुमाऩै ऎऴुप्पवदऱ्कु इऩ्ऩुम् एदो ऒरु कुऱै उळ्ळदु ऎऩ्ऱु योसित्तु, नप्पिऩ्ऩैप् पिराट्टियिऩ् पुरुषगारम् इल्लै ऎऩ्बदै उणर्न्दु, इम्मूऩ्ऱु पासुरङ्गळिल्, आण्डाळ् नप्पिऩ्ऩैप् पिराट्टियिऩ् पॆरुमै, कण्णऩ् ऎम्बॆरुमाऩुक्कुम् अवळुक्कुम् इरुक्कुम् नॆरुक्कम्, अवळिऩ् ऎल्लैयिल्लाद पोक्यदै, सौगुमार्यम्, अऴगिय उरुवम्, ऎम्बॆरुमाऩुक्कु वल्लबैयाय् इरुक्कुम् कुणम् मेलुम् अवळिऩ् पुरुषगारत्वम् आगियवऱ्ऱैक् कॊण्डाडुगिऱाळ्।पिराट्टियै विट्टु ऎम्बॆरुमाऩै मट्टुम् आसैप्पडुदल् श्रीरामऩै मट्टुम् आसैप्पट्ट सूर्प्पणगैयिऩ् निलै ऎऩ्ऱुम्, ऎम्बॆरुमाऩै विट्टु पिराट्टियै मट्टुम् आसैप्पडुदल् सीदाप् पिराट्टियै मट्टुम् आसैप्पट्ट रावणिऩ् निलै ऎऩ्बर्गळ् नम् पूर्वर्गळ्।
+
+ 
+
+पदिऩॆट्टाम् पासुरम्। ऎप्पडि ऎऴुप्पियुम् ऎम्बॆरुमाऩ् ऎऴुन्दिरुक्कामल् इरुक्क, नप्पिऩ्ऩैप् पिराट्टियैप् पुरुषगारमाग मुऩ्ऩिट्टुक् कॊण्डु ऎऴुप्पिऩाल्, कण्णऩ् ऎम्बॆरुमाऩै ऎऴुप्पलाम् ऎऩ्ऱॆण्णि अव्वाऱे सॆय्गिऱाळ्। इप्पासुरम् ऎम्बॆरुमाऩार् मिगवुम् उगन्द ऒऩ्ऱु।
+
+*उन्दु मद कळिऱ्ऱऩ् ओडाद तोळ्* *वलियऩ्  
+      नन्द कोबालऩ् मरुमगळे नप्पिऩ्ऩाय्  
+कन्दम् कमऴुम् कुऴली कडै तिऱवाय्  
+      वन्दु ऎङ्गुम् कोऴि अऴैत्तऩ काण् मादविप्  
+पन्दल् मेल् पल्गाल् कुयिल्* *इऩङ्गळ् कूविऩ काण्  
+    * * पन्दार् विरलि उऩ् मैत्तुऩऩ् पेर् पाडच्  
+चॆन्दामरैक् कैयाल् सीर् आर् वळै ऒलिप्प  
+      वन्दु तिऱवाय् मगिऴ्न्दु एलोर् ऎम्बावाय्*
+
+मत्त कजत्तैप्पोले पलम् उडैयवराय्, पोरिल् पुऱमुदुगिट्टु ओडवेण्डादबडियाऩ तोळ्वलिमैयै उडैयवराऩ श्री नन्दगोबरुडैय मरुमगळे! नप्पिऩ्ऩैप् पिराट्टिये! नऱुमणम् मिगुन्द कून्दलै उडैयवळे! वायिलैत् तिऱ। कोऴिगळ् ऎल्लाप् पक्कङ्गळिलुम् वन्दु कूवुवदैप् पार्! कुरुक्कत्तिक् कॊडिगळालाऩ पन्दल्मेल् इरुक्कुम् कुयिल् कूट्टङ्गळ् मीण्डुम् मीण्डुम् कूवुवदैप् पार्! पन्दैप् पिडित्तुक्कॊण्डिरुक्कुम् विरल्गळै उडैयवळे! उऩ् नादऩाऩ कण्णऩ् ऎम्बॆरुमाऩुडैय तिरुनामङ्गळै नाङ्गळ् पाडुम्बडियाग, उऩ्ऩुडैय अऴगु पॊरुन्दिय वळैयल्गळ् ऒलिक्कुम्बडि वन्दु, उऩ्ऩुडैय सिवन्द तामरै पोऩ्ऱ तिरुक्कैयाल् मगिऴ्च्चियुडऩ् कदवैत् तिऱ।
+
+ 
+
+पत्तॊऩ्बदाम् पासुरम्। इदिल् कण्णऩैयुम् नप्पिऩ्ऩैप् पिराट्टियैयुम् माऱि माऱि ऎऴुप्पुगिऱाळ्।
+
+*कुत्तु विळक्कु ऎरियक् कोट्टुक्काल् कट्टिल्मेल्  
+      मॆत्तॆऩ्ऱ पञ्जसयऩत्तिऩ् मेल् एऱिक्  
+कॊत्तु अलर् पूङ्गुऴल् नप्पिऩ्ऩै कॊङ्गैमेल्  
+      वैत्तुक् किडन्द मलर् मार्बा वाय्दिऱवाय्  
+मैत् तडङ्गण्णिऩाय् नी उऩ् मणाळऩै  
+      ऎत्तऩै पोदुम् तुयिल् ऎऴ ऒट्टाय् काण्  
+ऎत्तऩैयेलुम् पिरिवु आऱ्ऱगिल्लायाल्  
+      तत्तुवम् अऩ्ऱु तगवु एलोर् ऎम्बावाय्*
+
+निलैविळक्कु ऎरिय, याऩैत् तन्दङ्गळाल् सॆय्यप्पट्ट काल्गळैयुडैय कट्टिलिले मॆत्तॆऩ्ऱ पञ्जिऩालाऩ पडुक्कैयिऩ् मीदु एऱि, कॊत्तुक् कॊत्ताग मलर्न्दिरुक्कुम् पूक्कळै अणिन्द कून्दलैयुडैय नप्पिऩ्ऩैप् पिराट्टियिऩ् तिरुमुलैत्तडङ्गळ् मेले तऩ् अगऩ्ऱ तिरुमार्बै वैत्तुक् कॊण्डु सयऩित्तिरुप्पवऩे! वाय् तिऱन्दु ऒरु वार्त्तै पेसु। मैयाल् अलङ्गरिक्कप्पट्ट अगऩ्ऱ कण्गळै उडैयवळे! नी उऩ्ऩुडैय केळ्वऩाऩ ऎम्बॆरुमाऩै ऒरु कणमुम् तुयिलॆऴ अऩुमदिक्क माट्टेऩ् ऎऩ्गिऱाय्। नी अवऩैविट्टु सिऱिदु नेरमुम् पिरिन्दिरुक्कमाट्टायऩ्ऱो? इप्पडि अवऩै ऎङ्गळिडत्तिल् वरविडामल् तडुप्पदु उऩ् स्वरूबत्तुक्कुम् सेरादु स्वबावत्तुक्कुम् सेरादु।
+
+ 
+
+इरुबदाम् पासुरम्। इदिल् कण्णऩैयुम् नप्पिऩ्ऩैप् पिराट्टियैयुम् सेर्त्तु ऎऴुप्पि नप्पिऩ्ऩैप् पिराट्टियिडम् “नी ऎङ्गळैयुम् अवऩैयुम् नऩ्ऱागच् चेर्त्तु, अऩुबविक्कुम्बडि सॆय्” ऎऩ्ऱु केट्किऱाळ्।
+
+*मुप्पत्तु मूवर् अमरर्क्कु मुऩ् सॆऩ्ऱु  
+      कप्पम् तविर्क्कुम् कलिये तुयिल् ऎऴाय्  
+सॆप्पम् उडैयाय् तिऱल् उडैयाय् सॆऱ्ऱार्क्कु  
+      वॆप्पम् कॊडुक्कुम् विमला तुयिल् ऎऴाय्  
+सॆप्पु अऩ्ऩ मॆऩ् मुलैच् चॆव्वाय्च् चिऱु मरुङ्गुल्  
+      नप्पिऩ्ऩै नङ्गाय् तिरुवे तुयिल् ऎऴाय्  
+उक्कमुम् तट्टॊळियुम् तन्दु उऩ् मणाळऩै  
+      इप्पोदे ऎम्मै नीर् आट्टु* *एलोर् ऎम्बावाय्*
+
+मुप्पत्तु मुक्कोडि तेवर्गळुक्कु इडर्वरुम् मुऩ्ऩमे ऎऴुन्दरुळि अवर्गळुडैय नडुक्कत्तैप् पोक्कवल्ल पलत्तैयुडैय कण्णऩ् ऎम्बॆरुमाऩे! तुयिल् ऎऴु। अडियार्गळै रक्षिप्पदिल् नेर्मै उळ्ळवऩे! रक्षिप्पदऱ्कुत् तेवैयाऩ पलम् उळ्ळवऩे! ऎदिरिगळुक्कुत् तुऩ्बत्तैक् कॊडुक्कक्कूडिय परिसुत्तियै उडैयवऩे! तुयिल् ऎऴु। पॊऱ्कलसम् पोऩ्ऱ म्रुदुवाऩ तिरुमुलैत्तडङ्गळैयुम् सिवन्द वायैयुम् मॆल्लिय इडैयैयुम् उडैय नप्पिऩ्ऩैप् पिराट्टिये! पॆरिय पिराट्टियैप् पोऩ्ऱवळे! तुयिल् ऎऴु। नोऩ्बुक्कुत् तेवैयाऩ तिरुवालवट्टत्तैयुम् कण्णाडियैयुम् ऎङ्गळुक्कुक् कॊडुत्तु उऩक्कु नादऩाऩ कण्णऩैयुम् कॊडुत्तु इप्पोदे, नीये अवऩुडऩ् ऎङ्गळै नीराट्ट वेण्डुम्।
+
+---
+
+तिरुप्पावै
+
+नप्पिऩ्ऩैप् पिराट्टि “ऎम्बॆरुमाऩै अऩुबविप्पदिल् नाऩुम् उङ्गळ् कोष्टियिल् ऒरुत्तिये” ऎऩ्ऱु सॊल्लि आण्डाळ् कोष्टियिल् वन्दु सेर्न्दु कॊळ्गिऱाळ्।
+
+इरुबत्तॊऩ्ऱाम् पासुरम्। इदिल् कण्णऩिऩ् आबिजात्यम् (श्री नन्दगोबऩुक्कु मगऩागप् पिऱन्ददु), परत्वम्, तिडमाऩ वेद सास्त्रत्ताल् अऱियप्पडुम् तऩ्मै मुदलिय कुणङ्गळैक् कॊण्डाडुगिऱाळ्।
+
+एऱ्ऱ कलङ्गळ् ऎदिर् पॊङ्गि मीदु अळिप्प  
+     माऱ्ऱादे पाल् सॊरियुम् वळ्ळल् पॆरुम् पसुक्कळ्  
+आऱ्ऱप् पडैत्ताऩ् मगऩे अऱिवुऱाय्  
+     ऊऱ्ऱम् उडैयाय् पॆरियाय् उलगिऩिल्  
+तोऱ्ऱमाय् निऩ्ऱ सुडरे तुयिल् ऎऴाय्  
+     माऱ्ऱार् उऩक्कु वलि तॊलैन्दु उऩ् वासऱ्कण्  
+आऱ्ऱादु वन्दु उऩ् अडिबणियुमा पोले  
+     पोऱ्ऱि याम् वन्दोम् पुगऴ्न्दु एलोर् ऎम्बावाय्
+
+पालैच् चेगरिक्क वैत्त पात्तिरङ्गळॆल्लाम् ऎदिरे पॊङ्गि मेले वऴियुम्बडियाग इडैविडादु पालैप् पॊऴियुम्बडियाऩ वळ्ळल् तऩ्मैयुडैय पॆरिय पसुक्कळै मिगुदियाग उडैयवराऩ नन्दगोबरिऩ् पिळ्ळैये! तिरुप्पळ्ळि उणर्न्दरुळ वेण्डुम्। उयर्न्द प्रमाणमाऩ वेदत्तिल् सॊल्लप्पडुम् तिण्मैयै उडैयवऩे! पॆरुमैयै उडैयवऩे! इव्वुलगत्तिल् ऎल्लोरुम् पार्क्कुम्बडि निऩ्ऱ ऒळियुरुवाऩवऩे! तुयिल् ऎऴु। उऩ् ऎदिरिगळ् उऩ्ऩिडत्तिल् तङ्गळ् पलत्तै इऴन्दु उऩ् तिरुमाळिगै वासलिल् वेऱु पुगलिल्लादवर्गळाग वन्दु उऩ् तिरुवडिगळै वणङ्गिक् किडप्पदुबोले नाङ्गळुम् उऩ्ऩैत् तुदित्तु, उऩक्कु मङ्गळासासऩम् सॆय्दुगॊण्डु उऩ् वासलै वन्दडैन्दोम्।
+
+ 
+
+इरुबत्तिरण्डाम् पासुरम्। इदिल् ऎम्बॆरुमाऩिडम् तऩक्कुम् तऩ् तोऴिगळुक्कुम् वेऱु पुगलिल्लै ऎऩ्बदैयुम्, विबीषणाऴ्वाऩ् श्रीरामऩिडम् सरणडैय वन्दाप्पोले ताङ्गळ् वन्दुळ्ळदैयुम् अऱिविक्किऱाळ्। मेलुम् ताऩ् ऎल्ला आसैगळैयुम् तुऱन्दुविट्टदैयुम् ऎम्बॆरुमाऩिऩ् अरुळैये वेण्डुवदैयुम् अवऩुक्कु अऱिविक्किऱाळ्।
+
+अङ्गण् मा ञालत्तु अरसर् अबिमाऩ  
+     पङ्गमाय् वन्दु निऩ् पळ्ळिक्कट्टिऱ्कीऴे  
+सङ्गम् इरुप्पार् पोल् वन्दु तलैप्पॆय्दोम्  
+     किङ्गिणिवाय्च् चॆय्द तामरैप् पूप् पोले  
+सॆङ्गण् सिऱुच् चिऱिदे ऎम्मेल् विऴियावो?  
+     तिङ्गळुम् आदित्तियऩुम् ऎऴुन्दाऱ्पोल्  
+अङ्गण् इरण्डुम् कॊण्डु ऎङ्गळ्मेल् नोक्कुदियेल्  
+     ऎङ्गळ् मेल् साबम् इऴिन्दु एलोर् ऎम्बावाय्
+
+अऴगियदाय् इडमुडैत्ताय् पॆरिदाय् इरुक्कुम् पूमियिल् राज्यम् सॆय्युम् अरसर्गळ् तङ्गळुडैय अहङ्गारम् कुलैन्दु वन्दु उऩ् सिम्हासऩत्तिऩ् कीऴे कूट्टमागक् कूडि इरुप्पदैप्पोले नाङ्गळुम् इङ्गे वन्दु सेर्न्दोम्। किङ्गिणियिऩ् (किलुगिलुप्पै) वाय् पोले पादि मलर्न्द तामरैप् पुष्पत्तैप्पोले सिवन्दिरुक्कुम् कण्गळाले सिऱिदु सिऱिदाग ऎङ्गळ्मेल् उऩ् करुणैप् पार्वैयैच् चॆलुत्तमाट्टायो? सूर्यऩुम् सन्द्रऩुम् उदित्ताऱ्पोल् अऴगिय इरण्डु कण्गळालुम् नी ऎङ्गळै कडाक्षित्ताल् ऎङ्गळिडम् उळ्ळ तुऩ्बम् अऴिन्दुविडुम्।
+
+ 
+
+इरुबत्तुमूऩ्ऱाम् पासुरम्। इदिल् कण्णऩ् ऎम्बॆरुमाऩ् आण्डाळै वॆगुगालम् काक्कवैत्तदै ऎण्णि, अवळुक्कु ऎऩ्ऩ वेण्डुम् ऎऩ्ऱु केट्किऱाऩ्। अदऱ्कु अवळ् ऎम्बॆरुमाऩैप् पडुक्कैयै विट्टु ऎऴुन्दु, सिल अडिगळ् नडन्दु, अवऩुडैय सीरिय सिम्हासऩत्तिल् ऎऴुन्दरुळि, सबैयिल् तऩ् विण्णप्पत्तै ऒरु राजावैप् पोले केट्कुमाऱु प्रार्त्तिक्किऱाळ्।
+
+मारि मलै मुऴैञ्जिल् मऩ्ऩिक् किडन्दु उऱङ्गुम्  
+     सीरिय सिङ्गम् अऱिवुऱ्ऱुत् ती विऴित्तु  
+वेरि मयिर् पॊङ्ग ऎप्पाडुम् पेर्न्दु उदऱि  
+     मूरि निमिर्न्दु मुऴङ्गिप् पुऱप्पट्टुप्  
+पोदरुमा पोले नी पूवैप् पूवण्णा उऩ्  
+     कोयिल् निऩ्ऱु इङ्ङऩे पोन्दरुळि कोप्पु उडैय  
+सीरिय सिङ्गासऩत्तु इरुन्दु याम् वन्द  
+     कारियम् आराय्न्दु अरुळ् एलोर् ऎम्बावाय्
+
+कायाम्बूप्पोले कऱुत्त निऱत्तै उडैयवऩे! मऴैक् कालत्तिल् मलैक् कुगैयिल् पॊरुन्दि इरुन्दु तूङ्गुगिऩ्ऱ वीरम् मिगुन्द सिङ्गम् विऴित्तॆऴुन्दु, तीप्पॊऱि पऱक्कुम् तऩ् कण्गळै विऴित्तु, वासऩै मिगुन्द पिडरि मयिर्गळ् ऎऴुम्बडि ऎल्लाप् पक्कङ्गळिलुम् असैत्तु, उडम्बै उदऱि सोम्बल् मुऱित्तु, उडलै नेराक्कि निमिर्त्तु, कर्जऩै सॆय्दु वॆळियिल् पुऱप्पट्टु वरुवदुबोले उऩ्ऩुडैय तिरुमाळिगैयिऩ् उळ्ळिरुन्दु इव्विडत्तिले ऎऴुन्दरुळि अऴगिय अमैप्पुडैय मेऩ्मैबॆऱ्ऱ सिम्हासऩत्तिऩ् मीदु ऎऴुन्दरुळि इरुन्दु नाङ्गळ् वन्द कार्यत्तै विसारित्तु अरुळ वेण्डुम्।
+
+ 
+
+इरुबत्तु नालाम् पासुरम्। अवऩ् अव्वाऱु अमर्न्ददैक् कण्डु अवऩुक्कु मङ्गळासासऩम् सॆय्गिऱाळ्। पॆरियाऴ्वार् तिरुमगळारादलाल्, आण्डाळिऩ् लक्ष्यम् ऎम्बॆरुमाऩुक्कु मङ्गळासासऩम् सॆय्वदे। सीदाप् पिराट्टि, तण्डगारण्यत्तु रुषिगळ्, पॆरियाऴ्वार् पोले आण्डाळुम् अवळ् तोऴिगळुम् ऎम्बॆरुमाऩ् नडैयऴगैक् कण्डदुम् मङ्गळासासऩम् सॆय्दार्गळ्। मेलुम् इप्पडिप्पट्ट म्रुदुवाऩ तिरुवडिगळै उडैय ऎम्बॆरुमाऩै नडक्कवैत्तुविट्टोमे ऎऩ्ऱुम् वरुन्दिऩार्गळ्।
+
+अऩ्ऱु इव्वुलगम् अळन्दाय् अडि पोऱ्ऱि  
+     सॆऩ्ऱु अङ्गुत् तॆऩ्ऩिलङ्गै सॆऱ्ऱाय् तिऱल् पोऱ्ऱि  
+पॊऩ्ऱच् चगडम् उदैत्ताय् पुगऴ् पोऱ्ऱि  
+     कऩ्ऱु कुणिला ऎऱिन्दाय् कऴल् पोऱ्ऱि  
+कुऩ्ऱु कुडैया ऎडुत्ताय् कुणम् पोऱ्ऱि  
+     वॆऩ्ऱु पगै कॆडुक्कुम् निऩ्गैयिल् वेल् पोऱ्ऱि  
+ऎऩ्ऱु ऎऩ्ऱु उऩ् सेवगमे एत्तिप् पऱै कॊळ्वाऩ्  
+     इऩ्ऱु याम् वन्दोम् इरङ्गु एलोर् ऎम्बावाय्
+
+पोऱ्ऱि ऎऩ्बदु पल्लाण्डु वाऴ्ग ऎऩ्ऱु सॊल्वदाग, मङ्गळासासऩत्तैक् कुऱिक्कुम्।
+
+मुऱ्कालत्तिल् तेवर्गळुक्काग इन्द उलगङ्गळै अळन्दरुळियवऩे! उऩ्ऩुडैय तिरुवडिगळ् पोऱ्ऱि। रावणिऩ् इरुप्पिडमाऩ अऴगिय इलङ्गैयैच् चॆऩ्ऱडैन्दु अदै अऴित्तवऩे! उऩ्ऩुडैय पलम् पोऱ्ऱि। वण्डिच् चक्करत्तिल् इरुन्द सगडासुरऩ् अऴियुम्बडि उदैत्तवऩे! उऩ्ऩुडैय पुगऴ् पोऱ्ऱि। कऩ्ऱिऩ् वडिविल् वन्द असुरऩै ऎऱिदडियागक् कॊण्डु ऎऱिन्दु, विळाम्बऴ वडिविल् इरुन्द असुरऩै वीऴ्त्तियवऩे! उऩ्ऩुडैय तिरुवडिगळ् पोऱ्ऱि। कोवर्दऩ मलैयैक् कुडैयागप् पिडित्तवऩे! उऩ्ऩुडैय कल्याण कुणङ्गळ् पोऱ्ऱि। ऎदिरिगळै जयित्तु अन्दप् पगैवर्गळै अऴिक्कुम् उऩ् कैयिल् इरुक्कुम् वेल् पोऱ्ऱि। इप्पडिप् पलमुऱै मङ्गळासासऩम् सॆय्दु कॊण्डु, उऩ्ऩुडैय वीरत्तैये पुगऴ्न्दु, कैङ्गर्यत्तैप् पॆऱ्ऱुक् कॊळ्वदऱ्काग नाङ्गळ् इङ्गे वन्दुळ्ळोम्। नी क्रुबै पण्ण वेण्डुम्।
+
+ 
+
+इरुबत्तञ्जाम् पासुरम्। ऎम्बॆरुमाऩ् अवर्गळिडम् नोऩ्बुक्कु एदावदु तेवैया ऎऩ्ऱु केट्क अवर्गळ् अवऩ् कुणङ्गळुक्कु मङ्गळासासऩम् सॆय्ददाल् अवर्गळ् तुऩ्बङ्गळ् विलगिऩ ऎऩ्ऱुम्, इऩि अवऩुक्कुक् कैङ्गर्यम् सॆय्वदु ऒऩ्ऱे वेण्डुम् ऎऩ्ऱुम् सॊल्गिऱार्गळ्।
+
+ऒरुत्ति मगऩाय्प् पिऱन्दु ओर् इरविल्  
+     ऒरुत्ति मगऩाय् ऒळित्तु वळरत्  
+तरिक्किलाऩ् आगित् ताऩ् तीङ्गु निऩैन्द  
+     करुत्तैप् पिऴैप्पित्तुक् कञ्जऩ् वयिऱ्ऱिल्  
+नॆरुप्पु ऎऩ्ऩ निऩ्ऱ नॆडुमाले उऩ्ऩै  
+     अरुत्तित्तु वन्दोम् पऱै तरुदि यागिल्  
+तिरुत्तक्क सॆल्वमुम् सेवगमुम् याम् पाडि  
+     वरुत्तमुन् दीर्न्दु मगिऴ्न्दु एलोर् ऎम्बावाय्
+
+तेवगिप्पिराट्टियागिऱ ऒप्पऱ्ऱ ऒरुत्तिक्कु मगऩाय् अवदरित्तु, अवदरित्त अन्द ऒप्पऱ्ऱ इरविलेये यसोदैप्पिराट्टियागिऱ ऒप्पऱ्ऱ ऒरुत्तिक्कु मगऩागि ऒळित्तु वळर्न्द कालत्तिल्, अदैप् पॊऱुक्कमाट्टादवऩाऩ कंसऩ् ताऩे उऩ्ऩै अऴिक्क वेण्डुम् ऎऩ्ऩुम् तीमैयै निऩैक्क अवऩुडैय ऎण्णत्तै अवऩोडे पोगुम्बडि सॆय्दु, अवऩुडैय वयिऱ्ऱिल् तीयाग निऩ्ऱ सर्वेच्वरऩे! उऩ्ऩिडत्तिल् ऎङ्गळुक्कु वेण्डियदै प्रार्त्तित्तु इङ्गे वन्दोम्। ऎङ्गळुडैय प्रार्त्तऩैयै नी निऱैवेऱ्ऱिऩायागिल् पिराट्टियुम् विरुम्बुम् उऩ् सॆल्वत्तैयुम् वीरत्तैयुम् नाङ्गळ् पाडि, उऩ्ऩैप् पिरिन्दिरुक्कुम् इन्द तुक्कमुम् नीङ्गि मगिऴ्च्चियडैवोम्।
+
+ 
+
+इरुबत्ताऱाम् पासुरम्। इदिल् नोऩ्बुक्कुत् तेवैयाऩ उबगरणङ्गळ् ऎऩ्ऩ ऎऩ्बदै अवऩुक्कु अऱिविक्किऱाळ्। मुऩ्बु ऎदुवुम् वेण्डाम् ऎऩ्ऱु सॊऩ्ऩवळ्, इप्पॊऴुदु मङ्गळासासऩम् सॆय्वदऱ्कु पाञ्जजन्याऴ्वाऩ् मुदलिय कैङ्गर्यबरर्गळ्, अवऩ् तिरुमुगत्तैत् तॆळिवागक् काण ऒरु विळक्कु, अवऩ् इरुप्पै अऱिविक्कुम् कॊडि, अवऩुक्कु निऴल् कॊडुक्कुम् विदाऩम् पोऩ्ऱवैगळैक् केट्किऱाळ्। नम् आसार्यर्गळ्, आण्डाळ् इवऱ्ऱैत् ताऩ् सॆय्युम् क्रुष्णाऩुबवम् मुऴुमैयागवुम् मुऱैयागवुम् अमैवदऱ्कु इव्वुबगरणङ्गळै वेण्डुगिऱाळ् ऎऩ्ऱु काट्टुगिऩ्ऱऩर्।
+
+माले मणिवण्णा मार्गऴि नीर् आडुवाऩ्  
+     मेलैयार् सॆय्वऩगळ् वेण्डुवऩ केट्टियेल्  
+ञालत्तै ऎल्लाम् नडुङ्ग मुरल्वऩ  
+     पाल् अऩ्ऩ वण्णत्तु उऩ् पाञ्जसऩ्ऩियमे  
+पोल्वऩ सङ्गङ्गळ् पोय्प्पाडु उडैयऩवे  
+     सालप् पॆरुम् पऱैये पल्लाण्डु इसैप्पारे  
+कोल विळक्के कॊडिये विदाऩमे  
+     आलिऩ् इलैयाय् अरुळ् एलोर् ऎम्बावाय्
+
+अडियार्गळिडत्तिल् अऩ्बुडैयवऩे! नील रत्ऩम् पोऩ्ऱ वडिवैयुडैयवऩे! प्रळय कालत्तिल् आलन्दळिरिले तिरुक्कण्वळर्न्दवऩे! इन्द मार्गऴि नीराट्टत्तिऩ् अङ्गङ्गळाग मुऩ्ऩोर्गळ् सॆय्युम् सॆयल्गळुक्कु वेण्डुम् उबगरणङ्गळ् ऎऩ्ऩवॆऩ्ऱु केट्टायागिल्, नाङ्गळ् अवऱ्ऱैच् चॊल्लुगिऱोम्। उलगत्तै ऎल्लाम् नडुङ्गुम्बडि मुऴङ्गक्कूडिय पाल् पोऩ्ऱ वॆण्णिऱत्तिल् उळ्ळ उऩ्ऩुडैय श्रीबाञ्जजन्यम् पोऩ्ऱ सङ्गङ्गळैयुम्, मिगवुम् इडमुडैयऩवाय्, पॆरियदाऩ पऱै वात्तियङ्गळैयुम्, तिरुप्पल्लाण्डु पाडुमवर्गळैयुम्, अऴगिय विळक्कुगळैयुम्, त्वजङ्गळैयुम्, मेऱ्कट्टिगळैयुम् ऎङ्गळुक्कु अळित्तरुळ वेण्डुम्।
+
+ 
+
+२७ मऱ्ऱुम् २८म् पासुरङ्गळिल् ऎम्बॆरुमाऩे प्राप्यमुम् प्राबगमुम् ऎऩ्बदै अऱुदियिडुगिऱाळ्।
+
+इरुबत्तेऴाम् पासुरम्। आण्डाळ् ऎम्बॆरुमाऩ् अऩुगूलर् मऱ्ऱुम् प्रदिगूलर्गळै तऩ्ऩिडम् ईर्त्तुक् कॊळ्वदागिय विसेष कुणत्तै विळक्कुगिऱाळ्। मेलुम् उयर्न्द पुरुषार्त्तम्, ऎम्बॆरुमाऩुडऩ् ऎप्पॊऴुदुम् पिरियामल् इरुन्दु तॊडर्न्दु कैङ्गर्यम् सॆय्वदागिय सायुज्य मोक्षमे ऎऩ्बदै निरूबिक्किऱाळ्।
+
+कूडारै वॆल्लुम् सीर्क् कोविन्दा उऩ्दऩ्ऩैप्  
+     पाडिप् पऱैगॊण्डु याम् पॆऱु सम्माऩम्  
+नाडु पुगऴुम् परिसिऩाल् नऩ्ऱागच्  
+     चूडगमे तोळ्वळैये तोडे सॆविप् पूवे  
+पाडगमे ऎऩ्ऱु अऩैय पल् कलऩुम् याम् अणिवोम्  
+     आडै उडुप्पोम् अदऩ् पिऩ्ऩे पाऱ् सोऱु  
+मूड नॆय् पॆय्दु मुऴङ्गै वऴिवारक्  
+     कूडियिरुन्दु कुळिर्न्दु एलोर् ऎम्बावाय्
+
+तऩ्ऩै अडिबणियादवरै वॆल्लुगिऩ्ऱ कल्याण कुणङ्गळैयुडैय कोविन्दा! उऩ्ऩैप् पाडि, पऱैयैप् पॆऱ्ऱु, नाङ्गळ् मेलुम् अडैयुम् परिसावदु, नाडे पुगऴुम्बडियाग सूडगङ्गळ्, तोळ्वळैगळ्, तोडुगळ्, कर्ण पुष्पङ्गळ्, पाडगङ्गळ् पोऩ्ऱ पलविदमाऩ आबरणङ्गळैयुम् नीयुम् नप्पिऩ्ऩैप् पिराट्टियुम् ऎङ्गळुक्कु अणिविक्क नाङ्गळ् नऩ्ऱाग अणिवोम्। उङ्गळाल् अणिविक्कप्पट्ट आडैगळै उडुत्तुक्कॊळ्वोम्। अदऱ्कुप् पिऱगु अक्कार अडिसिलै मूडुम्बडि नॆय्सेर्त्तु, मुऴङ्गै वऴियाग अन्द नॆय् वऴियुम्बडि ऎल्लोरुम् कूडि इरुन्दु उण्डु कुळिरवेण्डुम्।
+
+ 
+
+इरुबत्तॆट्टाम् पासुरम्। इदिल् ऎम्बॆरुमाऩ् अऩैत्तु आत्माक्कळुडऩ् कॊण्डुळ्ळ निरुबादिग सम्बन्दम्, (आण्डाळागिय) ताऩ् ऎन्द सादऩत्तिलुम् ईडुबड मुडियाद इयलामै, ऎम्बॆरुमाऩिऩ् पॆरुमै, अवऩ् ताऩे यवरैयुम् ऎन्द ऎदिर्बार्प्पुम् इल्लामल् (व्रुन्दावऩत्तिल् पसुक्कळैप् पोले अत्वेषत्तै मट्टुम् कारणमागक् कॊण्डु) उज्जीविप्पिक्कुम् तऩ्मै आगियवैगळै विळक्कुगिऱाळ्।
+
+कऱवैगळ् पिऩ् सॆऩ्ऱु काऩम् सेर्न्दु उण्बोम्  
+     अऱिवु ऒऩ्ऱुम् इल्लाद आय्क् कुलत्तु उऩ्दऩ्ऩैप्  
+पिऱवि पॆऱुन्दऩैप् पुण्णियम् याम् उडैयोम्  
+     कुऱैवु ऒऩ्ऱुम् इल्लाद कोविन्दा उऩ्दऩ्ऩोडु  
+उऱवेल् नमक्कु इङ्गु ऒऴिक्क ऒऴियादु  
+     अऱियाद पिळ्ळैगळोम् अऩ्बिऩाल् उऩ्दऩ्ऩैच्  
+चिऱुबेर् अऴैत्तऩवुम् सीऱियरुळादे  
+     इऱैवा नी ताराय् पऱै एलोर् ऎम्बावाय्
+
+ऒरुविदमाऩ तोषमुम् इल्लाद कोविन्दा! नाङ्गळ् पसुक्कळिऩ् पिऩ्ऩे सॆऩ्ऱु काट्टै अडैन्दु उण्डु तिरिवोम्। सिऱिदुम् ञाऩम् इल्लाद इडैयर् कुलत्तिल् नी वन्दु पिऱक्कुम्बडियाऩ पुण्णियत्तै उडैयवर्गळाय् इरुक्किऱोम्। इऱैवा! उऩ्ऩोडु ऎङ्गळुक्कु इरुक्कुम् उऱवाऩदु उऩ्ऩालुम् ऎङ्गाळालुम् ऒऴिक्कमुडियाददु। ऒऩ्ऱुम् अऱियाद सिऱुबॆण्गळाऩ नाङ्गळ् उऩ् मीदुळ्ळ अऩ्बिऩाले उऩ्ऩैच् चिऱु पॆयरैच् चॊल्लि अऴैत्तदैक् कुऱित्तु ऎङ्गळिडत्तिल् कोबिक्कामल्, नाङ्गळ् विरुम्बुम् पलऩैक् कॊडुत्तरुळ वेण्डुम्।
+
+ 
+
+इरुबत्तॊऩ्बदाम् पासुरम्। इदिल् मिगवुम् मुक्यमाऩ कॊळ्गैयै वॆळियिडुगिऱाळ् – अदावदु, कैङ्गर्यम् नम् आऩन्दत्तुक्कु इल्लै अवऩुडैय आऩन्दत्तुक्कु मट्टुमे। मेलुम् क्रुष्णाऩुबवत्तिल् कॊण्ड मिगप् पॆरिय अवाविऩाल्, इन्द नोऩ्बै अदऱ्कु ऒरु व्याजमाग मेऱ्कॊण्डदैयुम् तॆरिविक्किऱाळ्।
+
+सिऱ्ऱञ्जिऱुगाले वन्दु उऩ्ऩैच् चेवित्तु उऩ्  
+     पॊऱ्ऱामरै अडिये पोऱ्ऱुम् पॊरुळ् केळाय्  
+पॆऱ्ऱम् मेय्त्तु उण्णुम् कुलत्तिल् पिऱन्दु नी  
+     कुऱ्ऱेवल् ऎङ्गळैक् कॊळ्ळामल् पोगादु  
+इऱ्ऱैप् पऱैगॊळ्वाऩ् अऩ्ऱु काण् कोविन्दा  
+     ऎऱ्ऱैक्कुम् एऴ् एऴ् पिऱविक्कुम् उऩ्दऩ्ऩोडु  
+उऱ्ऱोमे आवोम् उऩक्के नाम् आट्चॆय्वोम्  
+     मऱ्ऱै नम् कामङ्गळ् माऱ्ऱु एलोर् ऎम्बावाय्
+
+कोविन्दा! अदिगालैयिले इङ्गु वन्दु उऩ्ऩै वणङ्गि उऩ्ऩुडैय पॊऩ्बोऩ्ऱ विरुम्बत्तगुन्द तिरुवडित्तामरैगळै मङ्गळासासऩम् सॆय्ददऱ्कुप् पलऩ् ऎऩ्ऩ ऎऩ्बदैक् केट्टरुळवेण्डुम्। पसुक्कळै मेय्त्तु उण्णुम् इडैयर् कुलत्तिल् पिऱन्द नी ऎङ्गळिडत्तिल् अन्दरङ्ग कैङ्गर्यत्तैक् कॊळ्ळामल् इरुक्कक् कूडादु। नी इऩ्ऱु कॊडुक्क इरुक्कुम् पऱै ऎऩ्ऩुम् वात्यत्तैप् पॆऱ वन्दवर्गळ् अल्ल नाङ्गळ्। कालम् उळ्ळवरै ऎत्तऩै पिऱवि ऎडुत्तालुम् उऩ्ऩोडु उऱवुडैयवर्गळ् आगवे इरुक्क वेण्डुम्। उऩक्कु मट्टुमे नाङ्गळ् तॊण्डु सॆय्य वेण्डुम्। अप्पडिक् कैङ्गर्यम् सॆय्युम् कालत्तिल् अदु ऎङ्गळुक्कु आऩन्दम् ऎऩ्गिऱ ऎण्णत्तैयुम् पोक्कि अरुळ वेण्डुम् – अदु उऩक्के आऩन्दम् कॊडुक्कुम् सॆयलाग इरुक्कुम्बडि सॆय्दरुळ वेण्डुम्।
+
+ 
+
+मुप्पदाम् पासुरम्। ऎम्बॆरुमाऩ् तऩ् आसैगळैप् पूर्त्ति सॆय्वदागच् चॊल्ल, आण्डाळ् इप्पॊऴुदु कोबिगै पावत्तै विट्टु, ताऩाऩ तऩ्मैयिल् इप्पासुरत्तैप् पाडुगिऱाळ्। अवळ् यारॊरुवर् इन्द मुप्पदु पासुरङ्गळैयुम् कऱ्ऱुक् कॊण्डु पाडुगिऱार्गळो, अवर्गळ् तऩ्ऩैप् पोऩ्ऱ परिसुत्त पावत्तुडऩ् इल्लाविडिऩुम्, तऩक्कुक् किडैत्त अदे कैङ्गर्य प्राप्ति अवर्गळुक्कुम् किडैक्कुम् ऎऩ्ऱु अऱुदियिडुगिऱाळ्। अदावदु – आण्डाळिऩ् करुणैयिऩाल् – कण्णऩ् व्रुन्दावऩत्तिल् इरुन्द कालत्तिल् अवऩिडम् पेरऩ्बु पूण्डु अङ्गिरुन्द कोबिगैगळुक्कुम्, अदे पावत्तै श्रीविल्लिबुत्तूरिल् कॊण्ड आण्डाळुक्कुम्, वेऱु यवरेऩुम् इप्पासुरङ्गळै कऱ्ऱु, पाडुबवर्गळुक्कुम् ऒरे पलऩ् किडैक्कुम्। पट्टर् “वैक्कोलाल् सॆय्यप्पट्ट तोल् कऩ्ऱैक् कण्डुम् ऒरु ताय्प् पसु पाल् कॊडुक्कुमदु पोले, यवरेऩुम् ऎम्बॆरुमाऩुक्कु पिरियमाऩवळाल् पाडप्पट्ट इप्पासुरङ्गळैप् पाडिऩाल्, अवरुक्कुम् अप्पडि ऎम्बॆरुमाऩिऩ् अऩ्बैप् पॆऱ्ऱवर्गळ् पॆऱुम् पलऩ् किडैक्कुम्” ऎऩ्ऱु अरुळिच्चॆय्वार्। आण्डाळ् तिरुप्पाऱ्कडलै ऎम्बॆरुमाऩ् कडैन्द सरित्रत्तैच् चॊल्लि मुडिक्किऱाळ्। एऩॆऩिल्, कोबिगैगळ् ऎम्बॆरुमाऩै अडैय विरुम्बिऩार्गळ्। ऎम्बॆरुमाऩै अडैय पिराट्टियिऩ् पुरुषगारम् तेवै। ऎम्बॆरुमाऩ् पिराट्टियै वॆळिक्कॊणर्न्दु मणम् पुरियवे कडलैक् कडैन्दाऩ्। आगैयाल् आण्डाळुम् इच्चरित्रत्तैप् पाडि प्रबन्दत्तै मुडिक्किऱाळ्। आण्डाळ् आसार्य अबिमाऩ निष्टैयिल् इरुप्पवळ् आगैयाले, तऩ्ऩैप् पट्टर्बिराऩ् कोदै ऎऩ्ऱु काट्टि, प्रबन्दत्तै मुडिक्किऱाळ्।
+
+वङ्गक् कडल् कडैन्द मादवऩैक् केसवऩैत्  
+     तिङ्गळ् तिरुमुगत्तुच् चेयिऴैयार् सॆऩ्ऱु इऱैञ्जि  
+अङ्गप्पऱैगॊण्ड आऱ्ऱै अणि पुदुवैप्  
+     पैङ्गमलत् तण् तॆरियल् पट्टर्बिराऩ् कोदै सॊऩ्ऩ  
+सङ्गत् तमिऴ्मालै मुप्पदुम् तप्पामे  
+     इङ्गु इप् परिसु उरैप्पार् ईरिरण्डु माल् वरैत् तोळ्  
+सॆङ्गण् तिरुमुगत्तुच् चॆल्वत् तिरुमालाल्  
+     ऎङ्गुम् तिरुवरुळ् पॆऱ्ऱु इऩ्बुऱुवर् ऎम्बावाय्
+
+कप्पल्गळै उडैय तिरुप्पाऱ्कडलैक् कडैन्द च्रिय:पदियाऩ केसवऩै, सन्द्रऩैप् पोऩ्ऱ अऴगिय मुगत्तैयुम् सिऱन्द आबरणङ्गळैयुमुडैय इडैच्चिगळ् सॆऩ्ऱु वणङ्गि, अन्दत् तिरुवाय्प्पाडियिले तङ्गळ् पलऩैप् पॆऱ्ऱ सरित्रत्तै, अऴगिय श्रीविल्लिबुत्तूरिल् अवदरित्त, पुदियदाऩ तामरै मलर्गळालाऩ कुळिर्न्द मालैयैयुडैय पॆरियाऴ्वारुडैय तिरुमगाळाऩ आण्डाळ् अरुळिच्चॆय्द, कूट्टम् कूट्टमागच् चेर्न्दु अऩुबविक्क वेण्डिय मुप्पदु पासुरङ्गळाल् आऩ तमिऴ्प् पामालैयैत् तप्पामल् इव्वुलगिल् इन्द मुऱैयिल् सॊल्लक्कूडियवर्गळ्, पॆरिय मलै पोऩ्ऱ तिरुत्तोळ्गळैयुम्, सिवन्द तिरुक्कण्गळैयुडैय तिरुमुगत्तै उडैयवऩुम्, सॆल्वत्तै उडैयवऩुमाऩ तिरुमगळ् केळ्वऩाले ऎल्ला इडत्तिलुम् अरुळैप् पॆऱ्ऱु इऩ्बत्तै अडैवार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+तिरुप्पावै
+
+**पराशर भट्टर् अरुळिच्चॆय्द ;-
+
+  
+नीळातुङ्ग स्तन गिरि तटि सुप्तमुद्बोध्य कृष्णम्  
+पारार्थ्यम् स्वम् श्रुति शत शिर सिध्धम् अध्यापयन्ती  
+स्वोच्छिष्टायाम् स्रजनिगळितम् या बलात्कृत्य भुङ्क्ते  
+गोदातस्यै नम इदमिदम् भूययेवस्तु भूयः ॥**
+
+  
+कृष्णनु नीळादेविय अवतारवाद नप्पिन्नैय कडिदाद गिरियंतह ऎदॆय मेलॆ मलगिरुत्तानॆ.  
+आंडाळ् ताने कट्टिरुव हूमालॆयिंद कण्णनन्नु बंधिसुत्ताळॆ. अवळु मलगिद्द कृष्णनन्नु ऎब्बिसि , अवनिगॆ तन्न पारतंत्र्यद ( कृष्णन मेलिन अवलंबनॆय) बग्गॆ तिळिसुत्ताळॆ. कृष्णन मेलिन अवलंबनॆयन्नु वेदांतगळल्लि (वेदगळ कॊनॆय भाग) तोरिसलागिदॆ.  
+आंडाळ् बलवंतदिंद कृष्णनन्नु हूमालॆयिंद सॆळॆदुकॊंडु आनंदिसुत्ताळॆ. पराशर भट्टरु अंतह आंडाळिगॆ नमस्कारवन्नु माडुत्तारॆ. मत्तु सदा ऎंबॆरुमानर जॊतॆयल्लि आनंददिंद इरलि ऎंदु हारैसुत्तारॆ.  
+  
+**उय्यकॊण्डार् अरुळिच्चॆय्द ;-
+
+  
+अन्नवयल् पुदुवै आण्डाळ् अरङ्गर्कु  
+प्पन्नु तिरुप्पावै प्पल्पदियम्  
+इन्निशैयाल् पाडिकॊडुत्ताळ् नऱ्पामालै  
+पूमालै शूडिकॊडुत्ताळै च्चॊल्लु ॥**  
+
+हंस पक्षिगळिंद आवृत्तवागिद्द श्री विल्लिपुत्तूरिनल्लि आंडाळ् नाच्चियार् ताने कट्टिद हूमालॆयन्नु मॊदलु तनगे मुडिदुकॊंडु नंतर श्री रंगनाथरिगॆ एरिसि , नंतर प्रासबध्धवागि ताने हाडिद तिरुप्पावै ऎंब हाडुगळ मालॆयन्नु श्री रंगनाथरिगॆ अर्पिसुत्ताळॆ. अवळु ई पासुरगळन्नु अत्यंत करुणॆयिंद नमगॆ कॊट्टिद्दाळॆ.  
+  
+
+**शूडिकॊडुत्त शुडर्कॊडिये तॊल् पावै  
+पाडियरुळवल्ल पल्वळैयाय् , नाडिनी  
+वेन्गडवर्कॆन्नै विदियॆन्र विम्माट्रम्  
+नान्गडवा वण्णमे नल्गु ॥**
+
+  
+आंडाळ् ताने हूवन्नु पोणिसि , मॊदलु तन्न बळ्ळियंतह मुडिगॆ मुडिदुकॊंडु नंतर ऎंबॆरुमानरिगॆ प्रीतियिंद समर्पिसुत्ताळॆ.  
+अवळु ऒंदु बंगारद हग्गदंतॆ पॆरुमाळन्नु प्रीतियिंद कट्टिहाकुत्ताळॆ.  
+अवळु आयर्प्पाडि (श्री गोकुल) यल्लि हिंदिन कालदल्लि अनुसरिसिद कृष्णन व्रतवन्नु कैगॊंडु नमगॆ हाडलु हागु हिंबालिसलु (तत्त्वगळन्नु) तिरुप्पावै मूलक कॊट्टिरुत्ताळॆ.  
+आंडाळ् तानु श्री वॆंकटेश्वरनन्ने मदुवॆ माडिकॊळ्ळबेकु ऎंब बलवाद धृढ निश्चयदंतॆ नमगू अंतह शक्तियन्नू प्रीतियन्नू आंडाळ् नमगॆ दयपालिसलि ऎंदु केळिकॊळ्ळुत्तेनॆ.
+
+---
+
+तिरुप्पावै
+
+---
+
+तिरुप्पावै
+
+\<\< पासुरगळु 1-5
+
+  
+ईग आररिंद हदिनैदनॆय पासुरदवरॆगू, आंडाळ् नाच्चियार् हत्तु हसु कायुव हुडुगियरन्नु ऎब्बिसुत्ताळॆ. ई हत्तु पासुरगळु तिरु आय्‌प्पाडियल्लिरुव ऐदु लक्ष हसु कायुव हुडुगियरन्नु ऎब्बिसुवुदक्कॆ समनागिदॆ.  
+ई पासुरगळल्लि आंडाळ् क्रमबद्धवागि हत्तु कन्यॆयरन्नु (वेदगळल्लि परिणितरागिरुववरन्नु) नियमितवागि ऎब्बिसुत्ताळॆ.  
+  
+**आरने पासुरम्--**  
+ई पासुरदल्लि आंडाळ् , कृष्णानुभवदल्लि हॊसदागि ऒळगॊंड ऒब्ब कन्यॆयन्नु ऎब्बिसुत्ताळॆ. ई कन्यॆ, कण्णन अनुभव पडॆयुवुदरल्लि तनगॆ ताने ऒब्बळे तृप्ति पडुत्तिरुत्ताळॆ. इदु प्रथम पर्व निष्ठॆ, कृष्णन अनुभव पडॆयुवुदरल्लि मॊदलनॆय हंत. यारु इतर भक्तर जॊतॆगूडि कृष्णानुभववन्नु पडॆयुत्तारो अदु चरम पर्व निष्ठॆ. (कॊनॆय हंतदल्लि विवरिसलागिदॆ.)
+
+**पुळ्ळुम् शिलम्बिन काण् पुळ्ळरैयन् कोयिल्  
+वॆळ्ळै विळिशङ्गिन् पेररवम् केट्टिलैयो?  
+पिळ्ळाय्! ऎऴुन्दिराय् पेय्मुलै नञ्जुण्डु  
+कळ्ळच्चगडम् कलक्कऴिय क्कालोच्चि  
+वॆळ्ळतरविल् तुयिलमर्न्द वित्तिनै  
+उळ्ळत्तु क्कॊण्डु मुनिवर्गळुम् योगिगळुम्  
+मॆळ्ळ ऎऴुन्दु अरियॆन्र पेररवम्  
+उळ्ळम् पुगुन्दु कुळिर्न्देलोरॆम्बावाय् ॥**
+
+हक्किगळु देवालयदल्लि हाराडुत्ता, हाडुत्तिवॆ. ऎंबॆरुमानर गुडियिंद बॆळ्ळगिन बण्णद शंखिन नादवु केळिसुत्तिल्लवे? ऎंबॆरुमानरु ई हक्किगळिगॆल्ल राजनाद गरुडनिगॆ नायक. ऎलॆ हुडुगिये, ऎद्देळु ! ऎंबॆरुमानरु ( कृष्णनु ) विषवन्नु अदर जॊतॆगॆ राक्षसियाद पूतनॆय जीववन्नू कुडिदुबिट्टिद्दानॆ. कण्णनु तन्न पुट्ट पादगळन्नु विस्तरिसि , शकटासुरनॆंब वंचकनाद राक्षसनिद्द बंडियन्नु ऒद्दु, अवनन्नु संहरिसिद्दानॆ.  
+यारु आदिशेषन मेलॆ तिरुप्पार् हालिन समुद्रदल्लि मलगिद्दारो, अंतह ऎंबॆरुमानरन्नु मुनिगळु, योगिगळु तम्म हृदयदल्लि इट्टुकॊंडु , अवनिगॆ हॆच्चु तॊंदरॆमाडदॆ , अवनिगॆ सेवॆ माडुव मनोभावनॆयिंद इद्दारॆ. अवरु बॆळग्गॆ एळुवाग माडुव ‘हरि हरि’ ऎंब बलवाद शब्दवु नम्म हृदयदॊळगॆ इळिदु नम्मन्नु तंपु माडुत्तदॆ.  
+  
+**एळनॆय पासुरम् :-**  
+ई पासुरदल्लि आंडाळ् ऒब्बळु चॆन्नागॆ कृष्णानुभववन्नु हॊंदिरुव हसुमेयिसुव बालिकॆयन्नु ऎब्बिसुत्ताळॆ. आदरॆ ई कन्यॆयु ऎच्चरवागिद्दरू आंडाळ् मत्तु इतर स्नेहितर सवियाद ध्वनियन्नु केळलु अवळु तन्न मनॆय ऒळगे इरुत्ताळॆ.
+
+  
+**कीशु कीशॆन्रु ऎङ्गुम् आनैच्चात्तन्  
+कलन्दु पेशिन पेच्चरवम् केट्टिलैयो पेय्‌पॆण्णे ?  
+काशुम् पिरप्पुम् कलकलप्प क्कैपेर्तु  
+वाश नरुङुऴल् आय्‌च्चियर्  
+मत्तिनाल् ओशैपडुत्त तयिररवम् केट्टिलैयो?  
+नायग प्पॆण्‌पिळ्ळाय्! नारायणन् मूर्ति  
+केशवनै प्पाडवुम् नी केट्टे किडत्तीयो?  
+तेश मुडैयाय् ! तिरवेलोरॆम्बावाय् ॥**
+
+  
+ओ! अज्ञानियाद बालिकॆये! (कृष्णन मेलॆ भक्तियन्नु हॊंदिद्दरू अदन्नु तिळियदिरुव ) निनगॆ ‘कीशु कीशु’ ऎंब हक्कि पक्षिगळ कलरव केळिसुत्तिल्लवे? निनगॆ मॊसरु कडॆयुव कडगोलिन शब्द मत्तु मॊसरु कडॆयुव हॆण्णुगळु हाकिकॊंडिरुव कासिन मालॆ मत्तु पुष्प मालॆगळु ऒंदक्कॊंदु ताकि माडुव शब्द, कैगळ बळॆगळ शब्द केळिसुत्तिल्लवे? सुवासनॆयिंद कूडिद , सुंदरवाद हॆरळन्नु हॊंदिरुव , चिन्नद मणिगळु शब्द माडुत्तिरुव चिन्नद आभरणगळन्नु हाकिकॊंडिरुव गोपिकॆयर नायकिये, नावु नारायणन अवतारवाद कृष्णन मेलॆ हाडुगळन्नु हाडुत्तिरुवुदु केळियू हागॆये मलगिरुवॆया? ऎद्दु बागिलन्नु तॆरॆ. ऎंदु आंडाळ् हेळुत्ताळॆ.  
+  
+**ऎंटनॆय पासुरम्--**  
+ई पासुरदल्लि आंडाळ् कण्णनल्लि अधिकवागि भक्तिपरवशगॊंड मत्तु आ भक्तियिंद हॆम्मॆयुळ्ळ ऒब्ब हसुमेयिसुव हुडुगियन्नु ऎब्बिसलु होगुत्ताळॆ.
+
+**कीऴ् वानम् वॆळ्ळॆन्रु ऎरुमै शिरुवीडु  
+मेय्‌वान् परन्दन काण् मिक्कुळ्ळ पिळ्ळैगळुम्  
+पोवान् पोगिन्रारै प्पोगामल् कात्तु, उन्नै  
+क्कूवुवान् वन्दु निन्रोम् , कोदुकलमुडैय  
+पावाय्! ऎऴुन्दिराय् पाडिप्परै कॊण्डु  
+मावाय् पिळन्दानै मल्लरै माट्टिय  
+देवादि देवनै शॆन्रु नाम् चेवित्ताल्  
+आवावॆन्रु आराय्‌न्दु अरुळेलोरॆम्बावाय् ॥**
+
+  
+कृष्णनु इष्टपडुव हुडुगियन्नु आंडाळ् ऎब्बिसलु होगुत्ताळॆ. हे! कृष्णने इष्ट पडुव हुडुगिये ! पूर्व दिक्किनल्लि इरुव अंधकार सूर्यन बॆळकिनिंद तिळियागुत्तिदॆ. ऎत्तुगळु मत्तु हसुकरुगळन्नु स्वल्प कालक्कॆ हॊर बिडलागिदॆ. नावु निन्न मनॆय बागिलिगॆ बंदागिदॆ. जळकवाडलु होगबेकागिरुव (इल्लि कैंकर्यक्कॆ होगबेकागिरुव ऎंदु अर्थैसिकॊळ्ळबेकु) बालिकॆयरन्नु तडॆदु निल्लिसिद्देवॆ. एकॆंदरॆ आ प्रयोजनवन्नु ऎल्लारू सेरि (निन्नन्नू सेरि) पडॆदुकॊळ्ळोण ऎंदु निन्न बागिलिगॆ बंदु करॆयलु निंतिद्देवॆ. एळु! ऎद्देळु! कंसन आस्थानदल्लि नडॆद मल्लयुध्धदल्लि ऎल्ला मल्लर मेलॆ विजय साधिसिद मत्तु ऎल्ला नित्यसूर्यरिगे ऒडॆयनाद श्रीकृष्णनु नम्म तप्पु ऒप्पुगळन्नु सरिपडिसि , नमगॆ एनु बेकॆंदु तिळिदुकॊंडु नमगॆ शीघ्रवागि आशीर्वदिसुत्तानॆ. ऎंदु आंडाळ् ऎब्बिसुत्ताळॆ .  
+  
+**ऒंबत्तने पासुरम्--**  
+ई पासुरदल्लि आंडाळ्, कृष्णनन्ने बलवागि नंबिरुव मत्त अवनन्नु पडॆयलु अवनन्ने साधनवागि नंबिरुव हसुमेयिसुव हुडुगियन्नु ऎब्बिसलु होगुत्ताळॆ. ई हुडुगिय भक्ति सीतामातॆय हागॆ, ‘नन्नन्नु श्रीरामने बंदु रक्षिसुवनु ‘, ऎंदु हनुमंतनिगॆ हेळिद हागॆ, ई हुडुगियू परमात्मनन्नु अवनन्नु पडॆयलु अवनन्ने साधनवागि नंबिद्दाळॆ.
+
+**तूमणिमाडत्तु चुट्रुम् विळक्कॆरिय  
+दूपम् कमऴ त्तुयिलणैमेल् कण्‌वळरुम्  
+मामान् मगळे ! मणिक्कदवम् ताळ् तिरवाय्,  
+मामीर् अवळै यॆऴुप्पीरो? उन् मगळ् तान्  
+ऊमैयो? अन्रिच्चॆविडो? अनन्दलो?  
+एमप्पॆरुम् तुयिल् मन्दिरप्पट्टाळो?  
+मामायन् माधवन् वैगुन्दनॆन्रॆन्रु,  
+नामम् पलवुम् नविन्रेलोरॆम्बावाय्॥**  
+  
+ओह्! नन्न सोदरमावन मगळे, नीनु सुसज्जितवाद , सुव्यवस्थितवाद मळिगॆय मनॆयल्लि सुत्तलू प्रकाशवाद , ऎंतह कॊरतॆयू इल्लद वैढूर्यगळिंद आवरिसल्पट्ट कोणॆयल्लि मलगिद्दीय! सुत्तलू सुगंधित द्रव्यगळु पसरिसिवॆ. मॆल्लनॆ इळिदु बंदु कॆंपु रत्नगळिंद कूडिद बागिल चिलकवन्नु तॆरॆ. ओह्! अत्तॆये!! निन्न मगळन्नु ऎब्बिसु !, निन्न मगळु किवुडिये? मूकळे? इल्लवादरॆ रक्षणॆयल्लिट्टिद्दीरा? अवळिगॆ यारिंदलादरू हॆच्चागि मलगुव (निद्दॆ माडुव) शापविदॆये ? नावु ऎंबॆरुमानर हलवु तिरुनामगळन्नु हेळुत्तिद्देवॆ. मामायन् ( विचित्र मायॆयुळ्ळवनु ), माधवन् (श्रीलक्ष्मि जॊतॆयल्लिरुववनु ), वैकुंठन् (श्री वैकुंठदल्लिरुववनु) ऎंदु मत्तॆ मत्तॆ हाडुत्तिद्देवॆ. आदरू निन्न मगळु एळुत्तिल्लवॆ? ऎंदु आंडाळ् तन्न मावन मगळन्नु ऎब्बिसुत्ताळॆ.
+
+  
+**हत्तनॆय पासुरम्--**  
+ई पासुरदल्लि आंडाळ्, कृष्णनिगॆ तुंबा हत्तिरवागिरुव ऒब्ब हसु कायुव हुडुगियन्नु ऎब्बिसुत्ताळॆ. आ हुडुगियु ऎंबॆरुमानरे अवरन्नु पडॆयलु दारि ऎंदु दृढवागि नंबिरुत्ताळॆ मत्तु आ दारियल्लि कैंकर्यवन्नू माडुत्तिरुत्ताळॆ. आद्दरिंद कृष्णनिगॆ ई हुडुगियॆंदरॆ अच्चुमॆच्चु.
+
+  
+**नोत्तुच्चुवर्कम् पुगुहिन्र अम्मनाय्  
+माट्रमुम् तरारो वाशल् तिऱवादार्  
+नात्त त्तुऴाय् मुडि नारायणन् , नम्माल्  
+पोत्तप्पऱैतरुम् पुण्णियनाल्, पण्डॊरुनाळ्  
+कूट्रत्तिन् वाय्वीऴ्‌न्द कुम्बकरणनुम्  
+तोट्रुम् उनक्के पॆरुन्दुयिल् तान् तन्दानो  
+आत्त अनन्दलुडैयाय् अरुङ्गलमे  
+तेट्रमाय् ‌वन्दु तिऱवेलोरॆम्बावाय्॥**
+
+  
+ओह्! हुडुगिये, नीनु भगवंतनन्नु सदाकाल नॆनॆदु निरंतर स्वर्गवन्ने अनुभविसिद्दीय! निन्न मनॆय द्वारवु तॆरॆदिल्लवादरू , यारादरू मनॆय ऒळगिनिंद उत्तरिसुत्तीर?  
+कुंभकर्णनु ऎंबॆरुमानराद श्रीरामरिंद यमन बायिगॆ बीळुत्तानॆ. अंतह कुंभकर्णने निनगॆ सोतु तन्न नित्यगुणवाद दीर्घकाल निद्दॆयन्नु निनगॆ दयपालिसिद्दानॆये? सदा सुगंधितवाद तुळसिय मालॆयन्नु हाकिकॊंडिरुव नारायणनु नम्मॆल्लरिंद पल्लाण्डु मत्तु इतर गुणगान माडल्पडुवनु. अवनु , कैंकर्यगळन्नु माडलु हागु सेवा भाग्यवन्नू नमगॆ कॊडुत्तानॆ. ओह् हुडुगिये! नीनु अति सुंदरवाद निद्दॆयन्नु माडिद्दीय. अति अपरूपद आभरणवे ! निन्न निद्दॆयिंद तिळिदॆद्दु ऎच्चरिकॆयिंद कदवन्नु तॆरॆ, ऎंदु आंडाळ् ऎब्बिसुत्ताळॆ.  
+  
+**हन्नॊंदनॆय पासुरम्--**  
+ई पासुरदल्लि आंडाळ् बृंदावनदल्लि अत्यंत (कृष्णन हागॆ) प्रीति पात्रळाद कन्यॆयन्नु ऎब्बिसलु होगुत्ताळॆ. ई पासुरदल्लि वर्णाश्रम धर्मद महत्वद बग्गॆ हेळिद्दारॆ. ई कन्यॆयु वर्णाश्रमवन्नु कट्टुनिट्टागि पालिसुव हसु कायुववर मनॆयल्लि जनिसिरुत्ताळॆ.
+
+  
+**कट्रु करवै क्कणङ्गळ् पलकऱन्दु  
+शॆट्रार् तिऱलऴिय च्चॆन्रु शॆरुच्चॆय्युम्  
+कुट्रम् ऒन्रिल्लाद कोवलर् तम् पॊऱ्कॊडिये  
+पुट्रर वल्‌कुल् पुनमयिले पोदराय्  
+शुट्रत्तु तोऴिमार् ऎल्लारुम् वन्दु, निन्  
+मुट्रम् पुगुन्दु मुगिल्‌वण्णन् पेर्‌पाड  
+चिट्रादे पेशादे शॆल्वप्पॆण्डाट्टि, नी  
+ऎट्रुक्कु उऱङ्गुम् पॊरुळेलोरॆम्बावाय्॥**
+
+  
+ओह्! चिन्नद बळ्ळियंतहवळे! हसु कायुव दिनवू गुंपागि युव हसुगळ हालन्नु करॆयुव, धैर्यदिंद शत्रुगळ गुहॆयॊळगॆ नुग्गि , अवर बलवन्नु नाशगॊळिसुव , यारु कॊरतॆयिल्लदिरुवरो, यारु शत्रुगळु ओडि होदरॆ , अवर मेलॆ बल प्रयोगिसुवुदिल्लवो , अवर वंशदल्लि जनिसिरुववळे! निन्न नडुवु सर्प तन्न हुत्तदल्लिरुवाग अडगिरुव अदर हॆडॆयंतिदॆ. नीनु नविलु तन्न अरण्यदल्लिरुवनंतॆ सुखदिंदिद्दीय. हॊरगॆ बा! निन्न गॆळतियराद , निन्न बंधुगळाद नावॆल्लरू निन्न मनॆय अंगळद ऒळगॆ बंदु निनगागि कायुत्तिद्देवॆ. नावु मुगिलिनंतॆ कप्पागिरुव पॆरुमाळिन नामगळन्नु हाडुत्तिद्देवॆ. नमगॆ सिक्क निधियंतिरुव गॆळतिये ! एकॆ इन्नू निद्दॆ मडुत्तिरुवॆ? इन्नू एकॆ मातनाडुत्तिल्ल ऎंदु आंडाळ् ऎब्बिसुत्ताळॆ.  
+  
+**हन्नॆरडने पासुरम्--**
+ई पासुरदल्लि आण्डाळ् हसुमेयिसुव हुडुगन तंगियन्नु ऎब्बिसुत्ताळॆ. ई हुडुगनु कृष्णनिगॆ बहळ हत्तिरद स्नेहित . ई हुडुगनु वर्णाश्रम धर्मवन्नु सरियागि पालिसुवुदिल्ल . यावाग ऒब्बरु कृष्णन कैंकर्यदल्लि पूरा मुळुगिद्दारो, वर्णाश्रम धर्मद मुख्यत्व अवरिगॆ बेकॆनिसुवुदिल्ल . आदरू , अवनु तन्न कैंकर्यगळन्नु मुगिसिद मेलॆ मत्तु तन्न दिनचरिय कॆलसगळन्नु माडिद मेलॆ वर्णाश्रमद धर्मवन्नु पालिसुत्तानॆ .
+
+  
+**कनैत्तु इळङ्गट्रु ऎरुमै कन्रुक्किरङ्गि  
+निनैत्तु मुलैवऴिये निन्रुपाल्‌शोर,  
+ननैत्तु इल्लम् शेऱाक्कुम् नऱ्चॆल्वन् तङ्गाय्,  
+पनित्तलै वीऴ निन् वाशऱ्कडै पट्रि  
+चिनत्तिनाल् त्तॆन्निलङ्गै क्कोमानै च्चॆट्रु  
+मनत्तुक्कु इनियानै प्पाडवुम् नी वाय् तिऱवाय्  
+इनित्तान् ऎऴुन्दिराय् ईदॆन्न पेरुऱक्कम्  
+अनैत्तिल्लत्तारुम् अऱिन्देलोरॆम्बावाय्॥**
+
+  
+  
+ई मनॆयल्लि ( आण्डाळ् ऎब्बिसलु बंदिरुव हुडुगिय मनॆयल्लि ) ऎम्मॆगळिगॆ , हसुगळिगॆ , करुगळिवॆ . आ करुगळु तम्म तायियंदिरन्नु कूगि करॆयुत्तिवॆ . करुगळन्नु हसुगळु नॆनॆदुकॊंडु कनिकर पडुत्तिवॆ . अवु तम्म कॆच्चलिंद करुगळिगागि हालु सुरिसुत्तिवॆ . ई हालु हरिदु मनॆयन्नॆल्ल कॆसरु माडुत्तिदॆ . कृष्णनिगे सेवॆयन्नु माडुत्तिरुवुदरिंद ई कॆलसगळल्लि असड्डॆयागि मलगिकॊंडिरुवॆया ? नावु नम्म तलॆय मेलॆ मंजिन हनिगळु बीळुत्तिद्दरू , सुंदर श्रीलंकॆगे राजनाद रावणन तलॆयन्नु तुंडरिसिद ऎंबॆरुमनराद श्रीरामन हाडुगळन्नु हेळुत्तिद्देवॆ . नम्म मनस्सिगॆ संतोषवन्नु कॊडुत्तिरुव श्रीरामन नामसंकीर्तनॆ केळियू नीनु मातनाडुत्तिल्ल . ईगलादरू ऎद्देळु . ऎष्टु हॊत्तु मलगिकॊंडिद्दीय ? इल्लि तिरुआय् प्पाडियल्लिरुव ऎल्ला जनगळिगू निन्न निद्रॆय बग्गॆ तिळिदागिदॆ . ऎंदु आंडाळ् ऎब्बिसुत्ताळॆ .  
+  
+**हदिमूरनॆय पासुरम्--**  
+  
+ई पासुरदल्लि आंडाळ् , तन्न कण्णुगळन्नॆ नोडि अवुगळ अंदवन्नु स्वादिसुत्तिरुव हुडुगियन्नु ऎब्बिसुत्ताळॆ. ई हुडुगिगॆ कृष्णन बग्गॆ संपूर्ण ज्ञानविद्दु , कृष्णने तन्नन्नु हुडुकि ताने बरुवनॆंदु नंबिद्दळु. कृष्णनन्नु अरविंद लोचन (तावरॆयंतह कण्णुगळुळ्ळवनु ) ऎंदू करॆयुत्तिद्दरिंद तन्न कण्णुगळु कृष्णन कण्णुगळिगॆ होलिकॆयागुत्तदॆ ऎंदु नंबिद्दळु.
+
+  
+**पुळ्ळिन् वाय् कीण्डानै प्पॊल्ला अरक्कनै  
+क्किळ्ळिक्कळैन्दानै क्कीर्तिमै प्पाडिप्पोय्  
+पिळ्ळैहळॆल्लारुम् पावैक्कळम् पुक्कार्  
+वॆळ्ळियॆऴुन्दु वियाऴम् उऱङ्गिट्रु  
+पुळ्ळुम् शिलम्बिन काण् पोदरिक्कण्णिनाय्  
+कुळ्ळकुळिर क्कुडैन्दु नीराडादे  
+पळ्ळिक्किडत्तीयो पावाय् नी नन्नाळाल्  
+कळ्ळम् तविर्न्दु कलन्दु एलोरॆम्बावाय्॥**
+
+  
+ऎल्ला गोपिकॆयरू व्रतवन्नु पालिसुव स्थळक्कॆ (कृष्णने गुरुतिसिकॊट्ट स्थळक्कॆ) बंदु सेरुत्तारॆ. अवरु ऎंबॆरुमानर वीरत्ववन्नु कॊंडाडुत्तिरुत्तारॆ. कॊक्करॆ पक्षिय रूपदल्लिद्द बकासुरनॆंब राक्षसन बायियन्नु हरिदिद्दु, निरायासवागि कॆट्टतनदिंदिद्द राक्षस रावणनन्नु कॊंदिद्दु ऎल्लवन्नू हाडि हॊगळुत्तिरुत्तारॆ.  
+शुक्र ग्रहवु आकाशदल्लि एरिदॆ मत्तु गुरुग्रहवु आकाशदिंद मायवागिदॆ. हक्कि पक्षिगळु आहारवन्नु हुडुकुत्ता चदुरि हॊरटिवॆ.  
+ओह्! जिंकॆय कण्णिनंतह मत्तु हूमॊग्गिनंतह कण्णुगळन्नु हॊंदिरुव गोपिकॆये ! सहजवाद हॆण्तनवन्नु हॊंदिरुववळे! इंतह आश्चर्यकरवागि बंदिरुव ऒळ्ळॆय दिनदल्लि मलगि निद्रिसुत्तिरुवॆया? कृष्णनन्नु ऒब्बळे आनंदिसदे ऎल्लर जॊतॆगूडि कैंकर्यवन्नु माडु ऎंदु आंडाळ् ऎब्बिसुत्ताळॆ.  
+  
+**हदिनाल्कनॆय पासुरम्--**  
+  
+इल्लि आंडाळ् , ऎल्लरन्नू ताने ऎब्बिसुवंतॆ मातु कॊट्टिरुव, बदलिगॆ ताने तन्न मनॆयल्लि निद्रिसुत्तिरुव गोपिकॆयन्नु ऎब्बिसुत्ताळॆ.
+
+  
+**उङ्गळ् पुऴैक्कडै तोट्टत्तु वावियुळ्  
+शॆङ्गऴुनीर् वाय्‌नॆहिऴ्‌न्दु आम्बल्‌वाय् कूम्बिनकाण्  
+सॆंगल् पॊडिक्कूरै वण् पल् तवत्तवर्  
+तङ्गळ् तिरुक्कोयिल् शङ्गिडुवान् पोतन्दार्  
+ऎङ्गळै मुन्नम् ऎऴुप्पुवान् वाय्‌पेशुम्  
+नङ्गाय् ऎऴुन्दिराय् नाणादाय् नावुडैयाय्  
+शङ्गॊडु शक्करम् एन्दुम् तडक्कैयन्  
+पङ्गयक्कण्णानै प्पाडेलोरॆम्बावाय्॥**
+
+  
+नम्मन्नॆल्ला ऎब्बिसुवंतॆ मातुकॊट्ट, आ मातिगॆ सरियागि नडॆयदॆ मलगि कॊंडिरुव मत्तु अदक्कागि पश्चात्तापवन्नू पडदे इरुव, सवियागि मातनाडुव कलॆयन्नु हॊंदिरुव गोपिकॆये, निन्न मनॆय हिंभागद तोटद कॊळदल्लि कमलद हूगळु अरळुत्तिवॆ मत्तु नैदिलॆय हूगळु मुच्चिकॊळ्ळुत्तिवॆ. (बॆळगागुत्तिरुवुदक्कॆ साक्षियागि ) , तपस्विगळु , बिळुपाद हल्लुगळन्नु हॊंदिद्दु, कॆसरी वस्त्रदॊंदिगॆ बॆळगिन शंखवन्नूदलु गुडिय कडॆगॆ हॊरटिद्दारॆ. (गुडियु तॆरॆयुव समय ). नीनू बेग ऎद्दु , सुंदरवाद तन्न तोळुगळल्लि दिव्यवाद शंख चक्रगळन्नु हिडिदिरुव मत्तु कमलद हागॆ कॆंपागिरुव कण्णुगळन्नु हॊंदिरुव महामहिमन बग्गॆ हाडुगळन्नु हाडु ऎंदु आंडाळ् गोपिकॆयन्नु ऎब्बिसुत्ताळॆ.  
+  
+**हदिनैदनॆय पासुरम्--**
+ई पासुरदल्लि आंडाळ् तनगागि आतंकदिंद कायुत्तिरुव मत्तु इतर गोपिकॆयर आगमनक्कागि कायुत्तिरुव गोपिकॆयन्नु करॆदॊय्यलु बरुत्ताळॆ.
+
+  
+**ऎल्ले इळम्‌किळिये इन्नम् उऱङ्गुदियो  
+शिल्लॆन्‌ऱु अऴैयेन्मिन् नङ्गैमीर् पोदरुहिन्‌ऱेन्  
+वल्लै उन् कट्टुरैहळ् पण्डेयुन् वायऱिदुम्  
+वल्लीर्हळ् नीङ्गळे नाने तान् आयिडुह  
+ऒल्लै नी पोदाय् उनक्कॆन्न वेऱुडैयै  
+ऎल्लारुम् पोन्दारो पोन्दार् पोन्दॆण्णिक्कॊळ्  
+वल्लानै कॊन्रानै माट्रारै माट्रऴिक्क  
+वल्लानै, मायनै प्पाडेलोरॆम्बावाय्॥**
+
+  
+ई पासुरद विवरणॆयन्नु ऒंदु संभाषणॆय मूलक विवरिसलागिदॆ. ( हॊरगिरुव आंडाळ्,मत्तितर गोपिकॆयरु -मत्तु- ऒळगिरुव गोपिकॆ )  
+  
+**हॊरगिरुव आंडाळ् मत्तितर गोपिकॆयरु :-** ऎलॆ ! ऎळॆय गिळिमरियंतॆ सिहियागि मातनाडुववळे! नावु बंदमेलू ऒळगॆ निद्दॆ माडुत्तिरुवॆया?  
+**ऒळगिरुव गोपिकॆ--** ऎल्ला रीतियल्लू परिपूर्णराद गोपिकॆयरे! इष्टु कोपदिंद नन्नन्नु करॆयबेडि, इदो , ईगले बंदॆ.  
+**हॊ :-** नीनु मातनाडुवुदरल्लि तुंबा जाणॆ. नमगॆ निन्न हरितवाद नालिगॆय बग्गॆ मुंदे तिळिदिदॆ.  
+**ऒ : –** आदरू निम्मन्नु मीरिसिल्ल .(मातनाडुवुदरल्लि ), आगलि! तप्पु नन्नदे इरलि ! नानीग एनु माडबेकु?  
+**हॊ--** बेग ऎद्दु बा! एनादरू विशेष प्रयोजनक्कागि ऒळगॆ मलगिकॊंडिरुवॆया?  
+**ऒ--** अदॆल्ला इरलि, यारु बरबेको अवरु बंदायिता? (आंडाळ्‌नन्नु कुरितु )  
+**हॊ- –** ओ! ऎल्लरू बंदायितु. नीने बंदु ऎणिसिको.  
+**ऒ--** नानु हॊरगॆ बंदु एनु माडबेकु?  
+**हॊ--** हॊरगॆ बंदु, बलशालियाद आनॆयन्नु संहरिसिद, शत्रुगळ बलवन्नु नित्राणगॊळिसलु शक्तनागिरुव, महा विचित्र मायॆगळन्नु हॊंदिरुववन बग्गॆ हाडुगळन्नु हाडोण.
+
+---
+
+तिरुप्पावै
+
+\<\< **6 रिंद 15 ने पासुरगळु
+
+हदिनारने पासुरम्--**  
+आंडाळ् मत्तु गॆळतियरु तम्मन्नु गुडिय ऒळगॆ बिडलु कावलुगारनन्नु केळुत्तारॆ.  
+
+**नायकनाय् निन्र नंदगोपनुडैय  
+कोयिल् काप्पाने, कॊडित्तोन्रुम् तोरण  
+वाशल् काप्पाने, मणिक्कदवम् ताळ्‌तिऱवाय्  
+आयर् शिऱुमियरोमुक्कु, अऱैपऱै  
+मायन् मणिवण्णन् नॆन्नॆलेवाय् नेर्न्दान्,  
+तूयोमाय् वन्दोम् तुयिलॆऴप्पाडुवान्  
+वायाल् मुन्नमुन्नम् माट्रादे अम्मा, नी  
+नेय निलैक्कदवम् निक्केलोरॆम्बावाय्॥**
+
+  
+इल्लि आंडाळ् , नंदगोपर तिरुमाळिगॆयन्नु कावलु कायुव मुख्य कावलुगारनन्नु ऎब्बिसुत्ताळॆ.  
+\[ ई कावलुगारने नम्मन्नु कृष्णन बळि कॊंडॊय्युवुदक्कॆ सहायकनागिरुत्तानॆ. इल्लि कावलुगारर नायकनन्नु आचार्‍यरिगे होलिसलागिदॆ. कृष्णनु नम्मन्नॆल्ला रक्षिसुत्तानॆ. अंतहवन तिरुवडिगळन्ने रक्षिसुवुदु आचार्‍यर कॆलसवागिदॆ. आचार्यर मालॆयल्लि मध्यदल्लिरुव रत्न ‘भगवद् श्री रामानुजाचार्‍यरु’ . इवरे कावलु कायुव नायक ऎंदु इल्लि सूक्ष्मवागि हेळलागिदॆ. \]  
+आण्डाळ् मत्तु अवळ गॆळतियरु पुट्ट मक्कळाद्दरिंद सहजवागि तम्म व्रतक्कॆ अड्डि बरबारदॆंदु कावलुगारनन्नु गुडियन्नु कापाडुववने (कोयिल् काप्पाने – अवर वृत्तियिंदले संभोदनॆ माडुत्तारॆ ), तम्मन्नु ऒळगॆ बिडलु केळिकॊळ्ळुत्तारॆ.  
+\[इल्लि गुडियन्नु रक्षिसुववनॆंदरॆ भगवद् श्री रामानुजरिगॆ अन्वयिसलागिदॆ. अवरु बेरॆ बेरॆ गुडिगळिगॆ होगि अल्लिन आचारगळन्नु पांचरात्र आगमवन्नागि संघटिसिदरु. ई संप्रदायगळिंद गुडिगळन्नु रक्षिसिदरु ऎंदू हेळबहुदु. \]  
+आंडाळ् मत्तु अवळ गॆळतियरन्नु ‘एकॆ नानु निम्मन्नु ऒळगॆ बिडबेकु? नीवु ऒळगॆ एनु माडुत्तीर?’ ऎंदु कावलुगारनु केळिदाग , अवरु ‘ कृष्णनु नमगॆ पऱै ऎंब डोलन्नु नमगॆ कॊडुत्तेनॆ ऎंदु हिंदिन दिनवे मातु कॊट्टिद्दानॆ. अदन्नु पडॆयलु मत्तु कृष्णनन्नु मॆल्लनॆ ऎब्बिसलु ‘तिरुप्पळ्ळियॆऴुच्चि’ यन्नु हाडलु नावु परिशुद्धवाद मनस्सिनिंद बंदिद्देवॆ ऎंदु हेळुत्तारॆ.  
+\[‘तोरण वाशल् काप्पाने’ – ऎंदरॆ उडैयवरु नम्मन्नु श्री वैकुंठद ऒळगॆ बिडलु कादिद्दारॆ. नावु यावाग आचार्‍यर मूलक ‘शरणागति’ यन्नु माडुत्तेवो आग श्री रामानुजरु नावु श्री वैकुंठद ऒळगॆ बरलु सहकरिसुत्तारॆ. \]  
+नंदगोपरु तम्म तिरुमाळिगॆयु अल्लिन मत्तितर मनॆगळंते इद्दुदरिंद अवर मनॆगॆ व्यत्यास गुरुतिसलु ध्वजवन्नू, तोरणवन्नू हॊसलिगॆ कट्टिद्दरु. इदरिंद पुट्टमक्कळु रात्रियल्लि हुडुकुव प्रमेय बरबारदॆंदु.  
+आंडाळ् मत्तु गॆळतियरु तम्म व्रतवन्नु पालिसलु मणिगळिंद सज्जितवागिद्द कदवन्नु तॆरॆ. दयविट्टु वार्तॆयल्लादरू ‘इल्ल’ ऎंब ऋणात्मक उत्तरवन्नु कॊडबेडि ऎंदु कावलुगारनन्नु केळिकॊळ्ळुत्तारॆ.  
+  
+  
+**हदिनेळने पासुरम्--
+
+  
+अम्बरमे तण्णीरे शोऱे अऱम्शॆय्युम्  
+ऎम्बॆरुमान् नंदगोपाला ऎऴुन्दिराय्  
+कॊम्बनार्क्कॆल्लाम् कॊऴुन्दे कुलविळक्के  
+ऎम्बॆरुमाट्टि अशोदाय् अऱिवुऱाय्  
+अम्बर मूडऱुत्तु ओङ्गि उलहळन्द  
+उम्बर् कोमाने उऱङ्गादु ऎऴुन्दिराय्  
+शॆम्बॊर् कऴडिच्चॆल्वा बलदेवा  
+उम्बियुम् नीयुम् उऱङ्गेलोरॆम्बावाय्॥**
+
+  
+नम्म स्वामियाद नंदगोपरु (कृष्णन तंदॆ) वस्त्रगळन्नू, नीरन्नू मत्तु आहारवन्नू नीडुत्तारॆ. दयविट्टु ऎद्देळि. गोपिकॆयरिगे नायकियाद , तॆळुवाद मैकट्टन्नु हॊंदिरुव , नमगॆल्ला तायियाद यशोदॆमातॆये ऎद्देळि. आकाशवन्नु बेधिसि तन्न कालुगळिंदले मूरु लोकगळन्नु अळॆद , ऎल्ला लोकगळिगू राजनाद कृष्णने, नीवु निद्दॆयिंद एळिरि. विजयद प्रतीकवाद चिन्नद काल्गॆज्जॆगळन्नु हाकिकॊंडिरुव बलरामरे, नीवु मत्तु निम्म सहोदरनाद कृष्णनु इब्बरू निम्म दिव्यवाद निद्दॆयिंद ऎच्चॆत्तुकॊळ्ळि ऎंदु आंडाळ् ऎल्लरन्नू ऎब्बिसुत्ताळॆ.  
+तानु कण्णनन्नु ऎब्बिसुत्तिरुवुदरल्लि एनो कॊरतॆयिदॆ ऎंदु आंडाळ् आलोचिसि, नप्पिन्नै पिराट्टिय शिफारस्सु पडॆदुकॊळ्ळदे कण्णनन्नु ऎब्बिसुत्तिरुवुदु तिळिदुकॊंडळु.  
+ई मूरु पासुरगळल्लि (हदिनॆंटु , हत्तॊंबत्तु मत्तु इप्पत्तनॆय ) आण्डाळ् नप्पिन्नै पिराट्टिय महत्ववन्नू, वैभववन्नू कॊंडाडुत्ताळॆ. नप्पिन्नै पिराट्टिगू कृष्णनिगू इरुव आत्मीयतॆ, नप्पिन्नैगॆ कृष्णनॊडनॆ इरुव अमितवाद आनंद, अवळ यौवन , अवळ सुंदरवाद दिव्याकृति, कृष्णनिगॆ प्रेयसियागिरुवुदु, कृष्णनिगे शिफारस्सु माडुव अवळ पात्र ( चेतनात्मगळिगॆ करुणॆ तोरिसुवंतॆ ऎंबॆरुमानर हत्तिर केळुत्ताळॆ).  
+नम्म पूर्वाचार्‍यरु हेळिरुव हागॆ , कृष्णनन्नु मात्र इच्छिसि, पिराट्टियन्नु मरॆयुवुदु , शूर्पणखळ हागॆ. पिराट्टियन्नु मात्र इच्छिसि, ऎंबॆरुमानरन्नु मरॆयुवुदु, रावणन हागॆ, अवरिगू अदे स्थिति आगुत्तदॆ.  
+हदिनॆंटनॆय पासुरम्--  
+आंडाळ् ऎष्टे प्रयत्न पट्टरू कृष्णनन्नु ऎब्बिसलागुवुदिल्ल. आमेलॆ आंडाळ् नप्पिन्नै पिराट्टिय शिफारस्सिन ( पुरुषकार ) मूलक प्रयत्न पडुत्ताळॆ. ई पासुरवु ऎंबॆरुमानरिगॆ अत्यंत प्रियवाद पासुरवागिदॆ.
+
+  
+**उन्दु मद कळिट्रन् ओडाद तोळ् वलियन्  
+नंदगोपालन् मरुमगळे नप्पिन्नाय्  
+कन्दम् कमऴुम् कुऴली कडै तिऱवाय्  
+वन्दु ऎङ्गुम् कोऴि अऴैत्तन काण्, मादवि  
+प्पंदल् मेल् पल्‌काल् कुयिलिनङ्गण् कूविनकाण्  
+पन्दार् विरलि उन् मैत्तुनन् पेर्‌पाड  
+च्चॆन्दामरै क्कैयाल् शीरार् वऴैयॊलिप्प  
+वन्दु तिऱवाय् मगिऴ्‌न्देलोरॆम्बावाय्॥**
+
+  
+आनॆयष्टु बलशालियागिरुव ,युद्धभूमियल्लि शत्रुगळिगॆ बॆन्नु तोरिसदॆ , हिंजरियदॆ इरुव, भुजगळल्लि पराक्रमवन्नु तुंबिकॊंडिरुव श्री नंदगोपरिगे सॊसॆयागिरुव नप्पिन्नै पिराट्टिये, नीनु सुवासनॆयिंद कूडिद हॆरळन्नु हॊंदिद्दीय. ऎद्दु बंदु बागिलन्नु तॆरॆ. बळ्ळिगळिगागि मीसलिद्द आश्रयदल्लि कोगिलॆगळु चॆल्लापिल्लियागि बहळ समयदिंद कूगुत्तलिवॆ. नावु निन्न यजमानराद श्री कृष्णन मेलॆ हाडलु कादिद्देवॆ. हूविन चॆंडाटदल्लि कृष्णनन्ने सोलिसुव नप्पिन्नैये, निन्न तावरॆयंतॆ कॆंपागिरुव कैगळिंद , निन्न कैगळल्लि बळॆगळु झल्‌झल् ऎंदु सद्दुमाडुत्ता संतोषदिंद बागिलन्नु तॆरॆ ऎंदु आंडाळ् केळुत्ताळॆ.  
+  
+**हत्तॊंबत्तनॆय पासुरम्--**  
+  
+ई पासुरदल्लि आंडाळ् , कृष्णनन्नु मत्तु नप्पिन्नै पिराट्टियन्नु पर्यायवागि ( ऒब्बर नंतर इन्नॊब्बरन्नु) ऎब्बिसुत्ताळॆ.
+
+  
+**कुत्तुविळक्कॆरिय कोट्टुक्काल् कट्टिल्मेल्  
+मॆत्तॆन्र पञ्जशयत्तिन् मेलेऱि  
+कॊत्तलर् पूङ्गुऴल् नप्पिन्नै कॊङ्गैमेल्  
+वैत्तुक्किडन्द मलर्‌मार्बा वाय्‌तिऱवाय्  
+मैत्तडङ्गण्णिनाय् नीयुन् मणाळनै  
+ऎत्तनैपोदुम् तुयिलॆऴ वॊट्टाय्‌काण्  
+ऎत्तनैयेलुम् पिरिवाट्रकिल्लायाल्  
+तत्तुव मन्‌ऱु तहवेलोरॆम्बावाय्॥**
+
+  
+ओह्! ऎंबॆरुमानराद कृष्णरु विशालवाद हूविनंतह ऎदॆयन्नु दिव्यवाद नप्पिन्नैय ऎदॆय मेलॆ इट्टु मलगिरुत्तारॆ. अवरु आनॆय दंतदिंद माडल्पट्ट कालुगळ मंचद मेलॆ मलगिरुत्तारॆ.  
+\[स्वापदेशम् :- काडु आनॆयु नम्मल्लिरुव ‘नानु – नन्नदु’ ऎंब अहंकारवन्नु सूचिसुत्तदॆ. नाल्कु कालुगळु नम्म नाल्कु बगॆय अहं अन्नु तोरिसुत्तदॆ. आ नाल्कु कालुगळु :-  
+शेषत्वे कर्तृत्वम् :- नावु मात्र ऎंबॆरुमानरिगॆ ऒळ्ळॆय भक्तरु ऎंबुदु.  
+ज्ञातृत्वे कर्तृत्वम् :- नमगॆ मात्र ऎंबॆरुमानर बग्गॆ ज्ञानविदॆ ऎंबुदु.  
+कर्तृत्वे कर्तृत्वम्-- नावु मात्र ऎंबॆरुमानरिगॆ सेवॆ माडलु शक्तरु मत्तु योग्यरु ऎंबुदु.  
+भोक्‌तृत्वे कर्तृत्वम्-- नावु नम्म आनंदक्कॊस्कर मात्र सेवॆ माडुत्तेवॆ ऎंबुदु.\]  
+आ मंचद बळियल्लि दीपवॊंदु बॆळगुत्तिरुत्तदॆ. श्रीकृष्णरे, दयविट्टु नम्म जॊतॆगॆ बायि तॆरॆदु मातनाडि. तन्न कण्णुगळिगॆ काडिगॆयन्नु हच्चिरुववळे , तन्न हॆरळुगळिगॆ सुगंधित पुष्पगळिंद अलंकरिसिद नप्पिन्नै पिराट्टिये, नीनु निन्न कृष्णनन्नु ऒंदु निमिष कूडा ऎब्बिसुत्तिल्ल. ऒंदु निमिष कूडा अवनिंद नीनु अगलि इरलारॆ. नम्मन्नु कृष्णन जॊतॆ मातनाडलु बिडदे इरुवुदु , निन्न सहज प्रकृतियाद स्वरूपक्कॆ मत्तु निन्न स्वभावक्कॆ तद्‌विरुद्धवागिदॆ.  
+\[नप्पिन्नै पिराट्टियु भक्तराद नम्मन्नु भगवंतन जॊतॆ शिफारस्सिन मूलक कूडिसुवुदु , अवळ मूल स्वरूप, स्वभाववागिरुत्तदॆ. नावु एनन्नादरू भगवंतनल्लि बेडुवुदादरॆ तायार् मूलकवागिये होगबेकॆन्नुवुदु इल्लि आंडाळ् हेळि कॊडुत्ताळॆ. \]  
+  
+**इप्पत्तनॆय पासुरम् :-**  
+  
+ई पासुरदल्लि आंडाळ्, नप्पिन्नै मत्तु कृष्ण इब्बरन्नू ऎब्बिसि , नप्पिन्नै पिराट्टिगॆ कृष्णनॊंदिगॆ जॊतॆ कूडिसुवंतॆ मत्तु कृष्णानुभाववागुवंतॆ केळुत्ताळॆ.
+
+**मुप्पत्तुमूवर् अमरर्कु मुन्‌शॆन्रु  
+कप्पम् तविर्कुम् कलिये तुयिलॆऴाय्  
+शॆप्पमुडैयाय् तिऱलुडैयाय्, शॆत्तार्कु  
+वॆप्पम् कॊडुक्कुम् विमला तुयिलॆळाय्  
+शॆप्पॆन्न मॆन्मुलै च्चॆव्वाय् च्चिऱुमरुङ्गुल्  
+नप्पिन्नै नङ्गाय् तिरुवे तुयिलॆळाय्  
+उक्कमुम् तट्टॊळियुम् तन्दु उन्‌मणाळनै  
+इप्पोदे ऎम्मैनीराट्टेलोरॆम्बावाय्॥**
+
+  
+मूवत्तु मूरु कोटि देवतॆगळिगॆ बरबहुदाद कष्टगळन्नु मॊदले तिळिदुकॊंडु अदन्नु निवारिसुववने, अवर ऎल्ला भयगळन्नु नाशमाडुव कलिये, ऎद्देळु. तुंबा प्रामाणिकवाद तन्न भक्तर वैरिगळन्नु नाशमाडुव तुंबा शुद्धवाद मनस्सुळ्ळवने , तन्न वैरिगळिगॆ अतियाद कष्टवन्नु नीडुव विमलने एळु, ऎद्देळु. बंगारद कॊडदंतॆ इरुववळे, कॆंपागिरुव तुटिगळन्नु, मृदुवाद स्तनगळन्नु हॊंदिरुववळे, सण्णदाद सॊंटवन्नु हॊंदिरुववळे, पॆरिय पिराट्टिगे समवागिरुव नप्पिन्नै पिराट्टिये हासिगॆयिंद ऎद्देळु. निन्न गंडनाद श्री कृष्णनिगॆ पंखवन्नू, कन्नडियन्नू कॊट्टु ऎब्बिसु. नावॆल्ला ईगले ‘कृष्णानुभवदल्लि’ मिंदु जळकवाडबेकु ऎंदु आंडाळ् केळिकॊळ्ळुत्ताळॆ.
+
+---
+
+तिरुप्पावै
+
+**इप्पत्तॊंदनॆय पासुरम्--**  
+  
+ई पासुरदल्लि आंडाळ् कृष्णन अवतार, नंदगोपर मनॆयल्लि अवन जनन, मत्तु अवन प्राबल्य, वेदगळल्लि उल्लेखिसिरुवंतॆ अवन श्रेष्ठतॆय बग्गॆ हेळुत्ताळॆ.
+
+  
+**एट्र कलङ्गळ् ऎदिर्‌पॊङ्गि मीदळिप्प  
+माट्रादे पाल्‌शॊरियुम् वळ्ळल् पॆरुम्‌पशुक्कळ्  
+आट्रप्पडैत्तान् महने अऱिवुराय्  
+ऊट्रमुडैयाय् पॆरियाय्, उलहिनिल्  
+तोट्रमाय् निन्रु शुडरे तुयिलॆऴाय्  
+मट्रार् उनक्कु वलितुलैन्दु उन्‌वाशऱ्कण्  
+आट्रादु वंदु उन्नडि पणियुमापोले  
+पोट्रियाम् वन्दोम् पुगऴ्‌न्देलोरॆम्बावाय्॥**
+
+अमितवाद (मितिये इल्लद) कॊडगळ तुंबा हालु करॆदु, अदु सोरि होगुवष्टु हालन्नु कॊडुव दॊड्ड दॊड्ड गात्रद , दाराळवागिरुव हसुगळन्नु हॊंदिरुव नंदगोपरिगे तिरुमगनागिरुव कृष्णने, ! ऎद्देळु. (कृष्णनु तन्न तिरुकैगळिंद स्पर्शिसिद्दरिंद हसुगळु मितिये इल्लदष्टु हालन्नु कॊडुत्तिरुत्तवॆ). वेदगळल्लू विवरिसलागदष्टु अपरिमितवाद श्रेष्ठतॆयन्नु हॊंदिरुव कृष्णने, ऎद्देळु. निन्न हॊळॆयुव मुखद कांतियन्नु ऎल्लरू पडॆयलि ऎंदु अवतारवॆत्तिद महा पुरुषने, निन्न योग निद्रॆयिंद ऎच्चॆत्तुकॊळ्ळु. निन्न वैरिगळु, निन्निंदले तम्म बलवन्नु कळॆदुकॊळ्ळुत्तारॆ. नावु बेरॆ ऎल्लियू होगलु स्थळविल्लदे, (बेरॆ गतियिल्लदे निन्नन्ने शरणु बंदु) निन्न बागिलिगॆ बंदु निन्नन्नु हाडि हॊगळि मंगळाशासनवन्नु माडुत्तिद्देवॆ. दयविट्टु ऎच्चॆत्तुकॊंडु नम्मन्नु हरसु ऎंदु आंडाळ् मत्तु अवळ गॆळतियरु कृष्णनल्लि केळिकॊळ्ळुत्तारॆ.  
+इप्पत्तॆरडनॆय पासुरम्--  
+ई पासुरदल्लि आंडाळ् तनगॆ मत्तु तन्न गॆळतियरिगॆ बेरॆ आश्रयविल्लदे कृष्णन बळिगॆ बंदिरुवुदागियू , तावु विभीषणन हागॆ श्रीरामरल्लि आश्रय बेडि बंदिरुवुदागियू हेळुत्ताळॆ. अवळु तन्न ऎल्ला रीतिय बेरॆ आसॆगळन्नु तॊरॆदु ऎंबॆरुमानर अनुग्रहक्कागिये बंदिरुवुदागि हेळुत्ताळॆ.
+
+  
+**अङ्गण्‌माञालत्तु अरशर्, अभिमान  
+बङ्गमाय् वन्दु निन् पळ्ळिकट्टिल् कीऴे  
+शङ्गमिरुप्पार् पोल् वन्दु तलैप्पॆय्‌दोम्  
+किङ्गिणिवाय् च्चॆय्द तामरै प्पूप्पोले  
+शॆङ्गण् शिऱिच्चिऱिदे ऎम्मेल् विऴियावो  
+तिङ्गळुम् अदित्तियनुम् ऎऴुन्दाऱ्पोल्  
+अङ्गणिरण्डुम् कॊण्डु ऎङ्गळ् मेल् नोक्कुदियेल्  
+ऎङ्गळ्‌मेल् शापम् इऴिन्देलोरॆम्बावाय्॥**
+
+  
+ई विशालवाद, सुंदरवाद , दॊड्ड प्रपंचवन्ने आळिद महा दॊड्ड अरसरु, तम्म अहंकारवन्नु कळॆदुकॊंडु निन्न सिंहासनद कॆळगॆ निन्नल्ले आश्रय कोरि बंदिद्दारॆ. नावू अदे रीति गुंपागि विभीषणन हागॆ निन्नल्ले आश्रयवन्नु कोरि (बेरॆल्लू होगदे) बंदिद्देवॆ. मक्कळिगॆ आटवाडिसुव किंकिणिय तावरॆय हूविन हागॆ मॆल्लनॆ तम्म कमलद कण्गळन्नु तॆरॆदु नम्मन्नु आशीर्वदिसु. याव रीतियल्लि सूर्यनू चंद्रनू उदयिसुत्तारो निम्म ऎरडू कण्णन्नु मॆल्लनॆ तॆरॆदु नम्मन्नु अनुग्रहिसु. नम्म दुःख, निराशॆ, शाप मुंतादुवुगळन्नु दूरपडिसु, नाशमाडु ऎंदु आंडाळ् कृष्णनल्लि केळिकॊळ्ळुत्ताळॆ.  
+  
+**इप्पत्मूरने पासुरम्--
+
+  
+मारि मलै मुऴैञ्जिल् मन्निक्किडन्दु उऱङ्गुम्  
+शीरिय शिङ्गम् अऱिवुट्रु त्तीविऴित्तु  
+वेरिमयिर्‌पॊङ्ग ऎप्पाडुम् पेर्न्दुदऱि  
+मूरिनिमिर्न्दु मुऴङ्गि प्पुरप्पट्टु  
+प्पोदरुमापोले नीपूवैप्पूवण्णा, उन्  
+कोयिल्‌निन्ऱु इङ्गणे पोन्दरुळि, कोप्पुडैय  
+शीरिय शिङ्गासनत्तिरुन्दु, याम्‌वन्द  
+कारियम् आराय्‌न्दु अरुळ् एलोरॆम्बावाय्॥**
+
+  
+मळॆय कालदल्लि हेगॆ गंभीरवाद , बृहदाकारवाद सिंहवु बॆट्टद गुहॆय ऒळगॆ तन्नितर हॆण्णु सिंहद जॊतॆ निद्रिसुत्तदॆयो, मत्तु आ ऋतु मुगिद मेलॆ मॆल्लनॆ ऎद्दु, तन्न तीक्ष्णवाद कण्णुगळन्नु तॆरॆदु ऎल्ला कडॆयू चलिसि, हूंकरिसि, तन्न दॊड्डदाद देहवन्नु ऒदरिदाग हेगॆ अदर मैयल्लिरुव वासनॆयु कूदलुगळिंद पसरुत्तदॆयो मत्तु नॆट्टगॆ निंतुकॊंडु , गर्जिसि, तन्न गुहॆयन्नु निर्गमिसि, निधानवागि चलिसि, हॊरगॆ बंदु निल्लुत्तदॆयो, हागॆये कृष्णनु तन्न निद्रॆयिंद ऎच्चॆत्तुकॊंडु, तन्न कायं हूविनंतह नीलाकारद तिरुमेनियिंद , तन्न गुडियिंद (इल्लि मलगुव कोणॆयिंद) हॊरबंदु, सकल रीतियल्लि अलंकरिसल्पट्ट सिंहासनवन्नेरि गोपिकॆयरन्नु नोडि कनिकरगॊंडु “निमगेनु बेकु? ” ऎंदु आर्द्रदिंद केळलु गोपिकॆयरु तावु बंद कार्यवन्नु हेळिदरु.  
+  
+**इप्पत्नाल्कनॆय पासुरम्--**  
+  
+गोपिकॆयरु कृष्णनन्नु तम्म कोरिकॆय मेरॆगॆ ऎद्दु बरुवुदन्नु, बंदु सिंहासनदल्लि आरोहवागुदन्नु कंडरु. अवरु तावु एतक्कागि बंदरॆंदु मरॆतु कृष्णन आकर्षकवाद नडिगॆ, अवन सुंदर तिरुमेनियन्नु नोडि आनंदिसिदरु. अवरु कृष्णनिगॆ पल्लांडु हेळलु आरंभिसिदरु. कृष्णनु नप्पिन्नै पिराट्टिय समेत सिंहासनदल्लि कूरलु , अवन पाद कमलक्कॆ नमस्करिसिदरु.  
+  
+
+**अन्‌‌ऱु इव्वुलहम् अळन्दाय् अडिपोट्ट्रि  
+शॆन्रङ्गु त्तॆन्निलङ्गै शॆट्राय् तिऱल्‌ पोट्ट्रि  
+पॊन्रुच्चकडम् उदैत्ताय् पुहऴ्‌ पोट्ट्रि  
+कन्रु कुणिला ऎऱिन्दाय् कऴल् पोट्ट्रि  
+कुन्रु कुडैयाय् ऎडुत्ताय् गुणम् पोट्ट्रि  
+वॆन्रु पहैकॆडुक्कुम् निन्‌कैयिल् वेल्‌पोट्ट्रि  
+ऎन्रु ऎन्रु उन्‍ शेवकमे एट्रिप्पऱैकॊळ्वान्  
+इन्रु याम् वन्दोम् इऱङ्गु एलोरॆम्बावाय्॥**
+
+  
+बहळ कालद हिंदॆ, देवतॆगळिगागि महाबलियन्नु मट्टहाकि, ई लोकगळन्नु ऎरडे अडिगळिंद अळॆद पादगळु बहळ काल बाळलि. रावणन लंकॆगे होगि अवनन्नु संहरिसिद निन्न साहस बहुकाल बाळलि. बंडियल्लि नुसुळिद्द शकटासुरनन्नु ऒद्दु कॊंद निन्न कीर्तियु बहुकाल बाळलि. ऒंदु करुविनॊळगॆ हॊक्क राक्षसनन्नू, ऒंदु सेबिन हण्णिन ऒळगॆ हुदुगिद्द राक्षसनन्नू ऒट्टिगॆ ऎसॆदु कॊंद निन्न तिरुवडिगळु बहु काल बाळलि. गोवर्धन बॆट्टवन्ने किरुबॆरळल्लि कॊडॆयागि ऎत्ति हिडिदु, ऎल्लरिगू आश्रय कॊट्ट निन्न गुणवु बहुकाल बाळलि. वैरिगळन्नु ध्वंसगॊळिसुव निन्न कैयल्लिरुव चक्र बहुकाल बाळलि.  
+यावागलू निन्नन्ने हॊगळुव, निन्न सेवॆयन्ने माडुव कैंकर्यद भाग्यवन्नु नमगॆ कॊडु. निन्न अनुग्रहवु सदा नम्म मेलिरलि ऎंदु आंडाळ् कृष्णनिगॆ मंगळाशासनवन्नु माडुत्ताळॆ.  
+  
+**इप्पत्तैदनॆय पासुरम्--**  
+  
+कृष्णनु गोपिकॆयरन्नु निमगॆ व्रतवन्नु पूरैसलु एनादरू बेकागिदॆये ऎंदु केळिदाग , गोपिकॆयरु निन्नन्नु पल्लांडु हाडिद मेलॆ नम्म ऎल्ला दुःखगळू तीरि होदवु, नमगॆ ईग निन्न कैंकर्‍यवन्नु मात्र माडलु अनुमति कॊडु ऎंदु केळुत्तारॆ.
+
+  
+**ऒरुत्ति मगनाय् प्पिऱन्दु, ओरिरविल्  
+ऒरुत्ति मगनाय् ऒळित्तुवळर  
+त्तरिक्किलानागि त्तान् तीङ्गु निनैन्द  
+क्करुत्तै प्पिऴैप्पित्तु क्कञ्जन् वयिट्ट्रिल्  
+नॆरुप्पॆन्न निन्रु नॆडुमाले, उन्नै  
+अरुत्तित्तु वन्दोम् पऱै तरुदियागिल्  
+त्तिऱुत्तक्क शॆल्वमुम् शेवकमुम् याम्‍पाडि  
+वरुत्तमुम् तीर्न्दु मगिऴ्‍न्दु एलोरॆम्बावाय्॥**
+
+  
+मॊदलु देवकिय मगनागि हुट्टि, ऒंदे रात्रियल्लि नंतर यशोदॆय मगनागि , बच्चिट्टु बॆळॆद कृष्णनन्ने कंडु हिडिदु , कंसनु अदन्नु तडॆयलागदे, कृष्णनन्नु कॊल्लुव उपायगळन्नु माडिदनु. आ कंसन हॊट्टॆयल्लि कृष्णनु बॆंकियागि अवनन्नु भयपडिसि, नंतरदल्लि कंसनन्नू, अवन कॆट्ट दुर्बुद्धियन्नू नाशमाडिदनु. नीनु निन्न भक्तरन्नु अत्यंत प्रीतिसुवुदरिंद नावु निन्नन्नु ‘नम्म अगलिकॆय कष्ट , दुःखगळन्नु दूरमाडि, नीनु संतोषदिंद निन्न सौभाग्यवन्नू, कैंकर्‍यवन्नू (यावुदु नप्पिन्नै पिराट्टियू इष्ट पडुवळॊ) नमगॆ दयपालिसबेकॆंदु केळिकॊळ्ळुत्तेवॆ’ ऎंदु कृष्णनन्नु केळिदरु.  
+  
+**इप्पत्तारनॆय पासुरम्--**  
+  
+ई पासुरदल्लि आंडाळ् , व्रतक्कॆ बेकाद सामग्रिगळन्नु केळुत्ताळॆ. मॊदलु नमगेनू बेड ऎंदिद्द आंडाळ् , ईग नमगॆ कैंकर्‍यपरगळु बेकॆंदु केळुत्ताळॆ. अदु एनॆंदरॆ , पांचजन्य – शंख मंगळाशासन माडलु, ऒंदु दीप – कृष्णन मुखवन्नु सरियागि नोडलु , ऒंदु ध्वज – कृष्णन उपस्थितियन्नु तिळिसलु, ऒंदु मेलावरण, कृष्णनिगॆ नॆरळु नीडलु, मुंतादुवु.  
+नम्म पूर्वाचार्‍यरु हेळिद्दारॆ .’आंडाळ् इवन्नॆल्ला बेडिद्दु कृष्णानुभववु पूर्णतॆ मत्तु यशस्सु पडॆयलु.’
+
+  
+**माले मणिवण्णा मार्गऴि नीराडुवान्  
+मेलैयार् शॆय्‍वनगळ् वेण्डुवन केट्टियेल्  
+ञालत्तै ऎल्लाम् नडुङ्ग मुरल्वन  
+पालन्न वण्णत्तु उन् पाञ्जशन्नियमे  
+पोल्‍वन शङ्गङ्गळ् पोय् प्पाडुडैयनवे,  
+शालप्पॆरुम् पऱैये पल्लाण्डु इशैप्पारे  
+कोलविळक्के कॊडिये विदानमे  
+आलिनिलैयाय् अरुळ् ऎलोर् ऎम्बावाय्॥**
+
+  
+ओह्, भक्तरल्लि प्रीतियुळ्ळवने, नील माणिक्यदंतॆ बण्णवन्नु हॊंदिरुववने, कोमल अरळी ऎलॆय मेलॆ प्रळय कालदल्लि निद्रिसुववने, नीनु नम्मन्नु एनु बेकॆंदु केळिद्दरिंद , नम्म पूर्वजरु नडॆसिकॊंडु होद पद्धतियंतॆ नावु केळुत्तेवॆ.  
+नमगॆ बलवागि शब्दवन्नु हॊरडिसुव, जगत्तन्ने नडुगिसबल्ल बॆळ्ळगिन शंख – पांचजन्यवु बेकु. विस्तारवागिरुव दॊड्ड डोलु, नम्म जॊतॆ तिरुप्पल्लांडु हाडुववरु, दीप, ध्वज मत्तु कॊडॆयंतह मेलावरण बेकु . ऎंदु आंडाळ् कृष्णनन्नु केळुत्ताळॆ.  
+  
+**इप्पत्तेळनॆय पासुरम्--**  
+ई पासुरदल्लि आंडाळ्, ऎंबॆरुमानर विशिष्ट गुणवाद, तनगॆ ऒलियुववरन्नू, ऒलियदे इरुववरन्नू आकर्षिसुव गुणवन्नु विवरिसुत्ताळॆ. उन्नत मट्टद पुरुषार्थवाद (GOAL) सायुज्य मोक्षम् – अंदरॆ पॆरुमाळिनिंद ऒंद क्षणवू बेर्पडिसलागदे, निरंतर अवन सेवॆयन्नु माडुवुदे ऎंदु.
+
+  
+**कूडारै वॆल्लुम् शीर् गोविंदा, उन् तन्नै  
+प्पाडि पऱैकॊंडु याम् पॆऱु शम्मानम्  
+नाडु पुगऴुम् परिशिनाल् नन्राग  
+शूडगमे तोळ्‍वळैये तोडे शॆविप्पूवे  
+पाडगमे ऎन्रु अनैय पल्‍कलनुम् याम् अणिवोम्  
+आडैयुडुप्पोम् अदन्‍पिन्ने पाल्चोऱु,  
+मूडनैपैदु मुऴङ्गै वऴिवार  
+क्कूडियिरुन्दु कुळिर्न्दु एलोरॆम्बावाय्॥**
+
+  
+ओह्! गोविंदा! निनगॆ बग्गदे इरुव शत्रुगळन्नु गॆल्लुव उत्तम गुणवन्नु हॊंदिरुववने, निन्नन्नु हाडि हॊगळुवुदक्कागि नमगॆ सिगुव बहुमानवेनॆंदरॆ, मॊदलु नमगॆ कैकर्‍यप्राप्ति. मत्तु नमगॆ नीनु मत्तु नप्पिन्नै पिराट्टियु तॊडिसुव आभरणगळु : कैगळिगॆ बळॆ, तोळुगळिगॆ तोळुबंदि, किविगळिगॆ ओलॆ, किविगळ मेल्भागक्कॆ सॆवि पू, कालुगळिगॆ गॆज्जॆ, मत्तु मुंताद आभरणगळन्नु तॊडिसि, नीवु ईगागले कट्टल्पट्ट वस्त्रगळन्नू नमगॆ तॊडिसुत्तीरि. ई वैभोगवन्नु ऊरिगॆ ऊरे कॊंडाडुत्तदॆ. इदाद मेलॆ अक्कार अडिशिल्‍न्नु तिन्नलु कॊडुत्तीरि. इदरिंद तुप्पवु सोरि होगि नम्म मॊळकैवरॆगू हरिदु बरुत्तदॆ. ई रीति ऒट्टिगॆ तिन्नुवुदरिंद कृष्णानुभवदिंद नम्म मनस्सु तण्णगागुत्तदॆ.  
+  
+**इप्पत्तॆंटनॆय पासुरम्-**–  
+  
+ई पासुरदल्लि आंडाळ् ऎल्ला जीवात्मगळिगू , परमात्मनिगू इरुव संबंधवन्नू , तन्न असमर्थतॆयन्नू (बेरॆ रीतियल्लि होगलु), अवन गुणवाद ‘ऎल्लरन्नू उद्धरिसुव’, यारन्नू द्वेषिसद, बृंदावनद हसुविनंतिरुव मत्तु यावुदन्नू, यारिंदलू अपेक्षिसद अवन स्वभाववन्नु विवरिसुत्ताळॆ.
+
+  
+**कऱवैगळ् पिन्‍शॆन्रु कानम् शेर्न्दु उण्बोम्,  
+अऱिवॊन्रुमिल्लाद आय्कुलत्तु, उन्‍तन्नै  
+प्पिऱविप्पॆऱुन्दनै पुण्णियम् याम् उडैयोम्  
+कुऱैवॊन्रुमिल्लाद गोविंदा! उन्‍तन्नो  
+डुऱवेल्, नमक्किङ्गि ऒऴिक्कवॊऴियादु  
+अऱियाद पिळ्ळैगळोम् अन्बिनाल्, उन्‍तन्नै  
+च्चिऱुपेर अऴैत्तनवुम् शीऱि अऱुळादे  
+इऱैवा नी ताराय् पऱै एलोर् ऎम्बावाय्॥  **
+
+  
+यावुदे कॊरतॆयिरद (लोपविरद) गोविंदा, नावु दिनवू ई हसुगळन्नु मेयिसलु अडविगॆ करॆदुकॊंडु होगुत्तेवॆ. महा महिमनाद नीनु, नम्मंतह तिळुवळिकॆयिल्लदवर संततियल्लि हुट्टिद्दु, (अवतारवन्नॆत्तिद्दु) नम्म अदृष्ट. ओह्, भगवंतने! नम्म मत्तु निन्न नडुवॆ इरुव संबंधवन्नु यारू बलपडिसलू आगुवुदिल्ल, यारू सडिलपडिसलू आगुवुदिल्ल. नावु निन्नन्नु प्रीतियिंद सामान्यवाद , हसु मेयिसुव आडुभाषॆयल्लि करॆदुद्दरिंद कोपगॊळ्ळबेड. नमगॆ निन्न कैंकर्‍यद भाग्यवन्नु, नावु केळुत्तिरुव परिणामवन्नू (end result) कॊडु ऎंदु आंडाळ् कृष्णनल्लि केळिकॊळ्ळुत्ताळॆ.  
+  
+**इप्पत्तॊंबत्तनॆय पासुरम्--**
+ई पासुरदल्लि आंडाळ्, ऎंबॆरुमानरिगॆ कैंकर्‍यवन्नु माडुवुदु नम्म संतोषक्कागि अल्ल, भगवंतन संतोषक्कागि मात्रवे ऎंदु तिळियपडिसुत्ताळॆ. ई व्रतपालनॆ ऒंदु नॆप मात्र. कृष्णानुभववन्नु पडॆयलु इरुव आळवाद आसॆयिंद ई व्रतवन्नु अनुसरिसिद्देनॆ ऎंदु तिळिसुत्ताळॆ.
+
+  
+**शिट्ट्रम् शिऱुकाले वन्दु उन्नै च्चेवित्तु, उन्  
+पॊट्ट्रामरैयडिये पोट्ट्रुम् पॊरुळ्‍केळाय्  
+पॆट्ट्रम् मेय्‌तुण्णुम् कुलत्तिल् पिऱन्दु, नी  
+कुट्ट्रेवल् ऎङ्गळै क्कॊळ्ळामल् पोगादु  
+इट्ट्रैप्पऱैकॊळ्वान् अन्रु काण् गोविंदा  
+ऎट्ट्रैक्कुम् एऴेऴ्‍पिऱविक्कुम्, उन्‍तन्नोडु  
+उट्ट्रोमेयावोम् उनक्के नाम् आट् चॆय्वोम्  
+मट्ट्रैनम् कामङ्गळ् माट्ट्रु एलोर् ऎम्बावाय्॥**
+
+  
+ओह्, गोविंदा!! नावु मुंजानॆ बेग ऎद्दु इल्लिगॆ बंदु निन्न तावरॆयंतह चरण कमलगळिगॆ बग्गि वंदिसि, मंगळाशासनवन्नु माडिद परिणामवन्नु तिळिदुकॊळ्ळलु नीनु हसुमेयिसुववर संततियल्लि जन्मवॆत्तिद्दीय. नीनु हसुमेयिसुव जनगळाद नम्म रहस्य कैंकर्‍यवन्नु स्वीकरिसदॆ इरुव हागिल्ल. नावु निन्निंद संगीत साधनवाद डोलन्नु तॆगॆदुकूळ्ळलु इल्लिगॆ बरलिल्ल. नावु अनियमित कालदवरॆगू , ऎष्टु जन्मगळन्नॆत्तिदरू निन्न जॊतॆ संबंधवन्नू संपर्कवन्नू हॊंदिरबेकु. नावु निनगागि कैंकर्‍यवन्नु ‘निनगागि मात्रवे’ माडबेकु. नावु आ कैंकर्‍यवन्नु माडुवाग ‘नम्म संतोषक्कागि माडुत्तिद्देवॆ ‘ ऎंब योचनॆयन्नु नीनु तॆगॆदुहाकबेकु. नीनु नम्मन्नु करुणॆयिंद अनुग्रहिसु. निन्न संतोषक्कागि मात्रवे नावु कैंकर्‍यवन्नु माडुत्तिद्देवॆ ऎंदु अनुग्रहिसु. ऎंदु आंडाळ् कृष्णनन्नु केळिकॊळ्ळुत्ताळॆ.  
+  
+**मूवत्तनॆय पासुरम्--**  
+  
+ऎंबॆरुमानरु आंडाळ्‍न इच्छॆयन्नु ईडेरिसुत्तेनॆंदु हेळिदाग , आंडाळ् तन्न हसु मेयिसुव हुडुगिय रूपदिंद (आ भावनॆयिंद) बंदु तन्न सहज स्थितिय आंडाळ् आगि बदलागुत्ताळॆ.  
+अवळु यारु ई मूवत्तु पासुरगळन्नु हाडुत्तारो, अवरु तानु माडिद कैंकर्‍यक्कॆ समनागुत्तारॆ (अवरिगॆ तन्नंतह शुद्ध मनस्थिति इल्लदिद्दरू) ऎंदु दृढीकरिसुत्ताळॆ. बेरॆ रीतियल्लि हेळुवुदादरॆ तिरु आय्‍प्पाडिय (गोकुलद) गोपिकॆयरु याव रीति कृष्णन बग्गॆ अनुभव हॊंदिद्दरो, अवरिगाद प्रयोजनवे ई पासुरगळन्नु हाडुववरिगॆ आगुत्तदॆ ऎंदु आण्डाळ् आशीर्वदिसुत्ताळॆ.  
+आंडाळ् ई कॊनॆय पासुरदल्लि हालु कडलु कडॆयुवुदर बग्गॆ हेळुत्ताळॆ. हागॆ कडॆदाग श्रीलक्ष्मि पिराट्टियु उदयिसि, पॆरुमाळन्ने मदुवॆयागुवुदरिंद आंडाळ् कूडा ई पासुरदल्लि समुद्रमथनद बग्गॆ उल्लेखिसुत्ताळॆ.  
+आंडाळिगॆ आचार्‍याभिमान (आचार्‍यरिगॆ प्रीतिपात्रळागि) इद्दुद्दरिंद अवळु भट्टर्‌पिरान् कोदै (पॆरियाऴ्वारिन मगळु) ऎंदु प्रबंधद कॊनॆयल्लि हेळिद्दाळॆ.
+
+**वङ्गक्कडल् कडैन्द मादवनै क्केशवनै  
+त्तिङ्गळ् तिरुमुगत्तु च्चेयिऴैयार् शॆन्रु इऱैञ्जि  
+अङ्ग प्पऱैकॊण्ड वाट्रै, अण्णिपुदुवै  
+प्पैङ्गमल त्तण् तॆरियल् पट्टर् पिरान् कोदैशॊन्न  
+शङ्गत्तमिऴ् मालै मुप्पदुम् तप्पामे  
+इङ्गु इप्परिशुरैप्पार् ईरिरण्डु माल्वरैत्तोळ्  
+शॆङ्गण् तिरुमुगत्तु च्चॆल्वत्तिरुमालाल्  
+ऎङ्गुम् तिरुवरुळ् पॆट्ट्रु इन्बुऱुवर् ऎम्बावाय्॥**
+
+केशवनु , अत्युन्नतवादवनु .हालिन समुद्रवन्नु कडॆयुत्तानॆ. तिरुआय्‍प्पाडियल्लि हसुमेयिसुव गोपिकॆयरु , सुंदरवाद चंद्रनंतह मुखवुळ्ळवरु, अनेक आभरणगळन्नु तॊट्टु , आ ऎंबॆरुमानरन्नु पूजिसिद्दरिंद अनेक लाभगळन्नु पडॆदरु. श्रीविल्लिपुत्तूरिनल्लि हुट्टिद , पॆरियाळ्वारिन मगळाद आंडाळ्, शीतल कमलद हूगळ मालॆयन्नु तॊट्टु, करुणॆयिंद ई कथॆयन्नु तन्न मूवत्तु पासुरगळन्नॊळगॊंड तिरुप्पावै मूलक हेळिरुत्ताळॆ. ई मूवत्तु पासुरगळन्नु , यावुदन्नू बिडदॆ हेळुवुदरिंद , पर्वतदंतह भुजगळन्नु हॊंदिरुव, कमलदंतह कॆंपाद कण्णुगळन्नु हॊंदिरुव, महा श्रीमंतनाद ऎंबॆरुमानर कृपॆगॆ पात्ररागुत्तारॆ. अंतह जनगळु याव स्थळदल्लू अत्यंत आनंदितरागि जीविसुत्तारॆ ऎंदु आंडाळ् आशीर्वदिसुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+नीळातुंग स्तनगिरितटी सुप्तमुद्बोध्य कृष्णं  
+
+पारार्थ्यं स्वं श्रुति शत शिर सिद्ध मध्यापयंती  
+स्वोच्छिष्टायां स्रजि निगळितं  या बलात्कृत्य भुंक्ते
+
+गोदा तस्यै नम इद मिदं भूय एवास्तु भूयः
+
+ 
+
+नीळादेवि (भगवानुडि पत्नुललो ऒकरु) अवतारमैन नप्पिन्नै पिराट्टि यॊक्क स्तनमुलपैन श्री कृष्णुडु निद्रिस्तुन्नाडु. आमॆ स्तनमु पर्वतमु यॊक्क लोयला उंदि. आंडाळ् अंतकु मुंदु तानु धरिंचिन दंडतो  श्री कृष्णुडिनि बधिंचिंदि. आमॆ श्री कृष्णुडिनि मेल्कॊलुपुतू, वेदांतमुललो स्पष्टंगा चूपबडिन पारतंत्रियं (आंडाळ् यॊक्क पारतंत्रियं ) गुरिंचि वारिकि तॆलियजेस्तुंदि. बलवंतंगा भगवानुनि वद्दकु वॆळ्लि अतनिनि आनंदिंचि, चिरकालं अक्कडे उन्न आमॆकु ना वंदनालु. 
+
+अन्नवयल् पुदुवै आंडाळ् अरंगऱ्कु   
+प्पन्नु तिरुप्पावै प्पल्पदियं – इन्निशैयाल्   
+पाडि क्कॊडुत्ताळ् नऱ्पामालै  पूमालै   
+शूडिक्कॊडुत्ताळै च्चॊल्लु 
+
+चुट्टू हंसलु पॊलाललो विहरिस्तुन्न श्रीविल्लिपुत्तुर्लो अवतरिंचिन आंडाळ् नाचियार्, दयतो तिरुप्पावै प्रबंधान्नि तीपि आनवालतो रचिंचि, श्री रंगनाथुनिकि पद्यालमाल रूपमुगा अर्पिंचिंदि. आमॆ पूलतो चेसिन दंडलनु मॊदट तानु धरिंचि आपै समर्पिंचिंदि कूडा. आ गॊप्प आंडाळ् गुरिंचि पाडंडि.
+
+शूडिक्कॊडुत्त शुडर् क्कॊडिये! तॊल्पावै   
+प्पाडि यरुळ वल्ल पल्वळैयाय् – नाडि नी   
+वेंगड वऱ्कॆन्नै विदि यॆन्ऱ इम्मात्तं   
+नां कडवा वण्णमे नल्गु
+
+पूलमाललु मॊदट तानु धरिंचि आपै समर्पिंचिन मॆरिसे लत लांटि ओ! अम्मा, चाला कालंगा पाटिस्तुन्न पावै नोंबु (नोमु) गुरिंचि दयतो पाडि, तन दिव्य चेतुलकु गाजुलु धरिंचिन ओ अम्मा! तिरुवॆंगडंलो भगवानुडिकि दासिगा उंडालनि नीवु मन्मथुनि वेडुकुन्नावु. मेमु वारिनि वेडुकुने अवसरं राकुंडा नी कृपा वर्षान्नि मापै कुरिपिंचालि.
+
+---
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+**मॊदटि पाशुरमु-** आंडाळ्  गॊल्ल भामलनु, कालान्नि प्रशंसिस्तू, भगवान् मात्रमे   मन अंतिम लक्ष्यमनि मरियु साधनमनि प्रशंसिस्तू, कृष्णानुभवं पॊंदालने संकल्पमुतो मार्गळि नोमुनि पाटिंचालनि निश्चयिंचुकुंदि.
+
+मार्गळि त्तिंगल् मदि निऱैन्द नन्नाळाल्  
+नीराड प्पोदुवीर्, पोदुमिनो नेरिळैयीर्  
+शीर् मल्गुम् आय् प्पाडि शॆल्वच्चिऱु मीर्गाळ्  
+कूर्वेल् कॊडुं तॊळिलन् नन्दगोपन् कुमरन्  
+एर् आर् न्द कण्णि यशोदै यिळंशिंगम्  
+कार्मेनि च्चॆंगण् कदिर्मदियं पोल् मुगत्तान्  
+नारायणने नमक्के पऱैतरुवान्  
+पारोर् पुगळप्पडिन्देलो रॆम्बावाय्
+
+ओहो ! इदि मार्गशीर्ष मासमु.वॆन्नॆल निंडिन मंचिरोजु. ओ अंदमैन आभरणमुलु गल पडुचुलारा! इश्वर्यमुतो निंडिन व्रेपल्लॆलो संपदलतो तुलतूगुचुन्न ओ बालिकलारा! ई मार्गशीर्ष स्नानमु चेयवलॆननि संकल्पमुन्नचो रंडु.मुंदु नडुवुडु. वाडियगु वेलायुधमुनु दाल्चि ए विधमगु आपद राकुंडा कापाडुचुन्न श्री नंदगोपुल कुमारुडुनु, अंदमगु कन्नुलतो अलरुचुन्न यशोद यॊक्क बाल सिंहमुनु, नीलमेघश्यमुडुनु, ऎऱ्ऱ तामरलपोलिन कन्नुलु कलवाडुनु, सूर्युनिवलॆ प्रकाशमुनु, चंद्रुनिवलॆ आह्लादमुनु ईयजालिन दिव्यमुखमंडलमु कलवाडुनु अयिन नारायणुडे. आतनिने तप्प वेरॊकरिनि अर्दिंचनि मनके , मनमपेक्षिंचु व्रत सादनमगु ‘पर’ अनु वाद्यमुनु ईयनुन्नाडु.मनमी व्रतमु चेयुटनु चूचि लोकुलंदरू संतोषिंचुनट्लु मीरु अंदरु वच्चि ई व्रतमुलो चेरुडु.
+
+**.रॆंडव पाशुरमु-** कृष्णानुभवंलो पाल्गॊनेटप्पुडु चेयवलसिन पनुलु  मरियु चेयकूडनि पनुल जाबितानु आमॆ विवरिस्तुंदि. भगवान् कि शरणागति चेसिन मनकु, पूर्वाचार्युले मार्गदर्शकुलु अनि आमॆ विवरिंचिंदि.
+
+वैयत्तु वाळ्वीर्गाळ् नामुम् नम् पावैक्कु  
+च्चॆय्युम् किरिशैगळ् केळीरो पार्कडलुळ्  
+पैयत्तु यिन्ऱ परमन् अडिपाडि  
+नॆय्युण्णोम् पालुण्णोम् नाट्काले नीराडि  
+मै यिट्टु ऎळुदोम् मलरिट्टु नाम् मुडियोम्  
+शॆय्यादन शॆय्योम् तीक्कुरळै च्चॆन्ऱोदोम्  
+ऐय्यमुम् पिच्चैयुम् आन्दनैयुम् कैकाट्टि  
+उय्यु माऱैण्णि युगन्देलो रॆम्बावाय्.
+
+कृष्णुडवतरिंचिन कालमुलो ई लोकमुलो पुट्टि दुःखमयमगु ई प्रपंचमुलो कूड आनंदमुने अनुभविंचुचुन्न वारलारा ! मेमु मा व्रतमुनकु चेयु क्रियाकलापमु विनुडु. पाल समुद्रमुलो ध्वनि काकुंडा मॆल्लगा पंडुकॊनियुन्न आ परमपुरुषुनि पादमुलकु मंगळमु पाडॆदमु. ई व्रत समयमुलो नेतिनि गानि , पालनुगानि मे मारगिंपमु.तॆल्लवारु जामुनने लेचि स्नानमु चेसॆदमु.कंटिकि काटुक पॆट्टुकॊनमु, कॊप्पुलो पूवुलु मुडुवमु. मा पॆद्दलु आचरिंपनि पनुल नाचरिंपमु. इतरुलकु बाध कलिगिंचु माटलनु , असत्य वाक्यमुलनु ऎच्चोटनु पलुकमु. ज्ञानाधिकुलनु अधिक धन धान्यादुलतो सत्करिंचुचुंदुमु. ब्रह्मचारुलकु सन्यासुलकु भिक्ष नॊसंगुचुंदुमु.मेमु उज्जीविंचु विधमुने पर्यालोचन चेसुकॊंदुमु. दीनि नंतनु विनि मीरानंदिंपगोरुचुन्नामु.
+
+**मूडव पाशुरमु-**. कृष्णानुभवमुनु आस्वादिंचडानिकि आमॆकु अनुमति इच्चिन   बृंदावनमुलोनि वारंदरिकी आ यॊक्क प्रयोजनमुलु कलगालनि आंडाळ् प्रार्थिस्तुंदि. प्रति ऒक्करू कृष्णानुभवं पॊंदालि अनि अर्धमु.
+
+ॐगि युलगळन्द उत्तमन् पेर् पाडि  
+नांगळ् नम् पावैक्कु च्चाऱ्ऱि नीराडिनाल्  
+तींगिन्ऱि नाडॆल्लाम् तिंगळ् मुम्मारि पॆय् दु  
+ॐगु पॆरुं शॆन्नॆल् ऊडु कयलुगळ  
+पूंगुवळै पोदिल् पॊरिवण्डु कण्पडुप्प  
+तेंगादे पुक्किरुन्दु शीर्तमुलै पऱ्ऱि  
+वांग, क्कुडम् निऱैक्कुम् वळ्ळल् पॆरुं पशुक्कळ्  
+नींगाद शॆल्वम् निरैन्देलो रॆम्बावाय्.
+
+बलि चक्रवर्ति इच्चिन दानमु नंदि आकाशमु वरकु पॆरिगि मूडु लोकमुलनु तनपादमुलचे कॊलिचिन पुरुषोत्तमुडगु त्रिविक्रमुनि दिव्य नाममुलनु गानमु चेसि मेमु मा व्रतमु अनु मिषतो स्नानमु चेयगने देशमंतयु नॆलकु मूडु वानलु पडि ईतिबाधलु लेक सुखमुगा उंडवलॆनु. आकाशमुवरकु पॆरिगिन वरिचेललो चेपलु त्रुळ्ळि पडुचुंडगा , कलुव पूवुललो मनोहरमुलगु तुम्मॆदलु निद्रिंचुचुंडगा , सस्यमुलु समृद्दमुलै युंडवलॆनु.पालु पितुकुटकु कॊट्टमुलो दूरि स्तिरमुगा कूर्चुंडि पॊदुगुनंटगने पालु कुंडलु निंडुनट्लु चेपु गोवुलु समृद्दमुगा नुंडवलॆनु. नश्वरमु कानि संपद देशमंता निंडवलॆनु.
+
+**नाल्गव पाशुरमु-** आंडाळ् ऒक नॆललो मूडु सार्लु (ब्रह्मणुल कॊरकु, राजु मरियु पवित्रमैन स्त्रील कॊरकु) वर्षिंचालनि पर्जन्य देवुडिनि आदेशिस्तुंदि, तद्वारा बृंदावनमुलो प्रजलु संपन्नमुगा जीविस्तू, कृष्णानुभवमुनु पॊंदवच्चु.
+
+आळि मळैक्कण्णा  ऒन्ऱु नीकै करवेल्  
+आळियुळ् पुक्कु मुगुन्दु कॊडार्तेऱि  
+ऊळि मुदल्वन् उरुवम् पोल् मॆयि कऱुत्तु  
+पाळियं तोळुडै पऱ्पनाबन् कैयिल्  
+आळि पोळ् मिन्नि, वलम्बुरि पोल् निन्ऱु अदिर् न्दु  
+ताळादे शार् ङ्ग मुदैत्त शरमळैपोल्  
+वाळवुलगिनिल् पॆय् दिडाय् नांगळुम्  
+मार्गळि नीराड मगिळिन्देलो रॆम्बावाय्
+
+गंभीर स्वभावुडा ! वर्ष निर्वाहकुडा ! ओ पर्जन्य देवा ! नीवु दात्रुत्वमुलो चूपु औदार्यमुनु ए मात्रमुनु संकोचिंपचेयकुमु. गंभीरमगु समुद्रमुलो मध्यकु पोयि , आ समुद्र जलमुनंतनु नीवु पूर्तिगा त्रागि गर्जिंचि आकाशमुन व्यापिंचि सर्वजगत्कारण भूतुडगु श्रीमन्नारायणुनि दिव्य विग्रहमु वलॆ श्यामल मूर्तिवै आ पद्म नाभुनि विशाल सुंदरबाहु युगळिलो दक्षिण बाहुवु नंदलि चक्रमुवलॆ मॆरसि ऎडम चेतिलोनि शंखमुवलॆ उरिमि शार्ङमनु धनस्सु नुंडि विडिचिन बाणमुल वर्षमा अनुनट्लु लोकमंतयु सुखिंचुनट्लु मेमु संतोषमुतो मार्गशीर्ष स्नानमु चेयुनट्लु वर्षिंपुमु.
+
+**ऐदव पाशुरमु-** ऎंबॆरुमान् यॊक्क दिव्य नामालनु निरंतरं पठिंचडंतो मन अन्नि कर्मलु (पाप पुण्यालु रॆंडू) मटुमायमवुतायनि आंडाळ् चूपिस्तुंदि. मन पूर्व कर्मलु निप्पुलो वेसिन दूदि वलॆ कालिपोतायि, भविष्यत्तुलो चेसे कर्मलु तामराकुपै नीरुवलॆ अंटकुंडा पोतायि. इक्कड गमनिंचवलसिन मुख्यमैन अंशमु एमिटंटे, मनमु गतंलो चेसिन पाप कर्मलन्नी ऎंबॆरुमान् तॊलगिस्ताडु. मनमु भविष्यत्तुलो तॆलियक चेयबोये पापमुलु कूडा तॊलगिस्ताडु. कानी, भविष्यत्तुलो तॆलिसि चेसे पाप कर्मल फलितमुनु मात्रमु अनुभविंचेला चेस्ताडु.
+
+मायनै मन्नु, वडमदुरै मैन्दनै  
+त्तूय पॆरुनीर् यमुनै त्तुऱैवनै  
+आयर् कुलत्तिनिल् तोन्ऱुम् मणिविळक्कै  
+त्तायैक्कुडल् विळक्कम् शॆय्द दामोदरनै  
+तूयोमाय् वन्दुनाम् तूमलर् तूवित्तॊळुदु  
+वायिनाल् पाडि, मनत्तिनल् शिन्दिक्क  
+पोय पिळ्ळैयुम् प्पुगु दरुवा निन्ऱनवुम्  
+तीयिनिल् तूशागुं शॆप्पेलो रॆम्बावाय्
+
+आश्चर्यकरमुलगु चेष्टलु कलवाडुनु, नित्यमु भगवत्संबंधमुगल उत्तरदेशमुनंदलि मधुरानगरिकि निर्वाहकुडुनु , पवित्रमु अगाधमुनगु जलमुगल यमुनानदि रेवे तनकु गुरुतुगा कलवाडुनु , गोपवंशमुन प्रकाशिंचिन मंगळ दीपमु अयिनवाडुनु,तल्लि यशोद गर्भमुनु प्रकाशिंपचेयुनटुलु त्राडुचे कट्टबडि दामोदरुडैन वाडुनुनगु कृष्ण भगवानुनि वद्दकु पवित्रुलमै वच्चि मनमु परिशुद्दमुलगु पुष्पमुलतो नर्चिंचि अंजलि घटिंचि वाक्कुतो कीर्तिंचि मनसारा ध्यानिंचिनचो मन पूर्वसंचित पापराशियु , आगामि पापराशियु अग्निलो पडिन दूदिवले भस्ममैपोवुनु.कावुन भगवानुनि नाममुलनु पाडुडु.
+
+ई विधंगा, मॊदटि ऐदु पाशुरमुल द्वारा, ऎंबॆरुमान् यॊक्क पर (श्रीवैकुंठंलो श्रीमन्नारायण), व्यूह (क्षीर समुद्रमुलोनि श्री महाविष्णुवु), विभव (त्रिविक्रमुडु), अंतर्यामि (वरुणुनि अंतर्यामियैन), अर्च (वडमधुर यॊक्क भगवान्) स्वरूपाल गुरिंचि विवरिंबडिंदि.
+
+---
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+इप्पुडु, आरव पाशुरमु नुंडि पदिहेनव पाशुरमु वरकु, तिरुवाय् प्पाडि (श्री गोकुलं) लोनि ऐदु लक्षल गॊल्ल भामलनु मेल्कॊलपडानिकि प्रतिनिधुलुगा आंडाळ् पदि मंदि गोपिकलनु मेल्कॊल्पुतुंदि. आमॆ वेदलो  नैपुण्यमु उन्न पदि मंदि भक्तुलनु मेल्कॊलिपे विधानमु बट्टि ई पाशुरमुलु अमर्चबड्डायि.
+
+**आरव पाशुरमु-** इंदुलो, आमॆ कृष्णानुभवानिकि क्रॊत्तदगुटचे ई व्रत वैभवमु तॆलियक तानॊक्कतिये तन भवनमुलो परुंडि वॆलिकि राकुंडा उन्न ऒक मुग्धनु लेपुचुन्नारु. भागवंतुडिनि अनुभविंचडंलो इदि प्रथम पर्व निष्ठ (मॊदटि दशलो प्रवेशिंचडं). इतर भक्तुलतो कलिसि उंडालनि अर्थं चेसुकुंटे, अदि चरम पर्व निष्ठ  (अंतिम दशलो प्रवेशिंचडं) अवुतुंदि.
+
+पुळ्ळुम् शिलुंबिन काण् पुळ्ळ रैयन् कोयिल्  
+वॆळ्ळै विळिशंगिन् पेररवम् केट्टिलैयो  
+पिळ्ळाय् ऎळुंदिराय् पेय् मुलै नंजुण्डु  
+कळ्ळ च्चगडं कलक्कळिय क्कालोच्चि  
+वॆळ्ळत्तरविल् तुयिल् अमर् न्द वित्तिनै  
+उळ्ळत्तु क्कॊंडु मुनिवर्गळुम् योगिगळुम्  
+मॆळ्ळ वॆळुन्दु अरियन्ऱ पेररवम्  
+उळ्ळम् पुगुन्दु कुळिर् न्देलो रॆम्बावाय्.
+
+आहारमुनु आर्जिंचु कॊनुटकै लेचि पक्षुलु कलकल लाडुतू पोवुचुन्नायि. आ पक्षुलकु नायकुडैन गरुत्मंतुनकु स्वामि यगु श्री महाविष्णुवु आलयमुलो तॆल्लनि शंखमु सेवलकु समयमैनदि रंडनि पॆद्द ध्वनि चेयुचुन्नदि. आ ध्वनि विनुट लेदा ! ओ पिल्ला! लॆम्मु!. मेमु ऎवरु लेपगा लेचितिमन्न संदेहमु कलुग वच्चु. पूतन  यॊक्क स्तनमुलंदुंडु विषमुनारगिंचिनवाडुनु ,  असूरावेषमु कलिगि चंपुटकु वच्चिन शकटमुनु कीलूडुनट्लु, पालकै एड्चि कालुचाचि पॊडिपॊडि यगुनट्लु चेसिनवाडुनु, क्षीर समुद्रमुलो चल्लनि मॆत्तनि सुकुमारमैन आदिशेषुनिपै लोकरक्षण चिंततो योगनिद्रलो उन्न जगत् काराभूतुडगु आ सर्वेश्वरुनि तम हृदयमुलो पदिलपरचुकॊनि मॆल्लगा लेचुचुन्न मुनुलनु योगुलनु हरि-हरि-हरि यनुचुंडु नपुडु वॆडलिन पॆद्दध्वनि मा हृदयमुललो चॊच्चि, चल्ल परचि मम्मुलनु मॆलकॊल्पिनदि – नीवु कूडा लेचिराम्मु.
+
+**एडव पाशुरमु-** इंदुलो, कृष्णानुभवमुलो प्रावीण्यं उन्न ऒक गोपिकनु आंडाळ्  मेल्कॊलुपुतुंदि. अयिते, ई गोपिक अंडाळ् मरियु आमॆ स्नेहितुल मधुरमैन स्वरान्नि विनडानिकि तन इंटि लोपले उंदि.
+
+कीशु कीशॆन्ऱॆंगुं आनै च्चात्तन् कलन्दु  
+पेशिन पेच्चरवम् केट्टिलैयो  पेय् प्पॆण्णे  
+काशुम् पिरप्पुम् कलकलप्पक्कै पेर्तु  
+वाश नऱुं कुळल् आयिच्चियर् मत्तिनाल्  
+ओशै पडुत्त तयिर् अरवम् केट्टिलैयो  
+नायक प्पॆण्पिळ्ळाय्  नारायणन् मूर्ति  
+केशावनै प्पाडवुम् नीकेट्टे किडत्तियो  
+तेश मुडैयाय् तिऱ वेलो रॆम्बावाय्.
+
+भरद्वाज पक्षुलु पगलु विडिपोदुमु कदायनि तॆल्लवारुजामुन कलिसिकॊनि अन्नि वैपुल एवेवो माटलाडुकॊनुचुन्नवि. आ माटललोनि द्वनिनैननू नीवु विनलेदा !
+
+ओ पिच्चिदाना! कुसुमालंकृतमुलगु केशबंधमुलु वीडुटचे सुगंधमु वेदजल्लुचुन्न जुट्टु मुडुलु गल गोपिकलु, कव्वमुतो पॆरुगुनु चिलुकुतुंडगा, वारि चेतुल कंकण ध्वनुलु, वारि मॆडलो आभरणाल ध्वनुलतो आ शब्दमु विजृंभिंचि, आकाशमुनंटुचुन्नवि. आ द्वनिनि विनलेदा? ओ नायकुलारा ! सर्व पदार्दमुललो वात्सल्यमुतो व्यापिंचियुंडि ,मनकु कन्पडवलॆननि मूर्तिमंतुडै कृष्णुडु गा अवतरिंचि , विरोधुलनु नशिंपचेसिन प्रभुवुनु कीर्तिंचुचुंडगा विनियुनु, नीवु परुंडियुंटिवा ? नी तेजस्सु माकु कन्पट्टुचुन्नदि. दानिनड्डगिंपक मेमु दर्शिंचि यनुभविंचुनट्लु तलुपु तॆरववलयुनु.
+
+**ऎनिमिदव पाशुरमु-** इंदुलो आमॆ श्रीकृष्णुडिकि चाला नच्चिन गोपिकनु निद्रलो नुंडि मेल्कॊलुपुतुंदि. आ कारणंगा आ गोपिक चाला गर्वंतो उंडेदि.
+
+कीळ् वानम् वॆळ्ळॆन्ऱु ऎरुमै शिऱुवीडु  
+मेय्वान् परन्दन काण् मिक्कुळ्ळ पिळ्ळैगळुम्  
+पोवान् पोगिन्ऱारै पोगामल् कात्तु, उन्नै  
+क्कूवुवान् वन्दु निन्ऱोम् कोदुकलम् उडैय  
+पावाय्  ऎळुन्दिराय् पाडि प्पऱै कॊण्डु  
+मावाय् पिळन्दानै मल्लरै माट्टिय  
+देवादि देवनै च्चॆन्ऱुनाम् शेवित्ताल्  
+आवावॆन्ऱाराय् न्दरुळेलो रॆम्बावाय्.
+
+श्रीकृष्णुडिकि प्रियमैन ओ गोपिका! तूर्पु दिक्कुन तॆल्लवारुतुन्नदि. चिन्न बीडुलोनिकि मेयुटकु विडुवबडिन गेदॆलु विच्चलविडिगा तिरुगुतुन्नायि. मिगिलिन गोपिकलंदरु कूडा व्रत स्थलानिकि बयलुदेरारु, अला पोवुटये तमकु प्रयुजनमनुनट्लु वॆळुचुन्नारु. आ पोयेवारिनि आपि मेमु निन्नु पिलुचुटकु नी वाकिट वच्चि निलुचुन्नामु. कुतूहलमु कलदाना – ओ पडती ! लेचिरम्मु!, केशि अने राक्षसुडि चील्चि वधिंचिन वानिनि, कंसुनि मल्लयोधुलनु चंपिन  वानिनि,   नित्यासुरुलकु नायकुडैन कृष्णुडिनि मनं वॆळ्ळि आराधिस्ते, अतनु मन लोपालनु विश्लेषिंचि त्वरगा मनल्नि अनुग्रहिंचि कटाक्षिंचुनु .
+
+**तॊम्मिदव पाशुरमु-** इक्कड, आमॆ ऎंबॆरुमान्  मात्रमे उपायमनि दृढमैन नम्मकमु उंडि, ऎंबॆरुमान् तो विविध मनोहरमैन रीतुललो वारिनि  आस्वादिस्तुन्न गोपिकनु मेल्कोलुपुतुंदि. ईगोपिक “ श्री रामुडे स्वयंगा वच्चि नन्नु रक्षिस्ताडु” अनि हनुमंतुडि तो चॆप्पिन सीत पिराट्टि लांटिदि.
+
+तूमणि माडत्तु च्चुत्तुम् विळक्कॆरिय  
+धूपम् कमळ त्तुयिल् अणै मेल् कण् वळरुम्  
+मामान् मगळे मणिक्कदवम् ताळ् तिरवाय्  
+मामीर् अवळै यॆळुप्पीरो? उन् मगळ् दान्  
+ऊमैयो अन्ऱिच्चॆविडो अनन्दलो  
+एम प्पॆरुन्दुयिल् मन्दिरप्पट्टाळो ?  
+मामायन् माधवन् वैकुन्दन् ऎन्ऱु ऎन्ऱु  
+नामम् पलवुम् नविन्ऱेलो रॆम्बावाय्
+
+परिशुद्दमैन नवविध मणुलतो निर्मिंचबडिन मेडलो सुखमैन शय्यपै चुट्टू दीपमुलु वॆलुगुतुंडगा अगरु धूपमु गुमगुमलाडु चुंडगा निद्रपोवुचुन्न अत्त कूतुरा! मणि कावाटपु गडिय तीयुमु. ओ  अत्ता! नीवैना आमॆनु लेपुमु – नी कुमार्तॆ मूगदा ? लेक चॆविटिदा ? लेक जाड्यमु कलदा? लेक ऎवरैना कावलि उन्नारा ? लेक गाढ निद्र पट्टु नट्लु मंत्रिंचिनारा ? “महा मायावी ! माधवा ! वैकुंठ वासा!” अनि अनेक नामालनु कीर्तिंचामु, कानी आमॆ लेचिनट्लु लेदु.
+
+**पदव पाशुरमु-** ई पाशुरमुलो आंडाळ् श्रीकृष्णुडिकि प्रियमैन ऒक गोपिकनु मेल्कोलुपुतुंदि. परमात्मनि पॊंदटानिकि अतने मार्गमनि प्रगाढमैन विश्वासमुतो उंदि, ई कारणंगा आमॆ ऎंबॆरुमान् कि अति प्रियमैनदि कूडा.
+
+नोऱ्ऱु च्चुवर्कम् पुगुगिन्ऱ अम्मनाय्  
+माऱ्ऱमुम् तारारो वाशल् तिरवादार्  
+नाऱ्ऱत्तुळाय् मुडि नारायणन् नम्माल्  
+पोऱ्ऱप्परै त्तरुम् पुण्णियनाल् पण्णॊरुनाळ्,  
+कूऱ्ऱत्तिन् वाय् विळन्द कुम्बकरुणनुम्  
+तोऱ्ऱु मुनक्के पॆरुन्दुयिल् तान् तन्दानो ?  
+आऱ्ऱ अनन्दल् उडैयाय् अरुंगलमे  
+तेऱ्ऱमाय् वन्दु तित्तवेलो रॆम्बावाय्
+
+मेमु राकमुंदे नोमु नोचि, दानि फलितमुगा सुखानुभवमु पॊंदिन ओ तल्ली ! तलुपु तॆरवक पोयिना, कनीसमु माटलैना पलुकवा! परिमळमुतो निंडिन तुलसि माललु धरिंचि किरीटमुगल नारायणुनि  कारणमुगा ऒकनाडु मृत्युवु नोटिलो पडिन आ कुंभकर्णुडु ,निद्रलो नीचे  ओडिंपबडि तनसॊत्तगु ई निद्रनु नीकु ऒसंगिनाडा ! इंत आधिकमगु निद्रमत्तु  वदलनि ओ तल्ली ! माकंदरिकि  शिरो भूषणमैन दाना ! मैकमु वदिलि वच्चि तलुपु तॆरुवुमु.
+
+**पदकॊंडव पाशुरमु-** इंदुलो, बृंदावनंलो श्रीकृष्णुडि वलॆ अंदरिचे चाला इष्टपडे ऒक गोपिकनु निद्र लेपुतुंदि. ई पाशुरमुलो, वर्णाश्रम धर्म अनुसरण यॊक्क प्रामुख्यत चूपबडिंदि.
+
+कऱ्ऱु क्कऱवै क्कणंगळ् पलकऱन्दु  
+शऱ्ऱार् तिऱल् अळियच्चॆन्ऱु शॆरुच्चॆय्युम्  
+कुऱ्ऱ मॊन्ऱिल्लाद कोवलर् तम् पॊऱ्कॊडिये  
+पुऱ्ऱरवल् गुल् पुनमयिले पोदराय्  
+शुऱ्ऱत्तुतोळिमार् ऎल्लारुम् वन्दु निन्  
+मुऱ्ऱम् पुगुन्दु मुगिल्वण्णन् पेर्पाड  
+शिऱ्ऱादे पेशादे शॆल्वप्पॆंडाट्टि  नी  
+ऎऱ्ऱुक्कु ऱंगुम् पॊरुळ् एलोर् रॆम्बावाय्.
+
+लेग दूडलु गलवियु, दूडलवले उन्नवियुनगु आवुल मंदल नॆन्निंटिनो पालु पितुक गलवारुनु, शत्रुवुलनु ऎदिरिंचि बलमुतो युद्दमु चेयगलवारुनु, ए दोषमु लेनिवारुनु यगु गोपालकुल वंशमुन मॊलचिन ओ बंगारु तीगा ! पुट्टलोनि पामु पडगवले सन्ननि नडुमु गलदाना ! रम्मु. चुट्टमुलुनु, चॆलिकत्तॆलुनु मॊदलगु अंदरू वच्चिरि. नी मुंगिट चेरिरि. नीलमेघ वर्णमु गल श्री कृष्णुनि नाममुलनु कीर्तिंचु चुंडिरि. अयिना कानी नीवु उलुकक पलुकक उन्नावेमी ? ओ संपन्नुराला! नी  निद्र अर्थमेमो तॆलुपुमु.
+
+**पन्नॆंडव पाशुरमु-** इंदुलो, आमॆ श्रीकृष्णुडि ऒक सखुनि यॊक्क सोदारि अयिन ऒक गोपिकनु मेल्कोलुपुतुंदि, श्रीकृष्णुडि यॊक्क आ सन्निहितुडु वर्णाश्रम धर्मान्नि पाटिंचडु, कानी ऎंबॆरुमान् यॊक्क कैंकर्यंलो मुनिगि उंटाडु.  एदेमैना, अतनु कैंकार्यं चेयडं पूर्ति चेसि, तन दिनचर्यलनु निर्वहिंचडं प्रारंभिस्ताडु.
+
+कनैत्तिळं कऱ्ऱॆरुमै कन्ऱुक्किरङ्गि  
+निनैत्तुमुलै वळिये निन्ऱुपाल् शोर,  
+ननैत्तिलम् शेऱाक्कुम् नऱ्चॆल्वन् तंगाय्  
+पनित्तलै वीळ निन् वाशल् कडै पऱ्ऱि  
+शिनत्तिनाल् तॆन्निलंगै क्कोमानै चॆऱ्ऱ  
+मनत्तुक्किनियानै प्पाडवुम् नीवाय् तिऱवाय्  
+इनित्त नॆळुन्दिराय् ईदॆन्न पेर् उऱक्कम्  
+अनैत्तिल्लत्तारु मऱिन्देलो रॆम्बावाय्
+
+लेग दूडलु गल  गेदॆलु पालुपितुकु वारु लेक वाटिनि तलंचुकॊनि वानिपै मनसु पोवुट चे आ दूडले वच्चि पॊदुगुलो मूति पॆट्टिनट्लु तलिचि पालु पॊदुगु नुंडि कारिपोवुटचे इल्लंता बुरद आगुचुन्न ऒकानॊक महैश्वर्य संपन्नुनि चॆल्लॆला ! मंचु तलपै पडुचुंड नी वाकिट निलचि उंटिमि.  नी इंटि द्वारमु पै कम्मिनि पट्टुकॊनि निलिचि उंटिमि. कोपमुतो दक्षिण दिक्कुन उन्न लंकाधिपति अयिन रावणुनि चंपिन मनोभीरामुडगु श्री रामुनि गानमु चेयुचुंटिमि. अदि विनि कूडा नीवु नोरु विप्पवा ! एमि गाढ निद्र ! ऊरि वारिकंदरिकुनु नी विषयमु तॆलिसिनदि.
+
+**पदमूडव पाशुरमु-** इंदुलो आमॆ एकांतंलो, तन कळ्ळ अंदान्नि मॆच्चुकुंटुन्न ऒक गोपिकनु मेल्कोलुपुतुंदि. कळ्ळु साधारणंगा ज्ञानान्नि सूचिस्तायि काबट्टि, ई अम्मायिकि ऎंबॆरुमान् कि  संबंधिंचिन विषयाललो पूर्ति ज्ञानं उंदनि चॆप्पवच्चु. श्री कृष्णुडु तनंतट तानु आमॆनु वॆतुक्कुंटू वस्ताडनि आमॆ अभिप्रायं. अरविंदलोचनुडैन श्री कृष्णुनि  कळ्ळु आमॆ कळ्ळकि सरिपोतायि.
+
+पुळ्ळिन् वाय् कीण्डानै पॊल्ला अरक्कनै  
+क्किळ्ळि क्कळैंदानै क्कीर्तिमै पाडिप्पोय्  
+प्पिळ्ळैग ळॆल्लारुम् पावैक्कळम् पुक्कार्  
+वॆळ्ळि यॆळुन्दु वियाळ मुऱंगिऱ्ऱु  
+प्पुळ्ळुम् शिलुंबिन काण्, पोदरिक्कण्णिनाय्  
+कुळ्ळ क्कुळिर क्कुडैन्दु नीराडादे  
+पळ्ळि क्किडत्तियो? पावाय् नी नन्नाळाल्  
+कळ्ळम् तविर् न्दु कलन्देलो रॆम्बावाय्
+
+पक्षि शरीरमुनु आवहिंचिन बकासुरुडि नोरु चील्चिन श्री कृष्णुनि, दुष्ट राक्षसुडगु रावणुनि वधिंचिन श्री रामुनि गानमु चेयुचुपोयि  मन तोडि पिल्ललंदरू व्रत क्षेत्रानिकि चॆरिनारु. तामरपूलनु पोलिन कन्नुलु गलदाना ! लेडि वंटि चूपुलुगलदाना! गुरुडु अस्तमिंचि शुक्रुडु उदयिस्तुन्नाडु. पक्षुलु कूयुचुन्नवि. कृष्ण विरह तापमु तीरुनट्लु चल्लगा स्नानमॊनर्पक पान्पुपै  पंडुकॊनियुंडॆदवेल? ई मंचि रोजुन नीवु नी कपटमुनु वीडि मातो कलसि आनंदमु अनुभविंपुमु.
+
+**पद्नालुगो पाशुरमु-** ई पाशुरमुलो अंदरिकंटे मुंदुगा मेल्कॊनि, मिगिलिन वारिनि कूडालेपॆदननि चॆप्पिन ऒक गोपिक मेल्कॊलुपबडुचुन्नदि.
+
+उङ्गल् पुळैक्कडै तोट्टत्तु वावियुल्  
+शॆङ्गळुनीर् वाय् नॆगिलि न्दांबल् वाय् कूंबिन काण्  
+शॆंगल् पॊडिक्कूऱै वॆण् पल् तवत्तवर्  
+तंगळ् तिरुक्कोयिल् शंगिडुवान् पोगिन्ऱार्  
+ऎंगळै  मुन्न मॆळुप्पुवान् वाय् पेशुम्  
+नंगाय् ऎळुन्दिराय् नाणादाय् नावुडै याय्  
+शंगॊडु शक्कर मेन्दुम् तडक्कैयन्  
+पंगयक्कण्णानै प्पाडेलो रॆम्बावाय्.
+
+ओ परिपूर्णुराल! नी पॆरटि तोटलो दिगुडु बाविलोनि ऎऱ्ऱ तमरालु विकसिंचिनवि. नल्ल कलुवलु मुडुचुकॊनि पोवुचुन्नवि. ऎऱ्ऱनि काषायमुलु धरिंचि तॆल्लनि पलुवरुस कलुगि वैराग्यमुतो कूडिन सन्यासुलु तम तम आलयमुललो आराधन मॊनर्चुटकु वॆळुचुन्नारु. लॆम्मु. मम्मल्नि वच्चि निद्र लेपुताननि माट इच्चितिवि. मरचितिवा! शंख चक्रमुनु धरिंचिन वाडुनु, आजानुभाहुवुनु, पुंडरीकाक्षुनि गानमु चेयुटकु लेचिराम्मु.
+
+**पदिहेनव पाशुरमु-** ई **पाशुरमु**लो, तन  भवनमु वद्दकु वस्तुन्न आंडाळ् नि मरियु आमॆ स्नेहितुलनु चूडटानिकि आत्रुतगा ऎदुरुचूस्तुन्न  ऒक गोपिकनि मेल्कॊलुपुतुन्नारु.
+
+ऎल्ले इलंगिळिये  यिन्नम् उरंगुदियो  
+शिल्लॆन्ऱु अळैयेन्मिन् नंगैमीर् पोदरुगिन्ऱेन्  
+वल्लै उन् कत्तुरैगळ् पण्डे उन् वायऱिदुम्  
+वल्लीर्गळ् नींगळे नानेदान् आयिडुग  
+ऒल्लै नी पोदाय् उनक्कॆन्न वेऱुडैयै  
+ऎल्लारुम् पोन्दारो पोन्दार् पोन्दु ऎण्णिक्कॊळ्  
+वल्लानै कॊन्ऱानै माऱ्ऱारै माऱ्ऱु अळिक्क  
+वल्लानै मायनै प्पाडेलो रॆम्बावाय्.
+
+ई पा**शु**रमुनलो लॊन उन्न गोपिककु बयटि गोपिककु संवादमु निबंधिंपबडिनदि .
+
+बयटि गोपिकलु- ओ लेत चिलुक वंटि कंठ माधुर्यमु कालदाना ! इंकनू निद्रिंचुचुन्नावा ! अय्यो इदि एमि ?
+
+लोनि गोपिक- पूर्णुलगु गोपिकलरा ! चिकाकु कलुगुनट्लु जिल्लुमनि पिलुवकूडदु. नेनिदे वच्चु चुन्नानु.
+
+बयटि गोपिकलु- नीवु चाला नेर्पुगल दानवु नी माटललोनि नैपुण्यमुनु काठिन्यमुनु मेमु इंतकु मुंदे ऎरुगुदुमु.
+
+लोनि गोपिक- मीरे नेर्पुगलवारु, पोनीले, नेने कठिनुरालनु.
+
+बयटि गोपिकलु- नीकी प्रत्येकत एमि ? अला एकांतमुगा नुंडॆदवेल? वेगमुगा वॆलिकि रम्मु.
+
+लोनि गोपिक- अंदरु गोपिकलुनु वच्चिरा ?
+
+बयटि गोपिकलु- अंदरू वच्चिरि. नीवु वच्चि लॆक्किंचुकॊनुमु.
+
+लोनि गोपिक- सरे ! नेनु वच्चि एमि चेयवलॆनु ?
+
+बयटि गोपिकलु- बलिष्टमगु कुवलयापीडमु अनु एनुगुनु चंपिन वाडुनु, शत्रुवुल दर्पमुनु अणचिन वाडनु, मायावि अयिन श्री कृष्णुनि कीर्तिनि गानमु चेयुटकु रम्मु.
+
+---
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+\<\< पाशुरमुलु 6 – 15
+
+पदहारु मरियु पदियेडव पाशुरमुललो, अंडाळ् ई संसारमुनु, नित्यसूरुल प्रतिनिधुलैन क्षेत्रपालकुलनु, द्वारपालकुलनु, आदिशेषुनि मॊदलैनवारिनि मेल्कॊलुपुतुंदि.
+
+**पदहारव पाशुरमु-** इंदुलो नंदगोपुनि विशाल भवनं यॊक्क द्वारपालकुलनु मरियु वारि गदि यॊक्क भटुलनु मेल्कॊलुपुतुंदि.
+
+नायगनाय् निन्ऱ नन्दगोपनुडैय  
+कोयिल् काप्पाने  कॊडित्तोन्ऱुम् तोरण  
+वाशल् काप्पाने मणिक्कदवम् ताळ् तिऱवाय्  
+आयर् शिऱुमियरोमुक्कु अऱै पऱै  
+मायन् मणिवण्णन् नॆन्नॆलेवाय् नेर् न्दान्  
+तोयोमाय् वन्दोम् तुयिल् ऎळप्पाडुवान्  
+वायाल् मुन्नमुन्नम् माऱ्ऱादे अम्मा नी  
+नेश निलैक्कदवम् नीक्कु एलो रॆम्बावाय्.
+
+अंदरिकी नायकुडैन नंदगोपुनि भवनमुनु कापाडु भवनपालका! लोनिकि विडुवुमु. जॆंडातो ऒप्पुचुन्न तोरणमुलतो शोभिंचुचुन्न द्वारमुनु कापाडु द्वारपालका! मणुलचे सुंदरमैन तलुपुलु गडियनु तॆरुवुमु. गोप बालिकलैन माकु मायावियु, मणिवर्णुडुनु अगु श्रीकृष्ण परमात्म ध्वनि चेयु ‘पऱ’ यनु वाद्यमुनु इच्चॆदननि निन्नने माटयिच्चॆनु.मेमु वेरॊक प्रयोजनमुनु कांक्षिंचि वच्चिन वारमु कादु. परिशुद्ध भावमुतो श्रीकृष्णुडिनि मेल्कॊलुपुटकु वच्चितिमि. स्वामी! नीवु मुंदुगाने कादनकुमु.  तलुपुलु तॆरचि मम्मल्नि लोनिकि पोनीयवलॆनु अनि गोपिकलु भवन पालकुनि, द्वारपालकुनि अर्थिंचिरि.
+
+**पदियेडव पाशुरमु-**  इंदुलो आमॆ नंदगोपुनि, यशोदा पिराट्टिनि, बलरामुडिनि मेल्कॊलुपुचुन्नदि.
+
+अम्बरमे तण्णीरे शोऱे अऱम् शॆय्युम्  
+ऎम्बॆरुमान्  नन्दगोपाला ऎळुन्दिराय्  
+कॊम्बनार्कॆल्लाम् कॊळुन्दे  कुलविळक्के  
+ऎम्बॆरुमाट्टि यशोदाय् अऱिवुराय्  
+अम्बरम् ऊडऱुतोंगि उलगु अळन्द  
+उम्बर् कोमाने उऱंगा दॆळुन्दिराय्  
+शॆम्नॊन् कळल् अलडिच्चॆल्वा बलदेवा  
+उम्बियुम् नीयुम् उऱंगेलो रॆम्बावाय्.
+
+वस्त्रमुलु, अन्नमु, नीळ्ळनु धर्ममु चेयु नंदगोपाला! मा स्वामी! मेल्कॊनुमु. ओ सुकुमारमैन शरीरमुलु गल गोपिकलकु नायकुराला! मा वंशमुनकु मंगळदीपमु वंटिदाना! मा स्वामिनी! यशोदा! मेल्कॊनुमु. आकाश मध्य भागमुनु चील्चिकॊनि पॆरिगि लोकमुल नन्निटिनि कॊलिचिन त्रिविक्रमा! नीवु निद्रनुंडि मॆल्कोवालि. स्वछ्चमैन ऎऱ्ऱनि बंगारमुतो चेयबडिन कडियमु कालिन दाल्चिन बलरामा! नीवुनू, नी तम्मुडुनु इद्दरू मी दिव्य निद्र नुंडि मॆल्कोवलॆनु.
+
+पद्दॆनिमिदव, पंतॊम्मिदव मरियु इरवैयव पाशुरमुललो- श्रीकृष्ण परमात्मनु मेल्कॊलिपे विधानमुलो ऎदो लोपं उंदनि आंडाळ् भाविंचि, नप्पिन्नै पिराट्टि यॊक्क सिफार्सुतो चेयलेदनि ग्रहिस्तुंदि. ई मूडु पाशुरमुललो नप्पिन्नै पिराट्टिनि, श्रीकृष्ण परमात्मतो तनकुन्न अनुबंधान्नि, दिव्य रूपान्नि, नित्य यव्वनान्नि, परमात्म यॊक्क प्रियुरालिगा आमॆ पुरुषाकारान्नि कीर्तिंचिंदि. केवलमु परमात्मनु कोरुकॊनि पिराट्टिनि मरचिपोवुटनु मन पूर्वाचार्युलु शूर्पणख तो पोल्चारु. अलागे परमात्मनु मरचि केवलमु पिराट्टिनि आशिंचडान्नि रावणुनितो पोल्चारु.
+
+**पद्दॆनिमिदव पाशुरमु-** ऎंत प्रयत्निंचिना श्री कृष्णुडु मेलुकोक पोयेटप्पटिकि, आंडाळ् नप्पिन्नै पिराट्टि (नीळादेवि) यॊक्क सिफार्सुतो  वारिनि मेल्कॊलिपे प्रयत्नमु चेस्तुंदि. श्री रामानुजुलकु अति प्रियमैन पाशुरमिदि.
+
+उन्दु मदकळिऱ्ऱ नोडाद तोळ्वलियन्  
+नन्द गोपालन् मरुमगळे नप्पिन्नाय्  
+कन्दम् कमळुम् कुळली कडै तिऱवाय्  
+वन्दॆंगुम् कोळि अळैत्तन काण् मादवि  
+प्पन्दल् मेल् पल्गाल् कुयिल् इनंगै कूविन काण्  
+पन्दार् विरलि उन् मैत्तुनन् पेर्पाड  
+चॆन्दामरै क्कैयाल् शीरार् वळै ऒळिप्प  
+वन्दु तिऱवाय् मगिळिंदेलॊ रॆम्बावाय्.
+
+एनुगुलतो पोराडगलिगिन वाडुनु,मदमु स्रविंचुचुन्न एनुगु वंटि बलमु कलवाडुनु, युद्दमुलो शत्रुवुलनु चूचि वॆनुककु जंकनि भुज बलमु गलवाडुनु अयिन नंदगोपुनि कोडला ! सुगंधमु वॆदजल्लुचुन्न केश पाशमुगल ओ नप्पिन्नै पिराट्टि! तलुपु गडिय तॆरवुमु. कोळ्ळु अंतट चेरि अरचु चुन्नवि. माधवी लत प्राकिन पंदिरि मीद गुंपुलु गुंपुलुगा कूर्चुन्न कोकिललु कूयुचुन्नवि. पूबंतिनि चेतिलो पट्टुकॊनिनदाना! नीवु संतोषमुगा लेचि वच्चि, ऎऱ्ऱतामर पूवुनु बोलिन नी चेतितो, अंदमैन चेति कंकणमुलु गल्लुमनि ध्वनि चेयुनट्लु तॆलुपु तॆरवुमु.
+
+**पंदॊम्मिदव पाशुरमु**: आंडाळ् इंदुलो श्रीकृष्णुडिनि, नप्पिन्नै पिराट्टिनि मेल्कॊलुपुतुंदि.
+
+कुत्तु विळक्कॆरिय क्कोत्तुक्काल् कट्टिल् मेल्  
+मॆत्तॆन्ऱ पञ्चशयनत्तिन् मेलेऱि  
+कॊत्तलर् पूंगुळल् नप्पिन्नै कॊंगैमेल्  
+वैत्तुक्किडन्द मलर् मार्पा वाय् तिरवाय्  
+मॆत्तडं कण्णिनाय् नी युन् मणालनै  
+ऎत्तनै पोदुम् तुयिल् ऎळ ऒट्टाय् काण्  
+यॆत्तनैयेलुम् पिरिवाऱ्ऱ गिल्लायाल्  
+तत्तुवम् अन्ऱुत्तगवेलो रॆम्बावाय्.
+
+गुत्ति दीपमुलु चुट्टुनु वॆलुगुचुंडगा, एनुगु दंतमुलतो चेयबडिन कोळ्ळुगल मंचमुपै नुन्न, चल्लदनमु, मॆत्तदनमु, तॆल्लदनमु, ऎत्तु, वॆडल्पु कलिगिन पान्पुपै नॆक्कि, गुत्तुलु गुत्तुलुगा विकसिंचुचुन्न पूलु तललो मुडुचुकॊनिन केशपाशमु गल नीलादेवि यॊक्क स्तनमुलपै गल तन शरीरमुनु आनुकुनि परुंडि विशालमैन वक्षःस्थलमु गल श्री कृष्णा नोरु  तॆरचि माटाडुमु. काटुक पॆट्टुकॊनिन विशालमैन कन्नुलु गल ओ नीलादेवि! नीवु नी प्रियुनि ऎंत सेपु लेव नीयवु? इंत मात्रमु ऎडबाटु कूड ओर्वलेकुंडुट नी स्वरूपानिकि, नी स्वभावमुनकु तगदु.
+
+**इरवैय्यव पाशुरमु**: ई पाशुरमुलो आंडाळ् तमनु श्री कृष्णुनितो कलिपिंचि वारिनि अनुभविंचडमुलो सहायपडमनि चॆबुतू  नप्पिन्नै पिराट्टिनि ,श्री कृष्णुडिनि मेल्कॊलुपुतुंदि.
+
+मुप्पत्तु मूवर् अमरर्कु मुन् शॆन्ऱु  
+कप्पम् तविर्कुम् कलिये तुयिलॆळाय्  
+शॆप्पम् उडैयाय् तिऱलुडैयाय् शॆऱ्ऱार्कु  
+वॆप्पम् कॊडुक्कुम् विमला तुयिल् ऎळाय्  
+शॆप्पन्न मॆन् मुलै च्चॆव्वाय् च्चिऱु मरुंगुल्  
+नप्पिन्नै नंगाय् तिरुवे तुयिलॆलाय्  
+उक्कमुम् तट्टु ऒळियुम् तन्दुन् मणाळनै  
+इप्पोदे यॆम्मै नीराट्ट एलोर् ऎम्बावाय्.
+
+मुप्पदि मूडु कोट्ल अमरुलनु वारिकिंकनु आपदराक मुंदे पोयि, युद्दभूमि लो वारिकि मुंदु निलिचि , वारिकि शत्रुवुल वलन कलिगॆडि भयमुनु तॊलगिंचॆडि बलशाली! मेल्कॊनुमु. रक्षणमु चेयु स्वभावमु गलवाडा! बलमु कलवाडा आश्रितुल शत्रुवुलने नी शत्रुवुलुगा भाविंचि वारिकि भयज्वरमुनु कल्गिंचुवाडा! निर्मलुडा! मेल्कॊनुमु. बंगारु कलशमुलनु पोलिन स्तनमुलुनु, दॊंडपंडुवलॆ ऎऱ्ऱनि पॆदवियुनु, सन्ननि नडुमुनु कल ओ नप्पिन्नै पिराट्टि (नीलादेवि)! परिपूर्णुराला! लक्ष्मी समानुराला! मेल्कॊनुमु. वीचुटकु आलवट्टमुनु (विसनकऱ्ऱनु), कंचुटद्दमुनु मा कॊसंगि नी वल्लभुडगु श्री कृष्णुनितो कलसि मेमु स्नानमाडुनट्लु चेयुमु.
+
+---
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+तिरुप्पावै
+
+“भगवान् नि अनुभविंचडमुलो नेनू मीतो उन्नानु”  अनि नप्पिन्नै पिराट्टि कूडा आंडाळ् समूहमुलो चेरुतुंदि.
+
+**इरवै ऒकटव पाशुरमु-**  इंदुलो, आमॆ नंदगोपुनि  वंशंलो श्रीकृष्णुनि पुट्टुकनु, अतनि आधिपत्यमुनु मरियु वेदमुल द्वारा स्थापिंचबडिन अतनि गुणालनु स्तुतिस्तुंदि.
+
+एऱ्ऱ कलंगळ् ऎदिर् पॊंगि मीदळिप्प  
+माऱ्ऱादे पाल् शॊरियुम् वळ्लल् पॆरुम् पशुक्कळ्  
+आऱ्ऱ प्पडैत्तान् मगने अऱिवुऱाय्  
+ऊऱ्ऱमुडैयाय्  पॆरियाय्  उलगिनिल्  
+तोऱ्ऱमाय् निन्ऱ शुडरे  तुयिलॆळाय्  
+माऱ्ऱार् उनक्कु वलि तॊलैन्दु उन् वाशल् कण्  
+आऱ्ऱादु वन्दु उन्नडि पणियुमा प्पोले  
+पोऱ्ऱियाम् वन्दोम् पुगळ् न्दु एलोरॆम्बावाय्
+
+पॊदुगु क्रिंदनुंचिन कडवलु चरचरनिंडि पॊंगिपॊरलुनट्लु आगक, पालु स्रविंचु असंख्याकमुलगु, उदारमुलगु, बलसिन आवुलुगल नंदगोपुनि  कुमारुडा! मेल्कॊनुमु. प्रमाणदार्ड्यमुगल परब्रह्म स्वरूपा! आश्रित रक्षण प्रतिङ्ञादार्ड्यमुगल महामहिम संपन्ना! ई लोकमुलो आविर्भविंचिन ज्योति स्वरूपा! निद्र नुंडि लॆम्मु. शत्रुवुलु नी पराक्रममुनकु लॊंगि मेमुकूड निन्नु वीडि उंडलेक नी पादमुलने स्तुतिंचि मंगळाशासनमु चेयुटकै नी विशालमैन भवन मुख द्वारमु वद्दकु वच्चितिमि.
+
+**इरवै रॆंडव पाशुरमु-** इंदुलो तनकू तन स्नेहितुलकु वेरे आश्रयं लेदनि,  श्री रामुनिकि शरणागति चेयडानिकि विभीषणुडु वच्चिनट्ले वारू अतनि वद्दकु वच्चारनि आंडाळ् ऎंबॆरुमान् कि विन्नविंचुकुंटुंदि. अन्नि कोरिकलु वदुलुकॊनि, केवलमु वारि अनुग्रहमे आशिंचि वच्चामनि तॆलियजेस्तुंदि.
+
+अंगण् माज्ञालत्तरशर् अभिमान  
+बङ्गमाय् वन्दु निन् पळ्ळि क्कट्टिल् कीळे  
+शंग इरुप्पार् पोल् वन्दु तलैप्पॆय् दोम्  
+किंगिणि वाय् च्चॆयद तामरै प्पूप्पोले  
+शॆंगण् शिऱुच्चिरिदे ऎम्मेल् विळियावो  
+तिंगळु मादित्तियनु मॆळुन्दार्पोल्  
+अंगणिरऱण्डुं कॊण्डु ऎंगळ् मेल् नोक्कुदियेल्  
+ऎंगळ् मेल् शाबं इळिन्देलोर् ऎम्बावाय्.
+
+सुंदरमु विशालमु नगु माहा पृधिवी मंडलमु नंतनु एलिन राजुलु तम कंटॆ गॊप्पवारु लेरने अहंकारमुनु वीडि तमनु जयिंचिन सार्वभौमुनि सिंहासनमु क्रिंद गुंपुलु गुंपुलुगा चेरि उन्नट्लु, मेमुनु अभिमान भंगमै वच्चि नी सिंहासनमु क्रिंद गुंपुलु गुंपुलुगा चेरि उन्नामु. चिरुगंट मुखमुवलॆ विडियुन्न तामर पुव्वुवलॆ वात्सल्यमुचे ऎऱ्ऱगा उन्न नी कन्नुलनु मॆल्ल मॆल्लागा विच्चि मापै प्रसरिंपजेयुमु. सूर्यचंद्रु लिरुवुरु ऒक्कसारि आकाशमुन उदयिंचुनट्लुंडॆडि नी रॆंडु नेत्रमुलतो मावैपु कटाक्षिंचितिवा! मेमु अनुभविंचिये तीरवलॆननि शापमु वंटि कर्म कूडा मम्मुलनु वीडिपोवुनु.
+
+**इरवै मूडव पाशुरमु- ** इंदुलो,  चाला कालमु आंडाळ्नि वेचि उंचिन तरुवात,  श्री कृष्ण परमात्म तन कोरिक एमिटो अडुगुतारु. दानिकि बदुलुगा आमॆ श्री क्रिष्णुडिनि ऒक राराजु लागा तन सिंहासनमु वद्दकु नडिचि वच्चि सभलो अंदरि समक्षमुलो ई प्रश्न अडगमनि चॆबुतुंदि.
+
+मारि मलै मुळञ्जिल् मन्नि क्किडन्दुऱंगुम्  
+शीरिय शिंगं अऱिविऱ्ऱुत्ती विळित्तु  
+वेरि मयिर् पॊंग वॆप्पाडुम् पेर् न्दुदरि  
+मूरि निमिर् न्दु मुळंगि प्पुरप्पट्टु  
+पोदरुमा पोले, नी पूवैप्पूवण्णा उन्  
+कोयिल् निन्ऱिङ्गने पोन्दरुळि कोप्पुडैय  
+शीरिय शिंगासनत्तिरुन्दु याम् वन्द  
+कारिय माराय् न्दरुळेलो रॆम्बावाय्
+
+पर्वतगुहलो वर्षाकालमुन कदलक मॆदलक परुंडि निद्रिंचुचुन्न शौर्यमुगल सिंहमु मेल्कॊनि, तीक्ष्णमगु चूपुलतो इटु अटुचूचि, ऒक विधमगु वासनगल तन ऒंटि वॆंड्रुकलु निगुडुनट्लु चेसि, अन्नि वैपुलकु दॊर्लि, दुलुपुकॊनि, वॆनुककु मुंदुकु शरीरमुनु चापि, गर्जिंचि, गुहनुंडि बयटिकि वच्चुनट्लु, ओ अतसीपुष्प सवर्ण! नीवु नी भवनमु नुंडि इट्ले बयटिकि वेंचेसि रमणीय सन्निवेशमुगल लोकोत्तरमगु सिंहासनमुनु अधिष्ठिंचि मेमु वच्चिन कार्यमुनु ऎरुंग प्रार्थिंचुचुन्नामु.
+
+**इरवै नालुगव पाशुरमु-** तानु आसीनुडैन तरुवात, आमॆ अतनिकि मंगळाशासनमु चेयटं प्रारंभिस्तुंदि.  परमात्मकु मंगळासासनमु चेयडमे पॆरियाळ्वार् यॊक्क मुद्दु बिड्ड अयिन आंडाळ् यॊक्क लक्ष्यमु. अतनि नडकनु चूसि आंडाळ् मरियु आमॆ स्नेहिस्तुलु सीता पिराट्टि लागा, दंडकारण्यमुलोनि मुनुलुलागा, पॆरियाळ्वार् मादिरिगा मंगळाशासनमु गाविस्तारु. लेत पादालु गलिगिन श्रीकृष्ण परमात्मनु नडिपिंचामे ननि वारु बाध चॆंदुतारु.
+
+अन्ऱु व्वुलग मळन्दाय् आडिपोऱ्ऱि  
+शॆन्ऱंगु त्तॆन्निलगै शॆऱ्ऱाय् तिऱल् पोऱ्ऱि  
+पॊन्ऱ च्चगड मुदैत्ताय्  पुगळ् पोऱ्ऱि  
+कन्ऱु कुणिला वॆऱिन्दाय् कळल् पोऱ्ऱि  
+कुन्ऱुकुडैया वॆडुत्ताय् गुणम् पोऱ्ऱि  
+वॆन्ऱु पगै क्कॆडुक्कुम् निन् कैयिल् वेल् पोऱ्ऱि  
+ऎन्ऱॆन्ऱुन् शेवगमे येत्ति प्पऱै कॊळ्वान्  
+इन्ऱियाम् वन्दोम् इरंगेलो रॆम्बावाय्.
+
+“पोत्ति” अन्न पदमु “चिरकालमु वर्धिल्लु” अनि मंगळाशासनमुनु सूचिस्तुंदि.
+
+आनाडु देवतल कोसमु मुल्लोकालनु कॊलिचिन मी दिव्य पादारविंदमुलकु मंगळमु. सुंदरमैन  लंककि वॆळ्लि रावणुडिनि चॆंडाडिन मी बाहुपराक्रममुनकु मंगळमु. श्री कृष्णुनकु रक्षणकै उंचिन बंडिपै आवेशिंचिन राक्षसुनि चंपुटकै आ बंडिकि तगुनट्लु कालुचाचि नेलकूल्चिन मी प्रतिम कीर्तिकि मंगळमु. वत्समुपै आवेशिंचिन असुरुनितो वॆलगचॆट्टुपै नावेशिंचिन असुरुनि चंपुटकै रायिनि विसिनट्लुगा वॆलग चॆट्टुपैकि  दूडनु विसुरुनपुडु मुंदु वॆनककु पादमुलुंचि निलिचिन मी दिव्य पादमुलकु मंगळमु. गोवर्धन पर्वतमुनु गॊडुगुवलॆ ऎत्तिन मी वात्सल्यमुनकु मंगळमु. शत्रुवुलनु समूलमुगा पॆकलिंचि विजयमु नार्जिंचि इच्चॆडि मी हस्तमु नंदलि वेलायुधमुनकु  मंगळमु. ई प्रकारमुगा नी वीर चरित्रमुलने कीर्तिंचि पऱ अने व्रतसाधनमु नंदुन मेमीनाडु वच्चिनारमु अनुग्रहिंपुमु.
+
+**इरवै ऐदव पाशुरमु-** वारि नोमुनु कॊनसागिंचिकोवडानिकि तमकु एदैना अवसरमा अनि ऎंबॆरुमान् वारिनि अडिगिनप्पुडु,  वारु तनकु मंगळाशासनमु चेसिन तरुवात वारि बाधलन्नी मटु मायमय्यायनि,  वारु इक कोरुकुनेदि ऒक्क कैंकर्यमेननि वारु विन्नपिस्तारु.
+
+ऒरुत्ति मगनाय् पिऱन्दु ओरिरविल्  
+ऒरुत्ति मगनाय् ऒळित्तु वळर,  
+तरक्किला नागित्तान् तींगुनिनैन्द  
+करुत्तै प्पिळ्ळैपित्तु क्कञ्जन् वयिऱ्ऱिल्  
+नॆरुप्पॆन्न निन्ऱ नॆडुमाले युन्नै  
+अरुत्तित्तु वन्दोम्  पऱै तरुतियागिल्  
+तिरुत्तक्क शॆल्वमुम् शेवगमुम् याम्पाडि  
+वरुत्तमुम् तीर् न्दु मगिळिन्दु एलो रॆम्बावाय्.
+
+साटिलेनि देवकी देविकि कुमारुनिगा जन्मिंचि, श्री कृष्णुनि लीललनु परिपूर्णमुगा अनुभविंचिन अद्वितीय वैभवमु गल यशोदकु कुमारुडिवै दागि पॆरिगिनवाडा! अट्लु पॆरुगुचुन्न निन्नु चूचि ओर्वलेक चंपवलॆननि दुष्टभावमुतो उन्न कंसुनि अभिप्रायमुनु व्यर्थमु चेसि वानि कडुपुलो चिच्चुवै निन्नु चंपवलॆननि तलंचिन वानिनि नीवे चंपिन आश्रित व्यामोहमु गलवाडा! निन्ने कोरि वच्चिनवारमु.पऱयनु वाद्यमुनिच्चिन इम्मु. साक्षात्तु लक्ष्मिये पॊंदवलॆननि कोरदगिन नी ऐश्वर्यमुनु, नी वीरचरित्रमुनु, कीर्तिंचि श्रमनु वीडि आनंदिंचुचुन्नामु.
+
+**इरवै आरव पाशुरमु-** दीनिलो, आमॆ अतनिकि नोमुकि अवसरमैन उपकरणालु गुरिंचि विवरिस्तुंदि. इंतकु मुंदु एमी अवसरं लेदनि आमॆ चॆप्पिनप्पटिकी, आमॆ इप्पुडु मंगळाशासनमु चेयडानिकि पांचजन्यमुनु, अतनि श्रीमुखान्नि स्पष्टंगा चूडटानिकि दीपमु, दिव्य पताकमु,  पंदिरि मॊदलैन उपकरणालनु कोरुतुंदि. तन कृष्णानुभवानिकि संपूर्णतकै आंडाळ् वीटिनि कोरुतुन्नट्लु मन पुर्वचार्युलु विवरिस्तुन्नारु.
+
+माले  मणिवण्णा मार्गळि नीराडुवान्  
+मेलैयार् शॆय् वनगळ् वेण्डुवन केट्टियेल्  
+ञालत्तै यॆल्लाम् नडुंग मुरल्वन  
+पालन्न वण्णत्तु उन् पाञ्चशन्नियमे  
+पोल्वन शंगंगळ्, पोय् प्पाडुडै यनवे  
+शाल प्पॆरुम् पऱैये, पल्लाण्डिशैप्पारे  
+कोल विळक्के कॊडिये विदामे  
+आलिन् अलैयाय् अरुळेलो रॆम्बावाय्.
+
+आश्रित व्यामोहमु कलवाडा! इंद्रनीलमणिनि पोलिन कांतियु, स्वभावमुनु कलवाडा! अघटित घटना सामर्थ्यमुचे चिन्न मर्रियाकुपै अमरि परुंडुवाडा! मेमु मार्गशीर्ष स्नानमु चेयगोरि दानिकि कावलसिन परिकरमु लर्थिंचि नी वद्दकु वच्चितिमि. आ स्नान व्रतमुनु मा पूर्युलु शिष्टुलु आचरिंचिनारु. नीवु विन्नचो दानिकि कावलसिन परिकरमुलनु विन्नविंचॆदमु. ई भूमंडल मंतनु वणकुनट्लु शब्दमु चेयु, पालवलॆ तॆल्लनैन, नी पांचजन्यमनॆडि शंखमुनु बोलिन शंखमुलु कावलॆनु. पॆद्द ‘पऱ’ यनु वाद्यमुलु कावलॆनु. मंगळ गानमु चेयु भागवतुलु कावलॆनु. मंगळ  दीपमुलु कावलॆनु. ध्वजमुलु कावलॆनु. मेलुकट्लु कावलॆनु. पै परिकरमुलनु कृप चेयुमु अनि गोपिकलु श्री कृष्णुनि प्रार्थिंचिरि.
+
+**इरवै एडव पाशुरमु-** तन वैपु अनुकूल प्रतिकूलमैन तत्वालनु कूडा आकर्षिंचगल ऎंबॆरुमान्  यॊक्क प्रत्येकमैन गुणान्नि आंडाळ् विवरिस्तुंदि. अंते काकुंडा, अतनि नुंडि विडनाडकुंडा निरंतरमु कैंकर्यमु चेयगल सायुज्य मोक्षमु अत्युन्नत पुरुषार्थमनि आमॆ तॆलियजेस्तुंदि. इरवै एडव मरियु इरवै ऎनिमिदि पाशुरमुललो ऎंबॆरुमान् मात्रमे मनकु लक्ष्यमु मरियु वारिनि चेरगलिगे साधनमु कूडा अनि आमॆ धृवीकरिस्तुंदि.
+
+कूडारै वॆल्लुम् शीर् गोविंदा उन्दन्नै  
+प्पाडिप्पऱै कॊण्डु याम् पॆऱु शॆम्मानम्  
+नाडु पुगळुम् परिशिनाल् नन्ऱाग  
+शूडगमे तोळ् वळैये तोडे शॆविप्पूवे  
+पाडगमे ऎन्ऱनैय पल् कलनुम् यामणिवोम्  
+आडै  उडुप्पोम्, अदन् पिन्ने पाल् शोऱु  
+मूड नॆय् पॆय् दु मुळंगै वळिवार  
+कूडि यिरुन्दु कुळिर् न्देलोरॆम्बावाय्
+
+तनतो कूडनि शत्रुवुलनु जयिंचॆडि कळ्याण गुण संपद गल गोविंदा! निन्नु कीर्तिंचि व्रतसाधनमगु पऱ यनु वाद्यमुनु पॊंदि पॊंददलचिन घनसन्मानमु लोकुलंदरु पॊगडॆडि तीरुलो नुंडवलॆनु. चेतुलकु गाजुलु मॊदलगु आभरणमुलु, बाहुवुलकु दंडकडियमुलु, चॆवि क्रिंद भागमुन दाल्चॆडि दुद्दु, पै भागमुन पॆट्टुकॊनॆडि कर्णपूवुलु, कालियंदॆलु मॊदलगु अनेकाभरणमुलनु मेमु दाल्पवलयुनु. तरुवात मंचि चीरलनु दाल्पवलयुनु. दानि तरुवात पालु अन्नमु मुनुनट्लु नेय्यि पोसि आ मधुर पदार्थमु मोचेति वॆंबडि कारुनट्लु नीतो कलिसि कूर्चॊनि चल्लगा हायिगा भुजिंपवलॆनु – अनि गोपिकलु तम व्रतफलमुनु इंदु विन्नपिंचिरि.
+
+**इरवै ऎनिमिदव पाशुरमु-** दीनिलो, अन्नि आत्मलकू परमात्मकु मध्य कारण रहित संबंधमुनु, ए इतर मार्गालनू आमॆ अनिसरिंचलेदनि, ऎंबॆरुमान् यॊक्क गॊप्पतनान्नि, प्रतिफलंगा एमी आशिंचक प्रति ऒक्करिनी उद्धरिंचे अतनि गुणान्नि आमॆ विवरिस्तुंदि.
+
+कऱवैगळ् पिन् शॆन्ऱु क्कानम् शेर् न्दुण्बोम्  
+अऱि वॊन्ऱु मिल्लाद वाय् क्कुलत्तु उन्दन्नै  
+प्पिऱवि पॆऱुन्दनै पुण्णियम् याम् उडैयोम्  
+कुऱैवॊन्ऱुम् इल्लाद गोविंदा उन्दन्नोडु  
+उऱवेल् नमक्किंगु ऒळिक्क वॊळियादु  
+अऱियाद पिळ्ळैगळोम् अन्बिनाल् उन्दन्नै  
+चिऱु पेर् अळैत्तनवुम् शीऱि अरुळादे  
+इऱैवा नी ताराय् पऱैयेलो रॆम्बावाय्.
+
+पशुवुल वॆंट वानिनि मेपुटकै अडविकि पोयि, अचटने शुचि नियममुलु लेक तिनि, जीविंचियुंडुटये प्रयोजनमुगा तिनि, तिरिगॆडि वारमु. एमियु ज्ञानमु लेनि मागोप वंशमुन मातो सजातीयुडवै नीवु जन्मिंचिन पुण्यमे माकुन्न पुण्यमु. माकु ऎन्नि लोपमुलुन्ननू तीर्चगल्गिनट्लु ए लोपमु लेनि वाडवु कदा नीवु. गोविंदा! ओ स्वामी! नीतो माकु गल संबंधमु पोगॊट्टुकॊन वीलुकादु. लोक मर्याद ऎरुगनि पिल्ललमु. इंदुचे प्रेम वलन निन्नु चिन्न पेरु पॆट्टि पिलिचिनामु. दानिकि कोपमु तॆच्चुकॊनि मम्मुलनु अनुग्रहिंपक युंडकुमु. माकु अपेक्षितमगु पऱनु ऒसंगुमु.
+
+**इरवै तॊम्मिदव पाशुरमु- कैंकर्यमु** चेयडं मन आनंदं कोसं कादनि, अदि अतनि आनंदं कोसं मात्रमे अनि इक्कड आमॆ ऒक मुख्यमैन सूत्रान्नि वॆल्लडिस्तुंदि. इंका, आमॆ कृष्णानुभवमुपै तनकुन्न अगाढ कोरिक कारणंगा, ई नोमुनु केवलं तानॊक साकुगा आचरिस्तुंदनि आमॆ तॆलिजेस्तुंचि.
+
+शिऱ्ऱम् शिऱुकाले वन्दुन्नै च्चेवित्तु उन्  
+प्पॊऱ्ऱामरै अडिये प्पोऱ्ऱुम् पोरुळ् केळाय्  
+पॆऱ्ऱम्मेय् त्तुण्णं कुलत्तिल् पिऱंदु नी  
+कुऱ्ऱेवल् ऎंगळै क्कॊळ्ळामल् पोगादु  
+इऱ्ऱै पऱै कॊळ्वान् अन्ऱुकाण् गोविंदा  
+ऎऱ्ऱैक्कुम् एळेल् पिऱविक्कुम् उन्दन्नोडु  
+उऱ्ऱोमे यावों उनक्के नाम् आट्चॆय् वोम्  
+मऱ्ऱैनम् कामंगळ् माऱ्ऱेलो रॆम्बावाय्
+
+बागुगा तॆल्लवारकमुनुपे नीवुन्नचोटिकि मेमु वच्चि निन्नु सेविंचि, बंगारु तामरपूवुल वलॆ सुंदरमुलु, स्पृहणीयमुलु अयिन चरणमुलकु मंगळमु पाडुटकु प्रयोजनमुनु विनुमु. पशुवुलनु मेपि, अवि मेसिन तरुवातने तामु भुजिंचॆडि गोपकुलमुन पुट्टिन नीवु मेमु चेयु अंतरंग कैंकर्यमुलनु स्वीकरिंपकुंडुट तगदु. नेडु नी नुंडि पऱनु पुच्चुकॊनि पोवुटकु वच्चिनवारमुकामु. एनाटिकिनि, एडेडु जन्मलकुनु नीतो विडरानि बंधुत्वमु कलवारमे कावलॆनु. नीके सेवलु चेयुवारमु कावलॆनु. माकु इतरमुलैन कोरिकलेवियू लेकुंडुनट्लु चेयुमु.
+
+**मुप्पैयव  पाशुरमु-**  परमात्म तन कोरिकलनु नॆरवेरुस्ताननि आश्वासमुनिच्चिनंदुन, आमॆ परमानंदमुतो  ई पाशुरमुनु पाडिंदि. ई पाशुरमुलनु ऎवरु पाडिना, ताननुसरिंचिनंत स्वच्चमैन मनस्सुतो चेयक पोयिना आमॆ साधिंचिन कैंकर्यमु वारू पॊंदुदुरनि आमॆ धृवीकरिंचिनदि. मरो माटलो चॆप्पालंटे, व्रेवल्लॆलो श्री कृष्णुनितो सह जीवनमु चेसिन गॊल्ल भामलकु अतनिपै प्रगाढ प्रेमुंडेदि. श्रीविल्लिपुत्तुर्लो अदे गोपिकल मनोस्थितितो उन्न आंडाळ्, ई पाशुरमुलनु नेर्चुकॊनि पाडिन वारॆवरैन सरे अदे प्रयोजनान्नि पॊंदुतारु. दूड चच्चिना गड्डितो निंपिन आ दूड प्रतिमनु जूचि आवु पालॆला इच्चुनो अलागे परमात्मकु प्रियमैन ई पाशुरमुलु पाडिन वारिकि परमात्मकु प्रियमैन वारु पॊंदे प्रयोजनमु वारू पॊंदुतारु अनि भट्टर् तॆलियजेस्तुन्नारु. क्षीर महासमुद्रमुनु चिलिकिन संघटननु विवरिस्तू अंडाळ् ई प्रबंधान्नि मुगिस्तुंदि. ऎंदुकंटे, गोप बालिकलु परमात्मनु पॊंदालनुकुन्नारु. परमात्मनु पॊंदालंटे पिराट्टि यॊक्क पुरुषाकारमु अवसरमु. समुद्रमु नुंडि पिराट्टिनि पॊंदि विवाहमाडालने  उद्देश्यमुतो परमात्म समुद्र मथनमु चेसिरि.  कावुन अंडाळ् कूडा ई संघटननु प्रस्ताविंचि ई प्रबंधान्नि मुगिस्तुंदि. आचार्याभिमान स्थितिलो उन्न  अंडाळ् भट्टर्पिरान् कोदै (पॆरियाळ्वार् कुमार्तॆ) अनि चूपिंचि ई प्रबंधान्नि मुगिस्तुंदि.
+
+वंग क्कडल् कडैन्द मादवनै केशवनै  
+तिंगळ् तिरुमुगत्तु च्चेयिळैयार् शॆन्निरैंजि  
+अंग प्परै कॊण्ड वाऱ्ऱै अणि पुदुवै  
+पैंगमल त्तण् तॆरियल् पट्टर् पिरान् कोदै शॊन्न  
+शंग त्तमिळ् मालै मुप्पदुम् तप्पामे  
+इंगु प्परिशुरै प्पार् ईरिरण्डु माल्वरै त्तोळ्  
+शॆंगण् तिरुमुगत्तु च्चॆल्व त्तिरुमालाल्  
+ऎंगुं तिरुवरुळ् पॆऱ्ऱिन्बुरुव रॆम्बावाय्
+
+ओडलतो निंडियुन्न क्षीर समुद्रमुनु मथिंपजेसि लक्ष्मी देविनि पॊंदि माधवुडैन वानिनि, ब्रह्मरुद्रुलकु कूडा निर्वहकुडैन वानिनि आनाडु व्रेपल्लॆलो चंद्रमुखुलगु वारुनु, विलक्षणाभरणमुलनु दाल्चिन वारुनु अगु गोपिकलु चेरि, मंगळमु पाडि, cऱयनु वाद्यमुनु  लोकुल कॊरकुनु, भगद्दास्यमुनु तमकॊरकुनु पॊंदिरि. आ प्रकारमुनंतनु, लोकमुनकु आभरणमैयुन्न श्री विल्लिपुत्तूरुलो अवतरिंचि, सर्वदा तामर पूसलमालनु मॆडलो धरिंचियुंडु श्री भट्टनाथुल पुत्रिक यगु गोदादेवि द्राविड भाषलो मुप्पदि पाशुरमुलतो मालिकगा कूर्चिनदि. ऎवरु ई मुप्पदि पाशुरमुलनु क्रममु तप्प कुंडा चदुवुदुरो, वारु आनाडु गोपिकला श्री कृष्णुनि नुंडि पॊंदिन फलमुनु, गोदादेवि व्रतमु नाचरिंचि पॊंदिन फलमुनु कूडा पॊंदुदुरु. केवलमु अध्ययनमु चेयुटचेतने, पुंडरीकाक्षुडुनु, पर्वत शिखरमुल वंटि बाहु शिरस्सुलु गलवाडुनु श्रीवल्लभुडुनु, चतुर्भुजुडुनु अगु श्रीमन्नारायणुडे वारिकि सर्वत्र सर्वदा आनंदमुनु प्रसादिंचुनु.
+</details>
+</details>
+
 ## व्रत-प्रतिज्ञा
 ### ०१ गोपालसिंहः - मार्गऴित्-तिङ्गळ्
 
@@ -4191,6 +6762,222 @@ OTHER THOUGHTS ON SELECTED KEY WORDS OF PAASURAM 1:
 एऴैक्किरङ्गाय् इऩि !।  
 श्रीवचनभूषणम् - प्राप्यलाबम् प्राबगत्ताले। प्राबगलाबम् तिरुमन्द्रत्ताले। तिरुमन्द्रलाबम् आसार्यऩाले। आसार्यलाबम् आत्मगुणत्ताले।  
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sIr malgum AyppAdi –* (From the) wealthy place of AyppAdi,  
+*selvach chirumIrgAL –* O, the young gOpikAs who have got the best wealth (which is association with, and kainkaryam to, krishNan),  
+*nEr izhaiyIr –*  who are wearing wonderful ornaments (keeping krishNan in mind),  
+*mArgazhi thingaL –* we got the best of all months – the mArgazhi month, and the good full moon day for doing the nOnbu (ceremony to pray for the rains)).  
+kUr vEl – (Standing with a) sharp spear,  
+kodum thozhilan – if any enemies come near his dear krishNan he would be a person doing cruel deeds (to those enemies) – that person is  
+*nandhagOpan* –  nandhagOpan, whose  
+*kumaran –* dear son is krishNan;  
+*Er Arndha kaNNi* yasOdhai – the one who has got beautiful eyes,  
+*iLam singam –* her young lion-cub is krishNan,  
+*kAr mEni, sengaN –* (his) body is the color of dark (kind) clouds, he has got eyes lotus-like,  
+*kadhir madhiyam pOl mugaththAn –* and his face is the bright light of the moon,  
+*nArAyaNanE* – and who is none other than srIman nArAyaNan,  
+*namakkE paRai tharuvAn* – only srIman nArAyaNan can give us (us who depend only on him) the opportunity to do kainkaryam to Him.  
+Al – So  
+*padindhElOr –* those who want to take a good (padindhu)  bath (enjoyment with krishNan), please go with us,  
+*pArOr pugazha –* and the people of this world would celebrate that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**This first pAsuram is briefly indicating that what will be achieved (i.e., prApakam/upEyam) is parai (kainkaryam to perumAL).**
+
+Here is a bit more detailed meaning for the first pAsuram of thiruppAvai, as taken from **parts of** vyAkyAnams, upanyAsams and other such sources.
+
+***mArgazhith thingaL*:**
+
+They are celebrating that they got the good mArgazhi month for them to do kainkaryams to perumAL;  like His lotus feet, mArgazhi is also not too hot or too cold; krishNan also said in gIthA that of all the months He is like mArgazhi, so this is the best month for Him too; mArgazhi is the brAhma muhUrtham (serene/tranquil time) of the year (not only for us but also for dEvas because, since our 1 year is 1 day for them, our mArgazhi month is their 4-6am) – so it is a good month in that sense too *\[1\]*; the old people of AyarpAdi would not come out early due to the mArgazhi month being cold, which means enjoyment with krishNan as they pleased (*தங்களுக்கு கிருஷ்ணனோடே யதேஷ்டம் விநியோகிக்கலாம் என்றபடி*); people are happy that this is the good month to do kainkaryams to perumAL, and perumAL is happy that he got an opportunity to take care of the people (‘ayana’ of the word nArAyaNan as occurs in the pAsuram).
+
+***madhi niRaindha:***
+
+madhi: moon; niraindha: full (Full moon);  Full moon being sukla paksham, is it a good day for doing a good deed? When a person is doing a kainkaryam to perumAL, vidhi/sAsthram will follow what s/he is doing and help her/him, so it is a good day; they are happy about it being a full moon day also because the girls can see each other’s’ happy faces and can go together to wake up krishNan; wouldn’t it be better to go on a dark day to be with krishNan? Since the people of AyarpAdi themselves agreed for the gOpikAs to do nOnbu with help from krishNan, gOpikAs are okay with the place being bright due to full moon; also madhi (another meaning: gnyAnam/wisdom) is being complete for the people because this is the day they came along to go to krishNan.
+
+***nan-nALAl:***
+
+What a day, like a central piece of a month and fortnight! They are celebrating that it is a ‘good day’. How is it a good day? First, because it is a bright day, it brings more happiness to the occasion; the gOpars had restricted them from seeing krishNan, and today those *same* people have completely approved them to (do nOnbu and) be with krishNan; a day marked for getting the experience of krishNan is a good day;  for a person who thought s/he was independent (svathanthran) till yesterday the good day dawns only on the day s/he realizes that perumAL is our only saviour (and helps us do kainkaryam to Him); day we do *pancha samskAram* is our birth day; day we leave this *samsAram* is our wedding day (with Him);
+
+What a desire in celebrating the month, fortnight, day, etc.?! This flow of affection for these gOpikAs is because of their desire for Him (prApyam).
+
+***nIrAda***
+
+To reduce their *viraha thApam* (because of not meeting krishNan for many days) they want to take a dip (in connecting with krishNan); ‘*neerada*’ also means கலவி (union) with krishNan (in olden days, *thamizh* people also used the word ‘(neer) *sunai aadal*‘ to mean கலவி),
+
+Among friends why did they not use the casual word ‘*kuLikka*‘ for bath? It is due to the bhagavath sambandham among them. They give such respect even when it is their son or sishya – ***how srI parAsara bhattar‘s mother (named ANdAL) would take the sri pAdha thIrtham (water that was used for washing the feet of a noble person) of bhattar without thinking of him as a son – because of respect for bhattar as an AchAryan and because he is in the sishya paramparai of rAmAnujar;    and this respect is also similar to how periya nambi who is an AchAryan of rAmAnujar would prostrate upon seeing rAmAnujar with his huge gOshti of disciples because periya nambi saw rAmAnujar as the person blessed by his own AchAryan ALavandhAr for addressing his (ALavandhAr‘s) wishes. These are similar because all of them are about a higher level deed related to kainkaryam / bhagavath sambandham..*
+
+*pOdhuvIr pOdhuminO***
+
+For low-level (materialistic, etc.,) goals itself one would have to gather and use a lot of money/strength/bravery/good-luck, etc. If that is the case, would it require a lot more of these and then some more, if one wants to enjoy krishNan?? No, only requirement is the “Desire” to do so. By ‘pOdhuvIr’ they are calling the people who have that wish to go with them to serve krishNan. The former ones are undesirable goals, so they required us to gain eligibility;
+
+As a chEthanan (subservient to perumAL) only the wish to do kainkaryam is required. Parents and other elders, AzhwArs, AchAryas have already taken care of other things required to qualify us to do the kainkaryam. *All these days, only our wish was missing.* Now even that is present. So they are saying ‘those who have got the wish, let us go and see krishNan’. For other low-level wishes one would want to go alone; since these gOpikAs are going for bhagavath kainkaryam, they are calling their friends also to join them, by saying ‘*pOdhuvIr*‘.
+
+Since it is clear that the girls are already interested, what is the need for saying pOdhimin**O**, that is, pressing them to go? Like thAyAr (pirAtti) it is their nature to correct/advise; it also means – ‘we want to live well so please move right now and quickly let us go and meet krishNan’; also they want their friends to go in the front and they want to walk behind them and enjoy that company.
+
+**nEr izhaiyIr**
+
+“O girls who are wearing (neatly worn?) ornaments”. As they said *pOdhuminO* the ones invited became like new.
+
+When they are in a hurry to go and take bath, would they have taken time to decorate themselves with ornaments??! They must have decorated themselves in a hurry and must have worn ornaments wrongly, that is, meant for some other part of the body, so it must have looked different and new, so they were addressed as ‘*nEr izhaiyIr*‘;  or, since they are always thinking of krishNan, and since they don’t know when krishNan might come and fall on them (*அவன் எப்போது வந்து மேல்விழும்*?), they are in the habit of always wearing ornaments, so that is why they were addressed as ‘nEr izhaiyIr’; or, because of the happiness that they have about their previous encounters with krishNan they always feel and look great;
+
+**sIr malgum AyppAdi –** wealthy place that is AyppAdi
+
+Because of krishNan’s presence in AyppAdi, it is having the real wealth; krishNan’s *sowlabhyam* (being easy to approach, being simple) is so wealthy that its waves are going out from AyppAdi and reaching into srI vaikuntam.  *perumAn does not have any need or way to show one of his kalyANa guNas – sowlabyam – when he is sitting in srI vaikuNtam. That is because the AthmAs there are all muktha AthmAs full of gyAnam etc., and perumAn is all available to them; so there is no opportunity to show his sowlabhyam to them; So perumAL is more happy to be in AyppAdi among the common people so that he can put that character of His in to good use.*
+
+Only in darkness the light would seem very bright, so perumAL is very happy to come to this world to exercise the full power of one of his *kalyANa guNas* (divine qualities), that is *sowlabhyam*. Because of His presence, *AyppAdi* is wealthy of his *guNas*; and his *guNas* are wealthy in *AyppAdi*. He, who is bigger than the three worlds, has made himself available for the commands of *gOpikAs* in this place – *AyppAdi*.
+
+*AyppAdi* has been content and hence wealthy with cows that provided enough milk, so they were all happy with getting the milk and making the butter (*கறப்பன, கடைவனவற்றால் குறைவற்றிருக்கை*).
+
+What is so special about *AyppAdi*? Isn’t it just some small place? It is the divine place where one can go to without having to leave this body (which has to be done to go to srI vaikuNtam); *AyppAdi* is not the place like *ayOdhya* where great saints/gyAnis like *vaSishtar* lived – it is just a place where *gOpikAs* live who are so innocent that they can’t differentiate between their left and right arms; it is not a place that enjoyed the wonderful characters of perumAL (rAmar), but the place that enjoys looking at all the mischief of krishNan.
+
+**selva chirumIrgAL! –** O, wealthy girls!
+
+What is the wealth this is referring to? It is the association that all the gOpikAs are having with *perumAn*. When *lakshmaNan* went behind *rAman* to the forest empty-handed, he was referred by vAlmIki as ‘*lakshmaNo lakshmi (wealth) sampanna:*‘, because *lakshmaNan* got the real wealth that is *rAma kainkaryam*. Similarly when *vibhIshaNAzhvAn* left *lankai* empty handed and approached to do saranAgathy to perumAL, he was referred to as ‘*srImAn*‘ (wealthy), because only now *vibhIshaNan* got the real wealth – that is association with rAman;   *gajEndhran*, the elephant – when he decided that there is no own effort that can save his life, and then called  *perumAn* for help, *gajEndhrAzhwAr* was referred to as ‘*srImAn*‘ (wealthy) – again it is the association / surrender to *emperumAn* that is shown as the real wealth for us. (This association is called ‘*bhagavath sambhandham*‘).
+
+Difference among the above three association examples:
+
+–         lakshmaNan from birth did Not have any *svAthanthriyam* (any feeling of being independent from perumAn), or *anya SEshathvam* (being subservient to someone other than srIman nArAyANan). So he was fully subservient to rAman from birth.
+
+–         *vibhIshaNan* did not have any *svAthanthriyam* either but he did have ‘*anya SEshathvam*‘ that is, he was subservient to *rAvaNan*. When that was also lost, he became wealthy because of attaining *ananyArha SEshathvam* towards rAman.
+
+–         *gajEndhrAzhvAn* had *svAthanthriyam* at first (when he thought he could save by Only on own efforts), but he did not have any *anya SEshathvam* – he served garlands only to *emperumAn*. But when *gajEndhrAzhvAn* shed his swAthanthriyam by calling only perumAL to help, he became wealthy too.
+
+The *gOpikAs* of *AyppAdi* are wealthy because of their association with *krishNan* – what with krishNan not tolerating the separation of any of the 5 Lakhs gOpikas of AyppAdi, their playing together, and krishNan showing his *kAruNyam* (mercy/affection) when the gOpikAs are not able to tolerate their separation from krishNan.
+
+What is meant by ‘*sirumeergAL*‘ – it is that all the gOpikAs are a match to krishNan in age and ability to play (krishNan is also an *iLam singam* (lion-cub)); krishNan, when seeing the males and those who have become women, will stay away from them, similar to how he would stay away from those who do poojas to other *devathas* (than nArAyaNan) and from those who possess *svAthanthriyam* (feeling independent from perumAn and so doing things forbidden by Him or not doing things required by Him). This is to show that He is so much fond of those young *gOpikAs* who are a good match to his age and ability to play. It is also to show how *gOpikAs* are so innocent, so devoted to krishNan and his *chEshtithams* (actions/mischief), and making sure that without *gOvindhan* getting it first, they don’t put anything into their mouth.
+
+**===\> kUr vEl kodum thozhilan nandhagOpan :**
+
+Earlier nandhagOpan would be so careful to not even step on a fresh grass; like bhattar’s sishya *siriyAththAn* he was also very kind; after getting these children, thinking ‘what danger might come to them’, nandhagOpan started standing with a well-sharpened spear (சாணை பிடித்து).
+
+***(kodum thozhilan***) – If nandhagOpan sees an ant down there (near krishNan) , he would jump on it with so much anger and vigour that is fit for attacking a lion; and get blood-stains on his hands (from the blood flowing down from the spear!).
+
+What about vEdhas saying not to hurt any living being? vEdhas say ‘sAmAnya dharma’ – that which one should usually follow, and ‘visEsha dharma’ – like to save a cow one could tell lies. In this case, *nandhagOpan* is doing this with fear of danger to krishNan’s head (what with so many rakshasAs going into the one-way path that is to AyppAdi to try to hurt krishNan).
+
+(**nandhagOpan**) – Why is ANdAL using this word in the pAsuram instead of just saying *‘kUr vEl kodunthozhilan kumaran*‘?  It is to imply that *nandhagOpan* is happy seeing his son. Also, like how periyAzhvAr would be affectionate to Her, She is using this name to imply that krishNan’s father also will be affectionate to **her** and friends and will let krishNan be with them. That is the same reason for waking him up (in pasuram 17) by saying ‘*nandhagOpalA ezhundhirAi* (nandhagOpa! please wake up)’, to imply that he would help the girls meet krishNan.
+
+**===\> kumaran**
+
+When the people of AyppAdi go and complain to nandhagOpar, saying, ‘He stole our butter, He stole our girls, (made mess everywhere?)’, then nandhagOpar would say ‘If krishNan comes anywhere near the vicinity of my eye sight I will set him straight (*என் கண் வட்டத்திலே வந்து தோற்றினானாகில் நியமிக்கக் கடவேன்*).  But when krishNan does appear in front of nandhagOpan, seeing krishNan’s disciplined and innocent behaviour like a little lion cub (hence, ‘kumaran’), nandhagOpar would say “My blunder! Did you say all these bad things about **such** a sweet boy?” – getting back at those who complained. (*கெட்டேன்! இவனையோ இங்ஙனே பழியிட்டது*?).
+
+**===\> Aer Arndha kaNNi yaSOdhai**
+
+Beauty is resident in yaSOdhai pirAtti’s eyes; since she is always looking at her son, it is reflecting in her eyes as beauty (krishna darshan makes our eyes beautiful) ;  aren’t they the eyes that saw the little face which pretended to cry, look at her mother as if scared, and with hands together plead her to untie him?
+
+(yaSOdhai) – she is amicable to them to wake her up ‘*yasOdhAi aRivurAi*’ and get what they wanted.
+
+**===\> iLam singam**
+
+Since nandhagOpar tends to do corrections for making Him good (as fathers do), krishNan behaves like a little cub (hence ANdAL says ‘*nandhagOpan kumaran*‘). But since yaSOdhai will treat him with affection only, krishnan, in front of her, behaves like a lion, and with a lot of pride (hence, ‘*yaSOdhai’s iLam singam*‘); yaSOdhai would not make Him afraid by scolding (shouting) – she will let him do His mischief, going along with whatever He did; if anyone comes and complains to her about Him, (and only when it becomes extreme) she might scold;  iLam singam – age that matches those of the little girls of AyppAdi; *parAsara bhattar* says He is a *சிங்கக் குருகு (‘மேலெழப் பறந்து பாயும் சிங்கக் குட்டி’*). kurugu refers to small birds; kutty refers to small. singak Kurugu implies that krishNan is like a lion cub that jumps on you as if flying in the air.
+
+**===\> kAr mEni**
+
+kAr implies both black, and beautiful.  He who was prayed by nammAzhwAr to come and give darshan like a black cloud full of clean water (helps people), is the same boy who is visible to one and all in AyppAdi.   As much as the gOpikas’ parents tried to keep them away from Him, he is so beautiful that it is impossible to be away from Him.
+
+**===\> sengaN**
+
+– Beautiful eyes matching the beautiful *thirumEni* (divine body of krishNan);
+
+– His affection from inside is showing through His eyes – His affection for we people, without becoming angry at our mistakes which we make as human beings.
+
+– He is the king.  As He has got all that is wealth, it reflects in His eyes.
+
+– He comforts us with His beauty, and looks at us with affection.
+
+**kadhir madhiyam pOl mugaththAn**
+
+– Face that is the moon that got its brightness from the sun and with its own nicety; kadhir indicates that He provides brightness that helps and be accessible and enjoyable to those who want to befriend krishNan; at the same time it would punish those who want to oppose Him (kamsan, the asuras, ..).
+
+–  To emphasize about krishNan’s face not being comparable to anything, ANdAL says ‘*mugaththAn*‘ – uses a metaphor instead of a simile.
+
+**nArAyaNanE** (all the descriptions above are about krishNan who is nArAyaNan)
+
+**– How do gOpikAs know that krishNan is nArAyaNan? This avatharam, by lifting the gOvardhana mountain with its little finger and with other mischief which humans cannot do, has made it easy for gOpikAs to know that He is the sarvEshvaran (god for all, that is nArAyaNan);** also the people of AyppAdi do not know other gods, they would use only this word as part of the nOnbu, as they know it is krishNan that is nArAyaNan. Her (ANdAL’s) fathers (AzhvArs) also used this word only in many pAsurams (*nAn kaNdu koNdEn nArayaNA ennum nAmam, thiNNam naraNam, nAraNanai nangu arindhEn*); like how rishis also used this word (*nArAyana shabhdhamAthram, Esha nArAyaNa: srImAn, nArAyaNa parabrahma*).
+
+**nArAyaNanE namakkE paRai tharuvAn**
+
+nArAyaNanE implies that He by Himself would show His love to us, even when we don’t realize/accept that He is *antharyAmi* (He is inside our AthmA); this is because of His affection towards us.
+
+**namakkE** – only to us – us who have shed our *svAthanthryam* (shedding any thought that we are independent from perumAL) – shedding by *deciding* that it is against nature to do something thinking that we did it all by ourselves (even if we have the wherewithal to do something) (Akinchanyam); and the ‘us’ who do not have any power are looking for only His helping hands  (ananya-gadhithvam (no other place/devathai/strength to go to for help except Him, for enabling to do kainkaryam to Him)).
+
+**paRai tharuvAn** – While the instrument ‘paRai’ is to be obtained from krishNan to be used in their *nOnbu*, they are actually talking about the ‘*paRai*‘ that is *pArathanthryam* (ability to be subservient to Him; kainkaryam). How do we know that that is what they are actually talking about – they themselves say it in pAsuram 29 – *iRRai paRai koLvAn anRu kAN, gOvindhA, eRRaikkum EzhEzh piRavikkum* … (No, not this instrument paRai, hey gOvindha, but the subservience to you in all the births);
+
+==\> It says paRai “*tharuvAn*” (he will give) instead of ‘*koLvOm*‘ (we will ~take), because they understand that even if they are eligible, or even if it is possible, only He should give it out of His will and then they should get that (paRai).
+
+**pArOr pugazha –** for the people to appreciate/celebrate.
+
+Those who had not allowed us and krishNan to be together, and also those who had allowed, are now appreciating and celebrating about krishNan’s help of giving us the tools for doing the nOnbu, and about us girls getting involved in the nOnbu (for praying to get rains).
+
+Even though they (the elders) don’t fully understand the experience of us girls being together with krishNan, they still celebrate that togetherness. They would celebrate that the whole AyppAdi got the rains and became fertile because of our nOnbu.
+
+**padindhu** (this goes with ‘*padindhu nIrAda pOdhuvIr* – that is, take bath **well**.(or, **fully** enjoy krishNan)
+
+**El** – Listen (and)
+
+**Or** – keep it in your mind (become determined/ committed),
+
+**Em pAvAi** – our dear girl
+
+-El Or EmpAvAi is also part of nonbu’s phrase (thought) which does not have a specific meaning).
+
+-keep it in mind and follow.
+
+-Since this is about getting together and enjoying krishNan, ‘*pAvAi*‘ addresses rathi dhEvi (love goddess).
+
+The first pAsuram celebrates the good time that became available, talks about the people who are eligible for doing kainkaryam (anybody who have got that ‘wish’), explains the beauty of krishNan and how nandhagOpan and yasOdhai cannot hide krishNan’s beauty from others, talks about upAyam/upEyam (Him and kainkaryam respectively), and ended with saying that even those who did not want them to be with krishNan are also celebrating their union with krishNan.
+
+This pAsuram referred to ‘para svarUpam’ of emperumAn (nArAyaNan).
+
+————–
+
+\[1\] krishNa also says in ruthu He is vasantha ruthu – they are the months of chithra, and vaikAsi – they are the thiru avathAra months of emperumAnAr and nammAzhwAr respectively – kAnchi swAmi.
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। आण्डाळ् कालत्तैयुम्, तऩ् क्रुष्णाऩुबवत्तिल् उदवुम् कोब कोबिगैगळैयुम्, उबाय (वऴि) उबेयङ्गळाऩ (लक्ष्यम्) ऎम्बॆरुमाऩैयुम् कॊण्डाडि, क्रुष्णाऩुबवदुक्काग मार्क्ऴि नोऩ्बै नोऱ्पदाग सङ्गल्बम् सॆय्दु तॊडङ्गुगिऱाळ्।
+
+*मार्गऴित् तिङ्गळ् मदि निऱैन्द नऩ्ऩाळाल्  
+      नीराडप् पोदुवीर् पोदुमिऩो नेरिऴैयीर्  
+सीर् मल्गुम् आय्प्पाडिच् चॆल्वच् चिऱुमीर्गाळ्  
+ * *    कूर् वेऱ्कॊडुन्दॊऴिलऩ् नन्दगोबऩ् कुमरऩ्  
+एर् आर्न्द कण्णि यसोदै इळञ्जिङ्गम्  
+      कार् मेऩिच् चॆङ्गण् कदिर्मदियम् पोल् मुगत्ताऩ्  
+नारायणऩे नमक्के पऱै तरुवाऩ्  
+ * *   पारोर् पुगऴप् पडिन्दु एलोर् ऎम्बावाय्*
+
+सॆल्वम् निऱैन्दुळ्ळ तिरुवाय्प्पाडियिल् इरुक्कुम् क्रुष्ण कैङ्गर्यम् ऎऩ्ऩुम् सॆल्वत्तै उडैय इळम् पॆण्गळे! सिऱन्द आबरणङ्गळै अणिन्दुळ्ळवर्गळे! मार्गऴि पौर्णमि तिऩत्तिल् नल्ल नाळ् अमैन्दुळ्ळदु। कूर्मैयाऩ वेलै उडैयवरुम् कण्णऩुक्कुत् तीङ्गुबुरियुम् जन्दुक्कळै अऴिक्कुम् कॊडुञ्जॆयलै उडैयवरुमाऩ नन्दगोबरुक्कु अडङ्गिय पिळ्ळैयुम् अऴगु पॊरुन्दिय कण्गळैयुडैय यसोदैप् पिराट्टियिऩ् सिङ्गक्कुट्टि पोऩ्ऱवऩुम् कऱुत्त मेगत्तैप् पोऩ्ऱ तिरुमेऩियैयुम् सिवन्द कण्गळैयुम् सूर्यऩैयुम् सन्द्रऩैयुम् पोऩ्ऱ मुगत्तैयुम् उडैयवऩुमाऩ कण्णऩाऩ नारायणऩ् ऎम्बॆरुमाऩे अडियार्गळाऩ नमक्के कैङ्गर्यत्तैक् कॊडुप्पवऩ्। आगैयाल्, इव्वुलगोर् ऎल्लोरुम् पुगऴुम्बडि क्रुष्णाऩुबवत्तिल् नऩ्गु नीराड विरुप्पम् उळ्ळवर्गळे! वारुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**मॊदलनॆय पासुरम्--**  
+  
+ई मॊदल पासुरदल्लि आंडाळ् हसु मेयिसुव गोपिकॆयराद तन्न गॆळतियरन्नु वर्णिसिद्दारॆ. मार्गऴियल्लि व्रतविद्दरॆ ( उपवास व्रत ऎंबॆरुमानरिगागि ) कृष्णानुभववन्नु आनंदिसबहुदु ऎंदु आंडाळ् तिळिदिद्दाळॆ .
+
+  
+**मार्गऴि त्तिङ्गळ् मदिनिऱैन्द नन्नाळाल्,  
+नीराड प्पोदुवीर् पोदुमिनो नेरिऴैयीर्,  
+शीर्मल् हुम् आय् प्पाडि च्चॆल्व च्चिरुमीर्हाळ्  
+कूर्वेल् कॊडुन्दॊऴिलन् नंदगोपन् कुमरन्,  
+एरार्न्द कण्णि यशोदै इळम् शिङ्गम्,  
+कार्मेनि च्चॆङ्गण् कदिर् मदियम् पोल् मुहत्तान्,  
+नारायणने नमक्के पऱै तरुवान् ,  
+पारोर् पुहऴ प्पडिन्दु एलोर् ऎम्बावाय् ॥**
+
+  
+गोकुलदल्लि हसुमेयिसुव , कृष्णनिगे कैंकर्यवन्नु माडुव महा भाग्यवंतराद , सकल आभरणगळन्नु तॊट्ट तन्न गॆळतियरिगॆ आंडाळ् हेळुत्ताळॆ ,  
+ई दिन मार्गऴि मासद मॊदलनॆय दिन. तुंबु हुण्णिमॆयिंद कूडिद इंदु अत्यंत शुभदिनवागिदॆ. नंदगोपालरु ( कृष्णन तंदॆ) तन्न चूपाद ईटियिंद यारादरू तन्न तिरुमगनाद कृष्णनिगॆ तॊंदरॆयुंटु माडलु बंदरॆ, अवरन्नु निवारिसलु सिध्धरागिद्दारॆ. कृष्णनु , सुंदरवाद मत्तु करुणॆयुळ्ळ कण्णुगळन्नु हॊंदिरुव यशोदॆगॆ ऒंदु पुट्टदाद वीर सिंहद मरिय हागॆ. अवनु तन्न कप्पिनिंद कूडिद तिरुमेनियिंद मत्तू कप्पाद तन्न कण्णुगळिंद हागू सूर्यनंतॆ जगमगिसुत्तिरुव अत्यंत प्रभॆयुळ्ळ तन्न मुखदिंद नमगॆल्ला कैंकर्यवन्नु माडुव अवकाशवन्नु कल्पिसुत्तानॆ. बन्नि, ऎल्लरू सेरि अवनिगॆ सेवॆयन्नु माडोण ऎंदु हेळुत्ताळॆ.
+</details>
 </details>
 </details>
 
@@ -5774,6 +8561,186 @@ Yet another view by Sri Upanishad BhAshyakArar, Sri Ranga RaamAnuja Muni is that
   
 शुभम् ॥
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAzhvIrgAL – O you who are born to have fulfilling life  
+vaiyaththu – in this world;
+
+nAmum – we, who live thinking that we achieve our destiny because of Him;  
+uyyum ARu eNNi – we realize the means for achieving the destiny;  
+ugandhu – so with happiness  
+kELIrO – listen (to us about)  
+seyyum kirisaigaL – the tasks that we do  
+nam pAvaikku – for our nOnbu;  
+adi pAdi – we sing praises of the lotus feet of  
+paiya thuyinRa paraman – the almighty who is lying down with scheming thoughts  
+pARkadaluL – in the milky ocean;  
+aiyamum – we give things to appropriate persons, and  
+pichchaiyum – give biksha (alms) which are given to brahmachAris and sanyAsis  
+Andhanaiyum – till the level they are able to receive,  
+kai kAtti – we give that much;  
+nei uNNOm – we would not eat ghee;  
+pAl uNNOm – would not consume milk;  
+nIrAdi – will bathe  
+nAt kAlE – early in the morning;  
+mai ittu ezhudhOm – we won’t decorate our eyes;  
+malar ittu nAm mudiyOm – won’t decorate our hair with flowers;  
+seyyAdhana seyyOm – would not do what our pUrvAchAryas did not do;  
+senRu OdhOm – would not go and tell emperumAn  
+thIkkuraLai – any gossip that creates problems for others.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**vaiyaththu vAzhvIrgAL**
+
+– You the most fortunate people who are living in this world, the world to which the sarvEsvaran (god for all) has come to live among you as krishNan (as if He is a layman).
+
+– Specifically saying ‘*vaiyaththu*‘ – to show that this place is better in many respects compared to even *srI vaikuNtam* – because [perumAL](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) is able to show many of his *kalyANa guNas* (divine characteristics) only in this world and not in srI vaikuNtam because in there every one is muktha Athma with no pApams /mistakes etc., so it is more exciting to see [perumAL](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) showing his guNas in this bhU lOkam; isn’t that why nithya sUris come to this world, to enjoy [emperumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/)‘s guNas?
+
+*hanuman* also did not desire to go to srI vaikuNtam where he won’t be able to see srI rAman with all his glorious guNas that He had the opportunity to show us in this world only; only in this world could we see krishNan praying – to his Mother to untie him – we won’t get that experience in srI vaikuNtam.
+
+AzhwArs also have sung that they prefer less of srI vaikuNtam! (*achchuvai peRinum vENdEn*, *kaNda kaNgaL maRRonRinai kANAvE*, and more).
+
+Like water in a desert, in this world people drowned in samsAram got the wonder that is krishNan and so they are fortunate to live in this world.
+
+(Speaking of going to *SrI vaikuNtam*, once nanjeeyar was thinking loud, how come dasarathan went only to svargam (heaven) and not to *srI vaikuNtam* (mOksham).  bhattar‘s comment was “he should have actually gone to *narakam* (hell) – *dasarathan* thought that his promise (*samAnya dharmam*) was more important; he did not think about how *perumAL* would walk in the forest with his soft lotus feet getting hurt (*visEsha dharmam*). He might have gotten *svargam* because of the chakravarthy’s bhAgyam to have that *thiru magan*“.
+
+**vAzhvIrgAL** – the gOpikAs of AyppAdi are the most fortunate because: they are of the same age and so got the friendship of krishNan; they were born during the same time period of krishNan (and not before or after His avathAr); and that too these gOpikAs were born in the same AyppAdi where krishNan was born (and not in some other place during the same time); how wonderful that all these good things came together for these gOpikAs! Even being in the same place as His presence would be a blessing. Being there, and fulfillment of life are same.
+
+While the gOpikAs who are saying *vAzhvIrgAL* are themselves enjoying this opportunity, why are they celebrating only others (*vAzhvIrgAL*) as having the opportunity – they are not satisfied with just their enjoying it, so they are appreciating the others who are joining together and providing them the great krishNa anubhavam (experience/enjoyment).
+
+**nAmum** – we who are living with the thought the He is everything (upAyam (means), upEyam (destiny)) for us
+
+**nam pAvaikku** – *nam*: our;  *pAvai*: nOnbu;
+
+Our nOnbu is special because it is for creating good for the people and the place, and for those who are associated with them; with that goal we are waking up all the girls and krishNan also in order to be with Him; asking to do this nOnbu (being with krishNan on the pretext of doing the nOnbu) is like we are being paid to eat the sweet sugarcane;
+
+**seyyum kirisaigaL –** as part of nOnbu we will follow all these ten do’s and don’ts (as part of being associated with [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/)); though we look for His hand for everything, we do these for dhEha yAthirai/kAlakshEpam – until we get what we want.
+
+**kELIrO –** would you listen
+
+They are so happy when the people were previously saying No to krishNa and No to gOpikAs for meeting each other, and now the gOpikAs are able to meet and enjoy krishNan – so they are telling everyone to listen to their happiness.
+
+**==\>** Listening about [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) is wonderful; whoever is talking about [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) is not doing that for feeling like an AchAryan (teacher/greater soul);  who are listening are doing that not because they don’t know about it. It is just to talk and listen about [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) that they are coming together for the conversation. (*bOdhayantha: parasparam (gIthA)).*
+
+*When the girls asked her to tell them about good things to follow:*
+
+**pARkadaluL paiya thuyinRa** ((kshIrAbhdhi nAthan who is) sleeping in the ocean)
+
+From srI vaikuNtam, [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) came down and is lying down on Adhi sEshan, and thinking deeply about how to help us.
+
+**paiya thuyinRa** – Without enjoying with thAyArs, He with *kaLLam* is lying down with closed eyes as He is mainly concerned about the well being of us samsAris.
+
+Why are they referring to krishNan with the name *kshIrAbhdhi nAthan*? As they have been suffering all these days because of not being able to meet krishNan, now they are thinking that what god has set up for them (meeting with krishNan as part of nOnbu) might be disturbed somehow – so they are saying the name of the god (in *sayanam* lying down on Adhi SEshan in the ocean) so that the elders would be committed for them to do this *nOnbu* (with krishNan).  They don’t want elders to say that they just sang only about krishNan when going for nOnbu; so they sing the equivalent of Him in *ksheerAbhdhi*.
+
+**paraman**
+
+Referring to His beauty when seen lying down on Adhi SEshan (thiru ananthAzhvAn); since He is present in the milky ocean like this for thinking about the well-being of people, *paraman* refers to his greatness also; great in every respect.
+
+**adi pAdi** – will sing about his lotus feet
+
+As [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) is thinking about the gOpikAs’ well being, all that the gOpikAs can think of is His *thiruvadigaL* (lotus feet) only, as that is where one goes to for getting [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/)‘s *anugraham* (blessing).
+
+**==\> pAdi nei uNNOm pAl uNNom –** Will not eat Ghee, Milk etc.
+
+They are saying they would not eat such rich food, as they want to focus on the nOnbu and on being together with krishNan; after eating krishNan’s friendship, they don’t feel like eating anything else; why are they saying will not ‘eat’ milk/ghee, instead of saying ‘drink’ milk/ghee. It may be the way the cowherd girls speak – we also refer to him as ‘veNNai **uNda** vAyan’ (ANdAL automatically got that, similar to how her body odor became that of cowherd girls!);
+
+**==\>** Another reason for saying ‘eat’ instead of ‘drink’ is that from the time krishNan was born, others do not know how milk or ghee or butter would look like – because krishNan consumes all those things as and when they are made – (so the gOpikAs thought that it is some (dessert) item to eat).
+
+nammAzhvAr also said ‘ellAm kaNNan’, emphasizing that when krishNan is there, rich food, etc., are not important;
+
+If they don’t eat (they fast), it is krishNan who will look like He was fasting, due to the care He has got for the girls.
+
+**nAtkAlE nIrAdi ** (take bath very early)
+
+Take bath early, in case He shows up; take bath early so that we can go and do kainkaryam soon; take bath to quench the feeling of separation from Him; bharathan too, separated from perumAL, took bath very early to quench the feeling of separation.
+
+**mai ittu ezhudhOm** (won’t apply *mai* (*kAjal*) to the eyes)
+
+**malar ittu nAm mudiyOm** (won’t wear flowers)
+
+If they don’t apply *mai* in their eyes, krishNan will not tolerate, and will feel that he should take care of them. He would give us flowers to wear before, but now we won’t wear during this nOnbu.
+
+–\> **mai** gives brightness to eyes; gyAna yOgam gives brightness to AthmA; she is saying we will not follow gyAna yOgam for attaining perumAn. (They say – we have told you that we are not capable of doing gyAna yOgam, that is the reason we surrendered ([samAsrayaNam](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html)) to you through our AcharyAn, asking you to help us, we don’t have a way to reach you by our own efforts).
+
+–\> **malar** – bhagavath anubhavam – can imply bhakthi yOgam – we will not follow bhakthi yOgam either, for reaching your lotus feet. Same reason as above, as we are saraNAgathas.
+
+If He comes and insists on putting the flowers on us, we would not be able to resist; we would not wear them on our own.
+
+**seyyAdhana seyyOm** (Won’t do what our ancestors did not do (even if acceptable to vEdhas))
+
+Will not do kainkaryams for other low benefits; will not go to krishNan without waking up all the gOpikAs and getting together; bharathan also said I cannot do what our elders have not done (to become a king when one is not the eldest son); **even if vEdhas allow us something, we will not do it if it is not followed by our purvAcharyas. That is, even though we could, we would not go to Him directly, but only through bhAgavathas as support.  
+
+thIkkuraLai chenRu OdhOm** (will not go and gossip or wrongly complain (about others)); sItha dhEvi also hid from thiruvadi (hanuman) about rAkshasis giving so much trouble to Her; she did not say anything about that to srI rAman also even when they were alone comfortable in their bed;
+
+if we girls said something bad to each other due to circumstances/out of friendship, we will not let [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) know about it;  on the same note,
+
+**we will avoid letting the deficiencies of others that we see in front of our eyes to reach our heart – [perumAn](guruparamparai.wordpress.com/2012/08/17/divya-dhampathi/) is antharyAmi – our thinking is equivalent to telling him;
+
+aiyamum pichaiyum** – we will give to the deserving/respected people, and to brahmachAris (another meaning – we will help people understand about krishNa anubhavam (experience) and bhAgavatha (devotees) anubhavam (repectively).
+
+**Andhanaiyum –** will help as much as they can take
+
+**kai kAtti –** but without showing any sign of having helped, and without having any thoughts that we did such help.
+
+Also: aiyyam – knowledge about His nature and characteristics; pichai – knowledge about nature of AthmA. letting others know about these as much as we are able to. kai kAtti – even if we share our knowledge, we don’t feel that it is we who did it.
+
+**uyyumARu eNNi** – by thinking that by following the above do’s and don’ts we will reach our goal (krishNan), (uyyum ARu – 6 vArthaigaL by dhEva perumAL to emperumAnAr; eNNi – think of that).
+
+**eNNi ugandhu** – thinking about reaching this great goal and becoming happy (and thinking about that goal we are happily doing the steps required for nOnbu, would you listen about that? (that is, ‘eNNi ugandhu seyyum kirisaigaL kELIro?’)
+
+**El Or em pAvAi.**
+
+In this pAsuram, the gOpikAs talk about do’s and don’ts as part of nOnbu/kainkaryam, and in general how we view srIvaishNavas.
+
+This pAsuram talks about vyUha avathAram of emperumAn *(ksheerAbhdi nAthan)*.
+
+------------------------------------------------------------------------
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। क्रुष्णाऩुबवत्तिल् ईडुबडुम्बोदु नोऩ्बुक्कु अङ्गमाग ऎदैच् चॆय्यलाम् ऎदैच् चॆय्यक्कूडादु ऎऩ्बदै अऱिविक्किऱाळ्। “मेलैयार् सॆय्वऩगळ्” ऎऩ्ऱु पॆरियोर्गळाऩ पूर्वासार्यर्गळिऩ् नडत्तैये प्रबऩ्ऩर्गळाऩ नमक्कु वऴि ऎऩ्गिऱाळ्।
+
+*वैयत्तु वाऴ्वीर्गाळ् नामुम् नम् पावैक्कुच्*  
+*       चॆय्युम् किरिसैगळ् केळीरो पाऱ्कडलुळ्*  
+*पैयत् तुयिऩ्ऱ परमऩ् अडि पाडि*  
+*       नॆय् उण्णोम् पाल् उण्णोम् नाट्काले नीराडि*  
+*मैयिट्टु ऎऴुदोम् मलर् इट्टु नाम् मुडियोम्*  
+*       सॆय्यादऩ सॆय्योम् तीक्कुऱळै सॆऩ्ऱु ओदोम्*  
+*ऐयमुम् पिच्चैयुम् आन्दऩैयुम् कैगाट्टि*  
+*       उय्युमाऱु ऎण्णि उगन्दु एलोर् ऎम्बावाय्*
+
+इव्वुलगिले वाऴप्पिऱन्दवर्गळे! नामुम् उज्जीवऩत्तुक्काऩ वऴियै उणर्न्दु नोऩ्बुक्काग मगिऴ्च्चियुडऩ् सॆय्य वेण्डिय सॆयल्गळैक् केळुङ्गळ्। तिरुप्पाऱ्कडलिल् पळ्ळिगॊळ्गिऩ्ऱ सर्वेच्वरऩिऩ् तिरुवडिगळैप् पाडुवोम्। नॆय्युम् पालुम् उण्णमाट्टोम्। अदिगालैयिल् ऎऴुन्दु नीराडुवोम्। आऩाल् कण्णुक्कु मैयुम् तलैयिल् पूवुम् अणिय माट्टोम्। नम् पॆरियोर्गळ् सॆय्यादवैगळै नामुम् सॆय्य माट्टोम्। मऱ्ऱवर्गळैप् पऱ्ऱिक् कोळ् सॊल्ल माट्टोम्। तगुन्दवर्गळुक्कु ताऩमुम् तेवैयुळ्ळवर्गळुक्कु पिक्षैयुम् अवर्गळ् कॊळ्ळुम् अळवुक्कुक् कॊडुप्पोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऎरडनॆय पासुरम्--**  
+  
+आंडाळ् कृष्णानुभववन्नु पडॆयलु एनेनु माडबेकु, एनेनु माडबारदु ऎंदु पट्टि नीडुत्ताळॆ. कृष्णनिगे शरणु हॊंदिरुव पूर्वाचार्यरे नमगॆ मार्गदर्शिगळु ऎंदु हेळुत्ताळॆ.
+
+  
+**वैयत्तु वाऴ्‌वीर्हाळ् नामुम् नम्‌पावैक्कु  
+च्चॆय्युम् किरिशैहळ् केळीरो , पाऱ्कडलुळ्  
+पैयत्तुयिन्ऱ परमनडिप्पाडि  
+नॆय्युण्णोम् पालुण्णोम् नाट्काले नीराडि,  
+मैयिट्टॆऴुदोम् मलरिट्टु नाम् मुडियोम्  
+शॆय्यादन शॆय्योम् तीक्कुऱळै च्चॆन्रोदोम्  
+ऐयमुम् पिच्चैयुम् आन्दनैयुम् कैकाट्टि  
+उय्युमारॆण्णि उहन्देलोरॆम्बावाय् ॥**
+
+  
+आंडाळ् ई भूमियल्लि जनन हॊंदि बाळलु बंदिरुववरिगॆ तावु माडबेकाद मत्तु माडबारद कॆलसगळन्नु हेळि , नम्मन्नु नावु संकष्टगळिंद मेलॆत्तलु मत्तु संतोषदिंदिरलु हेळुत्ताळॆ.  
+तिरुप्पार्कडलिनल्लि मलगिरुव अत्युन्नतनाद भगवंतन पादकमलगळन्नु नावु हाडि हॊगळबेकु. ई मासदल्लि हालु मत्तु तुप्पवन्नु स्वीकरिसबारदु. ब्रह्म मुहूर्तदल्लि ऎद्दु स्नान माडबेकु. कण्णुगळिगॆ काडिगॆयन्नु हच्चिकॊळ्ळबारदु. तलॆगॆ हूवन्नु मुडिदुकॊळ्ळबारदु. दॊड्डवरु प्रतिरोधिसिद क्रियॆगळन्नु माडुवुदिल्ल. कॆट्टवार्तॆगळन्नु मातनाडुवुदिल्ल. नम्म शक्त्यानुसारवागि भिक्षुकरिगॆ , बडवरिगॆ दानवन्नु माडबेकु.
+</details>
+</details>
 </details>
 
 ### ०३ फलं - ओङ्गि युलगळन्द
@@ -6862,6 +9829,215 @@ of their AchAryans.
 * त्रय्यन्तत्राणमेतत् कविकथकहरेरुत्थितं वेंकटेशात् दत्तं सद्भिर्दधानः स्थिरचतुरमृदूदारगंभीरगुंभम् ।  
 यः कश्चिद्वामनोऽपि प्रकटितमहिमा विक्रमैरुज्जिहीत प्रज्ञादौर्जन्यगर्जत्परमतपरिषन्मस्तकन्यस्तपादः ॥  
 शुभम्
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAngaL pAdi -(if) we sing, (we who cannot live without singing His names)  
+pEr – the names  
+uththaman – of purushOthaman  
+Ongi – the one who grew tall  
+aLandha – and measured (with His lotus feet)  
+ulagu – all the three worlds,  
+nIradinAl – if we bathed  
+nam pAvaikku chARRi – with the front/pretense of a nOnbu  
+nAdu ellAm – the whole country  
+thIngu inRi – without any bad  
+mummAri peidhu – would properly rain  
+thingaL – every month, and  
+kayal ugaLa – fish would jump around  
+(so) Ongu perum sennel Udu – between the tall and healthy grass,  
+poRi vaNdu –  and beautiful bees  
+kaN paduppa – would sleep  
+pUm-kuvaLai pOdhil – in beautiful flowers,  
+thEngadhE – without hesitation  
+pukku irundhu – get to and try to  
+vAnga – pull  
+sIrtha mulai paRRi – by holding with both the hands the big nipples of  
+perum pasukkaL – healthily grown cows  
+kudam niRaikkum – they would fill the containers  
+vaLLal – with generosity  
+nIngAdha selvam – (such is the ) wealth that can be sustained  
+niRaindhu – and stay complete.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Note: Inner meaning about AchAryan/sishyan is interspersed in this text.
+
+**Ongi ulagaLandha**
+
+In previous pAsurams, they started with saying nArAyaNan (parathvam), then they said about his next place for avathAra ideas to save us people, as kshIrabhdi nAthan in the milky ocean and how gOpikAs were fond of his divine feet (vyUham); and now they are looking at the lotus feet of thrivikraman (vibhavam).
+
+Ongi – as He was in sayanam (lying down posture) in the milky ocean, on Adhi sEshan, thinking about His next avathAram for saving people, when dhEvas prayed to Him about mahAbali’s troubles, He got up and grew as thrivikraman; ‘*uvandha uLLaththanAi ulagam aLandhu* \[amalanAdhipirAn – 3\]’ because of happiness to do the work for other people’s benefit;  It is not ‘*vaLarndhu ulagaLandhu*‘ but ‘*Ongi ulagaLandhu*‘ – it is not like He has to grow now – *Ongi* implies He with affection and kindness is getting up so fast, to help the dhEvas;
+
+When a *samsAri*, one with *ahankAram*, *svAthanthriyam*, etc., one day wonders who will be the savior for him,  perumAn takes that as a call for help and immediately rushes to his or her heart to help further to reach near His lotus feet for doing kainkaryam.
+
+When He measured all the worlds (with His 3 steps’ land), His divine foot touched all the people’s heads as He was fond of giving blessings to one and all. Even when some of them were not understanding His love for them, He was still fond of touching everyone like how a mother would hug her child sleeping next to her without thinking whether the child will be aware of her hug or not.
+
+Since He is similar in beauty and behavior to krishNan, they are enjoying thrivikrama avathAram also.
+
+**uththaman**
+
+He lives thinking that helping these dhEvas is His pleasure/destiny; An *adhaman* is one who troubles others to gain some benefits; *madhyaman* thinks others should live as well as he should live; but *uththaman* would even reduce himself for the benefit of others. Such a great perumAn reduced Himself (not only in size, as vAmanan), in order to help the dhEvas.
+
+**pEr pAdi**
+
+We do nAma sankIrthanam of such an uththaman. (saying his names (nAmam)).
+
+The difference between His nAmam and Himself is like the difference between Him and others. Such is the wonder of his nAmam. If He is a gold bar, His nAmam is like gold jewels. Even if those who are not His bhakthAs say His name it would benefit them; there is no qualification needed to say His name – saying His name would be one’s all the qualifications.
+
+**uthaman pEr** – refers to thirumanthram; in 1st pAsuram it says ‘nArAyaNan’, in the 2nd, ‘paraman’ that is His *guNA* as implied by the manthram, In this pAsuram, they refer to thrivikraman which refers to omnipresence (*vyApthi*) which the thirumanthram reveals, and is represented by vAmana.
+
+krishNan in gIthA talked about 4 ways to reach him in srI vaikuntam – karma yOgam (actions), gyAna yOgam (wisdom/knowledge), bhakthi yOgam (devotion) and SaraNAgathi (surrender). The first three require so much effort on the person’s part, that krishNan suggested the last option that is SaraNAgathi (surrender; samAsrayaNam) for people like us.
+
+**Ongiyavan** *pEr pAdi* – is telling the great people following the karma yOgam to recite the names (pEr pAdi) of the perumAL who got up and grew fast (action).
+
+**ulagaLandhavan** *pEr pAdi* – when ones *learns* more about how He covered so many worlds with His divine foot, the *gyAnam* will grow – reciting His names in this way is for those great people following the gyAna yOgam
+
+**uththaman** *pEr pAdi* – when thinking how He is an *uththaman*, the person would get more *bhakthi* – this is for the great people following the bhakthi yOgam to recite His names (pEr pAdi)
+
+so, what about the SaranAgathAs (prapannars, mumukshus) who have done samAshrayaNam through her/his AchAryan? Which words combine in the pAsuram for them to talk about reciting his names? . . . . It is just ‘*pEr pAdi*‘! – saying His nAmams is *swayam purushArtham* (that itself is the goal), because, for the goal of reaching Him we have already surrendered to His lotus feet with the help of AchAryan (and rAmanujar).
+
+**nAngaL ** (‘we’) **nam pAvaikku** (For Our nOnbu)
+
+‘We’ who won’t be able to bear it if we don’t say your nAmam;
+
+they are happy about them being able to talk about and also meet krishNan as till yesterday the elders were policing even their hearts;
+
+**pAvaikku** – The nOnbu that we are doing while at present when we are not able to be with the prApyam (krishNan);
+
+**pAvaikku chARRi nIrAdinAl**
+
+With nOnbu as the front/reason, if we take bath to quench the feeling due to our separation from krishNan; with nOnbu as the front/reason, if we meet krishNan and enjoy with Him;
+
+**pEr pAdi – nIrAdinAl** – if we mingle with krishNan with the knowledge of our (ever-present) relationship with Him (*sambandha gyAna pUrvakam*).
+
+**thIngu inRi nAdellAm**
+
+(if we take bath – merge with krishNan) this place would get rid of all its problems, all will live well with their people (as a side-benefit (where not the focus is), of doing kainkaryam (where the focus is)); like how in rAma rAjyam people lived well not because of their puNyas (good karma), but with the bhAgyam of perumAL (rAman),
+
+**ellAm**: not only this place, but all the places associated to this place also would live well.
+
+**thIngu inRi**: feeling of svAthanthriyam (feeling independent of perumAn), giving too much importance to body and material comforts, etc., will all be averted with His blessings.
+
+**thingaL  mummAri peidhu**
+
+Without drought or flood – three cycles in a month – of nine-days’ sunlight and 1-day’s rain which would benefit the place;
+
+we who are having the three characteristics of 1) ananyArha sEshathvam, 2) ananya sharaNathvam, and 3) ananyabhOgyathvam**;** whereas it might suffice to have goodness with just one such person, here we are so many of us with these characteristics making all of us very happy.
+
+**Ongu perum sennel Udu kayalugaLa**
+
+(because of good rains) the paddy crops would also quickly grow like the ulagaLandha perumAL;
+
+**Udu kayal ugaLa** – The fish having grown big like baby elephants would not be able jump around easily as they are restricted in between the well-grown paddy; like how the devotees who see the sarvEshwaran (god of all) the ulagaLandha perumAL, would be awe-struck by His beauty and won’t move.
+
+Like how *mArIchA* out of fear saw *rAmA* in every tree after he was thrown far away by *rAmA*, here the gOpikAs see *vAmana* when they see tall grass.
+
+The paddy without the grain in its tip would stand straight; as it grows the grain, it would bow down its head; when a *sishyan* first goes to AchAryan, his head would be straight as he does not know what he does not know. As he gains *bhagavath gyAnam* from his *AchAryan*, he would conclude that he does not know anything (reality/modesty), and his head would bow down (to his achAryan).
+
+**pUnkuvaLai pOdhil poRi vaNdu kaN paduppa**
+
+With the lillies growing beautifully, the bees would happily drink the honey and lie down on the bed in the flowers and sleep elatedly; as the big fish try to go in-between the grass, the flowers would nicely shake along providing a comfortable bed for the bees; as they got into the ‘*pori*‘ (trap) of the flowers during their sleep as the sun comes up, the male and female bees will complain to each other saying ‘you did not wake me up’, ‘no you did not wake me up’;
+
+perumAn loves to stay and relax in the hearts of his sEshans.
+
+sishyan feels safe under AchAryan’s blessings after having done samAshryaNam.
+
+(after describing about the richness of the paddy, now it is describing about the well-being of AyppAdi)
+
+**thEnagadhE pukkirundhu**
+
+Like how thiruvadi (hanuman) jumped across the ocean without any hesitation, the people even after seeing that the cows are giving too much of milk, would go and milk the cow without any hesitation (the cows are so much healthy that an ordinary person might hesitate to go near it for fear of not catching all the milk).
+
+**irundhu** –  milk is always available with the cows
+
+**thEngAdhE** – without any hesitation a sishyan would
+
+**pukkirundhu** – go inside the AchAryan’s thirumALigai (and learn)
+
+**sIrththa mulai paRRi**
+
+The cows are so healthy in AyppAdi that it is not possible for the people to milk the cows just with their fingers – they have to use both their hands.
+
+**paRRi vAnga**
+
+Those cows are so healthy, they would give so much milk just with touching and removing of the hands.
+
+**vAngak kudam niraikkum**
+
+Just by touching, the cows would fill the containers so fast, that one has to keep changing those containers to catch all the milk; if they don’t change them fast it won’t be the fault of the cows – perumAn is also pouring his love, it is for the people to catch it as quickly and eagerly as they can.
+
+AchAryan, like cow’s udder, gives us the gyAnam of the lotus feet of perumAn.
+
+**vaLLal ** (kind / generous)
+
+– because of the above (giving milk)
+
+– these cows are like krishNan; how the gOpikAs would tie a letter around His neck and ask Him to go as messenger, the cows also are standing amicable for the boys to tie it, direct it, etc.
+
+– AchAryan is kind, who connects the sishyan with perumAn
+
+**perum pasukkaL**
+
+They are the great cows – they live not based on just the grass and water, but based on kind and friendly touch of krishNan. They have listened to so much of krishNan’s flute while casually chewing and digesting their food; this is how S*athrunjayan* the elephant of chakravarthi thirumagan (rAman) also grew up.
+
+**nIngAdha selvam niRaindhu**
+
+(if we did the nOnbu), this place will get all the wealth, unlimited wealth, the wealth that will always stay with the people; because it accumulated with the blessings of ANdAL. (selvam: kainkarya selvam).
+
+Unlike the limits placed by sarvEswaran on our good and bad based on our puNya and pApA, here we would get ever-lasting goodness through these gOpikAs, similar to sItha pirAttiyAr saying ‘*pApAnAm vA subhAnAm vA*‘ (will be kind whether person has done good or bad).
+
+May we get the ever-lasting wealth that is AchAryan’s thiruvadi.
+
+**El Or em pAvAi** – think about this and follow our path.
+
+In this pAsuram, ANdAL says that as they do nOnbu, the whole place will become rich with paddy crops, and other good things would happen for the people. She invokes thrivikraman as having similar characteristics of krishNan, and emphasizes reciting his Names as the sole purpose by itself.
+
+In this pAsuram ANdAL talks about vibhava avathAram (thrivikraman).
+
+------------------------------------------------------------------------
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। व्रुन्दावऩत्तिल् इरुप्पवर्गळ् तऩ् क्रुष्णाऩुबवत्तुक्कु अऩुमदि अळिप्पदाल् अवर्गळ् अऩैवरुक्कुम् नऩ्मैगळ् विळैय वेण्डुम् ऎऩ्ऱु प्रार्त्तिक्किऱाळ्। ऎल्लोरुक्कुम् क्रुष्णाऩुबवम् किडैक्क वेण्डुम् ऎऩ्बदे उळ्ळर्त्तम्।
+
+*ओङ्गि उलगु अळन्द उत्तमऩ् पेर् पाडि  
+      नाङ्गळ् नम् पावैक्कुच् चाऱ्ऱि नीर् आडिऩाल्  
+तीङ्गु इऩ्ऱि नाडु ऎल्लाम् तिङ्गळ् मुम्मारि पॆय्दु  
+      ऒङ्गु पॆरुञ्जॆन्नॆल् ऊडु कयल् उगळप्  
+पूङ्गुवळैप् पोदिल् पॊऱिवण्डु कण्बडुप्पत्  
+      तेङ्गादे पुक्कु इरुन्दु सीर्त्त मुलै पऱ्ऱि  
+वाङ्गक् कुडम् निऱैक्कुम् वळ्ळल् पॆरुम् पसुक्कळ्  
+      नीङ्गाद सॆल्वम् निऱैन्दु एलोर् ऎम्बावाय्*
+
+उयर वळर्न्दु तिरुवुलगळन्दरुळिऩ पुरुषोत्तमऩुडैय तिरुनामङ्गळै नाङ्गळ् पाडि ऎङ्गळ् नोऩ्बुक्काग ऎऩ्ऱ कारणत्तैच्चॊल्लि नीराडुवोम्। अव्वाऱु सॆय्दाल् तेसमॆङ्गुम् ऒरु तीमैयुम् इल्लामल् मादन्दोऱुम् मूऩ्ऱु मुऱै मऴै पॆय्दिड, अदऩाले उयर्न्दु नऩ्ऱाग वळर्न्दिरुक्कुम् सॆन्नॆऱ्पयिर्गळिऩ् नडुवे कयल् मीऩ्गळ् तुळ्ळ, अऴगिय पुळ्ळिगळै उडैय वण्डुगळ् अऴगिय करुनॆय्दल् पूक्कळिले उऱङ्ग, अव्वूरिल् इरुक्कुम् वळ्ळल् तऩ्मैयै उडैय पॆरुत्तिरुक्कुम् पसुक्कळैत् तयङ्गामल् सॆऩ्ऱडैन्दु, निलैयाग इरुन्दु, अवऱ्ऱिऩ् परुत्त मुलैगळै अणैत्तुक् कऱक्क, कुडङ्गळ् पालाले निरम्बि वऴियुम्। इप्पडिप्पट्ट अऴियाद सॆल्वम् निऱैन्दु इरुक्कुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**मूरनॆय पासुरम् :-**  
+  
+आंडाळ् ई पासुरदल्लि ऎल्लरिगू कृष्णानुभववागुवंतॆ हारैसुत्ताळॆ. मत्तु ऎल्लरू सुख , समृध्धियिंद इरुवंतॆ हरसुत्ताळॆ.  
+
+**ओङ्गि उलहळन्द उत्तमन् पेर्‌पाडि  
+नाङ्गळ् नम् पावैक्कु चाट्रि नीराडिनाल्  
+तीङ्गिन्ऱि नाडॆल्लाम् तिङ्गळ् मुम्मारि पॆय्‌दु  
+ओङ्गु पॆरुम् शॆन्नॆलूडु कयलुहळ  
+पूङ्गुवळै प्पोदिल् पॊऱिवण्डु कण्‌पडुप्प  
+तेङ्गादे पुक्किरुन्दु शीर्त मुलैपट्रि  
+वाङ्ग. क्कुडम् निऱैक्कुम् वळ्ळल् पॆऱुम् पशुक्कळ्  
+नीङ्गाद शॆल्वम् निऱैन्देलोरॆम्बावाय् ॥**
+
+  
+मॊदलु वामननागि , नंतर बृहदाकारवागि बॆळॆद त्रिविक्रमनागि, मूरु लोकगळन्नु तन्न तिरुवडिगळिंद अळॆद महापुरुषन नाम संकीर्तनॆयन्नु हाडुत्तेवॆ. नावु नम्म व्रतक्कागि मॊदलु नीराडबेकु (जळकवाडबेकु ). इडी देशदल्लि मासदल्लि मूरु सारि मळॆयागबेकु. इदरिंद मीनुगळु कॆंपाद बलितिरुव बत्तद हॊलदल्लि नुसुळुत्तिरुत्तदॆ. नील कमलगळल्लि दुंबिगळु मलगुत्तवॆ. ऎल्लरू चॆन्नागि बॆळॆद हसुगळ हत्तिर होगलु हिंजरियुवुदिल्ल. हसुगळु बहळ ऎत्तरवागियू बलाढ्यवागियू इद्दु , अदु कॊडुव हालु दॊड्ड बिंदिगॆय तुंबा तुंबिकॊंडु सोरि होगुत्तदॆ. अत्यंत समृध्धवाद , सुभिक्षवाद , कडिमॆये आगद सिरियॊडनॆ ऎल्लरू बाळुत्तारॆ ऎंदु आंडाळ् आशीर्वदिसुत्ताळॆ.
+</details>
 </details>
 </details>
 
@@ -8291,6 +11467,171 @@ Groundwater Flow
 * आयोध्यकैः त्वदभिषेक समिद्धहर्षैः आध्मापिताः श्रुतिसुखं ननु ते तदानीम् ।  
 रामस्य राक्षसशिरो लवनेऽप्यशाम्यन् येषां ध्वनिः विजयशंखरवो बभूव ॥  
 इदं पादुका सविधे हनूमतो विज्ञापनम् ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mazhaik kaNNA – O varuNa dhEvA the head of rain gods  
+Azhi – who is majestic like the ocean  
+kai karavEl – without holding back  
+onRu(m) – anything,  
+nI – you  
+AzhiyuL pukku – enter the ocean  
+mugandhu kodu – drink entire water,  
+Eri – rise in the sky  
+Arthu – with thunders,  
+mei karuthu – become dark  
+uruvam pOl – like the divine body of  
+Uzhi mudhalvan – emperumAn who is the root cause of time and everything,  
+Azhi pOl minni – do lightning like the discus (in the right hand),  
+ninRu adhirndhu – stay and be thunderous  
+valam-puri pOl – like the conch (in the left hand),  
+pAzhi-am-thOL-udai – of the one with great and beautiful shoulders,  
+paRpanAbhan kaiyil – of the one with beautiful navel;  
+thAzhadhE – without any delay  
+sArngam udhaitha sara mazhai pOl – like how the arrows poured from the bow (of srI rAma)  
+peidhidAi – pour the rain  
+vAzha – for all to live  
+nAngaLum – so that we too (we who are doing nOnbu)  
+mArgazhi nIrAda – pleasantly bathe as part of mArgazhi  
+magizhndhu – with happiness
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**Azhi mazhaik kaNNA**
+
+emperumAn gave the work of creating and destroying to brahma rudhras, and kept the saving work to Himself; O! the parjanyan, you are also similar to Him in helping the country as He has given this good work to you of pouring the rains after considering your goodness.
+
+O! the parjanyan, to whom perumAL has given the job of pouring rains on this world, and who has got a lot of rain in you, please, without thinking that we have done pApams, pour the rain on us so that the elders are happy about the result of our nOnbu. Be of big heart and be kind and take care of these ordinary people’s requests – that is what krishNan did by walking all the way to kauravAs for negotiating a land on behalf of pANdavas.
+
+(It is such a low-level task for krishNan, but He did that out of kindness towards these people; not only that, He wants others to know about it too! – where did krishNan let others know about it? – go to thiruvallikkENi and he is proudly standing there saying that I went as a messenger for the *pANdavas*, I drove the chariot for them, and I got a lot of wounds in my face when helping them in *kurukshEthra*).
+
+**onRu nI kai karavEl**
+
+They are asking the *dhEvathai* of rain to pour without holding anything back, without a changing generosity; nee – you who will become white when you don’t rain. Unlike emperumAn gOshti that do good based on good deeds, pour without any partiality like how we accept everyone even considering their bad deeds as a good reason for mercy, as part of the group of pirAtti.
+
+Like bhattar said to emperuman that His eyes cannot match pirAtti’s always-kind eyes, here the varuNa dhEvathai is not comparable to emperumAn’s ever generous nature.
+
+**Azhi uL pukku mugandhu  kodu**
+
+Enter the middle of salty ocean all the way to the bottom and drink all the water and take them and pour them as rain – we want it for the well-being of our AyppAdi. (and not into the small holes dug by the sons of king sakara who sent his sons in search of the horse used in asvamEdha yAgA).
+
+**Arththu –**
+
+When her son gets angry with her and goes to a choultry at the street-end and doesn’t come home in the night, the mother would send food for him without letting him know about it, and later when he returns she would not show any expression about having given that food – emperumAn is also like this – He protects us but doesn’t show it in His face.  But we want  you (parjanyan) to show it all – with all eagerness and happiness, and with a lot of thunder and lightning – like how thiruvadi (hanuman) came back with such an enthusiasm after locating and meeting sIthA pirAtti, and like how the other *vAnaras* were showing the enthusiasm upon seeing how thiruvadi was returning.
+
+**ERi** – We and this whole world should see you coming with thunder and lightning like a bow; should cover the whole sky with your dark clouds; like it is said in ‘*viNNIla mElAppu virindhArpOl*‘ (nAchiAr thirumozhi 8-1) and ‘*madha yAnai pOl ezhundha mAmugil-kAL’* (nAchiAr thirumozhi 8-9).
+
+**Azhi uL pukku mugandhukodu Arththu Eri** – people who have surrendered to Him get deep in to kainkaryam and get to AchAryan’s thiruvadi.
+
+**Arthu** – fully into;  **ERi** – AchAryan’s position; **mugandhu kodu** – achAryan due to his abhimAnam/kindness towards even those who have done lots of pApams, by making emperumAn be kind to them.
+
+**Uzhi mudhalvan**
+
+Like how emperumAn at the time before creation of beings (that time is called Uzhi; mudhalvan: emperumAn), sees all of us who have not yet gained a body or life, and feels sorry for us and with so much kindness starts his creation process with just His sankalpam (with a thought in His mind), and then He would get bright with happiness – You, the rain dhEvathai, also should possess similar kindness towards us. “*gyAlam padaiththa em mugil vaNNanE*” (O the one who created the worlds, whose color is like dark clouds) is what nammAzhwAr also said.
+
+**uruvam pOl mei karuththu**
+
+When emperumAn decides to create the worlds due to His kindness filling His heart like how a grown plant would be, the rain dhevathai, you also come with your body getting dark (clouds).
+
+*‘mei’ ‘karuththu’* – they are saying only the body would get dark for the rain dhEvathai, because unlike emperumAn‘s kindness which towards us comes from His inside, the clouds will become white after giving rains; emperumAn is always having kindness towards us.
+
+**pAzhi-am-thOL**
+
+*pAzhi* – lot of space available (in the shoulder); emperumAn’s shoulder is so big that when people wanting to reach Him who go under the protection of His big shoulders, and will look small compared to the shadow of His shoulders; that is, His longing for us is more compared to all of our longing for Him;
+
+*am-thOL* – His shoulder’s protection is so sweet like the milk that is boiled off of its water (சுண்டக் காய்ச்சின பால்). He is to be protected by us, and is also our enjoyment.
+
+**paRpa nAbhan**
+
+emperumAn with the beautiful nAbhi (navel; belly button); navel like a lotus flower; from where He created brahmA (vyashti srushti) and is waiting, with His large and kind shoulder, for us to be born and go to Him;
+
+**paRpanAbhan kaiyil Azhi pOl minni**
+
+If a king gets a child, because of his status he may not fully show all his happiness outside; but all his people would enjoy the birth celebrating by throwing colors at each other (like *hOli*).
+
+Similarly, although emperumAn is not showing his happiness outside after creating brahmA, since now brahmA would create all us (his children), His happiness is reflected outside by the *Azhi* (chakram / discus) in his hand which is becoming bright and dazzling. This is the reason for mentioning together in this pAsuram about ‘padmanAbhan’ (who made brahma to create us) and His dazzling Azhi (which is reflecting emperumAn‘s happiness for getting His children).
+
+**valampuri pOl ninRadhirndhu**
+
+Like how in kurukshEthra the conch sounded by krishNan made the kauravas dead scared and pAndavas very happy, (what appears as deadly weapon for the enemies looks like an ornament for us); O the rain dhEvathai make thunderous noise to raise and pour the rain on us.
+
+**valampuri** – the conch is very close to emperumAn; emperumAn gets to put it in his wonderful lips. It has done bhAgyam. ==\> ANdAL implies that they should get so much rain, not like how much the people who pray other dhEvathais would get but like those who get the sambandham of emperumAn (like the conch got the relationship with emperumAn), that is us who have done samAshrayaNam.
+
+**‘ninRru’  adhirundhu** – unlike in kurukshEtram where the conch was sounded only once, we want you (the rain dhEvathai) to stay put and pour a lot of rain.
+
+The kindness of emperumAn as sounded by the praNavam which announces about SEsha-SEshi relationship, **vAzha** – for lowkIkas (samsAris) to be corrected with *svarUpa gyAnam* (of SEsha-SEshi bhAvam); **ulaginil** – where samsAris live; **peidhidAi** – pour the nectar that is of bhagavath guNa anubhavam.
+
+**thAzhAdhE**
+
+We should not get less (rain) like what they will get who go to other dhEvathais; we should get like how those who have done bhagavath samAsryaNam where perumAn would rush to help us.
+
+**sArngam udhaiththa**
+*sArngam*: the bow of chakravarthy thirumagan (srI rAman). Like a snake which did not get any prey, the bow would be idle with perumAL (srI rAman), but once perumAL gives it the permission it would automatically pour arrows on the enemies; once it leaves the bow even perumAL cannot stop the arrow;
+
+**sara-mazhai pOl –** like how perumAL‘s bow rains (the arrows) ..
+
+**vAzha ulaginil peidhidAy**
+
+Pour your rain, O the rain dhEvathai.
+
+With those arrows of perumAL the rAkshasas were not saved; but you pour the rain for the whole world / everyone to live well.
+
+**nAngaLum mArgazhi nIrAda, magizhndhu**
+
+Then varuna dhEvathai (rain) asks “அழகிது! (nice!), I wanted to do something for you, but you are asking me to rain which I have been already doing, as perumAL assigned me that job. So what is new?”
+
+For this the gOpikAs answer, “Well, we and krishNan will bathe, you see that and become happy; that will also get you to see krishNan.”
+
+After seeing your big clouds and the sound of thunder, we are taking bath to reduce our angst due to separation from krishNan.  For the elders we have to bathe just as part of nOnbu only; it is not necessary to do it happily; for you, we will happily bathe and be with krishNan. This is how you are helping us.
+
+**ElOrEm-pAvai** – commit to your mind and follow us; colloquial phrase with no specific meaning.
+
+In this pAsuram, similar to how gOpikAs ask varuNan to do the task which he already does as part of his work/kainkaryam, prappanas also do the nithya/naimithika tasks (like sandhya vandhanam, srArtham) as part of following what is *required* of them.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। व्रुन्दावऩत्तिल् इरुप्पवर्गळ् सॆऴिप्पुडऩ् इरुन्दु क्रुष्णाऩुबवम् सॆय्य मऴैक्कु तेवदैयाऩ पर्जन्यऩै मादम् मूऩ्ऱु मुऱै (प्राह्मणर्गळुक्काग, राजावुक्काग, पत्तिऩिगळुक्काग) मऴै पॊऴियुमाऱु आणैयिडुगिऱाळ्।
+
+*आऴि मऴैक् कण्णा ऒऩ्ऱु नी कै करवेल्  
+ * *  आऴियुळ् पुक्कु मुगन्दुगॊडु आर्त्तु एऱि  
+ऊऴि मुदल्वऩ् उरुवम्बोल् मॆय् कऱुत्तु  
+ * *  पाऴियन्दोळ् उडैप् पऱ्पनाबऩ् कैयिल्  
+आऴिबोल् मिऩ्ऩि वलम्बुरिबोल् निऩ्ऱु अदिर्न्दु  
+ * *  ताऴादे सार्ङ्गम् उदैत्त सरमऴैबोल्  
+वाऴ उलगिऩिल् पॆय्दिडाय् नाङ्गळुम्  
+    मार्गऴि नीर् आड मगिऴ्न्दु एलोर् ऎम्बावाय्*
+
+कडल्बोले आऴमाऩ तऩ्मैयै उडैय मऴैक्कुत् तलैवऩाऩ वरुणऩे! नी सिऱिदुम् मऱैक्कक्कूडादु। कडलिल् पुगुन्दु अङ्गुळ्ळ नीरै ऎडुत्तुक्कॊण्डु इडि इडित्तुक्कॊण्डु, वाऩत्तिल् एऱि, कालम् मुदलाऩ ऎल्लाप् पदार्त्तङ्गळुक्कुम् तलैवऩाऩ ऎम्बॆरुमाऩिऩ् तिरुमेऩिबोले उडम्बु कऱुत्तु, पॆरुमैयैयुम् अऴगिय तोळ्गळैयुम् उडैयवऩुम् तिरुनाबीगमलत्तै उडैयवऩुमाऩ ऎम्बॆरुमाऩिऩ् तिरुक्कैयिले इरुक्कुम् तिरुवाऴियैप् पोले मिऩ्ऩि, मऱ्ऱॊरु कैयिल् इरुक्कुम् तिरुच्चङ्गैप् पोले निलैनिऩ्ऱु मुऴङ्गि, काल तामदम् सॆय्यामल् श्री सार्ङ्गम् ऎऩ्ऩुम् विल्लाले एऱ्पट्ट अम्बु मऴैबोल्, इव्वुलगिल् उळ्ळवर्गळ् उज्जीविक्कुम्बडियुम्, नोऩ्बै अऩुष्टिक्कुम् नाङ्गळुम् सन्दोषत्तुडऩ् मार्गऴि नीराडुम्बडियागवुम्, मऴैयैप् पॆय्वायाग।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**नाल्कनॆय पासुरम्--**  
+  
+आंडाळ् वरुणदेवतॆयाद पर्जन्य देवनिगॆ तिंगळिनल्लि मूरु बारि मळॆयागुवंतॆ आज्ञापिसुत्ताळॆ. ऒंदु सारि ब्राह्मणरिगागि, ऒंदु सारि राजनिगागि, मत्तॊंदु सारि पतिव्रतॆ महिळॆयरिगागि. इदरिंद बृंदावनद जनरु समृद्धियिंद बाळलि मत्तु कृष्णानुभवदल्लि मुळुगलि ऎंदु.
+
+  
+**आऴि मऴै क्कण्णा ऒन्रु नी कै करवेल्  
+आऴियुळ् पुक्कु मुहन्दु कॊडार्‌तेऱि  
+ऊऴि मुदल्वन् उरुवम् पोल् मॆय्‌करुत्तु  
+पाऴियन्दोळुडै प्पऱ्पनाबन् कैयिल्  
+आऴि पोल् मिन्नि वलम्बुरि पोल् निन्ऱदिर्न्दु  
+तऴादे शार्‌ङ्गमुदैत्त शरमऴै पोल्  
+वाऴ वुलहिनिल् पॆय्दिडाय् , नांगळुम्  
+मार्हऴि नीराड महिऴ्न्देलोरॆम्बावाय् ॥**
+
+  
+मळॆय देवतॆयाद वरुणने, निन्न आळवु कडलिनंतॆ इदॆ. नीनु यावुदन्नू बच्चिडदे यावुदन्नू मुच्चिडदे धाराळवागि सुरिसु. समुद्रवन्नु नीनु प्रवेशिसुत्तिद्दंतॆ , नीनु नीरन्नु सॆळॆदुकॊंडु गुडुगन्नु सिडिसुत्ता अब्बरिसुत्ता मुगिलॆत्तरक्कॆ एरुत्तीय. ऎंबॆरुमानरंतॆ नीनू कप्पाद बण्णदिंद कूडिद्दीय. ऎंबॆरुमानरु समय (वेळॆ) मत्तितर ऎल्ला सौलभ्यगळिगू राजनागिरुत्तानॆ. वरुणने नीनु , सुंदरवाद तोळुगळन्नु हॊंदिरुव ऎंबॆरुमानर कैयल्लिरुव चक्रदंतॆ मिंचन्नु मिनुगिसबेकु.(मळॆ बरुव वेळॆयल्लि मिंचु बरुव हागॆ). दैव कमलद रीति हॊक्कुळन्नु हॊंदिरुव ऎंबॆरुमानर इन्नॊंदु कैयल्लिरुव शंकिनंतॆ प्रबलवाद शब्दवन्नु हॊरडिसबेकु. मत्तू अन्यथा वेळॆयन्नु व्यर्थगॊळिसदे ,विळंबगॊळिसदे नीनु , पॆरुमाळिन शार्‌ङ्ग ऎंब बिल्लिनिंद हॊरट बाणगळ वर्षदंतॆ मळॆयन्नु सुरिसबेकु. आद्दरिंद ई लोकद जनरु संतोषदिंद ई व्रतक्कागि स्नान माडबहुदु ऎंदु आंडाळ् वरुणनिगॆ आज्ञापिसुत्ताळॆ.
+</details>
 </details>
 </details>
 
@@ -10073,6 +13414,195 @@ LOITWI6060T..........
 अडियॆडुप्प तऩ्ऱो अऴगु?।   
 इङ्गे टयरिक् कुऱिप्पु काण्ग।
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyanai – one who performs wonderful deeds  
+mannu vada-madhurai maindhanai – king of vadamadhurai that is having ever present bhagavath sambandham  
+thUya peru nIr – one having divine and ever deep water  
+yamunai thuraivanai – who plays in the bank of river yamunA  
+Ayar kulaththinil thOnRum – who was born in the cowherd group  
+aNi viLakkai – who is like a divine dheepam (lamp),  
+thAyaik kudal viLakkam seidha – who made his mother yasodhA’s womb meaningful  
+dhAmOdharanai – emperumAn who let himself be tied by a small rope,  
+nAm – we who are open to Him approaching us  
+thUyOmAi vandhu – \[to such emperumAn\] (we) came with purity  
+thU malar thUvi – submit good flowers,  
+thozhudhu – and prostrate,  
+vAyinAl pAdi – sing his names to our mouth’s content,  
+manaththinAl sindhikka – meditate in our mind;  
+pOya pizhaiyum – and the pApams that we committed (before getting bhagavath sambandham)  
+pugu-tharuvAn ninRanavum – (after such sambandham, the) pApams that we commit without realizing  
+thIyinil thUsAgum – will all burn away like the cotton placed in fire  
+seppu – so, sing His names.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**mAyanai**
+
+Continuing with previous pAsurams in which they sang about perumAn in different lOkams/avathArams/dhivya dhEsams, here they are singing about the mAyan that is referring to srIvaikuNtanAthan in paramapadham. This is parathvam (his Supremacy, one of his kalyANa guNas (auspcious qualities)).
+
+perumAn who happily lives in srIvaikuNtam, with so much of aiSvaryam that the dhEvAs find it hard to see Him directly, it is hard to explain or think about, He is such a mAyan; He has now come, and stayed here in dhEvaki’s womb for 12 months, and as a boy He is playing with all gOpikAs and cows – that is the paramapadhanAthan’s simplicity (*sowlabhyam*).
+
+He was born here as krishNan with his changu and chakram.
+
+(To avoid being scared of His parathvam, one thinks of His sowlabhyam; in order to avoid belittling His simplicity, one contemplates His parathvam).
+
+**mannu vada-madhurai**
+
+*mannu* – mathurApurI, has *always* had perumAn‘s sambhandam. srI vAmana avathAram did a long penance in this place of sidhdhASramam; chathrugnAzhvAn took care ruling this place after winning lavaNAsura and other asurAs, and so perumAL is fond of this place; (now krishNan – for butter, ghee, milk, and, the gopikAs).
+
+*vada-madhurai*: like paramapadham this place is also famous because of perumAn‘s association; since He came here out of love, they celebrate this place; this place is a means (prApakam) to see Him; this place itself can be the goal/prApyam (because of perumAn’s presence).
+
+**maindhanai**  – (say the name of the) ‘son’ (krishNan) who is having majesty/strength.
+
+(talk/sing the glory of) krishNa (avathAram) who had the strength by which He removed the chains on His parents’ legs; He is the king; showed His beauty and pulled everyone to His side; smart. Becoming younger every day because of happily helping the gOpars.
+
+**thUya peru nIr yamunai thuRaivanai**
+
+This great yamunai river can even let us forget about the virajA river (which is the river one crosses near srI vaikuntam in order to go into srI vaikuntam); when vasudhEvar wanted to cross the yamunai river to go to thiru-AyppAdi, she after touching krishNan’s lotus feet gave way for vashudhEvar;
+
+With krishNan and gOpikAs doing *rAsakrIdai* (play in the water) in the yamunai river, playing near it, gurgling and spitting in it, this river has become clean/pristine as well. (thUya).
+
+(This is unlike river gOdhAvari which due to fear of rAvaNA, did not reveal that sIthA pirAtti was taken by rAvaNA, even though thAyAr had requested the river to inform rAma).
+
+***yamunaith thuRaivan*** – rAsakrIdai happened in this place; this is where gOpikAs get into trouble by krishNan; His identity is associated with the banks of yamunA.
+
+***thuRaivan*** – the lead (krishNan) of that land; leader of the AyppAdi girls;
+
+==\> AchAryan srI parAsara bhattar said: They are referring to krishNan indirectly by saying *yamunaith thuRaivanai* because the thiru-AyppAdi gOpikAs are afraid that if they said the name krishNan then kamsan might hear it and cause danger to Him.
+
+**Ayar kulaththinil thOnRum (m)aNi viLakkai**
+
+Having mentioned ‘mAyan’ above in this pAsuram to imply perumAn in paramapatham, now ANdAL is implying that krishNan in their cowherd crowd is better in displaying His guNams – like the brightness of a lamp in a dark room; this also matches with ‘*vada madhurai maindhanai*‘ of this pAsuram;
+
+(*thOnRum*) He does not have the limit of being born out of a womb.
+
+(*thOnRum*) – he was born in mathurApuri but He came here to thiruvAyppAdi (so *Ayar kulaththinil thOnRum*).
+
+*(m)aNi viLakkai* – he is a mangaLa dIpam (auspicious lamp) in thiurvAippAdi.
+
+Ayar kulam – all the bhagavatha group who consider only Him as their means (to attain Him).
+
+**thAyaik kudal viLakkam seydha dhAmOdharanai**
+
+People appreciate his mother yasOdhai for giving birth from her womb to such a wonderful child; the child got that good name for his mother;
+
+Women would have lines in their stomach after giving birth – here yasOdhai is having such lines which is a great mark for having given birth to krishNan.
+
+dhAmOdharanai: tied by the தாம்புக் கயிறு –  by letting her mother tie him with the rope, he got the people to appreciate yasOdhai for giving birth to such a wonderful obedient child.
+
+Like how we cannot become independent of perumAn, perumAn too cannot untie our relationship with Him. If we follow this relationship with perumAn, then we will be untied from samsAram.
+
+dhAmOdharanai: because of tying the rope in his hip, the marks are always present on krishNan. When he jumps from one branch to another while playing, his dress moves aside and the gOpikAs look at those marks and make fun of him; that is why namperumAL (uthsavar, srIrangam, who is kaNNan himself) is always wearing dhOti around his hip (to hide the lines/marks) – said AchAryan nanjIyar.
+
+If we think of this simplicity of him, then the ties of our samsAram would be removed.
+
+The marks that sEshans (who have done [bhaghavath samAsrayaNam](http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html)) have their marks on their shoulders (*கோயிற் பொறியாலே ஒற்றுண்டு*); the sEshi (perumAn to whom we are sEshans) has got his marks from the rope as he allows himself to be tied by the sEshans’ bhakthi;  he shows his marks and gets us to have and show our marks (in our shoulders) – said bhattar.
+
+**thUyOmAi vandhu nAm**
+
+The gOpikai with the vEdha gyAnam says this: Do not see whether we are eligible/good enough to go and do the nOnbu, to be with krishNan, to do samAsrayaNam through AchAryan; Willing to come as you are is good enough, no need to search for any purity than that, because bhagavath sambandham (association with perumAn) does not concern your purity.
+
+AyppAdi people don’t know how to fully bathe and keep themselves clean; they are purer with krishNan’s friendship.
+
+vibIshaNAzhvAn did not bathe in the sea before going to see chakravarthy thirumagan to do saraNAgathi; arjunan in kurukshEthra did not bathe before getting charama slOkam (sarva dharmAn…) from krishNan in the middle of the battleground; dhraupathy did not bathe (she was in her monthly periods) when doing saraNAgathi to krishNan; For doing saraNAgathi these are not important, nor one has to earn any qualification – only the acceptance that we are ever dependent on perumAn, that we are his sEshans is important.
+
+(vandhu nAm) – the norm is for Him (krishNan) to come to us and save us from this samsAram, but he will see us coming to him.
+
+perumAL told guhan that He himself should have come to meet him instead of guhan coming to Him; he told that he feels ashamed for letting the dhandakAraNya rishis (in the forest) come see Him instead of him readily going t them and taking care of their problems;
+
+so why should the gOpikAs go to him instead of waiting for him to come?  When being confident about upAyam (the means – perumAn; he is the means, so he should try to come and save us) it makes one think to stay put and wait for him;  the desperation about reaching upEyam (goal/destiny – that is also perumAn) makes us to go to Him if he has not yet showed up.  
+**thU(ya) malar – (**thUya: pure/noble**; ** malar: flower**) –** The flowers given for kainkaryam without expecting anything in return (ananya-prayOjanam); not bought from the store in a plantain leaf, but by getting the flowers and putting some small effort to make it;
+
+Like mAlAkArar’s flowers that he gave to krishNan in vada-madhurai.
+
+Like AzhwAr said ‘*sUttu nan mAlaigaL **thUyana** Endhi*’, this is also given without expecting anything in return.
+
+perumAn also does not see what we give, but sees the affection in our heart for him.
+
+pathram pushpam…   He does not see the size of our kainkaryam because there is nothing that is too big in this world for him, and mainly because no kainkaryam is small for him. He only sees our affection/bhakthi/care.
+
+**thUvi** – sprinkle/throw the flower in his lotus feet (without worrying about the procedure?).  \[**kAyika kainkaryam** (one of the 3 types of kainkaryams)\]. Can they throw the flowers like that instead of properly submitting them to Him? Their love for Him makes them not consider these formalities;
+
+like how ALavandhAr also said that we do anjali just once with our hands without even properly putting them together (கோணல் மாணலாக ஒரு முறை பண்ணிய அஞ்சலி), and perumAn accepts even that as an anjali and his heart melts for us.
+
+**thozhudhu –** do anjali (joining both the hands, kai kooppi) – offering ourselves – such that He would melt by seeing our affection. The reason for / use of, being born with our arms and hands (is to do anjali).
+
+dhraupadhi’s anjali made krishNan feel so much indebted that he was never satisfied even after helping her so much;
+
+Because he is such lover of us heroines, he would want to do anjali to us; or if He does Anjali and we the gOpikAs don’t reciprocate, then the gOpars would fear that this nOnbu is not happening appropriately; so for their sake the gOpikAs do the anjali.
+
+**vAyinAl pAdi** – The use of being born with our mouth and voice is to say his thiru nAmams (perumAn‘s names). \[**vAkku kainkaryam**\].
+
+In addition to going to you, we also sang your names;
+
+Everything starts with thinking in the manas, but we praise you with all three apparatus, hands, mouth, and manas; our hands and mouth are going to you ahead of manas – such is our eagerness.
+
+**manaththinAl sindhikka** – The use of having our manas (mind/thoughts). \[**mAnasa kainkaryam**\]. It is important to use the mind when singing His names.
+
+So it is talking about using all the three (hands, mouth, and mind) equipment and falling on him.
+
+**pOya pizhaium(,) pugu tharuvAn ninranavum**
+
+The pApams of the past (before [samAsryaNam](http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html)), and the pApams of the future (from the time of [samAsrayanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html)) …..
+
+**thIyinil thoosu Agum – (** thUsu: cotton (ball) )
+
+….. (pApams) will vanish like how the cotton (ball) will burn in the fire and vanish.
+
+If we regularly drink milk containing all the required medicinal items we will get rid of ailments. In the same way, as we keep doing bhagavath anubhavam, all our pApams would vanish.
+
+**seppu**: say.  (connects to :  thAyai kudal viLakkam seidha dhAmOdharanai **seppu**). Say the name of dhAmOdharan. Relates to kAyikam, vAk, and manas kainkaryams, and his sowlabhyam (simplicity).
+
+------------------------------------------------------------------------
+
+English translation Raghuram srInivAsa dAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। नाम सङ्गीर्त्तऩत्तिल् तॊडर्न्दु ईडुबट्टाल् कर्मङ्गळ् मुऴुमैयागत् तॊलैयुम् ऎऩ्ऱु काण्बिक्किऱाळ्। मुऩ् सॆय्द विऩैगळ् तीयिऩिल् पोट्ट पञ्जु पोले अऴियुम्, इऩि वरुम् विऩैगळ् तामरैयिल् तण्णीर् पोले ऒट्टामल् विलगुम्। इङ्गे मुक्यमागप् पुरिन्दु कॊळ्ळ वेण्डियदु – मुऩ् सॆय्द विऩैगळै ऎम्बॆरुमाऩ् मुऴुमैयाग विलक्कुगिऱाऩ्। आऩाल् वरुम् कालत्तिल् तॆरियामल् सॆय्युम् विऩैगळै विलक्कुगिऱाऩ्, आऩाल् तॆरिन्दु सॆय्युम् विऩैगळै अऩुबवित्ते तीर्क्कुम्बडि सॆय्गिऱाऩ्।
+
+*मायऩै मऩ्ऩु वडमदुरै मैन्दऩैत्  
+    तूय पॆरुनीर् यमुऩैत् तुऱैवऩै  
+आयर् कुलत्तिऩिल् तोऩ्ऱुम् अणि विळक्कैत्  
+    तायैक् कुडल् विळक्कम् सॆय्द तामोदरऩै  
+तूयोमाय् वन्दु नाम् तूमलर् तूवित् तॊऴुदु  
+ * *  वायिऩाल् पाडि मऩत्तिऩाल् सिन्दिक्क  
+पोय पिऴैयुम् पुगुदरुवाऩ् निऩ्ऱऩवुम्  
+    तीयिऩिल् तूसु आगुम् सॆप्पु एलोर् ऎम्बावाय्*
+
+आच्चर्यमाऩ सॆयल्गळै उडैयवऩुम्, विळङ्गिगॊण्डिरुक्कुम् वड मदुरैक्कु मऩ्ऩऩुम्, परिसुत्तमाऩदुम्, आऴम् मिक्किरुप्पदुमाऩ नीरै उडैय यमुऩैक्करैयिले विळैयाडुबवऩुम्, इडैयर् कुलत्तिल् अवदरित्त मङ्गळ तीबम् पोऩ्ऱवऩुम्, यसोदैप् पिराट्टियिऩ् तिरुवयिऱ्ऱुक्कुप् पॆरुमै सेर्त्तवऩुमाऩ तामोदरऩै, नाम् परिसुत्तर्गळागक् किट्टि, नल्ल मलर्गळैत् तूवि वणङ्गि, वायारप् पाडि, मऩदाले त्याऩिक्क, मुऩ् सॆय्द विऩैगळुम्, पिऱ्कालत्तिल् वरुम् पाबङ्गळुम् नॆरुप्पिले पट्ट पञ्जु पोले उरुवऴिन्दु पोगुम्। आगैयाल् अवऩैप् पाडु।
+
+आग, मुदल् ऐन्दु पासुरङ्गळाल्, ऎम्बॆरुमाऩिऩ् पर (नारायणऩ्), व्यूह (तिरुप्पाऱ्कडल् नादऩ्), विबव (त्रिविक्रमऩ्), अन्दर्यामि (वरुणऩुक्कु अन्दर्यामि), अर्च्चै (वड मदुरै ऎम्बॆरुमाऩ्) आगिय निलैगळ् सॊल्लप्पट्टऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऐदनॆय पासुरम्--**  
+  
+मनुष्यनु माडुव कर्मद फलवु (पाप मत्तु पुण्य ई ऎरडर फलवु) पॆरुमाळिन नाम संकीर्तन माडुवुदरिंद होगि बिडुत्तदॆ. भूतकालद कर्मगळु हत्तियु बॆंकिगॆ बिद्द हागॆ मत्तु भविष्यकालद कर्मगळु तावरॆय दळद मेलिरुव हनिबिंदुविनंतॆ अंटिकॊळ्ळदे इरुत्तदॆ. ऎंबॆरुमानरु हळॆय कर्मगळन्नु अळिसिबिडुत्तारॆ मत्तु भविष्यदल्लि तिळियदे माडुव कर्मगळन्नु तॊळॆदुबिडुत्तारॆ. आदरॆ नावु तिळिदे माडुव कर्मगळिगॆ अवश्य फलितांश (result) कॊडुत्तारॆ.
+
+  
+**मायनै मन्नु वडमदुरै मैन्दनै  
+तूय पॆरुनीर् यमुनै त्तुऱैवनै  
+आयर् कुलत्तिनिल् तोन्ऱुम् अणिविळक्कै  
+तायै क्कुडल् विळक्कम् शॆय्द दामोदरनै  
+तूयोमाय् वन्दु नाम् तूमलर् तूवित्तॊऴुदु  
+वायिनाल् पाडि मनत्तिनाल् शिन्दिक्क  
+प्पोय पिऴैयुम् पुहुदरुवानिन्ऱनवुम्  
+तीयिनिल् तूशाहुम् शॆप्पेलोरॆम्बावाय् ॥**
+
+  
+दामोदरनु वैभवयुतवाद मथुरॆय राजनागिरुत्तानॆ . अवनु पवित्रवाद , निर्मलवाद यमुनॆय नदि तटदल्लि आटवाडुत्तानॆ. अवनु ऒंदु दैवीयुत दीपविद्दंतॆ , हसुमेयिसुव हुडुगर मध्यॆ अवतारवॆत्तिद्दानॆ. मत्तु श्री यशॊदॆय गर्भक्कॆ पुण्यवन्नू कीर्तियन्नू तंदिद्दानॆ. नावु अवनिगॆ निर्मलवाद हृदयदिंद आराधिसिदरॆ , हूगळिंद पूजिसिदरॆ, मनस्सिनिंद प्रार्थिसिदरॆ, मत्तु अवन तिरुनामगळन्नु बायिनिंद हाडिदरॆ \[मनस्सु, शब्द मत्तु देह – ई मूररिंद अर्चिसिदरॆ \] , नावु इदुवरॆगॆ माडिद पापगळु , मुंदॆ तिळियदे माडबहुदाद दोषगळन्नु अवनु हेगॆ हत्तियु बॆंकिगॆ बिद्दु अळिदु होगुत्तदॆयो हागॆ निर्मूलनॆ माडुत्तानॆ. आद्दरिंद अवन नामगळन्नु हाडोण.  
+  
+आंडाळ्‌न मॊदल ई ऐदु पासुरगळल्लि , ऎंबॆरुमानरन्नु पर (श्री वैकुंठदल्लिरुव श्रीमन्नारायणरु) , व्यूह ( तिरुप्पार्कडलिन नायक) , विभव (त्रिविक्रम पॆरुमाळ्) , अंतर्यामि (वरुणनॊळगॆ हॊक्किरुव पॆरुमाळ्) , अर्‌च्चै (वड मथुरॆयल्लिरुव कृष्ण) – ई ऐदु रीतियल्लि भगवंतनन्नु काणबहुदु.
+</details>
+</details>
 </details>
 
 ### ०६ भगवत्पूजाध्वनिना जागृतिः - पुळ्ळुं शिलम्बिन
@@ -11729,6 +15259,203 @@ oxymoron ऎऩ्ऱुम् तमिऴिल् मुरण् तॊट�
 वीडु सॆय्वित्तु नम्मै विडुविक्किऩ्ऱ पावङ्गळे।  
 उळ्ळत्तुक् कॊण्डु - अरवत्तमळियिऩोडुम्, पऩिक्कडलिल् पळ्ळिगोळै इत्यादि।
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puLLum silambina-kAN – birds are calling while going (after waking up), and  
+kEttilaiyO – are you not hearing  
+pEr-aravam – the big sound  
+veLLai viLi-sangin – of white conch which is doing thirupaLLi-ezhuchchi (waking up emperumAn)  
+puLLaraiyan koyilil – in the temple of perumAn who is *garudan*‘s leader, \[*garudan* who is the head of birds\]  
+piLLAi – you young gOpikA who is new to bhagavath vishayam,  
+ezhundhirAi – get rid of sleep and get up;  
+munivargaLum – adiyArs who meditate him  
+yOgigaLum – and adiyArs who do yogAbhyAsam  
+meLLa ezhundhu – (they) get up slowly without disturbing the emperumAn in their hearts  
+uLLaththu koNdu – they have placed in their hearts through thoughts about  
+pEi mulai nanju-uNdu – perumAn who drank phUthanai’s poisonous milk from her nipples, (and killed her),  
+kaLLach chakatam – (who made the) the cunning cart  
+kalakku azhiya – go out of shape and get destroyed  
+kAl Ochchi – by kicking with thiruvadi (and finish it),  
+thuyil amarndha – (who is) gracefully lying down  
+veLLaththu – in the liquid of milky ocean  
+aravil – on thiruvananthAzhvAn (Adhi SEshan)  
+viththinai – one who is root of the world  
+ari enRa pEr aravam – (munis and yOgis are thinking about such emperumAn and) making big sound, chanting ‘hari’;  
+uLLam pugundhu kuLirndhu – (please get up so that) we get that sound into our minds and become happy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The first gOpikA that ANdAL is waking up in this pAsuram is new to bhagavath vishayam (matter related to perumAn kainkaryam) and does not know any details about doing nOnbu.
+
+In the first 4 pAsurams she talked about para, vyUha, vibhava, and antharyamithvams. 5th was out of pattern; and in this 6th pAsuram they sing about archAvatharam (in statue form) as in ‘puL araiyan kOil’
+
+**puLLum silambina-kAN**
+
+The gOpikAs who have woken up early go to the first gOpikA’s house to wake her up. They tell her to wake up.
+
+The girl from inside asks, “Shouldn’t the day first dawn for waking up?”.
+
+They reply, “The day has dawned, so please get up”.
+
+The girl asks, “What is the sign that the day has already dawned?”.
+
+“We are here, isn’t that enough to tell that it is dawn?”.
+
+“If someone has slept the previous night then you can say that their getting up is the sign of dawn. You gOpikas did not sleep at all, so I cannot take it as a sign”.
+
+Then they reply with the first words of this pAsuram, “puLLum silambina kAN” – the birds have woken up and they are going for gathering food (you come and see that)”.
+
+She replies, “Is that a sign that the day has dawned?”,
+
+“Is it not?”
+
+“No” (ஓம், அல்லவீ)
+
+“How come?”
+
+“You did not let those birds sleep, so they are also going without sleep. In the place where you are born, even the birds are thinking about krishNan and they don’t sleep. So, that is also not a sign of dawn. Tell me some other sign”. She keeps lying down on her bed.
+
+In this context, *piLLai piLLaiAzhvAn* would say that for this AthmA there is no good time other than when we hear the bird that marks us the amicable time to do bhagavath samAsrayaNam. Here the sound of bird implies AchAryan’s word, and his waking up those sleeping in ignorance.
+
+Inner meaning for puL (bird) – the bhAgavatha bhakthas who have woken up early in the morning, wanting to get dharshan of blackness of krishNan.
+
+In the place where ANdAL was born, would there be sleep for the birds, said *nAlUrAchAn piLLai* – based on ANdAL’s ‘*kAlai ezhundhirundhu kuruvik kaNangaL mAlin varavu solli maruL pAdudhal meimmai kolO* \[nAchiyar thirumozhi 9-8\]’.
+
+**puL-araiyan kOyilil**
+
+The king of birds periya thiruvadi (garudAzhvAn) is there, his “kO” (king) sarvEshwaran is there, ‘il’ His house (that is, kO’s house, that is, temple), koyilil – in the temple of garudan’s king (that is, perumAn).
+
+(When krishNan is here, and when everyone is immersed in His beauty and behave as His bhakthas, can there be a perumAL temple in thiruvAyyppAdi? yes, similar to how chakravarthy thiurmagan (rAman), along with his dharma pathni (as wife who helps rAmar conduct the dharmas of living) and family had done pUjAs to periya perumAL (srIranganAthan) when perumAn was in ayOdhDhi; similarly, for krishNan also there is a perumAL kOyil here.)
+
+puL-araiyan – His identity is based on those people who depend on Him;  *lakshmaNa pUrvajam cha* – sIta pirAtti also said that Her being was in danger by yama in the form of a deer as soon as She sent away lakshmaNan and *his elder brother* chakravarthy thirumagan. She refers to srI rAman as related to lakshmaNan.
+
+They are referring to perumAn through the name of periya thiruvadi (garudan) – one generally goes to perumAn through the support of thiruvadigaL (AnjanEyar, garudan), AchArayan, AzhwArs, and thAyAr.
+
+**veLLai viLi sangin pEr aravam**
+
+The gOpikAs are saying that the sangu (conch) is white. The gOpikA inside says, ‘Conch is always white, it is not a good argument for saying that the day has dawned’.
+
+She continues, ‘Every sAmam (every certain number of hours) they sound the conch in the temple, so the sound of conch is not a sign of dawn.’
+
+The gOpikAs reply, ‘pEr aravam’ (bigger sound) – the conch is being sounded with higher volume, which they would do only at dawn.
+
+viLi – calling. Calling at the auspicious time of *brAhma muhuUrtham* to do kainkaryam to perumAL.
+
+Inner meaning: the sound of praNavam coming from the temple, calling (viLi) the ‘உ’ (devotees) of the praNavam to come there.
+
+pEr aravam – loud enough for you to get up;  when talking about lakshmaNan going to mahArAjar’s (sukrIvan) place and making loud sound with his bow (because mahArAjar was delaying in joining rAma lakshmaNA for finding sItha),  ananthAzhwAn said ‘mahArAjar who was holding on to the breast of thArai, his blindness (to the need of rAmA) was lost when lakshmaNan made the sound.
+
+**kEttilaiyO –** are you not hearing that sound (of conch). Are you going to lose the bhAgyam of hearing that sound that is calling you to go to krishNan?
+
+ The gOpikA inside is not convinced.
+
+**piLLAi ezhundhirAi: ** piLLAi – ignorant  
+
+The gOpikAs ask, “O girl, you who are new in bhagavath vishayam (related to perumAL), who are new to the sweetness of doing kainkaryam to perumAL, without continued experience in bhagavath vishayam you have not reached the level to understand the beauty of being with other bhAgavathAs (devotees); should you not be interested in seeing us like how we are interested in seeing you?”
+
+==\> The inner meaning of the 10 gOpikAs woken up in this and the next total 10 pAsurams – the gOpikAs being woken up refer to AzhvArs. In this pAsuram, ‘*piLLAi*‘ refers to ‘poigai AzhwAr‘.  In his prabhandham, *mudhal thiruvanthAdhi*, poigai AzhvAr says ‘*onRum adhanai uNarEn nAn*‘ as if like the girl who is new to *bhagavath vishayam*; in various pAsurams of *mudhal thiruvanthAdhi* he uses words similar to ‘*pEi mulai nanju uNdu*‘, ‘*kaLLa chakatam kAl Ochchi*‘, ‘*veLLaththaravil thuyil amardha viththu*‘, to enjoy krishNan’s *amAnusha seshtithangaL* (actions beyond human). ANdAL is using similar words in this pAsuram, and referring to a similar gOpikA.
+
+==\> Another way this is seen is as follows: This pAsuram is about periyAzhvAr her beloved father and AchAryan, and then the seven pAsurams including this go in reverse order of AzhvArs from periyAzhvAr to poigai AzhvAr, them being elders; then remaining three of ten pAsurams are about future AzhvArs – thoNdaraippodi Azhvar, thiruppANAzhvAr, and seerk kaliyan.
+
+So, as this pAsuram talks about garudan, periyAzhvAr is amsam (characteristic) of garudan. So this pAsuram indicates periyAzhvAr.
+
+piLLAi – new in these matters;  bhattar said ‘chinthayanthi was new to krishna gAnam, otherwise she would have been used to the in-laws’ trying to stop her and she would have gone ahead out of the house anyway’.
+
+The gOpikA inside asks back, “Who woke you up, you who know all the sweetness of kainkaryam?”
+
+They reply, “Nobody woke us up; we woke up hearing others doing their own chores” as follows:
+
+**pEi mulai nanju uNdu**
+
+When He was alone when even His mother could not help, that phUthanai came near krishNan to kill Him, but she got killed.
+
+Inner meaning: ahankAram, mamakAram are related to svAthanthriyam – that is, our (wrong) feeling that we are independent of perumAn; because of our AthmA getting into our body (*pEi uNdu*) we get the ahankAram and mamakAram (*mulai uNdu*) which are poisonous (*nanju*) for our AthmA, and we pray perumAn to get rid of these things from us.
+
+**kaLLa chakatam**
+
+If it is someone like phUthanai, then it may be possible to identify as a devil and protect oneself; but His mother had kept a toy as protection, into which the asuran got into for killing krishNan. (so ‘*kaLLa*‘ *chakatam*).
+
+**kalakkazhiya kAl Ochchi**
+
+He kicked His legs because of delay in getting milk from His mother, and His lotus feet hit the toy and killed the asuran who went inside that toy;
+
+==\> The girls are talking about *phUthanai* and the *chakatAsuran* so that the girl who is sleeping will get a jolt thinking about the dangers that came to her krishNan, and so would wake up.
+
+Inner meaning: pray perumAn to remove from us the *kAmam* (our interest in non-living things (that is materials, body, fame, gadgets,..) and *krOdham* (the anger when we don’t get those things).
+
+**veLLathu aravil thuyil amarndha viththinai**
+
+They are happy that without all such dangers (from bhUthanai and others), perumAn is safely lying on thiru ananthAzhvAn (Adhi SEshan) in thiru pArkadal (milky ocean).
+
+veLLam – to indicate that perumAL with his gentle thirumEni is comfortably sleeping on Adhi SEshan
+
+aravil – on the snake – thiru ananthAzhvAn (Adhi SEshan); soft; his breath killed the madhukaidavas, so there is no need to worry about any danger for perumAn;
+
+thuyil – sleep – perumAn lying down on Adhi SEshan and deeply thinking about what avathAram to take next for saving us;  one who can come and comfortably live in a bhaktha’s heart.
+
+amarndha – as He wants to deeply think about ways of helping and saving us, He is not getting distracted even if thAyArs hug him tightly on their divine chests.
+
+viththinai – viththu – the source/reason for everything;  kshIrAbdhi nAthan (perumAn in the ocean) getting ready for the next avathAram, as if all the avathArams so far are not enough.
+
+**uLLaththu-k koNdu**
+
+Keeping them in their minds and hearts (them = perumAn lying down on Adhi sEshan in the ocean, and along with the thAyArs), where there is no danger of asurAs;
+
+**munivargaLum yOgigaLum**
+
+the munis (who do deep thinking about perumAn), and yOgis (who do physical kainkaryam to perumAn) \[similar to the gOpikA inside who is lying down thinking about perumAn, and the gOpikAs outside who are wanting to do kainkaryam to perumAn\],
+
+**meLLa ezhundhu –** the munis and yOgs get up very slowly
+
+the munis and yOgis are getting up from their bed very slowly, like how a pregnant woman would get up slowly and carefully, they are getting up without even disturbing the garland in their heads; they get up very carefully so that the perumAn inside them (antharAthma) would not be disturbed; (are there munis and yOgis in thiruvAippAdi? – after krishNan has done the avathAram here, the munis and yOgis come to this place that is full of cows, and labor themselves to enjoy krishNan).
+
+**ari enRa**
+
+ari – hari – nArAyaNan.
+
+The munis and yOgis then say hari 7 times as soon as they get up; (when we wake up we could say hari 7 times, and take about 4 steps in the direction towards srIrangam, before carrying on with our morning activities).
+
+Saying ‘ari’ would get rid of all the hindrances in doing perumAL kainkaryam. It would get rid of all our fears – what is our fear? that some danger would happen to perumAn. So they pray that He himself should get rid of such dangers, that He saves Himself for us. Once He does that, we are again afraid that someone will see that greatness and He will get *kaN echchil* (கண் பட்டு விடும்) and we will start singing *pallANdu* for Him.
+
+Before one gets the *gyAnam* of *bhagavath sambandham* one is afraid about dangers to self; after getting the *gyAnam* of *bhagavath sambandham* one is afraid of dangers to perumAn.
+
+**pEr aravam** (big sound (of chanting hari))
+
+Not only the munis and yOgis, but all the 5 lakhs houses are saying ‘hari’.
+
+**uLLam pugundhu kuLirndhu –**
+
+“As we are feeling so much *viraha thApam* (suffering due to missing krishNan), the sound of hari nAmam went into our minds and hearts and helped us cool it down, so we are feeling wonderful, so you wake up now.”.
+
+That gOpikA finally gets up and joins other gOpikAs to go to the next house to wake up another gOpikA.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram: In this, she wakes up a cow herd girl who is new to *krishNAnubhavam*. This cow-herd girl is satisfied experiencing kaNNa all by herself. This is the *prathama parva nishtai* (being anchored in first stage) in experiencing emperumAn. If one understands being together with (other) devotees, it would be the *charama parva nishtai* (being anchored in ultimate stage).
+
+*puLLum silambina kAN puL araiyan kOyil  
+  veLLai viLisangin pEraravam kEttilaiyO  
+piLLAy ezhundhirAy pEy mulai nanju uNdu  
+  kaLLach chagadam kalakku azhiyak kAl Ochchi  
+veLLaththu aravil thuyil amarndha viththinai  
+  uLLLaththuk koNdu munivargaLum yOgigaLum  
+meLLa ezhundhu ari enRa pEr aravam  
+  uLLam pugundhu kuLirndhu ElOr embAvAy*
+
+Birds are flying, chirping, as you can see. Can’t you hear the loud sound emanating from the white coloured conch which is blowing from the temple of emperumAn, who is the lord of garuda, who himself is the chief of these birds?
+
+Oh little girl (who is new)! Wake up! emperumAn \[as kaNNa\] drank the poison as well as the life of demon *pUthanA* who came in the form of kaNNa’s mother; stretched his legs in such a way that the demon *Sakata* who was full of deception was dismembered; he reclined on the mattress of AdhiSEshan at thiruppARkadal, and he is the causative reason for this world. *munis* (sages) who meditate on such emperumAn and *yOgis* (ascetics) who carry out service to emperumAn, meditate on that emperumAn and get up in the morning, without giving any trouble to him who is residing in their hearts. Even as they get up, the huge sound of “Hari Hari” which they utter entered our heart and cooled it.
+</details>
+</details>
 </details>
 
 ## परस्परोद्बोधनम्
@@ -12871,6 +16598,179 @@ Uङ्क, येय नित्य निरवत्य निरतिय �
 * अनन्त वैकुण्ठ मुकुन्द कृष्णगोविन्द दामोदर माधवेति ।  
 वक्तुं समर्थोऽपि न वक्ति कश्चित् अहो जनानां व्यसनाभिमुख्यम् ॥  
 ------------------------
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pEi peNNE! – you, the one without proper mind (even though you know the taste of bhagavath vishayam)  
+Anai-ch-chAththan – bharathvAja birds named valiyan (king crows)  
+kIchu kIchu enRu – (birds) making *kIch* sounds  
+engum – in all the directions  
+kalandhu pEsina – and are talking among themselves  
+kEttilaiyO – did you not hear that  
+pEchchu aravam – sound of their talking?  
+Aychchiar – (also) gOpikAs  
+vAsam narum kuzhal – (with) hair in their head with very good fragrance, (and with their)  
+kAsum – garland made with the shapes of *kAsu* (round coins-like) (அச்சுத்தாலி)  
+piRappum – and long garland made with the shapes of flower buds (முளைத்தாலி)  
+kalakalappa – these are making sound touching each other  
+kai pErthu – (as the gOpikAs) move their hands,  
+Osai padutha – and also noise is made  
+maththinAl – when using the churn stick,  
+thayir aravam – and the sound of curd  
+kEttilaiyO – did you not hear (them)?  
+nAyaga peN piLLAi – You who is the head of us gOpikAs!  
+pAdavum – as we sing  
+nArAyaNan mUrthy kEsavanai – about kaNNan who is the avathAram of nArAyAnan  
+nI kEttE kidaththiyO – are you still lying down?  
+thEsam udaiyAy – Oh the one with great *thEjas*,  
+thiRa – open your door.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The gOpikAs said “The day is dawning, so you wake up”; this gOpikA inside also asked “How do you say it is dawn. I don’t see any signs”. Now they reply,
+
+**kIchu kIchu enRu engum Anai-ch-chAtthan**
+
+“The Anai sAtthan bird (sparrow) is making the ‘kIchu kIchu’ sound” (which sounds like a baby’s sweet talk (மழலைப் பேச்சு (அநக்ஷர-ரஸமாயிருக்கை))
+
+“Just one bird making noise doesn’t make it a dawn. It may be your house’s bird.”
+
+“They are everywhere” (engum)
+
+“You would have triggered them from their sleep”
+
+“No, not because of us, they got up by themselves and they are making sound by themselves”
+
+“How do you say that”,
+
+**kalandhu pEsina pEchchu aravam kEttilaiyO**
+
+“They are talking together, that is how we know. There are many birds and they are talking to each other”
+
+“They were together the whole night, why are they talking to each other now”
+
+“They would be separated during the day, they are talking to each other so that they could use that to sustain the day. Their sound makes it clear that they are not feeling too good about the separation; like how someone going away for 6 months into the sea would want to spend more time with his wife, these birds are also talking and being with each other. Have you not heard them? Dwelling in the thoughts of krishNan, you have not heard the birds”
+
+Inner meaning: If a devotee were to go somewhere from the group of devotees, then these people would talk to each other to reduce their angst about that separation, and will think about it until that devotee returns; have you not heard them talking to each other?
+
+**pEip peNNE**
+
+She does not get up, saying **“**You would always talk like this”.
+
+They say “Knowing about bhagavath vishayam and bhAgavatha vishayam, you are still not getting up? You don’t have the gyAnam?”
+
+“Instead of talking about what I lack, talk about the signs of dawning”
+
+==\> AzhvAr: In this pAsurm, *pEi pEnnE* refers to ‘pEi AzhwAr‘.  With his ‘*thiruk kaNdEn* \[mUnRAm thiruvanthAdhi\]’ he talked about seeing the *nAyagan* (perumAn); his other pAsurams talk about krishNan’s *sEshtithangaL* (activites), and about krishNan marrying nappinnai pirAtti after fighting with the bulls.
+
+**kAsum piRappum** (chain/garland made of coins, chain/garland made of those shaped like flower buds)
+
+The coins, etc., from the chains worn in the women’s necks;
+
+Inner meaning: thirumanthram, dhvayam and charamaslOkam (which we get from our AchAryan during samAshrayaNam) are heard together, and people are realizing their nature of being properties of emperumAn.
+
+**kalakalappa**
+
+(gOpikAs) are making noise together when they are churning curd using the churning rods.
+
+**kai pErththu**
+
+and they are getting tired after churning. Tired because they are so rich with a lot of curd; due to their gentleness, it feels like churning a mountain; tired in their mind may be because krishNan is not around; actually may be because krishNan says that He would help them churn, and He sits opposite a gOpikA, and while the gOpikA tries to churn He holds her hands and does not allow her to churn freely because He does not want her to make curd into buttermilk (he likes curd; *mOrAr kudam urutti* \[siriya thirumadal\]), so her hands get tired.
+
+**vAsa naRum kuzhal Aichchiyar**
+
+because of exhaustion, their hair locks get undone and that sends sweet fragrance to fill everywhere.
+
+**maththinAl Osai paduththa thayir aravam kEttilaiyO**
+
+like how the ocean was churned making huge noise, these gOpikAs are churning curd and you are not hearing that great sound? The gOpikAs are losing themselves in the beautiful eyes of krishNan and are singing in praise of that, and they are churning this curd with all their efforts; their chains are making the clinging  noise, and all these sounds are becoming greater and greater and hitting the other worlds, and you are saying you don’t hear any sound!
+
+*Inner meaning* for the above two phrases: srIvaishNavAs who are ananyArha sEshabUthars (they know that they belong to nArAyaNan emperumAn, and to emperumAn only), who understand the wonderful fragrance of bhagavath vishayam (about perumAL), wish well for the samsAris who are the chEthanars (beings with gyAnam that they belong to perumAn) to recite the 4000 divya prabhandham – are you not hearing them reciting the prabandhams?
+
+The gOpikA still does not get up, and says, “In this thiruvAyppAdi the people’s nature is to churn butter all the time, especially with krishNan doing avathAram here, there is no dearth of cows or milk, so I don’t think this is dawn”.
+
+**nAyagap peN piLLAi**
+
+First they called her as ‘pEip peNNE’, now they are calling her as ‘nAyagap pEn PiLLAi’ – both of which imply the same, that she is loved by all these gOpikAs;
+
+a rich girl of high status who is talking against all their responses, and not getting up from the bed, even though she is the center-piece of all these gOpikAs.
+
+She still does not say anything, so they say:
+
+**nArAyaNan mUrthy kEsavanaip pAdavum nI kEttE kidaththiyO**
+
+even after our singing praises (*pAdavum*) about nArayanan (perumAn who without showing himself is helping us and saving us),
+
+who is born here due to his simplicity (*mUrthy*),
+
+who being visible to us here in AyppAdi, who is getting rid of enemies (anything in us that prevents us from doing kainkaryam to him) \[*kEsavanai*\],
+
+and listening to (*kEttE*) all the greatness of perumAn,  you are enjoying our songs (like patting in the lap when enjoying some songs),  by lying down in bed (*kidaththiyO*)?
+
+kEttE kidaththiyO – You are lying down as if our words are what would sustain your life;
+
+They are using the word ‘*kEsavan*‘ to get her to quickly get up in alarm, as ‘*kEsavan*‘ would remind her of the danger that came to krishNan in the form of the asuran *kEsi*. But she still does not get up, thinking that krishNan has killed that kEsi, so there is no danger for Him.
+
+“We thought that if we sang about kEsavan, you would get up immediately, and how janakan thirumagaL (jAnaki) went quickly and hugged chakravarthy thirumagan (srI rAman)\* we thought you would also quickly go with us to hug krishNan. But you are feeling better because of realizing that there is no fear of kEsi, and sleeping with your hands on your chest (that is, without any worry).
+
+(\* When living in the forest, when srI rAman killed kara-dhUshaNAs and 14,000 rakshasas and came back to their place in the forest, sIthA pirAtti upon seeing SrI rAman back with blood/wounds all over His body, she quickly went and hugged Him with love and affection).
+
+(People who are following karma, gyAna, or bhakthi yOgas to reach srI vaikuntam have to be very careful (so, they are worried) to make sure that they are following all the procedures for the yOgas properly. If they are not followed properly, then they would have to take more births to complete it properly and then only could they attain mOksham. But in the case of SaraNagathAs (those who have done [samAsrayaNam](http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20) / surrender), they have left all the efforts to perumAn Himself (through their AchAryan) to take care of getting them mOksham, so they don’t have any worries whatsoever because they are assured of mOksham – so they sleep with their hands on their chest (no worries)). \[மார்பிலே கை வைத்து உறங்கப் ப்ராப்தி\]
+
+**thEsam udaiyAy thiRa**
+
+O pretty and beautiful girl, O the girl who looks so bright due to thinking about krishNan, please open the door for us to see that beauty and get the same gyAnam about krishNan, and quickly join us. Open the door and let the flood of your happiness (of thnking about krishNan) hit us.
+
+(That gOpikA finally gets up and joins other gOpikAs to go to the next house to wake up another gOpikA.)
+
+How this pAsuram is **also** addressing kulasEkara AzhwAr:
+
+This AzhvAr was a king, with great devotion to srI rAman – when he listens to the story of SrI  
+ rAman getting ready for the war against rAvaNan, he would get up and enter into the sea thinking that he should go and help rAman in the war. In his palace there were a lot of srIvaishNavas taken care of by kulasEkaran. The ministers were jealous and they stole some gold coins and put the blame on those srIvaishNavas; kulasEkaran asked to bring a pot with a snake in it and put his hand inside the pot without any fear to prove that the srIvaishNavas would have never done such a thing.
+
+kalandhu pEsina pEchchu-aravam kEttilaiyO pEipeNNE (Hey kulasEkarA, the ministers are talking among each other scheming to get these srIvaishNavas, do you hear that?)  
+kAsum piRappum kalakalappa kai pErthu (kudap pAmbil kai ittu) \[you had put your hands inside the pot that had the coins making noise and with the snake in it.
+
+aravam kettilaiyO – aravam – snake
+
+nAyagap peN piLLAi – the leader or the central person – kulasEkara AzhwAr is in the middle of the list of AzhwArs.
+
+kEsavanaip pAdavum (kulasEkarAzhwAr‘s first pAsuram was about kEsi as well)
+
+pAdavum nI kEttE kidaththiyO (kulasEkarAzhwAr wanted to go join the fight to help rAman). You would not sit idle after hearing about rAman.)
+
+pEippeNNE – Azhwar has sung ‘*pEyanE enakku yAvarum yAnumOr pEyarE evarkkum.* ‘ in nAyikA bhAvam
+
+thEsamudaiyAi – you who wants a thEsu (thEjas/ form) – kulasEkara AzhwAr wanted to be in any form which would be related to perumAn – UnERu selvaththu udan piRavi yAn vENdEn … emperumAn pon malaiyil EdhEnum AvEnE.
+
+————
+
+In this pAsuram, ANdAL and other gOpikAs wake up a girl who knows a bit of bhagavath vishayam, but has forgotten about it and lying in bed; gOpikAs come there to wake her up and remind her about bh**A**gavatha vishayam; some gOpikas did not get early as they were lying in bed and enjoying on their thoughts on krishNan.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram: In this, ANdAL is waking up a cow-herd girl who is well versed in *krishNAnubhavam*. However, this girl is staying inside her house in order to hear the sweet voice of ANdAL and her friends.
+
+*kIsu kIsu enRu engum AnaichchAththan kalandhu  
+  pEsina pEchcharavam kEttilaiyO pEyppeNNE  
+kAsum piRappum kalakalappak kai pErththu  
+  vAsa naRum kuzhal Aychchiyar maththinAl  
+Osai paduththa thayir aravam kEttilaiyO  
+  nAyagap peNpiLLAy nArAyaNan mUrthy  
+kEsavanaip pAdavum nI kEttE kidaththiyO  
+  thEsam udaiyAy thiRa ElOr embAvAy*
+
+Oh ignorant (who despite having devotion towards krishNa is not realising it)! Can’t you hear the chirping of the Kingcrow bird’s “kIsu kIsu” in all directions? Can’t you hear the sound of churning of curd caused by the movement of shaft by the hands of cow-herd girls, who have fragrant and beautiful tresses and whose ornaments of gold coins and gold beads are making noise? Oh one who is the leader of the cow-herd girls! Even as we are singing about kaNNa who is the incarnation of nArAyaNa, could you remain lying like this? Open the door.
+</details>
 </details>
 </details>
 
@@ -14036,6 +17936,185 @@ and offer our prostrations (naamm sEvitthAl/sa GurumEvAbhigacchEth). We have to 
 ऎऩ्बदु पोग नामे सॆल्वोम्।  
 आराय्न्दरुळुम् - * आरॆऩ्ऩै आराय्वार्? ऎऩ्ऱ कुऱैयुम् तीरुम्।  
 शुभम् ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOdhukalam udaiya pAvai – O the girl who is of interest (to krishNan)  
+kIzh vAnam – the sky on the east side  
+veLLenRu – has dawned (became white),  
+erumai – buffaloes  
+siRuvIdu – released out for some time (in the early morning)  
+parandhana kAN – spread out (in the fields)  
+mEivAn – to grace (the grass with early morning dews),  
+mikkuLLa piLLaigaLum – (regarding) all other girls  
+pOgAmal kAththu – (we) stopped them from going  
+pOvAn pOginRArai – (who were) going, with going itself as the goal,  
+vandhu ninROm – and came and stood steadily (by your door step)  
+unnaik kUvuvAn – to call you;  
+ezhundhirAi – please get up  
+pAdi – (and) sing (kaNNan’s guNAs)  
+paRai koNdu –  and get paRai (instrument/mOksham) (from Him)  
+mA vAi piLandhAnai – who killed horse shaped kEsi  
+mallarai mAttiya – and who destroyed the wrestlers (chANUra-mushtika)  
+dhEvAdhi dhEvanai – and who is the head of nithya-sUris  
+nAm chenRu sEviththAl – if we went (to Him) and give our respects to Him  
+ArAyndhu – (He would) inquire (our needs)  
+A A enRu aruL – and He will say O!, and he would help us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**kIzh vAnam veLLenRu**
+
+“It is getting bright in the East, and you are still sleeping?” so saying, the gOpikAs are waking up this gOpikA.
+
+“East has not become bright. You gOpikAs are looking in that direction, and the brightness in your faces is reflected in there – you are *‘thingaL thiru mugaththu chEi izhaiyAr* (pAsuram 30) (faces are like the moon)’. So it is *anyathA-gyAnam* (mistaking one attribute for another); Is there some other sign of dawn?”
+
+**erumai chiruvIdu mEivAn parandhana kAN**
+
+“The buffaloes have spread out to eat grass with dews in the early morning; srI nandagOpar has got goats, cows, buffaloes etc., (if we delayed,) krishNan would go behind them – then whom will we see? Please get up”.
+
+Her father (all the AzhvArs are considered ANdAL’s father (*anju kudikku oru santhadhiyAy* \[upadhEsa raththinamAlai\]), here it is referring to thoNdaradippodi AzhvAr) who sang to periya perumAL (srI ranga nAthan) ‘*mEttiLa mEdhigaL thaLai vidum AyargaL*‘ (the cowherd boys are taking care of the young cows), trying to wake Him up in thirupaLLiyezhuchchi. The daughter is also saying that the cows are already up, but she is trying to wake up a bhAgavatha (krishNan’s devotee); (better than AzhvAr waking up krishNan (periya perumAL) (*AzhvArgaL tham seyalai vinji niRkum thanmaiyaLAi* \[upadhEsa raththina mAlai\]).
+
+ANdAL being a Brahmin girl is supposed to know about hOmam, etc., but she is talking about the early morning dew-grass (*nunip pul*) eating habits of buffaloes – similar to how her walk, talk and odour changed due to pretending like a gOpikai, she with perumAn‘s grace is also having the knowledge about these animals’ life.
+
+The sleepy gOpikA replies, “It is the darkness that is spreading and drowning because of the brightness of your faces. They are not buffaloes; you are seeing that darkness and thinking that they are buffaloes. This is your *viparItha-gyAnam* (mistaking one thing for another); darkness would not be there in front of you who have *sAthvIka guNa*. So, this is not a sign of dawn”.
+
+The gOpikAs ask, “We accept that all the signs we told so far are because of our misunderstanding; would you tell us why this is not yet dawn?”
+
+“The gOpikAs from all of five lakh houses have not come here; only about a thousand gOpikAs have shown up. The rest have to wake up and come here, and that would be the sign of dawn of the day”.
+
+In response,
+
+**mikkuLLa piLLaigaLum** (all remaining gOpikAs of AyppAdi)
+
+“Everyone except you, have been going”
+
+“How come they did not call me”
+
+“Because there were too many people, they did not know that you were not present; they are all going fast as they missed krishNan”
+
+**pOvAn pOginRArai** (those who are going eagerly, and enjoying the journey)
+
+“The srIvaishNavAs who after their life here would go in ‘*archirAthi mArgam*‘; *akrUrar* going to krishNa (for taking him to kamsa), and the people who go on thiruvEnKata (thiruppathi) yAththirai (journey), like how they think that the going (journey) itself is the *prayOjanam* (destiny), these gOpikAs are also going to krishNan.
+
+“Where do I go if they all have already gone?”
+
+**pOgAmal kAththu ** (we stopped them from going (without you))
+
+all we had to tell all the gOpikAs was that You have not yet joined – they just stopped in their tracks (consistent with what they said in the 2^(nd) pAsuram: *sEyyAdhana seyyOm* – won’t do what our [purvAchAriAs](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/) have not done – will follow their ways), and they are waiting for you
+
+**unnaikkUvuvAn** (to call you)
+
+We stopped them, and to follow the norm, we came in front of your door and called you.
+
+**vandhu ninROm –** we came here, and we stood by your bed; like how *vibIshaNan* came and stood steadily in the sky (to see SrI rAmAn)
+
+“When so many gOpikAs are waiting ready to go, why did you come and stand in front of my house? You are Not ready to go Without me, but here I am, Not getting up from my bed or showing my face (not entertaining your idea of waking me up); are you not upset with me because of this?”
+
+They reply,
+
+**kOdhukalam udaiya pAvAi**
+
+kOdhukalam: *kudhUkalam* (motivated/joyful/bhakthi about krishNan)
+
+It is good for us to come to your house and go with You to see krishNan; you are one of his favorite gOpikAs, so if we are with krishNan when you are also beside Him, that would make our being with krishNan meaningful; we will also be in the good books of krishNan if He knows that we did not leave a devotee when going to Him;
+
+pAvAi – we do these to that gOpikA who understands and also has got her mind accepted to *pArathanthriyam* (subservience to perumAn).
+
+==\> AzhvAr: In this 3^(rd) pAsuram related to referring to gOpikA being woken up as AzhvAr – ANdAL saying ‘*kOdhukalam udaiya pAvai*‘ is referring to bhUdhaththAzhwAr. In his iraNdAm thiruvandhAdhi, bhUdhaththAzhvAr sang ‘*dhEvAdhi dhEvan enap paduvAn mun oru nAL mAvAi piLandha magan*‘, also ‘*endhan aLavanRAl yAnudaiya anbu*‘. In thiruvAimozhi 5-2-2, nammAzhvAr sang ‘ *mAdhavan bhUtham*‘ which too refers to *kOdhukalam*.
+
+**ezhundhirAi**
+
+Please give us the greatness that it is we who came and woke you up, and then you woke up because of that.
+
+Unlike that ‘*peNNin varuththam aRiyAdha*van \[nAchiAr thirumozhi 13-1\] (He who does not understand woman’s sadness), you who understand it, would you still be lying down?
+
+**“**What is it that we would do if I woke up?”
+
+**pAdip paRai kONdu**
+
+The wealth that we are going to get now (going to krishNan) is nothing like any other wealth that we got till now; earlier the elders had said no to krishNa and no to gOpikAs for meeting each other; we all had to hide within our minds and hearts our affection for krishNan, and were very careful and afraid to show it out; but now all the people themselves have given us permission and also have requested krishNan to help us in this nOnbu. This is like opening the dam from our hearts – we are so thrilled and we openly sing and praise about krishNan – there is no stopping;
+
+paRai – the instrument that is used as part of nOnbu – as far as the people are concerned; for us it is the krishNA anubhavam.
+
+**“**What would you sing about?”
+
+**mA vAi piLandhAnai**
+
+“We will sing about krishNan who split the mouth of asuran kEsi and saved us and saved Himself to give to us; the One who made Himself available to us to make fun of Him and to enjoy Him.
+
+**mallarai mAttiya**
+
+In mathurApuri He killed the two big fighters (wrestlers) for all the gOpikAs there to see and celebrate; we will also celebrate that here.
+
+Inner meaning: the two fighters – our kAmam (our wants of materialistic things) and krOdham (anger when we don’t get what we wanted). krishNan will help kill these two.
+
+krishNan cleverly moved away and let the two wrestlers fall against each other and die; srI rAmAnujar also would let the other sects argue against each other so that they would decide their own fate, and let the final winner come to him and lose; this is so that he would not have to waste too much time debating with each and every one).
+
+**dhEvAdhi dhEvanai**
+
+“He is the god for dhEvas, people, all beings, and non-beings; He went to mathurApuri and killed kuvalaiyApIda, chANUra mushitka, and got friends with the wealthy gOpikAs of mathurApuri – would He come and befriend us poor cowherd gOpikAs who cannot even tell the difference between their right and left hands?”
+
+**chenRu**
+
+We will go to Him; He should have come to us and saved us (as a perumAn), but we will go and show Him how our *viraham* (missing Him) has eaten our body; He will feel bad for us and He will bless us;
+
+chakravarthy thirumagan – only He went to all the sages, to mahArAjar (sukrIvan), and to vibIshanAzhvAn to bless them; in fact He felt bad that He did not go all the way to lankai to bless vibIhshanAzhvAn as they met only at the shore near thiruppullANi (dhivya dhEsam).
+
+krishNan too, only He went to *mAlAkArar* in mathurApuri; we as the *SaraNAgathAs* are His property – only the owner worries about and cares for the property; the property does not worry; when perumAn gets us, He the owner feels happy, the property does not; in our case, since we are given *gyAnam*, we would feel happy when/that perumAn is feeling happy.
+
+AzhvArs sent birds etc., as messengers to ask perumAn to come and see them; with a very high level of bhakthi towards perumAn they even did *Udal* (showing their being upset as part of being in love) with perumAn asking Him, the One who came to them, to go away.
+
+Given all this, ANdAL says, if We Go there to Him, He will be so thrilled. He would not reject us thinking that His *dhEvAdhi dhEvan*. (Also, our going there to Him is the first stage, which we all will be in for a long time; as bhakthi increases and we get the stage of a mature *SaraNAgathar*, we will be like this sleepy gOpikA saying that let perumAn come and bless me; crossing even that is the azhvArs’ stage).
+
+**nAm sEviththAl**
+
+“If we go to Him (out of turn), will He avoid seeing us?”
+
+“He would not (because of Him feeling bad for us). But if He did, we shall suffer like *bharathAzhvAn* did”.
+
+(bharathan begged SrI rAman to go back to *ayODhya* and become the king – but SrI rAman did not agree; rAman felt bad for a very long time that He did not agree to bharathan even when it is bharathan who **came** and saw Him).
+
+“He will be kind like how He was to the crow”
+
+(the crow – kAkAsuran did apachAram (mistake) by hurting sIthA pirAtti. SrI rAman wanted to kill him, but pirAtti made him do saraNAgathi and rAman calmed down and let him go – out of his kindness).
+
+He should bow His head for us because of His love for us, but if we did that to Him (*அத்தலை இத்தலையானால் /aththalai iththalai AnAl*) He would melt and accept us.
+
+**AvA enRu ArAindhu aruL**
+
+He would think “Aha! Aha! These gOpikAs live with the subservience that I would provide them mOksham, and so they have been waiting for me to go and meet them – it is my mistake that I let them come here to see me instead!” and He would be so kind to us and would feel so happy to see us, and would inquire (*ArAindhu*) about our well-being. So there is not anything wrong if we went to Him; only we have to hurry up. So please get up and quickly join us.
+
+(also read as – *AvA enRu ArAindhu aruLuvAn, kOdhukalam udaiya pAvai* ezhudhirAi).
+
+(That gOpikA also finally gets up and joins other gOpikAs; they go to the next house to wake up another gOpikA).
+
+In this pAsuram, ANdAL wakes up yet another gOpikA and explains to her that they stopped many of the gOpikAs and came to her house so that they would be happy to see her joining them for going to krishNan; and krishNan would be happy to understand their eagerness that they came to see him, instead of the norm of waiting for Him to come to them.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram: In this she is waking up a cow-herd girl who is very much liked by kaNNa and who is very proud because of that.
+
+*kIzh vAnam veLLenRu erumai siRu vIdu  
+  mEyvAn parandhana kAN mikkuLLa piLLaigaLum  
+pOvAn pOginRAraip pOgAmal kAththu unnaik  
+    kUvuvAn vandhu ninRom kOdhukalam udaiya  
+pAvAy ezhundhirAy pAdip paRai koNdu  
+  mAvAy piLandhAnai mallarai mAttiya  
+dhEvAdhi dhEvanaich chenRu nAm sEviththAl  
+  AvA enRu ArAindhu aruL ElOr embAvAy*
+
+Oh girl who is liked by krishNa! The sky in eastern direction is becoming lighter. The bullocks have been let out for a short time to graze outside and are roaming. We have come to the entrance of your house, stopping girls who are going for a bath considering it as the ultimate benefit. Wake up! If we go and worship kaNNa, who tore the mouth of the demon *kEsi*, who killed the wrestlers during the festival of bows conducted by *kamsa* and who is the leader of nithyasUris, he will analyse our shortcomings and bless us speedily.
+</details>
 </details>
 </details>
 
@@ -15245,6 +19324,162 @@ is connected to Thirumazhisai in this sampradhAyam. Srimath PeriyANDavan describ
 पन्दम् विऴावॊऴुगुम् कुरुगूर् वन्द पण्णवऩे।  
 -----------------------
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thU maNi mAdaththu – In the house with naturally good ornamental stones embedded in them  
+viLakku eriya – with sacred lamps glowing  
+chuRRum – in all the places,  
+dhUpam kamazha – and with scented smoke spreading around,  
+mAmAn magaLE – O daughter of (my) uncle  
+kaN vaLarum – who is sleeping  
+thuyil aNai mEl – on the bed (that makes one who lies down on it to sleep),  
+thiRavAi – please do open  
+maNik kadhavam thAL – the bolt of the door that is made of ornamental stones;  
+mAmIr – O aunt!  
+avaLai ezhuppIrO – please wake her up;  
+un magaL thAn – is your daughter  
+UmaiyO – dumb so cannot speak?  
+anRi – or,  
+sevidO – deaf so cannot hear?  
+ananthalO – (or) just sleeping (due to tiredness)?  
+Emap pattALO – (or) is she being restricted/prevented (to come out)  
+perum thuyil mandhirap pattALO – (or) under control of a spell that makes her sleep for a long time?  
+mAmAyan – He who possesses unfathomable abilities  
+mAdhavan – nAthan (husband) of lakshmI  
+vaikunthan enRu enRu – srI vaikunta nAthan, and similar and more  
+nAmam palavum navinRu – we chanted several of such divine names; (still your daughter is not waking up!?)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**thUmaNi mAdhaththu**
+
+Using the jewels which did not have any flaw to begin with, which did not have to go through the process of removal of flaws; like the difference between a samsAri who removed that samsAram and got mukthi, and those nithya sUris (like vishvaksEnar, garudAzhvAn) who did not have the smell of samsAram to begin with; The palace/room embedded with such flawless jewels;  (krishNan would use the flawless jewels for pirAtti’s palaces, and for decorating other places He would keep the ones that had had flaws and then were cleaned; it implies here that the gOpikA sleeping is also a favorite of krishNan).
+
+They are praising the house of this devotee; kUrathAzhvAn said, “if one thinks great of other srIvaishnavas’ houses, that would help us go in the right path (to our destiny) .
+
+**chuRRum viLakku eriya**
+
+She has lit lamps in all the places where krishNan would walk with her holding her hands;
+
+eriya – while the lamps (and our hearts) are not lighted (because of separation from krishNan), here she is, sleeping surrounded by auspicious lamps.
+
+**thUbam kamazha**
+
+With wonderful fragrance (which is soft and does not irritate the eyes) also surrounding her. While we are not able to enjoy any good fragrance (due to separation), how is it that you are able to relax with all these around you?
+
+**thuyil aNai mEl kaN vaLarum**
+
+While our beds feel like heated surface for us, you are feeling so comfortable sleeping in your bed as if krishNan is with you; like iLaiya perumAL (lakshmaNan in forest) we are not sleeping, and you are sleeping so nicely;
+
+When it is krishNan who has to come and rescue us, why are these gOpikAs getting anxiety – was the state of mind of the gOpikA inside; when krishNan is the *purushArththam* (upEyam / goal / one to reach) why is she being lazy lying in the bed – was the stance of the gOpikAs outside.
+
+kaN vaLarum – they are using gentle/sophisticated words to say that she is sleeping; that is the respectful way to address those who are involved in bhagavath vishayam;  when *nambiyERu-thiru-udaiyAr-dhAsar* left for paramapadham, nanjIyar said we should use appropriate phrases about this depending on how they lived – in case of those who were deeply involved in bhagavath-kainkaryam, we should say ‘reached thiruvadi’; for those who were focused on bhAgavatha-kainkaryam, we should say ‘ascended to thiru-nAdu’; in case of those who were focused on AchArya-kainkaryam, we should say ‘reached AchAryan thiruvadi’.
+
+**mAmAn magaLE**
+
+ANdAL wishes to have the gOpikAs of thiruvAyppAdi as Her relatives (**translator’s note**: *srIvaishnavargaLaik kaNdAl bandhukkaLai kaNdAR pOlEyum* – srIvachana bhushaNam. *ஸ்ரீவைஷ்ணவர்களைக் கண்டால் பந்துக்களைக் கண்டாற் போலேயும்* – ஸ்ரீவசநபூஷணம்); ANdAL a small brahmin girl in srIvillipuththUr is calling the cowherd girl who lived in the north in thiruvAyppAdi and that too in a different yugam several tens of thousands of years ago; being included in the group of bhAgavathAs who played and lived with krishNan is how She wants to be.
+
+==\> AzhvAr: By mAmAn magaLE, ANdAL is referring to thirumazhisai AzhvAr. Similar to “*thUmaNi mAdaththuch chuRRum viLakku eriya*“, thirumazhisai AzhvAr in his nAnmugan thiruvandhAdhi says “*en madhikku viNNellAm uNdO vilai*“, “*gyAnamAgi gyAyiRAgi*“. thirumazhisai AzhwAr had sung “*mAdhavanai*“, and “*vaikunthach chelavanAr*“, and ANdAL also similarly “*mAmAyan, mAdhavan, vaikunthan*” in this pAsuram.
+
+The gOpikA from inside says “You open the door yourselves and enter my house”.
+
+**maNik kadhavam thAL thiravAi**
+
+“The gem crystals are so bright that we cannot see the lock of the door. So you get up and open the door”
+
+(Only AchAryan can open and bring out our gyAnam; we go to perumAn through the AchAryan only)
+
+The gOpikA’s mother who is also sitting inside asks her daughter “why are you being quiet when they are calling you for this long?”
+
+**mAmIr! avaLai ezhuppIrO!**
+
+Hearing this, the gOpikAs ask from outside, “mAmIr! (dear aunt!) would you please wake her up?”
+
+srIvaishNavan looks to serve not only perumAn, not only His devotees, but also devotees of devotees. ANdAL is calling the gOpikA’s mother as mAmi to gain relationship not only with the gOpikA but also with her mother.
+
+On the other hand, her mother might have felt bad for being addressed as mAmi – she would have like to be addressed as an adiyAr (devotee) – this is similar to the following from aithIhyam:  thirumangai AzhvAr in ‘*kaLvan kol*‘ pAsuram where he is in nAyikA bhAvam (considering himself as girl-lover of emperumAn), leaves her mother and goes off with emperumAn; so her mother cries out that her daughter (AzhvAr) left her considering her relationship as a mother only and not as His devotee. So she preferred not the relationship name but being referred to as a devotee. So kUraththAzhvan‘s wife ANdAL used to refer to thirumangai AzhvAr as ‘*vettimaiyar*‘ (one who talks rough); and she would refer to emperumAnAr as ‘kOyil aNNar’ (which is related to 100 thadA akkAra adisil that emperumAnAr presented to thirumAlirunchOlai azhagar based on the wish of srIvilliputhUr ANdAL, and when she came out of archai to thank emperumAnAr for that, she called emperumAnAr as kOyil aNNar (brother from srIrangam)). So when kUraththAzhvAn‘s wife ANdAL referred to emperumAnAr as kovil aNNar, emperumAnAr felt sad and said, “Am I not a devotee? You are calling me with a relationship name of ‘aNNar’, because of which periyAzhvAr‘s daugther also might forget about me in the name of relationship.
+
+The gOpikA is still not getting up, so..
+
+**un magaL thAn UmaiyO?**
+
+Is your daughter dumb that she cannot respond to our requests? Is krishNan keeping her busy?
+
+**anRich chevidO?**
+
+a dumb could at least hear us and come open the door, so, is it that she did not even hear us as she could be a deaf?
+
+**ananthalO?**
+
+or did she play with krishNan for a long time and got tired and only now she lied down on her bed?
+
+==\> (Above three relate to asking whether she is not getting ready for vAk, mAnasa, and kAyika kainkaryams).
+
+**Emap perum thuyil mandhirap pattALO?**
+
+did some one (you) put protection for her to not be able to go out?
+
+Or did perumAn put some spell (manthram) powder (சொக்குப் பொடி) on her to get her to go behind him?
+
+“This is not working. Please say some thiru nAmams to wake her up” says the mother.
+
+“We say a lot of thiru nAmams”
+
+“Good, what are those thiru nAmams?”
+
+“They are..”
+
+**mAmAyan**
+
+With His surprising sEshtithams (activities/mischief) He got all the innocent gOpikAs of thiruvAyppAdi for Himself
+
+**mAdhavan**
+
+The husband of pirAtti, to show His kindness/to-not-look-at-our-mistakes, is here in AyppAdi.  He might have done gurukulam (school) to learn these qualities from thAyar.
+
+When pirAtti is around, perumAn is even more kind to us; chakravarthy thirumagan did not kill anyone when pirAtti was near Him.
+
+**vaikunthan**
+
+The creator of all the worlds; with the place (vaikuntam) fit for such a perumAn; not only gOpikAs, all the men also wish to be subservient to Him.
+
+vaikunthan mAdhavan mAmAyan: A perumAn with such greatness has made him easily available to you dear mAmAn magaLE!
+
+vaikunthan mAmAyan mAdhavan: With the names announcing His greatness, the names announcing his kindness/simplicity, and between the two the one who stole the hearts of the cowherd gOpikAs
+
+**enRu enRu nAmam palavum navinRu (in these ways, reciting so many of His names)**
+
+mAmAyan enRu, mAdhavan enRu, vaikunthan enRu – Covering the range of three sahasra nAmams (1000 names of Him).
+
+Also read as: nAmam palavum navinRu, mAmIr avaLai ezhuppIrO! (saying so many names of perumAn would you please wake her up, dear aunt).
+
+Or, nAmam palavum navinrOm (we said so many nAmams of perumAn), still she is not getting up, mAmIr could you please wake her up!
+
+——–
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram: Here, she wakes up a cow herd girl who is with the firm belief that emperumAn himself is the means \[to attain him\] and who is enjoying various charming things with emperumAn. This girl is like sIthAppirAtti who told hanumAn “SrI rAma himself will come and save me”.
+
+*thUmaNi mAdaththuch chuRRum viLakkeriya  
+  dhUpam kamazhath thuyil aNai mEl kaN vaLarum  
+mAmAn magaLE maNikkadhavam thAL thiRavAy  
+   mAmIr avaLai ezhuppIrO? un magaLdhAn  
+UmaiyO anRich chevidO anandhalO?  
+  Emap perundhuyil mandhirappattALO?  
+mAmAyan mAdhavan vaigundhan enRu enRu  
+  nAmam palavum navinRu ElOr embAvAy*
+
+Oh the daughter of my maternal uncle who is sleeping on a comfortable bed inside a mansion which is studded with faultless gems, with auspicious lamps shining and fragrant smoke wafting gently! Remove the latches of the carbuncle doors. Oh mAmi (wife of maternal uncle)! Wake up your daughter. Is your daughter dumb? Or is she deaf? Or, is she tired? Has she been kept under protection? Has she been tied down with any spell, to sleep for a long time? We have recited several divine names of emperumAn such as *mAmAyan* (one who has amazing activities), *mAdhavan* (consort of SrI mahAlakshmi), *vaigundhan* (SrI vaikuNtanAthan) etc. Still, she hasn’t woken up!
+</details>
+</details>
 </details>
 
 ### १० निद्रास्पर्धा - नोऱ्ऱु स्वर्गम्
@@ -16283,6 +20518,152 @@ ThuLasi was born during the time of the churning of the milky ocean (amrutha Mat
 तेऱ्‌ऱमाय् - पॆयरुक्कु एऱ्‌प इरामल् तेऱि वन्दु।  
 शुभम् ।  
 * परिवादे दशवदनः पररन्ध्र निरीक्षणे सहस्राक्षः । सद्वृत्त वित्त हरणे बाहु सहस्रार्जुन पिशुनः ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nORRu – (you) did nOnbu  
+suvarggam puguginRa – (and now) enjoying the heaven without any break,  
+ammanAi -dear!  
+vAsal thiRavAdhAr – you are not opening the door  
+mARRamum thArArO – would you not answer us at least?  
+nARRaththuzhAi mudi – One who is wearing fragrant thiruththuzhAy  
+nArAyaNan – one having the unparalleled name of nArAyaNan  
+nammAl pORRap paRai tharum – one who is sung pallANdu by us; one who gives us our goal that is doing kainkaryam  
+puNNiyanAl – by (such) emperumAn who is *dharmam*,  
+kumbakaraNanum – that kumbakaraNan  
+paNdu oru nAL – once upon a time  
+kURRaththin vAi vIzhndha – fell on yama’s way  
+unakkE thORRu – (did he) lose to you  
+thandhAnO – (and) went away giving you  
+perum thuyil thAn – (his) big sleepiness?  
+ARRa ananthal udaiyAy – you who is having a nice sleep!  
+arum kalamE – you who is like a rare jewel  
+thERRamAi vandhu thiRa – get yourself together, and open (the door)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**nORRu suvarggam puguginra ammanAi!**
+
+Since this gOpikA did not wake up even after dawn, they are being sarcastic saying ‘This is nice, you wanted to do nOnbu and be happy’; also means that this gOpikA has already achieved the benefits of nOnbu so she is in the position of not having to do nOnbu.
+
+This gOpikA has understood that He is the means (upAyam), so she is thinking she does not have to do anything from her side, so she is just sleeping; if one understands His nature of protecting us, then one doesn’t have to do anything to gain His protection; so too if one understands one’s *sEshathvam* (servitude/secondary nature to emperumAn);
+
+Is this not the nature of those gOpikas who are trying to wake her up? (How come they are not just sleeping too?) – since they are having the anxiety of getting their goal, it is making some of them not stay put in their place, so they want to hurry and get to krishNan. For us who are having *sidhdhOpAya* nishtai (that He would come to us and accept us) too there are karma, gyAna, bhakthi – for us the karmam would be about doing kainkaryam;  our gyAnam would be about understanding of our svarUpam (nature/relationship with emperumAn), bhakthi would be about interest/eagerness about the destiny that is emperumAn.
+
+nORRu – you who said that we will all go together early in the morning, will do nOnbu together, will get krishNa anubhavam together is now sleeping even after the day has progressed; you are enjoying your early morning as if you have already done the nOnbu and gained perumAn.
+
+suvarggam – pleasure/enjoyment;  suvarggam puguginRa – continuously enjoying the pleasure (krishNan). (It does not refer to the lowly 3rd world sorggam (suva: ))
+
+ammanAi – you are still sleeping, like you have to save us and we have to be saved by you.
+
+The gOpikA inside did not move, thinking how come you are calling me ammanAi, when I am a devotee of you all; she is happy to be just hearing their voices;
+
+The gOpikAs outside are thinking good about the one inside, that she is having krishNa anubhavam and so she is keeping quiet.
+
+The gOpikA inside is so happy to receive athithi that she is not able to speak. (athithi – guest – srivaishnavAs who visit our house without looking for a thithi – good day/time)
+
+The ones outside tell her to speak because they are afraid that bhagavAn might misunderstand the sleeping gOpikA to have done bhAgavatha apachAram by keeping quiet to bhAgavathas.
+
+==\> AzhvAr: ammanAi refers to kulasEkarAzhvAr. In his perumAL thirumozhi, he said “*vaNdu kiNdu naRum thuzhAi mAlai uRRavaraip perum thiru mArvanai*” and ANdAL here says “*nARRath thuzhAi mudi nArAyaNan*“; he is going ranga yAthrai (after doing samAsrayaNam), and so ANdAL is calling him ‘*nORRu, suvarggam puguginra ammanAi*“.
+
+**mARRamum thArArO vAsal thiRavAdhAr** (you have not opened the door, would you not reply even?)
+
+They are saying this as they are not able to tolerate her silence; if the door is closed, should the mouth also be closed?  Can you not reply to the relatives even if you are having a lot of wealth? Inside your house you have given yourself to kaNNan, but can you not even give your talking to us? He is not letting you get up but can you not at least say a few words to us? While looking at Him, can you not lend your ears to us? You may not want to give your krishNan, can you not give us yourself (for going to the nOnbu)?
+
+The gOpikA replies, “You are blaming me that I am keeping kaNNan here. Do you think He is here?”
+
+**nARRa thuzhAi mudi
+
+“**You may try to hide Him and He may keep quiet too, but it is not possible like how you cannot hide the fragrance of sandalwood.”
+
+“If He hugs me just once, His fragrance will be with me even after bathing nine times; I came to bed after meeting you all, and you all came to my door last evening itself to wake me up. With so many of you standing there, and with elders’ protection of the house, would He have been able to enter this house?”
+
+**nArAyaNan**
+
+“Does HE need the doors or entrance to enter your house, like we do? Is He not present everywhere? If He is with you in your house, it is difficult for Him to only leave your place (not difficult to enter)”. He is nArAyaNan.
+
+He won’t leave even those who don’t show their affection to Him, will He leave you who is in love with Him?
+
+**nARRath thuzhAi mudi nArayaNan** – He is wearing the thuzhAi garland to save all the people who want Him.
+
+“If I don’t open my mouth they would say that I am not talking. If I said anything they would say I am giving answer to everything” – thinking so, she kept quiet lying in her bed as if sleeping.
+
+**nammAl**
+
+He is such that even we raw cowherd girls could go and surrender to Him, He is so noble and simple.
+
+**pORRa**
+
+These cowherd girls’ surrender is not upAyam (means), it is done only because of their interest in surrendering to Him; as we are born like the way we are, He is also born so,  so that He is praised
+
+**paRai tharum puNNiyanAl**
+
+He gives us mOksham
+
+He is the means and the destiny (both upAyam and upEyam; purushArtham); we enjoy praising Him.
+
+Praise as we are His friends too.
+
+By that perumaN,
+
+**pandu oru nAL** (once upon a time,)
+
+Once upon a time there was someone who kept sleeping; we had only heard about that day, but today we are seeing that here.
+
+**kURRaththin vAi vIzhndha**
+
+Who because of doing wrong in front of perumAL fell and died like an insect falling into the lamp; like drowning in a lake created for drinking water;
+
+**kumbakaraNanum**
+
+Has even that kumbakaruNan, who is the leader of sleeping, lost in a sleeping match with you and went away after giving you his sleep also (that is, along with the mistakes)? His – sleep; Yours – Big sleep (perum thuyil); He – separated one woman (due to his association with rAvaNan); You – separating all the gOpikAs of this place from you and sleeping in your bed; he slept for 6 months and was awake once in 6 months – you are sleeping till from the creation time (they are saying like this because even one second away from kaNNan feels like a very long time for them).
+
+“They are comparing adiyEn with that person who did asahya apachAram (doing wrong even without reason)” – thinking so, the gOpikA inside wants to show them that she should not be compared to him and that she is getting up quickly, so she says “krishNa, krishNa”.
+
+‘kumbarkaraNan’ indicates thamO guNam (other two being sathva gunam (serenity/tranquility) and rajO guNam (action/anger));  thamo guNam is laziness. (You are with a lot of sathva guNam – even without having the thamO guNam you are sleeping so much; seeing this, kumbakaraNan accepted defeat and gave his sleeping power to you)
+
+**ARRa ananthal udaiyAy**
+
+“Would we be able to see you getting up, so that we can live happily?”
+
+Do we need to see Him wake up? We would be happy to do thiruppaLLiyezhuchi to you.
+
+**arumgalamE**
+
+As she got up quickly, they felt that she is the central jewel for them.
+
+“You are the rare jewel that we can get”. \[ like emperumAnAr\] . (they are happy that if she gets ready, kaNNan also will come and celebrate all their presence).
+
+Listening to this she tried to walk hurriedly, so
+
+**thERRamAi vandhu thiRa** (carefully come and open the door)
+
+Walk carefully without tripping over the steps or other bumps; keep in mind, we are all assembled here including those who can scold you, so don’t come as is from the bed, but get yourself composed and then come join us.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram: In this ANdAL wakes up a cow herd girl who is dear to kaNNa. She is of the firm belief that emperumAn is the means to attain him and is firmly engaged in that, due to which she is much liked by emperumAn.
+
+*nORRuch chuvarkkam puguginRa ammanAy  
+  mARRamum thArArO vAsal thiRavAdhAr  
+nARRath thuzhAy mudi nArAyaNan nammAl  
+  pORRap paRai tharum puNNiyanAl paNdu oru nAL  
+kURRaththin vAy vIzhndha kumbakaruNanum  
+ thORRum unakkE perum thuyuil thAn thandhAnO?  
+ARRa anandhal udaiyAy arum kalamE  
+  thERRamAy vandhu thiRa ElOr embAvAy*
+
+Oh the girl who has observed penances to continuously enjoy heaven! Though the door has not been opened, will they (those who are inside) not, at the least, utter a word from inside? Did kumbhakarNa, in an earlier time, who fell into the mouth of yama because of emperumAn, who has the divine name of nArAyana, who is praised by us to live for a long time and who grants us service, lose to you and hand over his quality of sleeping for a long time, to you? Oh one who has a beautiful sleep! Oh one who is like a rare ornament! Clear up \[from your sleep\] and open the door.
+</details>
 </details>
 </details>
 
@@ -17344,6 +21725,190 @@ II. नारायणऩ् ऎऩुम् पतत्तै 'पहुव्
 तीदाम् पालिवै यऩैत्तुम् परुगाप् पाले।  
 * प्रलयसमयसुप्तं स्वं शरीरैकदेशं वरद चिदचिदाख्यं स्वेच्छया विस्तृणानः ।  
 खचितमिव कलापं चित्रमातच्य धून्वन् अनुशिखिनि शिखीव क्रीडसि श्रीसमक्षम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+gaNangaL pala kaRandhu – draws milk from several groups  
+kanRu (kaRRu) kaRavai – of young cows, and  
+chenRu – goes to the enemies’ places  
+cheruch cheyyum – and fights with them  
+cheRRAr thiral azhiya – such that the strength of enemies get destroyed  
+kuRRam onRillAdha – (but) not having faults like hitting an enemy who is showing his back while running away, etc.,  
+kOvalar tham – O (sister) of (such) gOpAlars  
+poRkodiyE – who looks like a slim (and beautiful) vine made of gold  
+puRRu aravu algul – and having the back curved like the shape of head of a snake living in its hole  
+puna mayilE – and like the peacock living in its place  
+pOdharAi – please get up and come here;  
+chuRRaththuth thOzhimAr ellArum – all of your friends who are relatives  
+vandhu – have come (together)  
+nin muRRam pugundhu – into your thirumAligai’s verandah  
+mugil vaNNan pEr pAda – to sing the names of kaNNan who is of the color of dark blue clouds  
+selvappeNdAtti nI – you who is all the treasure (for us)  
+chiRRAdhE pEsAdhE – not moving, and not talking  
+uRangum poruL eRRukku – what could be there to sleep?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**kaRRu kaRavai**
+
+Cows that are looking young like calves – because they grow young with the fond touch of krishNan;
+
+**gaNangaL pala**
+
+gaNam -\> crowd/bunch; pala-\> many
+
+It is not possible to count the cows in a bunch, and cannot count the number of such groups as well; there are so many cows, even higher than the number of stars in the sky, the number of grains in the beach; the number of pApams in an individual; similar to how there is no count for jIvathamAs.
+
+**kaRandhu**
+
+Like how one sarvESvaran is determining and controlling the actions of all the jIvAthmAs, one cowherd boy is able to follow his varnAsramam and get all the milk from all these countless cows; the cows, because of the wealth of kaNNan’s touch, are so full of milk that the cowherd boy milks the cows fully to reduce the tension in their teats;
+
+gaNangaL pala kaRandhu – AchAryan giving gyAnam to lots of groups of sishyas.
+
+**cheRRAr**
+
+enemies of such cowherd boys – those who are trying to create problems to krishNan (that is kamsan, et al) \[but krishNan would say that He does not have any enemies; only those who are enemies to his bhakthAs are His enemies\]
+
+svApadhESam: those who are upAyantharaparar (using some other means to reach their goal, e.g., gyAna yOgam etc.,) and upEyAntharaparar (asking for some other benefits/goals)
+
+**thiRal azhiya**
+
+kamsan and his group, who think that even dhEvas are not equal to them, cannot intimidate these AyppAdi men and so their ego is killed.
+
+svApadhEsam: thiRal – trying to put in their own efforts (and the accompanying ahankAram) to achieve their goal of reaching Him or other benefits; azhiya – for that attitude to be destroyed
+
+**chenRu seruch cheyyum**
+
+AyppAdi men cannot wait for the enemies to come to them and then fight, so they would go to the enemies’ places, even if they have to cross the river, and fight with them to save kaNNan; equal in valor to chakravarthy thirumagan who went to the enemy’s place to fight him.
+
+mathurA was very close to thiruvAyppAdi. How come vasudhEvar thought it was a safe place for kaNNan? It is because kamsan is scared of the thiruvAyppAdi gOpars. He Never entered that place. That is why he sent his asura servants instead of going there by himself – that too he told them to go in other forms (மாறு வேஷம்). And krishNan said do we need these great gOpars to kill kamsan? Just the lowly me the cowherd boy (கடையனான இடையன்) is enough.  At the end too, kamsan sent akrUrar to bring kaNNan.  krishnan *chenRu* (went and) killed kamsan. He killed him so that he would not commit more pApams.
+
+svApadhESam: the ones who keep Him as their means, would do vijaya yAthrai themselves (to correct other people who use other means)
+
+**kuRRam onRillAdha**
+
+thiruvAyppAdi gOpars who would not be idle if they see anyone coming to fight; and would fight without breaking the rules, (when the enemy loses his weapon, they wait for him to gather one, and would not attack when he does not have a weapon to fight back) – *inRu pOi nALai vArAi* – said chakravarthy thirumagan.
+
+Because they have surrendered to kaNNan, even if someone complains to kaNNan about something that they did, He would say, “Whatever they did was right”.
+
+**kOvalar tham poRkodiyE**
+
+Hey the (sleeping) girl,
+
+kOvalar tham – the most favorite of this whole thiruvAyppAdi,
+
+poRkodi – who has fully given her livelihood and well-being in her husband’s hands; jIvAthmAs who have fully given their livelihood and well-being in the hands of perumAn; like the vines that fully depend on their support; *por kodi* – soundharyam – samudhAya sObhai – overall beauty; and lAvaNyam – avayava sObhai – beauty of specific parts.
+
+poRkodi – hEma, lathA
+
+poRkodi – possessing gyAna vairAkyam (small waist)
+
+==\> AzhvAr – In this pAsuram, ‘kOvalar thum por kodiyE’ refers to periyAzhvAr. In periyAzhvAr thirumozhi he sang, ‘*vittu chiththan manaththE kOil kONda kOvalanai kOzhunguLir mugil vaNNanai*‘, and ANdAL in this pAsuram is singing along those lines, ‘*mugil vaNNan pEr pAda*‘, and he was also fond of the the kOvalar (gOpars/gOpikAs) as he sang many including ‘*kaNNan kEsavan nambi piRandhinil*‘.
+
+**puRRu aravu-algul**
+
+You who is slim and elegant like a snake entering its den; her beauty makes women to wish to be men (like dhraupathi’s girl friends); similar to how His beauty makes men wish to wear women’s clothes (rishis upon seeing rAman); This is consistent with how srIvaishNavas should be interested in the wellness of AchAryan’s (and srIvaishNavas’) thirumEni (divine body).  vAzhi thirunAmams describe the thirumEni too; thirukOshtiyUr nambi thinks of ALavandhAr‘s back (that is like turtle’s back) as his savior; pinbazhagiya perumAL jIyar ate medicines so that he could be in this world to see the thirumuka maNdalam (divine face) of his AchAryan nampiLLai having water drops in it, as he regularly did every morning after his AchAryan took bath in the river.
+
+svApadhEsam ==\> algul – para bhakthi
+
+**puna mayilE**
+
+like how the peacock in its home showing its beautiful tail feathers would attract the other, you have a beautiful hair that is attractive to kaNNan and all the gOpikAs too.
+
+about parama bhakthi
+
+**pOdharAi**
+
+you don’t have to help us be with kaNNan, at least, just for our benefit walk a few steps; we want to walk behind you and see your beautiful walk; please go with us for our full satisfaction; like how it was beautiful to see rAman going to the forest (*sObhayan dhaNdakAraNyam*).
+
+“Are all of you ready? Are you all here?”
+
+**suRRaththuth thOzhimAr ellArum**
+
+All the girls are her friends; all the people are her relatives; all her people are like her, doing kainkaryam for the sake of doing it (not expecting anything in return / not doing for any other reason).
+
+**ellArum vandhu**
+
+They are all here – they go to sleep everyday thinking that they live for your well-being and your relationship.
+
+**nin muRRam pugundhu**
+
+nin muRRam – The verandah(?) of your house is the favorite place for kaNNan to come and play; whenever He knows that all of us are going here to play, He wants to join us immediately so that He can be here; He would come stand here and look at us with His happy and naughty smile;
+
+When this place is kaNNan’s favorite, it goes without saying that it is our favorite too. (*muRRam pugundhu muRuval seithu nInRIr* (periya thirumozhi 10-8-5); *muRRaththUdu pugundhu ninmugam kAtti* *pun muRuval seydhu* (nAchiAr thirumozhi 2-9)).
+
+vAlmIki writes ‘vibIshaNan ‘came to rAman’ instead of using the phrase ‘went from lankA’. It was the native place to be for vibIshaNan; your muRRam is the native place to be for us, say the gOpikAs.
+
+“What are you going to do entering this place in my house?”
+
+**mugil vaNNan pEr pAda**
+
+We will sing his nAmams thinking about His beauty and kindness which you love of Him.
+
+**chiRRAdhE pEsAdhE ** (you are not moving about or talking)
+
+The girl inside was keeping quiet reminiscing the beauty of ‘mugil vaNNan’ (kaNNan who is dark like the rain clouds).
+
+chiRRAdhE – Not moving about to indicate that you have woken up; her mischief and words are the food for the eyes and ears of these girls who are so fond of her. They are feeling sad because of not getting these.
+
+**selvap peNdAtti nI**
+
+You are a girl with pArathanthriyam (subservient to perumAn), being with you is the wealth for us.
+
+You are fully in krishNa anubhavam, don’t we have to get that anubhavam?
+
+“I am also missing kaNNan; am I enjoying here with krishNan?”
+
+If not, then:
+
+**eRRukku uRangum poruL?**
+
+Is there any use in lying down in your bed and not joining all of us?
+
+Why are you delaying, without looking at our wishes, without looking at our anxiety, and without realizing the benefit of enjoying kaNNan?
+
+In this pAsuram ANdAL is waking up a gOpikA whose brother is duty-bound in getting the milk from all the cows, and this gOpikA was thinking that perumAn should come and see her as that is His nature. The gOpikAs outside are desperate to go see Him, and since they want to go with her, they wake her up.  In this pAsuram it says that if one does the activities following their varNAsrama dharmam with the thought of doing it as a kainkaryam (instead of as a means), then there is no kuRRam (fault).
+
+**Additional details relating this pAsuram to mudhal AzhvArs**:
+
+kaRRuk kaRavai gaNangaL pala – mudhal AzhvArs gave lots of pAsurams made of small veNbAs (as named in thamizh grammar).
+
+chenRu cheruch cheyyum – they roamed around as yOgis;
+
+kOvalar – who reached (thiru)kOvalur – mudhal AzhvArs.  kuRRam onRillAdha – without any defects – mudhal AzhvArs were born not from a womb; Of the three, poRkodi is bhUdhathAzhwAr – ‘*kOl thEdi Odum kodi … mAl thEdi Odum manam*‘. For him the chuRRaththu thOzhimAr – related friends – poigai AzhwAr, and pEyAzhwAr (other Azhwars are friends);  algul – small waist – indicates vairAkyam;  gyAnam -\> poigai AzhvAr; vairAkyam -\> bhUdhaththAzhwAr; bhakthi -\> pEyAzhvAr;
+
+mugil vaNNan – this phrase was first used by bhUdhathAzhvAr;
+
+chiRRAdhE pEsAdhE – bhUdhaththAzhvAr – did not cry out or complain in his pAsurams (unlike poigai AzhwAr and pEi AzhwAr)
+
+selvap peNdAtti (dear wife) – bhUdhathAzvar was born in the same flower as thAyAr did;
+
+**This pAsuram is said to fit kUraththAzhvAn as well. If anyone knows how, please provide in comments.**
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram: In this she wakes up a cow-herd girl who is very much liked in brindhAvanam, like kaNNa. In this pAsuram, the importance of following *varNASrama dharma* (following the rules of one’s class and stage in one’s life) has been shown.
+
+*kaRRuk kaRavaik kaNangaL pala kaRandhu  
+  seRRAr thiRal azhiyach chenRu seruch cheyyum  
+kuRRam onRu illAdha kOvalar tham poRkodiyE  
+  puRRaravu algul punamayilE pOdharAy  
+suRRaththuth thOzhimAr ellArum vandhu nin  
+  muRRam pugundhu mugil vaNNan pEr pAda  
+siRRAdhE pEsAdhE selvap peNdAtti nI  
+  eRRukku uRangum poruL ElOr embAvAy*
+
+Oh the one who is like a golden creeper, born in the clan of herdsmen, who milk many clusters of youthful cows, who reach the dens of enemies and destroy their strengths and who are faultless! One who is having a waist similar to the spread hood of a snake which is in its nest, and who is like a peacock in its habitation! Come outside. Though all of us, your friends, who are like your relatives, have come to the courtyard of your mansion and are reciting the divine names of emperumAn kaNNa who has the complexion of a bluish cloud, why are you, who are fit for our affection, still sleeping without stirring or speaking?
+</details>
 </details>
 </details>
 
@@ -18604,6 +23169,180 @@ Mother MahAlakshmi thinks about Her young children (chEthanams) and She has nirv
 श्रीविष्णुतत्त्वे - * चक्रादिधारणं पुंसां परसंबन्धवेदनम् । पतिव्रतानिमित्तं हि वलयादिविभूषणम् ॥  
 श्रीहरिवंशे - * चक्रांकिताः प्रवेष्टव्याः यावदागमनं मम । नामुद्रिताः प्रवेष्टव्याः यावदागमनं मम ॥
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iLam kaRRu erumai – buffaloes having young ones  
+kanaiththu – are making desperate calls (because no one is there to draw out the milk)  
+kanRukku irangi – and being kind to (its) little ones  
+ninaiththu – they think of the little ones,  
+mulai vazhiyE ninRu pAl sOra – (and because of such deep thinking , they automatically) pour out milk continuously from their nipples  
+illam nanaiththu – making the whole house wet (with milk)  
+sERu Akkum – and (due to mixing up) become slushy;  
+naRchelvan – (gOpan of such a buffalo; that gOpan is having – ) the best wealth that is krishNa-kainkaryam  
+thangAi – (and you are) his sister!  
+nin vAsal kadai paRRi – (we are) holding the entrance beam of your (house)  
+thalai pani vIzha – and the mist/snow is falling on our head;  
+pAdavum – even though (we) sang about  
+manaththukku iniyAnai – srI rAma pirAn who is sweet to our hearts  
+sinaththinAl cheRRa – who killed (rAvaNan) due to anger (that he separated pirAtti)  
+then ilangaik kOmAnai – (that is) rAvaNan the wealthy king of lankai,  
+nI vAi thiRavAi – you are not opening your mouth and talking;  
+iniththAn – at least now  
+ezhundhirAi – please get up;  
+Idhu enna pEr uRakkam – what is this great sleep?  
+anaiththu illaththArum – all the people (of AyppAdi)  
+aRindhu – have known (about your big sleep).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**kanaiththu**
+
+(Since the gOpan has gone to krishNan), the buffalo, without getting milked, is finding it hard on its nipples and is crying out.
+
+(perumAn with so much of love towards us is not able to wait to help us.)
+
+**iLam kaRRu erumai**
+
+the baby of this young buffalo is not able to drink milk by itself
+
+(samsAris are not able to fully recognize perumAn‘s love.)
+
+**kanRukku irangi**
+
+while its nipples are hurting, the cow is affectionately worrying about the state of its child.
+
+(perumAn is worried about our gyAnam, bhakthi, saraNAgathi so that we would reach Him in srI vaikuNtam.)
+
+chakravarthy thirumagan could not tolerate rAvaNan hurting thiruvadi (hanuman). krishNan could not tolerate the suffering of dhraupathi. vaikuNta nAthan could not tolerate the state of all jIvathmAs looking like achith during praLayam, so He gave gyAnam and equipment (body).
+
+The gOpikAs are saying, “Like how the buffalo would suffer if the cowherd boy (kOvalan) does not get the milk out, we suffer because of your delay”.
+
+**ninaiththu mulai vazhiyE**
+
+just by looking at its calf, the mother is thinking that it is trying to drink the milk, so it is pouring out milk, even without the cowherd boy using his hands;
+
+**ninRu pAl sOra**
+
+Like the falls in thiruvEnkatam, this buffalo is continuously pouring out milk keeping its child in mind.
+
+Why is this gOpan not milking the buffalo? He is going along with krishNan and lending his shoulder for krishNan to lean on. iLaiya perumAL too went along with chakravarthy thirumagan and did not worry about his kshathriya duties. These duties are enemies for their destiny.
+
+**nanaiththu illam sERu Akkum**
+
+Because of excessive milk pouring out, it flooded the floor in the house, and it mixed with other dirt and has become mud. So it is difficult to get inside the house.
+
+**naRchelvan**
+
+not a temporary wealth, but strong and permanent wealth which is the dharshan of krishNan’s lotus feet;  kainkaryam is the permanent wealth for all jIvathmAs; because of this cowherd boy’s wealth (srIvaishNavam), the whole world is getting the effect of it and are becoming srIvaishNavas.
+
+**thangAi**
+
+As a sister of such a great srIvaishNavan, since females would be more loving towards perumAn, the gOpikAs outside are saying that she is even better than her brother in following srIvaishNavam.
+
+\[svApadhEsam: AchAryan becomes kind and lets the sishya and their children know about bhagavath guNa anubhavam; and being thankful to AchAryan that he helped us, sishyan’s mind is fully on bhagavath guNams through AchAryan’s blessings.\]
+
+**paniththalai vIzha nin vAsal kadai paRRi**
+
+With rain/fog pouring on our heads, and milk flowing from the mud near our feet, we are standing in front of your house holding the sides of your doors, like people standing on a float would dearly hold on to their support – this is our precarious situation that you are not understanding well.
+
+panith thalai vIzha – AzhvArs got மயர்வற மதிநலம் and from their [dhivya prabandham](http://ponnadi.blogspot.in/2013/02/dhivya-prabhandha-pramanya-samarthanam-1.html) we get bhagavath guNa anubhavam.
+
+nin – ‘na-kaaram’ (of nama:) – we hold on (paRRi) to perumAn
+
+Even after this, she was just relaxing inside in her bed; the gOpikAs continue..
+
+**sinaththinAl –** In order to wake up this gOpikA, they set aside kaNNan who sits in their hearts and who  troubles them endlessly, and now they talk about chakravarthy thirumagan whom any gOpikA’s parents would be confident about.
+
+rAvaNan’s so many arrows on Him did not make Him upset, but when rAvaNan sent one arrow hurting thiruvadi (hanuman) that is when chakravarthy thirumagan got angry (perumAn gets angry when someone hurts his devotees- bhAgavatha apachAram) and started pouring his arrows on rAvaNan. It was only that anger which killed rAvaNan.
+
+**then ilangai**
+
+the place which houses the criminal who separated perumAn and pirAtti; as if not wanting to see in that direction, chakravarthy thirumagan went to fight
+
+**kOmAnai**
+
+as thiruvadi (hanuman) praised that place as wealthy. hanuman was glorified as great renunciant. Even he was amazed by the wealth of lankA.
+
+**cheRRa**
+
+Instead of just cutting off rAvaNan with one arrow, he decimated the chariot, broke the enemies’ bows, and the army, ego and everything, and then the heads.
+
+destroys our ahankAram
+
+**manaththukku iniyAnai**
+
+chakravarthy thirumagan is sweet to our minds and hearts (unlike krishNan who attracts us so much but does not show up, plays foul games, makes our hearts pain us due to His separation, who does not let out a single drop of tear (as against chakaravarthy thirumagan who cries even for his enemies)).
+
+He killed rAvaNan and others, and we say He is sweet to our heart? He killed the enemies of bhAgavathas, so He is sweet to our hearts; He kills our *svAthanthryam*, so He becomes sweet to our hearts.
+
+**pAdavum nee vAi thiRavAi**
+
+“You said that we kept driveling krishNan’s nAmam and troubled your heart, so we kept is names aside and are singing the sweet name of chakravarthy thirumagan which would soothe our hearts – you are still not opening your mouth”
+
+“As you are singing perumAL’s names I am relaxing and enjoying it. Why do I have to open my mouth?”
+
+**iniththAn ezhundhirAi**
+
+You are still sleeping, even after we explained you our angst. Please get up.
+
+**Idhenna pEruRakkam?**
+
+You are sleeping so much, in yet another way, even different from perumAn‘s sleep when all the worlds slept, different from samsAris’ sleep that is out of thamO guNam (laziness, etc.). Your sleep is so big that you make the sleep of the gOpikA of previous pAsuram (who got additional sleep from kumbakarNan) look like a nap.
+
+You are so close to Him – He gets up quickly upon seeing His devotees’ worries, but you are sleeping like this and not concerned about our worries?
+
+samsAris’ sleep would end during the morning when there is more sathva guNam (tranquility/peacefulness); Isvaran’s sleep would end when seeing others’ troubles, because of His protectiveness towards the world;  your sleep would end when seeing eagerness of those having *charama parva nishtai* (living as per the last stage of being, that is bhAgavatha kainkaryam); and since it is very difficult to see such people, your sleep is not ending?
+
+**anaiththu illaththArum aRindhu ** (people of all houses in the neighborhood know (about your sleeping late))
+
+“If you wanted all the people to know about our standing in front of your house to wake you up, then yes all the people now know about this, so please get up”
+
+**==\>** Another meaning: [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) is saying to the gOpikA inside, “If you are enjoying bhagavath vishayam in secrecy (rahasyam), and if you think that nobody outside should know, well, the truth is that bhagavath vishayam is now known to everyone, and it has benefited everyone.”
+
+**==\>**The gOpikA inside is like thirukkOshtiyUr nambi. The gOpikA outside (ANdAL) who is saying that everyone knows about the rahasyam is like [emperumAnAr](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-emperumanar.html)! What the one inside was enjoying in secret, the one outside let everyone know. *\[As we know, thirukkOshtiyUr nambi, an AchAryan of emperumAnAr, gave the rahasyams to emperumAnAr but not before putting him through a lot of hardship and tests (that was the method used by AchAryas of those days – OrAN vazhi); he instructed emperumAnAr to not tell the rahasyam to anyone without putting them through similar tests. But emperumAnAr called up the bhAgavathas and gave them all the meanings of the rahasyam he learned from thirukkOstiyUr nambi **(so, anaiththu illaththArum arindhAr! (everyone came to know!).***
+
+*(When nambi reminded him that he would go to narakam (hell) for not following AchAryan’s words, emperumAnAr replied that if all these people would go to srI vaikuNtam because of knowing the rahasyam through your blessing, then, I am just one person, I am ready to go to narakam.)*
+
+*emperumAnAr then told his sishyas that if there are sishyas with samam and dhamam (control of inner and outer faculties), have got just the interest to learn, then that qualification is enough to teach them everything (krupa mAthram). *
+
+***{{*  
+*Translator’s note:** maNavALa mAmunigaL writes about this in upadhEsa rathinamAlai:* *பாருலகில் ஆசையுடையோர்க்கெல்லாம் ஆரியர்காள் கூறுமென்று பேசி வரம்பறுத்தார் பின்.* *எம்பெருமானார் தரிசனம் என்றே இதற்கு நம்பெருமாள் பேரிட்டு நாட்டி வைத்தார்,* ***அம்புவியோர்*** *இந்தத் தரிசனைத்தை எம்பெருமானார் வளர்த்த அந்தச் செயல் **அறிகைக்கா**.*** \[pArulagil Asai udaiyOrkkellAm AriyargAL kURum enRu pEsi vaRambaRuththAr pin; emperumAnAr dharisanam enRE idharkku namperumAL pErittu nAtti vaiththAr*,* ***ampuviyOr*** indhadh dharisanaththai emperumAnAr vaLarththa andhach cheyal ***arigaikkA*\]
+
+*So, ANdAL used the word: anaiththillathArum; mAmunigaL uses: ampuviyOr;*  
+*ANdaL used: ‘aRindhu’, and [maNavALa mAmunigaL](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-mamunigal.html) uses: aRigaikkA*** *\]*  
+**}}
+
+==\>** Another meaning: The gOpikA *inside* is like emperumAnAr. The gOpikA inside possesses the greatness that her buffalo pours milk by itself to its calf. emperumAnAr, by just the krupA (kindness/eagerness) gave all the meanings to all his sishyas – just poured out all good things to all who were interested.
+
+==\> Another meaning: All the people are knowing bhagavath vishayam after ANdAL nAchiAr’s avathAram.
+
+As a summary, In this pAsuram they wake up a gOpikA whose brother is not focused on his duties like getting the milk, but is always with krishNan and lending his shoulder for krishNan to lean on; the gOpikAs want to wake up a sister of such a gOpan, and they sing about *manaththukku iniyAn* (sweet to think about) that is srI rAman, and they ask her to get up as the neighbors are also coming to know that she is still sleeping.  In aithIhyam, ‘*anaiththillaththArum aRindhu*‘ is related to emperumAnAr telling the meanings of rahasyams to all interested srIvaishNavas instead of restricting it to one at a time after testing them several times.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twelfth pAsuram: In this, she wakes up a cow-herd girl who is the sister of a cow-herd boy who is a close friend of kaNNan and who does not observe *varNASrama dharma*. When one is fully engaged in kainkaryam (carrying out service) to emperumAn, *varNASrama dharmas* are not important for him. However, when he completes carrying out *kainkaryam* and starts carrying out his routine activities, the *varNASrama dharmas* assume importance for him.
+
+*kanaiththu iLangaRRu erumai kanRukku irangi  
+  ninaiththu mulai vazhiyE ninRu pAl sOra  
+nanaiththu illam sERAkkum naRchelvan thangAy  
+  paniththalai vIzha nin vAsal kadai paRRi  
+sinaththinAl then ilangaik kOmAnaich cheRRa  
+  manaththukku iniyAnaip pAdavum nI vAy thiRavAy  
+iniththAn ezhundhirAy Idhu enna pEr uRakkam  
+  anaiththu illaththArum aRindhu ElOr embAvAy*
+
+Buffaloes which have young, nursing calves, taking pity on their calves, are crying out and increasing the quantum of milk in their udders, thinking of their calves. The excess milk thus secreted is making the house very muddy. Oh one who lives in such a house and is the sister of the cow-herd boy who is having the eminent wealth of *krishNa kainkaryam*! Though we are holding on to the entrance to your house, with dew falling on our heads, and are singing about emperumAn rAma who, in anger, killed rAvaNa , the head of beautiful lankA, and who gives delight to the mind, you are not speaking. At least now, wake up. What a lengthy sleep is this? All the people residing in *thiruvAyppAdi* have come to know of your sleep.
+</details>
+</details>
 </details>
 
 ### १३ - पुळ्ळिन् वाय्
@@ -19709,6 +24448,172 @@ is “KuLira NeerAttam”; the darsanam of Sri VaikuntanAthan is “KuLLak KuLir
 एवं प्रजापतिविद्यायाम् -   
 इन्द्रः - उदशरावात्म, अलंकृतात्म, स्वाप्नात्म, सुषुप्तात्माद्युपदेशेनापरितुष्टः परिचोद्य परिचोद्यान्ते यथावस्थितं आत्मस्वरूपं अजानात् ।   
 विरोचनस्तु उदशरावदृष्टमेव शरीरप्रतिबिम्बं आत्मानमजानत् ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puLLin vAi kIndAnai – (empirAn who) tore and threw away the mouth of bakAsuran who came in the form of a bird,  
+pollA arakkanaik kiLLik kaLaindhAnai – who very easily/casually destroyed rAvaNan who was bad deeds personified,  
+kIrthimai pAdip pOi – (we) go while singing of (such empirAn’s) brave deeds;  
+piLLaigaL ellArum – all the gOpikAs  
+pukkAr – entered  
+pAvaikkaLam – (to) the place marked by krishNan and us for nOnbu;  
+veLLi ezhundhu – sukran has risen, and  
+vyAzham uRangiRRu – guru has set  
+puLLum silambina kAN – (and) birds are spreading out (to look for prey);  
+nI – you,  
+pOdhu arik kaNNinAi – with the eyes like flower and deer,  
+pAvAi – (and) naturally having women’s greatness,  
+nal nAL – (we are going to be together with krishNan) in this good day,  
+kaLLam thavirndhu – (so) avoid the ill will (of being alone with krishNan)  
+kalandhu – (and) join (us);  
+kuLLa kuLira kudaindhu nIrAdAdhE – (you,) without taking bath well in the cold water (enjoying krishNan)  
+paLLik kidaththiyO – sleeping in the bed (instead)?  
+Al – surprised (that we got such a good day)!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**puLLin vAi kINdAnai**
+
+perumAn who killed the bird that was bakAsuran
+
+For people who have surrendered to Him, He helps them get rid of their kAmam (lust) and other dhOshams (ills) which come as hindrance to kainkaryam.
+
+**pollA arakkanai**
+
+Like the arakkan (rAkshasa) who separated pirAtti from perumAn; he is a bad arakkan, unlike the good one like vibhIshaNan. Because he is so bad, they do not want to say his name in the pAsuram; thirumangai mannan also said ‘*mun poLa irAvaNan*’ to say that his main defect is his pollAngu (bad deeds).
+
+Our ahankAram;
+
+**kiLLik kaLaindhAnai**
+
+Like how we snatch out the leaves affected by insects and leave the good ones in the tree, perumAn saved vibIshanAzhvAn and snatched the head of pOllA arakkans like rAvaNan.
+
+pollA arakkanai (does not destroy the Good aspect of ahankAram, which is – when ‘aham’ (I), and ‘mama’ (mine) make us think that Isvaran and His belongings are liked by us; srIvaishNavas living with the realization that being subservient to perumAn is their nature. perumAn would help us keep this good thing.
+
+pollA – Bad, ahankAram – feeling of an independence from perumAn, feeling that we can decide about something on our own without considering what the scriptures say – He helps us by snatching away only such bad aspects without affecting the good aspects.
+
+**kIrthimai** – greatness due to valor;
+
+Enemies, and others who supported them, lost themselves to perumAn – rAvaNan for perumAL’s valor, his sister melted for His beauty, and his brother became the target of His kindness/greatness.
+
+So it goes without saying that we His adiyArs would fall flat on His lotus feet.
+
+**pAdip pOi**
+
+Thing to do while on our way to go to Him is to sing His names; they won’t go if they don’t sing; singing itself is their goal; mukthan would be taking puNdarIkAkshan’s divine names as the journey-food (food that is packed along for consumption during the journey), while going to paramapadham.
+
+**piLLaigaL ellArum**
+
+even those little gOpikAs whom we have to wake up have already woken up and are on their way for the nOnbu
+
+**pAvaik kaLam pukkAr**
+
+to the place where we and krishNan have marked to meet for doing nOnbu.
+
+(bhAgavathas woke up early and went to the place of kAlakshEpam).
+
+“Is it dawn already for them to be going now?”
+
+**veLLi ezhundhu viyAzham uRangiRRu**
+
+sukran (veLLi) has risen in the sky, and the bruhaspathi (vyAzham) is set.
+
+(agyAnam fell and gyAnam about perumAn rose)
+
+“Any star you see, you would think it is veLLi rising and vyAzham setting”, (because you are always thinking of a reason to start going for the nOnbu)
+
+They reply, “not only that sign, …”
+
+**puLLum silmabina, kAN**
+
+All the birds too – they have not only woken up, but are also making noise as they have started going to find their food.
+
+(remaining bhAgavathas have also gotten ready and gone to kAlakshEpam)
+
+**pOdhari kaNNinAi**
+
+O, gOpikA, whose eyes are like a flower (podhu: flower)
+
+and like those of a deer (ari -\> deer);
+
+Or, like how a bee inside the center of a flower would look like. ( ari -\> bee)
+
+Or, your eyes are winning the competition against flowers on beauty.
+
+We want krishNan to go deep in to the water that is the beauty of your eyes, and seeing that, we want to go deep in to the water that is kaNNan’s beauty and your being with him (உமிழ் நீர் உண்ணல்).  (bhAgavatha sambandham);
+
+The gOpikA inside is a deer with beautiful long eyes; krishNan is aravindhalOchanan (lotus eyes) who owns the whole world; and we are the target of both your eyes.
+
+(O the bhAgavathA who has the gyAnam and bhakthi to perumAn)
+
+==\> AzhvAr – In this pAsuram, ANdAL is referring to thiruppANAzhvAr by saying ‘*pOdharik kaNNinAi*‘. He sang so much about perumAn‘s eyes in his only prabandham of amalanAdhipirAn: ‘*adiyArkku ennai At paduththa vimalan*‘, ‘*en kaNNin uLLana*‘, ‘*koNdal vaNNanai kOvalanAi … en amudhinaikkaNda kaNgaL*‘… so ANdAL is calling him ‘pOdharikkaNNinAi’. He sang ‘*chathura mAmadhiL sUzh ilangaikku iRaivan thalai paththu udhira Otti Or vengaNai uyththavan*‘, and ANdAL is saying here, ‘*pOllA arakkanai kiLLi-k kaLaindhAnai*‘.
+
+**kuLLakkuLira**
+
+before the sun rises and water becomes warm
+
+**kudaindhu nIrAdAdhE**
+
+without bathing to reduce our thApam for not being able to see kaNNan, and making sure we will never miss Him, and that we would go and enjoy His anubhavam, you are still sleeping;
+
+(without entering the place of kAlakshEpam and enjoyng bhagavath anubhavam along with other bhAgavathas)
+
+**paLLik kidaththiyO**
+
+you are lying down in the bed – you are just enjoying the fragrance of the bed that had been touched by krishNan’s thirumEni (divine form), instead of going to krishNan – this is like collecting and eating a few grains when there is so much of them available grown in the paddies.
+
+(doing bhagavath anubhavam staying alone?)
+
+**pAvAi nI**
+
+you are not of the nature to be alone, (you always want to join the other bhAgavathas and perumAn for kainkaryam).
+
+**nan nALAl**
+
+The future from today are good days, unlike the rAvaNan days where there was separation; we don’t know what the elders will say after this month – we got a good month to be with krishNan, but you are smelling the bed lying down;
+
+**aithIhyam -\>** for vaikunta EkAdhasi, [parAsara bhattar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-bhattar-anubhavam.html)’s thiruththAyAr (mother) ANdAL had done upavAsam (fasting), and next day she asked [bhattar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-bhattar-anubhavam.html) for thIrtham; since vaikunta EkAdhasi comes during the great days of pagal paththu and rAppaththu uthsavams, bhattar asked his mother, ‘why did you choose *this* EkAdhasi for doing fasting?’ (this means, when one needs strength to enjoy the uthsavams, this EkAdhasi is coming in between the uthsavams; or it means, when during uthsavam we should be thinking of emperumAn all the time, where was the time to think of food and do upavAsam to avoid the food? \[explanation is taken from Sri u.vE. vEnkatakrishNan swami’s “vAzhvum vAkkum”, item 88.\]
+
+**kaLLam thavirndhu kalandhu**
+
+kaLLam – enjoying alone, thinking about krishNan’s mischief
+
+thavirndhu – do not do KaLLam,
+
+kalandhu – come and join us
+
+Not showing us your face is like stealing (kaLLam) the jIvAthmA from paramAthmA.
+
+Cannot tolerate the feeling of svAthanthryam (feeling that we are independent of perumAn and can decide right or wrong about things without considering what He has given in vEdhas).
+
+(read also as: kalandhu kuLLakkuLira nIrAdAdhE paLLikkidaththiyO?)
+
+In this pAsuram ANdAL is waking up a gOpikA who has got beautiful eyes (gyAnam), to sing about the great deeds of krishNan, and calling her to go and bathe in cold water to reduce their angst of missing krishNan (join with krishNan), asking her to join quickly. bhAgavathas go to kAlakshEpams early and quickly to gain gyAnam, and get anubhavam.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Thirteenth pAsuram: In this, she wakes up a cow-herd girl who is herself admiring the beauty of her eyes, in solitude. Since eyes generally denote knowledge, it could be said that this girl has complete knowledge in matters relating to emperumAn. She is of the opinion that kaNNa will come looking for her, on his own. Since kaNNa is referred to as *aravindhalOchanan* (one who has eyes which are like lotus), she is one who has matching eyes to his.
+
+*puLLin vAy kINdAnaip pollA arakkanai  
+  kiLLik kaLaindhAnaik kIrththimai pAdippOy  
+piLLaigaL ellArum pAvaikkaLam pukkAr  
+  veLLi ezhundhu viyAzham uRangiRRu  
+puLLum silambina kAN pOdharikkaNNinAy  
+  kuLLak kuLirak kudaindhu nIrAdhAdhE  
+paLLik kidaththiyO? pAvAy nI nannALAl  
+  kaLLam thavirndhu kalandhu ElOr embAvAy*
+
+All the girls (who are observing *nOnbu*) have reached the place earmarked for observing *nOnbu*, singing the valorous acts of emperumAn who tore the mouth of the demon *bakAsura* who came in the form of a stork, and who effortlessly destroyed rAvaNa who is the epitome of all harm. The planet Venus has risen and the planet Jupiter has disappeared from the sky. Birds are dispersing in various directions, seeking food. Oh one who has eyes similar to cat and doe! Oh one who has natural femininity! On this auspicious day, are you sleeping in your bed, deceptively (enjoying emperumAn alone) instead of joining with us and having a bath in the cold water?
+</details>
 </details>
 </details>
 
@@ -20945,6 +25850,138 @@ THE INNER MEANINGS FOR PAASURA VAAKYAMS (PERUKKARANAI SWAMY)
 * विण्णप्पञ्जॆय्वार् तम्मुडैय कैवाळैयिलेयिरुन्द तीर्थविग्रहत्तै पाक्कु ऎऩ्ऱ बुद्धियालेयॆडुत्तुत् तम्मुडैय तिरुमुगत्ताले कडित्तवाऱे कडिऩमाऩ पडियैक् कण्डु ऎम्बॆरुमाऩ् ऎऩ्ऱऱिन्दु, मीळत् तम्मुडैय तिरुक्कैच् चॆम्बिल् जलत्ताले अलम्बित् तिरुप्परिवट्टत्तिले वैत्तु, तिरुवॊऱ्‌ऱियाडै सात्ति ताळत्तै ऎडुत्तु आऴ्वार् अरुळिच् चॆय्द पाट्टिले ऒरु पाट्टै यिसैत्तु, मीळवुम् कैवाळैयिले कण्वळरप् पण्णि इप्पडिप् पलगालुम् अडैक्काय् अमुदु सॆय्गिऱदैक् कण्डॊरु श्रीवैष्णवर् पॊऱुक्क माट्टामल् इन्द ऎम्बॆरुमाऩै अडियेऩुक्कु प्रसादिक्क वेणुमॆऩ्ऩ, अवरुम् 'अङ्गीगरित्तरुळ' ऎऩ्ऱु कॊडुत्तरुळ, तम्मुडैय तिरुमाळिगैयिले शास्त्रोक्तमाऩ क्रमत्तिले तिरुवाराधनम् पण्णि अमुदु सॆय्यप् पण्ण, अव्वॆम्बॆरुमाऩ् अवरुडैय स्वप्नत्तिले ऎऴुन्दरुळि "आऴ्वार् तिरुवाय्मॊऴिये   
 तारगमा यिरुक्किऱ विण्णप्पञ्जॆय्वार् कैवाळैयिले ऒदुङ्गि अवरुडैय अमृतमय माऩ तिरुप्पवळत्तिले स्पर्शमुम् पॆऱ्‌ऱु अवर् पाडुगिऱ इसै मालैयैयुङ् गेट्टु सुखत्तिलेयिरुक्किऱ ऎऩ्ऩै ऎऩ् पाडुबडुत्तुगिऱाय्" ऎऩ्ऱरुळिच् चॆय्य अवर् पोरप् पयप्पट्टु इवर् कैयिले कॊण्डु वन्दु कॊडुत्तार्।
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+engaLai munnam ezhuppuvAn – would wake us (who are your friends) up first  
+vAi pEsum – mentioned so with your mouth (in passing)  
+nangAi – who is full of good qualities  
+nANAdhAi – not feeling guilty (that you did not wake us up as promised)  
+nA udaiyAi – having a tongue (that says sweet words)  
+ungaL puzhaik kadai thOttaththu vAviyuL – in the pond that is in the back of your house  
+sengazhunIr vAi negizhndhu – lotus flowers have blossomed  
+Ambal vAi kUmbina kAN – Ambal flowers have closed down; see!  
+sengal podik kURai – (also) one with clothes brick in color  
+veN pal – and having white teeth  
+thavaththavar – having the get up of sanyAsis who do thapas  
+pOginRAr – are going,  
+sangu iduvAn – to sound the konch  
+thangaL thirukkOyil – in their temples;  
+pangayak kaNNAnai – [sarvEsvaran](http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html) having lotus eyes  
+sangodu chakkaram – and conch and the wheel (sudharsanar)  
+Endhum – (which he) easily holds in both the hands  
+thadak kaiyan – (he) having big hands,  
+ezhundhirAi – please get up  
+pAda – to sing (about him, as a conduit of our love)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**ungaL puzhaikkadai ….**
+
+“The red lotus flowers have blossomed, and the Ambal flowers have closed themselves (as it has become morning), and you are still sleeping?”
+
+“Did you go to the fields?”
+
+“No, we saw this in the backyard”
+
+“You would have forced those flowers”
+
+**ungaL puzhaikkadai thOttaththu vAviyuL sengazhu nIr vAi nEgizhndhu Ambal vAi kUmbina**
+
+“No, we are talking about the flowers in **your own** backyard, the backyard to which we are not able to get into (because the entrance is still closed, and you are still sleeping)”
+
+They are saying particularly in her backyard, to say that it is she who is still sleeping. Not because of sunlight, but because it has become morning.
+
+“When it is just about to open up their buds, you are saying they are blossoming fully. Is there any other sign for dawn?”  (In this pAsuram, the day has progressed even further compared to that in previous pAsurams).
+
+In the nama: that is in the middle of thirumanthram, pArathanthriyam became pronounced, and svAthanthriyam diminished/went away.
+
+**sengal podik kURai veN pal thavaththavar thangaL thirukkOil sangiduvAn poginrAr**
+
+The sanyAsis wearing clothes colored with sengal (brick color) powder, and with clean/white teeth of brahmachAris, are going to their temples;  sanyAsis have finished their sandhyAvandhanam and are getting ready to do [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html), the day has progressed that much.
+
+*embAr nirvAham*: even the people with thAmasa guNam (laziness, etc.,), who use sangu (conch) for pouring water on their god have woken up; you with sathva guNam have not yet woken up?
+
+ananthANpillai who volunteered to go to thiruvEnkatam to do pushpa (flower) kainkaryam to perumAn gives the meaning as: ‘jIyar swami is already climbing up the thirumalA mountain steps to open the temple (sangu also can mean key (for opening the door to the temple)).
+
+“those who are always thinking about perumAn might do [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html) even before dawn; what the ones having thAmasam do, can be a pramANam? So can it be a proof that it is already dawn”
+
+**engaLai munnam ezhuppuvAn**
+
+“Your sleeping here is also not a proof for your words yesterday that you will get up first and wake up all of us. *எல்லாரையும் நானேயெழுப்புகிறேனென்று சொன்னது உன்பக்கல் கண்டிலோமீ !*”
+
+**vAi pEsum**
+
+They continue, “You are talking, but not implementing. You are a close friend of krishNan – telling lies must be nothing new to you.”
+
+Even before we ask you, you would make us gyAnis by telling us bhagavath related special meanings.
+
+**nangAi**
+
+We see how you are following your words that you will wake up all of us, that you won’t go without us, and so on. Would you do at least some of what you said?
+
+**ezhundhirAi**
+
+Please get us to save us from this (delay)
+
+**nANAdhAi**
+
+Are you not feeling anything about not following your plans?
+
+Pumpkin’s skin has a certain roughness called suNai, without which it does not grow; ‘suNai’ also means being ashamed (for not keeping the word here). So periyavAchAn piLLai says ‘does your place not grow pumpkins?’.
+
+(AchAryan does not shy away from explaining us the meanings)
+
+**nAvudaiyAy**
+
+“Why are you coming here even when you are upset?”
+
+“To listen to your sweet voice and speech; how much ever hardship you give us, your speech mesmerizes us”.
+
+(AchAryan with his gyAnam corrects us into right path)
+
+“What do you want to do now?”
+
+**sangodu chakkaram Endhum thadakkaiyan pangayak kaNNAnai**
+
+Because of carrying changu and chakram, perumAn‘s hands grow and appear beautiful; his lotus eyes are so beautiful they have grown up to the changam and chakram in his hands; young gOpikAs fall for his beautiful eyes; people who see the changam and chakram which are like sun and moon, along with his eyes which are opening up like lotus flowers would become mesmerized. First krishNan becomes dhAsan of gOpikAs, and then with his eyes attracts them and makes them His dhAsar. Does **krishNan** have those in his hands? Yes, but it would be visible only to some; He uses them to scare the young gOpikAs while playing with them. (emperumAnAr asked whether embAr was present in the back of the gOshti, when embAr showed the action of changu chakram to araiyar when araiyar was showing a different action for krishNan scaring the young gOpikAs, and then corrected it based on embAr‘s sign). krishNan showed them even at the time of birth to his parents in jail – they pleaded him to hide them, fearing for his safety.
+
+**pAda**
+
+sing kaNNan so that we who are like dry land would get the rain that is kaNNan’s nAmams.
+
+svApadhEsam: Singing thiruvAimozhi is the benefit by itself (please get up to do that)
+
+**ElOrempAvAi** – think well and follow us.
+
+AzhwAr ==\> This pAsuram matches with thiruppANAzhwAr. puzhakkadai – ‘backyard’ to srIrangam is uRaiyUr where he was born;  thirukkOyil sangiduvAn – for [thiruvArAdhanam](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html), veN pal thavaththavar – lOka sAranga muni; munnam vAi pEsi – this AzhwAr talked about bhAgavatha sEshathvam first – adiyArkkennai Atpaduththa; since muni wished for AzhwAr to be in his shoulders and he agreed, even that is a kainkaryam of AzhwAr to the adiyAr; (lOka sAranga muni is seen in the thiruvadi of thiruppANAzhwar in the latter’s sannidhi at srIrangam).
+
+In this pAsuram, ANdAL wakes up an adiyAr whom the gOpikAs want to follow to emperumAn, but who is having krishNa anubhavam and so not getting up from bed; they ask her to go with them so that their anubhavam would be fulfilling. They want to sing about the puNdarIkAkshan, who is holding majestic changu and chakkarathAzhvars.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourteenth pAsuram: Here, she wakes up a girl who had given word that she would wake up everyone but still is sleeping in her house.
+
+*ungaL puzhaikkadaith thOttaththu vAviyuL  
+  sengazhunIr vAy negizhndhu Ambal vAy kUmbina kAN  
+sengal podikkURai veN pal thavaththavar  
+  thangaL thirukkOyil sangiduvAn pOdhandhAr  
+engaLai munnam ezhuppuvAn vAy pEsum  
+  nangAy ezhundhirAy nANAdhAy nAvudaiyAy  
+sangodu chakkaram Endhum thadakkaiyan  
+  pangayak kaNNAnaip pAdu ElOr embAvAy*
+
+Oh the one who is complete \[in all qualities\], who took a vow that you would come and wake us all up! Oh one who is without any shame! On one who could speak well! In the pond at the backside of your house, the red water lilies have blossomed and the blue lily has closed its petals \[signifying dawn\]. *sanyAsis* (those who have renounced everything) are going to the temple, with their saffron clothes and white teeth, to blow the conch \[signifying opening of the temple\]. Wake up to sing about the supreme being who has the divine disc and divine conch held in the beautiful divine hands and who is having reddish lotus-like eyes.
+</details>
+</details>
 </details>
 
 ### १५ - ऎल्ले! इळङ्किळिये
@@ -21995,6 +27032,278 @@ The commandments are as follows: (10) “YellArum pOndArO”?: Sri VaishNavarkaL
   
 शुभम् ।
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iLam kiLiyE – O gOpikA, who looks like a young parrot (in speech and looks)  
+ellE – wow! (how sweet is your speech!)  
+innam – even after everyone has come and stood here  
+uRangudhiyO – you are still sleeping? (and so they try to wake her up)  
+nangaimIr – (gOpikA from inside says) – dear girls!  
+sil enRu azhaiyEnmin – please talk without fighting (with me);  
+pOdharginrEn – I will start (now itself);  
+vallai – (from outside:) you are smart (in talks)  
+paNdE aRidhum – we know for quite long  
+un katturaigaL – about your strong words  
+un vAi – and about your taking in length (but no action);  
+nIngaLE valleergaL – (from inside:) – it is you who can talk strongly/rudely (as you are arguing with me)  
+nAnE thAn Ayiduga – (then truly accepts the fault as hers) – ok, I shall be the one who is talking strongly/rudely  
+(what do you want me to do?);  
+nee – (from outside:) you  
+ollai pOdhAi – get up quickly.  
+unakku enna vERu udaiyai – what separate goals/plans are you having?  
+ellArum pOndhArO – (from inside:) – has everyone come (who are supposed to come)?  
+pOndhAr – (from outside:) – they have come,  
+pOndhu eNNikkoL – you come out and count them  
+(from inside:) what do I need to do after coming out?  
+pAda – (from outside:) – to sing about  
+konRAnai – the one who destroyed  
+vallAnai – the strong elephant (kuvalayApIdam)  
+mARRArai mARRu azhikka vallAnai – and who can destroy the strength of enemies  
+mAyanai – that is, kaNNan, who does wonderful actions.  
+(so please get up).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+** ellE iLam kiLiyE**
+
+When the gOpikAs asked the gOpikA of previous pAsuram to sing about kaNNan who has got beautiful eyes and who carries changu and chakram in His beautiful hands, the gOpikA in this pAsuram heard that while lying down in her bed, and she started humming that song.
+
+That sweet sound reached the ears of these gOpikAs, and they came to this house and now they are saying “ellE! iLam kiLiyE!”
+
+kiLiyE – parrot’s sweet voice is like that of this gOpikA! (it cannot match this gOpikA’s young beauty);
+
+also: we are kiLi, you are iLam kiLi;
+
+ellE! – Wow! (they are wowed by the sweetness of her voice)
+
+ellE! – calling her; Like how the people from south like vAnamAmalai dhivya dhEsam would address a girl, ‘yEdi’.
+
+The gOpikA inside thought that they are scolding her as ‘while our lips and body are pale due to separation from krishNan, you are like a parrot with green/fresh body and red lips, thinking of krishNan?’. So she kept mum.
+
+**innam uRangudhiyO**
+
+Their calling her is disturbing her singing, so she is not responding to them. So, they are asking, “Are you still sleeping!”
+
+Due to missing krishNan we are all tired and – sleepless in AyppAdi – and standing here waiting for your blessing, but you are not giving even that?
+
+When we have got the best opportunity to get krishNa anubhavam (which we might lose in a few days as our nOnbu would end), can you be sleeping?
+
+When we are going to get what we wanted, would anyone sleep like this?
+
+**sillenRu azhaiyEnmin**
+
+These words are from the gOpikA inside.
+
+Their calling her is disturbing her singing the nAmams, so she is saying, ‘Please do not address me like this’.
+
+Can their calling her be a disturbance? When emperumAnAr‘s sishyas were having thiruvAimozhi kAlakshEpam, the selvar came with his vAdhya gOshti which disturbed the kalakshEpam – similar to that, this gOpikA is feeling disturbed.
+
+**nangaimIr pOdharginrEn**
+
+When they asked, ‘what is it with you, ignoring us and our words?’, she felt ashamed and wanted to join them quickly. She replied,
+
+“If you can keep your mouth closed, I will start now.”
+
+**vallai un katturaigaL paNdE un vAi aridhum**
+
+“You are curt/rude (vallai) – you are calling us ‘nangaimIr’ to imply some distance between you and us (so, they are harsh words). We know for long that you have the ability to talk like this (katturai) and put the fault on us. You want to have krishNa anubhavam by yourself inside the house”, say the gOpikAs waiting outside.
+
+**valleergaL nIngaLE**
+
+The gOpikA inside the house at first replies, “valleergaL nIngaLE (you gOpikAs are the ones who are rude/curt. You first said, ‘are you still sleeping?’, ‘you talk smart’, etc., so you are ones who are being harsh with their words.”
+
+“you said that you will join once we closed our mouths – is it not your mistake to say that?”
+
+“no, it is not. instead of feeling happy that the gOpikA who is joyful to hear our voice is now so involved in singing about krishNan, you gOpikAs found fault with me – so the mistake is yours”.
+
+(Till now even though it sounds like they are arguing, it is that the gOpikAs outside think highly of the one inside, that she is having great krishNa anubhavam, singing about Him, etc. And, the gOpikA inside is also thinking highly of the ones outside as to their enthusiasm to go and be with krishNan.)
+
+The gOpika inside says – valleergaL nIngaLE –  I too have come to your doors and got words from you earlier; they reply – that was past; see the prathyaksham (what is seen/now, we are here), instead of anumAnam (what can be guessed/ what happened long ago).  (that is how those belonging *naiyAyika* matham argue – they focus on anumAnam and not prathyaksham – when they see an elephant they would not say anything; but after it has left, they would look at its foot steps, etc., and say there was an elephant here).
+
+Even though the gOpikA **inside** said this, because the nature of a srIvaishNavar is to accept mistakes (even if someone assigns that on the srIvaishNavar when there is none), \[paraspara nIcha-bhAvai: – every srIvaishNava to have the attitude that we are of lower stature than other srIvaishnavas\], the gOpikA inside says …
+
+**nAnE thAn Ayiduga**
+
+“Yes, (sorry), I am the one who is vallai’.
+
+bharathAzhvAn too said that it is because of his own pApam that perumAL had to go to forest, and did not assign blame on those who created the problem.
+
+*இல்லாத குற்றத்தையும் சிலர் “உண்டு” என்றால், இல்லை செய்யாதே இசைகையிறே வைஷ்ணவ லக்ஷணம்.* (*illAdha kuRRaththaiyum silar “uNdu” enRAl, illai seiyAdhE isaigaiyiRE vaishNava-lakshaNam.*)  
+That is, even if someone assigns a non-committed mistake/fault on us, truly accepting it (even in one’s own mind) without denying is the identification of a srIvaishNava; this is the meaning given in vEdhas.
+
+nampiLLai came and waited at thunnu pugazh kandhAdai thOzhappar’s thirumALigai, to apologize, when in fact it was thOzhappar who was ready to go to nampiLLai’s thirumALigai to apologize. And nampiLLai got the famous name of ‘ulagAriyan’ \[*என்ன உலகாரியனோ*!  O! you are the AchAryan for the whole world!\] {and we got the famous name in the great AchAryar – piLLai ulagAriyan (piLLai lOkAcharyar) as the name was given to him by his father vadakkuth thiruvIdhip piLLai because of his love for his AchAryan nampiLLai).
+
+parAsara bhattar was happy when a (newly appointed) kovil kuRattu maNiyar (manager of some aspects of the temple)  scolded bhattar without knowing about him, when bhattar entered the sannidhi without any restrictions as usual (as he is the son of perumAL thAyar themselves). bhattar was very happy at this scolding, and he was thankful to that maNiyam for saying the faults in him which he himself was supposed to think about everyday.
+
+This is followed by what is said in srIvachana bhUshaNam – *kuRRam seidhavargaL pakkal poRaiyum, krupaiyum, sirippum, ugappum, upakAra smruthiyum nadakka vENum – குற்றம் செய்தவர்கள் பக்கல் பொறையும், க்ருபையும், சிரிப்பும், உகப்பும், உபகாரஸ்ம்ருதியும் நடக்க வேணும்* – towards those who did (the mistake of) finding fault in us, we should show patience (poRai), be kind (krupai) to think that perumAn might count his faulting us as his apachAram, laughter (sirippu) because they scolded our body which is our enemy; happiness (ugappu) because due to the scolding our pApa karmA would reduce, and so be thankful (upakAra smruthi) to them.
+
+*If the svarUpam is bhAgavatha sEshathvam, then accepting the fault they assign as our own is also part of that svarUpam.*
+
+Other side of the coin is that we should not expect/pressurize vidhwAns/srIvaishNavAs to talk about our positive aspects.
+
+The gOpikA thus showed this great attitude of a srIvaishNava in anushtAnam (doing it in action);
+
+She  continues, “what do you want do now?”
+
+**ollai nI pOdhAi**
+
+Since we cannot be without you even for one second, quickly join our crowd.
+
+Leave the krishNan in your bed as is (as she is doing krishNa anubhavam), and you come and join us.
+
+For the gOpikA too this crowd is what is needed for going to krishNan.
+
+**unakkenna vERudaiyai**
+
+Do you have anything to enjoy alone, like cooking and eating alone,  that is not available to enjoy for the gOpikAs from 5 lakhs houses of thiruvAyppAdi? \[***Note:***6000-padi adds: adhAvadhu madhyama padhamum mUnrAm padhamum *– if anyone could give contextual explanation, please add it in the comments section*\] *.*
+
+Goal is to be included in sAdhu gOshti (aruLicheyal gOshti).
+
+There is no difference between dhEvathAntharam (worshipping someone other than perumAL), and any perumAL vishayam that excludes other srivaishNavas; and no difference between going after vishayam (materialistic), and any perumAL vishayam that avoids other srIvaishNavas.
+
+**==\>** We think of kUraththAzhvan‘s words in the following incident – the kirumikaNda chOzha king had ordered that emperumAnAr, and anyone associated with him, should not be allowed inside kOyil (srIrangam). Not aware of this, when emperumAnAr‘s disciple kUraththazhvAn was about to enter the temple, he was stopped by a guard and was told “You cannot enter the temple because you are one of emperumAnAr‘s people”. But then another guard said that kUraththAzhvAn is parama bhakthan of perumAL, he is not an enemy to anyone, he is a good person, so it is okay to allow him inside the temple (“*நீ ஒருவர்க்கும் விரோதியல்லை; நீ புக்குத் திருவடி தொழு*“). When kUraththAzhvAn understood king’s order, he returned without going into the temple saying “*எம்பெருமானார் சம்பந்தமே போரும்* – emperumAnAr‘s association is enough for me. (Athma guNam helps in doing AchArya kainkaryam; if that guNam is used for separating me from AchAryan, then there is no use of that.)
+
+**==\>** There was one subrahmaNya bhattar who was very fond of emperumAnAr and his gOshti, and he worked for the chOzha king. When there was a flood that was going to enter the temple premises, [kUra nArAyaNa jIyar](https://guruparamparai.wordpress.com/2013/12/30/kura-narayana-jiyar/) redirected the water – this affected a neighboring village, chinthAmani. So the villagers were arguing about it with the srivaishNavas. When subrahmanya bhattar was asked by the king to go as a mediator to solve this issue, he refused: “If I went as a mediator then I would have to be mentally separated from the two groups, which I cannot do because I don’t want to be separated from srIvaishNavas even for half a second”.
+
+So, no separate plans/goals that separates from other srIvaishNavas.
+
+No separate path from what our pUrvAchAryAs have followed; not follow own mind/ideas/opinions. (*munnOr mozhindha muRai thappAmal kEttu pinnOrndhu; முன்னோர் மொழிந்த முறை தப்பாமல் கேட்டு பின்னோர்ந்து*).
+
+The gOpikAs continue, “So immediately join us to pray the lotus feet”.
+
+**ellArum pOndhArO**
+
+When bharathAzhvAn, accompanied by whole of ayOdhyA, came to get perumAL (srI rAman) back to ayOdhyA, iLaiyaperumAL (lakshmaNan) mistaking that bharathan was coming to kill them, had started preparing the bow and arrows; perumAL did not like this, and told him “bharathan is not interested in ruling the kingdom; if you are interested, then I will get it for you (from bharathan, and keep him here with me); iLaiyaperumAL bowed his head down and calmed down – in the same way when gOpikAs asked whether she is having her own plans, she bowed down her head, and immediately replied, ‘ellArum pOndhAro?’
+
+“Do I have any other happiness than joining you? I was just waiting for all the smaller gOpikAs also to wake up. Have all the gOpikAs come here?”.
+
+**pOndhAr**
+
+“yes all of them, who are tired due to separation from krishNan, are here in your door step”
+
+“you are saying this just to get me out of the bed. If they are here, why don’t you send them all inside?”
+
+**pOndhu eNNikkoL
+
+“**You show your face to us and take attendance of them (we cannot go even if one bhAgavatha has not yet joined); the benefit of that would be that you would touch and count all of us, (koL) hug each and every one of us”.
+
+“What would we all do if we get together?”
+
+**val Anai konRAnai**
+
+The one who killed kuvalayApIdam and gave the life, that is, Himself, to us;  kamsan had set up an elephant near the entrance and was waiting to hear that the little boy was killed, and was ready to behave sad as the boy’s uncle; but the boy killed the elephant and made our life and His own life to be meaningful.
+
+like how He killed kuvalayApIdam there, He killed our characteristics like shyness and made us take up nOnbu (so that we could go see Him).
+
+Like ‘venjina vEzham (elephant) marupposithha vEndhar kol, endhizhaiyAr (gOpikAs) manaththai thanjudaiyALar kol’ (periya thirumozhi 9-2-6).
+
+(“*Or Anai kAththu, Or Anai konRu*” (saved one elephant, killed one elephant) in thiruchandhaviruththam talks about gajEndhrAzhvAn and kuvalayApIdam).
+
+**mARRArai mARRazhikka vallAnai**
+
+who killed without any effort kamsan and his rAkshasAs who came in front of Him, and saved all the gOpikAs who were afraid of kaNNan’s safety,
+
+Similar to that, He changed the minds of gOpars who had prevented Him from seeing His gOpikAs.
+
+Unlike charavarthy thirumagan who said ‘inRu pOi nALai vA (go back today and come tomorrow (for the war)’, krishNan did to kamsan and his group what they wanted to do to Him, and removed the chains from His parents.
+
+(rAmAnujar and other AcharyAs who killed the objections (mARRu azhikka) of other schools and enabled those people to join him – (aruLALaperumAL emperumAnAr, and others)).
+
+**mAyanai**
+
+what kamasan et al undergo in His hands, He undergoes in His gOpikAs’ hands, losing Himself to them –  mAyan
+
+**pAda**
+
+Sing such a wonderful krishNan’s names; sing after how we are lost to the wonder of His losing to us. Like how those who lost (arakkar) sang ‘*EththuginROm nA thazhumba, rAman thiru nAmam* \[periya thirumozhi\]’. This is the place where losing became victory. Please sing with your sweet voice.
+
+Sing about Him who is hard to reach by our own efforts, who can remove our ahankAram, kAmam, krOdham, etc., and who is dear to His devotees.
+
+Singing about Him makes other srIvaishNavas happy, and that is our kainkaryam to them.
+
+– – In pAsuram 5, *vAyinAl pAdi* – singing krishNan’s avatharam.  
+– – In 7: *kEsavanaip pAda*;  – – in 27: *pAdip paRai koNdu*; and in – – 13: *kIrthimai pAdi* – these phrases sing about his valor, getting rid of the enemies of bhAgavathas.  
+– –  In 11: *mugil vaNNan pEr pAda* – sings about how all the people lose to His beauty.  
+– – In 14: *changodu chakkaram Endhum thadakkaiyan pangayak kaNNAnaip pAda* – sings about how we are lost to his divya changu chakrAyudham and the beautiful parts of thirumEni  
+– –  and, in this pAsuram, they want to sing how kaNNan without any weapons in his hands won kamsan et al, and how without any weapons He lost himself to gOpikAs.
+
+=\> For the bhAgavathas who have come together, ‘*uNNum sORu, parugu nIr, thinnum veRRilai – ellAmum kaNNan*‘. (food, water, enjoyment is all kaNNan).
+
+AzhvAr ==\> In this last wake-up pAsuram, ANdAL is calling  thirumangai AzhvAr as *ellE iLam kiLiyE*. ‘*iLam*‘-\> young -\> thirumangai azhvAr is the youngest of AzhvArs;   thirumangai mannan sang in his periya thirumozhi ‘*adigaL adiyE ninaiyum adiyavargaL tham adiyAn / அடிகளடியே நினையும் அடியவர்கள் தம்மடியான்’* where he wanted to be like this gOpikA that is adiyArs’ adiyAr. He sang about himself pretending to be a gOpikA, ‘*men kiLi pOl mig mizahRRum*‘, ‘*paN miLirak kiLi pOl mizhaRRi nadandhu*‘) (‘*மென்கிளிபோல் மிகமிழற்றும்’, ‘பண் மிளிரக்கிளிபோல் மிழற்றி நடந்து*‘), and ANdAL is also saying ‘*ellE! iLam kiLiyE*‘. His words ‘*kari munindha kaiththalamum / கரி முனிந்த கைத்தலமும்*‘ is available here as ‘*val Anai konRAnai / வல்லானை கொன்றானை* ‘.
+
+(Following are AzhvAr vishayam from srI U.Ve. M.A. vEnkatakrishNan swami’s thiruppAvai upanyAsam)
+
+– parrot would repeat words – thirumangai AzhvAr in his prabandhams gave the six angams (parts) related to what nammAzhwAr gave us, about 4 vEdhAs;
+
+Now an interesting conversation between ANdAL and thirumangai AzhvAr:
+
+ANdAL to thirumangai AzhvAr – innam urangudhiyO – you who does srIvashNava thadhiyArAdhanam, are still sleeping?
+
+AzhvAr to ANdAL – sillenRu azhaiyEnmin
+
+ANdAL to AzhvAr – paNdE aRidhum –  we know about you even before your avathAram (through this pAsuram!);
+
+un katturaigaL – thirumangai AzhvAr is known for strong words like ‘*vAzhndhE pOm nIrE / வாழ்ந்தே போம் நீரே*‘, etc.
+
+Azhvar to ANdAL – valleergaL nIngaLE – it is ANdAL who used strong words in nAchiyAr thirumozhi, that if she does not get krishNan then she will pull her breasts out and throw away at His chest.
+
+thirumangai AzhvAr – nAnE thAn Ayiduga
+
+ANdAL – unakkenna vErudaiyai – whereas nammAzhvAr only *said* that he would do madal,  thirumangai AzhvAr actually went ahead and performed madal twice (siriya/periya thirumadal).
+
+val Anai konRAnai – thirumangai AzhvAr‘s elephant is ‘*kadamA kaLiRu*‘; kaliyan is capable of controlling the elephant;
+
+mARRarai mARRazhikka vallAnai – AzhvAr can fight and win his enemies;
+
+mAyan – surprising aspects of thirumangai AzhvAr – given in ‘*prapannAmrutham*‘ – when a ship came to shore with beetle nut (pAkku), AzhvAr asked for ‘1’ pAkku – he took half of it, and gave the other half to the captain; He asked the captain to give in writing that half of it belongs to AzhvAr. Then after reaching the other shore, he claimed that half of the load of the ship was his, and argued and got it, and used that amount for kainkaryam by doing gold plating for thiruvarangan!
+
+parAsara bhattar mentions in his srIranga sthavam about AzhvAr getting gold from a budhist temple to do kainkaryam to emperumAn – so thirumangai AzhvAr is also mAyan like emperumAn. emperumAn is also like AzhvAr in his valor – *viRperu vizhavum kanjanum mallum… விற்பெரு விழவும் கஞ்சனும் மல்லும்…*
+
+ANdAL, in this key pAsuram, tells us about srIvaishNava lakshaNam, and has set this pAsuram and these words in the middle part of thiruppAvai to shows its significance.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifteenth pAsuram: In this, she wakes up a girl who is waiting anxiously to behold the sight of ANdAL and her friends coming to her mansion.
+
+*ellE iLam kiLiyE innam uRangudhiyO  
+  chillenRu azhiayEnmin nangaimIr pOdharginREn  
+vallai un katturaigaL paNdE un vAy aRidhum  
+  valleergaL nIngaLE nAnEdhAn Ayiduga  
+ollai nI pOdhAy unakku enna vERu udaiyai  
+  ellArum pOndhArO pOndhAr pOndhu eNNikkoL  
+val Anai konRAnai mARRArai mARRu azhikka  
+  vallAnai mAyanaip pAdu ElOr embAvAy*
+
+\[The explanation for this is given as a conversation between the girls who have come and are waiting outside her house and the girl who is inside\]
+
+Girls outside: Oh one who is like a youthful parrot! How sweet is your way of talking! Are you sleeping even after all of us have come here?
+
+Girl inside: Oh girls who are complete in all respects! Do not call out to me angrily, like this. I am coming out immediately.
+
+Girls outside: You are very smart in your way of speaking. We know your rude words as well as your mouth for a very long time.
+
+Girl inside: You people are experts in the way of speaking! Let whatever I do be incorrect. What should I do now?
+
+Girls outside: Wake up fast. Do you have any special benefit?
+
+Girl inside: Have all those, who are supposed to come, arrived?
+
+Girls outside: All have arrived. You could come out and take a head-count yourself.
+
+Girl inside: What am I to do after coming out?
+
+Girls outside: Come out to sing about kaNNa who killed a strong elephant, who is capable of draining the strength of his enemies and who has amazing activities.
+</details>
+</details>
 </details>
 
 ### १६ - नायगनाय् निन्ऱ
@@ -22936,6 +28245,184 @@ At Srirangam, Chanda-Prachandar guard the eastern temple gate; at the southern g
 रघुपतिपदरक्षे राक्षसैस्त्रासितानां रणरणकविमुक्तं येन राज्यं सुराणाम् ॥  
   
 शुभम् ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAppAnE – You the protector of  
+kOyil – thirumALigai  
+nAyaganAi ninRa nandhagOpanudaiya – of nandhagOpar who is (our) swAmi  
+thiRavAi – open  
+thAL – the bolt  
+kadhavam – (of the) door  
+maNi – having gem stones embedded,  
+Ayar siRumiyarOmukku – for us small gOpikAs;  
+mAyan – kaNNapirAn with admirable deeds  
+maNivaNNan – whose color is like that of blue diamond  
+aRai paRai nennalE vAi nErndhAn – promised yesterday itself that He would give paRai instrument that makes sound;  
+thUyOmAi vandhOm – we came with the pure mind  
+thuyil ezhap pAduvAn – to sing so that He would wake up from His sleep;  
+ammA – swAmi!  
+vAyAl munnam munnam mARRAdhE – do not refuse with your first words  
+nI – only you  
+nIkku – (should) open the  
+nEya nilaik kadhavam – door which has got the disposition of having love for kaNNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**nAyaganAi ninRa nandha gOpanudaiya kOyil kAppAnE ** (O the one who is protecting the house of nandhagOpan who is our nAyagan)
+
+They refer to srI nandhagOpa as nAyagan – Because he is a helper, AchAryan – helping the gOpikAs to get krishNan.
+
+kOyil kAppAnE – O the one who is protecting the thirumALigai – They are saying that more than the main protector, the ones who are protecting (his) entrance are their protectors.
+
+bhattar told his sishyar nanjIyar – ‘think of those as your protectors who think emperumAn as their protector’. (also) ‘live with the thought that perumAn is your protector; since I taught you this, live with the thought that I (AchAryan) am your protector’.
+
+nandhagOpanudaiya kOyil –  The one we have surrendered to is parathanthran (serves His adiyArs; serves nandhagOpan); He took his avathAram to come to this place and enjoy the company of His adiyArs who agree that He would be their parathanthran ; in srIvakuNtam too He is a parathanthran, but the ones there don’t agree to that, so here He is looking for His adiyArs to tell Him what to do. Actually in srIvaikuNtam too, hH grows under the stick (scepter) of srI sEnApathi AzhvAn, in the lap of thiruvananthAzhvAn, and under the feathers of thiruvadi (garudAzhvAn).
+
+kOyil kAppAnE – as they are very little girls, they are calling him by the work he is doing; that person also enjoys being addressed like that so they are using these words; whatever name would indicate devotees’ progress of subservience, that is the name that AthmA enjoys.
+
+It is also considering him equivalent to a bhAgavatha. *பாகவதனை முன்னிட்டுக் கொண்டு பெருமாளைப் பற்ற வேண்டும்*.
+
+kOyil – the place where He resides; He resides also in thirumanthram; kOyil kAppAnE – Oh the protector of thirumanthram from anadhikAris (those who do not have inclination/qualification to learn thirumanthram).
+
+==\> rAmAnujar. This pAsuram is addressing emperumAnAr.
+
+nAyagan -\> udaiyavar holds the central place of [AchArya guru paramparai](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/).
+
+nandha gOpan -\> emperumAnAr protected us cows.
+
+udaiya -\> ‘udaiyavar’ (holds control of both the vibhUthis of emperumAn as bestowed by Him to emperumAnAr).
+
+‘kOyil kAppAnE’ -\> protected kOyil (srIrangam) and many other temples; rAmAnujar organized all the activities of many temples, how and who should do what and when, and so on, which are followed even today. Because of him, our *sampradhAyam* and the *temples* have been *protected*.
+
+**kOdith thOnRum thOraNa vAsal kAppAnE**
+
+The guard of the temple gives his permission signalling with his eyes, and the gOpikAs proceed to entrance door and wake up the guard of the entrance.
+
+Thinking “someone might stop our goal!”, they are falling on everyone’s feet. They would pray even to other dEvathais to save kaNNan – wouldn’t they go pray to the guard who is *fond* of kaNNan?
+
+kodith thOnRum – since his thirumALigai looks similar to others’, nandhagOpa has hung decorative flags in front of his thirumALigai. He did that also to make sure that if gOpikAs came looking for kaNNan in the middle of the night, they would be able to identify his house without any problems;
+
+Those who arrange for water booth would erect tall poles with flags so that people coming from afar could see this sign from a distance and feel better and rush to them for water. nandhagOpa has erected these decorations for us to come here and enjoy kaNNan. (so please open the door).
+
+vAsal kAppAnE – kodi and thOraNam are insentient things (achEthanam), they cannot ask us to proceed. So you please let us inside.
+
+Once, kaNNan had told the guards to allow arjunan to take away subhadhrA; to you also kaNNan would have told to allow us inside if we showed up.
+
+Oh you who protects the meanings of ‘a’ (‘அ’) and nama: which indicate His ability to protect us.
+
+=\> rAmAnujar: kodi thOraNa vAsal -\> Entrance to srI vaikuNtam -\> emperumAnAr is protecting that, and enabling anyone to reach vaikuntam who has done saraNAgathy through an AchAryan associated with him. { *viNNin thalai ninRu vIdaLippAn; விண்ணின் தலை நின்று வீடளிப்பான்* }
+
+**maNik kadhavam**
+
+She sang ‘*mAmAn magaLE maNik kadhavam*‘ to gOpikas’ houses – this is krishNan’s thirumALigai so she is even more enthusiastic to sing praises of the door.
+
+This door would attract the adiyArs to go inside; once they are inside maNi vaNNan’s beauty would make it impossible for them to go out, making us say *‘மற்றொன்றினைக் காணாவே’ maRRonRinaik kANAvE* \[amalanAdhipirAn\] – ((after seeing your beauty), my eyes won’t see anything else).
+
+**maNik kadhavam thAL thiRavAi
+
+“**Please open this beautiful and attractive door with gems embedded”.
+
+“This is an unsafe town (for kaNNan), and you are coming here in the middle of the night and asking to open the door. Who are you?”
+
+“In this place where kaNNan is there, who removes our fears, what is there to be afraid of?” (prahlAdhan said to his father that there is no fear in him because he thinks of ananthan who removes our fears).
+
+“Is this thrEthA yugam, with the father (dhasarathan) very strong who killed samparan an enemy of dhEvas, and with the sons growing like lions, with ministers like vasishtar, and a country like thiru ayOdhdhi which other kings are afraid of?  No, this is near the end of dhvApara yugam rubbing shoulders with kali yugam, father is of soft nature, the kids here are very small and naughty, this place is not even a town, kamsan the enemy, things that move turn out to be asuras bent on killing Him. Can I be without any fear?”
+
+“should you be afraid of us girls too?”
+
+“sUrpaNakA was a girl too”
+
+“She was a rAkshasi. We are small cowherd gOpikAs who are born to the gOpas who fear for this boy’s safety (*இவனுக்கு என்வருகிறதோ!*)”
+
+“After pUthanai I have to be afraid of even cowherd women”
+
+maNik kadhavam thAL thiravAi: Please save us by removing any inclination towards AthmAnubhavam which results in svAthanthriyam (feeling independent of perumAn).
+
+rAmanujar – we request rAmanujar to open our minds to receive gyAnam.
+
+**Ayar siRumiyarOmukku**
+
+We are small little cowherd gOpikAs, too innocent to know even counting, we did not come alone like phUthanai, we are the gOpikas from all of 5 lakh houses of thiruvAyppAdi.
+
+“Can I trust because something is small? (That asuran) came as a little calf too (*கன்றாயன்றோ வந்து நலியப் பார்த்தது*).  Tell me what you came here for, and I will judge about you”
+
+**aRai paRai**
+
+“We came to get paRai (instrument) for nOnbu” – trying to say that it is an important matter.
+
+“For that I will ask when they wake up. You may wait.”
+
+**mAyan –** kaNNan who seems to be under the control of the gopikAs
+
+**maNivaNNan**
+
+maNi – gem – one can easily handle/control it by tying into their saree – Even if He does not get under their control, they would not let go of Him because of His beauty
+
+rAmanujar – He is the central gem of the chain of [AchAryas](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/).
+
+**nEnnalE vAi nErndhAn –** You do not have to tell Him about this, He promised us yesterday itself that we can go to Him at this time.
+
+**nennalE** – not like today when we are begging you, it was the wonderful yesterday when he was begging us
+
+**vAi nErndhAn**
+
+“How can I trust His words told in public”
+
+“He gave His word to dhraupathi in public and it did not fail. What he promised us also would not fail.”
+
+nennalE vAi nErndhAn – rAmAnujar -\> nammAzhvAr informed madhurakavi AzhvAr quite earlier about bhavishyadhaAchArya (rAmanujar) when he asked madhurakavi to boil water from thAmiraparani river. He also said long ago, ‘*kaliyum kedum kaNdu kONmin*‘ about how rAmAnujar would help defeat kali by spreading the truth about samskritha and thamizh vEdhams (dhivya prabandhams).
+
+The guard continues, “Though He told you yesterday, shouldn’t there be some use of His putting us for guarding here? Aren’t we here to refuse entry to some people; Is He responsible for our duty? I need to know what you are thinking of doing. You are all here with the expectation of getting something from Him (paRai related to nOnbu)”
+
+**thUyOmAi vandhOm**
+
+“‘paRai’ is just a front. We are ananya prayOjanaigaL (not expecting anything except perumAn). We want to do kainkaryam (mangaLAsAsanam) and that is the only thing we want.
+
+vandhOm – “we are doing what He should have done (come to us).”
+
+“What is the sign that you are ananya prayOjanaigaL? (not prying Him for a benefit other than Him)”
+
+**thuyil ezhap pAduvAn**
+
+“We came here to sing thiruppaLLiyezhuchchi for Him (wake Him up).” sIthA pirAtti enjoyed how He was sleeping (when kAkAsuran troubled Her, before She woke Him up). Here these gOpikAs want to enjoy looking at Him slowly get up.”
+
+These are the gOpikAs with the background of those who sang ‘*arangaththammA paLLi ezhundharuLAyE* \[thiruppaLLiyezhuchchi\]’.
+
+Though he understood their hearts, the guard wanted to enjoy talking to them more, so he has been trying to act strict. When he says “Okay, I will open; please wait”, they say:
+
+**vAyAl munnamunnam mARRAdhE**
+
+Even if you think in your mind negatively, please do not say it in words.– it might become true and affect our goals. perumAL accepted vibIshaNan only after sugrIvan agreed that vibhIshaNan should be treated equal to them.
+
+rAmAnujar: unlike prior AchAryas who wanted to put people through a lot of test and then give the meanings and rahasyams, emperumAnAr! You wanted to give those to anyone who sincerely wanted to learn.
+
+**ammA**
+
+Making him feel special; Is the one inside kind to us, or are you the one who is kind?
+
+The guard finally says, “pull the lock, and push the door open”
+
+**nee nEsa nilaik kadhavam nIkku**
+
+That door is even more affectionate (to krishNan). It won’t open if we pushed; only you please open it.
+
+All chEthanAchEthanams (sentient and insentient), all in thiruvAippAdi are for kaNNan (unlike in kamsan’s palace where everything is for killing Him).
+
+As a protector of perumAn you are making sure that only the right people are allowed inside; because of your extreme affection towards Him, you are not allowing those who are fond of Him too? So you please get convinced and you open the door for us.
+
+rAmAnujar/AchAryar: We the sishyAs know that our efforts won’t help, it is only YOUR wish and your blessing / anugraham that will help us to be a srIvaishNava, and to learn the meanings of vEdhams and dhivya prabhandhams (*srI vachana bhUshaNam: sadhAchArya prasAdhaththAlE varugiRa bhagavath prasAdhaththAlE enRu thuNindhu – ஸதாசார்ய ப்ரஸாதத்தாலே வருகிற பகவத் ப்ரஸாதத்தாலே என்று துணிந்து*).
+
+In this pAsuram, they get permission of the guards of srI nandhagOpa’s thirumALigai, to go inside and do kainkaryam of singing thiruppaLLiyezhuchi through adiyArs.
+
+------------------------------------------------------------------------
+
+English translation Raghuram srInivAsa dhAsan
+</details>
 </details>
 </details>
 
@@ -24089,6 +29576,147 @@ From “AmparamE--NandagOpAlA”, AchAryan, who stands in the form of PithA is i
 जरदंशुकवत् सुखेन देहं कृतिनः केशवपादुके त्यजन्ति ॥  
   
 शुभम् ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+emperumAn nandhagOpAlA – O nandhagOpa who is our swAmi!  
+aRam – who donates  
+ambaramE – clothes  
+thaNNirE – water  
+sORE – and food (all the time, all of it),  
+ezhundhirAi – please wake up;  
+asodhAi – dear yasOdhai pirAtti!  
+kozhundhE – fine one among us  
+kombu anArkkellAm – women who are like vanji tree that is full of flowers  
+kula viLakkE – who is a bright lamp for the cowherds  
+aRivuRAi – please wake up!  
+umbar kOmAnE – O dhEva dhEva!  
+ambaram Udu aRuththu – who pierced the AkAsam (space)  
+Ongi – raised  
+ulagu aLandha – and kindly spanned/measured all the worlds,  
+uRangAdhu – without sleeping,  
+ezhundhirAi – please get up;  
+selvA – O srImAn!  
+baladhEvA – O baladhEvA!  
+sem pon kazhal adi – (who is) having reddish gold thiruvadi (of wealth),  
+umbiyum nIyum – your brother kaNNan and you  
+uRangEl – please do not sleep.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**ambaramE thaNNIrE sORE**
+
+Clothes, water, food whatever is needed for people, nandhagOpar gives them all;
+
+The ‘E’ and the end of these words is to question whether this is all what nandhagOpar has learned to do; that it looks like as if he keeps doing each and every one of it only.
+
+ambaram: saree; also means sky/space (this meaning is used in 5^(th) line of this pAsuram – *ambaram Udu aRuththu*).
+
+**aRam seyyum**
+
+he is giving all these things out of kindness, and as if that is his life, and without expecting anything in return.
+
+Like how you give the people what they need for life, please give us what We need for our life – kaNNan!
+
+**emperumAn …**
+
+You give sarees/clothes (bhOgyam as it gives comfort), water (dhArakam, life-saving), and sOru (bhOshakam, nurturing); go got us these things for us which is in one form that is krishNan;
+
+Can all the three be one krishNan? Yes, nammAzhvAr agrees! ‘*uNNum sORu (bhOshakam), parugu nIr (dhArakam), thinnum veRRilai (bhOgyam), ellAm kaNNan*’.
+
+\[This applies to AchAryan as well – he can be many at the same time for sishyas:  *srI vachana bhUshaNam of piLLai lOkAchAryar**:*** *manthramum, dhEvathaiyum, Phalamum, PhalAnubandhigaLum, palasAdhanamum, aihika bhOgamum ellAm AchAryan enRu ninaikkak kadavan / “mAthA, pithA, yuvathaya:”  engiRa slOkaththilE, ivvarththaththai paramAchAryarum aruLich cheidhAr. (ஸ்ரீவசந பூஷணம்**:** மந்த்ரமும், தேவதையும், பலமும், பலாநுபந்திகளும், பலஸாதநமும், ஐஹிகபோகமுமெல்லாம் ஆசார்யனென்று நினைக்கக் கடவன். “மாதா பிதா யுவதய:” என்கிற ஸ்லோகத்திலே, இவ்வர்த்தத்தை பரமாசார்யரும் அருளிச்செய்தார்*).\]
+
+Since you are intending to give kaNNan to us who are always living for him, you are our perumAn.
+
+As it seemed that nandhagOpar woke up and gave his permission, they proceed to wake up yaSOdhA.
+
+Unlike how they are going to wake up nappinnai first and then krishNan, why did they first wake up nandhagOpar instead of yaSOdhA? Since she wanted to be near kaNNan, she is sleeping inside.
+
+This refers to emperumAnAr as well. \[-Ar: adding Ar is to show more respect. (maman-ar).\]
+
+*svApadhEsam* for the above lines: AthmA‘s nature of working on emperumAn’s happiness, removal of bhOgam of our own when doing that, and because of that the kainkaryam – our AchAryan gives these as if this is all he is going all the time for his sishyAs.
+
+**kombanArkkellAm kozhundhE**
+
+She (yaSOdhA) is the head of all the people who have got daughters. She is the only mother who had the joy of enjoying perumAn compared to all other mothers of various avathArams of perumAn.
+
+kombu – ‘vanji’ tree’s.
+
+anAr – like the kombu
+
+kozhundhu grows first out of the tree, so it is the head; if any problem happens to the root, it is the kozhundu that would first look dull.
+
+kozhundhE –  if any gOpikA is having any problems, isn’t it your face that becomes dull?
+
+**kula viLakkE –** you are the light of the families of all these gOpikAs
+
+**emperumAtti –** you got our krishNan for us, and so you are our swAmiNi!
+
+**yaSOdhAi –** Unlike nandhagOpar, being the same gender you can understand our angst; when nandhagOpar who is strict has himself woken up, you who is kind (to kaNNan) can still be sleeping?
+
+like yaSOdhai, prapannas also can tie Him – with thirumanthram (*srI vachana bhUshaNam: thirumanthram kai pugundhavARE Iswaran kai pugurum… prApaka lAbham thirumanthraththAlE. ஸ்ரீவசந பூஷணம்: திருமந்த்ரம் கைபுகுந்தவாறே ஈஶ்வரன் கைபுகரும்… ப்ராபக லாபம் திருமந்த்ரத்தாலே*.).
+
+**aRivurAi –** if you wake up then all our troubles will go away
+
+After getting the acceptance from yaSOdhai pirAtti, they proceed to inside and wake up krishNan.
+
+*svApadhEsam:* Like how the vanji plant would bend and accommodate to the flows of the river, of all the manthrams that make themselves appropriate based on the interest of samsAris, thirumanthram is considered the head, like a lamp for the prapannas, natural swami for them, which can give life in good ancestry and other benefits. (*mumukshuppadi: chEthanar ninRa ninRa aLavukku IdAyirukkum. முமுக்ஷுப்படி:  சேதநர் நின்ற நின்ற அளவுக்கு ஈடாயிருக்கும்.*)
+
+**ambaram Udu aRuththu Ongi**
+
+For dhEvas, who come to you asking for their own benefits, you grew big and strong (as thrivikraman) into all the space regardless of whether they are good ones or not;
+
+You grew with your kindness, with your guNam of protection as the water for growing.
+
+**ulagaLandha**
+
+Like a mother who keeps her arm on her child while sleeping next to it, you grew while placing your kind thiruvadi on everyone regardless of whether they were aware of it or interested in it;
+
+**umbar kOmAnE**
+
+And by doing them the favor you got dhEvas/nithyasUris under your spell. They and these gOpikAs are lost to the simplicity/approachability of perumAn who used His most supreme feet for small tasks like covering the forests and small places  (the world).
+
+**urangAdhu ezhundhirAi**
+
+Do we have to be men or be those who come to you asking for own benefits in order for you to pay attention? Can it not be gOpikAs who came to you for doing only kainkaryam? You touched your lotus feet on all the people, made it so easily available to even those who did not realize your greatness – we know its greatness, can you not show your feet to us?
+
+Can you at least show us your face?
+
+You who stole our sleep, is happily sleeping here? We had heard that you deeply missed a woman and suffered with no food or sleep (*anidhra: sathatham **rAma**:*). We thought that would happen here too, and what we see here is upside down. *அழகிதாயிருந்தது!*
+
+The gOpikAs woke up and got their acceptance in this order:
+
+adiyAr – nandhagOpar;  
+pirAtti – yasOdhai;  
+perumAn – krishNan.  
+\~\~\~\~~ praNavam.
+
+Since He did not wake up even after saying all these, they realize their mistake that they should have woken up nambi mUththa pirAn (balarAmar) first (that is, go to perumAn through adiyAr), so they wake up balarAmar:
+
+**sem poR kazhal adich chelvA baladhEvA**
+
+krishNan came to this world after you – you were born here first and blessed this place with your golden feet; The wealth that iLaiya perumAL (lakshmaNan) got after being born later, you got by being born earlier; Like lakshmaNan you also got the wealth that is kainkaryam, shouldn’t you also be awake like lakshmaNan? Didn’t he stay awake to protect pirAtti and perumAL when they slept! Aren’t you too great in getting krishNan together with this gOpikA (ANdAL)? If so, is it acceptable for you to be sleeping now?
+
+When AzhvArs are having Udal (tiff) with perumAn they would refer to Adhi sEshan as ‘*thI mugaththu nAgaNai*‘ (bed of serpent who emits fire from his face)**;** when are happy about perumAn they would be kind and say ‘*nAgaNai misai nampirAn* (perumAn who is on a comfortable bed of Adhi sEshan)’. Here they are being nice and saying ‘*sem poR kazhal adi chelvA*‘.
+
+\[perumAL requested lakshmaNan (Adhi sEshan), “You are born as younger brother and are doing so many kainkaryams to me in this avathAram. During another avathAram please be born as elder brother to me”. In krishNa avathAram, Adhi sEshan was born as elder brother balarAmar, and did kainkaryams to kaNNan!\]
+
+**umbiyum nIyum urangEl**
+
+(addressing balarAmar). “He is beloved to you and you are beloved to Him, and both are sleeping with legs on each other; He being younger brother is nice to you, you being adiyAr (*chenrAl kudaiyAm…*) is nice to Him and we in the middle are losing His time with us as you both are sleeping”.
+
+“Those who lie on the bed would sleep, but is there sleep to the bed itself? You (balarAmar) who is His bed, please wake up, and also wake Him for us; we are His bed, and give Him to us.”
+
+In this pAsuram ANdAL wakes up nandhagOpar, yasodhai pirAtti, then both krishNan and balarAman. They go through the proper order to krishNan.
+
+------------------------------------------------------------------------
+
+English translation Raghuram srInivAsa dhAsan
+</details>
 </details>
 </details>
 
@@ -25274,6 +30902,196 @@ This paasuram is the second of the three Paasurams, where the most merciful Moth
 तिरुमूऴिक्कळत्ताऩाय् मुदलाऩाये!  
 तॆऩ्ऩाऩाय्! - तिरुमालिरुञ्जोलै। वडवाऩाय्! - तिरुवेङ्गडम्। कुड पालाऩाय्! - श्रीरङ्गशायियै। कुणबाल मदयाऩाय्! - मऩ्ऩारैयॆऩ्ऱुम्, तिरुक् कण्णबुरम् ऎम्बॆरुमाऩै ऎऩ्ऱुम् पूर्वर्गळ्। पॆरिय मुदलियार् पक्कल् तमक्कु आदरत्ताले मऩ्ऩार् ऎऩ्बर् उडैयवर्। इवरुडैय आदरातिशयत्तैप् पार्त्ताल् तिरुक्कण्णबुरम् ऎऩ्ऱु पॆरियवाच्चाऩ् पिळ्ळै।  
 शुभम् ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+madham undhu kaLiRRan – strong like an elephant that is driven by fury producing water in eyes,  
+OdAdha thOL valiyan – with strong shoulders so he does not run away from the battle field,  
+nandhagOpAlan marumagaLE – O daughter-in-law of such nandhagOpar!  
+nappinnAi – who possesses the name of nappinnai!  
+gandham kamazhum kuzhalee – O who has got her hair/tresses emitting fragrance all around!  
+kadai thiRavAi – please open the door;  
+vandhengum kOzhi azhaiththana kAN – spreading in all four directions, the cocks are yelping – please see.  
+kuyil inangaL – (also) groups of cuckoos  
+mAdhavi pandhal mEl – (sleeping) on the pandhal (structure for giving shade) having plants of kurukkaththi  
+kUvina pal kAl kAN – calling many times, please see.  
+pandhu Ar virali – O you having fingers holding the (flower) ball (which gets kaNNan to lose to you),  
+un maiththunan pEr pAda – (for us) to sing the names of your nAthan (husband) krishNan,  
+vandhu – come walking  
+sIr Ar vaLai olippa – with your sweet bangles making jingling sounds  
+sem thAmaraik kaiyAl – and with your hands that are reddish like a lotus  
+magizhndhu thiRavAi – open the door happily.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**undhu madhakaLiRRan**
+
+Strong like the elephant that is pushed by musth;
+
+AchAryan removes our aggressiveness.
+
+**OdAdha thOL valiyan**
+
+Strong, and would not back off when looking at the enemies;
+
+Saying these things about nandhagOpan is to reduce their angst about dangers to krishNan.
+
+thOL valiyan – when we are afraid thinking about our pApams/karmas we think about perumAn’s strength and reduce our fear.
+
+OdAdha – such strength is not common in this place.
+
+AchAryan havng the strength of gyAnam
+
+**nandhagOpAlan marumagaLE**
+
+Referring to nappinnai as the daughter-in-law of the great nandhagOpalan, instead of as daughter of srI kumbar. This is what she likes too – like how sIthA pirAtti is fond of referring herself as dhasaratha chakravarthy’s daughter-in-law.
+
+nandhagOpAlan – AchAryan who saves us;  marumagaLE – If emperumAn can be amicable like a son to AchAryan, then there is nothing wrong in saying pirAtti as AchAryan’s daughter-in-law.
+
+**nappinnAi**
+
+Since she (nappinnai) kept quiet thinking that after krishNan was born in this thiruvAippAdi, every girl became a daughter-in-law of nandhagOpan, so this is not specifically about me, the gOpikAs say, ‘nappinnAi’.
+
+**gandham kamazhum kuzhali**
+
+Fragrance becomes meaningful on the day of joining nappinnai’s divine plait;
+
+It is said that emperumAn is the source of all fragrances *‘sarva gandha:’,* and her plait gives fragrance even to Him.
+
+She attracts emperumAn with this, encourages Him to protect those who surrender to him, and makes everyone appreciate and celebrate Him.
+
+**kadai thiRavAi**
+
+krishNan’s fragrance and your fragrance have mixed and its flooding your place, please open your doors and let them out for us to quench our separation; please open the dam for us;
+
+Please remove our ignorance (agyAnam).
+
+“why are you waking us in the mid-night?”
+
+“it is dawned”
+
+“how do you say that?”
+
+**vandhu engum kOzhi azhaiththana kAN**
+
+“The roosters are crowing”
+
+“Just one of them doing that will make it a dawn?”
+
+“engum kOzhi azhaiththana” (everywhere) – like tapping on our laps to wake us up.
+
+**mAdhavip pandhal mEl**
+
+If the cuckoo birds which slept in a cozy bed have woken up and are cooing, then it is not a sign?
+
+“Just one of them does not make it a dawn”
+
+**palkAl kuyil inangaL kUvina kAN**
+
+“The one bird is calling so many times after not seeing you in the morning”.
+
+“Just one calling many times would not make it a dawn”
+
+“different varieties of them, calling you for a long time”
+
+**pandhAr virali**
+
+“It is our loss that we are not achEthanams (insentient)”
+
+“why so?”
+
+“then we would have been in your hands (like that ball)! “
+
+nappinnai won krishNan in playing the flower ball, and she is holding the ball in one hand and hugging krishNan with Her other hand; He is for enjoyment (bhOgam), and the ball is for playing (leelai);   *nAram* (jeevAthmAs, etc.,) in one hand, and *nArAyaNan* in the other hand;  vibhUthi in one hand, vibhUthimAn in another. From this, with these two relationships, Her purushakAram can be seen.
+
+Flower ball is like devotees – pirAtti is holding us in one hand and perumAn in the other and is always helping the two parties reach each other.
+
+can you not include us in your game? and we will nicely play with you and krishNan.
+
+“What have you come here for?”
+
+**un maiththunan pEr pAda**
+
+maiththunan:  husband
+
+When you are having interesting arguments with your husband, we want to join your side and say things that would support your side, and talk about His (mis)deeds; don’t the children always side their mother when there are any arguments between parents? Like how when sIthA pirAtti told iLaiya perumAL that she won the swimming race against perumAL, then iLaiya perumAL also supported only pirAtti.
+
+when you are happy together, we will also go along with it.
+
+un maiththunan – like it is phrased in the first part of dhvaya manthram.
+
+pEr pAda – nAraNa nambi has got so many names; also He can be identified as this girl’s adiyAn and that girl’s adiyAn;
+
+pEr pAda – when you both play with the ball and He loses, we want to sing His names for that.
+
+The girls tell nappinnai pirAtti that krishNan is common to all the girls in thiruvAyppAdi, without us He is not complete, etc..
+
+Hearing this, pirAtti says, “If so, krishNa! open the door”.
+
+But, He says, “If they are on your side, would I open the door for them?”.
+
+pirAtti tells the girls, “I have setup the doors to automatically open for you. Come inside”
+
+==\> They reply: ” We cannot get You by ourselves, we can get only by yourselves;  we look for your efforts”:
+
+**senthAmarai kaiyAl**
+
+pirAtti, we look for your hand – perumAn keeps His Hand in the pose that says ‘anjEl’ (don’t be afraid) when we are worried about our pApams. Your hand says ‘anjEl’ – that we shall not be afraid of perumAn’s svAthanthriyam. perumAn is also fond of your hands;
+
+Your hands which have become red due to playing with the Flower ball.
+
+kai (hand) – implies gyAnam. (AzhvAr sang: gyAnak kai thA (thiruvAimozhi 2-9-2)
+
+Flower’s attributes are beauty, softness, and fragrance. In svApadhEsam, these are: beauty – reducing interest in other matters; softness – reducing enjoyment for self on other matters; fragrance – love for Him.  kai – gyAnam with these understanding.
+
+nappinnai tries to open the door but without her bangles making any noise as she had raised them tight in her arms:
+
+**sIrAr vaLai olippa**
+
+open, with your bangles making sweet jingling sounds; like how the rain clouds would thunder and rain;  we would survive by hearing that sound of your bangles;  since you are always with Him – ‘*agalakillEn iRaiyum* \[thirvAimozhi\]*‘, *those bangles stay in your arm – *sangu thangu mun kai nangai* \[*thiruchchandha viruththam-57*\]; it is unlike our arms that don’t hold the bangles due to separation, like *‘iru kaiyil sangivai nillA’ (thirunenunthANdakam-24).* It would stay in their hands only if they both together (with krishNan helping) put the bangles in their arms (after the nOnbu).
+
+with that sound krishNan also would wake up and we will live happily.
+
+svApadhEsam – with ever lasting bhagavath sambandham, having the brightness due to getting the meanings of rahasyams.
+
+As nappinnai thought she should not be separated from krishNan, she tried to open the door while lying down:
+
+**vandhu thiRavAi**
+
+Please give us the fame that **“**she walked a few steps for gOpikAs”. Please walk a few steps this way and that way and open the door – krishNan would enjoy the beauty of your walk and so would we see that and live happily;
+
+svApadhEsam – without considering our efforts, you please come and remove our agyAnam related to obstacles related to svarUpam (our/His nature), upAyam (means to reach Him), and purushArththam (goal :- kainkaryam).
+
+**magizhndhu**
+
+without thinking of the dharmA like “when these gOpikAs are standing outside could we have other anubhavam”, come and open the door with happiness in your mind, that it is a blessing for you; show your happy face after being with Him; we wanted to do nOnbu to ‘*magizhndhu nIrAda*‘ (take bath happy / be with krishNan happily), and as a main benefit we want to see you happy.
+
+More than being with Him, you are happy to see His adiyArs – we want to see that happiness so please open the door.
+
+The reason for doing kainkaryam is to see thAyAr perumAL’s happiness; (owner becomes happy when he gets his properties that is we.)
+
+svApadhEsam – purushakAram be yours.
+
+vaLai Olippa – reduce the angst of *ears*  
+pEr pAda – reduce the angst of our *tongues*  
+senthamarai kaiyAl – reduce the angst by *touch*  
+gandham kamazhum kuzhali – reduce the angst by smell  
+magizhndhu – with all the *indhriyams* becoming happy, your *manas* will get the happiness.
+
+AchAryan ==\> emperumAnAr is very fond of this pAsuram.
+
+206^(th) item in **vArthAmAlai** by pinbazhagiya perumAL jIyar who is a sishya of nampiLLai:
+
+nampiLLai says, “As emperumAnAr was reciting this line from the pAsuram’s ‘*sIrAr vaLai olippa vandhu thiRavAi*‘ (open the doors, with your bangles making sweet music), he happened to come in front of thirukkOshtiyUr nambi‘s thirumALigai, and at the same time nambi‘s daughter opened the door to go out, (with her bangles making noise); emperumAnAr felt that this is nappinnai pirAtti herself and he prostrated in front of her, falling on the floor; she got afraid and ran inside the house; when her father asked what was the matter, she told her father that emperumAnAr fell on her feet; when emperumAnAr came insde, nambi knowing the reason, asked emperumAnAr*,”iLayAzhvIr! Are you doing recital of undhu madhakaLiRRan?” ‘  (இளையாழ்வீர்! இப்போது அநுஸந்தானம் உந்துமதகளிற்றனோ?” என்று அருளிச்செய்தாரென்று பிள்ளையருளிச்செய்வர்.)*
+
+------------------------------------------------------------------------
+
+English translation Raghuram srInivAsa dhAsan
+</details>
 </details>
 </details>
 
@@ -27749,6 +33567,130 @@ Uसरणाकतियुम् सात्विकत् तियाक�
   
 शुभम् ।
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kuththu viLakku – (with bright) lamp  
+eriya – lit up  
+pancha sayanaththin mEl ERi – climbing on to the mattress made of cotton  
+kOdu kAl kattil mEl – on the bed with legs made of elephant tusks,  
+meththenRa – and very soft,  
+vaiththuk kidandha malar mArbhA – O (krishNA) you have placed your broad chest  
+kongai mEl – on the divine chest  
+nappinnai – of nappinnai  
+koththu alar pU kuzhal – who is having hair that holds bunches of flowers,  
+vAi thiRavAi – open the mouth and talk;  
+mai thadam kaNNinAi – Oh (nappinnai) who is having broad eyes decorated with mai (kAjal)  
+nI – you are  
+ottAi kAN – not agreeing  
+thuyil ezha – to wake up  
+un maNALanai – your husband kaNNan  
+eththanai pOdhum – even for a second;  
+pirivu ARRagillAyAl – you are not able to tolerate separation from Him  
+eththanaiyElum – even for a short time;  
+thaththuvam anRu – (this) is not according to your svarUpam (your true nature)  
+thagavu anRu – and it is not matching your true behavior.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**kuththu viLakkeriya** (with the lighted lamps)
+
+While we are desperately waiting here, you (nappinnai) are having krishNAnubhavam. Unlike we who had to wait for elders to give permission (for nOnbu, krishNAnubhavam), (you) without any worry about the dawning day, without having to look for dark for going with krishNan (*naLLirutkaN ennai uyththidumin* – nAchiAr thirumozhi – 12-3); you are enjoying with krishNan making this morning as a night; and with lighted lamps, you are lying in bed looking at krishNan’s face – what a wonderful opportunity for you!
+
+(viLakku – gyAnam)
+
+**kOttukkAl kattil mEl**
+
+This bed is made of tusks of *kuvalayApIdam*; as a brave wife of krishNan you cannot sleep in any other bed; unlike us who have to search for Him all over brindhAvanam, you are with Him inside the house in the bed without any shyness. This is a great blessing for you!
+
+kattil – instead of saying to imply the bed’s greatness using respectful words like ‘thiru paLLik kattil’ they say just ‘kattil’ – due to their belonging to cowherd clan (ஜாதிப் பேச்சு).
+
+svApadhESam ==\> The wild elephant is the ‘me/mine’ in us. The four legs of the bed relate to four types of this *ahankAram* 1) – *sEshathvE karthruthvam* (when thinking that we are the only good devotee who worships emperumAn; and we do it for our own benefit only); 2) *gyAthruthvE karthruthvam* (when thinking only we have got a better knowledge about emperumAn); 3) *karthruthvE karthruthvam* (when thinking that we are solely capable and responsible for doing tasks); and 4) *bhOkthruthvE karthruthvam* (when enjoying for our own sake).
+
+**meththenRa**
+
+While we are desperately waiting here, you are enjoying about the inner size and outer size of the mattress, and it is fitting you, and you are sleeping happily!
+
+**pancha sayanaththin mElERi**
+
+mattress made of soft cotton; decorated with five colors; bed having the five attributes, being beautiful, cozy, fragrant, wide, and warm.
+
+Like in srI vaikuNtam how we would step on your bed to climb and come to you, should you not wish for us to climb on this bed and come to you?
+
+While we are waiting, shouldn’t you feel the bed to be uncomfortable for you krishNa? Parents won’t be comfortable in the bed that the kids did not jump and play on;  you would not be comfortable in your bed if we don’t come sit on your lap – like in srI vaikuNtam; there also, you will ask “*kOsi?*” (Who are you?) and we will say “*aham brahmAsmi*” (I am brahmam – i.e., your (bhagavAn’s) body).
+
+svApadhESam==\>The four types of ahankAram are removed when we (climb) learn and follow AchAryan’s words related to [artha panchakam](http://ponnadi.blogspot.in/2013/01/thiruppavai-artha-panchakam.html) thus softening us like the mattress.
+
+**koththalar pUnkuzhal nappinnai**
+
+nappinnai with beautiful flowers in her thick hair; they blossom due to the contact with her hair – she is *vAsam sei pUnkuzhalAL* (thiruvAimozhi 10-10-2) – her hair gives fragrance to the flowers; whereas, we said ‘*malar ittu nAm mudiyOm*‘ (won’t wear flowers) while doing nOnbu.
+
+**nappinnai kongai mEl vaiththuk kidandha**
+
+He has kept her divine breast on Him; or, He has kept his face on Her divine breast – and sleeping happily instead of trying to open the door. (thiruppAvai thaniyan also mentioned how ANdAL woke him up at this time).
+
+breast -\> bhakthi / love for Him.
+
+**malar mArbha**
+
+They are addressing krishNan.
+
+The safety She gets from His broad and soft chest. His chest is so broad that Hers feels so small (like in *‘muRRAra vana mulaiyAL pAvai* \[thirunedunthANdakam-19\]); He feels happy like a flower blossoming, and His chest becomes even bigger because of Her breasts felt on His chest. That is, He gets multiplying happiness to see our love for Him.
+
+If we say that His chest becomes bigger He becomes happier etc., would it not contradict with what vEdhas say, that He (brahmam) does not change, it is complete, etc.? The meaning of those words in SRuthi is that He does not have such characteristics like us. If He does not melt for adiyAr’s bhakthi, that would become a drawback for Him – He would be no different than a stone, isn’t it?
+
+This is the key phrase of the pAsuram’s actual meaning.
+
+{malarndha mArbu of perumAn: perumAn‘s wide chest indicates His kind heart for His adiyArs. First, pirAtti argues for us with perumAn and makes Him accept us in spite of our pApams. This was in the previous pAsuram – pirAtti has got a kind heart for us. Once perumAn accepts adiyArs, even if pirAtti argues with Him saying that we did a lot of pApams and so He should leave us, perumAn would beg/argue with pirAtti in order to keep us with Him. He would say that if He accepted someone who did not do any pApam then what would be great about that.. only if He accepted people like us with pApams would His greatness be visible. He would go another step further and say that whatever we did is not pApam at all! It is like the kids would be quiet and obedient when they go to a house of someone else – but they would do all sorts of mischief only under the shadow of their parents in their house – likewise, these are all our children, whatever they do is within the support of our shadow… so don’t make it a big issue, let them be with me…. says perumaL. (*mumukshuppadi**:** sErppArE pirikkum pOdhum vida mAttAdhE rakshikkiRa ennai.. /* *முமுக்ஷுப்படி:*** *சேர்ப்பாரே பிரிக்கும் போதும் விட மாட்டாதே ரக்ஷிக்கிற என்னை..*). That is why ANdAL says here, that pirAtti’s chest seems small when she is hugging perumAL – His kindness is so big.
+
+(One more thing.. pirAtti is nudging perumAn to leave us – this is only to test Him to make sure that He accepted us out of His own affection and not just because pirAtti recommended us first. When perumAn pleads to Her that He would not leave us, then She becomes extremely happy and confident – similar to how one would shake a pole after setting it to stand on the ground – they shake not to pull it out but to make sure it is going to stay strong). }
+
+What is said for nappinnai being with krishNan is applicable for all jIvAthmAs.
+
+**vAi thiRavAi**
+
+(krishNa!) Please open your mouth and say at least one word in your strong voice; without wishing for anything else we are waiting for you to get up, can you not say even a word? If she is not allowing you to get up, can you not say ‘*mAsucha:*‘ from your bed?
+
+**maiththadam kaNNinAi**
+
+When He tried to say something to them, nappinnai pirAtti is now taking turn to say, ‘You did not allow me, now why are you trying to open the door?”, and with this signal from Her eyes She is shutting His mouth; doing ‘*vAi vAi*‘ (literal: mouth, mouth) -\> (like, ‘chup! chup! in hindi, or, like ‘zip your mouth’).
+
+Now He is in the middle of a beautiful and wide sea that is nappinnai – only when He sees the end/shore would He be able to see us; we who said ‘*mai ittu ezhudhOm*‘ (won’t wear mai in our eyes (as part of nOnbu)), can wear it only if you let us;
+
+we thought it is our bhAgyam and were proud to see your (nappinnai’s) beautiful eyes – but now those eyes are coming in the way of our krishNA anubhavam;
+
+**nI**
+
+The one who is supposed to let us join Him, can you separate Him from us? (**u**kAram in praNavam).
+
+**un maNALanai** – (not) letting your husband
+
+We thought it is our bhAgyam to see krishNan doing the chores with bhavyam (obedience) in the place that you looked at with your raised eye brows; we thought He is *lOka bharththA* (common husband/protector to all); or, they are saying, we now think that krishNan is yours (*maNALan*).
+
+**eththanai pOdhum thuyil ezha ottAi kAN**
+
+You are not letting Him get up even for one second**;** you would get afraid and become pale thinking that He is going away from you even when He is just moving away in bed a little in order to adjust Himself while being with you in the bed.
+
+**eththanaiyElum pirivARRakillAyAl**
+
+But that is not your fault; it is your weakness of not wanting to be separated from Him even for a second. ‘*agalakillEn iRaiyum*‘ and you are enjoying Him every moment; but it is not helping us now.
+
+**thaththuvam anRu thagavu**
+
+*thaththuvam**,** thagavu anRu***:**  thaththuvam – sathyam (truth); thagavu anRu – not dharmam. – Not saying out of our ignorance – really it is not dharmam that you are not letting Him open the door for us.
+
+*thaththuvam anRu**:  *** thathuvam = svarUpam (nature); thathuvam anRu – it is not your nature to separate him from us.
+
+*thagavu anRu**:*** it is not characteristic of you, and does not match your kindness, does not go with your purushakAram bhAvam as well, to separate Him from us.
+
+------------------------------------------------------------------------
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+</details>
 </details>
 
 ### २० - मुप्पत्तु मूवर्
@@ -28772,6 +34714,209 @@ ukkamum TattoLium tanthu: Ukkam is fan for Bhagavath Kaimkaryam (ThiruvAlavatta 
   
 शुभम् ।
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaliyE – O the strong kaNNa!  
+mun chenRu – who goes voluntarily/early (before any problem comes)  
+muppaththu mUvar amararkku – for all the dhEvas (muppaththu mukkOti dhEvas – 33 crore)  
+thavirkkum – and remove  
+kappam – (their) fear,  
+thuyil ezhAi – please wake up;  
+vimalA – Oh the pure one!  
+seppam udaiyAy – (who is) honest (in protecting the devotees)  
+thiRal udaiyAy – (and) strong (to destroy the enemies of devotees)  
+kodukkum – (and who) can give  
+veppam – hardship  
+seRRArkku – to the enemies,  
+thuyil ezhAi – get up from your bed;  
+nappinnai nangAi – O nappinnai pirAtti!  
+thiruvE – who can equal periya pirAtti!  
+men mulai – (who has got) soft breasts  
+seppu anna – like a golden pot,  
+sevvAi – (and) reddish mouth/lips  
+siru marungul – (and) tiny waist,  
+thuyil ezhAi – get up from the bed;  
+thandhu – give (us)  
+ukkamum – fan (Ala vattam, required as part of nOnbu)  
+thattu oLiyum – and mirror  
+un maNALanai – and (give) Him too who is your nAthan,  
+nIrAttu – (and) bathe (i.e., krishNA anubhavam)  
+emmai – us  
+ippOdhE- right away.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**muppaththu mUvar**
+
+muppaththu mukkOti dhEvar (33 dhEvA types like aSvini kumAras; 33 crore dhEvas); will you help only when it is these many numbers? Would you not bless and be with us if the number is 5 lakhs? (number of families of gOpikAs in thiruvAyppAdi)
+
+Would you not help those who are desperate to be with you?
+
+Would you help only those who wake you up and get you hurt by arrows (chakravarthy thirumagan), would you not wake up for us who are fond of just seeing your beauty?
+
+\[ mup-**paRRu**-mUvar – paRRu -\> desires/wants. People with one of three types of desires – aiSvaryArthi – desires wealth; kaivalyArthi – desires enjoyment of his own AthmA only; and prapannan – desires perumAn only. \]
+
+**amararkku**  – for dhEvas
+
+What is the point of helping only those who don’t have death? Should you not be helping us who would die out of desperation when you don’t see us?
+
+Would you only help dhEvas and others who come to you whenever they have some problems? Would you not help us innocent gOpikAs who want nothing but doing kainkaryam?
+
+\[ AthmA never dies, so ‘amarar’ refers to jIvAthmAs too\]
+
+**mun chEnRu –** mun -\> before/voluntarily
+
+you would go by *yourself* and help them even *before* they feel the pain; we are feeling the pain in our hearts because of missing you and can you not open the door for us?
+
+Will you only walk for those who wanted a piece of land? (achith).  Would you not walk and open the door for us who want a view of your beautiful divine face?
+
+You stood in the front during kurukshEthra – even in the front of great arjunan, as his charioteer.
+
+{  
+[AchAryas](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/) go by themselves to sishyas for the well-being (gyAnam) of sishyas and their families. emperumAnAr goes by Himself to a sishyan if the sishyan is not attending upadhEsams properly.
+
+The story about rAmAnujar walking 18 times from kOvil (srIrangam) to thirukkOshtiyUr is well known; but thirukkoshtiyUr nambi, his acharyan, walked many times from thirukkOshtiyUr to srIrangam to meet srI rAmAnujar :
+
+– sometimes to teach him rahasyams,
+
+– once when rAmAnujar‘s food was poisoned by some people who did not like his reforms in the temple, he went on a fasting – as he continued that for more than 3 days, thirukkOshtiyUr nambi came rushing to srIrangam – when rAmAnujar received him near the shores of the river in the hot sand and fell on his AchAryan’s feet – nambi did not ask him to get up for quite long… rAmAnujar was waiting for nambi to tell him to get up, so he continued prostrating down in the hot sand… seeing this, rAmAnujur’s sishyan kidAmbi AchhAn jumped under rAmAnujar to save him from heat of the sand and raised objection *to nambi*.. Upon hearing his words, nambi became very happy! He said that he waited so he could identify someone who is very concerned about rAmAnujar‘s well being; and nambi asked kidAmbi AchchAn to be in charge of preparing safe food for emperumAnAr from then on….
+
+– nambi arranged for thirumAlai ANdAn to teach the meanings of thiruvAimozhi to emperumAnAr; but since rAmAnujar was giving different meanings to some of the pAsurams of thiruvAimozhi while attending thirumAlai ANdAn’s kAlakshEpam, thirumAlai ANdAn got upset and stopped the kAlakshEpam for him.. Again, nambi came from thirukkOshtiyUr to srIrangam, and convinced thirumAlai ANdAn that he himself has heard those meanings from their AchAryan ALavandhAr, and also convinced him that like how krishNan went to sAndhIpani for learning, it is just a formality that emperumAnAr is our sishyar, said thirukkOshtiyUr nambi.
+
+– There are many more such vaibhavam about how AchAryas ‘chenRu’ (went themselves and) took care of their sishyas (maNakkAl nambi -\> ALavandhAr**;** kUra kuLoththama dhAsa nAyan -\> thiruvAimozhippiLLai, etc)  
+}
+
+**kappam thavirkkum**
+
+kappam – kampam – shivering out of fear
+
+You helped dhEvas (who lost their place to asurAs), rid their fear; would you not help us little gOpikAs to avoid our shivering? Would you help only dhEvas who wanted to get rid of their sadness? Would you not help us who wanted to see you get rid of your sleep?
+
+\[ AchAryan helps sishyas having the above three types of desires by highlighting the wrongs of those types: For aiSvaryArthIs he advises not to follow achith (matter); for kaivalyArthis he advises that perumAn is much much greater than the jIvathmA; For prapannas? What do prapannas need to avoid? He advises that prapannas should do kainkaryam but avoid thinking that it is for her/his own happiness; prapannas should do kainkaryam for perumAn‘s happiness only (may become happy at seeing perumAn‘s happiness \[*padiyAyk kidandhu un pavaLa vAi kANbEnE* */* *படியாய்க் கிடந்து உன் பவள வாய் காண்பேனே*.\])
+
+**kaliyE**
+
+Your smartness and style (மிடுக்கு); your strength; for the poor and innocent gOpikAs like us, that is what is lovable;
+
+that is our protecting wall;
+
+**thuyil ezhAi**
+
+For dhEvas it is their comfort and their places (heaven, etc) that are important; for us it is your waking up and opening the door that is important.
+
+**seppam udaiyAy**
+
+you who has the protection – you are our protection; you are protected by AzhvArs (chankam, chakram; AzhvArs); You being honest;
+
+**thiRal udaiyAy**
+
+you had promised not to peruse weapon in the war against kauravas; but when bhIshmar hit arjunan, you forgot about the promise and got bhIshmar into the bed of arrows; you made day as night to give advantage to pANdavas; You may show all your smartness to them, but is it fair to show that on us poor little gOpikAs who just want to be with you?
+
+**seRRArkku veppam kodukkum**
+
+seRRAr – enemies; there is none equal to or above Him; His enemies: none; but those who are his devotees’ enemies are His.
+
+veppam kodukkum – will create fear in His enemies’ hearts.
+
+**kodukkum vimalA**
+
+kodukkum – kind in giving everything to His adiyArs.
+
+vimalan – pure heart; honest – gives the best to His adiyArs – He gives Himself to them; gave trouble to dhuryOdhanan; gave Himself to arjunan (and gave SrI bhagavath gIthai).
+
+**thuyil ezhAi**
+
+They are saying again ‘thuyil ezhAi’ in this pAsuram as they are very desperate to see kaNNan.
+
+Please wake up. No need of throwing arrows for us, just wake up.
+
+**seppenna menmulai**
+
+Since He did not make any movement, they again ask nappinnai pirAtti (purushakAra bhUthai \[who can make perumAn realize His duty of being kind to us, and get Him and us together\]).
+
+She (nappinnai pirAtti) is the reason that He is not showing interest in us gOpikAs – being with Her is His life; (seppu) where He saves all His good things. Her mountainous chest is where this lion lives in. Like how it is not easy to get jewels/money kept inside a container, it is hard to get kaNNan out of pirAtti’s chest (*mA kadal nIr uLLAn, **malarAL thanaththu uLLAn*** (mUnrAm thiruvanthAdhi)).
+
+menmulai – refers to bhakthi and affection. Like a mother’s affection towards her children.
+
+Now they talk about the places where He gets trapped / where He is usually found :
+
+**sevvAi**
+
+With the beautiful lips by which she gets kaNNan for Herself; kaNNan fought with the bulls to marry nappinnai so that He can enjoy her smile and lips; *sem pavaLath thiraL vAyan* lost to these lips of hers;
+
+vAi refers to gyAnam.
+
+**siru marungul**
+
+nappinnai with waist so slim that one has to guess it exists based on other parts above and below the waist; ‘*osindha nuNNidai mEl kaiyai vaiththu*‘ (thiruvAimozhi).
+
+marungul refers to  vairAkyam (detachment/renunciation) – determination to ‘not have much’ (like the waist) of desire on other things than kainkaryam to perumAn.
+
+**nappinnai nangAi**
+
+One who is complete in all the wealth, all the wealth we mentioned and failed to mention.
+
+**thiruvE**
+
+nappinnAi, it is because of you that His greatness is shining.
+
+He is caught in your beauty and is finding it hard to get out of it to save us.
+
+We are calling you with the name of periya pirAtti (thiru / SrI)– we want you to help us like how She helps us to reach Him; Like how She did not have to sleep in a womb for 10 months, we want you also not to be sleeping (now).
+
+“I am not sleeping; I am thinking about how to get Him up and give to you. Tell me why I need to get up and what I need to do for you”
+
+“so then here are what we need:”
+
+**ukkamum thattOLiyum**
+
+ukkam – Ala vattam (hand-held fan)
+
+thattu oLi – mirror
+
+also paRai (instrument),
+
+and other equipment needed for our nOnbu.
+
+\[AchAryan gives us upadhEsam to reduce the angst of Athman, and the upadhEsams act as clear as our seeing the face in a mirror\]
+
+Also implies removal of ahankAra mamakAram (me/mine) in kainkaryam, and svarUpa gyAnam.
+
+**un maNALanai**
+
+(also (by-the-by) give your sweet husband) (include Him in the list of things to give us)
+
+Your husband who obediently follows and does all the chores for you just by looking at the place you look towards with your raised eyebrows – we need your nice husband also as part of nOnbu.
+
+\[AchAryan’s nAthan is perumAn, we ask AchAryan too to give perumAn\]
+
+They are asking for krishNan as if He is equivalent to a fan, a mirror, or an instrument. When visvAmithrar asked chakravarthy to send perumAL with him to fight with the rAkshasas, vAlmiki says that with the advice of his AchAryan vaSishtar, this chakravarthy ‘gave’ perumAL to the rishi – as if He is an achith (thing/non-sentient) – both of these imply that perumAn makes Himself so easily available to His adiyArs.
+
+**ippOdhE**
+
+we cannot wait for some other time; now itself;
+
+**emmai –** us  
+
+They are pointing to their bodies that are destitute because of not seeing kaNNan; though they differentiated the (representative number of ) 10 gOpikAs with ‘*pEyp peNNE‘, ‘nAyagap pEN piLLAi‘,* etc., they are united and one here (emmai) when it came to having nIrAttam with kaNNan.
+
+**nIrAttu**
+
+Please let us enjoy with krishNan; what they are happy about is krishNan – the one that nappinnai gives to them. When krishNan’s beauty and affection is there, they are happy that it is nappinnai who gave Her krishNan to them.
+
+\[Immediately help us to get AchArya abhimAnam (liking by / blessing from, AchAryan)\]
+
+In this pAsuram ANdAL wakes up krishNan and nappinnai; she requests nappinnai to give the items used for nOnbu and also give krishNan and let them enjoy with Him. She goes through nappinnai as per the norm of getting the help of AchAryan/devotees to reach out to emperumAn.
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+</details>
 </details>
 
 ## कृष्ण-जागरणम्
@@ -29434,6 +35579,180 @@ The stage is set for them (Gopis) to approach the foot of the Lord's bed (paLLik
 * पुत्रिणे चिदचित्पित्रा पौत्रिणे परमेष्ठिना । स्नुषावते जगन्मात्रा वात्स्याय गुरवे नमः ॥  
 * श्रीमत्यै विष्णुचित्तार्य मनोनन्दनहेतवे । नन्दनन्दनसुन्दर्यै गोदायै नित्यमङ्गलम् ॥  
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaLLal – generous  
+perum pasukkaL – big cows  
+pAl soriyum – can produce out milk  
+ERRa kalangaL – (such that) all the containers placed to get the milk (that is produced out automatically)  
+edhir pongi – get filled out  
+mIdhu aLippa – and pour outside  
+mARRAdhE – without any break;  
+ARRap padaiththAn maganE – son of such a person having such cows  
+aRivuRAi – please wake up (thiruppaLLi uNara vEnum / தி்ருப்பள்ளியுணரவேணும்)  
+URRam udaiyAy – vEdhas which are the top most reference/pramAnam talks about your having the determination / enthusiasm  
+periyAy – (you) having the greatness (which the vEdhAs are not able to completely determine)  
+thORRam Ay ninRa – did avathAram (for everyone to see)  
+ulaginil – in this world  
+sudarE – and are very bright in appearance  
+thuyil ezhAi – please wake up from sleep;  
+mARRAr – your enemies  
+unakku vali tholaindhu – lose (their) strength because of you  
+ARRAdhu vandhu – came without any other place/person to go to  
+un vAsal kaN – to the entrance of your thirumALigai (house)  
+un adi paNiyum A pOlE – and be praying unto your divine feet, (in the same way),  
+yAm – we  
+vandhOm – have come and reached (your thirumALigai entrance)  
+pugazhndhu – praising (you)  
+pORRi – and doing mangaLAsAsanam (to you)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**ERRa kalangaL edhir pongi mIdhaLippa**
+
+Any container kept under it will get filled up so quickly; there may be a limit to the number of containers, but there is no limit to the milk from them; it would even fill the sea; these cows have been touched by krishNan and they are like him – krishNan would bless everyone; it is their mistake if someone doesn’t accept it well; He wants everyone.
+
+ERRa kalangaL – sishyAs who are amicable to receive upadhEsam (advise/rahasyams); he who is qualified to receive; qualification – the thought that He is the means.
+
+edhir pongi mIdhaLippa – sishyas have gained full knowledge due to AchAryan, such that the knowledge pours out to the extent that people would say they are better than AchAryan himself.
+
+This makes AchAryan say to sishyan like – “*vaLarththadhanAl payan peRREn varugavenRu madakkiLiyaik kai kUppi vaNanginALE – வளர்த்ததனால் பயன் பெற்றேன் வருகவென்று மடக்கிளியைக் கைகூப்பி வணங்கினாளே*“.
+
+(kAnchi swAmi’s): Even after arjunan was convinced during gIthai, bhagavAn kept him listening and continued the flow of upadhEsam. Arjunan did not say ‘don’t continue’, so krishNan used that as acceptance and continued.
+
+**maRRAdhE pAl soriyum**
+
+Even if someone does not put the container, it would not hesitate – would continue giving milk.
+
+Even when a sishyan/bhakthan is not interested, AcharyAn/perumAn would continue giving their blessing/knowledge.
+
+AchAryas follow and advise what they heard from their AchAryas, they do not change (*mARRAdhE*).  *munnOr mozhindha muRai thappAmal kEttu / முன்னோர் மொழிந்த முறை தப்பாமல் கேட்டு பின்னோர்ந்து*
+
+**vaLLal perum pasukkaL**
+
+Cows are not helping just a few, but helping as if doing for nandhagOpa’s own benefit. Like how krishNan made it easy for women and girls to hug him;
+
+these cows are obedient like krishNan;
+
+perum pasukkaL – with krishNan’s touch they are also big – like krishNan; like sathrunjayan the elephant of chakravarthy thirumagan. AzhwAr says ‘*sirumAmanisar*‘ in thiruvAimozhi 8-10-3.
+
+perumAn thinks his adiyArs are vaLLal (udhArar / generous) for allowing Him to get the name that he gives everything that his adiyArs pray for. Someone who is always looking to provide thadhiyArAdhanam would praise if someone is available to eat.
+
+vaLLAl – AzhwAr =\> *enakkE thanaith thandha kaRpagam* – He provided gyAnam to me, he attracted and made me His, and now He is thankful to me as if adiyEn did all these for Him.
+
+**ARRap padaiththAn**
+
+nandhagOpa, who has got fulfilling wealth (that is krishNan);
+
+wealth of countless number of cows. We could count His kalyANa guNams, but not nadhagOpa’s cows.
+
+ALavandhAr had lots of wonderful sishyas like periya nambi, thirumalai nambi, thirukkOshtiyUr nambi, thirumAlaiyANdAn, and more. So did piLLai lOkAchAriar.
+
+**padaiththAn maganE**
+
+The wealth nandhagOpa got working hard, krishNan got because of his birth to him.
+
+maganE – calling krishNan who is the son (to get up).
+
+krishNan is happy to be known as a son and not as nArAyaNan. [pUrvAchAryArs](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/) also call perumAL as chakravarthy thirumagan because that is how He liked to be called. He enjoys saulabhyam (simplicity) more than parathvam (supremacy). Since as nArAyaNan He does not have a father (தான் தோன்றித்தனம்), he is more happy to be associated with the father he got during his avathAram.
+
+\[maganE – refers to an AchAryAn. ARRap padaiththAn is AchAryAn’s AchAryAn (periya swAmi)\].
+
+AchAryAn becomes so much happy if his sishyan shows greater gyAnam and anushtAnam; [emperumAnAr](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-emperumanar.html) -\> [AzhvAn](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-kurathazhwan.html) (example, while returning from kAshmIr), mudhaliyANdAn, and piLLAn;   embAr -\> bhattar;  bhattar-\>nanjIyar;  nanjIyar-\>nampiLLai …. maNavALa mAmunigaL who was the only AchAryAn who was in a position to learn ALL of their pUrvAchArya’s granthams, because of which namperumAL waited till then, and wanted to be mAmunigaL‘s sishyan.
+
+edhir pongi-\> sishyar knowing and following more than his AchAryAn.\]
+
+**aRivurAi**
+
+Since He is in yOga nidhrA it is easy to awaken him (not actually sleeping, but enjoying about the innocent gOpikAs that he already befriended, and deeply thinking about any remaining gOpikAs).
+
+He thought, ‘these cows were there even before I came here, they are saying that they are like this because of my birth; does this say anything great about me’, and so he was lying down and not moving.
+
+Also they thought that he might think that they are talking about some other gOpar who owns a lot of cows; so they decide to talk about his greatness in other ways..
+
+**URRam udaiyAy**
+
+you who is identified in the vEdhas; whom yasOdhai is fond of;
+
+when you wanted to accept vibhIshaNan, you convinced mahArAjar (sukrIvan) and others, and accomplished that.  vibhIshaNan is like anRu InRa kanRu (new calf born on that day) so he was more determined to accept him, against mahArAjar.
+
+\[AchAryAns’ enthusiasm to teach their sishyas\]
+
+**periyAy**
+
+how much ever vEdhas tried to explain you fully, they finally gave up – you are bigger than anything.
+
+Even after doing everything for your saraNAgathas, you look as if you did not do much; as if it is your pleasure/opportunity; blesses us with the greatness that matches his greatness.
+
+**ulaginil thORRamAi ninRa**
+
+but without just stopping with the knowledge that no one can fully explain about you as said in the vEdhas, you decided to come to this world to help the samsAris, for sAdhu parithrANam, as you said ‘*sambhavAmi*‘. You came to this world for everyone to see.
+
+You not only are, but you also make it famous about being, partial to those who surrendered to you;
+
+Like how you were partial to pANdavas because they depended on you and you made that clear to dhuryOdhanan and his people and to this world.
+
+**sudarE**
+
+this guNam (characteristic) of yours shows brightly as/after you came to this world, unlike that of samsAris’ births which make AthmAs more and more covered with karmAs.
+
+**thuyil ezhAi**
+
+please wake up, don’t let your wonderful guNam sung as above become dull because of your sleep.
+
+**mARRAr unakku vali tholaindhu un vAsal kaN vandhu adi paNiyumA pOlE**
+
+maRRAr – your enemies, that is those who are enemies of your devotees
+
+vali – strength
+
+You make your enemies lose their strength and come fall on your feet; they would not want to go back after seeing you. They may die and thus be saved (from further agony / to go to next birth/moksham, etc).
+
+We are lost to your beauty and guNams, and we also come and fall on your feet; but we cannot be saved if you don’t show us your face;
+
+svApadhEsam – we are lost to your sEshithvam (lordship), got rid of dhEhAthbhimAnam (giving importance to dhEham as if it is AthmA), svasvAthanthriyam (behaving as if independent of you), anya sEshathvam (serving others), svAdhIna-karthruthva-bhOkthruthvam (independent efforts and self enjoyment), upAyantharam (using other means to reach you), and upEyAntharam (aiming for other benefits/goals); even if you ask us to take up any of these again, we think of the sadness/emptiness of it all and say “we don’t want them”, and come to the entrance of your thirumALigai, and say you are all kinds of means and goals for us, and so praise your lotus feet, and we came to do mangaLAsAsanam to you and surrender to you.
+
+Also, people of other philosophies lose their strength after debate with sampradhAya AchAryas and come to their thirumALigai.
+
+**pORRi**
+
+Singing thirupallaNdu for you (may you live forever).  We came like periyAzhwAr.
+
+**yAm vandhOm**
+
+Like how he (periyAzhvAr) did not worry about his living but sang for you, we also did not worry that we should wait for you to come and bless us, but we came here to see you; we could not wait in our place because we could not bear the separation.
+
+**pugazhndhu**
+
+(we came) while praising your guNams that made us lose to you.
+
+ 
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty first pAsuram. In this, she celebrates kaNNa’s birth in the clan of nandhagOpa, his supremacy and his quality realised through the stable vEdhas.
+
+*ERRa kalangaL edhir pongi mIdhaLippa  
+  mARRAdhE pAl soriyum vaLLal perum pasukkaL  
+ARRap padaiththAn maganE aRivuRAy  
+  URRam udaiyAy periyAy ulaginil  
+thORRamAy ninRa sudarE thuyil ezhAy  
+  mARRAr unakku vali tholaindhu un vAsal kaN  
+ARRAdhu vandhu un adi paNiyumA polE  
+  pORRi yAm vandhOm pugazhndhu ElOr embAvAy*
+
+Oh the son of nandhagOpa who has huge, magnanimous cows which are capable of giving milk continuously such that all the vessels kept for storing the milk will get filled up and even overflow! You should wake up from your divine sleep. Oh one who has the strength as mentioned by vEdhas which are the most supreme authentic text! Oh one who is great! Oh one who has the splendour and who stood in this world to be seen by everyone! Wake up. We have reached the entrance to your divine mansion, praising you, just as your enemies reach after losing their strength, without any other refuge, and bow down to your divine feet.
+</details>
 </details>
 </details>
 
@@ -30682,6 +37001,164 @@ Hence, the Gopis pray for Him to look at them with both eyes like a caring Mothe
 ऎङ्गळ् मेल् साबम् - अज्ञानम् सकार्यमाग इऴियुम्।  
   
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+am kaN mA gyAlaththu arasar – kings (who rule(d) the) beautiful, spacious, and big world  
+abhimAna bhangamAi vandhu – come after losing their ahankAram  
+sangam iruppAr- and assembled in groups  
+nin paLLik kattil kIzhE – below your throne;  
+pOl – likewise  
+vandhu – (we) came (to your place)  
+thalaippeidhOm – and approached (you);  
+thAmaRai pU pOlE – like a lotus  
+kingiNi vAich cheidha – that is blossomed a little bit, like the opening of ‘kingiNi’ (metal ball with openings like a half-open flower, with a metal ball inside it to make noise when shaken),  
+sem kaN – (would you open your) reddish eyes  
+siRuchchiRidhE – little by little  
+em mEl vizhyAvO – and bless us (your devotees)?  
+thingaLum Adhiththiyanum ezhundhAr pOl – like how the moon and the sun rise  
+engaL mEl nOkkudhiyEl – if you would bless us  
+am kaN iraNdum koNdu – with the two beautiful eyes,  
+engaL mEl sAbham – our sadness  
+izhindhu – would get destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**angaN –** beautiful place; nice that from brahma to a small ant (pipIlikai/பிபீலிகை) could enjoy here with all comforts;
+
+**mA gyAlaththu arasar –** kings of the beautiful big places on earth/world – kings with the pride of ‘all these areas of this earth are mine’; like a king named pouNdarakan who ruled kAsi who thought that the whole universe was his and was walking with changu and chakram in his hands to compete with krishNan.
+
+**abhimAna bhangamAi vandhu –** losing their svAthanthriyam; those kings come (to you) after losing their kingdom, and become humble;
+
+some kings were bhAgavathas (some of whom are also mentioned in some of the dhivya prabandhams), and they came and surrendered to you even while being kings; kUraththAzhvAn surrendered to emperumAnAr even when having everything (gyAnam, lineage, wealth). kulasEkarAzhvAr and sIrk kaliyan too were kings!
+
+**nin paLLik kattil kIzhE –** even if they (the former types) are given back their kingdoms, they recall becoming humble and refuse to go away (from you), and stay under you (‘under’ your safety). They want you and you only.
+
+**sangam iruppAr pOl –** like those great kings we have also come to you after losing our pArathanthriyam – like how significant it is for them to lose their pArathanthriyam (because it is very hard for such great kings), we have come losing ours; they came to you because there was no other place to go to – we came to you for doing kainkaryam.
+
+Like iLaiyaperumAL who was lost to chakravarthy thirumagan, we have come here after losing to your guNams and becoming your sEshans.
+
+**vandhu thalaip peidhOm**
+
+All the delays we endured till now in waking up every one, now we are relieved of all the troubles after coming here. All these years (lives) we had lost the opportunity of this sambandham (association) with you, and today we got the complete you after coming here, and without doing anything on our part (nirhEthukam). We have shed our dhEhAthmAbhimAnam (giving importance to bodily comforts), also our svAthanthriyam (feeling of we can do everything by ourselves without His help) and have come here as saraNAgathas to do kainkaryam only to you; and without any thought that it is We who Did the kainkaryams.
+
+When bhattar was asked, “vEdhas say that brahmA and other dhEvas are born 7 times, they do very hard penance/tasks before they are able to get mOksham; but we, who are so less able compared to them, have just done saraNAgathi and with all surety we are waiting for this life to end for going to mOksham (like we have packed our bags and are just waiting for His call, to go to mOksham); how come there is such a big difference in the required efforts?”
+
+bhattar replied, “There is nothing wrong in this; those dhEvas are trying everything out of their own efforts, and they want to try like that because/thinking-that they have got that ability. We, on the other hand, have accepted from the beginning that we cannot do anything on our own to become eligible for mOksham, we have fallen on perumAn‘s feet and have told Him that we don’t have anything to show for becoming eligible – so, because it is now perumAn who is taking the efforts to provide us mOksham, we are assured of it; but the dhEvas / rishis – they are trying with their own ability so it would take them a long time before they get mOksham.
+
+{ முமுக்ஷுப்படி – ஒரு பலத்துக்கு அரிய வழியையும் எளிய வழியையும் உபதேசிக்கையாலே, இவை இரண்டுமொழிய பகவத் ப்ரஸாதமே உபாயமாகக் கடவது / mumukshuppadi – oru palaththukku ariya vazhiaiyum eLiya vazhaiyum upadhEsikkaiyAlE, ivai iraNdumozhiya bhagavath prasAdhamE upAyamAgak kadavadhu. }
+
+(Also we are not supposed to go for other means (karma/gyAna/bhakthi) for getting mOksham; only SaraNAgathi is prescribed for us SrIvaishNavas because it is against the svarUpam (our true nature) to try on our own even if we would be able to. Doing SaraNAgathy is also not the ‘means’, it is only an acceptance that He is the means.)
+
+**kingiNi vAich cheidha thAmaraip pUp pOlE**
+
+(please open your eyes) like the lotus that blossoms when seeing the sun; these flowers blossom seeing our desperation; like how it slowly blossoms;
+
+our desperation is like the sun, and you eyes are like the lotus – please open seeing our desperation.
+
+**sengaN –** your beautiful reddish eyes
+
+red due to your affection towards us. Even that flower is not as red/beautiful as His eyes, so they use the word as a metaphor.
+
+**siRuch chiRidhE**
+
+unlike flooding by suddenly opening a dam, the force of your kindness which we cannot withstand if it is available all at once, open your beautiful eyes slowly.. slowly..
+
+We want to enjoy from the beginning the whole process of your opening your beautiful eyes;
+
+we are like dry land which needs to be watered slowly and steadily.
+
+svApadhEsam: please elevate us step by step; begin with:  
+– remove our dhEhAthmAbhimAnam (thinking of dhEham as Athma – attachment/priority to physical comforts),  
+– as we *accept* it (*accept this effort of yours*), remove our svasvAthanthriya abhimAnam (thinking that we are independent of emperumAn, i.e., thinking that we can do some of the things He has forbidden, and that we need not do some of the things He has commanded us to do),  
+– as we *accept* it, do anya sEshathva nivruththi (subservience to others),  
+– as we *accept* it, remove sva sEshathvam (kaivalyam – enjoying our own AthmA only),  
+– as we *accept* it, remove svarakshaNE sva anvayam (thinking that we can manage to do things to protect ourselves),  
+– as we *accept* it, remove us from upAyAntharam (using other means like karma/gyAna/bhakthi yOgams, or other ways, to reach Him),  
+– as we *accept* it, make us come to you as the only means (to reach you),  
+– as we *accept* it, remove the thought in us that when we carry out activities in our life it is because of our efforts only,  
+– as we *accept* it, make us be a parathanthran (subservient to Him),  
+– as we *accept* it, make us immersed in all of His auspicious qualities (ஸமஸ்த கல்யாண குணங்கள்),  
+– then create anubhava-janitha prithikAritha kainkaryam (doing kainkaryam out of affection that came out of experiencing Him),  
+– and then remove the thought of doing that kainkaryam for own enjoyment.  
+— In the next phrase of the pAsuram when they say ‘after you open your eyes just enough’ – it means that ‘after we reach such stage here’. To a dhEhAthmAbhimAni it would not work if He tries to grant parama bhakthi straight away, would it?
+
+**em mEl vizhiyAvO –** would you open your eyes and see us?
+
+Like how desperate one would be when rains came for a dry land, like how the sAdhaga bird would hope to get rain water (it drinks only rain water direct when the rain drops fall from the sky), they are hoping for His blessings. {*thurisaRRuch chAdhakam pOl nAthan thandhu aruLE pArththiruththal kOdhil adiyAr guNam* \[*gyAna sAram-2*\]*  / துரிசற்றுச் சாதகம் போல் நாதன் தனதருளே பார்த்திருத்தல் கோதிலடியார் குணம் –* \[ஞான ஸாரம்-2\]}
+
+Would you please give us parama bhakthi after we reached the stage as above?
+
+**thingaLum Adhiththiyanum ezhundhAr pOl**
+
+Adhiththiyan – sun – hot – your enemies cannot go near you
+
+thingaL – moon – nice – your adiyArs find it nice and wonderful to approach you; they find the moon (un)comfortable when they miss you.
+
+Even though perumAn was fighting hiraNyan, He was kind to his son prahlAdhan. perumAn considered hiraNyan as enemy only because hiraNyan was troubling his bhakthan. bhattar said: Even while the mother lion is fighting with an elephant it would be kind to its cub which is drinking milk from her.
+
+Also means, to remove our inner darkness (sun), and to make us feel better after having gone through separation from you (moon).
+
+**angaN iraNdum kOndu**
+
+the sun and moon are not comparable to your anger and blessing;
+
+so they stop comparing and mention his eyes itself – am kaN – beautiful eyes; with your wonderful eyes (please see us)
+
+As He opened just enough for them to to be able to bear it (where they had said *siruch chiRidhE*), they ask Him to look at them with both his eyes.
+
+iraNdum kONdu – see with both the eyes – emphasizing with ‘both’ to imply that He should see them fully with all of His kindness and love. (*“நான் என் ரெண்டு கண்ணால பார்த்தேன்*” / I saw with both my eyes).
+
+**engaL mEl**
+
+See us – we who became desperate without your looking at us
+
+**nOkkudhiyEl**
+
+IF YOU see us – it is not possible with our efforts – You with your efforts please see us and accept us.
+
+**engaL mEl sAbham izhindhu**
+
+sAbham – curse, or, what we HAVE to go through – because of your playing with us but leaving us and hiding; and we cannot tolerate your absence. Separation from you is our problem; since this trouble is having to be undergone, they use the word ‘sAbham’.
+
+With your sight falling on us, our troubles from samsAram will go away;
+
+With those two beautiful eyes if you see us slowly but fully, our troubles will go away.
+
+They mention thrice – em mEL, engaL mEL, engaL mEl in this one pAsuram itself (lines 5, 7, and 8) – the ’em’ (we) in these lines relate to us who have got *‘poi ninRa gyAnamum, pollA ozhukkum, azhukkudambum’* \[thiruviruththam-1\].
+
+In this pAsuram, after krishNan opened His eyes, they told Him that they came to get His blessings to serve Him forever.
+
+We were having svAthanthriyam the size that of great kings and emperors.  
+After great difficulty we have lost all that and are here falling at your feet – ananyArha sEshathvam.  
+If you would please slowly but fully open your kind eyes to look at us and give your blessings,  
+then we will get the ever-lasting opportunity to always do kainkaryams to you.  
+We request Him to allow us to do kainkaryam to Him and Him only, so that we don’t gain svAthanthriyam after doing kainkaryam (not having the feeling that We Did It).
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty second pAsuram. In this, ANdAL tells emperumAn that she and her friends do not have any other refuge and that they have come to him just like vibhIshaNa came to surrender to SrI rAma. She reveals to emperumAn that she has got rid of all her other desires and that she desires only his grace.
+
+*angaN mA gyAlaththu arasar abhimAna  
+  banghamAy vandhu nin paLLik kattil kIzhE  
+sangam iruppAr pOl vandhu thalaippeydhOm  
+  kiNkiNi vAych cheydha thAmaraip pUp pOlE  
+sem kaN siRuch chiRidhE em mEl vizhiyAvO  
+  thingaLum Adhiththiyanum ezhundhAR pOl  
+am kaN iraNdum koNdu engaL mEl nOkkudhiyEl  
+  engaL* mEl *sAbam izhindhu ElOr embAvAy*
+
+We have come here just like kings who rule earth, which is beautiful, expansive and huge, assemble together, under your throne, after having their egos demolished. Would you not glance at us gradually with your merciful eyes, which are like the mouth of a tinkling ornament and like a semi-blossomed lotus flower? If you look at us with your eyes which are like sun and moon, all our sorrows will disappear.
+</details>
 </details>
 </details>
 
@@ -32452,6 +38929,179 @@ Since Thrivikrama, Raama and KrishnAvathArams are dear to them, they take instan
 * वलिमिक्क सीयम् इरामाऩुसऩ् मऱैवादियराम्  
 पुलिमिक्कदॆऩ्ऱु इप्पुवऩत्तिल् वन्दमै पोऱ्‌ऱुवऩे। शुभम् ॥
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAri –  During the rainy season  
+malai muzhainjil – in a mountain cave  
+sIriya singam – majestic/angry lion  
+mannk kidandhu – which is deeply set (together with the lioness) and,  
+uRangum – sleeping,  
+aRivuRRu – (would) get up after waking up (after that season),  
+thI vizhiththu – open the flaming fiery eyes  
+pErndhu – and move  
+eppAdum – on all sides  
+udhaRi – and shake (its body)  
+vEri mayir – (such that its) fragrant mane (hair)  
+ponga – (would) rise around,  
+mUri nimirndhu – (then it would) stand erect and straighten up its body, and  
+muzhangi – roar, and  
+puRappattu – exit (the den)  
+pOdharum A pOlE – and come out;  
+pUvaip pU vaNNA – (likewise,) Oh you who is of the color like kAyAmpU (flower)  
+nI – you  
+un koyil ninRu – (exit) from your temple (bed room)  
+inganE pOndharuLi – and come to this place  
+irundhu – and be seated  
+sIriya singAsanaththu – on the majestic throne  
+kOppu udaiya – that is having nice shape and set up,  
+ArAyndhu aruL – (and then) inquire about and fulfill  
+yAm vandha kAriyam – the requirements for which we have come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**mAri malai muzhainjil**
+
+Like the kings who stay in a place and not go for wars during rainy season, the lion would stay in the caves and not go out during that time.
+
+Like how perumAL (srI rAman) stayed in the cave of mAlyavAn during rainy season while sugrIvan stayed with his family, such rainy season is for the lovers to meet, and for the ones who have met to enjoy their time together; this time is also such, but we are at your door with the longing; you are wasting the minutes instead of to us and helping us join you.
+
+**mannik kidandhu uRangum**
+
+Since you don’t have to be afraid of anyone, you are deeply set in your bed, like the peak is well set on the mountain.
+
+You are set in your bed together with your wife nappinnai pirAtti (like how they said earlier ‘*nappinnai kongai mEl vaiththu **kidandha** malar mArbhA*‘), as if there is only one thing together,  or, like you are an ornament on nappinnai pirAtti.
+
+uRangum – unlike samsAris who really sleep, you are just closing your eyes deeply thinking about ways of helping the samsAris. They are reminded of such a sleep here.
+
+AchAryas and srIvaishNavas study vEdhas, upanishadhs, dhivya prabandhams, granthams all their life, dwelling in their meanings.
+
+**sIriya singam**
+
+Lion having the greatness of valor, such that it is feared by other animals even when it is sleeping. (as enjoyed by pirAtti), perumAL (srI rAman) is majestic even while sleeping. They are reminded of such a sleep here.
+
+**aRivuRRu**
+
+samsAris wake up when realizing it is time; you wake up to accept adiyArs’ kainkaryam.
+
+**thI vizhiththu**
+
+When the lion first opens its flaming eyes it is scary even for the lioness to look at it. They imply that in front of the thEjas of Iswaran the enemies cannot stand in front of Him.
+
+**vEri mayir ponga**
+
+vEri mayir – fragrance (from your hair, smell that is present in lions)
+
+ponga – shaking your hair;
+
+They are reminded about emperumAn who is described as *sarva gandha:* (his body contains all types of fragrances).
+
+**eppAdum pErndhu udhari**
+
+Since you don’t have to put any effort for doing anything, leisurely you shake your head (and get rid of sleepiness).
+
+udhari- shaking various parts of your body.
+
+**mUri nimirndhu**
+
+Straightening out all parts of your body together
+
+**muzhangi**
+
+Hearing your roar all other animals (enemies) would fear for their life.
+
+Please get up and come with all your power in front of us little girls, and ask us ‘Oh have you girls come here?’ (“*பெண்காள்! வந்திகோளா*“)
+
+“Like a lion that would straighten up its body and start its day afresh, krishNA! you come with full energy/enthusiasm and open your door for us”;
+
+“Is lion the right comparison for me?”;
+
+**nI pUvaippU vaNNA**
+
+We compared it to you for its majesty, but, it does not match your beauty and color – those qualities of yours are like the flower (called pUvaippU – blackish/bluish colored flower).  Isn’t only when the flower’s color would be an exact match to you, then the lion also would be an exact match to you?
+
+**un kOilninru inganE pOndhu aruLi**
+
+please walk from your bed room (from antha:puram) (to your throne)
+
+we want to see the four great types of your walk – your walk that is like a Bull’s pride, an Elephant’s respect, Tiger’s anger, and Lion’s charisma. We can see these in the beauty of namperumAL’s walk / *நமக்கு இவையெல்லாம் நம்பெருமாள் நடையழகிலே காணலாம்*.
+
+ingane pOndhu aruLi – not become the words told from the bed – which can be lies; we want the words from your majestic throne in your big reception.
+
+**kOppudaiya**
+
+the seat that you use for taking care of both the worlds, and for all beings.
+
+Or, having the eight legs of dharmam, gyAnam, vairAgyam, aiswaryam (of directing everything),  (and their opposites) adharmam, agyAnam, avairAgyam, anaiswaryam.
+
+**sIriya singAsanaththu**
+
+Any decisions made from your throne will be final and good – like your words in the sea shore (chakravarthy thirumagan’s words during vibIshaNa saraNAgathy that he would protect (give mOksham) for all the related people of the one who does saraNAgathy once), and from the charioteer’s seat (sarva dharmAn… by krishNan to arjunan).  — Words from your throne would be wonderful / effective even with just krishNan and all the gOpikAs too.
+
+sIriya – even if it is for someone very small the size of an atom, this throne would give then equal greatness of krishNan.  even krishNan cannot tell lies when seated on this.
+
+For AchAryas, the singAsanam (simhAsanam) is the wooden seat they use when giving blessings to their sishyas; emperumAnAr establshed 74 ‘simhAsanAdhipathis’ (AchAryas). emperumAnAr is like a lion to those opposed to srIvaishNavam / visishtAdhvaitham;
+
+**irundhu**
+
+In addition to enjoying the beauty of your walk, we want to see the beauty of your sitting in your royal throne. To relax ourselves from our angst we want to see you sitting and giving your word. In thirukurunkudi perumAn is in standing position, but nammAzhwAr sings ‘*kaNNiNai kuLirap pudhu malar Agaththaip paruga – irundhidAi*‘ (thiruvAimozhi 9-2-9), referring to sitting position.
+
+**yAm vandha kAriyam ArAyndhu aruL**
+
+Hear about the reasons for our coming here – reasons that are not for our own material benefits; and bless for our success in attaining what we wanted.
+
+chakravarthy thirumagan felt bad for not helping the rishis even earlier; krishNan too feels bad that he did not quickly help these gOpikAs; From his bed, he asks them “what do I need to do for you gOpikAs?”
+
+“We cannot tell you while you are lying in your bed – because one could lie when they are lying in their bed. We don’t have anybody else to go to.  So you please come and sit relaxed in your wonderful throne and hear us out”.
+
+“When there is nappinnai pirAtti for you, you say that you don’t have any other place to go to”, he feels bad that he did not hear them out early.
+
+\[We go to AchAryan for what kAriyam – for getting gyAnam; for bhagavath samAshrayaNam (surrender)\].
+
+\[emperumAnAr‘s sishya kidAmbi AchchAn went to thirumAlirunchOlai to do mangalAsAsanam to azhagar perumAn. azhagar asked him to recite a slOkam – kidAmbi AchchAn recited a slOkam from ALavandhAr‘s sthOthra rathnam – when he recited the word ‘refugee’ in that sthOthram, azhagar objected to it and said that when there is rAmAnujAr for all of you {us?!}, one should not use that word anymore. “*நம் இராமாநுசனை ஆசார்யராக உடையாரில் ஒருவரும் அகதியில்லை காணும்”, “நம்மிராமாநுசனையுடையாயிருந்துவைத்து நம்முன்னே இப்படி சொல்லப்பெறாய்” / nam irAmanusanai AchAryarAga udaiyAril oruvarum agadhi illai kANum”, “nam irAmAnusanai udaiyarAi irundhu vaiththu nam munnE ippadi sollap peRAi”*.
+
+There is another aithIhyam where a sishyan himself did not want to use similar words after getting his AchAryan’s gatAksham (blessing): In ALavandhAr‘s sthOthram, AlavandhAr had said very low of himself as part of being a sEshan to perumAn; But ananthAzhwAn did not wish to recite that sthOthram to imply the same about himself because he thought that as a sishyan, with his AchArya sambhandham, those things would not be applicable to a sishyan!)\]
+
+In this pAsuram [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) does not give krishNan the details of their kAriyam (their requirements). “*She has kept that for chiRRam siRu kAlE (29) pAsuram” (வந்த காரியத்தை சிற்றஞ்சிறு காலைக்கு வைக்கிறார்*).
+
+Why are they not talking about it immediately but are keeping it for later? bharathAzhvAn along with all the people of ayOdhyA went to chakravarthy thirumagan thinking that if we all went to him and fell on his feet then He would be kind and accept his request to go back to ayOdhyA; but since perumAL wanted to fulfill his father’s words / busy, this request was not fulfilled immediately – He gave them His pAdhukas only. So [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) thinks that she would not hurry but use appropriate time and make sure that krishNan’s disposition is suitable for her to place her request.
+
+ArAyndhu aruL – krishNan should ask “Oh how much you suffered, what all have you done!! You woke up so early in this cold morning, argued with all the gOpikAs and woke them all up, woke up nandhagOpar, yasOdhai, elder brother, nappinnai and me!? your going through all this trouble is not fair on my part, I should have been the first to come and help you”. *எதிர் சூழல் புக்குத் திரியுமவனுக்கு, இவையெல்லாம் தன் குறையாகத் தோற்றுமிறே / edhi sUzhal pukkuth thiriyumavanukku ivaiyellAm than kuRaiyAgath thORRumiRE* – For him who always plans to surround us and make us (accept that we are) His, and who has come from paramapadham to here looking for acceptance of Him from us, it would feel like a big mistake to have let gOpikas make all these efforts.
+
+More then his providing what they require, they enjoy krishNan inquiring them like this.
+
+“You and nappinnai pirAtti please go and be seated in the throne and listen to the reason of our visit and hear our requirements”.
+
+**ElOrempAvAi** – commit and follow our ways.
+
+In this pAsuram, [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) and other gOpikAs finally see krishNan who has slowly opened his eyes and seen them. He wants to know what they wanted, but they request him and pirAtti to go and be seated in the throne and listen to their requirements. She describes how he should get up and walk – the walk that would be so enjoyable to see (we can see that walk even today in thiruvarangam – namperumAL)
+
+This pAsuram advises us too to go to our AchAryan who is deeply knowledgeable about vEdhas, upanishads, prabhandhams, etc., and to request him to give us gyAnam which he will do sitting in his Asanam (seat).
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty third pAsuram. In this emperumAn kaNNa, having made ANdAL to wait for a long time, asks her as to what she desires. She tells him to get up from the bed, walk to his throne, and like a King, ask her in the assembly of his court as to what her request is.
+
+*mAri malai muzhainjil mannik kidandhu uRangum  
+  sIriya singam aRivuRRuth thI vizhiththu  
+vEri mayir ponga eppAdum pErndhu udhaRi  
+  mUri nimirndhu muzhangip puRappattu  
+pOdharumA pOlE nI pUvaip pUvaNNA  
+  un kOyil ninRu inganE pOndhu aruLik kOppu udaiya  
+sIriya singAsanaththu irundhu yAm vandha  
+  kAriyam ArAyndhu aruL ElOr embAvAy*
+
+Oh the one who has a dark complexion like a purple flower! Just like a lion which has been sleeping inside a cave during monsoon time wakes up from its sleep, looks all around with its fiery eyes, stretches and moves its body such that the fragrant mane falls off in all directions, lets out a roar and comes out majestically, you should come to this place inside your divine mansion, get up on the beautiful, eminent throne, and shower your grace on us by asking us the purpose of our arrival here.
+</details>
+</details>
 </details>
 
 ### २४ अवतार-कर्माणि वीर्यवन्ति - अन्ड्रु इव्वुलगमळन्दाय्
@@ -33847,6 +40497,239 @@ We hail your heroic deeds that destroy like a powerful daNdam thrown at our PuNy
   
 शुभम् ॥
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRu – long ago that time (when indhiran and others suffered due to mahAbali)  
+aLandhAi ivvulagam – Oh you who measured these worlds! (with two steps)  
+adi – (those) divine feet (of yours)  
+pORRi – shall live for many years and more years (pallANdu pallANdu);  
+angu – in the place where rAvaNan lived  
+senRu – (you) went (எழுந்தருளி)  
+cheRRAi then ilangai – Oh you who destroyed the lanka of the south! (which is his country)  
+thiRal – (your) strength  
+pORRi – shall live for many years;  
+chakatam – chakatAsuran  
+udhaiththAi chakatam ponRa – Oh you, who kicked that chakatam (chakatAsuran) and destroyed!  
+pugazh – (your) valor  
+pORRi – shall live for a long time;  
+kanRu – vathsAsuran who stood as a calf  
+kuNilA – was used as a throwing staff (pole),  
+eRindhAi – Oh you who threw (at the asura who took the form of a fruit (viLAnkani / விளாங்கனி) (எறிந்தருளியவனே!)  
+kazhal – your thiruvadi (lotus feet – which stood ground)  
+pORRi – shall live for a long time;  
+eduththAi – Oh you who lifted  
+kunRu – gOvardhana mountain  
+kudaiyA – as an umbrella / shelter!  
+guNam – your characteristics (like sauseelyam, etc.,)  
+pORRi – should stay for years together;  
+nin kaiyil vEl – the spear in your hands  
+venRu – that won (the enemies)  
+pagai kedukkum – and destroyed them (the opposition)  
+pORRi – should live for a long time;  
+enRu enRu – So doing such mangaLAsAsanam several times,  
+Eththi – to praise / sthOthram  
+un sEvagamE – about only your strength/valor,  
+yAm – we  
+vandhOm – came and reached  
+ingu/inRu – this place / today  
+paRai koLvAn – to get paRai (instrument (mOksham))  
+irangu – please show compassion (to help us).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**anRu ivvulagam aLandhAi adi pORRi**
+
+– (pallANdu to your feet which measured all the worlds that day (long ago))
+
+anRu – that day (long ago) – when indhiran was suffering after king mahAbali stole the worlds from him (they are actually yours)
+
+inRu – today – when we are suffering because of separation from you; when we got out of our sthrIthvAbhimAnam (from the thought that as woman one should not go to you (you should have come to us))
+
+anRu – when you so easily made yourself available to everyone (as thrivikraman) by touching everyone’s head – you did dhULi dhAnam to them all (when giving lots of things to people one would shake their hands to give all the remaining small particles sticking in their hands too);
+
+inRu – today you have to do dhULi dhAnam to us your beauty and grace; that is how krishNan and vAmanan would be similar.
+
+ivvulagam aLandhAi – pirAttis would carefully touch your thiruvadi (lotus feet) treating them like flowers, but you took pains to measure all of this world – this world containing rugged land! That day you walked to mahAbali and got back the worlds for indhiran, and today you are walking for us, saving us from our separation from you.
+
+adi pORRi – just by our requesting Him, krishNan is walking to his royal singhAsanam using his sukumAramAna thiruvadi (soft and pampered feet) – they are singing pallANdu for his thiruvadi for walking to mahAbali and measuring the worlds;
+
+you took only two steps when you measured the worlds, but today you are taking 8-10 steps for us! (பத்தெட்டடி). When you measured the worlds that day, indhiran went back with some benefit (other than you), mahAbali got your generosity; we did not get anything (that is, you) that day, so to reduce that angst we sing pallANdu today.
+
+adi pORRi – they are of the type who say ‘*un sevvadi sevvi thirukkAppu*‘ (thiruppallANdu – 1).
+
+**senRu angu then ilangai cheRRAi thiRal pORRi**
+
+That is, whom you could not win by your beauty you won by your arrows.
+
+senRu angu – like going to the place where a tiger is sleeping and then waking it up and killing it, you went there to the place where that fellow was residing who separated pirAtti from you.
+
+senRu – also, while on his way to ilangai,  like (easily) walking over sand castles and destroying them, he killed other asuras like karan, kabandhan, and the like who were troubling the sanyAsis in the forest.
+
+The gOpikAs stare at kaikEyi who caused that walk by foot.
+
+angu – unlike thrivikraman standing in one place and measuring all the worlds like how a flower would blossom standing in one place, you walked in the dangerous and rough forest with your soft lotus feet?! “We are even more concerned about this than the thrivikrama avathAram”; “*எவ்வாறு நடந்தனை எம் இராமா! ஓ!” / evvARu nadandhanai em irAmA! O!* – (perumAL thirumozhi 9-2) – How were you able to walk like that, Oh my dear rAmA?!) “.   Fearing for His safety is in their lineage (AzhwArs).
+
+then ilangai – with beautiful palaces and protections, a place of arakkars assembled like a wasps’ nest, who trouble noble people.
+
+cheRRAi – those who trouble your adiyArs are your enemies whom you win one way or other.
+
+(On the day before the last day of war, when rAvaNan lost his weapons, chakravarthy thirumagan told him to go back for that day and come back next day (*inRu pOi nALai vArAi*) – reason for this is that perumAL hoped that he would come next day realizing his mistake and would come with anjali (kai kUppi /கை கூப்பி) – perumAn melts with affection when he sees someone doing anjali to Him \] – but that did not happen from rAvaNan next day, so perumAL had to kill him and release the AthmA from the body.)
+
+thiRal pORRi – like building a protective wall for a compound wall, these girls are singing thirupallANdu for his strength/valor (மிடுக்கு). They sing pallANdu due to their lineage who sang ‘*mallANda thiN thOL maNivaNNA*‘;  they are the ones who sing “*ilangai pAzhALAgap padai porudhAnukkup pallANdu kURudhum*”
+
+Even maNdOdhari while having lost her husband, praised perumAL after seeing his greatness and considered him as the protector.
+
+**ponRach chakatam udhaiththAi pugazh pORRi**
+
+There is even more danger to krishNan, compared to just saying about rAvaNan as enemy. At least in the case of chakravarthy thirumagan, He had reached the right age when he fought with rAvaNan. In this case, krishNan was just a baby which would not even know what is going on. rAvaNan came in front of perumAL to fight, but here everything is hidden in things, animals, toys, fruits, etc. So the gOpikas are much more worried about this.
+
+ponRa – unlike mArIchan or sUrpaNaka who created trouble for perumAL even after their first encounter, krishNan completely finished chakatAsuran.
+
+udhaiththAi  – For perumAL the marks are in his hands holding his bows; for krishNan it is the marks in his feet kicking the chakatam.
+
+pugazh pORRi – the greatness of casually kicking and killing chakatAsuran when his dear mother could not help him (due to her absence) – pallANdu to that greatness. Without inquiring about anything you kicked him and killed him. (Compare this to killing the enemies with the help of a big army).
+
+pORRi – this is about something even more dangerous to perumAn than the previous case. In the previous case of rAma avathAram, the father was a great warrior who could fight sambaran a dhEva; country the great thiru ayOdhyai; learned people like vasishtar were present; ministers were like very wise sumanthirar; the boys there easily killed many asuras;  *but, here in thiruvAyppAdi*, parents, innocent cowherds; place, a small village; ones who are there to give any advice, young cowherd samsAris; enemies, kamsan and his asuras; in srI brindhAvanam even very small budding plants may turn out to be rakshasas trying to kill dear krishNan; elder brother is of the type who in a fraction of a second slips and falls inside the snake’s mouth; there is no dearth of danger for krishNan from asuras – so the only protection for him is mangaLAsAsanam (pallANdu / pORRi).
+
+**kanRu kuNilAi eRindhAi kazhal pORRi**
+
+At least in the previous one (chakatam), one might think that the baby did that by accident/coincidence. But as you grew some more, you killed the asuran who came in the form of a calf, and you made that act very famous (our worry is that if many people come to know about it, it might reach kamsan’s ears and he might know where you are living).
+
+You used the calf (asuran who came in that form) as a throwing pole and threw it on the other asuran who was in the form of viLA fruit and killed them both. These gOpikas are getting afraid what would have happened if those two (vathsAsuran and kapiththAsuran) had an understanding with each other to fall together on krishNan!
+
+kazhal – kAppu for lotus feet. They are singing pallANdu to the feet which stuck to the ground for killing the two asuras.
+
+**kunRu kudaiyAy eduththAi guNam pORRi**
+
+You lifted the gOvardhana giri to save the people from indhiran’s rain, but did not kill indhiran (and forgave him) as you thought he is doing all these only because he is too hungry – pallANdu to your guNam.
+
+In the first line of the pAsuram they talked about what perumAn did to *help* indhiran, and in this line they are talking about how that indhiran forgot all that help and created trouble for krishNan’s people.
+
+At least in the previous cases it is the enemies that gave trouble; now the trouble came from someone whom you had helped. This is even more dangerous to you; saying so, they are even more supportive of perumAn‘s thiruvadi, and they sing pORRi. When it comes to perumAn‘s pallANdu, there is no difference between how they see asuras and dhEvas.
+
+perumAn thought, ‘indhiran is not an enemy, he is pouring so much rain because he is not able to withstand his hunger; let us protect these cows and people with the gOvardhan”; pallaNdu to your great guNam of protecting those who depend on you, with a soft heart (Anrusamsyam / ஆந்ருஸம்ஸ்யம்).
+
+guNam pORRi – when it was raining you were holding gOvardhan for so long that your hands would have become so tired – you stood there for such a long time – we sing pallANdu to that great guNam. You patiently stood there holding gOvardhan thinking that indhiran would get tired of pouring rain, like how when her baby pinches her she would think that it would stop whenever its hands would tire, and so the mother would give herself for baby to continue pinching.
+
+that rain – our vishaya prAvaNyam due to ahankAram that comes from agyAnam
+
+your lifting the mountain – creating in us the prAvaNyam (interest) in kainkaryams that follow what is accepted in vEdhas, and he being the protector of such prapannas.
+
+**venRu pagai kedukkum nin kaiyil vEl pORRi**
+
+After the rain stopped, he put down the mountain and took the spear in his hands to save the cows in case any lions came across. So they are supporting his act of taking up the spear and saving everyone.
+
+Fearing that others will put ‘kaN echchil’ (dhrushti – casting of eye – ‘being jealous/upset looking at the greatness of krishNan’), they are now saying that all these tasks were done only by that sharp spear in your hand – shifting those people’s attention away from krishNan. ‘*ivvEl anRO iv vyApAram ellAm paNNiRRu’ / ‘இவ்வேலன்றோ இவ்யாபாரமெல்லாம் பண்ணிற்று’ என்கிறார்கள்.*
+
+– This is what her father also said in periyAzhwAr thirumozhi (1-1-9) imagining himself to be yasOdhai : first he sang:  ‘*kidakkil thottil kizhiya udhaiththidum*‘, that is ‘this kaNNan baby when lying down, kicks his legs So much that his bed (bassinet) might tear’,  but then to avoid others’ ‘kaN echchil’ about his strength and wellness (s)he changed their focus saying ‘*midukku illAmaiyAl nAn melindhEn*‘, that is, “I don’t have enough strength to handle all these and I became lean”.
+
+vEl – like his father who is a ‘*kUr vEl kodum thozhilan*‘ (1), krishNan has got a spear too.
+
+venRu pagai kedukkum – enemies of adiyArs are won over and demolished.
+
+nin kaiyil vEl pORRi – since the spear is also His, they are singing mangaLAsAsanam to it too (out of affection towards Him; for his safety).  Father too sang, ‘*vadivAr sOdhi valaththu uRaiyum sudar Azhiyum pallANdu*‘, that is, pallANdu to perumAn‘s weapons/decoration.
+
+nin kaiyil vEl – ‘while we are supposed to do Arathi (to remove ‘kaN echchil’/dhrushti) for just your beauty even when you are not even holding anything in your hands, the beauty is even more with how you are holding the spear’ so they sing pallANdu for that.
+
+kaiyil vEl – it does not even have to touch the enemies, just your holding it will finish them.
+
+jIyar (nanjIyar) said: Like building a dam quite after the water has drained out of the river, this father and daughter have taken up singing pallANdu for his avathArams that happened long ago, long after perumAn had gone back safely to srI vaikuntam. This is all what they know to do.
+
+(srIvachana bhushaNam: / ஸ்ரீவசந பூஷணம்:
+
+*athItha kAlangaLil apadhAnangaLukku uththara kAlaththilE vayir eRivadhu… /  அதீத காலங்களில் அபதானங்களுக்கு உத்தர காலத்திலே வயிரெறிவது..).*
+
+*gyAna vibhAga kAryamAna agyAnaththAlE varumavai ellAm adik kazhanju peRum / ஞான விபாக கார்யமான அஞ்ஞானத்தாலே வருமவையெல்லாம் அடிக்கழஞ்சு பெறும்.*
+
+*mangaLasAsanam svarUpa viruthdham anRo ennil, gyAna dhasaiyil rakshya rakshaka bhAvam than kappilE kidakkum, prEma dhasaiyil thattu mARik kidakkum; avan svarUpaththai anusandhiththAl avanaik kadagAgak koNdu thannai nOkkum – saukumAryaththai anusandhiththAl thannaik kadagAgak koNdu avanai nOkkum / மங்களாசாஸநம் ஸ்வரூப விருத்தமன்றோ வென்னில், ஞான தசையில் ரக்ஷ்ய ரக்ஷக பாவம் தன் கப்பிலே கிடக்கும், ப்ரேம தசையில் தட்டுமாறிக் கிடக்கும்;  அவன் ஸ்வரூபத்தை அநுஸந்தித்தால் அவனைக் கடகாகக் கொண்டு தன்னை நோக்கும் – ஸௌகுமார்யத்தை அநுஸந்தித்தால் தன்னைக் கடகாகக் கொண்டு அவனை நோக்கும்.*
+
+**enRenRun sEvagamE Eththip paRai kOLvAn**
+
+Singing pallAndu to you is the benefit we are seeking.
+
+enRu enRu : Repeatedly; After saying ‘pallANdu’, these people want to say ‘*pallANdu*‘ again (thirupallANdu (1)). Even after going to srI vaikuntam, they would ‘*sUzhndhirundhu* (all staying there surrounding him)’ say the same thing (thirupallANdu (12)). They too repeat pORRI in this pAsuram, ‘*adi pORRi, thiRal pORRi, pugazh pORRi, kazhal pORRi, guNam pORRi, vEl pORRi’*.
+
+samsAris like to get something from others, and also like to get something from perumAn; but these srIvaishNavas won’t do anything to get something in return from other people, nor would they do something to get something back from their perumAn – instead they wish to do kainkaryam to perumAn, and ‘*Andhanaiyum kai kAtti*‘ (2) show others too the way to get perumAn.
+
+They will give one or hundred thousand to him (*onRu nURayiramAk koduththu pinnum ALum seivan* – nAchchiAr thirumozhi 9-7), and when they see perumAn happily taking it, they will do ‘*Andhanaiyum kai kAtti‘* and *pay* him wages for accepting their kainkaryam (srIvachana bhUshaNam *– koduththuk koLLAdhE, kondaththukkuk kaik kUli kodukka vENum; thAn kai ElAdhE avanaik kai Erkkap paNNugai. / ஸ்ரீவசந பூஷணம் – கொடுத்துக் கொள்ளாதே, கொண்டத்துக்குக் கைக்கூலி கொடுக்க வேணும்; தான் கையேலாதே அவனைக் கையேற்கப் பண்ணுகை.*)
+
+un sEvagamE Eththi – to praise/highlight by telling the stories of your valor, to enjoy and experience you.
+
+Eththip paRai koLvAn – we get our wish (to be with you), and then the elders need to get what they wanted (rain).
+
+singing about your parathvam *and* sowlabhyam is our kainkaryam.
+
+**inRu**
+
+Today, when we agree (that we are your property);
+
+Today, when you are sleeping while we are awake and waiting for you; we didn’t come to you all these days, but we are here today; did we come yesterday or all the days earlier when the elders had separated us from you? we came only today when they have allowed us to meet you (for nOnbu/kainkaryam). \[We don’t know whether they will allow tomorrow. We are here, Today.\]
+
+That day others (indhiran, pANdavas, and such) came to you asking for small things for their own benefit – you walked with your pampered, divine, lotus feet for them; they did not sing pallANdu to you. Today we think about those efforts of yours, and sing pallANdu for that, and for your walking for us Today.
+
+inR***i*** yAm vandhOm – we came without any means/benefit on our side.
+
+**yAm**
+
+We, who were suffering for a long time because of the elders (who kept us away from your thImbu (naughty activities)).
+
+**vandhOm**
+
+While the old women sleep, we came here due to our angst; our troubles will be removed by you.
+
+yAm vandhOm – you feel terrible that you should have come and seen us first, but we came because of our angst.
+
+**irangu**
+
+Whatever efforts we took, nothing good would happen unless you take pity on us.
+
+So is this the reason for doing pORRi six times in this pAsuram – to get him to take pity on us and help us? No – taking pity on us is His nature; to worry what might happen to Him is adiyAr’s nature *(‘அவனுக்கு என் வருகிறதோ’).*
+
+*anRu ivvulagam aLandhAi – inRu yAm vandhOm :* That day you came searching for us in all the worlds, today we came here searching for you.
+
+*aLandhAi, then ilangai chERRAi, chakatam udhaiththAi – yAm vandhOm* : Your pirAttis (AzhwArs) said ‘if thrivikraman comes’, ‘if kAkuththan (irAman) comes’, and ‘if kaNNan comes’.  See the difference here – we came to you.
+
+*anRu ivvulagam aLandhAi, irangu* – You happily measured the worlds that day with so much enthusiasm (*uvandha uLLaththanAi (amalanAdhipirAn)/ உவந்த உள்ளத்தனாய்..(அமலனாதிபிரான்)*). Today for us even if you don’t happily take us, please show at least your kindness.
+
+*aLandhAi, irangu; thennilangai cheRRAi, irangu; chakatam udhaiththAi, irangu; kunRu kudaiyAy eduththAi, irangu.*
+
+They live with the thought that their mangaLAsAsanam cannot be used by Him as the reason for helping them – it is not the means; only He should help, and that too only out of His kindness and compassion.
+
+**ElOrempAvAi** – dear girl, think through well and follow us.
+
+In this pAsuram they sing pallANdu to krishNan: You took so much efforts and walked everywhere to help dhEvas who came to you for their own benefit and who did not stop to sing pallANdu to you after that; to support you we sing pallANdu; looking at your beautiful and majestic walk we sing pallANdu for that; we sing pallANdu to your valor which is actually for the spear. (They forget what they came for after seeing his beauty… reminded of his efforts to save others, they sing pallANdu for his safety).  பெரியாழ்வார் மகளிறே. After all isn’t she periyAzhwAr’s daughter?
+
+{Singing pallANdu for perumAn is one of the best kainkaryams that one could do. Doing kainkaryams including singing and reciting AzhwArs‘ dhivya prabandhams in front of him for making perumAn happy, without expecting any benefits in return, without the thought that it is we who did it, is what ANdAL emphasizes in thiruppAvai.
+
+This pAsuram is everyone’s favorite because people feel happy to say pORRi (pallANdu) to perumAn, because their svarUpam is active when they sing pallANdu. }
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty fourth pAsuram. After seeing him get seated, she starts carrying out *mangaLASAsanam* (invocation of blessings) to him. Being the divine daughter of periyAzhwAr, ANdAL’s aim is to only carry out *mangaLASAsanam* to emperumAn. ANdAL and her friends carried out *mangaLASAsanam* to emperumAn after seeing his gait, just like sIthAp pirAtti, the sages at dhaNdakAraNyam and periyAzhwAr. They also felt sad that they had made emperumAn, who has such soft divine feet, to walk.
+
+*anRu ivvulagam aLandhAy adi pORRi  
+  senRu anguth thennilangai seRRAy thiRal pORRi  
+ponRach chagadam udhaiththAy pugazh pORRi  
+  kanRu kuNilA eRindhAy kazhal pORRi  
+kunRu kudaiyA eduththAy guNam pORRi  
+  venRu pagai kedukkum nin kaiyil vEl pORRi  
+enRu enRu un sEvagamE Eththip paRai koLvAn  
+  inRu yAm vandhOm irangu ElOr embAvAy*
+
+The term *pORRi* means “May you live long” denoting *mangaLASAsanam*.
+
+Oh one who measured these worlds long time back, for dhEvas! May your divine feet live long. Oh one who went to the beautiful lankA, rAvaNa’s place, and destroyed it! May your strength live long. Oh one who kicked the wheel such that the demon *Sakata* who had pervaded it was killed! May your fame live long. Oh one who threw a calf at wood apple such that the demons inside both the calf and the wood apple were killed! May your divine feet live long. Oh one who held the gOvardhana hill as an umbrella! May your auspicious qualities live long. May the spear, which is in your hand and which destroys enemies, live long! We have come here, carrying out *mangaLASAsanam* many times like this, praising your valour, in order to get from and to carry out *kainkaryam* (service) to you. You should shower your grace on us.
+</details>
+</details>
 </details>
 
 ### २५ कंस-वैफल्य-कृत् - ओरुत्ति मगनाय्
@@ -34988,6 +41871,222 @@ theenku karutthai pizhaippitthu = thinking about Your ways to quell the power of
 सेवगमुम् - अदैत् तरवल्ल सक्ति।  
 याम् पाडि वरुत्तमुम् तीर्न्दु मगिऴ्न्दु।  
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oruththi – for the one woman who is dhEvaki pirAtti,  
+piRandhu – (you were) born  
+magan Ai – as a son;  
+Or iravil – on the same unmatched night itself  
+magan Ai – (you) become a son  
+oruththi – for the one mother who is yasOdhai pirAtti  
+oLiththu vaLara – (and as you were) growing in hiding,  
+thAn – (kamsan) himself  
+dharikkilAn Agi – could not tolerate (even your growing in hiding)  
+thIngu ninaindha – (his) thoughts of bad deed (of killing)  
+pizhaippiththu – (you) wasted/nullified  
+kanjan – kamsan’s  
+karuththai – thoughts  
+neruppu enna ninRa – (and you) bothered (him) like a ‘fire’  
+vayiRRil – (in his) stomach;  
+nedumAlE – Oh you who loves his devotees  
+aruththiththu vandhOm – came begging  
+unnai – from you (for our needs);  
+paRai tharudhi Agil – if you would satisfy our wishes  
+yAm pAdi – we would be able to sing  
+thiruththakka selvamum – (about) your wealth (which pirAtti also would love)  
+sEvagamum – and about your valor  
+varuththamum thIrndhu – (and our) sorrows (of separation from you) would end  
+magizhndhu – (and we) would become joyous.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**oruththi**
+
+– The woman who is special than anyone, giving birth to The One who is inside everyone (as antharyAmi). She is matchless in that she controls Him who is the controller of all the worlds.
+
+oruththi **maganAi
+
+–** The one who is the father of all living beings is a son of this woman!?
+
+chakravarthy did thapas to get 4 children; here 4 people (both the parents) did thapas to get a son?!  
+maganAip **piRandhu
+
+–** followed his parent’s instructions as soon as he was born; chakravarthy thirumagan – only after he had grown did he follow his father’s words. When krishNan was born he showed his four shoulders, and the changu/chakrathazhvArs – his parents in the jail feared for his safety and pleaded him to hide those and to look like any other child. krishNan immediately obeyed by hiding those signs.
+
+piRandhu –(born)  what people go through due to their karmas, he was eager to go through due to his krupai (kindness / wish). As dhEvaki wanted a child like Him, he decided by himself to be born. (rahasyam: perumAn‘s avathArams are due to his own wish unlike our births which are due to remaining karmas; perumAn‘s thirumEni is different when doing avathAram – it is not made of panchEndhriyams like ours – perumAn just goes back to srIvaikuNtam unlike our body which has to be cremated).
+
+piRandhu – could he have not just come to this world without going through a birth, that too not just for 10 months in his mother’s womb, but 12 months??  ‘periyAzhwAr thirumozhi’ (3-2-8) had to say ‘*panniru thingaL vayiRRil koNda*‘. He did that due to his kindness and simplicity – for people to relate to him.
+
+rishi thought he should use the word AvirbhAvam (manifestation / rise) to describe his birth (as sun is rising), because he thought describing it as ‘born’ would be lowly for his parathvam; the gOpikAs think that describing it ‘AvirbhAvam’ would be lowly for his sowlabhyam; so they say ‘piRandhu’ (born). Since he liked to be born, they use that word as it would make Him happy.
+
+Our karmas would make us to be born and make him also to be born (to help us) and thus make *him* equivalent to us; his kindness would help *us* be equivalent to Him (on many qualities, while we are in paramapadham) – *paramam sAmyamupaithi.*
+
+His birth for us would help us, as our birth-cycle would go through what the chains in his parents’ legs went through (that is, we won’t have to be born again).
+
+Our birth would be the reason (due to prakruthi) for separation from Him (emperumAn); his birth would help us both to unite with each other.
+
+Thinking about all of these they say ‘piRandhu’.
+
+rAmAnujar =\> His ‘birth’ is when he first got upadhEsam from his first teacher that is yAdhavaprakAsar.
+
+**Or iravil**
+
+On that night itself krishNan wanted to be a son of yasOdhai, and he went into thiru AyppAdi.
+
+Like how a dog cannot digest wonderful ghee, kamsan and his asuras were not fortunate enough to have krishNan in their place even for a night. krishNan could not stay in his birth place even for a night.
+
+***Or*** *iravu – That was some night! – There was no such night before, no such night after; the birth of krishNan, and what he went through.  *
+
+*The night that was so wonderful because of His birth; the night that was so cruel that a new baby had to be taken out of the house of birth without anybody’s knowledge.*
+
+Or iravil – from the place where there is no use of time, what a wonder that he has come born here in this ‘night’ (implies this world being controlled by time).
+
+Or iravil – We samsAris would keep a new child safely inside the house for at least 10 days and not take anywhere. krishNan did not get that safety…
+
+**oruththi maganAi**
+
+One woman wanted Him to be born as her son, and He gave her his avathAram, and to this other woman he is giving the enjoyment of his leelai.
+
+magan**Ai** – like how there is nothing wrong in his being born as that woman’s son, there is nothing wrong in his growing up as this woman’s son, since the latter also thought of him as her son; and he could not get his milk there and got it from this woman only. **aithIhyam:** Someone asked bhattar whether yasOdhA would have produced milk since she is not his actual mother; bhattar replied, “as soon as she saw kaNNan she might have produced milk and he might have drunk it, why do you have to research this / how does it affect you?”)
+
+Since we surrendered to you, you made it unnecessary for us to have mother’s milk (since we would get mOksham).
+
+\[ AchAryas/sishyas : They are born when they learn thirumanthram, they grow reciting dhvayam all the time.
+
+rAmAnujar =\> his next ‘birth / mother’ was when he underwent samAsrayaNam from periya nambi.
+
+\]
+
+**oLiththu vaLara**
+
+Growing without being sighted by kamsan’s poisonous eyes.
+
+krishNan was not able to do everything that the people of this world could; he was going through what thieves would go through (hiding). Even when he was here as an avathAram, he was being like antharyAmi!
+
+When he is inside itself as antharyAmi, people do not agree about his presence/control, would they agree if they are able to see him? Reason for his being as antharyAmi – if a mentally unstable son would hit her mother if he sees him, she would hide herself but be somewhere around keeping him in her sight, because otherwise if he is alone he might kill himself; she would be around (but out of sight) so that if at any time he consents her and calls ‘ammE!’ (O mother!), then she would be there to ask ‘What?’. Likewise, when we don’t consent that we are His, He hides himself within our AthmA/heart but does not go away since we would be nothing if He is not there within everything; and whenever we consent (இசைவு) to receive his grace, he is there waiting and ready to protect us.
+
+oruththi – instead of saying the name of the mother, [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) is saying ‘oruththi (one woman)’;  after all, [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) is the daughter of the one [who sang](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-periyazhwar.html) ‘*aththaththin paththA nAL*‘ (baby that was born 10 days near hastha nakshathram (star) – this was to create confusion whether it was plus 10 days or minus 10 days, so that kamsan or others would not be sure of the exact day if they try to cast some evil spell (sUniyam) on krishNan; and they would be not sure whether the song is about krishNan. [AzhwAr](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-periyazhwar.html) was born very long after krishNan’s avathAram. Here they don’t say the name so that kamsan won’t be able to cast some spell on the name { not very long ago, people won’t say their names or dear ones’ names easily, in fear of things such as this }.
+
+\[AchAryan/sishyas: They teach/learn rahasyams (oLiththu) and grow (vaLara) in their gyAnam\]
+
+rAmAnujar =\> yAdhavaprakAsar who was an adhvaithi was not happy with rAmAnujar‘s objections which were raised when he was teaching rAmAnujar – yAdhava prakAsar planned to kill rAmAnujar by pushing him in to the ganges by taking him on a yAthra to north. rAmAnujar came to know this and he had to hide himself (oLiththu) from yAdhava prakAsar to travel back (pEraruLALan and perundhEvi thAyAr came as a hunter couple and helped rAmAnujar reach kAnchi (oruththi maganAi oLiththu vaLara)) .
+
+**dharikkilAn Agi**
+
+(kamsan) who could not tolerate the news that krishNan is growing in some place when nAradhA informed him. If someone tells him that perumAn is inside him as antharyAmi, then he would not accept that.
+
+\[ AchAryan cannot withstand it when a sishyan is not getting gyAnam/samAsrayaNam; [emperumAnar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-emperumanar.html) could not tolerate when one of his sishyas stopped coming to  his kAlakshEpam; [emperumAnAr](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-emperumanar.html) went to the place where he was gambling in bad company, and told him “Even if you leave me, I would not leave you. Come and join us”.\]
+
+**thAn thIngu ninaindha**
+
+These gOpikAs fear for the safety of his beauty and well-being and sing mangaLAsAsanam to Him, but kamsan being the kind described above is creating danger to Him, due to his bad prakruthi.
+
+thAn – kamsan, who is asthiran (mortal), like any being, that is, he doesn’t know any trouble that he might go through the next minute. (such a person is trying to create trouble for Him).
+
+thIngu ninaindha – [ANdAL](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-andal-anubhavam.html) is just saying ‘thIngu (danger)’ since it is unbearable to talk about the exact danger of asuras like pUthanai who came to Him, and about the danger of kamsan inviting him to his palace for the bow festival (வில் வழவு).
+
+rAmAnujar =\> yAdhava prakAsar could not withstand the greatness of rAmAnujar, and like the ‘thIngu’ that kamsan wanted to do to krishNan, he wanted to do to rAmAnujar.
+
+**karuththaip pizhaippiththu**
+
+pUthanai and others’ troubles were averted by krishNan, and he gave himself to us; what kamsan thought of doing to krishNan, kamsan himself went through that danger – got killed. Kamsan was planning to play the role of uncle and pretend cry when he would hear his plan about krishNan would succeed; but krishNan played the role of nephew.
+
+**kanjan vayiRRil neruppenna ninRa**
+
+(krishNA! you stood in front of kamsan and scared him to death)
+
+All the pApams that kamsan had accumulated in all the births – he went through the effects of those pApams just by the sight of you in front of him.
+
+neruppu – fire – fear – The fiery fear created by kamsan in krishNan’s devotees and his parents (vasudhEvar, dhEvaki) was transferred to kamsan by krishNan when kamsan saw krishNan.
+
+**nedu mAlE** (mAl – love)  
+
+You went through all that because of your love towards all your adiyArs; also because of your love for vasudhEvar and dhEvaki.
+
+rAmAnujar =\> As rAmAnujar‘s greatness grew in all directions, yAdhava prakAsar’s mother advised him to go surrender to rAmAnujar and join him as a sishyan. yAdhava prakAsar felt bad for his mistakes and told his mother that he too would like to do that, but his pApams might make him ineligible – his mother advised that if he fell on rAmAnujar‘s feet and went around rAmAnuar to do pradhakshinam, then all his pApams would go away – he did that and rAmAnujar was very glad to take him as his sishyan.
+
+**unnai**
+
+You, who do not have any needs from anyone, came down to this place from srIvaikuNtam and begged (for land, for butter..). Upon whose needs did you do all these? You came by yourself to help us. So you (who came by your own will) would help us.
+
+nedu mAlE **unnai aruththiththu vandhOm**
+
+aruthi – pray/plead. We have come here to pray to you; actually we have come here to pray and get you – we are greedy: we want you; and we pray you for that! But we know that our praying/pleading is not the means for getting you – only your kindness and love for us will get you for us.
+
+unnai – You are already love sick upon us, and by coming and asking you, we are creating more love sickness on your love sickness (பிச்சின் மேல் பிச்சேற்ற வந்தோம்).
+
+When you see us you would understand the level of our pleading.
+
+**paRai tharudhiyAgil
+
+IF** you would benefit us by giving paRai : kainkaryam, krishNan, mOksham;
+
+Agil – IF you did – our begging or pleading is from our side but it is your blessing and your independent wish which would make it happen; please do not make your beauty an obstacle and distract us, please help us to reach you.
+
+\[ [rAmAnuja!](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-emperumanar.html), we surrender to you and you recommend us to perumAn to give us mOksham (paRai).\]
+
+**thiruththakka selvamum**
+
+(we will sing) about your wealth because of being the lord of thAyar (thiru);
+
+About the wealth (which is yourself) that pirAtti herself loves!
+
+**sEvagamum**
+
+about your power to protect and enjoy such wealth.
+
+**yAm pAdi**
+
+we, who did not mention, not qualified enough to mention, your name and about your wealth, are here today to sing about them
+
+**varuththamum thIrndhu**
+
+Our suffering due to separation shall go away because of singing about you;
+
+You don’t know how much that suffering would be because you have never been separated from yourself.
+
+Not only removal of suffering, but also:
+
+**magizhndhu 
+
+–** We will sing your names and become happy (too);
+
+Unlike kaivalyam (enjoying only the jIvAthama and not paramAthmA) which just removes the suffering of this samsAram, we will not only remove our suffering of this samsAram (varuththamum thIrndhu), but will also have the way to enjoy with you (mOksham); not just removal of suffering but also enjoy.
+
+rAmAnujar =\> We wish to be associated to rAmAnujar; he accepts us when we do our saraNAgathi through our AchAryan; and the count-down starts – for our leaving this samsAram at the end of this life, and reaching srIvaikuNtam and do uninterrupted kainkaryam to perumAn and become happy to see him happy.
+
+**ElOrempAvAi** – think through and follow our path.
+
+In this pAsuram, after getting kaNNan to wake up and be seated in his throne, gOpikAs pray to him to give them opportunity to do kainkaryam to Him;  
+to Him who was born in this world out of his own wish and love and performed so many wonders;  
+to Him who was born for one, and grew up under another, by transferring himself the same night he was born;  
+to Him who can bless us out of his own wish and love, so that our sorrows (samsAram) would end and we would be happy too (in mOksham).
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty fifth pAsuram: When emperumAn asks them as to whether they need anything for carrying out their *nOnbu*, they say that all their sorrows have disappeared after having carried out *mangaLASAsanam* to him and that the only thing that they want is *kainkaryam*.
+
+*oruththi maganAyp piRandhu Or iravil  
+  oruththi maganAy oLiththu vaLarath  
+tharikkilAnAgith thAn thIngu ninaindha  
+  karuththaip pizhaippiththuk kanjan vayiRRil  
+neruppenna ninRa nedumAlE unnai  
+  aruththiththu vandhOm paRai tharudhi Agil  
+thiruththakka selvamum sEvagamum yAm pAdi  
+  varuththamum thIrndhu magizhndhu ElOr embAvAy*
+
+Incarnating as the son of the unique dhEvaki pirAtti, and in that incomparable night, you grew as the son of the unique yaSOdhAp pirAtti. During that time, unable to tolerate it, kamsan thinking ill of you, wanted to kill you. Oh supreme being who stood like fire on the stomach of that kamsan and destroyed that thought as well as kamsan! We have come here, seeking from you what we wanted.  If you fulfil our prayer, we will praise your wealth and valour, which even pirAtti likes, get rid of this unhappiness of being separated from you and will feel blissful.
+</details>
 </details>
 </details>
 
@@ -36367,6 +43466,245 @@ PerukkAraNai Swamy has 30 pages of commentary on this paasuram. His elaborations
   
 शुभम् ॥
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAlE – Oh you who is loving (of your devotees)!  
+maNi vaNNA – having color like a blue diamond!  
+Alin ilaiyAy – (during praLayam) slept in a new banyan leaf!  
+kEttiyEl – if you inquire about the  
+vENduvana – needed items  
+seivanagaL – for actions done  
+mElaiyAr – by preceptors / earlier generations  
+mArgazhi nIrAduvAn – for bathing/nOnbu of mArgazhi  
+(we list those items)  
+sangangaL – conches  
+pAl anna vaNNaththu un pAncha channiyamE pOlvana – like your pAncha janyam (conch) that is white in color like milk  
+muralvana – which can sound (such that)  
+gyAlaththai ellAm – whole of the world  
+nadunga – (would) vibrate/be scared;  
+paRai – paRai instrument (drum)  
+pOi pAdu udaiyana – with enough space  
+sAla peru – (and) very big;  
+pallANdu isaippAr – people who sing thiruppallANdu;  
+kOlam viLakku – (lamps) auspicious mangaLa dhIpam,  
+kodi – dhvajams (flags),  
+vidhAnam – clothes (covering us) above;  
+aruL – kindly give them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**mAlE** – mAL: loving/affectionate (to His devotees)  
+
+Whereas earlier they said ‘*nArAyaNanE namakkE paRai tharuvAn*‘ (only nArAyaNan would give us moksham / opportunity-to-do-kainkaryam) they sang about his greatness; now after seeing him, they conclude that His nature is to be kind to us; that he is defined by his kindness toward us.
+
+pirAtti referred to Him as “saraNAgatha vathsalan” as the main aspect from the essence of srI rAmAyaNam. For mahAbhAratham, they are looking at krishNan’s ‘*mAm* Ekam..’ in gIthA, and his desire to be with us; his love for us adiyArs (Asritha vyAmOham) as his main guNam.
+
+How did they come to that conclusion?
+
+When they said ‘yAm vandha kAriyam ArAindhu aruL’, they saw that krishNan’s face became brighter and glowing than before, and he walked to his simhAsanam with eagerness to help and be with the gOpikAs, and being much more madly in love than before.
+
+‘***mAlAip pirandha nambiyai….*‘ in nAchiAr thirumozhi.
+
+**maNi vaNNA –** beautiful sapphire like blue colored form of Him
+
+Even though he is supreme, he has made himself easily available to gOpikAs and is following their orders. Similar to how we could handle a sapphire or pearl, he is being very easy to have him in the tip of their sarees (*mundhAnaiyil mudindhu ALalAmpadi irukkai / முன்தானையில் முடிந்து ஆளலாம்படியிருக்கை*), wear, or even sell!
+
+His desire for adiyArs they referred to is showing in his form too.
+
+Even those who don’t like him are mesmerized by this beauty.
+
+Even if he does not have his kindness, this beauty would not let them leave him;
+
+His beauty which is the reason for these gOpikAs’ craze towards him.
+
+‘*mAlE seiyyum maNaLanai…..*‘ (nAchiAr thirumozhi)
+
+nOnbu and such would be the means for kAmyArthis (who do it for getting some other benefit); it would be just the following of what is required in sAsthram for nishkAmar (those who do not do it for any benefit), and would be a kainkaryam for prapannas.
+
+==\> “Why have you come here?”
+
+They tell him what they have come here for:
+
+**mArgazhi nIrAduvAn**
+
+We came here to request the items needed for mArgazhi nIrAttam (nOnbu / krishNa sambhOgam).
+
+Even though they got what they wanted (krishNan) as the result of nOnbu, they are asking him about the items needed for nOnbu – to help the elders get rain.
+
+“What is this mArgazhi nIrAttam?”
+
+“Isn’t it well known?”
+
+Even though elders have decided that the gOpikAs shall do nOnbu and krishNan shall help them, He is asking these just for the enjoyment of conversing with these girls, because conversing with them is His goal.
+
+“Is it as famous as what vEdhas say about what one should do for various benefits?”
+
+**mElaiyAr seivanagaL**
+
+(what people have been doing for eons)
+
+“No not like that, dear krishNa. This is even more familiar to everyone, as what one does learning from their elders – sishtAchAram.  *seyyAdhana seyyOm* (we would not do what they have not done).
+
+vEdhas say – “*dharmagyasamaya: pramANam vEdhAscha*” – the AchAram (behaviour, activities) of those who know dharmam is (the main) pramANam (root for true knowledge); (then) vEdhas are also pramANam.
+
+“*yadhyadhAcharathi srEshta:* (whatever a noble person follows, other people also would follow that; how much ever he does, that is how much the others would do)”
+
+“If so, tell me what items you need”
+
+**vENduvana kEttiyEl**
+
+If you want to listen to what we need, if you can stop staring at us, then we will tell you what we need. Your focus is somewhere else.
+
+Why is he having some other focus?
+
+Since all the girls from 5 lakhs houses are in front of him, he is dwelling on their breasts, waist, eyes, and face, and sitting motionless like a chess player. So they pat him to get him out of his trance.
+
+In svApadhEsam it is talking about gyAna, bhakthi, vairAkyams. These are the ones that are apt for an adhikAri (eligible person);  
+since it helps to see things, “eye” is meant for gyAnam;  
+since it is for enjoyment “breast” is meant for bhakthi;  
+since it is very slim, “waist” is meant for vairAkyam; If asked whether slimness imply vairAkyam, then, – slim due to virakthi which is about not being interested in worldly things.
+
+“Your form are feast to my eyes, likewise, aren’t your words sweet to my ears? So tell me.”
+
+“Are we here for your enjoyment? If you will listen without seeing parAkku (looking around at things), then we will tell you”.
+
+And they list the items they came for:
+
+**gyAlaththai ellAm nadunga muralvana**
+
+(first they ask for conch)
+
+This whole world should hear its (sangu) sound and prosper.
+
+They are the ones who sang “*valampuri pOl ninRu adhirndhu* (4)”.
+
+**pAlanna vaNNaththu un pAncha channiyamE pOlvana sangangaL**
+
+The sangu (conch) that is white like the milk collected together; we need many of them.
+
+They said ‘*maNi vaNNa*‘ since it is what they like (his color), so it goes without saying that they would like the color of the conch that is touched by him.
+
+**poippAdu udaiyanavE**
+
+sangu that is having the fame of being with you, having the fame of helping the ones like rukmiNi pirAtti (when she was waiting for krishNan to come and take her, krishNan used the sound of sangu as a sign to let her know of his arrival, when she was desperate and was ready to take her life).
+
+==\> Since the sound of conch is equated to praNavam, asking for conch is about asking for ananyArha sEshathvam that is highlighted in praNavam.
+
+“Found one. what else?” (ஒ*ன்று கண்டோம், பின்னையோவென்ன*,)
+
+**sAlap perum paRaiyE**
+
+For starting if we used conch, don’t we need to do ‘kottu’ (mrdhangam like drum) for the purappAdu?
+
+A big paRai (percussion instrument like drums), so big that it makes sound not for a small gathering, but that which reaches everywhere; everywhere where the sound of conch reached. paRai that makes such a sound when hit in the ‘middle’ of it.
+
+==\> Since paRai makes the sound from the ‘middle’, and the middle word ‘nama:’ in thirumanthram is about pArathanthriya gyAnam (knowing about subservience) which helps remove svasvAthanthriyam (thinking we are independent of perumAn) which is a bhagavath-ananyArha sEshathva virOdhi (i.e., it prevents the above mentioned anayArha sEshathvam to peruman), and helps remove svAdhIna karthruthvam & bhOkyathvam (doing it for own benefit or own enjoyment) when doing kainkaryam, which is the symbol of sEshathvam.
+
+“what else?” (*பின்னையோவென்ன*,)
+
+**pallANdu isaippArE**
+
+and we need ones who will be going with us singing thiruppallaNdu
+
+==\> we need sath-sahavAsam (association with adiyArs).
+
+“what else?” (*பின்னையோவென்ன*,)
+
+**kOla viLakkE**
+
+Beautiful lamp; auspicious mangaLa dhIpam.
+
+One who is singing would be able to see us and we would be able to see him.
+
+==\> need bhAgavatha sEshathva gyAnam which makes it enjoyable for perumAn when we go with bhagavath-ananyArha sEshathvam.
+
+**kodi**
+
+We need flags to wave, to go in front of us and which would be visible from afar.
+
+==\> need kainkaryam that is the indication of sEshathvam.
+
+**vidhAnam**
+
+(cloth) covering (us) above (*கூறாளம்*) from the mist.
+
+==\> in that kainkaryam we need removal of doing it for our own enjoyment.
+
+These are the things we need when we go for nIrAttam.
+
+\*\*\*\* He starts replying about these items:
+
+“I don’t have many sangams, you take pAncha janyam”.
+
+Only if there is someone like him would there have been multiple sangams that are like his pAncha janyam.
+
+“When all the people were clapping around me when I was dancing while balancing the pots (kudak kUththu), I was making the beats with a paRai tied to my hip (*pArOrgaLellAm magizhap paRai kaRanga / பாரோர்களெல்லாம் மகிழப் பறை கறங்க* – siRiya thirumadal) – take that one for paRai; for singing thiruppallaNdu take [periyAzhwAr](http://ponnadi.blogspot.in/2012/10/archavathara-anubhavam-periyazhwar.html) (because I cannot find anyone who cares about me like he does); for lamp take nappinnai pirAtti (they too sang, ‘*kula viLakkE*‘) (nappinnai pirAtti would also be too happy to help her adiyArs as it would help them reach perumAn), for flag take the one that has got periya thiruvadi (garudan), for vidhAnam on the top take my uththarIyam (white or colored cloth tied in the hip).
+
+For vidhAnam why not give thiru ananthAzhvAn who covered him on the day of his birth (when going to thiruVaippAdi)? Even though He asked others to go, since thiruvananthazhvAn would not take even one step without perumAn with him (*ozhivil kAlamellAm udanAi manni vazhuvilA adimai / ஒழிவில் காலமெல்லாம் உடனாய் மன்னி வழுவிலா அடிமை* – thiruvAimozhi), He gave his uththarIyam instead.
+
+His uththarIyam is also something we enjoy. (*vAttam thaNiya vIsIrE* / *வாட்டம் தணிய வீசீரே*)
+
+After getting all of perumAn‘s dear items, the are like equivalent to perumAn having all these items.
+
+“One each is not enough; we need many of them like these”
+
+“will I search for what is not there?” (*இல்லாததைத் தேடப்போமோ*?)
+
+“Is there anything that is impossible/hard for you?”
+
+“Is it easy for me?”
+
+==\> How can I create what is not there?
+
+**Alin ilaiyAy..**
+
+You became very small, got all the worlds into your stomach, and you slept in a banyan leaf – is there anything that is not possible for you?!
+
+For us, you can create even something that does not even exist in this world.
+
+You possess agaditha gadanA sAmarthyam (smartness to connect/make things that cannot be connected/made).
+
+**aruL**
+
+Even if we do not ask you might still help; you are not without ability to help; for our goals your blessing is the means.
+
+By ‘*mAlE maNivaNNA*‘, ANdAL talks about ‘*mAm*‘ (‘me’, the kind me); by ‘*Alin ilaiyAy*‘ she talks about ‘*aham*‘ (‘I’, the only one who can help you get mOksham (not other means)) – from charama slOkam.
+
+Since perumAn gives them his pAncha janyam etc., it goes with what muNdakOpanishadh 3-1-3 says: *“niranjana: paramam sAmyamupaithi”* – in short: when a gyAni sees perumAn (brahmam) then the gyAni (gains mOksham and) gains gyAnam similar to that of perumAn.
+
+**ElOrempAvAi** – commit and follow our ways
+
+{ In this pAsuram, gopikAs take this great opportunity to talk to krishNan and to praise his kalyANa guNams (divine qualities); they ask him to give the items needed to do their nOnbu; those items would in fact help go in a procession and sing krishNan’s nAmams.
+
+Doing nOnbu, and asking those items, are part of what the elders wanted them to do. Their own personal agenda? Destination krishNan, be with Him as long as possible, play with him, tease him, enjoy him, and do a lot of kainkaryams to him. }
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty sixth pAsuram. In this, she tells him the accessories which are needed for the *nOnbu*. While earlier she had said that nothing is needed, she now seeks *kainkaryaparas* (those who carry out kainkaryam) such as pAnchajanyAzhwAn (divine conch) for carrying out *mangaLASAsanam*, lamp to see his divine face clearly, flag which announces his presence, canopy which provides him shade etc. Our pUrvAchAryas reveal that ANdAL is seeking these so that her *krishNAnubhavam* (experiencing krishNa) would be complete and proper.
+
+*mAlE maNivaNNA mArgazhi nIr AduvAn  
+  mElaiyAr seyvanagaL vENduvana kEttiyEl  
+gyAlaththai ellAm nadunga muralvana  
+  pAl anna vaNNaththu un pAnchasanniyamE  
+pOlvana sangangaL pOyppAdu udaiyanavE  
+  sAlap perum paRaiyE pallANdu isaippArE  
+kOla viLakkE kodiyE vidhAnamE  
+  Alin ilaiyAy aruL ElOr embAvAy*
+
+Oh one who is affectionate towards your devotees! Oh one who has the complexion of a bluish gem! Oh one who slept divinely on the tender banyan leaf during deluge! If you ask us as to what accessories we need for our bath in the month of mArgazhi, in line with what had been carried out by our elders, we will tell you. We need conches such as the milky white pAnchajanya which can blow resoundingly, making the entire world to tremble. We need percussion instruments which are spacious and big. We need those who will sing *thiruppallANdu*, lamps, flags and canopies.
+
+In the twenty seventh and twenty eights pAsurams she confirms that emperumAn alone is both the means to attain him and the end result \[to carry out service to him\].
+</details>
+</details>
 </details>
 
 ### २७ गानात् पुष्कलो भोगः - कूडारै वेल्लुम् सीर्
@@ -37732,6 +45070,271 @@ Uतमकमणिनीला चारु कल्हार हस्ता
   
 शुभम् ॥
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vellum sIr – having the guNam of winning  
+kUdArai – those who are opposed,  
+gOvindhA – Oh gOvindha!  
+pAdi – (we would) sing (till we are content)  
+un thannai – about you,  
+paRai koNdu – and receive paRai (instrument)  
+yAm peru sammAnam – and the price we are going to get is  
+nAdu pugazhum parisinAl – that the villagers would appreciate/celebrate us,  
+yAm nanRAga aNivOm – we would wear (the ornaments) very well (as we are decorated with them by you and nappinnai pirAtti), (ornaments such as)  
+chUdagam – ornament for the arms  
+thOL vaLai – ornament for the shoulders  
+thOdu – ornament for the ears  
+sevip pU – ornament for the upper part of ears  
+pAdagam – (pAdha kadagam) – ornament for the legs  
+enRu anaiya pal kalanum – and more such ornaments;  
+adhan pinnE – after that,  
+pAl sORu – rice (in the) food made with milk  
+mUda – (which) would not be visible (due to)  
+nei peidhu – (lots of) ghee added,  
+muzhangai vazhi vAra – such that it would drip through the elbows,  
+kUdi irundhu – (we would) be together (and eat that)  
+kuLirndhu – and be happy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**kUdArai vellum**
+
+krishNan wins those who don’t want to befriend Him; He will try as much as possible to include everyone with Him. He would win the ones like rAvaNan who did not want to bow his head till the end.
+
+He loses to those who join/accept him.
+
+parasurAman tried to fight with chakravarthy thirumagan, but after losing to Him, he gave his bows and arrows and did anjali to Him and left; if he had done anjali even when holding the bows in his hand it would have been chakravarthy thirumagan who would have lost to that.
+
+“We won’t fall on the feet of krishNan who is having friendship with arjunan” said dhuryOdhanan, and you won him.
+
+“We will do whatever you say” said pANdavas, and you did everything they said – walking for them – to ask for a few small villages, riding a chariot in the war, bathing the horses of the chariot, and so on.
+
+\[
+
+[AchAryas](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/) try hard to correct those who do not follow the sampradhAyam. They try whatever is required to help sishyas understand bhagavath vishayams.
+
+**==\>** Once an elderly person, who helps with tasks related to writing copies of granthams**,** came to kUraththAzhvAn and requested him to teach him some meanings (do kalakshEpam). kUraththAzhvAn agreed to teach him. But that person put a condition that nobody should know that he is learning from him – he probably thought it is low of him to be learning because others might think that he does not know enough; kUraththAzhvAn agreed not to tell anyone that he is teaching this person, since kUraththAzhvAn thought that it would any way help one person to gain bhagavath vishayams.
+
+So, kUraththAzhvAn took that person to an isolated place and started doing kAlakshEpam, one on one. That person would hold the grantham in his hands and read a phrase and kUraththAzhvAn would explain its meanings (as was the custom of the time). This went on for a few days. One day when this was going on, kUraththAzhvAn saw some people walking toward their location. That elderly man did not notice those people. kUraththAzhvAn was concerned that this person’s condition of anonymity would be in jeopardy if they came to know about this kAlakshEpam.
+
+As those people came closer to the location, kUraththAzhvAn quickly took the srIkOsam from that person’s hands and kept it in his hands, and as those people crossed them, kUraththAzhvAn loudly said to the student, ‘please continue (teaching me)’ – pretending to be learning from that old man. Those people might have thought, “we thought kUraththAzhvAn knows everything, but looks like he is learning all of these secretly from this old person”
+
+kUraththAzhvAn is gyAna nidhi – seeing his gyAnam emperumAnAr himself has wondered whether AlavandhAr has born in the form of this kUraththAzhvAn; there is no end to talking about the greatness of kUraththAzhvAn — that kUraththAzhvAn is sitting here pretending to learn from this person; he did not care what others would think of him. That old person realized his mistake and fell on kUraththAzhvAn’s feet.
+
+They try whatever is required to help sishyas understand vishayams.
+
+**sIr**
+
+perumAn wins all by his guNams.
+
+perumAL won enemies just by the supreme way he held his bow. (*chachAla chApancha mumOcha vIra:*) He won them by his guNam of valor.
+
+He wins gOpikAs and adiyArs by showing his beauty and kindness (guNams).
+
+He won AzhwArs by showing his svarUpa (true nature) rUpa (forms) guNa (auspicious qualities) vibhUthi (wealth).
+
+He wins people like us who don’t show interest in any of his qualities, by using our sambandham with Azhwars as the front.
+
+**==\>** One could take care of the target of his arrows by applying some medicine; there is no medicine for the target of his beauty and kindness. “Wow! How can you be like that?” say the gyAnis when looking at his simplicity (*eththiRam*! – thiruvAimozhi 3-1-1 / *எத்திறம்!* (திருவாய்மொழி 3-1-1)).
+
+**gOvindhA**
+
+You are so fond of the cows and you go behind them even though they don’t say they want to be with you, nor do they realize that you are going behind them.
+
+You are just happy that they did not say *No* to your relationship; they enjoy and grow by your fond touch.  
+\[ Another meaning for govindA – capable of speaking about great things. Our AchAryan \]
+
+**unRannaip pAdi**
+
+We are singing your names for the purpose of just singing your names.
+
+You are ‘*gOpi jana vallabhan*‘; singing your names is our benefit of doing the nOnbu; benefit of having a tongue.
+
+**paRai kONdu**
+
+They are talking about paRai (drum instrument) which is prApakam (means for nOnbu) when they are already on to prApyam (krishNan); they are doing this is to help the elders.
+
+\[Singing AchAryan’s greatness, doing saraNAgathi through him; ‘*kurugUr nambi pAvin* (thiruvaimozhi) *innisai pAdith thirivanE*‘, said madhurakavi azhwAr. (I will go around singing kurugUr nambi’s thiruvAimozhi); When others said “Since thiruvAimozhi is about perumAn, you are singing about perumAn, not AchAryan”, he replied, “I don’t know what is there in thiruvAimozhi, I only sing that because nammAzhvAr wrote it”.\]
+
+**yAm peru sammAnam**
+
+the prize we get – is the flower garland from your shoulders, for you to place it in our shoulders… like perumaL gave to pirAtti when going out of his palace to meet chakravarthy during the day of his pattAbhishEkam.
+
+yAm – we, who think that we are always under the blessing of perumAn, and all that we have to do is accept that uninterrupted blessing.
+
+**nAdu pugazhum parisinAl**
+
+you give… such that it is celebrated by everyone as “this one gave and all the girls got the prize!”.
+
+\[ The award we get is what we learned from AchAryan’s gatAksham, our association with our AchAryan. ‘thiruvadi sambandham’. ‘adiyen rAmAnuja dhAsan’\]
+
+**nanRAga**
+
+(give us prize in the best way) like how perumAL and pirAtti together gave thiruvadi (hanumAn) the chain given by indhiran. Unlike those going to srIvaikuNtam from here who are decorated by apsara women, we want you and nappinnai pirAtti to decorate us; we don’t want to be in the situation of decorating and waiting for your arrival; we want you to decorate us and enjoy the beauty.
+
+They ask krishNan the following five ornaments.
+
+**\[** We get from AchAryan the ‘five’ – [pancha samskAram](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20), during [samAsrayaNam](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20) – those five are: poRi (thApa mudhrA) in shoulders, nAmam (puNdram) in forehead and other places, a new name (nAmam) for us – ‘dhAsan’, rahasya **manthram**, and, about thiruvArAdhana kramam(yAgam).**\]
+
+chUdagamE**
+
+Jewels worn in hands – the hands of gOpikAs that krishNan would first hold when touching; he would fondly keep their hands in his head and chest;
+
+\[\[ thiruvArAdhanam, done by hands, is our ornament. AchAryan explains this to us during [samAsrayaNam](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20) \]\].
+
+**thOL vaLaiyE**
+
+with that touch he would want to hug our shoulders – we need jewels for such shoulders.
+
+\[ Jewels for our shoulders – thiru ilachchinai – the changu chakra poRi by our AchAryan. \]
+
+**thOdE**
+
+even if we have already worn in our ear lobes, it wouldn’t be same as what you would put on us.
+
+our ear studs would be a decoration to your shoulders when you hug our shoulders.
+
+\[==\> The rahasyam we get in our ears from our AchAryan – *thirumanthram*.
+
+During [pancha samskAram](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20), this is dhAsya nAmam from AchAryan; visible outside like thOdu. \]
+
+**sevip pUvE**
+
+unlike other jewels worn by them which bother when He hugs them, these ornaments and flowers worn in the upper part of their ear lobes would help him enjoy his hug.
+
+\[ ==\> sevip pU – is bhOgam (enjoyment), that is, for our every-day recital, that we got from our AchAryan : *dhvayam* \]
+
+\[\[ rahasyams received during [samAsrayaNam](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20), not so visible outside, like sevip pU. \]\]
+
+**  
+pAdagam**
+
+Worn in their legs; after hugging and losing to them, he would press their legs – ornament for those legs;
+
+chUdagam for hands, pAdagam for legs – pressing their hands and legs is what He does and accomplishes other related things from them.
+
+\[==\> perumAn‘s thiruvadi is what we surrender to – he gave *charama slOkam* for that. That is our ornament.
+
+==\> So, the above three are about rahasya thrayam. They are also about ‘gyAna, bhakthi, vairAgyam’ that one would show towards perumAn. How? Since thirumanthram is about the gyAnam of our relationship with Him, dhvayam’s 2nd line of kainkaryam is based on our bhakthi towards him, and charama slOkam is based on vairAkyam to not use other means to reach Him, they are about gyAna, bhakthi, vairAgyam.
+
+pAdagam – perumAn‘s thiruvadi is what we wear as nAmam in our forehead -\> one of [pancha samskArams during samAsrayaNam](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20). \]
+
+**enRu anaiya pal kalanum**
+
+We will wear all types of ornaments that you know; you should know, you wear so many ornaments; we will wear many of these and more like these.
+
+**yAm aNivOm**
+
+They had said ‘*malar ittu nAm mudiyOm* (2) (won’t wear flowers (as they were doing nOnbu)), but now they are saying they will wear all these jewels.  Only till coming to him were they to follow those things; now they want him to decorate them; he will do it if they say they agree to wear it.
+
+\[==\> without bhagavath sambandham, the gyAna, bhakthi, vairAgyam would not benefit but would only create danger. For a baudhdha (follower of budhdha) too there would be gyAna, bhakthi, vairAgyam, but what is the use?
+
+As acharyan does [pancha samskAram](%20http://ponnadi.blogspot.in/2012/07/srivaishnava-lakshanam-2.html%20), we will wear those as our ornaments.\]\]
+
+**Adai uduppOm**
+
+Will wear clothes.. were they not wearing before?
+
+They did not wear the ones which He wore first – so they don’t consider them as clothes or as wearing.
+
+His thiruppariyattam (cloth) worn in his head is what they want for their waist. In privacy they would wear each other’s clothes; that is the kind of clothing they wish for. As they are finishing nOnbu, they want a good thiruppariyattam.
+
+They belong to the clan that sang ‘*uduththuk kaLaindha nin pIdhaga Adai udhuththu*‘.
+
+His smell in what he wore first is what they enjoy when wearing it themselves.
+
+gOvindhA, unRannaip pAdi, Adai uduppOm : Even when you were not near her she said gOvindhA raising her hands and she got unlimited length of saree; we are near you here, will there be any dearth of getting our clothes?
+
+(But, when krishNan was near gOpikAs, he stole their clothes when they were bathing; when he was away from dhraupathi he gave her enough saree when she said his name. It looks like his name is better than him!). \[*mumukshuppadi: dhraupathikku AbaththilE pudavai surandhadhu thirunAmamiRE / முமுக்ஷுப்படி: த்ரௌபதிக்கு ஆபத்திலே புடவை சுரந்தது திருநாமமிறே* \]
+
+==\> sEshathva gyAnam; one who does not have any gyAnam/awareness (like a baby, or a mentally challenged) would not worry about clothes; so gyAnam is equated to having clothes worn. We get gyAnam from AchAryan.
+
+**adhan pinnE pAl sORu mUda nei peidhu**
+
+adhan pinnE – After wearing clothes worn by you, we want to eat prasAdham eaten by you.
+
+adhan pinnE – If one goes to someone other than Him, they would not get those items and they would not get Him. If they go to Him, they will get everything (Him).
+
+We said ‘*nei uNNOm pAl uNNOm*‘, we did not eat ghee or milk all these days- seeing that, krishNa! you also avoided those things; so there is so much of milk and ghee in all of our houses. We will cook rice with milk, and will add a lot of ghee that covered its top; one would have to search for rice in between ghee.
+
+thiruvAippAdi that is having bhagavath sambandham with krishNan is wealthy and loving.
+
+==\> *pAl sOru:* kainkaryam**;**   *mUda* – but we will not think that it is we who did the kainkaryam;   *nei peidhu* – thus we will stick to our pArathanthriyam.
+
+**muzhankai vazhi vAra**
+
+==\> Nambi thiruvazhudhi vaLanAdu dhAsar asked bhattar: “Wouldn’t the ghee go inside their mouth? Would it only pour out in their arms?”  bhattar replied, “kaNNan is their food, water, and betel leaf (*uNNum sOru, parugu nIr, thinnum veRRilai ellAm kaNNan* (thiruvAimozhi) / *உண்ணும் சோறு பருகு நீர் தின்னும் வெற்றிலை எல்லாம் கண்ணன்* (திருவாய்மொழி). These gOpikAs thinking about krishNan and his leelais wouldn’t put food in their mouth, so there is no question of ghee flowing down in their arms.”.
+
+For nOnbu they had said ‘*nei uNNOm, pAl uNNOm* (2)’, but now, after joining krishNan, they love to eat like this; enjoying food made of so much ghee and other tasty items, which krishNan ate first.
+
+===\> \[ When standing in a line to get water, if someone is extremely thirsty he would drink the water pouring from the elbow of the person in front of him who is drinking water; we are also drinking water (gyAnam/mOksham) from our AchAryan’s elbow who is drinking from the elbow of his AchAryan, and so on. *muzhankai vazhi vAra*.\].
+
+**kUdi irundhu**
+
+They were separated from krishNan all these days; now they are with him, around him, and they start feeling better after touching him, talking to him, and talking about him. This is better than eating. Eating is not their goal – being together with krishNan and touching the adiyArs is their wish.
+
+\[==\> AdiyArs being together for talking, singing, thinking, and doing things about AzhwArs, [AchAryas](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/), pirAtti, and perumAn – this is what will make them more dear to krishNan. ‘*andham il pErinbaththu adiyArOdu irundhamai’* (thiruvAimozhi).
+
+*aham annam – aham annAdha:*  :  I am like food for [paramAthmA](http://ponnadi.blogspot.com/2013/03/thathva-thrayam-iswara-who-is-god.htm). I the food of perumAn, am enjoying perumAn who enjoys me as a food;
+
+Here too they are bhOgyam to each other.
+
+**kuLirndhu**
+
+Be with krishNan, and cool down the hearts that were aching all these days due to separation.
+
+\[==\> Like how they conduct ‘namperumAL thirunAL’ to get all the srIvaishNavas together and enjoy that sight.
+
+***kUdi irundhu kuLirndhu:***   *sOshnuthE sarvAn kAmAn saha brahmaNA vipassthithA* – mukthAthmA gets all kalyANa guNams and enjoys them together with brahmam (perumAn) in srIvaikuntam.
+
+(with perumAn) perumAnudan kUdi irundhu kuLirndhu (in here as well as in moksham).
+
+(with adiyAr) adiyArgaLudan kUdi irundhu kuLirndhu (in here as well as in mOksham).
+
+Together with other adiyArs, we enjoy the wonderful prasAdham we cooked.
+
+That will be our sammAnam (gift).
+
+**ElOrempAvAi –** Enjoy this and follow our path.  
+In this pAsuram, through our AchAryan, through the link to srI rAmAnujar, we get rahasya thrayam, gyAnam/bhakthi/vairAkyam, after samAsrayaNam we get mOksham and be with perumAn forever.
+
+Previous pAsuram ‘*mAlE maNi vaNNa*‘ highlighted “sAmyApaththi mOksham” – gaining equivalent kalyANa guNams as perumAn. There, ANdAL asked many of the things that perumAn holds – his changu, flag, mukthAthmAs (pallANdu isaippAr), etc., gaining what he has got.
+
+This pAsuram highlights ‘sAyujya mOksham’ – being together with perumAn (kUdi irundhu) and doing uninterrupted kainkaryams to perumAn (kuLirndhu) in srI vaikuntam.
+
+With sEshathvam (servitude) we do kainkaryams to you for the sake of Your happiness, and without any thoughts that it is we who did all the kainkaryams – everything is yours, so whatever we give you is not created by us.
+
+Doing kainkaryam is our nature; loving and blessing us is your nature.
+
+It also highlights chakkarai pongal made with/of lots of ghee, milk, and some rice. When we take it in our hand to eat it (or not), the ghee will flow in our muzhankai (arm; all the way down to our elbow). We are happy to share the food with other adiyArs – other adiyArs are happy to enjoy it together with us.
+
+It is only because of our AchAryan we get sammAnam of sAmyApathi and sAyujya mOksham where we can be with perumAn, and along with all mukthAthmAs together do kainkaryam to perumAn for ever**.** The help of our AchAryan. *AchAryan seidha upakAram / ஆசார்யன் செய்த உபகாரம் (upadhEsa raththinamAlai).*
+
+------------------------------------------------------------------------
+
+English translation raghurAm srInivAsa dhAsan
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty seventh pAsuram. ANdAL explains emperumAn’s distinguished quality of attracting both the favourable and unfavourable entities towards him. Further, she says that the highest level of *purushArtham* (goal or end result) is the *sAyujya mOksham* (to be with emperumAn) of carrying out kainkaryam to emperumAn continuously, without ever separating from him.
+
+*kUdArai vellum sIrk kOvindhA undhannaip  
+  pAdip paRai koNdu yAm peRu sammAnam  
+nAdu pugazhum parisinAl nanRAga  
+  sUdagamE thOL vaLaiyE thOdE sevippUvE  
+pAdagamE enRu anaiya pal kalanum yAm aNivOm  
+  Adai uduppOm adhan pinnE pAl sORu  
+mUda ney peudhu muzhangai vazhivAra  
+  kUdi irundhu kuLirndhu ElOr embAvAy*
+
+Oh gOvindhA who has the auspicious quality of winning over those who do not bow down! The further honour that we get after praising you and getting the kainkaryams is to wear various ornaments such as bracelet, armlet, ear stud, other ear ornaments, anklets etc which nappinnaip pirAtti and you don on us. We will wear the clothes which you drape on us. After that, we should together eat the ghee covered *akkAravadisil* (sweet prepared with rice, milk, sugar and ghee) and the excess ghee overflowing our elbow.
+</details>
+</details>
 </details>
 
 ## व्रतान्त-भावाः
@@ -38983,6 +46586,221 @@ Until the 27th slOkam, the VaishNava dinasaris up to the third stage (ijyA Kaala
 नाडि नाऩ् वन्दु उऩ् तिरुवडि अडैन्देऩ् नैमिसारणियत्तुळ् ऎन्दाय्! १।६।६  
   
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kuRai onRum illAdha gOvindhA – Oh gOvindha! who does not have any shortcomings!  
+yAm – we  
+kaRavaigaL pin chenRu – go behind the cows,  
+kAnam sErndhu – reach the forest/fields,  
+uNbOm – (we walk around while) eating;  
+aRivu onRum illAdha – (we are) not having any gyAnam  
+Aykkulaththu – (belonging to) the cowherd clan  
+un thannaip piRavi peRum thanaip puNNiyam udaiyOm – we are blessed (have good karmA) to have you born;  
+iRaivA – Oh the almighty!  
+unthannOdu uRavu – (our) relationship with you  
+ingu namakku ozhikka ozhiyAdhu – cannot be removed here by you or by us;  
+aRiyAdha piLLaigaLOm – we, the innocent little girls (who don’t know the norms of the world),  
+unRannaich chiRu pEr azhaiththanavum – called you with an insignificant name  
+anbinAl – due to affection;  
+nI – you (who loves your adiyArs),  
+sIRi aruLAdhE – without blessing us your anger,  
+paRai thArAi – give (us what we) required.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+“Before I give you all the things you have asked till now and anything more you are going to ask (their real requirement), can you gOpikAs tell me what you have done to gain any qualification for getting something from me?”. He is trying to play with them.
+
+If there are any other means that we followed, you would leave us to that and let us continue on that path. We don’t have any such means.
+
+(ALavandhAr asks ’emperumAn! sisupAlan got mOksham because he said your names many times, kAkAsuran got respite as he fell on your feet, etc.. – they did some upAyam (means) and still you gave them mOksham, whereas I have not done anything, so why can’t you give me mOksham?’).
+
+**karRavaigaL** – cows, which don’t have any knowledge.
+
+**pin chenRu**
+
+We go behind cows. Our living is with the cows and going behind those cows.
+
+{ krishNan too loves to go behind cows. Cows and calves look at His divine and mischievous face and grow happily. In the accompanying picture see krishNan standing like this as srIvidhyA rAjagOpAlan in the abhimAna sthalama of mannArgudi, and see how the calves are looking at him!}.
+
+To gain gyAnam one has to go live with a guru. We follow the cows. In narasimha purANam 16-13 it says ‘*gyAnEna hIna: pasubhi: samAna:*‘ (one who doesn’t have gyAnam is equivalent to a cow). Such is our gyAnam learned from these cows.
+
+Do we look like we have got some qualifications? Are the cows equivalent to sage vasishtar? Even the cows imitate and laugh at our cowherd behavior.
+
+**kAnam sErndhu**
+
+We go to forest; unlike people with gyAnam who with their ability live in villages, towns, and cities who would be able to gain some knowledge, we live in this small place and go behind cows to forest for getting them fed; this forest is not where many saints lived like in sALagrAmam etc., – this is one with just grass for the cows (so we don’t have that benefit too).
+
+sErndhu – Our legs won’t stay in the village; they would go and be in the forest. (so we don’t have any qualification related to knowledge).
+
+**uNbOm**
+
+“for vysyas, taking care of cows is the varNAsrama dharmam, so you are all doing that? Isn’t that a qualification?”
+
+“No we didn’t go to the forest with any vairAkyam (to follow the dharmam) – we don’t go there to do thapas like rishIs; we go there and we take care of ourselves–we eat. (Can you count this as karma yOgam?)”
+
+**aRivu onRum illAdha**
+
+“You may not have any such gyAnam now, but in your previous lives you might have gained gyAnam at the level of vidhurar or others”
+
+‘onRum’ – (not even one/none of it) – no we don’t have any qualification in any life whatsoever. We don’t have any Athma gyAnam that leads to bhagavath gyAnam, nor do we have bhakthi which comes after gaining such gyAnam.
+
+Isn’t the gOpikAs’ eagerness to mix with krishNan a form of bhakthi?  It is their nature to be desparate to be with Him – they don’t consider it as a means for getting him.
+
+=\> So, with these, they say they don’t have any karma, gyAna, bhakthi yOgam which can be used as a means for reaching him in srI vaikuntam.
+
+nammAzhwAr said the same thing in the same order, “*nORRa nOnbu ilEn, nuN aRivu ilEn*‘ (I don’t have any karmas(actions) that is karma yogam, or any gyAnam (and so nor any bhakthi which is the next stage after gyAnam).
+
+thoNdaradippodi AzhwAr too sang, ‘*kuLiththu mUnru…*‘ to say that he does not have any karma/gyAna/bhakthi yOgams as means.
+
+“You are also talking like those AzhwArs, so you do have such gyAnam”
+
+**Aykkulam** (cowherds)
+
+The cowherd community that you can be sure of that we won’t have any gyAnam;
+
+Our kulam is such that all the lack of qualifications mentioned above are our strength.(*srIvachana bhUshaNam – uthkrushta janmamE srEshtam / ஸ்ரீவசந பூஷணம்**:** உத்க்ருஷ்ட ஜன்மமே ஸ்ரேஷ்டம்*)
+
+“Even after seeing us you are saying that we have brains – this is *your* lack of gyAnam”.
+
+“You don’t have any qualifications, but you still want mOksham?”
+
+**un thannaip piRavi peRum thanaip puNNiyam yAm udaiyOm**
+
+krishNan continues, “Those who don’t have any puNNiyam (good karmA), cannot wish for mOksham”
+
+“How can that be? We have got You. We feed food for the puNyam (you). That is, we don’t say No to your accepting us as your adiyAr; so you feel fulfilled. You are the means”.
+
+piRavi peRum thanai – people go to perumAn and pray to him. Are we like that? You were born among us, and mingled with us – that is what we have got.
+
+puNNiyam yAm udaiyOm – All gyAnis say that krishNan is The dharmam himself; we have got you, we play with you, do what we want with you. (*நினைத்தபடி விநியோகம் கொள்ளலாம்படி கைப்புகுந்த உன்னை உடையோமன்றோ?)*
+
+krishNan catches them: “You said you don’t have any gyAnam (so no puNyam (good karmA), but now you are saying you have got puNyam. You are contradicting yourselves.”
+
+“See?! We don’t have gyAnam (to talk without contradicting!) \[ [periyavAchAn piLLai](http://ponnadi.blogspot.in/2012/09/periyavachan-pillai.html)‘s hAsya rasam\].
+
+“You don’t have any of the yOgams; only a lot of disqualifying aspects, so why should I give you mOksham?”
+
+**kuRaivu onRum illAdha gOvindhA**
+
+We talked about lack of everything in us, did we say anything is lacking in you? You are everything. Our lack of everything would match with your having everything. We are like a deep pit and you are like a mountain that could perfectly fit into that pit; so we have got a good match.
+
+We will have to lose our prize due to our lacking everything, only if You lack anything.
+
+We don’t have to lose you because of not having anything else. (no other means, only you are our means to reach you). Thus this shows their upAya-nairapEkshyam.
+
+**gOvindhA
+
+“**Since you are saying that I am everything, then I can give you mOksham if I want to, or I can deny if I don’t want to”.
+
+“Did we come to paramapadham to ask you all these? You could not stay there without us, so it is you who were born here to be with us, to be teased by us, and to do all the chores we tell you to do – we are asking you only in such a place (here)”.
+
+This name of gOvindhA shows perumAn‘s saulabhyam (being able to mix with small level people (all of us)), which is one of the main guNams of perumAn that one considers when doing saraNAgathi.
+
+\[ ANdAL used the name ‘nArAyaNA’ three times in prior pAsurams. In these three pAsurams (previous one, this, and the next) she calls him ‘gOvindhA’. When she said nArAyaNA, perumAn did not seem to be happy – she realized that He is born here in order to enjoy us and not be reminded of his greatness – so to make him happy she called him as gOvindhA three times, but the meaning is same – perumAn with saulabhyam for us to do saraNAgathi, and perumAn with swAmithvam for us to do kainkaryam\].
+
+“only if there is any rule that the one with everything should give to ones who don’t have anything”
+
+“O, that?”
+
+**un thannOdu uRavu**
+
+“Aren’t you our relative? Don’t you have to take care of what we need?”
+
+“Because of our relationship? That will end with a pot of water (last rites)”.
+
+*un thannOdu uRavEl* **namakku ingu ozhikka ozhiyAdhu**
+
+( namakku ) Our relationship cannot be broken either by us or by you. It cannot be broken even if we tried together with an understanding between us.
+
+“How can you say for sure?”
+
+“thirumazhisai AzhwAr sang ‘*nAn unnai anRi ilEn kaNdAi nAraNanE! nI ennai anRi illai*‘ (I am nothing without you nAraNA!, and you are nothing without me) – that is our proof”
+
+“But they are your parents, (they would only talk like that)”
+
+“Also see in what you (in the form of our AchAryAn) gave in our hands as the first pramANam – the source of all references (thirumanthram) – see its first word (praNavam)”.
+
+That is why we said ‘*nArAyaNanE namakkE paRai tharuvAn*‘. You are the savior, we are the ones to be saved – that is our relationship, forever”.
+
+“You are talking about our relationship, with you as gOpikAs, and me as your gOvindhan; but you called me as ‘narAyaNan’ instead.
+
+“Is it wrong to call you**,** who is *(in)* everything**,** as nArAyaNan?”
+
+“My purpose of coming here was to be with you all; so I like it when you call me gOvindhan”
+
+If a prince and a common man were in a prison, and after getting released if the common man reminds of those days to the prince it would hurt the prince’s feelings. perumAn was also having the same emotion.
+
+**ariyAdha piLLaigaLOm**
+
+“we did that because of agyAnam due to being ignorant and small”. Sorry that we pushed you about our relationship with you and reminded you of your parathvam.
+
+\[When we do saraNAgathi to perumAn, we accept all our mistakes and shortcomings. For example nAthamunigaL‘s and rAmanujar‘s slOkas related to their saraNAgathi\]
+
+**anbinAl**
+
+“We called you nArAyaNA because of our agyAnam due to our love. So please bear with us.
+
+It is like when we are (wife is) in the same bed, you please do not complain that ‘the legs hit me, arms hit me’ “.
+
+arjunan pleaded to krishNan to forgive him (during bhagavath gIta) for having called him ‘hey krishNa!’, ‘hey yAdhavA’, ‘hey friend’ without realizing krishNan’s greatness.
+
+**un thannaich chiRu pEr azhaiththanavum sIRi aruLAdhE**
+
+When you have come to this world to enjoy earning your saulabhyam, we called you with the name of nArAyaNan instead of gOvindhan by mistake due to agyAnam, small age, and love. Please do not be upset with us.
+
+**iRaivA**
+
+We are asking Not based on thinking about the god of the dhEvas, but the god of us cowherds.
+
+Would anyone say that their legs and arms did mistakes and be angry with those things? Since we are your property, if you don’t bless us then would it not be a loss for you?
+
+Since you have not learned from a teacher sitting under his seat, (as a sarvagyan (who knows everything)), you do not know that it is not correct for you to be angry with us?
+
+Your saulabhyam does not match with you anger.
+
+**nI**  (you**)**
+
+krishNan tries to back out saying that you have to go through thAyAr when doing saraNAgathi.
+
+They say that they have done all of that, and they are here only with thAyAr‘s (nappinnai’s) blessings and recommendation.
+
+So it is now You who have to act.
+
+nI **thArAi paRai**
+
+You, who hope that people would not say No when you bless them, please give us paRai. Please allow us to surrender to you – please give us mOksham.
+
+**ElOrempAvAi** – O girl, think, commit, and follow our ways.
+
+This pAsuram is related to first half of dhvayam. Through AchAryan and thAyAr we surrender to perumAn; we learn not to prevent him from pouring his love on us. First half of dhvayam is about saraNAgathy. Next pAsuram is related to second half of dhvayam which is about requesting to doing kainkaryam after saraNAgathy.
+
+This pAsuram talks about doing saraNAgathy – 1) accepting that we are not capable of doing karma/ gyAna/ bhakthi yOgams,  2) understanding that we don’t have any qualifications, and don’t want any qualifications to be the means, 3) praising perumAn who is complete in everything, 4) understanding our relationship with him, 5) accepting and feeling bad for our mistakes of thinking that there are other means other than Him for reaching Him, and 6) surrendering to Him through our AchAryAn;  This thought is saraNAgathy.
+
+------------------------------------------------------------------------
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty eighth pAsuram. In this, ANdAL explains the causeless connection between emperumAn and all the AthmAs, her inability to engage with any \[other\] means, greatness of emperumAn, his quality of uplifting everyone (having *adhvEsham* (non-hatred) as the reason, just like the cows of vrindhAvan) without expecting anything in return.
+
+*kaRavaigaL pin senRu kAnam sErndhu uNbOm  
+  aRivu onRum illAdha Aykkulaththu undhannaip  
+piRavi peRundhanaip puNNiyam yAm udaiyOm  
+  kuRai onRum illAdha gOvindhA un thannOdu  
+uRavEl namakku ingu ozhikka ozhiyAdhu  
+  aRiyAdha piLLagaLOm anbinAl undhannaich  
+chiRu pEr azhaiththanavum sIRi aruLAdhE  
+  iRaivA nI thArAy paRai ElOr embAvAy*
+
+Oh gOvindhA who has no fault whatsoever! We will follow the cows to the forest, roam around and eat together. We have the fortune of having you born in this clan of cow-herds which does not have any knowledge. Oh lord! The relation that we have with you cannot be severed either by you or by us. Do not get angry with us since we have called you by insignificant names due to our affection, and bless us by giving the end result that we are seeking.
+</details>
 </details>
 </details>
 
@@ -40350,6 +48168,272 @@ II. त्वय मन्तिरत्तिऩ् उत्तिर पा�
 * रामे प्रमादं मा कार्षीः पुत्र भ्रातरि गच्छति इत्यादि ।  
   
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+gOvindhA! – Oh kaNNA!  
+vandhu – (we) came (here),  
+chiRRam chiRukAlE – very early in the morning  
+unnai sEviththu – and prayed you  
+kELAi – please listen to  
+un pon thAmarai adi pORRum poruL – the meaning/benefit of doing mangaLAsAsanam to your golden lotus feet;  
+peRRam mEiththu uNNum kulaththil piRandha nI – you who has born as cowherds, who herd the cows and then eat  
+engaLai koLLAmal pOghAdhu – cannot be without accepting us in your mind (thiruvuLLam)  
+kuRREval – (our) very personal kainkaryam (antharanga kainkaryam – confidential service);  
+iRRaip paRai koLvAN anRu kAN – we did not come here for getting (this) paRai (drum instrument) given today  
+eRRaikkum – for ever,  
+Ezh Ezh piRavikkum – how many ever births we go through,  
+uRROmE AvOm – (we) shall be related  
+unthannOdu – to you,  
+nAm – we  
+AL seivOm – shall be subservient  
+unakkE – to you only  
+mARRu – kindly prevent  
+nam – our  
+maRRai kAmangaL – interest in other matters.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**chiRRanj chiRu kAlE**
+
+Very early in the morning, the cold morning in which it is hard for little girls to wake up. Due to our angst we did not mind that.
+
+==\> In brahma muhUrtham when we carry more sathva guNam (tranquility); this guNam would help us have a clear mind to do kainkaryam to emperumAn.
+
+In emperumAnAr‘s goshti a question came up: ‘what should we say/request when standing in front of emperumAn?’. Some people said, we should say what kshathrabandhu said (*mUdOyam..* vishNu dharmam 98-33) – ‘I pray to you. please give me mOksham’. emperumAnAr said that these words imply that our praying would be an upAyam (means). That should not be the case. We will start thinking that I did something and I got his grace because of that. More appropriate would be what kALiyan said, ‘*sOhamthE* ..(srI vishNu purANam 5-7-10)’ where, even while he was holding krishNan tight in his body, he requested Him to do all the help to him, that is, even releasing krishNan from him also to be helped by krishNan. So asking for nirhEthuka krupai like kALiyan is what we need to consider, said emperumAnAr.
+
+The time when darkness in minds got cleared and our mind got enriched with bhagavath vishayam.
+
+kAlE – in the morning
+
+chiRu kAlE – early morning
+
+==\> chiRRam chiru kAlE – Very very early in the morning.  ‘kAlE’ instead of pure thamizh ‘kAlai’ is due to the slang of their cowherd clan.
+
+***krishNan’s dhinacharyai (daily schedule):***
+
+– Early morning (chiRu kAlE) krishNan would go out for herding his cows (periyAzhwar imagining himself to be yasOdhai in ‘periyAzhwAr thirumozhi’, feels bad for sending him like that instead of letting him go around to other people’s houses for doing mischief).
+
+– He would enjoy herding cows during the day; play with them; his body would be covered with dust.
+
+– At lunch time he would wait for rishi pathnIs to bring him food – he will be eagerly looking in that direction (*nedu nOkkuk koLLum paththa vilOchanan*), with his big stomach yearning for tasty food;
+
+– In the evening he will casually walk back coming behind all his cows and along with other friends (*kAlip pinnE varuginRa kadal vaNNan*), enjoying the nice sunset; all the gOpikAs would come out to their door steps to see his beautiful body covered with dust,
+
+– Reaching home, without taking bath, he would eat food along with his father (*appanum uNdilan, unnOdu udanE uNbAn*).
+
+– Immediately after filling his stomach, he would go around to all the houses and try to see which girls are available to play with. He would see one girl here, talk to one girl there while giving signals to another, then would play with another, dance with yet another, and so on.
+
+– Very late at night (about 2 or 3am) he would reach home and go to bed.
+
+So when can one meet him in his home??
+
+The best time to get hold of him is very very early in the morning, about 3 or 4 am – that is, *chiRRam chiRu kAlE*!!
+
+**vandhu**
+
+Our mistake is that whereas You should have come to us to bless us, but due to our desperation to see you we came here first. Please bear with us.
+
+krishNan was so pleased and felt bad that he made these little girls get up so early; and  they cleverly caught him at the right time when he was not busy with other things.
+
+perumAL praised guhan for walking from his place to see Him in srungibErapuram; (never mind he had walked all the way from ayOdhya to see guhan).
+
+**unnaich chEviththu**
+
+He is enjoyable not only when we have achieved the destiny – even during the time we consider him as upAyam (means). AzhwAr sang ‘*pala mundhu sIril padimin* (thiruvAimozhi 2-8-4), that is before getting Him, enjoy the kalyANa guNams (divine qualities) of emperumAn during upAya dhasai – while considering him as upAyam.
+
+You would want to come to us and lose yourself in us (like how you walked for dhEvas, pANdavas, and you did everything for them; you wanted mahArAjar (sugrIvan) as your nAthan (master) because he was so dear to you), but instead we came here and we fell on your feet, and not somebody else’s feet – **unnai** seviththu.
+
+Not only that, we came here and did anjali too.
+
+(( chEviththu – anjali – nama: –  If one does anjali to perumAn (by hand, in mind, etc.), He feels He is indebted to that person. How much ever He gives to that person, He does not feel he has done enough. That person, if a srIvaishNava, also would be satisfied only if perumAn gives the kainkarya prApthi (both here and in srIvaikuNtam). )).
+
+**un poRRAmarai adiyE**
+
+Your thiruvadi – divine golden lotus feet – which is priceless, enjoyable, and appropriate – is the means to reach you,  adiy**E –** we don’t get into any other means/destiny – other than your lotus feet.
+
+{
+
+**===\> One of the** reasons we say ANdAL has done something beyond other AzhwArs**:**
+
+As we know, only perumAn‘s feet (thiruvadi) is the means to reach Him. So we surrender to perumAn‘s thiruvadi. After surrendering, we do kainkaryam –  which is again for his thiruvadi.
+
+We know that dhEvas and others made perumAn walk with that soft thiruvadi to all places, for their own benefits. What have we, as saraNAgathas, done? same thing? For our saraNAgathy we made use of his feet?
+
+We had to, because we don’t have any other means. So it is difficult for us also to be reminded that we made use of his feet for doing our saraNAgathy. So when we go to next step of doing kainkaryam to his thiruvadi we don’t want to be reminded about our previous deed of using his thiruvadi (as the means).
+
+So, in dvaya manthram’s first half:  “*srIman nArAyaNa charaNau saraNam prapadhyE*“, it talks about his thiruvadi (charaNau) when doing saraNAgathi (prapadhyE);  but the second half of dhvayam, “*srImathE nArAyaNAya nama:*” which is about doing kainkaryam, the manthram does not remind us about his thiruvadi, so there is no ‘charaNau’ or something in the 2nd half. But it is understood that the kainkaryam mentioned in the 2nd half is for his thiruvadi only.  (dhvayam too is finding it difficult to be reminded of our using thiruvadi (as the means)).
+
+So, following the same way of dhvayam, whenever all the AzhwArs sing about doing saraNAgathy, they too would mention perumAn‘s thiruvadi at that time (*un adik kIzh amarndhu pugundhu*, and so on), but whenever they sing about doing kainkaryam, they would mostly not mention about his thiruvadi (and it is understood that there also they are talking about doing kainkaryam to thiruvadi).
+
+But, ANdAL did not follow such a pattern. She is *AzhwArgaL tham seyalai vinji niRkum thanmaiyaL*. She did not explicitly make use of the word thiruvadi when doing saraNAgathi (even though that is the only option, and that is what is actually used by her as the means), but she wanted to explicitly make use of the word thiruvadi when doing kainkaryam pAsuram only:
+
+In the previous pAsuram of ‘*kaRaviagaL pin cheRru*‘ which is related to first half of dhvayam,  that is, doing saraNAgathy, there is no mention of thiruvadi. But in this pAsuram related to 2nd half of dhvayam, that is, doing kainkaryam, she is confidently using the word thiruvadi, in the phrase of ‘*un pon thAmarai **adiyE** pORRum poruL kELAi*‘.  Nobody else has done it this way.
+
+**}
+
+pORRum**
+
+pray, and do mangaLAsAsanam.
+
+**poruL kELAi**
+
+Why are they saying ‘kELAi’ (listen) to the Him who is standing in front of them?
+
+It is because he is looking around at all the gOpikAs.
+
+Please stop your parAkku looking at us, and listen to us.
+
+He too thinks “it is my dear girls’ talk, so let me listen to them”.
+
+Even if we ask for other benefits/goals from you because of our rajas/thamas, you don’t have to listen to that and you don’t have to give us those things.
+
+**peRRam mEiththu uNNum kulaththil piRandhu nI**
+
+Whereas you are known only through sAsthrams / vEdhAs, you came and be born amidst us who cannot eat without herding the cows. (who do not eat unless our cows’ stomachs are filled). You are one among us, so you cannot avoid our subservience to you. We want to achieve our goal because of your birth here too.
+
+**kuRREval**
+
+subservience – which is liked by us, which is our nature. Personal kainkaryams like pressing your legs, you telling us rahasyams.
+
+**engaLai**
+
+Cows may get some other people to save them, but we cannot be saved by anyone else – we have got only you as our savior.
+
+**koLLAmal pOgAdhu**
+
+This is a command for you. We were enjoying all material things and focusing on samsAram, and you showed your beauty and changed us to think ‘*uNNum sOru, parugu nIr, thinnum vEththilai ellAm kaNNan emperumAn*‘ – now after providing us gyAnam related to our svarUpam, you cannot avoid giving us the opportunity to do kainkaryam.
+
+ANdAL is forcing him saying ‘you don’t have any other option; you have to give us paRai’  (*balAthkruthya bungthE* – in thaniyan).
+
+As they said this, He says “For doing your nOnbu you take these items and instrument; why are you talking about new things like being subservient and all that”, and he tries to give them paRai instrument.
+
+After listening to them, he thinks ‘They would not let me go. They would stop and surround me and get what they wanted’, and so he says ‘take the paRai (instrument)’. (இவர்கள் நம்மை விடார்களாயிருந்தார்கள்; நம்மைத் தடுத்தும் வளைத்தும் கொள்வர்கள்)
+
+**iRRaip paRai koLvAn anRu kAN**
+
+See dear, we did not come here to get the *instrument* paRai or other things for ourselves.
+
+kAN – look, don’t you understand our intention?
+
+koLvAn anRu – you have to get us;  that is what we are here for. (not for getting things from you).
+
+You are just following the sounds/words (and not the intentions) of what we are saying.
+
+**gOvindha** (you don’t have gyAnam, as you have been going behind the cows?)
+
+Your janmam (birth as a cowherd boy) does not have the gyAnam about the intentions? Can you not see the inner meanings of our requests? You go behind cows; you don’t understand girls’ hearts?  You were away from us for four days and you have become like this.
+
+bhattar said ‘*keduvAi! nAngaL iRRaip paRai koLvAn anRu kAN! / கெடுவாய்! நாங்கள் இற்றைப் பறை கொள்வான் அன்று காண்*‘, where “keduvAi” implies ‘you are not having the brain to understand what we intended’.
+
+Aren’t you the one who upon hearing ‘*pOgu nambi* / *போகு நம்பி*‘ (go away dear), would come and stand around? (thiruvAimozhi 6-2-2 / திருவாய்மொழி 6-2-2).
+
+“I tried to use the word in the sense that is understood by most people, but you are saying I don’t understand the intention. okay, I will spend the time with you today if that is what you wanted”.
+
+**eRRaikkum EzhEzh piRavikkum**
+
+We want to do kainkaryam to you forever.
+
+When you are in srIvaikuNtam we want to be in srIvaikuNtam with you;
+
+When you take avathAram, we want to be born during the same time period and be with you in the samsAram.
+
+Like iLaiya perumAL who was with you when you were in the forest, and who was with you when you were back in your kingdom (without wishing to enjoy as a prince).
+
+Like how pirAtti is with you there in srIvaikuNtam, and does a suitable avathAram when you do avathAram.
+
+Any day, during any number of births, we want to be with you.
+
+**unthannOdu uRROmE yAvOm**
+
+This relationship of ours with you should be there forever.  Can the body and its owner be separate? Like how the body listens to its owner, we want you to take our services.
+
+You be the swAmi and we be the belongings of you – this is all we wish for.
+
+ANdAL does not specifically say which relationship – she wants *all* relationships to be Him.
+
+“Is that all? What else are you praying for?”
+
+**unakkE nAm At chEivOm**
+
+This relationship is not all. We want to do kainkaryam to you too based on the relationship.
+
+Unlike bharathAzhwAn who had to suffer because of separation, we would like to be with you always like iLaiyaperumAL and do kainkaryam.
+
+“So that is it?”
+
+“unakk**E** – not for the enjoyment of both ourselves and you, but, just for you. (like how we tell kids when we give them something ‘idhu unakkE unakku’ (this is for you and you only)). It should not be just for our enjoyment, or for both our enjoyment – it should be to make you enjoy it.  Subservience that is mixed with ahankAram would not be purushArththam (destiny)”.
+
+“Is that it? Let that happen. What next?”
+
+**maRRai nam kAmangaL mARRu**
+
+Please remove any thought in us that we do the kainkaryam for our own enjoyment, AND remove any thought in You that you accept the kainkaryam for these people’s enjoyment. These two are obstacles, so they ask Him to remove such thoughts in both.
+
+kAmam maRRu – they are devoted to krishNan, always looking at his face to see what he will want them to do next. Their kAmam is not like ours, the samsAris. Their kAmam (hindrance) is what the elders wanted them to do – that is nOnbu – for material things. They are praying that they want to do kainkaryam to him without any other agenda from the elders or others.
+
+“Sounds good; is that it?”
+
+“That is not it”
+
+maRRai kAmam mArru – When we are with you in srIvakuNtam amidst the nithya sUris, you would have to talk to us respecting your office; instead it should be an exchange like how it is here in our verandahs where you call us **“***gOpikAs! / பெண்காள்!***“** and we respond “*krishNa! / க்ருஷ்ணனே!*” and we jump at each other and fall on each other.
+
+As they talk about him as the means, him as the destiny, this place’s friendliness, and preference to be in srIvaikuNtam and so on,
+
+“Instead of one wish, your hearts are wishing for many things?”
+
+“Since it is you who is prApyam, prApakam, and saraNyan, we wish for all of that. We talked about this place because of this closeness; about that place because it would be without any interruption – our hearts which is fixed on getting your thiruvadi won’t be broken in srIvaikuNtam”.
+
+maRRai kAmam – maRRu is similar to what is said in ‘*maRROnrinaik kANAvE (amalanAdhipirAn)*‘.
+
+govindhA-maRRai-kAmam-mARRu : What else are you going to achieve without giving us mOksham?
+
+In previous pAsuram ANdAL said we don’t have any other ways/means to reach you; you are the only means; she also apologized for all the mistakes of ours; it talked about first half of dhvayam.
+
+In this pAsuram, ANdAL talks about the beauty of prApyam that is perumAn thiruvadi, our being desperate to reach His thiruvadi;  she destroys any of our thoughts that are against our nature of being a dhAsan of perumAn; This pAsuram talks about second half of dhvayam – we are forever inseparable from perumAn‘s relationship; we are His dhAsan; He always blesses us.
+
+gOvindhA unakku – ‘akAram’;  unakk**E** – ‘ukAram’;  nAm – ‘makAram’   (praNavam).
+
+‘unRannOdu uRROmE AvOm’ – means ‘nArAyaNAya’.
+
+‘maRRai nam kAmangaL mARRu’ – refers to nama:
+
+together, it is thirumanthram.
+
+srI vaishNavas who have the taste of understanding their nature of doing kainkaryam, would enjoy the beauty of perumAn‘s thiruvadi as their destiny; thinking about its safety they would feel the angst, and would avoid thinking of anything other than Him itself as the means; would have strong faith in the blessing they have got for doing kainkaryam, without thinking of any benefits for themselves;
+
+srIvaishNavas – Waking up very early in the morning, going to bhagavath sannidhi, doing mangaLAsAsanam to perumAn, confessing to thAyAr our mistakes, talking about the importance of perumAn‘s avathArams, telling him how we desperately want to be with Him, letting Him know that we don’t want any other benefits, wanting the same kind of conversation with Him that nithyasUris enjoy (in srIvaikuntam), and praying Him that He should help destroy those guNams or thoughts that make us act against our nature of being subservient to Him.
+
+ANdAL and gOpikAs wish krishNan to understand all of their thoughts above, and so they look at krishNan’s divine, beautiful, mischievous, and attractive face, and request him for all these so that they can achieve the goal of doing saraNAgathy: uninterrupted kainkaryam in srIvakuNtam.
+
+**ElOrempAvAi –** Dear girl, think and commit, then follow our path.
+
+This pAsuram IS thiruppAvai, (*thiruppAvai Agiradhu ippAttu*) say our [AchAryas](https://guruparamparai.wordpress.com/2012/08/17/introduction-contd/).  In previous pAsuram ANdAL performed saraNAgathy; in this pAsuram she says that all we want to do is kainkaryam to your lotus feet for ever and ever.
+
+------------------------------------------------------------------------
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Twenty ninth pAsuram. Here, she reveals an important principle: carrying out *kainkaryam* is not for our happiness, but it is only for his happiness. Further, she says that due to her deep desire for *krishNAnubhavam*, she started observing this *nOnbu* merely as a pretext.
+
+*siRRam siRu kAlE vandhu unnaich chEviththu un  
+  poRRAmarai adiyE pORRum poruL kELAy  
+peRRam mEyththu uNNum kulaththil piRandhu nI  
+  kuRREval engaLaik koLLAmal pOgAdhu  
+iRRaip paRai koLvAn anRu kAN gOvindhA  
+  eRRaikkum EzhEzh piRavikkum undhannOdu  
+uRROmE AvOm unakkE nAm At seyvOm  
+  maRRai nam kAmangaL mARRu ElOr embAvAy *
+
+Oh gOvindhA! You should hear the result of our coming here early in the morning, bowing down and reciting *mangaASAanam* to your most desirable, golden, lotus-like divine feet. You, who had been born in the clan of cow-herds, who graze their cows and eat, should not remain without accepting confidential *kainkaryam* from us. We did not come here to receive the percussion instrument, drum, from you. We should have a connection with you for time unlimited, irrespective of the number of times that we take birth. We should carry out *kainkaryam* only to you. When we carry out such *kainkaryam* you should remove the thought from us that it is for our happiness. You should mercifully grace us such that the *kainkaryam* is only to make you happy.
+</details>
 </details>
 </details>
 
@@ -43066,6 +51150,309 @@ LO
 अलकविनिहिताभिः स्रग्भिराकृष्टनाथा विलसतु हृदि गोदा विष्णुचित्तात्मजा नः ॥  
   
 शुभम् ॥
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thingaL thiru mughaththu chE izhaiyAr – gOpikAs having beautiful face like the moon, and wearing rich glittering ornaments  
+chenRu – reached  
+iRainji – prayed/prostrated  
+mAdhavanai – sriya:pathi (thAyAr’s husband)  
+kEsavanai – kaNNan  
+kadaindha – who churned (for dhEvas)  
+vangam kadal – the thiruppArkadal with ships in them  (milky ocean),  
+angu – in thiruvAippAdi  
+ap paRai koNda ARRai – and about the way in which they got the (their) well known goal (purushArththam),  (as explained by)  
+pai kamalam thaN theriyal pattarpirAn – (the daughter of) periyAzhwar with freshly blossomed lotus flowers,  
+kOdhai – (who is) ANdAL  
+aNi pudhuvai – (who) rose in the lovely place of srIvillipuththUr  
+sonna – (aruLich cheidha) and gifted  
+sangam thamizh mAlai muppadhum – these thirty pAsurams, which are to be immersed in by groups of groups  
+thappAmE – without fail;  
+uraippAr – those who recite  
+ingu – in this world  
+ipparisu  – in this way,  
+thiru aruL peRRu – would get the blessings of  
+Ir iraNdu mAl varai thOL – one having four big mountain-like shoulders  
+selvam – one having all the wealth  
+thirumAlAl – (that is) emperumAn who is srImAn  
+engum – and everywhere (in all the worlds)  
+inbuRuvar – (they would) be joyous.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+**vangak kadal kadaindha mAdhavanai**
+
+When churning the ocean in earlier avathAram he cleverly did that without shaking any boats; he himself was like a boat; when he rotated while churning, he covered the whole ocean; or when he churned, the whole ocean was pulling all the boats/ships around and the whole ocean was full of it.
+
+Are there boats/ships in thiruppARkadal? It is only to show the equivalence of the salty ocean near us with that ocean; it is to say how well he churned that ocean.
+
+He was helping dhEvas who wanted the lowly amudham (nectar), with his body aching from the churning; they put the great perumAn through this for their vishayAntharam (interest in other matters).
+
+Aren’t these gOpikAs about singing krishNan? Would it match for them to sing about the one who churned the ocean?
+
+perumAn had a different agenda when churning the ocean; from the ocean not only did the nectar come out; it also brought out his dear periya pirAtti – he churned it only for getting her, but used as front getting nectar for dhEvas (clue: why did he keep churning even after nectar came out?).
+
+==\> So these gOpikAs are saying that this is nothing new to him. Like how he used churning of ocean as the front for getting pirAtti, krishNan is born here and churned *curd* to get these *gOpikAs*.  Similarly, He used the elders’ nOnbu request as the front for getting what he really wanted **–** all these innocent gOpikAs. So she sings *kadal kadaindha mAdhavanai…*
+
+\[\[ kadal kadaindha: vEdhas are like ocean; upanishadhs too; meanings in [prabandhams](http://ponnadi.blogspot.in/2013/02/dhivya-prabhandha-pramanya-samarthanam-1.html) are like an ocean; AchAryan churns these oceans and brings out beautiful meanings;
+
+vanga: perumAn; so AchAryan shows us perumAn by churning the ocean of vEdhas, upanishadhs, and [prabandhams](http://ponnadi.blogspot.in/2013/02/dhivya-prabhandha-pramanya-samarthanam-1.html).
+
+\]\]
+
+mAdhavanai – Husband of pirAtti. What is available for us to surrender to, and to enjoy too, is available with pirAtti; he is near the one who will make Him forgive us, our mistakes, and make Him realize His greatness to accept us.
+
+We feel confident when pirAtti is there to support us.
+
+kadal kadaindha mAdhavanai – one who churned the ocean and got pirAtti from that.
+
+\[ mA-thavan – AchAryan, who has the great thapas of having perumAn in his noble heart;  it refers to gyAnam as well; *gyAnam anuttAnam ivai nanRAgavE udaiyanAna kuruvai adaindhakkAl*… said maNavALa mAmunigaL in upadhEsa rathinamAlai.\]
+
+**kEsavanai –** who gets rid of whatever is not good for his devotees; he who made us get rid of our thinking that we are girls who should not get out of our house (to see krishNan); he who makes all of us get rid of anyasEshathvam (sEshathvam (servitude) for something other than naRAyaNan).
+
+kEsavanai – one with beautiful hair;  one who troubles the enemies of his adiyAr; one who killed the asuran kEsi;
+
+kadal kadaindha kEsavan – When perumAn was churning the ocean, his hair was waving in the air and it was such a beautiful divine sight. ANdAL feels terrible that dhEvas were focusing on the lowly nectar and missed what was really really important – seeing perumAn‘s divine face and his hair and enjoying that, and forgetting other things. To feel better now, she sings, kEsavanai….
+
+[bhattar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-bhattar-anubhavam.html) says: He ate the actual nectar (pirAtti) from churning ocean (mAdhavan), and gave the residue (*சக்கை / chakkai* ) to those dhEvas.
+
+mAdhavanaik kEsavanai – you got pirAtti, and you were kind to those who needed your help (dhEvas).
+
+mAdhavanaik kEsavanai – you are mAdhavan (pirAtti married you), because you are kEsavan (have got beautiful hair).
+
+kEsavanai – ANdAL referred to His thiruvadi in 2nd pAsuram – ‘*paraman adi pAdi*‘ and in this last pAsuram is singing about his head, thus singing from His thiruvadi (lotus feet) to thiru*mudi* (lotus head).
+
+{ srIvaishNavas always start mangaLAsAsanam to perumAn starting from thiruvadi, and going up to thirumudi, when in temple, etc. }
+
+\[ kEsavan – perumAn who killed the horse asuran kEsi.  In bhagavath gIthai perumAn said that our indhriyas (senses) are like horses; AchAryan helps us control our indhriyas, so kEsavan as well refers to AchAryan. \]
+
+Now ANdAL talks about the adiyArs who want perumAn.
+
+**thingaL thirumugaththu**
+
+Like a pleasant moon, gOpikAs’ faces have blossomed due to joining krishNan,
+
+His – ***‘**kadhir**‘ ‘**madhi**‘**yam pOl mugam* – because he sees both puNyams and pApams of ours, his face is like sun and moon.
+
+gOpikAs’ faces – just nice like the moon. That is because they are with their krishNan.
+
+**==\>** Everyone who enjoys Him will have such a nice and happy face. So happy that others would wonder where they have come from.
+
+As nammAzhwAr sang, those who enjoy him in srIvaikuNtam are too ‘*madhi muga madandhaiyar / மதிமுக மடந்தையர்’*! (thruvAimozhi 10-9-10 / திருவாய்மொழி 10-9-10).  (women with beautiful faces like the moon).
+
+**chEi izhaiyAr**
+
+They had asked for *‘chUdagamE*‘ (27), etc., ornaments, now they are here wearing all the ornaments put on them by Him, while being together with krishNan.
+
+They have got the ornaments that are krishNan’s fondness and his katAksham. Because of this they got the briskness and looks like wearing one container *(ஒரு படி)* full of ornaments.
+
+\[ thingaL thiru mugaththu sEi izhaiyAr – we sishyas are too; moon does not have its own light. We sishyas get gyAnam from AchAryan.  Moon is called ‘madhi’, which also means ‘gyAnam’. With our AchAryan’s katAksham we would be filled with gyAnam.  Our AchAryan puts the ornaments on us which are Athma guNams.\]
+
+**chenRu**
+
+gOpikAs went to him, without being able to do all these decorations with the ornaments.
+
+\[chenRu – we sishyas *go* to our AchAryan \]
+
+**iRainji**
+
+They did ‘*thU malar thUvi thOzhudhu, vAyinAl pAdi, manaththinAl sindhiththu, anRu ivvulagam aLandhAnai adi pORRi, sEnRu sEviththu*, and all that mangaLAsAsanam.
+
+**angu –** In thiruvAyppAdi
+
+**ap paRai koNda ARRai –** the way they used ‘paRai’ instrument for elders as the front, and surrendered and did kainkaryam to krishNan;
+
+koNda – they asked ‘*nI thArAi paRai*‘, and he gave himself to them for *eRRaikkum* (for ever).
+
+ARRai – the way in which they did these.
+
+**\[  ‘ap’ paRai  – ‘that’ paRai –  Going even beyond doing kainkaryam to perumAn, ANdAL refers to AchArya kainkaryam, which is the ultimate kainkaryam – sishyas to do AchArya kainkaryam (kuRREval) while living here, and to continue the same after going to srI vaikuNtam. \]
+
+aNi pudhuvai –** the main place for the people of this world, the beautiful srivillipuththUr where vada perungkoil udaiyAn is also present for us;
+
+Unlike for pirAtti or nappinnai, ANdAL‘s birth place is also her husband’s place.
+
+The place decorated with periyAzhwAr, ANdAL and vata perum kOyil udaiyAn (vatapathrasAyI – presiding emperumAn of srIvillipuththUr).
+
+**paingamalath thaN theriyal** pattar pirAn
+
+pain thaN kamala theriyal – lotus garland that is cool and nice to the core
+
+pattar pirAn – periyAzhwAr (who is a brAhmaNOththamar with the beautiful garland), who gave love and gyAnam to all the learned people (pattar) by singing thiruppallANdu to perumAn himself, and hence was named the pirAn (leader/king) of pattars.
+
+periyAzhwAr who gave her daughter in marriage to perumAn.
+
+**pattar pirAn kOdhai sonna**
+
+What periyAzhwAr‘s daughter ANdAL said pretending (anukAram) to be a gOpikA living in thiruvAippAdi.
+
+pattar pirAn kOdhai – If krishNan’s greatness is that he is ‘*ARRap padaiththAn magan (21)*‘ (son of nandhagOpa), ANdAL is ‘pattar pirAn kodhai’ (daughter of periyAzhwAr).
+
+sonna – as ANdAL listened to the upanyAsakar (vidhwAn) who came to srIvillipuththUr explaining about nOnbu, ANdAL imagined everything, and after it filled her heart with kaNNan, the thiruppAvai came pouring out due to bhagavath katAksham.
+
+sonna – *sruthi sathas siddham* – what is told in vEdhAs, ANdAL sang them in simple thamizh for everyone to understand.
+
+**\[ pattar pirAn kOdhai – she says about her AchAryan – her father – periyAzhwAr. Shows her abhimAnam towards her AchAryan\]
+
+sangath thamizh mAlai**
+
+This prabandham which has to be recited and enjoyed together in bigger and bigger groups of adiyArs (devotees); (sangam); Isn’t this the prabandham that the gOpikAs from 5 lakh houses got together and enjoyed? (‘sangam iruppAr pOl vandhu thalaippeidhOm’)
+
+thamizh mAlai – like how bhUmi pirAtti came as ANdAL to help us, upanishadh became thamizh.
+
+thamizh – amizhdhu (amrutham) – sweet; simple. (sweet like krishNan; simple like gOvindhan).
+
+When perumAn came himself to the level of human form as krishNan, bhUmi pirAtti came herself as ANdAL, but she went one step further as usual – as part of thiruppAvai she pretended to be a cowherd girl. vEdhas wanted to do their part, and became thamizh thiruppAvai.
+
+mAlai : thiruppAvai. thiruppAvai like the flower/garland, is not only our medicine, but it is also for enjoyment, to be carried in our head (sirObhUshaNam).
+
+mAlai – periyAzhwAr named ANdAL as ‘kOdhai’ to mean mAlai (garland), as He was into doing pushpa kainkaryam (flower) to perumAn. So, ANdAL *herself* is mAlai. And she put together the mAlai that is this thiruppAvai.
+
+==\> mAlai kattina mAlai (thiruppAvai constructed by ANdAL)
+
+==\> mAl-aik-k-kattina mAlai (mAl -\> perumAn.  perumAn was tied down (koLLAmal pOgAdhu) by ANdAL).
+
+‘sevip pUvE‘ – krishNan gave one flower to her ears; ANdAL gave this big thamizh mAlai to him and to us. With this mAlai she tied him and demanded paRai (mOksham/kainkaryam).
+
+**muppadhum thappAmE  (**muppadhum thappAmal) – all 30 without missing any pAsuram.
+
+Like how when even one stone is missing in a priceless necklace it would not look beautiful, it would not be complete. It would be a big loss.
+
+**ingu** – ANY time in the future; in this samsAram (of ours);
+
+**ip parisu uraippAr
+
+–** whoever would recite these pAsurams
+
+– ip parisu – with the same mind
+
+– In actual thiruvAippAdi, gOpikAs got Him and doing krishnAnubhavam; ANdAL got the same by anukAram (pretending and following what the gOpikAs did earlier); So, we who would learn these pAsurams also would get Him in the same way and at same intensity.
+
+**Ir iraNdu mAl varaith thOL**
+
+krishNan does not have to see our level, but as we sing following the ways of ANdAL, krishNan’s shoulders would grow big out of love for her.
+
+Those who don’t have love towards him will see only two shoulders;
+
+For us who love ANdAL and krishNan, his shoulders would appear to grow as we recite thiruppAvai and other prabandhams.
+
+mAl varai – big like mountains; where pirAtti and gOpikAs can enjoy their krIdai (playing).
+
+**sengaN thirumugaththu**
+
+The one with the divine face with the eyes that became red because of eagerness to give katAksham and love as we sang thiruppAvai.
+
+Whose is this thiru mugam?
+
+**selva thirumAlAl**
+
+Lakshmi’s husband.
+
+with the katAksham of husband of lakshmi (thirumAl);
+
+perumAn, the one who is the owner of all worlds (his selvam);
+
+Like in dhvayam where pirAtti is mentioned in its first half and second half, this pAsuram also mentions pirAtti in ‘mAdhavanai’ in first half, and here in ‘thiru mAlAl’ in second half.
+
+**engum thiruvaruL peRRu**
+
+Both in this world and in srIvaikuNtam, pirAtti and perumAn‘s kataksham will be there (for those who recite all the 30 pAsurams of this prabandham)…
+
+**inbuRuvar**
+
+.. and they will become happy because of getting together with perumAn (and do kainkaryam in srIvaikuNtam).
+
+**empAvAi –** Think about our ways, commit in your mind, and follow our path.
+
+*empAvAi inbuRuvar* – like how we girls were happy because of thirumAl, those who recite all the thiry pAsurams of this thiruppAvai will also be happy in the same way.
+
+[bhattar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-bhattar-anubhavam.html): wake up very early in the morning and recite all the 30 pAsurams; if not doing that, recite ‘chiRRam chiRu kAlE’; if not doing that, at least think about this gOshti (of [bhattar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-bhattar-anubhavam.html), with [bhattar](http://ponnadi.blogspot.in/2012/11/archavathara-anubhavam-bhattar-anubhavam.html) reciting thiruppAvai (and its greatness).  
+
+In this pAsuram ANdAL as periyAzhwAr‘s divine daughter says that those who would recite all the thirty pasurams that she sung following the ways of gOpikAs of thiruvAippAdi for reaching krishNan, would also get the same benefit that the gOpikAs and ANdAL got: receive thAyAr and perumAn‘s katAksham and will live happily in this world and in srIvaikuNtam. thAyAr and perumAn shall take turns to treasure us. *தாயாரும் பெருமானும் மாறி மாறி பரியக் கடவர்.*
+
+------------------------------------------------------------------------
+
+**Recited along with thiruppAvai:
+
+kOdhai pirandha Ur** – where kOdhai was born  
+**gOvindhan vAzhum Ur –** where there is kOdhai there is gOvindhan  
+**sodhi maNi mAdam thOnRum Ur** – the place with beautiful gOpuram  
+**nIdhiyAy nalla paththar vAzhum Ur** – the place where honest devotees live  
+**nAn maRaigaL Odhum Ur** – where the four vEdhas are recited all the time  
+**villipuththUr vEdhak kOn Ur** – It is srIvillipuththUr, that is the place of king of vEdhas.
+
+------------------------------------------------------------------------
+
+**padhagangaL thIrkkum** – will make all the karmas vanish  
+**paraman adi kAttum** – will show us perumAn‘s thiruvadi for surrendering and doing kainkaryam  
+**vEdham anaiththukkum viththu Agum** – the one that is seed/extract of all vEdhas, upanishadhs, and purANas  
+**kOdhai thamizh ai aindhum aindhum** – ANdAL‘s thamizh prabhandam 5\*5 + 5 (thiruppAvai)  
+**ariyAdha mAnidarai vaiyam sumappadhum vambu** – (those who don’t know those 30 pasurams) are a trouble to this world since they would misunderstand vEdhas’ meanings and would debate or follow in wrong ways.
+
+------------------------------------------------------------------------
+
+**thiru Adip pUraththu segaththudhiththAL vAzhiyE** – Her thiru nakshathram is great Adi pUram. bhUmi pirAtti was hidden away by hiraNyAkshan; perumAn assumed kUrma avathAram, dug and brought out his wife bhUmi pirAtti and kept her in his lap. pirAtti found herself to be safe, but she was concerned about us the samsAris; she asked perumAn a simple way in which we all could reach perumAn in srI vaikuntam. He gave varAha charama slOkam. bhUmi pirAtti wanted to simplify that further, so she came to srIvillipuththUr as ANdAL, and sang thiruppAvai which explained in simple thamizh about the simple way to reach perumAn : saraNAgathy.  
+**thiruppAvai muppadhum chEppinAL vAzhiyE** – She told us thiruppAvai having 30 pAsurams  
+**periyaAzhwAr peRREduththa pEN piLLai vAzhiyE** – The girl child of periyAzhwAr  
+**perumpUthur mAmunikkup pinnAnAL vAzhiyE** – emperumAnAr who was born in srIperumbUthUr is like her elder brother because he fulfilled her wish of giving ‘nURu thadA veNNai, akkAra adisil, etc.’ to perumAn. ANdAL came in front of him and called him aNNar (since he fulfilled her wishes like an elder brother), even though she was born much much earlier than emperumAnAr. So udaiyavar got another name ‘kOyil aNNar’.  
+**oru nURRu nArpaththu mUnRu uraiththAL vAzhiyE** – ANdAL sang thiruppAvai and also nAchiAr thirumozhi which contains 143 pAsurams.  
+**uyar arangarkkE kaNNi ugandhu aLiththAL vAzhiyE** – who gave herself, that is who got married, to thiru arangan and increased his status.  
+**maruvArum thirumalli vaLa nAdi vAzhiyE** – Glory to srivillipuththUr that is filled with fragrance of malli flowers everywhere.  
+**vaN pudhuvai nagark kOdhai – malarp padhangaL vAzhiyE** – glory to one from srIvillipuththUr – Glory to ANdAL‘s lotus feet.
+
+------------------------------------------------------------------------
+
+ANdAL thiruvadigaLE charaNam  
+uyyakkONdAr thiruvadigaLE charaNam  
+parAsara bhattar thiruvadigaLE charaNam  
+[periyavAchchAn piLLai](http://ponnadi.blogspot.in/2012/09/periyavachan-pillai.html) thiruvadigaLE charaNam  
+azhagiya maNavALap perumAL nAyanAr thiruvadigaLE charaNam  
+thirunArAyaNapuraththu Ayi jananyAchAriAr thiruvadigaLE charaNam  
+vAnamAmalai jIyar thiruvadigaLE charaNam  
+sudhdha sathvam dhoddAchAryar thiruvadigaLE charaNam  
+piLLai lOkam jIyar thiruvadigaLE charaNam  
+AzhwAr emperumAnAr jIyar thiruvadigaLE charaNam  
+AchAryan thiruvaidgaLE charaNam  
+maNavALa mAmuniyE innum oru nURRANdu irum.
+
+------------------------------------------------------------------------
+
+Note: Thanks so much to srI U.Ve. Vinjimoor S. Venkatachariar swAmi of srIvillipuththUr for providing initial guidance when adiyen did the translation. As mentioned in the beginning, our pUrvAchAryAs have provided so much of wealth related to thiruppAvai that they all came in handy in doing the translations, in addition to upanyAsams on thiruppAvai by many great swamis.
+
+A lot of thanks to Sarathy Thothathri swami for encouraging adiyen to maintain accuracy, consistency, and time. Every day he read through the whole text, made corrections for above reasons, and then published to the group. His tireless efforts made this much more readable than the original.
+
+Finally a lot of praNAms to the adiyArs who read this translation everyday, and also to those who provided comments and feedback for these posts.
+
+In addition to the vyAkyAnams and upanyAsams, there are a couple of other resources which were helpful in doing the translation.
+
+**– thiruppAvai viLakka urai** – by ‘AzhvArgaL amudha nilaiyam’ which is a simple thamizh translation of the 3000padi vyAkyAnam for the most part.
+
+**– vaiNava urai nadai varalARRu muRaith thamizhp pEr agarAdhi** – by sAnthi sAdhana – publishers, 125 Chamiers Road, Chennai 600 028, which is a GREAT resource to know the translation of samskrutham words seen in our srIvaishNava granthams. It is in thamizh. (If interested in purchasing the 3-volume set, publisher’s contact number is *9940019804* in Chennai. (we are not associated with them in any way other than as buyers))
+
+------------------------------------------------------------------------
+
+English translation Raghuram Srinivasa Dasan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Thirtieth pAsuram: Since emperumAn tells her that he will fulfil her desires, she rids herself of the emotions of the cowherd girl and sings this pAsuram as her own self, ANdAL. She affirms that whoever sings these pAsurams will attain the same kainkaryam which she did, even if they do not have the same purity of heart that she had. In other words, the cow-herd girls who lived during the time of kaNNa in vrindhAvan and had deep affection for him, ANdAL who had the same mental make-up in SrIvillipuththUr as the cow-herd girls and anyone else who learns and sings these pAsurams, will attain the same benefit. \[parAsara\] bhattar \[son of kUraththAzhwAn, one of rAmAnuja’s principal disciples\] would mercifully say “Just as the cow yields milk even after seeing the \[dead\] calf which is stuffed with hay, if anyone sings these pAsurams which are dear to emperumAn, (s)he will get the same benefit which those who are dear to emperumAn get”. ANdAL completes the prabandham by narrating the incident of emperumAn churning the milky ocean. This is because, the cow-herd girls desired to attain emperumAn. To attain emperumAn, the *purushakAram* of pirAtti is needed. emperumAn churned the ocean only to  bring pirAtti out of the ocean and to marry her. Hence ANdAL too narrates this incident and brings the prabandham to its end. ANdAL is one who is firmly in the state of *AchAryAbhimAnam* (dear to AchArya). Thus, she completes the prabandham by showing that she is *bhattarpirAn kOdhai* (daughter of periyAzhwAr, bhattarpirAn).
+
+*vangak kadal kadaindha mAdhavanai kEsavanai  
+  thingaL thiru mugaththuch chEzhiyAr senRiRainji  
+angap paRai koNda ARRai aNi pudhuvaip  
+  paingamalath thaN theriyal bhattarpirAn kOdhai sonna  
+sangath thamizhmAlai muppadhum thappAmE  
+  ingu ipparisu uraippAr IriraNdu mAl varaith thOL  
+sengaN thirumugaththuch chelvath thirumAlAl  
+  engum thiruvaruL peRRu inbuRuvar embAvAy*
+
+kESavan (emperumAn), the supreme entity, churned the milky ocean. Cow-herd girls, with beautiful faces like moon and with distinguished ornaments, went, worshipped that emperumAn and got benefit in *thiruvAyppAdi* (SrI gOkulam). ANdAL, the daughter of periyAzhwAr who has garland with cool, lotus flowers, and who incarnated in beautiful SrIvillipuththUr, mercifully narrated that history \[of cow-herd girls getting benefit from emperumAn\]. These thirty pAsurams are to be sung in large gatherings. Those who sing these thirty pAsurams, without missing anything, in this way, in this world, will get the grace of emperumAn who has divine shoulders like huge mountains, has a divine face with reddish divine eyes \[reddish eyes denote affection towards devotees\] and has wealth.  Such people will remain blissful in all places.
+</details>
 </details>
 </details>
 

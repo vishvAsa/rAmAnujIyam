@@ -2,7 +2,28 @@
 title = "०९ वन्ऱाळिनिणैवणङ्गि वळनहरम्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+perumAL thirumozhi
+
+**pravESam**
+
+In the previous decad, AzhwAr enjoyed emperumAn, by singing lullabies like SrI kausalyA dhEvi. dhaSaratha chakravarthi had enjoyed SrI rAma when he was an infant and a child. When he reached the stage of youth, fit to be crowned as king, he could not enjoy that and lost out. Since AzhwAr too had the relationship with emperumAn to enjoy, through the pAsurams of dhaSaratha who lamented that he lost, without enjoying, AzhwAr describes as to what he had lost, in this decad.
+
+- pAsuram 9.1
+- pAsuram 9.2
+- pAsuram 9.3
+- pAsuram 9.4
+- pAsuram 9.5
+- pAsuram 9.6
+- pAsuram 9.7
+- pAsuram 9.8
+- pAsuram 9.9
+- pAsuram 9.10
+- pAsuram 9.11
+
+We will take up the first pAsuram of this decad, next.
+</details>
 
 ## ०१ वन्ऱाळिनिणैवणङ्गि वळनहरम्
 
@@ -122,6 +143,62 @@ When Kulasekara AzhwAr thinks of Rama as a prince, he is attracted by the motive
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 श्री रामावदारत्तिऱ्‌ कौसल्यै पॆऱ्‌ऱ पेऱ्‌ऱैक्करुदि, अवळ् अव्विरामबिराऩैत् तॊट्टिलिलिट्टुत् तालाट्टुक्कूऱिऩ मुगत्ताल् कीऴ्त् तिरुमॊऴि अरुळिच्चॆय्दार्: ताम् अक्कालत्तिल् अव्विरामबिराऩै अनुबविक्कप् पॆऱामल् इऴन्ददु - मैन्दऩाऩ अप्पॆरुमाऩैप् पालप्पिरायत्तिलॆल्लाम् अनुबवित्तु यौवा परुवत्तिल् अनुबविक्कप्पॆऱादे इऴन्द तन्दैयाऩ तसरदसक्कर वर्त्तियिऩ् तऩ्मैबोलुदलाल्, इरामऩ् वनवासम् पुगुमळविल् अच्चक्करवर्त्ति अप्पिरिवै आऱ्‌ऱमाट्टादु पुलम्बिय पुलम्बल् मुगमाग इत्तिरुमॊऴि अरुळिच्चॆय्गिऱार्। सॆल्वच्चॆरुक्कालुम् अदिगारत्तालुम् अहङ्गार ममगारङ्गळै अडैदऱ्‌कु उरिय राजगुलत्तिऱ्‌ पिऱन्दिरुन्दुम् ऎम्बॆरुमाऩदु इऩ्ऩरुळालुम् सदासार्य सेवैयालुम् अन्दत् तुरबिमाऩङ्गळ् सिऱिदुमिल्ला तॊऴियप् पगवाऩिडत्तिऱ्‌ पक्तियैयुम् पागवदर्गळिडत्तिऱ्‌ पिरदिबत्तियैयुमे मिगुदियागप् पॆऱ्‌ऱवराऩ इव्वाऴ्वार्, '' कऱ्‌पारिरामबिराऩैयल्लाल् मऱ्‌ऱुन् कऱ्‌परो'' ऎऩ्ऱबडि इरामावदार वैभवत्तिल् मिगवुमीडुबट्टु ऎप्पॊऴुदुम् अदऩैये अनुसन्दिप्पवराय् अत्तिव्य सरित्तिरत्तिऩिडत्तिल् तमक्कुळ्ळ अळविऱन्द प्रीदि विसेषत्ताल्, वॆगुगालत्तुक्कु मुऩ्बु नडन्द अच्चरित्तिरक् कदै अप्पॊऴुदु ताऩ् नडक्किऱदाग निऩैत्तु अदऱ्‌कु एऱ्‌ऱ सॆय्गैगळै एऱ्‌ऱुक्कॊळ्ळुम् इयल्बिऩरादलाल्, अव्ववदारत्तिले पाल्य निलैयिऱ्‌ सिऱिदु कालमे अव्विरामबिराऩै अनुबवित्तुप् पिऩ्बु नॆडुङ्गालम् यौवग निलैयि लॆल्लाम् अनुबविक्कप् पॊमले इऴन्द तसरदसक्करवर्त्तियिऩ् तऩ्मैयैत् तामडैन्दु अच्चक्करवर्त्ति इरामऩैप् पिरिन्दवळविले इरङ्गिप् पेसिऩ पेच्चुक्कळिऩ् वडिवमाग इत्तिरुमॊऴि अरुळिच् चॆय्गिऩ्ऱारॆऩ्ऱुङ्गाण्ग। तण्डगारणियत्तिल् वैजय्न्द मॆऩ्ऱ पट्टणत्तिल् वसिप्पवऩुम् तिमित्वजऩ् ऎऩ्ऱु मरुबॆयरुळ्ळवऩुम् इन्दिरऩै वॆऩ्ऱवऩुमाऩ सम्बरासुरऩै इन्दिरऩदु वेण्डुगोळिऩ्बडि वॆल्लुदऱ्‌ पॊरुट्टुक् कैगेयियुडऩ् सॆऩ्ऱ तसरद सक्रवर्त्ति अव्वसुरऩै ऎदिर्त्तुच् चॆय्द पॆरुम् पोरिल् अवऩाल् विरणप्पट्टु मूर्च्चैयडैन्द पॊऴुदु, अच्चक्करवर्त्तियै असुरर्गळ् वदै सॆय्यादबडि कैगेयि पोर्क्कळत्तिलिरुन्दु ऎडुत्तुच् चॆऩ्ऱु पादुगाक्क, मूर्च्चै तॆळिन्दवुडऩ् तसरदऩ् तऩक्कुक् कैगेयि सॆय्द उयिरुदविक्काग मिग मगिऴ्न्दु ताऩ् अवट्कु अवळ् वेण्डुम् इरण्डु वरङ्गळ् कॊडुप्पदाग वाक्कु अळिक्क, अवळ् अवऱ्‌ऱैप् पिऩ्बु तऩक्कु वेण्डुम् पॊऴुदु केट्टुप् पॆऱ्‌ऱुक्कॊळ्वदागच् चॊल्लियिरुन्दाळ्; सीदागल्याणत्तिऩ् पिऱगु तसरदर् इरामबिराऩुक्कुप् पट्टाबिषेगञ् जॆय्य यत्तऩिक्कैयिल् मन्दरै सूऴ्च्चियाल् मऩङ्गलक्कप्पट्ट अक् कैगेयि तसरदरै नोक्कि मुऩ्बु अवर् तऩक्कुक् कॊडुत्तिरुन्द इरण्डु वरङ्गळुक्कुप् पयऩागत् तऩ् मगऩाऩ परदऩुक्कुप् पट्टङ्गट्टवुम् कौसल्यै मगऩाऩ इरामऩैप् पदिऩाऩ्गु वरुषम् वऩञ्जॆलुत्तवुम् वेण्डुमॆऩ्ऱु सॊल्लि वऱ्‌पुऱुत्त, अदु केट्टु वरुन्दिऩ तसरदर् सत्यवादियागैयाल् मुऩ्बु अवट्कु वरङ्गॊडुत्तिरुन्द सॊल्लैत् तवऱमाट्टामलुम् इरामऩिडत्तु उळ्ळ मिक्क अऩ्बिऩाल् अव्वरत्तै निऱैवेऱ्‌ऱुमाऱु सॊल्लवुम् माट्टामलुम् कलङ्गि वाय् तिऱक्क माट्टादिरुक्किऱ समयत्तिले कैगेयि इरामऩै वरवऴैत्तु 'पिळ्ळाय्! उङ्गळ् तन्दै परदऩुक्कु नाडु कॊडुत्तुप् पदिऩाऩ्गु वरुडम् उऩ्ऩैक् काडेऱप् पोगच् चॊल्लुगिऱार्' ऎऩ्ऱु सॊल्ल, अच् चॊल्लैत् तलैमेऱ्‌कॊण्डु इन्द माऱ्‌ऱान्दायिऩ् वार्त्तैयैयुम् अवट्कुत् तऩदु तन्दै कॊडुत्तिरुन्द वरङ्गळैयुम् तवऱादु निऱैवेऱ्‌ऱि मात्रु पित्रु वाक्किय परिबालऩञ् जॆय्दलि ऩिमित्तम् इरामबिराऩ् तऩ्ऩैप्पिरियमाट्टादु तॊडर्न्द इलक्कुमणऩोडुम् सीदैयोडुम् अयोत्तियै विट्टु नीङ्गि वऩवासम् पुक्कऩऩ् - ऎऩ्बदु वरलाऱु। वऩ् ताळ् = ‘वण्बुगऴ् नासणऩ् तिण्गऴल्' ऎऩ्ऱार् नम्माऴ्वारुम्। “ पिराट्टियुम् अवऩुम् विडिऩुम् तिरुवडिगळ् विडादु तिण्गऴलायिरुक्कुम्" ऎऩ्ऱ मुमुक्षुप्पडि श्रीसूक्तियुङ् गाण्ग। "अऩदि॥।क्रहणम्”। तसरदर् नीदिदवऱामल् सक्रवर्त्तियाय् उलगमुऴुवदुम् अरसाण्डुगॊण्डिरुक्कैयिलुम्, श्रीरामबट्टाबिषेग मॆऩ्ऱ सॆय्दियैच् चॆवियुऱ्‌ऱ मात्तियत्तिले सगलप्रजैगळुम् नऱ्‌कुण नऱ्‌सॆय्गैगळिऱ्‌ सिऱन्द अव्विरामबिराऩ् पक्कल् तम् तमक्कु उळ्ळ अऩ्बुमिगुदियाल् वरम्बु कडन्द कळिप्पुक्कॊण्डु अवऩ् तिरुवडिगळै वणङ्गि वऴिबट्टुत् तुदित्तऩरादलाल्, “वऩ् ताळिऩिणै वणङ्गि वळनगरम्। तॊऴुदेत्त" ऎऩ्ऱार्। वळनगरम्= श्रीरामबट्टाबिषेगत्तिऩ् पॊरुट्टु अऱ्‌पुगमाग अलङ्गरिक् कप्पट्ट तिरुनगरि यॆऩ्ऱबडि। मुडि सूट्टुदऱ्‌कु मुऩ्बु अनुष्टिक्क वेण्डिय विरदङ्गळैयॆल्लाम् नडत्ति मुडित्तुत् तिरुवबिषेगत्तिऩ् पॊरुट्टुक् काप्पु नाण् कट्टप्पॆऱ्‌ऱु निऱ्‌किऩ्ऱऩदैलाल्, मऩ्ऩऩावाऩ् निऩ्ऱायै ऎऩप्पट्टदु। "अरियणै मेल् इरुप्पायै” ऎऩ्ऱु ऎदिर्गालन्दोऱ्‌ऱच् चॊल्लवेण्डु मिडत्तु ‘इरुन्दायै' ऎऩ्ऱु (इऱन्दगालमागच् चॊऩ्ऩदु विरैवुन् दॆळिवम्बऱ्‌ऱि वन्द कालवऴुवमैदि: विरैविऩु मिगैविऩुन् दॆळिविऩु मियल्बिऩुम्, पिऱऴवुम् पॆऱूउमुक् काल मु मेऱ्‌पुऴि' ऎऩ्बदु नऩ्ऩूल्। सिङ्गासऩत्तिले ऎऱियाय्विट्टदॆऩ्ऱु सॊल्लुम्बडि तोऩ्ऱ सित्तऩायिरुन्द उऩ्ऩै ऎऩ्ऱबडि। अरियणै - सिङ्गत्तुऩ् वडिवक्कोऩ्ऱच् चित्तिरित्तुच् चॆय्यप् पट्ट पीडम्: सिम्हासनम्। अरि--सिङ्गम्। “नॆडुङ्गाऩम् पडरप्पोगु ऎऩ्ऱाळ् ” ऎऩ्ऱदु-। इन्नगरिऩिऩ्ऱुम् पुऱप्पट्टु वऴिये पोय्क् काट्टिले पुगुवदु' ऎऩ्ऱु मुऱैये सॊल्लामल् मुदलिलेये नॆडिय काट्टिलेऱप् पो' ऎऩ्ऱु सिऱिदुङ् गण्णोट्टमिऩ्ऱिच् चॊऩ्ऩ कॊडुमैयैक् काट्टुम्। ऎम्मिरामावो=नऱ्‌कुण नऱ्‌सॆय्गैगळिऩालुम् वडिवऴगिऩालुम् ऎङ्गळैयॆल्लाम् रमिप्पिक्कवल्लवऩे! ऎऩ्ऱबडि: असमञ्जसऩ् पोलक् कुणक्केडुम् ऒऴुक्कक् केडुमुडैयऩाऩ वाऩप् पोगच् चॊल्वदु उसिदम्; अङ्ङऩञ् जिऱिदुमिऩ्ऱि, निऩैक्कवुम् सॊल्लवुम् काणवुम् ताबम् पोम्बडियाऩ उऩ्ऩैयऩ्ऱे पोगच् चॊऩ्ऩाळ् ऎऩ्ग। कूऩियागिय मन्दरै कलहञ् जॆय्वदऱ्‌कु मुऩ्बु कैगेयि इरामऩिडत्तुत् तऩ् मगऩिडत्तिऱ्‌ पोलवे मिक्क अऩ्बै इयल्बिले वैत्तिरुन्दऩळागलाल् ' “उऩैप् पयन्द कैगेसि" ऎऩ्ऱार्। पयन्द पॆऱ्‌ऱ। मॆय् नॊन्दु पॆऱ्‌ऱ तायैप् पोल मिक्क परिवुडैयळायिरुन्द - ऎऩ्ऱदायिऱ्‌ऱु। श्रीरामबट्टाबिषेगमॆऩ्ऱ सॆय्दियै मन्दरै सॊल्लुवदऱ्‌कु मुऩ्बु कैगेयि अवळिडम्, “परावरुम् पुदल्वरैप् पयक्क यावरुम्। उरावरुन्दुयसै विट्टुऱुदि काण्ब साल्, विसावरुम् पुविक्कॆलाम् वेदमेयॆऩ, इरामऩैप् पयन्द वॆऱ्‌कु इडरुण्डो?" (कम्बरामायणम्, अयो-उ-सिऎ।] ऎऩ्ऱ तऩैयुम्, अच्चॆय्दियै अवळ् कूऱक् केट्टवुडऩे अवट्कुच् चिऱन्ददोर् रत्नहारत्तैप् परिसु कॊडुत्तदैयुङ्गाण्ग। अङ्गुक् कम्बर् – “माऱ्‌ऱमह्दुरैसॆय मङ्गैयुळ्ळ मुम्, आऱ्‌ऱल् साल् कोसलैयऱिवु मॊत्त वाल्, वेऱ्‌ऱुमैयुऱ्‌ऱिलळ्" (११) ऎऩ्ऱदुम् नोक्कत् तक्कदु। इऩि, ' उऩैप्पयन्द कैगेसि" ऎऩ्बदऱ्‌कु, ' उऩ्ऩैक्कुऱित्तु अच्चङ्गॊण्ड कैगेयि' ऎऩ्ऱुरैत्तु, इरामऩ् अरसु पॆऱ्‌ऱाल् तऩक्कुम् तऩ्मगऩाऩ पjतऩुक्कुम् तऩ् तन्गैक्कुम् पॆरुन्दीङ्गुगळुण्डामॆऩ्ऱु मन्दरै सूऴ्च्चियाऱ्‌ कैगेयि मऩङ्गलङ्गिऩ मैयैत् तॆरिविक्कुम् इन्द अडैमॊऴि ऎऩ्बर् सिलर्: इव्वर्त्तम् मिगवुम् अस्वासम्। पयन्द ऎऩ्ऩुम् पदत्तिऱ्‌कु अञ्जिऩ ऎऩ्ऱु पॊरुळामिडत्तु अप्पदम् वडमॊऴि यिल् [पी] ऎऩ्गिऱ तादु वडियागप् पिऱन्ददॊरु पॆयरॆच्चमाग इरुत्तल् वेण्डुम्। इत्तगैय सॊल् व्यवहारक्किल् पॆरुम्बाऩ्मैयाग वऴङ्गप्पडिऩुम् आऴ्वाररुळिच् चॆयल्गळिलुम् मऱ्‌ऱुम् उत्तम कविगळिऩ् पिरबन्दङ्गळिलुम् वाक्कण्डिलोम्। नऩ्ऱाग उऩ्ऩै नाऩिलक्तै आळ्वित्तेऩ्' ऎऩ्ऱदु -' कल्लैक्कडिक्क नऩ्ऱाय्च्चमैत्ताय्' ऎऩ्बदु पोऩ्ऱ विबरीदलक्षणै। इप्पडि नाऩ् उऩ् पक्कल् पॆरुन्दीङ्गु सॆय्दविडत्तिलुम् नी सिऱिदुम् कुणम् कुऱैन्दायिल्लै; उऩ् कुणम् मेऩ्मेल् मिक्कु विळङ्गप्पॆऱ्‌ऱाय्, नाऩे कुणक्केडुडैयऩाय् निऩ्ऱेऩ् ऎऩ्बाऩ् ''नऩ्मगऩे।" ऎऩ्ऱु विळित्ताऩ्: पुत्रलक्षणङ्गळैप् पूर्त्तियागवुडैयवऩ् ऎऩ्ऱबडि: तऩ् सॊल् तवऱादु नडक्कुमवऩाऩ मगऩॆऩ्ग। ईऱ्‌ऱडि इरक्कत्तै नऩ्गु विळक्कुम्। पोगु-- ऎऩ्ऱाळ् = पोगॆऩ्ऱाळ् ऎऩ्ऱु पुणरत्तक्कदु, सिऱुबाऩ्मै उयिर्वाक् कुऱ्‌ऱियलुगरम् कॆडादु पॊदु विदियाल् वगावुडम्बडु मॆय् एऱ्‌ऱु पोगुवॆऩ् मुळ् ऎऩ्ऱु निऩ्ऱदु। इव्विडत्तु इदु सॆय्युळोसै नोक्कियदु। इरामावो:- ओगारम् मिक्कदु, पुलम्बल् विळियागलिऩ् ' पुलम्बिऩ् ऒवुम् आगुम्” ऎऩ्ऱार् नऩ्ऩूलारुम्। " उऩ्ऩै नाऩिलत्तै आळ्वित्तेऩ्'' इरण्डु सॆयप्पडु पॊरुळ् वन्द विऩै; त्विगर्म कर्दरि प्रयोगमॆऩ्बर् वडनूलार्। नाऩिलम्-नाल् निलम्; नाल्वगै निलङ्गळैयुडैयदु ऎऩ्ऱु पॊरुळ्बडुम्। पूमियिऩ् कारणक् कुऱि; पण्बुत्तॊगैयऩ् मॊऴि, काल्वगै निलङ्गळावऩ - मुल्लै, कुऱिञ्जि, मरुदम् नॆय्दल् ऎऩ्बऩ। काडुम् काडुसार्न्द इडमुम्-मुल्लै; मलैयुम् नाडु सार्न्द इडमुम्-मरुदम्; कडलुम् कडल् सार्न्द इडमुम्-नॆय्दल्; नीरुम् निऴलुमिल्लाददाऩ पालैनिलम् पिराणि सञ्जारत्तुक्कु उरियदऩ्ऱादलाल् विलक्कप्पट्टदु। अऩ्ऱियुम्, पालैक्कुत् तऩिये निलमिल्लै यॆऩ्ऱुम्, मऱ्‌ऱै नाऩ्गु निलङ्गळुम् तम् इयल्बु तिरिन्दविडक्ते पालैया मॆऩ्ऱुङ्गॊळ्गै युण्डु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+\[AzhwAr, in the pathos of dhaSarathan\] laments in this pAsuram that at the time of being crowned as the king, kaikEyi has connived to make you \[SrI rAma\] to go to the forest.
+
+*van thALin iNai vaNangi vaLa nagaram thozhudhEththa mannanAvAn*  
+*ninRAyai ariyaNai mEl irundhAyai nedungAnam padarappOgu*  
+*enRAL em irAmAvO*! *unaip payandha kaikEsi than soRkEttu*  
+*nanRAga nAnilaththai ALviththEn nanmaganE*! *unnai nAnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em irAmAvO* – Oh our SrI rAma!  
+*val thALin iNai vaNangi* – (after you) worshipped the two strong, divine feet of nArAyaNan (who always protects, without giving up, those who surrendered to him)  
+*vaLam nagaram* – people in the fertile city of ayOdhyA  
+*thozhudhu Eththa* – to remain after performing anjali (cupping the hands together)  
+*mannan AvAn ninRAyai* – one who was to be crowned as the king  
+*ari aNai mEL irundhAyai* – you, who were ready to get on to the regal throne  
+*nedum kAnam padara pOgu enRAL* – (kaikEyi) told (you) to go to the forest, which is difficult to enter  
+*nal maganE* – Oh my son, who always listens to my commands!  
+*nAn* – I (dhaSaratha chakravarthi)  
+*unai payandha kaikEsi than sol kEttu* – listening to the words of kaikEsi, who begot you  
+*nanRAga unnai nAnilaththai ALviththEn* – made you to rule this world, very beautifully
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh SrI rAma! After you had worshipped the divine feet of SrIman nArAyaNan, the people of the fertile city of ayOdhyA saluted you as you were ready to be crowned as the king and were about to sit on the regal throne. Listening to the words of kaikEyi, who begot you, I made you to rule this world beautifully, by asking you to go to the forest, which is difficult to enter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**van thALin iNai vaNangi** – just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 6-1 “*saha pathnyA viSAlAkshyA nArAyaNam upAgamath*” (along with his wife, sIthAp pirAtti, who has wide eyes, SrI rAma worshipped SrIman nArAyaNa), as part of his ascending the throne \[of ayOdhyA\], SrI rAma had worshipped SrI ranganAtha \[SrI ranganAtha was in ayOdhyA prior to coming to SrI rangam\]. Though dhaSaratha chakravarthi was ruling the entire world under his regal umbrella, apart from prostrating before him, his father, SrI rAma worshipped the divine feet of periya perumAL, who had affirmed that he would never give up on his devotee. nammAzhwAr, in his thiruvAimozhi 1-2-10 had said “*vaN pugazh nAraNan thiN kazhal*” (SrIman nArAyaNan has auspicious qualities; his divine feet will not give up \[his devotes who attain them\]). This verse is in line with nammAzhwAr’s verse.
+
+**vaLa nagaram thozhudhEththa** – the city of ayOdhyA was well decorated in anticipation of the ascension event. Such that the people of the city would worship and praise . . . .
+
+**mannanAvAn ninRAyai** – having completed all the activities which were to be done as part of the ascension to the throne, you, who had tied the auspicious thread on your wrist . . .
+
+**ariyaNai mEl irundhAyai** – you, who had almost had one foot on the throne, having completed all the preparatory activities towards that
+
+**nedungAnam padarap pOgu enRAL** – just as it has been said in SrI rAmAyaNam bAlakANdam 1-30 “*thE vanEna vanam gathvA nadhIsthIrthvA bahUdhakA*:” (they (sIthAp pirAtti, SrI rAma and lakshmaNa) travelled from one forest to another, crossing many waters), kaikEyi told you to go to from one forest to another, which was deeper than the earlier one. And which, leave alone kings, even common people will not enter.
+
+**em irAmAvO** – in line with the etymology “*ramayathi ithirAma*:” (rAma is one who makes everyone to be happy), your name refers to the quality of removing all hurdles to those who think of you or who recite your name or who see you. She \[kaikEyi\] asked such a person to go to the forest.
+
+**unaip payandha kaikEsi than sol kEttu** – SrI rAmAyaNam ayOdhyA kANdam SlOkam 7-35 says “*rAmE vA bharathE vAham viSEsham nOpalakshayE* l *thasmAth thushtAsmi yadhrAjA rAmam rAjyE’bhishEkshyathi* ll” (I do not see any difference between SrI rAma and bharatha. Hence, I am happy about SrI rAma being anointed as the king). kaikEyi was more affectionate towards SrI rAma than his mother, kOsalai. Due to this, I \[dhaSaratha\], desirous of seeing her happiness, told her about my decision of anointing you for the crown, even ahead of kOsalai. Hearing the words of such kaikEyi, who was more than your biological mother . . . .
+
+**nanRAga nAnilaththai ALviththEn** – she \[kaikEyi\], who was good, became deceptive, after hearing the words of kUni \[manthara, kaikEyi’s servitor\]. Not knowing this, thinking that she is your mother, I told her about the ascension to the throne. But I got caught in the quagmire of her boons. The way I made you to rule the entire world was indeed beautiful \[with sarcasm\].
+
+**nan maganE unnai nAnE** – though I had done like this \[to you\], you stood in the righteous path of listening to and holding true the words of parents. I had given you my word that I will make you to ascend the throne; but, due to the infatuation which I had towards kaikEyi, I could not deny her the boons which she had sought and as a result, I went back on my word to you.
+
+We will next take up the second pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -244,6 +321,61 @@ What can I do?”
 ‘राज्यत्तै विट्टुक् काट्टुक्कुच्चॆल्' ऎऩ्ऱु नॆरुप्पुप्पोऩ्ऱ कॊडुमैयाऩ सॊल्वैच् चॊल्वदऱ्‌कु एऱ्‌ऱ तीयवायैयुडैयेऩ् ऎऩ्ऱु तऩ्ऩैत्ताऩ् वॆऱुत्तुक्कॊळ्वाऩ् "वॆव्वायेऩ् वॆव्वुरै" ऎऩ्ऱाऩ्। 'नाट्टैविट्टुक् काट्टुक्कुच् चॆल्' ऎऩ्ऱ वार्त्तैयैत् तऩ् वायाल् ताऩ् सॊल्ला विट्टालुम् अङ्गऩम् कैगेयि सॊल्ल इडङ्गॊडुत्तु अदऩै मऱुक्कामल् मौऩमायिरुन्ददे “अप्रदिषिक्तमनुमदम्बवदि'' -' तडै सॆय्याददु ताऩुडऩ्बट्टदाम्' ऎऩ्ऩुम् नियायप्पडि सम्मदित्तुच् चॊऩ्ऩदऩोडॊक्कुमादलालुम्, अव्वार्त्तैयैक् कैगेयि सॊल्लुमिडत्तु “आऴि सूऴुलगमॆल्लाम् पादऩेयाळ नी पोय्त् ताऴिरुञ् जडैगळ् ताङ्गित् ताङ्गरुन्दव मेऱ्‌कॊण्डु, पूऴि वॆङ्गाऩ कण्णिप् पुण्णियत् तुऱैग वाडि, एऴिरण्डाण्डिऩ् वावॆऩ् ऱियम्बिऩऩासऩ्" (कम्बर्) ऎऩ्ऱु तसरदऩ् वार्त्तैयाग अनुवदित्तुक्कूऱियदऩालुम् “वॆव्वायेऩ् वॆव्वुरै केट्टिरु निलत्तै वेण्डादे" ऎऩप्पट्टदु। ‘उऩ्ऩैप्पिरित्ताल् इऱन्दिडुवोम्’ ऎऩ् वन्दु सूऴ्न्दु किडक्किऱ प्रजैगळैयॆल्लाम् ऒळित्तु वञ्जित्तु अवर्गळैक् कैविट्टुप् पोऩमैयुम् ‘इरु निलत्तै वेण्डादे’ ऎऩ्ऱदिल् तोऩ्ऱुम्। इरुनिलम् - पॆरियमिलम्, निलत्तार्क्कुप् पॆरुमै - इवऩैप् पिरियिल् तरियामै। वेऱु ऎन्दक् कारणत्तिऩालेऩुञ् जिऱिदु विळम्बित्तालुम् “राज्यत्तिल् विरुप्पत्ताल् मयङ्गि निऱ्‌किऩ्ऱाऩ्" ऎऩ्ऱु कैगेयि निऩैप्पळॆऩक्करुदि मिक्क विरैवु कॊण्डऩऩादलाल्, विरैन्दु ऎऩप्पट्टदु; कैगेयि वार्त्तैबैक् केट्टवुडऩे इरामऩ्, " इप्पणि' तलैमेऱ्‌कॊण्डेऩ्, मिऩ्ऩॊळिर् काऩमिऩ्ऩे पोगिऩ्ऱेऩ् विडैयुङ्गॊण्डेऩ्'' ऎऩ्ऱु सॊल्लि उडऩे पुऱप्पट्टमै काण्ग। “वॆऩ्ऱिमैवायगळिऱु" ऎऩ्ऱदु - सत्रुञ्जयम् ऎऩ्ऩुम् पट्टत्तु पाऩैयै। सत्रुञ्जयमॆऩ्ऱ वडमॊऴिप्पॆयरिऩ् पॊरुळ् - पगैवर्गळै जयिप्पदु ऎऩ्बदादलाल् अदु, वॆऩ्ऱिच्कळिऱु ऎऩप्पट्टदु। इक्काट्टै विट्टालुम् वेऱॊरु नाट्टिऱ्‌कुच् चॆल्ललामे; अङ्गऩञ् जॆल्लामल् वऩत्तुक्के पुक्कदऩैक्कुऱित्तु “वऩमेमेवि'' ऎऩ्ऱार्; एगारम् - पिरिनिलै योडु, इऴिवु सिऱप्पु। पुगुगैक्कुच् तगादवर्गळैयुम् उडऩ् कॊण्डु पुक्kतऩैक्काट्टुम् मूऩ्ऱामडि। ऎव्वाऱु नडन्दऩै = काल्नडै, नडक्क उरियऩल्लाद ऎङ्ङऩम् नडन्दु सॆऩ्ऱायो! ऎऩ्ऱु परिदबिक्किऱबडि। कैगेयि वार्त्तैक्कुक् कुऱुक्कुच् चॊल्लमुडियामल् इव्वाऱु उऩ्ऩैप् पिरियविट्टु अगदिगऩाऩ ऎऩक्कु इऩि मरणमे कदियॆऩ्बाऩ् "ऎऩ् सॆय्गेऩ्" ऎऩ्ऱाऩ्। ऎम्बॆरुमाऩ्!-अण्मै विळियादलिऩ् इयल्बु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, he laments about how SrI rAma, giving up all his wealth, with sIthAp pirAtti and lakshmaNa following him, walked in the cruel forest.
+
+*vevvAyEn vevvurai kEt(tu) irunilaththai vENdAdhE viraindhu venRi*  
+*maivAya kaLiRozhindhu thErozhindhu mAvozhindhu vanamE mEvi*  
+*neyvAya vEl nedungaN nErizhaiyum iLangOvum pinbu pOga*  
+*evvARu nadandhanai*? *emmirAmAvO*! *emperumAn*! *en seygEnE*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em irAmAvO* – Oh our SrI rAma!  
+*vevvAyEn vevvurai kEttu* – after hearing harsh words from my cruel mouth  
+*irunilaththai vENdAdhE* – not desiring to rule the expansive earth  
+*viraindhu* – very quickly  
+*venRi maivAya kaLiRu ozhindhu* – leaving aside the elephant, which brings victory, which is like a black mountain and which has a huge form  
+*thEr ozhindhu* – leaving aside the chariot too,  
+*mA ozhindhu* – leaving aside the horse too  
+*vanamE mEvi* – reaching the forest  
+*neyvAya vEl nedum kaN nEr izhaiyum* – (sIthAp) pirAtti, having wide eyes which are sharp like a well-oiled spear and appropriately decorated with ornaments  
+*iLangOvum* – and iLaya perumAL \[lakshmaNa\]  
+*pinbu pOga* – following  
+*evvARu nadandhanai* – (not being used to walking long distances) how did you walk?  
+*emperumAn* – Oh my swAmy! (lord)  
+*en seygEn* – what will I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh our SrI rAma! After hearing the harsh words from my cruel mouth \[that you have to go to forest\], not desirous of ruling this expansive earth, leaving the divisions of elephants, which are huge, victorious and which look like black mountains, of chariots and of horses too, you had quickly set out on your journey to the forest. pirAtti, who has wide eyes which are like a well-oiled spear and who had appropriate ornaments, and iLaiya perumAL, followed you to the forest. Oh my lord! How did you walk \[to the forest\]? What will I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vevvAyEn vevvurai kEttu** – I have a mouth which spits fire. With that mouth, I had told you “You have to proceed to the forest; you have to give up kingdom”. Listening to these words …
+
+**iru nilaththai vENdAdhE** – deceiving all the people \[of ayOdhyA\] who followed you, when you went to the forest, saying “We cannot sustain ourselves without you” and giving them up …
+
+**viraindhu** – going very quickly, lest kaikEyi thought that you were desirous of ascending the throne
+
+**venRi maivAya kaLiRozhindhu thErozhindhu mAvozhindhu** – leaving aside the victorious divisions of the army such as elephants which were huge, looking like black mountains, the chariots and the horses
+
+**vanamE mEvi** – though you had given up all these divisions, had you gone to another country such as kOsala nAdu (the place of kausalyA dhEvi) kaikEyi would have doubted whether you were intending to wage a war from that country. Hence, you went directly to the forest.
+
+**neyvAya vEl nedungaN nErizhaiyum iLangOvum pinbu pOga** – while it was bad enough that you had to go, did you not take sIthAp pirAtti, who is not deserving to go to the forest, who had the beauty of eyes and ornaments, as well as lakshmaNa, your younger brother, along with you?
+
+**evvARu nadandhanai emmirAmA O emperumAn en seygEnE** – how did you, who are a prince and not used to walking, go with these two to the cruel forest, walking? Oh my lord, what will I do?
+
+We will next take up the 3rd pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०३ कॊल्लणैवेल् वरिनॆडुङ्गण्
 
@@ -361,6 +493,65 @@ kollaNai vEl varinedungaN kOsalaithann kulamathalaai kunivil yEndhum mallaNaindh
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इऩ्ऱळवुम् राजार्हमाऩ सुगुमारसुयङ्गळिले सुगमे किडन्दु कण् वळर्न्द उऩक्कु इऩि कॊडुङ्गदिरोऩ् तुऩ्ऩु वॆयिल् वऱुत्त वॆम्बरल्मेल् पडुक्क नेर्न्ददे! इह्दॆऩ्ऩ कॊडुमै! ऎऩ्ऱु वयिऱॆरिगिऱबडि। "कौसलै तऩ् कुलमदलाय्" ऎऩ्बदऱ्‌कु - श्री कौसलैया रुडैय कुलत्तुक्कु उत्तारगऩाऩवऩे!' ऎऩ्बदु पॆरियवाच्चाऩ् पिळ्ळै वियाक्कियाऩम्: मदलै ऎऩ्ऱ सॊल्लुक्कु - तूण् ऎऩ्ऱुम् ऒरु पॊरुळ् उळ्ळदऩाल् मेल् निलैयैत् तूण्दाङ्गुवदु पोल अक्कुलत्तुक्कु आदारमाय् निऩ्ऱु अदऩैत् ताङ्गुबवऩ् ऎऩ्ऱवाऱु, 'सिदलै तिऩप्पट्ट आलमरत्तै, मदलैयाय् मऱ्‌ऱदऩ् विऴ् ऊऩ्ऱियाङ्गुक् कु तलैमै तन्दैगट्टोऩ्ऱिऩ् ताऩ् पॆऱ्‌ऱ, पुदल्वऩ् मऱैप्पक् कॆडुम्" ऎऩ्बदु काण्ग। कुऩिविल्लेन्दुम् मल्लणैन्द वरैत्तोळा!” ऎऩ्बदऱ्‌कु "वीरर्गळ् विल् ऒरुगाल् नाणि इऱङ्गिडामैयाले वळैन्दबडिये इरुक्कुमिऱे; अन्दविल् ताऩुम् मिगैयॆऩ्ऩुम् पडि मलैबोल् पॆरिय मिडुक्कैयुडैय तोळैयुमुडैयवऩे!" ऎऩ्बदु वियाक्कियाऩम्। वल्विऩैयेऩ् ऎऩ्ऱदु: "कुडैयुञ्जॆरुप्पुङ्गॊडादे तामोदाऩै नाऩ्, उडैयुङ्गडियऩ वूऩ्ऱु वॆम्बाऱ्‌कळुडैक्, कडिय वॆङ्गाऩिडैक् कालडि नोवक् कऩ्ऱिऩ् पिऩ्, कॊडिये ऩॆऩ्बिळ्ळैयैप् पोक्किऩेऩ् ऎल्ले पावमे?" ऎऩ्ऱाऱ्‌पोल, पॆरुमाऩुडैय तिरुमेऩि सौगुमार्यत्तै नोक्कामल् वॆव्विय काट्टिल् अवऩैप्पोगविट्ट कॊडुमैयैयुडैय तऩ्ऩैत्ताऩे वॆऱुत्तुक्कूऱियदु। मऩमुरुक्कुम् ऎऩ्ऱविडत्ति, मऩम् मुरुक्कुम् ऎऩ्ऱुम् पदम् पिरिक्कलाम्; मुरुक्कुदल् - अऴित्तल्: मुरुङ्गु ऎऩ्बदऩ् पिऱविऩै। वियऩ् - उरिच्चॊल्; वियल् ऎऩ्बदऩ् विगारमुमाम्, नीऴल् - निऴल् ऎऩ्बदऩ् नीट्टल्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+He laments in this pAsuram “Did you, who are used to sleeping on soft mattresses, learn to sleep on hard rocks in the forests?”
+
+*kollaNai mEl vari nedungaN kausalai than kula madhalAy*! *kuni villEndhum*  
+*mallaNaindha varaiththOLA*! *valvinaiyEn manamurukkum vagaiyE kaRRAy*  
+*mellaNai mEl mun thuyinRAy inRu inippOy viyan kAna maraththin nIzhal*  
+*kallaNaimEl kaN thuyilak kaRRaNaiyO*? *kAguththA*! *kariya kOvE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kol aNai* – engaged in killing  
+*vEl* – like a spear  
+*vari nedum kaN* – having eyes with reddish and blackish lines as well as being expansive  
+*kausalai than* – SrI kausalyA’s  
+*kula madhalAy* – Oh one who came to uplift the clan!  
+*kuni vil Endhum* – one who has the curved bow  
+*mal aNaindha varai thOLA* – Oh one who has divine shoulders which are like strong mountains!  
+*val vinaiyEn* – this cruel sinner’s  
+*manam urukkum vagaiyE kaRRAy* – Oh one who melted the heart (with the beauty of your weapons and your shoulders)!  
+*kAguththA*– Oh one who incarnated in the clan of the king kakuthstha!  
+*kariya kOvE* – Oh one who is my lord, with the complexion of a bluish cloud!  
+*mel aNai mEl mun thuyinRAy* – you, who had earlier slept on soft mattresses  
+*inRu ini pOy* – from now onwards, going into the forests  
+*viyan kAnam maraththin nIzhal* – under the shadow of a (leafless) tree, in the cruel forest  
+*kal Anai mEL* – having stones as mattress  
+*kaN thuyila kaRRanaiyO* – did you learn to sleep?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who came to uplift the clan of SrI kausalyA, who has expansive eyes with reddish and blackish lines, and which are like a spear engaged in killing! Oh one who has the curved bow! Oh one who has divine shoulders which are like strong mountains! Oh one who melted this cruel sinner’s heart! Oh one who incarnated in the clan of king kakuthstha! Oh one who is my lord and who has the complexion of a bluish cloud! You had earlier slept \[inside the palace\] on soft mattresses. From now onwards, going into the forest, under a tree’s shadow, how did you learn to sleep on hard rocks?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kol aNai mEl vari nedungaN kausalai than kula madhalAy** – Oh one who came to uplift the clan of SrI kausalyai who has wide eyes which have reddish and blackish lines and which are radiant like a spear which is engaged in killing!
+
+**kuni vil Endhum mal aNaindha varaith thOLA** – the bows of archers will be ever ready with the cord drawn and arrows ready to be shot; as a result, it would be curved always. This is referred to in the verse *kuni vil Endhum*. Through the verse *mal aNaindha varaith thOLA*, AzhwAr says that even that bow is not required since his shoulders have the strength of a mountain.
+
+**val vinaiyEn manam urukkum vagaiyE kaRRAy** – Oh one who has as his nature, the art of melting my heart with the beauty of your weapon and your shoulders!
+
+**mel aNai mEl mun thuyinRAy** – earlier, in ayOdhyA, you used to sleep on beautiful mattress.
+
+**inRu inippOy** – you, who used to sleep on beautiful mattresses in distinguished places such as residential quarters of mothers, from now onwards, in the times to come
+
+**viyan kAna maraththin nIzhal** – under the shadow of tress which do not have leaves, inside the cruel forests. Through the term *viyan kAna maram* it is indicated that living in forest is loathsome even for those who are habitual dwellers of forest
+
+**kallaNai mEl kaN thuyilak kaRRanaiyO** – have you learnt to sleep on rocks as mattresses?
+
+**kAguththA kariya kOvE** – these activities are not appropriate for your lineage; these are not appropriate for the beauty of your divine form too.
+
+We will next take up the 4th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -489,6 +680,64 @@ vaapOgu vaa innam vandhu orukaal kaNdupO malaraaL koondhal vEy pOlum yezhilthOLi
 तसरदऩ् श्रीरामऩै क्षणगालम् काणाविट्टाल् उडऩे काण्गैक्काग सुमन्द्रऩैयिट्टु वरुम्बडि अऴैप्पिप्पऩ्; पिऩ्बु अव्विरामऩदु पिऩ्ऩऴगैयुम् नडैयऴगैयुम् काण्गैक्काग पो ऎऩ्बऩ्; पिऩ्ऩैयुम् कण्मऱैयप् पोऩवाऱे आऱ्‌ऱामैयाल् वा ऎऩ्बऩ्; मीण्डुम् वन्दवाऱे इऩ्ऩम् पोम्बोदु ऒरुगाल् कण्डुबो ऎऩ्बऩ्। इप्पडि मगऩिडत्तु अऩ्बिऩालुम् अवऩदु पिरिवै आऱ्‌ऱमाट्टामै यालागिय मऩच्चुऴऱ्‌सियालुम् पलमुऱै वा ऎऩ्ऱुम् पो ऎऩ्ऱुम् माऱिमाऱिच् चॊल्लि वन्दऩऩॆऩ्ग। विडैयोऩ्ऱऩ् विल्लैच् चॆऱ्‌ऱाय् जनगमहाराजऩ् तऩदु कुलत्तुप् पूर् विगराजऩाऩ तेवरादऩिडम् सिवबिराऩाल् वैक्कप्पट्टिरुन्ददॊरु पॆरिय वलिय विल्लैयॆडुत्तु वळैत्तवऩुक्के तऩ्मगळाऩ सीदैयैक् कलियाणञ् जॆय्दु कॊडुप्पदॆऩ्ऱु कन्यासुल्गम् वैत्तिरुक्क, वेळ्विमुडित्त विच्वामित्रऩुडऩ् मिदिलैक्कुच् चॆऩ्ऱ श्रीरामऩ् अव्विल्लैयॆडुत्तु वळैक्कत् तॊडङ्गुगैयिल् अदु मुऱिन्दिड, अदऩाल् जनगऩ् इरामऩदु पॆरुमिडुक्कैक्कण्डु मगिऴ्न्दु सीदैयै इरामऩुक्कु मणञ् जॆय्यलायिऩऩॆऩ्ऱ कदै अऱिग। (माबोगु।) मा ऎऩ्ऱ विलङ्गिऩ् पॊदुप्पॆयर्, सिऱप्पाय् इङ्गु याऩैयैक् कुऱित्तदु। पॊरुट्टा :- पॊरुट्टाग, ईऱ्‌ऱिल् आऱु ऎऩ्बदऩ् पिऩ् वियप्पै विळक्कुगिऱ एगारत्तिऩ् करुत्तु, वाक्कियत्तुक्कु मुडिक्कुञ् जॊल्लायिऱ्‌ऱु। वा पोगु वा विऩ्ऩम् वन्दॊरुगाल् कण्डुबो ऎऩ्बदु तसरदऩ् अऱिवुगॆट्टुप् पुलम्बुगिऱ समयत्तिल् वार्त्तैयादलाल् अनन्विदमाय् निऱ्‌किऩ्ऱ तॆऩ्ब।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr \[as dhaSaratha\] laments in this pAsuram that SrI rAma, who had protected Siva’s bow and married sIthAp pirAtti, has gone to the forest where wild animals roam and that despite this, his \[dhaSaratha’s\] heart has not broken.
+
+*vA pOgu vA innam vandh(u) oru kAl kaNdu pO malarAL kUndhal*  
+*vEy pOlum ezhil thOLi than poruttA vidaiyOn than villaich cheRRAy*!  
+*mA pOgu nedungAnam valvinaiyEn manamurukkum maganE*! *inRu*  
+*nI pOga en nenjam iru piLavAyp pOgAdhE niRkumARE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*vA* – come here, for a short while  
+*pOgu* – now, you can go  
+*vA* – come again  
+*innam vandhu oru kAl kaNdu pO* – (when you keep coming and going) come again, look at me and then go  
+*malarAL kUndhal* – one who always has flowers on her locks  
+*vEy pOlum* – like a bamboo  
+*ezhil thOLi than poruttu A* – for the sake of sIthAp pirAtti who has beautiful shoulders  
+*vidaiyOn than villai* – Sivan’s bow  
+*seRRAy* – Oh one who broke!  
+*val vinaiyEn manam urukkum maganE* – Oh \[my\] child who is melting this great sinner’s mind!  
+*inRu* – now  
+*nI* – you  
+*mA pOgum nedum kAnam pOga* – to go the forest where elephants are roaming  
+*en nenjam* – my mind  
+*iru piLavAy pOgAdhE niRkum ARE* – is remaining without being split into two!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As you keep coming and going, look at me and then go. Oh one who broke Sivan’s bow for the sake of sIthAp pirAtti who always has flower on her locks and who has beautiful shoulders like a bamboo! Oh my child who is melting this sinner’s mind! Even as you are now proceeding to the forest where elephants are roaming, my mind is remaining intact, without having been split into two!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vA pOgu vA**– this shows the attachment that dhaSaratha had towards SrI rAma. If he had not seen SrI rAma for a short while, dhaSaratha will ask sumanthran \[his minister\] to bring SrI rAma so that he could see his beauty from the front. Once he has seen the frontal beauty, in order to see the way he was holding the bow and the quiver, dhaSaratha will ask SrI rAma to go. Again, he will beckon SrI rAma to come.
+
+**innam vandhu oru kAl kaNdu pO** – once SrI rAma returns, dhaSaratha will ask him to look him up and then go. That he kept doing this with SrI rAma shows the deep affection which he had towards SrI rAma, is the opinion here.
+
+**malarAL kUndhal** – being constantly decorated with flowers, without a break, on her locks
+
+**vEy pOlum thOLi than poruttA** – for the sake of sIthAp pirAtti who has beautiful and bamboo like shoulders. Bamboo has been shown here as an allegory to highlight the freshness and roundness of sIthAp pirAtti’s shoulders.
+
+**vidaiyOn than villaich cheRRAy** – Oh one who broke the bow of Sivan, who is strong and who has bull as his vehicle.
+
+**mA pOgu nedungAnam** – forest where wild animals such as lion, tiger, elephant etc roam around. The term *mA* refers to elephants and other wild animals.
+
+**valvinaiyEn manam urukkum maganE** – you had made me happy by making me witness your beauty and bravery around fourteen years of age, beyond your infancy and childhood days. You made me extremely happy with the way you had subdued sage paraSurAma. You are now melting my heart since I have sinned so much that I cannot continue to see such acts of valour.
+
+**inRu nI pOga en nenjam iru piLavAyp pOgAdhE niRkumARE** – my heart, which melts when I see you, is not breaking into two when you disappear from my sight, but is remaining strong. I do not know as to how this is happening!
+
+We will next take up the 5th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०५ पॊरुन्दार् कैवेल्
 
@@ -605,6 +854,59 @@ porundhaar kaivEl nudhipOl paralpaaya melladikaL kuruthi sOra virumbaadha kaanvi
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 ऎप्पडिप्पट्ट कल्नॆञ्जिऩरुम् सॆय्यमाट्टाद ऒरुमहा पाबत्तैच् चॆय्बवळाऩ ऒरु पाबमूर्त्तियैक् केगयराजऩ् पॆण्णाय्प् पॆऱ्‌ऱाऩ्। अवळ् वार्त्तैयिले अगप्पट्टुक् कॊण्डु नाऩ् परिहारमिल्लाददॊरु सॆयलैच् चॆय्दुविट्टेऩ्। इऩि इदऱ्‌कु नाऩ् सॆय्यक्कूडिय परिहारम् ऒऩ्ऱुमिल्लैये ऎऩ्ऱु पच्चात्ताबत्तोडु कूऱुगिऱबडि। महाबाबियाऩ ऎऩक्कु मगऩाय् पिऱन्दमैयालऩ्ऱो सुगुमारऩाऩ नी इङ्ङऩम् महा वनत्तुक्कुच् चॆल्ल नेर्न्ददु ऎऩ्बाऩ्। पॆरुम्बावियेऩ् मगऩे? ऎऩ्ऱाऩ्। वॆम्बसि नोय् कूर = कूर - मिगुदियुणर्त्तुम् कूर् ऎऩ्ऱ उरिच्चॊऱ्‌ पगुदियिऩडियाय् पिऱन्द सॆयवॆऩॆच्चम्। केगयर् - केगय तेसत्तिलुळ्ळवर्गळ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+He laments in this pAsuram that having been born as the son of this great sinner \[dhaSarathan, talking about himself\] who listened to the words of the cruel sinner kaikEyi, SrI rAma had to go willingly to the harsh forest, which, none wanted to go to.
+
+*porundhAr kai vEl nudhi pOl paral pAya melladikkaL kurudhi sOra*  
+*virumbAdha kAn virumbi veyiluRaippa vembasi nOy kUra inRu*  
+*perumbAviyEn maganE*! *pOginRAy kEkayar kOn magaLAyp peRRa*  
+*arumbAvi soR kEtta aruvinaiyEn en seygEn*? *andhO yAnE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*porundhAr kai vEl nudhi pOl* – just like the sharp end of a spear in the hands of enemies  
+*paral pAya* – with the stones hitting (the foot)  
+*mel adikkaL* – the soft feet  
+*kurudhi sOra* – starting to bleed  
+*veyil uRaippa* – with the sun scorching  
+*vembasi nOy kUra* – with the cruel hunger becoming acute  
+*perumbAviyEn maganE* – oh the son of this great sinner!  
+*virumbAdha kAn virumbi pOginRAy* – you are going willingly towards the forest (just because I had asked you to go to), which no one desires to go to  
+*kEkayar kOn magaLAy peRRa* – being born as daughter to the king of kEkaya country  
+*arumbAvi* – the great sinner, kaikEyi’s  
+*sol kEtta aruvinaiyEn yAn* – I, the great sinner, who listened to  
+*andhO en seygEn* – alas! What remedial action could I take?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With stones which are like the sharp edge of a spear which pierces enemies’ hands, hitting the soft feet such that the feet start bleeding, with the sun scorching, with hunger becoming unbearable, oh the son of this great sinner! You are willingly going towards the forest, which none desires to go to. I, the great sinner, had listened to the words of the cruel sinner kaikEyi, the daughter of kEkaya king. Alas! How could I atone for that?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**porundhAr kai vEl nudhi pOl paral pAya** – with the stones in the forest hitting like the sharp edge of a spear in the hands of enemies                
+
+**melladikkaL kuridhi sOra** – the feet are so soft that they cannot bear the pain of walking even on a smooth floor \[in the palace\]. However, when they have to go on the sharp stones in the forest, they will start bleeding.
+
+**virumbAdha kAn virumbi** – even those with firm legs will not desire to go to a forest. Just because I had asked you to go to, you are desirously going to the forest.
+
+**veyil uRaippa vembasi nOy kUra** – apart from the stones piercing the foot, the sun will also be scorching from above. At appropriate times, due to non-availability of food to eat, hunger will also become acute. You are going under these circumstances.
+
+**inRu perum pAviyEn maganE pOginRAy** – haven’t you been compelled to go, only because you were born as the son of this great sinner?
+
+**kEkayar kOn magaLAyp peRRa arum pAvi sol kEtta** – the king of kEkaya country has given birth to a heap of sins, as his daughter. I, who had got caught in her words ….
+
+**aruvinaiyEn en seygEn andhO yAnE** – this act of mine has no atonement. How will I carry out any remedial action? Alas.
+
+We will next take up the 6th pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -725,6 +1027,56 @@ ammaavenRu ugandhazhaikkum aarvachchol kELaadhE aNisEr maarvam yenmaarvaththu id
 प्रीदिप्रगर्षम् तोऩ्ऱ ऐया! ऎऩ्ऱु अऴैक्कुम् मगऩदु इऩ्सॊल्लैक् केट्कप् पॆऱामलुम् इयऱ्‌कैयऴगोडु सॆयऱ्‌कैयऴगु सॆय्युम् आबरणङ्गळ् असैन्दु विळङ्गुगिऩ्ऱ अवऩदु मार्बैत् तऴुविक् कॊळ्ळप् पॆऱामलुम्, आनन्दसागरत्तिल् अऴुन्दप् पॆऱामलुम् उच्चिमोरप् पॆऱामलुम् नडैयऴगु काणप्पॆऱामलुम् मुगारविन्दत्तै अनुबविक्कप् पॆऱामलुम् ऎऩ् कण्मणियैक् काट्टुक्कुत् तुरत्तिऩ पडुबावियागिय नाऩ् अप्पोदे  सावामल् इऩ्ऩुम् पिऴैत्तिरुक्कवुम् वेणुमा ऎऩ्ऱु परिदबिक्किऱबडि। अम्मावॆऩ्ऱु = तन्दैयै अम्मावॆऩ्ऱु अऴैत्तल्, उवप्पुप् पऱ्‌ऱिय पाल् वऴुवमैदि: “उवप्पिऩु मुयर्विऩुञ् जिऱप्पिऩुञ् जॆऱलिऩुम्, इऴिप्पिऩुम् पाल्दिऩै इऴुक्किऩुमियल्बे।” ऎऩ्बदु नऩ्ऩूल् (पॊदुवियल् - २०) कैम्मा - तुदिक्कैयैयुडैय मिरुगम्; ऎऩवे याऩैयायिऱ्‌ऱु। ऎम्माऩ् - ऎमदु महाक्। इऴिदगै - इऴिन्द तऩ्मैयॆऩ विऩैत्तॊगै; " इऴित् तगैयेऩ्” ऎऩ्ऱु वलिमिक्क पाडमुमुण्डु; अप्पोदु, इऴि - इऴिवु; मुदऩिलैत् तॊऴिऱ्‌पॆयर्; इऴिवागिय तऩ्मैयॆऩ इरुबॆयरॊट्टुप् पण् पुत्तॊगैयाम्। इयल्बाऩ पाडमे सिऱक्कुमॆऩ्ब।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr, in the pathos of dhaSaratha, laments in this pAsuram that he has lost all the pleasures such as hearing the sweet words \[of SrI rAma\], hugging him, smelling the crown of his head etc and despite losing all these, that he is still alive.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ammA enRu ugandhu azhaikkum* – calling out happily *ayyA* (master or father)  
+*Arvam sol* – word, with affection  
+*kELAdhE* – not hearing  
+*aNi sEr mArvam* – chest decorated with ornaments  
+*en mArvaththidai azhundha* – to press against my chest  
+*thazhuvAdhE* – not hugging tightly  
+*muzhusAdhE*– (in that ocean of happiness) not immersing  
+*uchchi mOvAdhE* – not smelling the top of your crown  
+*kaimmAvin nadai anna mel nadaiyum* – the beauty of the soft gait imitating the gait of an elephant  
+*kamalam pOl mugamum* – the divine radiance in the face, like that of a lotus  
+*kANAdhu* – not having seen  
+*emmAnai en maganai izhandhitta* – I, who had lost my son who charmed me with the beauty of his gait  
+*izhi thagaiyEn* – I, who had indulged in lowly activities  
+*irukkinREnE* – am still alive
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am not hearing the happy word “ayyA” called out with affection by you. I am not hugging tightly your chest, decorated with ornaments, pressing tightly against my chest and I am not immersing in that ocean of happiness. I am not smelling the top of your crown. I am not seeing the beauty of your soft gait, which is similar to that of an elephant. I am not seeing your radiant face, which is like a lotus. Yet I am still alive, though I have lost my son who charmed me with the beauty of his gait.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ammA enRu ugandhu azhaikkum** – not hearing your affectionate word *ayyA* even when there is no work to be carried out and without expecting any benefit
+
+**aNi sEr mArvam en mArvaththidai azhundha thazhuvAdhE muzhusAdhE** – not hugging me with your divine chest, which is decorated with ornaments, and not immersing in the ocean of happiness, just like it has been said in SrI vishNu purANam 5-18-2 “*sO’pyEnam dhvajavajrAbjagruthachihnEna pANinA* l *samspruSyAkrushya cha prIthyA sugAdam parishasvajE* ll” (that krishNa bhagavAn touched akrUra with his divine hand which has been identified with flag, diamond and lotus, pulled him and hugged him well, affectionately).
+
+**mOvAdhu uchchi** – after hugging like this, not smelling the crown of the head and feeling happy
+
+**kaimmAvin nadaiyanna mennadaiyum** – the gait which is as majestic as that of an elephant, just as it has been mentioned in SrI rAmAyaNam ayOdhyA kANdam 3-28 “*maththa mAdhanga gAminam*” (SrI rAma who walks like an exulting elephant).
+
+**kamalam pOl mugamum kANAdhu** – not looking at the divine face which is equated with lotus for its characteristics such as blossoming nature, beauty etc
+
+**emmAnai en maganai** – my son who made me as his servitor due to the beauty of his gait
+
+**izhandhitta izhi thagaiyEn irukkinREnE** – he laments saying “Having indulged in such a lowly act \[of sending SrI rAma to the forest\], without perishing, should I be alive?”
+
+We will take up the 7th pAsurtam of this decad, next.
+</details>
+</details>
 </details>
 ## ०७ पूमरुवुनऱुङ्गुजिपुन् शडैयाप्पुनैन्दु
 
@@ -843,6 +1195,62 @@ you are learned men of the Vedas: Tell me!”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 नल्ल पुष्पङ्गळैच् चूडिप् परिमळम् विञ्जक्कडवदाऩ तिरुक्कुऴलैच् चडैयागत् तिरित्तुम्, नाऩ् अऱुबदिऩायिरमाण्डु अरसाण्डु सम्बादित्तु वैत्तिरुक्कम् पट्टुप् पीदाम्बरङ्गळिल् नल्लवऱ्‌ऱैच् चात्तक्कडवदाऩ तिरुवरैयिल् विच्वामित्रत्तैक् कयिऱाग मुऱुक्किच् चात्तियुम्, इयऱ्‌कैयाऩ अऴगुक्कु मेले सॆयऱ्‌कैयऴगुक्काग आबरणङ्गळैच् चात्त वेण्डिय अवयङ्गळिल् अवऱ्‌ऱैच् चात्तिक् कॊळ्ळामलुम् अन्दो! ऎऩ् मैन्दऩ् काट्टुक्कुच् चॆऩ्ऱऩऩे! ऐयो! इक्काडु इन्दवयदिल् अवऩुक्कुच् चॆल्लगूडियदा? अऱुबदिऩायिरमाण्डु पोगङ्गळै पुजीत्तुप् पल्विऴुन्दु तलैनरैत्तु उडलिळैत्तु उडै कुलैप्पट्ट नाऩ् इऩ्ऱु पोगक्कूडियदाऩ काट्टिऱ्‌कु ऎऩदु मैन्दऩ् सॆल्गिऱाऩे इदु ऎऩ्ऩ अनियायम्। तर्मङ्गळै अऱिन्दुम् अनुष्टित्तुम् उबदेसित्तुम् पोरुगिऱ महानुबावर्गळे इदु नियायन्दाऩा नीङ्गळ् सऱ्‌ऱु आराय्न्दु सॊल्लुङ्गळ् ऎऩ्गिऱाऩ्। सडै - जडा। विऴल् - ओर् पुल्, विगारमाऩ विऴलैयुडुत्तु ऎऩ्ऩ वेण्डुमिडत्तुक् कामरॆऴिल् (मिगव मऴगिय ऎऩ्ऱदु - ' नल्लबाम्बु, मङ्गळ वारम् ऎऩ्ऩु माबोले विबरीदलक्षणै यॆऩ्ग। कलऩ् - मगाऩगरप्पोलि। एमरु तोळ् = " एमम् तरु" ऎऩ्बदु ' ऎमरु' ऎऩ मरुविक्किडक्किऱदु; एमम् - रक्षै; रक्षै पॆऱ्‌ऱदोळ् ऎऩ्ऱावदु, पिऱरै सुक्कवल्लदोळ् ऎऩ्ऱावदु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram he calls sumanthran (his minister) and vasishtar (his advisor) and asks them whether it is correct for his son to go to forest when he should have actually retired to the forest.
+
+*pUmaruvu naRungunji punsadaiyAp punaindhu pUndhugil sEr algul*  
+*kAmar ezhil vizhaluduththuk kalan aNiyA(dhu) angangaL azhagu mARi*  
+*Emaru thOL en pudhalvan yAn inRu selaththakka vanam thAn sErdhal*  
+*thUmaRaiyIr*! *idhu thagavO*? *sumandhiranE*! *vasittanE*! *solleer nIrE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thUmaRaiyIr* – Oh brAhmaNas who recite the pious vEdham!  
+*sumandhiranE* – (minister) Oh sumanthra!  
+*vasittanE* – (advisor) Oh vasishta!  
+*pU maruvum naRu kunji* – having fragrant, divine hair always with flowers  
+*pun sadai A punaindhu* – making into matted hair, in a disorderly way  
+*pU thugil sEr algul* – on the divine waist where beautiful silken dresses should have been worn  
+*kAmar ezhil vizhal uduththu* – making a rope out of grass, which, those who see it would desire to have, and wearing it  
+*kalan aNiyAdhu* – not wearing ornaments  
+*angangaL azhagu mARi* – without the artificial beauty which that would have created  
+*Emaru thOL en magan* – my son, whose shoulders will make enemies to fear  
+*yAn inRu selaththakka* – where I (having reached old age) should have gone to  
+*vanam* – to the forest  
+*thAn sErdhal idhu* – where he, who should have enjoyed pleasures, was going  
+*idhu thagavO* – is this proper!  
+*nIrE solleer* – you (the elders, who know the path of righteousness) please speak out.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+(My son SrI rAma) whose fragrant, divine hair is always decorated with flowers, is now made into disorderly, matted hair. His divine waist, which will be adorned with beautiful silken dress, is now adorned with a rope of grass. His divine limbs which are not wearing ornaments now, are without the artificial beauty which they would have created \[had he been wearing those ornaments\]. Oh sumanthra! Oh vasishta! My son, whose shoulders will create fear in the minds of enemies, instead of enjoying pleasures, is now going to forest, which I should have gone to. Is this proper? You please speak out.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pU maruvum naRum kunji pun sadaiyAp punaindhu** – the divine hair, which was continuously decorated with flowers such that there was fragrance in it, has now been made into matted hair, which no person would desire to see.
+
+**pUndhugil sEr algul kAmar ezhil vizhal uduththu** – For sixty thousand years, I have been seeking out and collecting good, beautiful silken dresses for you to wear on your divine waist. Instead of wearing these, you are now wearing grass, which those who see it would desire, converted into a rope. The opinion here is that though this may be good to look at, it would create irritation in the waist.
+
+**kalan aNiyAdhu angangaL azhagu mARi** – apart from the natural beauty of the limbs, with decoration, further beauty would be seen. Without that additional beauty
+
+**Emaru thOL en pudhalvan** – my son SrI rAma, who would destroy those who impose hurdles on useful activities, by shooting arrows.
+
+**yAn inRu selaththakka vanam thAn sErdhal** – having ruled for sixty thousand years and having enjoyed all the pleasures in life, I should be going to the forest \[renouncing everything\]. My son, being soft, and having to enjoy the pleasures, going to the forest . . . . .
+
+**thUmaRaiyIr idhu thagavO** – Oh brAhmaNas who recite *vEdhavAkyams* (verses from vEdhas) such as thaiththirIya upanishath nArAyaNavalli 11 “*pathim viSvasyAthmESvaram SASvatham Sivam achyutham*” (nArAyaNan is the one who is the ruler of all the worlds, the controller for himself, eternal, pious and does not let go of his devotees)! You please tell this. Is this proper?
+
+**sumandhiranE vasittanE solleer nIrE** – Oh sumanthra who knows the traditional *rAjadharmam* (regal statutes) and who has been advising the kings! You tell if this is correct. Oh vasishtA! Being the AchArya (spiritual preceptor) for the *sUryavamSis* (those born in the clan of sun) and who has been preaching the statutes to the kings, please tell if this is correct.
+
+We will next take up the 8th pAsuram of this decad/
 </details>
 </details>
 </details>
@@ -979,6 +1387,60 @@ O Kaikeyi, how could you live happily in this large world?”
 “केडिल् विऴुच्चॆल्वम् कल्वि ऒरुवऱ्‌कु, माडल्ल मऱ्‌ऱैयवै” ऎऩ्ऱबडि कल्वि अऴिविल्लाद सिऱप्पुडैय सॆल्वमादलाल् अक्कल्वियैप् पूर्णमागप् पॆऱ्‌ऱ वसिष्टर् मुदलिय उबात्तियायार्गळैप् पॊऩ् पॆऱ्‌ऱार् ऎऩ्ऱार्। परदऩ् अन्नाट्टिल्लामल् मादामहऩैक् काणुम् पॊरुट्टु मामऩुडैय केगय तेसत्तुक्कुच् चॆऩ्ऱिरुक्कैयिल् इङ्गुक् कैगेयि सॆय्द मुयऱ्‌सि परदऩुक्कुत् तॆरियाददुम् तॆरिन्दवळविल् मिक्क वरुत्तत्तै तरुवदुमायिऩुम् कैगेयि तऩ् मगऩुक्कागच् चॆय्द मुयऱ्‌सियिल् अवळ् मगऩुम् सम्बन्दबट्टवऩॆऩ्ऱु उलगत्तार् सन्देहित्तु निऩैप्पदऱ्‌कु इडङ्गॊडुत्तलाल् निऩ्बऱ्‌ऱा निऩ्मगऩ् मेल् पऴि विळैत्तिट्टु ऎऩप्पट्टदु। उऩ् मगऩुक्कु अनुगूलमाग नी सॆय्द कारियम् अन्द उऩ् कादल्मगऩुक्के साच्वदमाऩ पॆरुम्बऴियै विळैत्तुत् तीमैयाय् मुडिन्ददे ऎऩ्ऱु ऎडुत्तुक्काट्टियबडि। तसरदऩ् इङ्ङऩम् तऩक्कुम् तऩ् अरुमै मगऩाऩ इरामऩुक्कुम् पॆरुन्दीङ्गु सॆय्द कैगेयियिऩ् वयिऱ्‌ऱिऱ्‌ पिऱन्दवऩॆऩ्ऱ कारणत्ताले परदऩिडत्तुक् कॊण्ड उबेक्षैयिऩाल् अवऩै निऩ्मगऩ् ऎऩ्ऱाऩ्। “इऩ्ऩे पलवुम् पगर्वाऩिसङ्गा ताळै नोक्किच् चॊऩ्ऩेऩिऩ्ऱे यिवळॆऩ् तारमल्लळ् तुऱन्देऩ् मऩ्ऩेयावाऩ् वरुमप्परदऩ् ऱऩैयुम् मगऩॆऩ्ऱुऩ्ऩेऩ् मुऩिवा ववऩुम् आगा ऩुरिमैक्कॆऩ्ऱाऩ्।" ऎऩ्बदु काण्ग। मरुगि-मगऩ् मऩैवि (इदऩ् आण्बाल्-मरुगऩ्) ऎऩ् पॆऱ्‌ऱाय् = इव्वळवु कॊडुमैगळै ऒरुङ्गे सॆय्दऱ्‌कु नी ऎऩ्ऩ तिऱमैबॆऱ्‌ऱाय् ऎऩिऩुमाम्। इरु निलत्तिल् इऩिदाग इरुक्किऩ्ऱाये। संसारसुगमागिऱदु, पुत्रर्गळोडु पार्त्तावोडुम् कूडियिरुक्कैयाय्त्तु उऩक्कुप् पुत्रराऩ पॆरुमाळैक् काट्टिलोबोक्कि ऎऩ्ऩैयुम् स्वर्क्कत्तिले पोक्कुगैयाले संसारसुगम् अऴगिदाग अऩुबविक्कक् कडवैयिऱे ऎऩ्ऱ वियाक्कियाऩसूक्ति काण्ग। श्रीरामविरहत्ताल् उलगमॆल्लाम् वरुन्दिक्किडक्कैयिल् नी ऒरुत्तिमात्तिरम् मऩमगिऴ्नदिरुक्किऩ्ऱऩैये, इदु ऎऩ्ऩ अऴगु! ऎऩ्ग। "उडरॆलर् मुयिरिलावॆऩत्तोऩ्ऱु मुलगत्ते यॊरुत्तियऩ्ऱे, इडरिवा मुगत्ताऩै यऱिन्दिलैये विन्दिऩ् मुळॆऩ्ऩै यीऩ्ऱाळ्" ऎऩ्ऱ परदऩ् वार्त्तैयैयुङ् गाण्ग। मिऩ्बऱ्‌ऱा नुण्मरुङ्गुल् - मिऩ्ऩलिऩुम् मिग नुण्णियदाय् विळङ्गुम् इडैयॆऩ्ऱबडि, कैगेसी - ईऱु मीण्ड विळि। पूवै - नागणवाय्प् पऱवैयुमाम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+He reviles kaikEyi, asking her as to what benefit she had reaped after sending SrI rAma, sIthAp pirAtti and lakshmaNa to the forest, bringing blame to bharatha and sending him to the ethereal world.
+
+*pon peRRAr ezhil vEdhap pudhalvanaiyum thambiyaiyum pUvai pOlum*  
+*min paRRA nuN marungul melliyal en marugiyaiyum vanaththiR pOkki*  
+*nin paRRA nin magan mEl pazhi viLaiththittu ennaiyum nIL vAnil pOkka*  
+*en peRRAy*? *kaikEsI*! *irunilaththil inidhAga irukkinRAyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kaikEsI* – Oh the daughter of kEkaya king!  
+*pon peRRAr ezhil vEdham pudhalvanaiyum* – SrI rAma who learnt all the *vEdha SAsthrams* (traditional texts) from teachers who have the wealth of education  
+*thambiyaiyum* – (his) brother lakshmaNa  
+*pUvai pOlum* – like the bird *pUvai* (bush mynA)  
+*min paRRA nuN marungul* – having such a slender waist that even lightning cannot match it  
+*mel iyal en marugiyaiyum* – pirAtti, my daughter-in-law, who has a soft nature  
+*vanaththil pOkki*– making them to go to the forest  
+*nin paRRu Am* – one who is affectionate towards you  
+*nin magan mEl* – on your son, bharatha,  
+*pazhi viLaiththittu* – bringing a blame  
+*ennaiyum nIL vAnil pOkka* – (due to sadness of separating from son) making me too to go to the world above, which is far  
+*en peRRAy* – what benefit did you get?  
+*iru nilaththil* – in this expansive earth  
+*inidhu Aga* – comfortably  
+*irukkinRAyE* – you are alive
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the daughter of kaikEyi! You have made SrI rAma, who has learnt all the vEdha SAsthrams from great, learned teachers, along with his younger brother, lakshmaNa, and my daughter-in-law, sIthAp pirAtti, whose waist is thinner than even lightning, to go the forest. You have brought blame on bharatha, who is affectionate towards you. You have made me too, to go the world far above. What benefit did you get (out of all these)? In this expansive earth, you are living comfortably.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pon peRRAr ezhil vEdhap pudhalvanaiyum thambiyaiyum** – Teachers are considered by everyone to be wealthy people (wealth of education). SrI rAma had learnt from them all the texts which are beautiful. Both he and his younger brother, who is inseparable from him . . .
+
+**pUvai pOlum min paRRA nuN marungul melliyal en marugiyaiyum** – looking like the bird *pUvai* (bush mynA), having a slender waist, similar to lightning, and having soft characteristics, sIthAp pirAtti, my daughter-in-law
+
+**vanaththil pOkki** – sending \[the three of them\] to the forest
+
+**nin paRRA nin magan mEl pazhi viLaiththittu** – creating a blame on bharatha, who does not consider anyone other than you as his mother, “He carried out a treacherous act on his brother”
+
+**ennaiyum nIL vAnil pOkka en peRRAy kaikEsI** – making me too to ascend the world above, what did you get as the benefit for all these acts?
+
+**iru nilaththil inidhAga irukkinRAyE** – the greatest happiness that one can get out of this samsAram (materialistic realm) is to be together with husband and children. You have sent SrI rAma, who considered you as his mother, to the forest and you have sent me, your husband, to the world above. He \[dhaSaratha\] reviles kaikEyi, telling her “You are going to enjoy the pleasures of this world very well!”
+
+We will next take up the 9th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०९ मुन्नॊरुनाळ् मऴुवाळिशिलैवाङ्गि
 
@@ -1101,6 +1563,61 @@ munnorunaaL mazhuvaaLi silaivaangi avan thavatthai muRRum seRRaai unnaiyum un na
 सीदागल्याणत्तिऩ् पिऩ् तसरद सक्रवर्त्ति तिरुक्कुमारर्गळुडऩे मिदिलैयिऩिऩ्ऱु अयोत्तिक्कु मीण्डुवरुगैयिल्, परसुरामऩ् वलियच् चॆऩ्ऱु ऎदिर्त्तु 'मुऩ्बु हरिहर युत्तत्तिल् इऱ्‌ऱुप्पोऩ सिवऩदु विल्लै मुऱित्त तिऱमैयै अऱिन्देऩ्; इन्द श्री महाविष्णुविऩदु विल्लै वळै, पार्प्पोम्' ऎऩ्ऱु अलसष्यमागच् चॊल्लित् ताऩ् कैयिऱ्‌कॊणर्न्द ऒरु विल्लै इरामऩ् कैयिऱ्‌ कॊडुक्क, अप्पॆरुमाऩ् उडऩे अदऩै वाङ्गि ऎळिदिल् वळैत्तु नाणेऱ्‌ऱिक् कणैगॊडुत्तु 'इव्वम्बुक्कु इलक्कु ऎऩ्?' ऎऩ्ऱु केट्क; पासुरामऩ् अदऱ्‌कु इलक्कागत् तऩदु तबो पलम् मुऴुवदैयुम् कॊडुक्क, अवऩ् क्षत्रियवंसत्कैक् करुवऱुत्तवऩायिरुन्दालुम् वेदवित्तुम् तवविरदम् पूण्डवऩुमा यिरुत्तल्बऱ्‌ऱि अवऩैक् कॊल्लामल् अवऩदु तवत्तैक् कवर्न्दमात्तिरत्तोडु श्रीरामऩ् विट्टरुळिऩऩ् ऎऩ्बदु इङ्गु अऱिय वेण्डिय वरलाऱु। मुऩ्बु हरिहर युत्तत्तिल् सिवदनुस् इऱ्‌ऱुप्पोग। इऱाद वलियविल्लै विष्णु रिसीग मुऩिवऩिडङ्गॊडुत्तुच् चॆल्ल, अदु अवऩ् कुमारऩाऩ जमदक्नियिडत्तुम् अवऩ् कुमारऩाऩ परसुरामऩिडत्तुम् परम्बरैयाय् वन्ददॆऩ्ऱुम् इन्द विल्लैक् कॊण्डुदाऩ् इरामबिराऩ् ताऩ् मुदलाग अरक्कर् पलरैयुम् अऴित्तिडुवऩॆऩ्ऱुम् उणर्ग। विष्णुविऩ् आऱाम् अवदारमाऩ पासुरामऩुम् एऴाम् अवदारमाऩ श्रीरामऩुम् ऒरुवरोडॊरुवर् पॊरु तलुम् अवर्गळिलॊरुवर् मऱ्‌ऱॊरुवरै वॆल्लुदलुम् पॊरुन्दुमो वॆऩिऩ्; तुष्टर्गळाय्क् कॊऴुत्तुत् तिरिन्द अरसर्गळैक् कॊल्लुदऱ्‌पॊरुट्टुप् परसुराममऩिडत्तिल् आवेसित्तिरुन्द विष्णु सक्ति अक्कारियम् मुडिन्द पिऩ्बु अव्विष्णुविऩ् अवदारमाऩ श्रीरामऩाल् कवर्न्दु कॊळ्ळप्पट्ट तादलिऩ् पॊरुन्दु मॆऩ्ग; इदऩाल्, आवेसावदारत्तिऩुम् अंसावदारत्तुक्कु उळ्ळ एऱ्‌ऱम् विळङ्गुम्। मऴु आळि - मऴुवै (आयुदमाग) आळ्बवऩ्; इ-करुत्ताप्पॊरुळ् विगुदि। अऩ्ऱिये, मऴु वाळि - मऴुवागिय आयुदत्तै युडैयवऩ् इ-पॆयर् विगुदि। मऴु वाळ् - इरु पॆयरॊट्टुप् पण्बुत्तॊगै। मऴु – कोडालि, परसु:। ऎऩ् ऐयऩे! उऩ् मीदु नाऩ् वैत्तिरुक्कुम् अऩ्बिऩ् तऩ्मैयै मॆय्याग अऱियामल् ऎऩ्ऩै वॆऱुन्दन्दै यॆऩ्ऱे निऩैत्तु अप्पिदाविऩ् वाक्कियत्तैप् परिबालऩम् पण्णवेण्डुमॆऩ्ऱुम्, नॆडुनाळाग सत्यमे सॊल्लिवरुगिऱ तन्दैयै नाम् तोऩ्ऱि असत्यवादियाग आक्कवॊण्णादॆऩ्ऱु ऎऩ् सत्यत्तै सत्यमाक्क वेणुमॆऩ्ऱुम् नॆञ्जिले कॊण्डु वऩत्तिऱ्‌पुगुन्द ऎऩ् अरुमैमगऩे! ऎऩ्बदु मूऩ्ऱामडियिऩ् करुत्तु। तन्दै, मगऩै ऎन्दाय् ऎऩ्ऱदु, अऩ्बुबऱ्‌ऱिय वऴुवमैदि। सॆऱ्‌ऱाय् - सॆऱु-पगुदि।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram he praises SrI rAma, who observed *pithruvachana paripAlanam* (nurturing father’s word) saying “Oh my lord, you went to the forest in order to make my word truthful, disregarding the sorrow that your father and mother were to suffer from. I would like to beget you as my son in the next seven births too”
+
+*munnoru nAL mazhuvALi silai vAngi avan thavaththai muRRum seRRAy*  
+*unnaiyum unnarumaiyaiyum un mOyin varuththamum onRAgak koLLAdhu*  
+*ennaiyum en mey uraiyum meyyAgakkoNdu vanam pukka endhAy*!  
+*ninnaiyE maganAgap peRap peRuvEn Ezh piRappum nedundhOL vEndhE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mun oru nAL* – at an earlier point of time  
+*mazhu ALi silai vAngi* – taking the bow of paraSurAma, who has axe as his weapon  
+*avan thavaththai muRRum seRRAy* – destroyed the entire benefit of his penance (as your arrow’s target)  
+*unnaiyum* – your eminence  
+*un arumaiyaiyum* – the difficulties which I had to endure in order to beget you as my son  
+*un mOyin varuththamum* – the sorrow brought on your mother (due to your separation)  
+*onRu Agak koLLAdhu* – not considering as material  
+*ennaiyum* – me  
+*en mey uraiyaiyum* – my truthful words  
+*meyyAga* – considering them as truth  
+*vanam pukka endhAy* – Oh my lord who was ready to go to the forest  
+*nedum thOL vEndhE* – Oh king, who has long shoulders (for the purpose of protecting)!  
+*Ezh piRappum* – in all the births which I will be taking, hereafter  
+*ninnaiyE maganAgap peRuvEn* – let me have you as my son
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+At an earlier point of time, you took the bow of paraSurAma, who has axe as his weapon, and destroyed the entire benefit of his penance. Not considering your eminence, the difficulties which I had endured to beget you as my son as well as the sorrow brought on your mother, you decided to go to the forest only in order to make my words as trustworthy. Oh king, who has long shoulders! Let me have you as my son in all the births which I will be taking from now onwards.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**munnoru nAL mazhu ALi silai vAngi** – at an earlier point in time, when you were returning after marrying sIthAp pirAtti, you took the bow *SrISarngam* from paraSurAman, who has paraSu, the axe, as his weapon
+
+**avan thavaththai muRRum seRRAy** – Oh one who destroyed the entire benefits of his penance, such as attaining other words such as heaven etc, through your arrow!
+
+**unnaiyum un arumaiyaiyum** – your eminence and the difficulties which I had to endure to beget you as my son, just as it has been mentioned in SrI rAmAyaNam AraNya kANdam SlOkam 66-3 “*mahathA thapasA rAma mahathA chApi karmaNA* l *rAjyA dhaSarathEnAsi labhdhO’mrutham ivAmarai* ll” (Oh Rama! You were attained by king dhaSaratha due to great penance and great acts, just as celestial entities attained ambrosia)
+
+**un mOyin varuththamum onRAgak koLLAdhu** – not considering even the sorrow of your mother kausalyA who tried to follow you to the forest saying “I will not sustain myself in separation from you”
+
+**ennaiyum en mey uraiyaiyum meyyAgak koNdu vanam pukkAy** – instead of knowing that only the affection which I had towards you is truthful, you thought of me as only your father. Oh my lord who went to the forest, thinking “I should not make my father, who has been speaking only truth all along, to be spoken of as having told lies after I was born”!
+
+**ninnaiyE maganAgap peRap peRuvEn EzhpiRappum nedundhOL vEndhE** – After this, I should be born many times and in each of those births I should attain the benefit of having you as my son.
+
+**nedundhOL vEndhE** – Oh one who has strength in your shoulders, much more than what is required in order to protect the land which is to be protected!
+
+Next, we will take up 10th pAsuram of this decad.
+</details>
+</details>
 </details>
 ## १० तेनहुमामलर् क्कून्दल्
 
@@ -1212,6 +1729,56 @@ O king of the dynasty of Manu:”
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 मूऩ्ऱु ताय्मार्गळिल् इरण्डुबेर् वरुन्दवुम् ऒरुत्ति मगिऴवुम् नी अयोत्तियै तुऱन्दु काऩगञ् जॆऩ्ऱायादलिऩ्, नाऩुम् इव्वयोत्तियै तुऱन्दु मेलुलगै नोक्किच्  चॆल्लुगिऩ्ऱे ऩॆऩ्गिऱाऩ्। कूऩुरुविऩ् = इऩ् - ऐन्दऩुरुबु ऒप्पुप्पॊरुळ्। कॊडुमै- तीमैयेयऩ्ऱि वळैवुमादलै कॊडुङ्गोल् कॊडुमरम् ऎऩ्ऱ इडङ्गळिलुङ् गाण्ग। तॊऴुत्तै तॊऴुम्बऩ ऎऩ्बदऩ् पॆण्बाल्। मनु-सूर्यऩदु कुमारऩ्; वैवस्वदमनु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram he laments, thinking of SrI rAma “Just as you left ayOdhyA and went to the forest, being caught in the words of kaikEyi who had taken boon from me, after hearing the advice of kUni (mantharA), making kausalyA and sumithrA to be very sad, I too am leaving this town and am going to svargam”.
+
+*thEn nagu mAmalark kUndhal kausalaiyum sumiththiraiyum sindhai nOvak*  
+*kUnuruvin kodum thozhuththai soRkEtta kodiyavaL than soRkoN(du) inRu*  
+*kAnagamE miga virumbi nI thuRandha vaLanagaraith thuRandhu nAnum*  
+*vAnagamE miga virumbip pOginREn manu kulaththAr thangaL kOvE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*manu kulaththAr thangaL kOvE* – Oh the greatest among all the kings who came in the lineage of manu!  
+*thEn nagu* – letting honey to flow  
+*mA malar* – being with eminent flowers  
+*kUndhal* – having locks  
+*kausalaiyum sumiththiraiyum* – kausalyA and sumithrA \[wives of king dhaSarathan\], these two  
+*sindhai nOva* – their minds to feel sad  
+*kUn uruvin kodum thozhuththai* – kUni, the servant maid, whose mind is also crooked, just like her physical form  
+*sol kEtta kodiyavaL than* – kaikEyi, who listened to her \[kUni’s\] words  
+*sol koNdu* – caught in her words  
+*kAnagamE miga virumbi nI thuRandha* – the town that you gave up, desiring the forest  
+*vaLam nagarai* – this ayOdhyA town, which has been decorated (for your coronation)  
+*nAnum thuRandhu* – I too am giving up  
+*vAnagamE miga virumbi pOginREn* – desiring to go to the world above \[svarga\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the greatest among all the kings who came in the lineage of manu! kaikEyi listened to her servant-maid kUni’s words. You were caught in that kaikEyi’s words and left for the forest, leaving this town of ayOdhyA, which has been decorated for your coronation, making kausalyA and sumithrA, who have decorated their locks with flowers which secrete honey, sad. I too am leaving this town and am desirous of going to the world above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thEnagu mAmalarkkUndhal kausalaiyum sumiththiraiyum sindhai nOva** – to make kausalyA and sumithrA, who have locks with flowers which secrete honey abundantly, feel sad.
+
+**kUn uruvin kodum thozhuththai soRkEtta kodiyavaL than soR koNdu inRu** – caught in the words of kaikEyi who listened to the words of kUni, whose mind is as crooked as her physical form.
+
+**inRu kAnagamE miga virumbi nI thuRandha vaLa nagaraith thuRandhu nANum** – taking my words “You go to the forest” as an order, you went to the forest, which none ventures into, leaving behind this town of ayOdhyA. I too am leaving behind this town, which has been decorated for your coronation.
+
+**vAnagamE miga virumbi pOginREn** – since you have left ayOdhyA, which is normally like heaven, I now look at it like hell, and am leaving for heaven.
+
+**manu kulaththAr thangaL kOvE** – Oh the most eminent among all the kings who were born in the lineage of king manu!
+
+Next, we will take up the last pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -1348,6 +1915,54 @@ yEraarndha karunedumaal iraamanaay vanampukka adhanukku aaRRaa thaararndha thada
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इत्तिरुमॊऴियै ओदवल्लवर्गळ् ऎम्बॆरुमाऩरुळाऱ्‌ पामबदमडैवर् ऎऩ्ऱ करुत्तै "ती नॆऱिक्कट् चॆल्लार्" ऎऩ्ऱु ऎदिर्मऱै मुगत्ताल् नऩ्गु विळक्किऩार्। अवाप्त समस्तगामऩाप् सर्वादिसऩाऩ सर्वेस्वरऩ् कर्मवच्यसोडे इदर सजादीयऩाय् वन्दवदरित्तु अन्दक् कर्मवस्यरुम् पोगत्तगाद काट्टिऱ्‌ पुगुन्दाऩॆऩ्ऱ विषयत्तै सहिक्कमाट्टाद तसरदऩ् पुलम्बिय पुलम्बलै उट्कॊण्डु कुलसेगराऴ्वार् अरुळिच्चॆय्द इत्तिरु मॊऴियै वल्लार् तुर्मार्क्कत्तिऱ्‌ सॆल्लप्पॆऱार् ऎऩ्गै। आऱ्‌ऱा - अऱ्‌ऱदु; ईऱुगॆट्ट ऎदिर् मऱै विऩैयॆच्चम्। कुलसेगराऴ्वार् तिक्विजयञ् जॆय्दबोदु सोऴराजऩै वॆऩ्ऱु कीऴ्प्पडुत्ति अक्काट्टुक्कुम् तलैमैबूण्डदऩाल् ‘कोऴियर् कोऩ्' ऎऩ्ऱार्। अऩ्ऱि, कोऴि - कोऴिक्कूडु ऎऩ्ऱ सेर नाट्टु इरासदाऩियुमाम्। तमिऴ् मालै - ऎम्बॆरुमाऩुम् पिऱरुम् मेऱ्‌कॊण्डु आदरिक्कत्तक्क इऩिय पूमालै पोऩ्ऱ पामालै।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+He brings this decad to an end, by enunciating the benefits of reciting the decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Er Arndha* – being complete with all the auspicious qualities  
+*karu nedu mAl* – sarvESvaran (lord of all) with bluish complexion  
+*irAman Ay* – incarnating as SrI rAma  
+*vanam pukka* – went to forest  
+*adhanukku ARRA* – unable to bear that activity  
+*thAr Arndha thada varai thOL* – one who has shoulders like a mountain, decorated with victorious garland  
+*dhayaradhan thAn pulambiya* – the lament of dhaSarathan  
+*ap pulambal thannai* – that lament  
+*kUr Arndha* – being sharp  
+*vEl valavan* – one who is an expert in handling spear  
+*kudai kulasEkaran* – kulaSEkhara AzhwAr who has the white, regal umbrella  
+*sol seydha* – mercifully composed  
+*sIr Arndha* – having greatness  
+*thamizh mAlai ivai* – these ten pAsurams which are like a garland of thamizh hymns  
+*vallAr thAm* – those who are experts \[in reciting\]  
+*thI neRikkaN sellAr thAmE* – will not go in bad ways
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Unable to bear the activity of sarvESvaran, who is complete in all auspicious qualities and who incarnated as SrI rAma, of going to the forest, dhaSarathan, who has shoulders like a mountain, decorated with victorious garland, lamented. kulaSEkhara AzhwAr, who is an expert in handling spear and who has the regal white coloured umbrella, mercifully composed those words of lament into ten great pAsurams in thamizh language. Those who are experts in reciting these ten pAsurams will not go in bad ways.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Er Arndha karu nedumAL irAmanAy vanam pukka adhanukku ARRA** – sarvESvaran is complete in all aspects and is greater than everyone else. Such sarvESvaran incarnated as SrI rAma, and went to the forest, which even those who are born due to their karma, will not go to.  Unable to bear this …
+
+**thAr Arndha thadavaraith thOL dhayaradhan thAn pulambiya ap pulambal thannai** – the lament which chakravarthi dhaSarathan, who has a victorious garland on his firm, mountain-like shoulders, expressed as his grief
+
+**kUr Arndha vEl valavan …….soRcheydha** – mercifully composed by kulaSEkhara AzhwAr, who has sharp spear, who is the head of kOzhi, also called as uRaiyUr, the capital city of chOzha kingdom, and who has the regal, white coloured umbrella as manifestation of his wealth
+
+**sIr Arndha thamizh mAlai ivai vallAr** – SrI rAmAyaNam bAlakANdam 4.8 says “*pAtyE gEyE cha madhuram pramANais thribhiranvitham* l *jAthibhis sapthabhir badhdham thanthreelayasamanvitham* ll” ((kuSa and lava sang) SrI rAma kAviyam (SrI rAma’s narrative) which is sweet to read or to sing, having three meters (namely *dhrutham, madhyam* and *viLambitham*), having seven notes (namely shatjam, nishAdham, dhaivatham, panchamam, madhyamam, ghAndhAram, rishabham), in synchronisation with the strings of vINA and rhythm). Those who learn this decad of thamizh pAsurams which are like garlands, complete with all the grammatical metrics of music,
+
+**thI neRIkkaN sellAr thAmE** – will not go in the path of disregarding bhagavath vishayam (matters relating to emperumAn) and engaging with materialistic matters such as Sabhdham etc (sound,vision, smell, taste and touch, relating to the senses).
+
+We will take up the pravESam of the 10th decad, next.
 </details>
 </details>
 </details>

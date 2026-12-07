@@ -2,7 +2,122 @@
 title = "+२१ सिरिय तिरुमडल् तिरुमङ्गैयाऴ्वार् २६७३-२७१२"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+vayalAli maNavALan with thAyAr
+
+thirumangai AzhwAr with kumudhavalli nAchchiyAr
+
+thirumangai AzhwAr has composed a beautiful prabandham named siRiya thirumadal. In this prabandham, he is feeling the separation from emperumAn and due to the great sorrow in separation, he assumes a feminine mood (as parakAla nAyaki) and performs madal \[madal is an activity where the man/woman would hurl accusations on his/her beloved in the hopes to convince the other person for marriage\].
+
+periyavAchchAn piLLai
+
+periyavAchchAn piLLai has composed a beautiful commentary for this prabandham. Let us enjoy this wonderful prabandham with the help of this commentary,
+
+- thaniyan
+- avathArikai (Introduction)
+- Section 1 – kArAr varaik kongai …
+- Section 2 – pEr Ara mArvil…
+- Section 3 – pArOr solappatta…
+- Section 4 – ArAr ivaRRin…
+- Section 5 – ArAnum uNdenbAr…
+- Section 6 – thErAr niRaikadhirOn…
+- Section 7 – ErAr muyal vittu…
+- Section 8 – kArAr kuzhal
+- Section 9 – ArAr ayil
+- Section 10 – nIrAr kamalam
+- Section 11 – sIrAr kudam
+- Section 12 – vArAyO enRArkku
+- Section 13 – ArAnum solliRRum
+- Section 14 – ErAr kiLikkiLavi
+- Section 15 – nErAdhana onRu
+- Section 16 – pArOr solappadum
+- Section 17 – sIrAr suLagil
+- Section 18 – pEr Ayiram
+- Section 19 – kArAr thirumEni
+- Section 20 – thArAr naRumAlai
+- Section 21 – kUrAr vERkaNNIr
+- Section 22 – ArAl ilangai
+- Section 23 – ArAl kadaindhu
+- Section 24 – ArAdha thanmaiyanAy
+- Section 25 – sIrAr kalaiyalgul
+- Section 26 – vArAr vanamulaiyAL
+- Section 27 – ErAr idai
+- Section 28 – nArAr uRi
+- Section 29 – thArAr thadam
+- Section 30 – mOrAr kudamurutti
+- Section 31 – vArAththAn
+- Section 32 – UrArgaL ellArum
+- Section 33 – nIrAr nedum
+- Section 34 – OrAyiram paNa
+- Section 35 – nEr Avan
+- Section 36 – kUrArAndha
+- Section 37 – IrA viduththu
+- Section 38 – vArAr vanamulaiyAL
+- Section 39 – pOrAr neduvElOn
+- Section 40 – kUrArndha vaLLurgirAl
+- Section 41 – sOrAk kidandhAnai
+- Section 42 – thArAy enakkenRu
+- Section 43 – kArAr varai
+- Section 44 – pOrAnai poygaivAy
+- Section 45 – thIrAdha sIRRaththAl
+- Section 46 – pErAyiram udaiyAn
+- Section 47 – ArAnum allAmai
+- Section 48 – kArAr thirumEni
+- Section 49 – sOrA maRukkum
+- Section 50 – vArAy madanenjE
+- Section 51 – ArAnum onnAdhAr
+- Section 52 – kArAr kadal
+- Section 53 – UrAr ugappadhE
+- Section 54 – UrAr uRangilum
+- Section 55 – ArAnum AdhAnum
+- Section 56 – thAr Ar
+- Section 57 – kArAr thirumEni
+- Section 58 – UrE madhitkatchi
+- Section 59 – pErAli thaNkAl
+- Section 60 – ArAmam sUzhndha
+- Section 61 – kArAr maNi niRa
+- Section 62 – ErAr pozhil
+- Section 63 – pArOr pugazhum
+- Section 64 – OrAnai kombu
+- Section 65 – UrAr igazhilum
+
+Translation by santhAna rAmAnuja dhAsan
+
+---
+
+ 
+
+thirumangai AzhwAr’s chronological sequence of works is periya thirumozhi, thirukuRuNthANdakam, thiruvezhukURRirukkai, siRiya thirumadal, periya thirumadal and thiruneduNthAndakam. In thirukuRuNthANdakam, thirumangai AzhwAr saw parama purushan (supreme being) SrIman nArAyaNan in his heart through his internal senses, as revealed by pAsurams such as thirukkuRuNdhANdagam 1 “*en manaththu vandha vidhiyinaik kaNdukoNda thoNdanEn vidugilEnE*” (I, the servitor of emperumAn, having seen him when he came, with compassion, on his own volition into my mind, will never let go of him). In thiruvezhukURRirukkai, he yearned for SrIman nArAyaNan and expressed his desire to enjoy him with his external senses as well. He performed SaraNAgathi (act of surrendering) at the lotus feet of the lord at thirukkudandhai. This could be seen in verses such as “*selvam malgu thenthirukkudandhai aNdhaNar mandhira mozhiyudan vaNanga, AdaravamaLiyil aRithuyilamarndha parama ninadiyiNaip paNivan*” (Oh supreme being! You are reclining on the bed of AdhiSAEshan with his expanded hood in the southern town of thirukkudandhai which is full of opulence and where brAhmaNas are worshipping you, reciting vEdhic scriptures. I surrender to your twin divine feet in order to get rid of the difficulties in this materialistic world). Even after this SaraNAgathi, since his desire was not fulfilled.  thirumangai AzhwAr started to explore the reason for the futility of his SaraNAgathi. parama purushan SrIman nArAyaNan is not someone who does not know the situation which thirumangai AzhwAr is confronted with. He is not someone who does not have the power to reach the place where thirumangai AzhwAr is. He is not someone who is not wanted by thirumangai AzhwAr and so all these aforementioned reasons could not be valid. thirumangai AzhwAr had just then performed SaraNAgathi and so that would  mean that there is nothing that thirumangai AzhwAr needs to do more. Hence, that is also not a reason for the delay in showing himself. The reason for the delay on the part of SrIman nArAyaNan, is neither because of thirumangai AzhwAr’s efforts nor SrIman nArAyaNan’s lack of power and knowledge. The real reason is that SrIman nArAyaNan did not have in his heart, the desire to mingle with thirumangai AzhwAr at that point in time. Therefore, thirumangai AzhwAr decides that he is going to do whatever it takes even if it means to destroy his essential nature of *pAranthanthriyam* (total dependence on SrIman nArAyaNan). When emperumAn incarnated as krishNa and danced with pots, a pirAtti (lady) gets deeply involved with that. Not being able to attain him otherwise, she decides to engage with madal. thirumangai AzhwAr manifests his situation through the madal of that pirAtti, in this dhivya prabandham.
+
+What is “madal”? Just as the SrI rAmAyaNam SlOkam sundhara kANdam 16-5 says “*thulyaSeela vayOvruththAm* *thulyAbhijanalakshaNam* I *rAghavOrhathi vaidhEhIm thamsEyam asithEkshaNA* II ” (for sIthAppirAtti who had matching auspicious qualities, age, discipline, clan and beauty, SrI rAma is the most apt person. For SrI rAma too, only sIthAp pirAtti who has black eyes, is the most apt person) both *nAyaka* (male lead of a play or story) and *nAyaki* (female lead of the play or story) should be of matching age with the *nAyaka* being complete in having the (masculine) qualities of knowledge, pride, inquisitiveness and firmness and the *nAyaki* being complete having the (feminine) qualities of shyness, obedience, fear, paleness of skin in separation. The nAyaki goes to a garden with her friends to pluck flowers. The nAyaka also goes to the same garden for hunting. Due to the act of destiny, the nAyaki’s best friend is engaged in some other work, leaving the nAyaki alone at that point of time. nAyaka and nAyaki look at each other at first and that leads to their union. Since continued union between them, if not checked, would lead to their end ultimately, just like crop would be destroyed by excessive inundation, providence decided to separate them so that they could enjoy for a long time, with patience, in future. Their respective relatives too noticed changes in their forms subsequently, just as it is mentioned in thiruvAimozhi 9-8-5 pAsuram  “*punai izhaigaLaNivum Adaiyudayum pudhukkaNippum ninaiyum nIrmaiyadhanRu*” (even if we try to enjoy her greatness in the way that she is wearing her previously worn ornaments (with added beauty now), the beauty of her clothes and her freshness, it is beyond our thoughts). The relatives kept the two in their respective custody so that they could not meet. However, the separation increased their distress a hundred, thousand times more. At this juncture, the nAyaka or nAyaki, unable to get to attain the other, indulges in a daring act which is referred to as *madal*.
+
+The daring act is to destroy the beloved’s characteristics such *svarUpa* (basic nature), *rUpa* (physical beauty), *guNa* (qualities) and *vibhUthi* (wealth). The person draws a picture of his or her beloved, keeps staring incessantly at the picture without eating ghee and drinking milk. He or she does not take bath either nor decorates himself (or herself). He or she would sit on top of a horse made of palm leaves and pretend that he or she is travelling on the horse all over the place with disheveled hair. He or she would cry out saying “this person has estranged from me. He or she does not have any mercy towards me. He or she is a hard-hearted and cruel person. There is no limit to the harmful acts that he or she can indulge in”. Such an act, in which the person goes all over the streets, with those who hear such laments taking pity on him or her, is termed as engaging in *madal*. Isn’t the act of negating the innate nature, beauty, qualities and wealth of the beloved, equivalent to destroying that person?
+
+What is the purpose of this cruel act of engaging in madal?  The relatives of the two lovers could try to unite them. It is also possible that the king of that country could help in uniting the two. If the friends and relatives of the two give up on them, the two could unite and sustain each other, like a heap of weapons where each weapon sustains the other weapons. If none of the above happens, then there will be the pride that the nAyaka or nAyaki ended his or her life because he or she could not get his or her beloved.
+
+Just as nammAzhwAr had mentioned In his thiruvAimozhi 1-5 “vaLavEzh ulagil” decad, the AzhwArs are of the nature who would, thinking of their lowliness, say “If I go to such a great person (emperumAn), I would bring him lowly stature” and move away from him.  Given this nature of AzhwArs, could they be involved in engaging in madal which is a cruel act on emperumAn? They are not the ones who are going to destroy the qualities of SrIman nArAyaNan by engaging in madal till the end.  Just as namAzhwAr had threatened that he would engage in madal as said in his thiruVaimozhi 5-3-9 “*ANaiyen thOzhi ulagu thOru alarthURRi, Am kONaigaL seydhu kudhiriyAi madalUrdhumE*)” (Oh dear friend! We will certainly engage in madal, ridiculing emperumAn at every place, carrying out tough acts, as an uncontrollable girl) and in thiruvAimozhi 5-3-10 “*yAm madalUrndhum em AzhiyangaippirAnudai, thUmadal thaNNandhuzhAi malar koNdu sUduvOm*” (even if we have to engage in madal, we will do that and wear the garland of thuLasi which has sacred leaves and which is cool, offered to us by emperumAn who has the divine disc in his beautiful divine hand), this AzhwAr too threatens SrIman nArAyaNan that he would perform madal so that he would come to AzhwAr, as mentioned in siRiya thirumadal “*UrAdhozhiyEn nAn vArAr pUm peNNai madal*” (I will not stop from engaging in madal with the long, beautiful palm leaf) and in periya thirumadal *“ulagaRiya Urvan nAn manniya pUm peNNai madal*” (I will engage in madal with the great, beautiful palm leaf, with the entire world knowing about it) but did not fulfil the act of engaging in madal.
+
+The act of performing madal is similar to what SrI rAma had said in SrI rAmAyaNam yudhdha kANdam 21-22 “*chApamAnaya saumithrE! SarAmSchAshIvishOpamAn* I* sAgaram SOshayishyAmi*“. (“Hey lakshmaNa! Get me the bow and arrows which are venomous. I will dry up the ocean). SrI rAmA threatened the ocean \[just as thirumangai AzhwAr threatened emperumAn that he will engage in madal\]. AzhwArs think that if they indicate their steadfastness, SrIman nArAyaNan will come running to them. They are not the ones who will complete the task of performing a madal. The reason for their running away from SrIman nArAyaNan after thinking of their lowliness is because of the greatness of *bhagavath vishayam* (matters related to emperumAn). It is because they are unable to tolerate their separation from emperumAn after meditating on the greatness of his qualities and the significance of the entity \[emperumAn\] that they indulge in activities such as observing *nOnbu* (penance, religious austerities etc) and engaging in madal which are against their svarUpam (basic nature).
+
+Is the greatness of emperumAn the only reason for their attaining him and separating from him? When they look at the significance of emperumAn and think about their lowliness, they will separate themselves from emperumAn saying “We should not attain him”. When they keep thinking of his greatness, they will attempt to enjoy him, without thinking of their lowliness. When they are enjoying *ArAmudhan* (insatiable nectar) their lowliness will not appear to them. Hence they fall head over heels in enjoying him.
+
+Even then, why do AzhwArs not speak in their own nature \[as a male\] but speak in the nature of a pirAtti (consort of emperumAn)? Since the AthmA’s *svarUpa nirUpaka dharmas* (basic defining qualities) manifest themselves radiantly like the extraordinary qualities of women, especially the qualities of a *pathivrathA* (a female who is totally dedicated to her husband) such as (a) *ananyArhaSEshathvam* (the quality of not being subservient to anyone other than SrIman nArAyaNan (b) *ananyaSaraNathvam* (the quality of not surrendering to anyone other than SrIman nArAyaNan) and (c) *ananyabhOgyathvam* (the quality of not being an enjoyable object to anyone other than SrIman nArAyaNan) which the AthmA has towards emperumAn, since great people like AzhwArs can sustain themselves only if they are with emperumAN and cannot sustain themselves in separation from him, since during the moment of liberation \[from the material world\] their knowledge blossoms and matches that of emperumAn’s consorts, since these AzhwArs have been granted faultless knowledge and devotion even when they are in the materialistic world and are on an equal footing with the consorts of emperumAn, the AzhwArs speak in the nature of the consorts of emperumAn.
+
+Well known thamizh literature thirukkuRaL says *“kadalanna kAmaththarAgilum mAdhar madalUrAr maRRaiyAr mEl*” (even if their lust is as deep as the ocean, women will not engage in madal) and “*kadalanna kAmamuzhandhum madalErAp peNNir perundhakkadhil*” ( no birth is considered greater than that of those women who do not engage in madal even if they are troubled by lust). When it is clearly mentioned in such thamizh scriptures that it is the hallmark of women not to engage in madal, is it proper on the part of AzhwAr to assume the mood of a pirAtti and engage in madal?  If it happens that between men and women, only males have unabated love towards their beloved and that the women’s love towards their beloved is within limits, then what has been said in thamizh literature could be correct. However, in reality it does not seem to be the case as we see instances where the love towards their beloved is unabated for both men and women.  Thus, in line with samskrutham scriptures, which say that anyone can engage in madal if their love crosses boundaries, this pirAtti (AzhwAr in feminine mood) engages in madal.
+
+While it is natural for both men and women to have uninhibited and unconstrained love towards their beloved, why did in thamizh literature such as *tholkAppiyam* (earliest known thamizh literature, composed more than 5000 years ago) thamizhas draw a line against madal? We do not know the reason for this restriction, just as we do not know the reason for a king’s order restraining manifestation of one’s desire. Since this AzhwAr himself has said in periya thirumadal *“mAnOkkin anna nadaiyAr alarEsa Adavar mEl, mannu madalUrAr enbadhOr vAsagamum thennuraiyil kEttaRivadhuNdu, adhanai nAm theLiyOm mannum vadaneRiyE vENdinOm”* (we have heard in thamizh scriptures that women, with the look of a doe and the gait of a swan, will not engage in madal over their beloved, as they would be abused; we not consider that to be apt; we would follow the method prescribed in the great samskrutham scriptures) we should consider that restriction imposed by thamizhas on women expressing their love has been done without knowing the nature of love (that it is unabated). 
+
+These AzhwArs who have been blessed by SrIman nArAyaNan with knowledge and devotion (towards emperumAn) without any trace of ignorance will not follow the path of lust, if they have such knowledge. How is it that they are following lust which has been proscribed by the wise people? It is not the *prAkruthakAmam* (lust as seen in this materialistic world) that they preach in their prabandhams. It is rather the devotion towards bhagavAn as prescribed in upanishadhs such as bhruhadhAraNya upanishadh 4-4-5 “*AthmA vA arE dhashtavya: SrOthravyO manthavyO nidhidhyAsithavya:* (the supreme entity who is apt to be listened about and thought about, is the one who is to be meditated upon and is verily the one who is to be seen) which is referred to as lust here.
+
+To the relatives of parakAla nAyaki (thirumangai AzvhAr in feminine mood) who tell her “The act of performing madal does not suit your feminine character that is made of total dependence towards SrIman nArAyaNan. Nor does it complement his supreme masculine qualities. What is apt for your feminine character is to wait for him to come on his own” parakAla nAyaki replies “I lost out my heart by getting engaged with the activities of that supreme entity which are attractive towards the heart. I had even remained steadfast saying ‘Let him come on his own. I will not engage in prohibited activities such as madal which will bring disrepute to his auspicious qualities’. Even then, he is not coming. I am unable to sustain myself in separation. Unless I engage in madal and attain him, I cannot sustain my life”. madal is stating one’s resolve like this. 
+
+Instead of actually performing a madal, why should she express her resolve in performing the madal and procrastinate thereby?  It is because parakAla nAyaki has to (a) list out the reasons for engaging in madal, (b) make her relatives to agree to her action, (c) ensure that she does not destroy him who has great, auspicious qualities in a hurry and (d) allow time for him to come.
+
+We will see the first part of this prabandham in the next article.
+
+adiyen santhAna rAmAnuja dhAsan
+</details>
 
 ## ०१ कारार् वरैक्कॊङै
 

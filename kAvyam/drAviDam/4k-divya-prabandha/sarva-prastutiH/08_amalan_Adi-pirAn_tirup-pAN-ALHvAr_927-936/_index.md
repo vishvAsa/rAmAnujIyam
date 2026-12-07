@@ -2,7 +2,6 @@
 title = "+०८ अमलन् आदिपिरान्-तिरुप्पाणाऴ्वार् ९२७-९३६"
 
 +++
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>शठकोपः (En) - अवतारिका</summary>
@@ -571,6 +570,271 @@ Free from any of the things that exist in the other Vedāntic[^438] works,—lik
 [^439]: ER
 
 itil mutal-paṭṭa mūṉṟu pāṭṭukku mutal-āṉa akṣaraṅkaḷ, mūlam-ākiya “oṟṟai eḻutt”iṉ mutal naṭu iṟuti-y-āṉavai.
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम्</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+mudhalAyiram*  *
+
+SrI maNavAla mAmunigaL beautifully reveals the greatness of amalanAdhipirAn in the tenth pAsuram of upadhEsa raththina mAlai:
+
+*kArththigaiyil rOhiNi nAL kANmininRu kAsiyinIr  
+vAyththa pugazhp pANar vandhu udhippAl – AththiyargaL  
+anbudanE thAn amalan AdhipirAn kaRRadhaR pin  
+nangudanE koNdAdum nAL*
+
+Oh people of the world! Behold, today is the great day of *rOhiNi* (star) in the (thamizh) month of *kArththigai*. This is the day that thiruppANAzhwAr, who has greatness fitting on him well, incarnated. Those who believe in vEdhas and respect them, learnt the prabandham *amalanAdhipirAn* composed by this AzhwAr. After learning, they found that this prabandham, in just ten pAsurams, explains beautifully the essence of vEdhas, *sadhA paSyanthi* (always looking at emperumAn), and they much celebrate this day.
+
+thiruppANAzhwAr showed in the ten pAsurams which he mercifully composed that the divine form of periya perumAL \[SrI ranganAthan reclining at the divine abode of SrIrangam\] is the only matter for his enjoyment. The *archaka* \[temple purOhitha, priest\] at SrIrangam temple, *lOkasArangamunivar* indulged in an offence with AzhwAr, due to which periya perumAL ordered the *archaka* to bring AzhwAr to him. The *archaka* immediately went to thiruppANAzhwAr and prayed to him to accompany him to the temple. But AzhwAr refused saying that he is not qualified to keep his divine feet on SrIrangam. Hence, lOkasAranga munivar carried AzhwAr on his shoulders. In this way, AzhwAr earned the distinguished name of *munivAhanar*. Legend has it that AzhwAr started composing the pAsurams from the time he entered the temple and  when he reached the presence of periya perumAL, he sang the tenth pAsuram and attained the divine feet of periya perumAL.
+
+Our pUrvAchAryas have shown two different types of connection among the pAsurams in this prabandham. The first is the way AzhwAr enjoyed the limbs of periya perumAL gradually, the way periya perumAL manifested them to him. The second is the listing of benefits that periya perumAL showered. It will be appropriate to enjoy these pAsurams, keeping these connections in mind.
+
+The simple explanation for these pAsurams is being written with the help of the commentaries written by our pUrvAchAryas.
+
+**thaniyans**
+
+*ApAdha chUdam anubhUya harIm SayAnam  
+madhyE kavEra dhuhithur mudhithAntharAthmA  
+adhrashtruthAm nayanayOr vishayAntharANAm  
+yO niSchikAya manavai munivAhanam tham*
+
+I worship thiruppANAzhwAr who was blissful experiencing periya perumAL from divine feet to divine crown, who affirmed that he will not engage with any matter other than periya perumAL and who was in brought by *lOkasArangamunivar*.
+
+*kAttavE kaNda pAdha kamalam nallAdai undhi  
+thEttarum udhara bandham thirumArbu kaNdam sevvAy  
+vAttamil kaNgaL mEni muniyERith thani pugundhu  
+pAttinAl kaNdu vAzhum pANar thAL paravinOmE*
+
+We celebrated thiruppANAzhwAr who was brought in by *lOkasAranga munivar*, who entered the sannidhi of periya perumAL alone, who saw the divine feet, beautiful dress, divine navel, very sweet divine stomach, divine chest, divine neck, divine reddish mouth, divine eyes which were like just-then blossomed lotus, divine form as manifested by periya perumAL and who considered praising periya perumAL as the purpose of his living.
+
+\*\*\*\*\*\*\*\*\*\*
+
+First pAsuram. AzhwAr celebrates experiencing the divine feet of periya perumAL as manifested by him.
+
+AzhwAr enjoys the auspicious quality of purity of periya perumAL, who made him his servitor without any expectation and who made him as a servitor for his devotees too.
+
+*amalan AdhipirAn adiyArkku ennai Atpaduththa  
+vimalan viNNavar kOn viraiyAr pozhil vEngadavan  
+nimalan ninmalan nIdhi vAnavan nIL madhiL arangaththu ammAn thiruk  
+kamala pAdham vandhu en kaNNin uLLana okkinradhE*
+
+Oh swAmy \[lord\] who is reclining in thiruvarangam which is surrounded by long protective walls! You are most pure, without expecting anything from me; you are having the purity to make me a servitor not only for you, but for your followers too; you are the lord of nithyasUris \[permanent residents of SrIvaikuNtam\];  you are residing permanently in thiruvEngadam which is surrounded by fragrant gardens; you have the purity by making your followers approach you easily; you have the purity which does not look at the faults of your followers; you are ruling *paramapadham* \[SrIvaikuNtam\] where the rule of lord-servitor is never broken. Your divine feet have entered my eyes on their own.
+
+Second pAsuram. AzhwAr enjoys the *thiruppIthAmbaram* (the divine, yellow coloured vestment). Just as a boat will be gently pushed by the waves in an ocean, AzhwAr is being pushed from one limb to the next, in emperumAn’s divine form.
+
+When queried as to whether emperumAn has manifested his causeless mercy anywhere, AzhwAr shows the narration of thrivikrama and enjoys it.
+
+*uvandha uLLaththanAy ulagam aLandhu aNdam uRa  
+nivandha nIL mudiyan anRu nErndha nisAsararaik  
+kavarndha vengaNaik kAguththan kadiyAr pozhil arangaththu ammAn araich  
+chivandha Adaiyin mEl senRadhAm ena sindhanaiyE*
+
+emperumAn’s divine crown during the time when he blissfully measured the divine worlds, extended up to the upper limit of this egg-shaped universe. SrI rAma, who destroyed the inimical demons with his cruel arrows, is reclining as periya perumAL in SrIrangam, which has fragrant gardens. My thoughts centred on the divine vestment which is adorning his divine waist.
+
+Third pAsuram. In this, AzhwAr enjoys the divine lotus-like navel. After siring brahmA, that divine navel became more beautiful, he says.
+
+thrivikrama, whom he enjoyed in the previous pAsuram, now manifests as thiruvEngadamudaiyAn and he says that periya perumAL and thiruvEngadamudaiyAn are the two divine forms of the same emperumAn.
+
+*mandhi pAy vada vEngada mAmalai vAnavargaL  
+sandhi seyya ninRAn arangaththu aravin aNaiyAn  
+andhi pOl niRaththAdaiyum adhan mEl ayanaip padaiththadOr ezhil  
+undhi mEladhanRO adiyEn uLLaththu innuyirE*
+
+emperumAn stands at thiruvEngada hill, in the northern direction of thamizh dhEsam, where monkeys jump around playfully and where nithyasUris come and worship him as SrInivAsan. He is lying on the sweet mattress of thiruvanandhAzhwAn (AdhiSEshan) at SrIrangam. Hasn’t my AthmA, which is in my heart, settled on that periya perumAL’s divine vestment, which looks like the reddish sky, and on the divine navel which is located above that vestment, which looks more beautiful having sired brahmA?
+
+Fourth pAsuram. AzhwAr enjoys the divine stomach of emperumAn which is conjoined with the divine navel. While the divine navel sired only brahmA, the divine stomach says “Haven’t I kept the entire world inside me!”
+
+Wouldn’t emperumAn remove one’s ego and possessiveness before accepting him? AzhwAr says that just as emperumAn demolished the protective walls surrounding lankA, he would remove his enemies too.
+
+*chadhura mAmadhiL sUzh ilangaikku iRaivan thalai paththu  
+udhira Otti Or vem kaNai uyththavan Odha vaNNan  
+madhurA mAvaNdu pAda mAmayil Adu arangaththammAn thiru vayiRRu  
+udhara bandham en uLLaththuL ninRu ulAginRadhE*
+
+periya perumAL is reclining as the Lord in SrIrangam which has beetles humming sweet tones and great peacocks dancing. Such periya perumAL had driven away from the battlefield, rAvaNa, who was the king of lankA, which is surrounded by four different types of protective layers. emperumAn, who has the complexion of ocean, later severed the ten heads of rAvaNa with a cruel arrow.  *udharabandham*, the divine ornament which is decorating the divine stomach of that periya perumAL, is firmly established in my heart and is roaming around.
+
+Firth pAsuram. In this, AzhwAr enjoys the divine chest of periya perumAL. emperumAn’s divine chest which has *SrIvathsa* and *kausthuba* identities which represent the sentient and insentient entities, is more valuable than that (divine stomach) which contains the worlds within it during deluge. It is also the residing place for periya pirAtti who is the identity for perumAL. AzhwAr enjoys that divine chest as it invites him to see its beauty.
+
+Even after ego and possessiveness are destroyed, wouldn’t *pApA* and *puNya* (vices and virtues respectively) not follow a sentient entity? AzhwAr says that emperumAn will get rid of them, too.
+
+*bAram Aya pazhavinai paRRu aRuththu ennaiththan  
+vAramAkki vaiththAn vaiththadhanRi ennuL pugundhAn  
+kOra mA thavam seydhanan kol aRiyEn arangaththu ammAn thiru  
+Ara mArvu adhu anRO adiyEnai AtkoNdadhE*
+
+periya perumAL severed the connection with deeds which were like a huge load, which were following me from time immemorial and he made me to be affectionate towards him. Not stopping with that, he entered my heart. I do not know what a huge penance I would have performed in my previous births to get this fortune. The divine chest of periya perumAL, who is the lord of SrIrangam and who has *thiru* (SrI mahAlakshmi) and divine chains, enslaved me, his servitor.
+
+Sixth pAsuram. AzhwAr enjoys emperumAn’s divine neck in this pAsuram. \[The neck told AzhwAr\] While pirAtti and sentient as well as insentient entities may reside on the chest, during the time of danger (deluge), it is I who swallows the worlds and protects them. Hearing these words of the divine neck, AzhwAr enjoys it.
+
+Has emperumAn removed the sins of anyone like this? AzhwAr reminisces on the way emperumAn removed the curse of rudhra when brahmA cursed him and the curse of *chandhra* (moon) when he was losing his brightness.
+
+*thuNda veN piRaiyan thuyar thIrththavan anjiRaiya  
+vaNdu vAzh pozhil sUzh aranga nagar mEya appan  
+aNdaraNda bagiraNdaththu oru mAnilam ezhumAl varai muRRum  
+uNda kaNdam kaNdIr adiyEnai uyyakkoNdadhE*
+
+emperumAn removed the sorrow of rudhra who has *chandhra,* who is in the form of crescent on his head. Alternatively, emperumAn removed the sorrow of crescent shaped moon. He is periya perumAL who is the swAmy (master) who is fitting well inside SrIrangam which is surrounded by gardens having beetles with beautiful wings. AzhwAr says that the divine neck of that periya perumAL, which swallowed those who reside in the egg-shaped universe, the universes, the coverings which are outside the universes, the unique earth and all other entities, uplifted him.
+
+Seventh pAsuram. AzhwAr enjoys emperumAn’s divine mouth and divine lips. The divine mouth says “Though the divine neck swallows, only I initially take in the worlds and only I tell comforting words such as *mA Sucha*: (do not worry)” Hearing this, AzhwAr enjoys them.
+
+rudhra et al are dhEvathas (celestial entities), hence emperumAn protected them. But will he protect you? AzhwAr responds, saying that emperumAn will protect him, who desires only emperumAn, more than the celestial entities who desire other benefits.
+
+*kaiyin Ar suri sangu anal Azhiyar nIL varai pOl  
+meyyanAr thuLaba viraiyAr kamazh nIL mudi em  
+ayyanAr aNi aranganAr aravin aNaimisai mEya mAyanAr  
+seyya vAy ayyO ennaich chindhai kavarndhadhuvE*
+
+periya perumAL has the divine conch which is curled, the divine disc which emits fire, divine form which is like a huge mountain and long divine crown, which is  fragrant with the divine thuLasi. He is my swAmy (lord), reclining on the sweet bed of thirvandhAzhwAn (AdhiSEshan) in the beautiful SrIrangam, and has amazing activities. Such emperumAn’s reddish, divine mouth attracted me.
+
+Eighth pAsuram.  AzhwAr enjoys the divine eyes of emperumAn in this pAsuram. Though the mouth may say anything, it is only the eyes which manifest *vAthsalyam* (motherly forbearance) and which point out the supreme being to us. Thus, AzhwAr enjoys those divine eyes.
+
+In the fourth and fifth pAsurams it was shown that ego, possessiveness and past deeds were removed. Even if these are removed, if *avidhyA* (ignorance) is still present in a person, wouldn’t these ego, possessiveness etc return? AzhwAr says that just as emperumAn destroyed the demon *hiraNya kashyapu* who manifests *thamO guNa* (quality which displays ignorance and laziness) which is the representative of *avidhyA*, he would remove our *thamO guNa* too.
+
+*pariyan Agi vandha avuNan udal kINda amararkku  
+ariya Adhip pirAn arangaththu amalan mugaththuk  
+kariyavAgip pudai parandhu miLirndhu sevvariyOdi nINda ap  
+periya Aya kaNgaL ennaip pEdhaimai seydhanavE*
+
+emperumAn tore apart the demon *hiraNya kashyap* who came with a huge form; he is not easily approachable even for celestial deities such as brahmA; he is the causative entity for all, who carries out benefits for all and reclines at SrIrangam. The long, great divine eyes of such emperumAn, which are with black complexion on the divine face of emperumAn, which are expansive, which are splendorous with reddish lines, made me bewildered.
+
+Ninth pAsuram. In this, AzhwAr enjoys the entire divine form of emperumAn. AzhwAr enjoys emperumAn’s *agadithagatanA* quality (ability to bind together features or entities which cannot be bound together). *thamO guNa* could be got rid of, only when one has knowledge about *vEdhAntham* \[the end part of vEdhas, also referred to as Upanishads\]. But AzhwAr was born in a clan which is not qualified to read vEdhas. When this query was raised, AzhwAr responds saying “Just as emperumAn swallowed all the worlds and slept on a tender banyan leaf, displaying a quality which we cannot even think of, he would remove my *thamO guNa* too”.
+
+*Ala mAmaraththin ilai mEl oru pAlaganAy  
+gyAlam Ezhum uNdAn arangaththu aravain aNaiyAn  
+kOla mA maNi Aramum muththuth thAmamum mudivu illadhu Or ezhil  
+neela mEni aiyO nIRai koNdadhu en nenjinaiyE*
+
+One who ate up all the worlds and slept on a tender leaf of the huge banyan tree is reclining on the sweet mattress of thiruvandhAzhwAn (AdhiSEshan) at SrIrangam. The black divine form of that periya perumAL, which is without any comparison, which is adorned with many ornaments such as a chain made of great gem stones, chain of pearls etc attracted my heart’s modesty. Alas! What can I do for this!
+
+Tenth pAsuram. In the end, AzhwAr saw kaNNan emperumAn in periya perumAL’s form, and saying that he is not keen on seeing anything else, attains the divine feet of that emperumAn and reaches SrIvaikuNtam.
+
+*koNdal vaNNanaik kOvalanAy veNNey  
+uNda vAyan en uLLam kavarndhAnai  
+aNdar kOn aNi arangan en amudhinaik  
+kaNda kaNgaL maRRonRinaik kANAvE*
+
+One who has the complexion and qualities of cloud, one who was born in the clan of cow-herds and has a divine mouth which stole and ate butter, one who attracted my mind and who is the leader of nithyasUris, is lying at SrIrangam. My eyes, which have seen that insatiable emperumAn, will not see anything else hereafter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदलायिरम्
+
+श्री मणवाळ मामुऩिगळ् अमलऩादिबिराऩिऩ् पॆरुमैयै उबदेस रत्तिऩ मालै १०आम् पासुरत्तिल् अऴगाग वॆळियिडुगिऱार्।
+
+*कार्त्तिगैयिल् रोगिणि नाळ् काण्मिऩ् इऩ्ऱु कासिऩियीर्  
+वाय्त्त पुगऴ्प् पाणर् वन्दुदिप्पाल्* *– आत्तियर्गळ्  
+अऩ्बुडऩे ताऩ् अमलऩादिबिराऩ् कऱ्ऱदऱ्पिऩ्  
+नऩ्गुडऩे कॊण्डाडुम् नाळ्*
+
+उलगत्तवर्गळे! पारुङ्गळ्, इऩ्ऱु कार्त्तिगैयिल् रोहिणि नऩ्ऩाळ्। इऩ्ऱैय तिऩमे पॊरुन्दिय पुगऴै उडैय तिरुप्पाणाऴ्वार् अवदरित्तदाल्, वेदत्तै मदिक्कुम् आस्तिगर्गळ् इव्वाऴ्वार् अरुळिय अमलऩादिबिराऩैक् कऱ्ऱदऱ्पिऩ्, अदु वेदत्तिऩ् सारमाऩ विषयमाऩ सदा पच्यन्दि (ऎम्बॆरुमाऩैये ऎप्पॊऴुदुम् कण्डु कॊण्डिरुप्पदै) ऎऩ्ऱ विषयत्तै पत्ते पासुरङ्गळिल् अऴगाग विळक्कुवदै उणर्न्दु, अवर्गळाल् मिगवुम् कॊण्डाडप्पडुम् नाळ्।
+
+पत्ते पासुरङ्गळै अरुळिच्चॆय्दु पॆरिय पॆरुमाळुडैय तिरुमेऩि ऒऩ्ऱे तम् अऩुबवत्तुक्कु विषयम् ऎऩ्ऱु काट्टिक्कॊडुत्तवर् तिरुप्पाणाऴ्वार्। लोग सारङ्ग मुऩिवर् आऴ्वारिडम् अबसारप्पड, पॆरिय पॆरुमाळ् तऩ् प्रिय पक्तराऩ आऴ्वारै अऴैत्तु वरुम्बडि अन्द लोग सारङ्ग मुऩिवरुक्के आणैयिड, अवरुम् उडऩे आऴ्वारिडम् सॆऩ्ऱु प्रार्त्तिक्क, आऴ्वार् तिरुवरङ्गत्तिल् तऩ् तिरुवडिगळै वैक्कुम् तगुदि तऩक्किल्लै ऎऩ्ऱु सॊल्ल, अदऩाले आऴ्वारैत् तोळिल् ऎऴुन्दरुळप्पण्णिक्कॊण्डु वन्दार्। अदऩाले मुऩिवाहऩर् ऎऩ्ऱ सिऱप्पुत् तिरुनामत्तैयुम् पॆऱ्ऱार्। अन्द समयत्तिल् पाडत् तॊडङ्गि, पॆरिय पॆरुमाळ् तिरुमुऩ्बे वन्दु, पत्ताम् पासुरत्तै अरुळिच्चॆय्दु, पॆरिय पॆरुमाळ् तिरुवडियै अडैन्दार् ऎऩ्बदु सरित्रम्।
+
+इदिल् उळ्ळ पासुरङ्गळुक्कु इरण्डु विदमाऩ तॊडर्बुगळै आसार्यर्गळ् काट्टियुळ्ळऩर्। मुदल् तॊडर्बु – आऴ्वार् ऎप्पडि ऎम्बॆरुमाऩिऩ् अवयवङ्गळै पडिप्पडियाग अवऩ् काट्टिक्कॊडुत्तबडि अऩुबविक्किऱार् ऎऩ्बदु। इरण्डाम् तॊडर्बु, ऎम्बॆरुमाऩ् सॆय्द उबगार परम्बरैगळ् ऎऩ्ऩ ऎऩ्बदु। इव्विरण्डु तॊडर्बुगळैयुम् कॊण्डु अऩुबविप्पदु मिगवुम् पॊरुत्तमाग इरुक्कुम्।
+
+पूर्वासार्यर्गळिऩ् व्याक्याऩङ्गळैत् तुणैयागक् कॊण्डु इन्द प्रबन्दत्तिऩ् ऎळिय विळक्कवुरै  ऎऴुदप्पडुगिऱदु।
+
+\*\*\*\*\*
+
+**तऩियऩ्गळ्**
+
+*आबाद सूडम् अऩुबूय हरिम् सयानम्  
+मत्ये कवेरदु हिदुर् मुदिदान्दरात्मा* *\|  
+अत्रष्ट्रुदाम् नयनयोर् विषयान्दराणाम्  
+यो निच्चिगाय मऩवै मुनिवाहनम् तम्* *\|\|*
+
+वडदिरुक्कावेरि मऱ्ऱुम् तॆऩ्दिरुक्कावेरि आगिय इरण्डुक्कुम् नडुवे सयऩित्तुक्कॊण्डिरुक्कुम् हरियाऩ पॆरिय पॆरुमाळैत् तिरुवडि तॊडक्कमाग तिरुमुडि ईऱाग अऩुबवित्तु मगिऴ्न्द उळ्ळत्तै उडैयवरुम्, अन्दप् पॆरिय पॆरुमाळैत् तविर मऱ्ऱ विषयङ्गळैक् काणमाट्टेऩ् ऎऩ्ऱु अऱुदियिट्टवरुम्,  लोग सारङ्ग मुऩिवराले ऎऴुन्दरुळप्पण्णिक्कॊण्डु वरप्पट्टवरुमाऩ तिरुप्पाणाऴ्वारै नाऩ् वणङ्गुगिऱेऩ्।
+
+*काट्टवे कण्ड पाद कमलम् नल्लाडै उन्दि* *\*  
+तेट्टरुम् उत्तर पन्दम् तिरुमार्बु कण्डम् सॆव्वाय्* *\*  
+वाट्टमिल् कण्गळ् मेऩि मुऩियेऱित् तऩि पुगुन्दु* *\*  
+पाट्टिऩाल् कण्डु वाऴुम् पाणर् ताळ् परविऩोमे*
+
+लोग सारङ्ग मुऩिवराले ऎऴुन्दरुळप्पण्णिक्कॊण्डु वरप्पट्टु, पॆरिय पॆरुमाळ् सन्निदियिल् तऩिये पुगुन्दवरुम्, पॆरिय पॆरुमाळ् काट्टिक् कॊडुत्त तिरुवडित् तामरैगळ्, अऴगिय आडै, तिरुनाबि, मिगवुम् इऩियदाऩ तिरुवयिऱु, तिरुमार्वु, कऴुत्तु, सिवन्द वाय्, अप्पोदलर्न्द तामरै पोऩ्ऱ कण्गळ्, तिरुमेऩि आगियवऱ्ऱैक् कण्डवरुम्, ऎम्बॆरुमाऩैप् पाडुवदे वाऴ्च्चियागक् कॊण्डिरुन्दवरुमाऩ तिरुप्पाणाऴ्वार् तिरुवडिगळैक् कॊण्डाडिऩोम्।
+
+\*\*\*\*\*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मुदलायिरम्
+
+  
+श्री मणवाळ मामुनिगळु अमलनादिपिरान्‍न श्रेष्ठतॆयन्नु उपदेश रत्नमालॆय 10ने पासुरदल्लि तिळिसिद्दारॆ.  
+  
+**कार्त्तिगॆयिल् रोगिणिनाळ् काण्मि निन्‍ऱु काशिनियीर्  
+वाय्‍त्त पुगऴ् प्पाणर् वंदु उदिप्पाल् – आत्तियर्गळ्  
+अन्बुडने तान् अमलनादि पिरान् कऱ्ऱदर् पिन्  
+नन्गुडने कॊंडाडुं नाळ् ॥**  
+  
+ओह्! जगत्तिनल्लि हुट्टिद जनगळे! ईवत्तु कार्त्तिगै मासद रोहिणि नक्षत्रद श्रेष्ठवाद दिन. ई शुभ दिनदंदु तिरुप्पाणाळ्वार् श्रेष्ठतॆयन्नु हॊंदि अवतारवित्तिदरु. यारु वेदगळन्नु गौरविसुत्तारो, अवरु ई आऴ्वार् रचिसिद ‘अमलनादिपिरान्’ प्रबंधवन्नु तप्पदे कलियुत्तारॆ. कलित नंतर , हत्तु पासुरगळन्नु ऒळगॊंड ई प्रबंधवु वेदगळ सारवन्नु अद्भुतवागि विवरिसिदॆ ऎंदु तिळिदुकॊळ्ळुत्तारॆ. मत्तु ई दिनवन्नु कॊंडाडुत्तारॆ. सदा पश्शांति – ऎंपॆरुमानरन्ने यावागलू नोडुत्तिरुवुदु इल्लि प्रामुख्यतॆयन्नु हॊंदिदॆ.  
+तिरुप्पाणाऴ्वारवरु ,ई हत्तु पासुरदल्लि पॆरिय पॆरुमाळ् आद श्री रंगनाथरु श्रीरंगदल्लि मलगिरुव स्थितियल्लिरुवुदु केवल अवर आनंदक्कागि ऎंदु तिळिसिद्दारॆ.  
+श्रीरंगद गुडियल्लि अर्चकरागिद्द लोकसारंगमुनिगळिगॆ ,आऴ्वारिगॆ भिन्नाभिप्राय बंदित्तु. आद्दरिंद तानु गुडियॊळगॆ कालन्नु इडुवुदिल्लवॆंदु आऴ्वार् तीर्मानिसिद्दरु. इदरिंदागि पॆरिय पॆरुमाळ् अर्चकरिगॆ आऴ्वाररन्नु करॆतरलु आज्ञापिसिदरु . अर्चकरु तक्षणवे हॊरटु तिरुप्पाणाऴ्वाररन्नु कूडले तन्नॊडनॆ गुडिगॆ बरबेकॆंदु कोरिदरु. आदरॆ आऴ्वाररु तानु तन्न कालुगळन्नु गुडियॊळगॆ इडुवुदक्कॆ योग्यवागिल्ल ऎंदु हेळिदाग, लोकसारंगमुनिगळाद अर्चकरु आऴ्वाररन्नु तम्म भुजगळ मेलॆ हॊत्तुकॊंडु हॊरटरु. ई रीतियागि आऴ्वाररिगॆ ‘मुनिवाहन’ ऎंदू हॆसरु बंदितु.  
+चरित्रॆय प्रकार , आऴ्वाररु गुडियॊळगॆ प्रवेशिसुत्तिद्दंतॆ पासुरगळन्नु रचिसि हाडिदरु. मत्तु पॆरिय पॆरुमाळरन्नु नोडुत्तिद्दंतॆ हत्तनॆय पासुरवन्नु हाडि . पॆरिय पॆरुमाळिन दिव्य पादवन्नु सेरिदरु.  
+नम्म पूर्वाचर्‍यरु ऎरडु विधद संबंधवन्नु ई पासुरगळल्लि तोरिसिद्दारॆ. मॊदलनॆयदु , पॆरुमाळ् तन्नन्नु तानु आऴ्वाररिगॆ तोरिसुत्तिद्दंतॆ आऴ्वाररु ऒंदॊंदु अंगवागि पॆरिय पॆरुमाळन्नु आनंदिसिद्दु. ऎरडनॆयदु, लाभगळ पट्टियन्ने पॆरिय पॆरुमाळ् नम्म मेलॆ हरिसिद्दु. ई ऎरडु रीतिय संबंधगळन्नु मनस्सिनल्लि इट्टुकॊंडु पासुरगळन्नु आनंदिसुवुदे ई प्रबंधक्कॆ सूक्तवादुदु.  
+ई सुलभ सरळ विवरणॆयन्नु नम्म पूर्वाचार्‍यर व्याख्यानद सहायदिंद माडलागिदॆ.  
+  
+**तनियन् – 1  
+  
+आपादचूडमनुभूय हरिंशयानम्  
+मध्यॆ कवेर दुहितुर्मुदितान्तरात्म।  
+अद्रष्टृतां नयनयोर्विषयांतराणाम्  
+यो निश्चिकाय मनवै मुनिवाहनन्तम्॥  **
+  
+महापूर्णरु (पॆरिय नंबिगळु) ई तनियन् नन्नु बरॆदिरुत्तारॆ. तिरुप्पाणाळ्वार् बग्गॆ आळवागि आलोचिसोण. अवरन्नु लोकसारंग मुनि ऎंब अर्चकरु श्रीरंगनाथर आज्ञॆय मेरॆगॆ तम्म भुजद मेलॆ हॊत्तु गुडिगॆ बंदिरुत्तारॆ. आग कावेरिय ऎरडु तॊरॆय नडुवॆ तिरुप्पाणाळ्वाररु मलगिरुव शेषशयननाद श्रीरंगनाथरन्नु आपादचूडवागि (पादगळिंद तलॆयवरॆगॆ) नोडिदाग, बेरॆ एनन्नू ई कण्गळु नोडबारदॆंदु तीर्मानिसिदरु.  
+  
+**तनियन् – 2  
+  
+काट्टवे कण्ड पाद कमलम् नल्लाडैयुन्दि  
+तेट्टरुम् उदरबन्दम् तिरुमार्बु कण्डम् शॆव्वाय्  
+वाट्टमिल् कण्‍गळ्‍मेनि मुनियेऱित्तनिपुगुन्दु  
+पाट्टिनाल् कण्डुवाऴुम् पाणर्‌ताळ् परविनोमे॥**  
+  
+तिरुप्पानाळ्वारवरु लोकसारंगर भुजद मेलॆ कुळितु गुडियन्नु प्रवेशिसिदाग, श्री रंगनाथरन्नु, अवरे तोरिसिदहागॆ अंग अंगवागि नोडिदरु. मॊदलु पादकमलगळु, रेष्मॆ वस्त्रगळु, हॊक्कुळु, सॊंटक्कॆ कट्टिद डाबु, पवित्रवाद वक्षस्थलगळु, कुत्तिगॆ , कॆंपाद तुटिगळु, नंतर कॊनॆयल्लि ऎंदिगू कुंदद कॆंदावरॆयंतह कण्णुगळन्नु नोडुत्तारॆ. नावु अंतह तिरुप्पाणाऴ्वार्‌र बग्गॆ हॊगळि हाडोण ऎंदु तिरुमलै नंबिगळु (श्री शैल पूर्णरु) तनियन् हाडिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+मुदलायिरमु*  *
+
+श्री मणवाळ मामुणुलु तम उपदेशरत्तिन माल 10व पाशुरमुलो अमलनादिपिरान् यॊक्क वैभवमुनु अद्भुतंगा वॆल्लडिंचारु.
+
+कार्तिगैयिल् रोहिणि नाळ् काण्मिन् इन्ऱु काशिनियीर्!  
+वाय् त्त पुगळ् पाणर् वन्दुदिप्पाल्! आत्तियर् गळ्  
+अन्बुडनेदान् अमलनादिपिरान् कत्त दऱ्पिन्!  
+नन्गुडने कॊण्डाडुम् नाळ्!!
+
+ओ! प्रपंच जनुलारा! वीक्षिंचंडि, ई रोजु कार्तीक मासमुन रोहिणी नक्षत्रमु, तिरुप्पाणाळ्वार् अवतरिंचिन शुभदिनमु. वेदमुलनु नम्मि गौरविंचिन वारु ई आळ्वार् पाडिन अमलनादिपिरान् प्रबंधान्नि अभ्यसिंचिरि. अभ्यसिंचिन पिदप ई प्रबंदमु पदि पासुरमुललो वेदार्थमुलु अंदमुगा विवरिंचि उन्नायनि, सदा पश्यंति (ऎल्लप्पुडु ऎम्पॆरुमान् नु चूस्तू) अनि वारु ई दिनमुनु वारु कीर्तिंचिरि.
+
+तिरुप्पाणाळ्वार् तामु कृप चेसिन पदि पाशुरमुल द्वारा, पॆरिय पॆरुमाळ् (श्री रंगमुलो शयनिंचि उन्न श्री रंगनाथुडु) यॊक्क दिव्य तिरुमेनिये तामु अनुभविंच गलिगे विषयमनि पेर्कॊन्नारु . श्री रंग आलय पुरोहितुलैन लोकसारंगमुनि,  तिरुप्पाणाळ्वार्ल विषयं लो ऒक अपचारमु चेसारु. आ कारणमुगा अळ्वार् नि तीसुकुरम्मनि पॆरिय पॆरुमाळ् आ अर्चकुडिनि आदेशिस्तारु. लोकसारंगमुनि वॆंटने तिरुप्पान् आळ्वार् वद्दकु वॆळ्लि तनतो पाटु आलयानिकि रम्मनि प्रार्थिस्तारु. कानी, आळ्वार् तानु श्री रंगमुलो अडुगु पॆट्टडानिकि अर्हुलु कारनि, तानु रालेरनि निराकरिस्तारु.  अप्पुडु लोकसारंगमुनिवरुलु आळ्वारि नि तन भुजालपै ऎत्तुकॊनि तीसुकु वॆळतारु. ई विधमुगा ‘मुनिवाहनुलु’ अने विशिष्टमैन तिरुनामान्नि आळ्वार् संपादिंचुकुन्नारु. वारु आलयमुलो प्रवेशिंचिन क्षणं नुंडि  प्रारंभिंचि पॆरिय पॆरुमाळ् समक्षममुलोकि वेंचेसे  वरकु पाशुरमुलु पाडारनि, पदव पाशुरमु पाडिन तरुवात वारु परमपदान्नि अधीष्ठिंचारनि मनुकु चरित्र चॆबुतुंदि.
+
+मन पूर्वाचार्युलु ई प्रबंधमु यॊक्क पाशुरमुल मध्य संबंधमुनु रॆंडु भिन्नमैन रितुललो व्यक्तपरचारु. पॆरिय पॆरुमाळ् तम अवयवालनु व्यक्तपरचिन क्रममुलो आळ्वार् अनुभविंचारन्नदि मॊदटिदि. रेंडवदि पॆरिय पॆरुमाळ् कुरिपिंचिन उपकारमुलु. ई विषयान्नि दृष्टिलो उंचुकॊनि ई पाशुरानुभवमु चेयुट तगुनु.
+
+ई पाशुरमुल सरळ व्याख्यानमु मन पूर्वाचार्युल व्याख्यानमुल सहायमुतो व्रायबडिंदि.
+
+**तनियन्लु**
+
+आपादचूड मनुभूय हरिं शयानं  
+मध्ये कवेर दुहितुर् मुदितांतरात्मा।  
+अद्रष्टतां नयनयोर् विषयांतराणां  
+यो निश्चिकाय मनवै मुनिवाहनं तं॥
+
+पॆरिय पॆरुमाळ् तप्पा इंके विषयमुतो अनुबंधमु उंचुकोनि तिरुप्पाणाळ्वार्, लोकसारंगमुनि सहायमुचे लोनिकि वॆळ्लि पॆरिय पॆरुमाळ् यॊक्क दिव्य चरणाल नुंडि मकुटमु वरकु अनुभविंचि परमानंदान्नि पॊंदिन तिरुप्पाणाळ्वार्नि नेनु आराधिस्तानु.
+
+काट्टवे कण्ड पाद कमलम् नल्लाडैयुंदि  
+तेट्टरुम् उदरबंदम् तिरुमार्वु कंडम् च्चॆवाय्  
+वाट्टमिल् कण्गळ् मेनि मुनि येरि तनि पुगुंदु  
+पाट्टिनाल् कंडु वाळुं पाणर् ताळ् परविनोमे
+
+लोकसारंगमुनि सहायमुचे  पॆरिय पॆरुमाळ् सन्निधि लोनिकि ऒंटरिगा वॆळ्ळि,  पॆरुमाळ् यॊक्क कमलमुल वंटि श्रीपादमुलु, अंदमैन पीतांबरमु, दिव्य नाभि, अति मृदुवैन दिव्य उधरभागमु, दिव्य वक्षस्थलमु, दिव्य कंठमु, ऎर्रनि नोरु, अप्पुडे विकसिंचिन कमलमुल वंटि कन्नुलु, वीटन्निंटितो कूडिन दिव्य तिरुमेनिनि सेविंचुकॊनि वाटिनि वर्णिंचडमे तम जीवित ध्येयमुगा चेसुकॊनि आनंदिंचिन तिरुप्पाणाळ्वार् श्रीपादमुलनु आश्रयिंचॆदमु.
+
+\*\*\*\*\*\*\*\*\*\*
 </details>
 </details>
 
@@ -1515,6 +1779,55 @@ passion is having such mercy that, before the devoted people who stated that eve
 
 [^616]: Unlike in this world where the amount of effort is proportional to the quality of an object that one acquires, the priceless Lord comes to him without any efforts (vantu).
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्।
+
+पॆरिय पॆरुमाळ् तऩ् तिरुवडियै आऴ्वारुक्कुक् काट्टियरुळ, आऴ्वारुम् अन्दत् तिरुवडिगळै अऩुबवित्तुक् कॊण्डाडुगिऱार्।
+
+परिसुत्तियै उडैयवऩाऩ ऎम्बॆरुमाऩ् ऎन्द ऒरु ऎदिर्बार्प्पुम् इल्लामल् निर्हेदुग क्रुबैयाल् तऩ्ऩै अडिमै कॊण्डु, तऩ्ऩै अडियार्गळुक्कु अडिमै आक्किय कुणत्तै अऩुबविक्किऱार्।
+
+*अमलऩ् आदिबिराऩ् अडियार्क्कु ऎऩ्ऩै आट्पडुत्त  
+विमलऩ् विण्णवर्गोऩ् विरैयार् पॊऴिल् वेङ्गडवऩ्  
+निमलऩ् निऩ्मलऩ् नीदि वाऩवऩ् नीळ् मदिळ् अरङ्गत्तु अम्माऩ् तिरुक्  
+कमल पादम् वन्दु ऎऩ् कण्णिऩ् उळ्ळऩ ऒक्किऩ्ऱदे*
+
+ऎऩ्ऩिडत्तिल् ऎदैयुम् ऎदिर्बार्क्काद परिसुत्तऩाय्, ऎल्लोरुक्कुम् कारणऩाय्, नऩ्मै सॆय्बवऩाय्, ऎऩ्ऩैत् तऩ्ऩळविल् मट्टुम् वैत्तुक्कॊळ्ळामल् तऩ् अडियार्गळुक्कु आट्पडुत्तुम् तूय्मैयै उडैयवऩाय्, नित्यसूरिगळुक्कु नायगऩाय्, मणम् मिगुन्द सोलैगळाल् सूऴप्पट्ट तिरुवेङ्गड मलैयिल् नित्यवासम् सॆय्बवऩाय्, अडियार्गळुक्कु ऎळिदिल् वन्दडैयुम्बडि इरुक्कुम् तूय्मैयै उडैयवऩाय्, अडियार्गळिऩ् तोषत्तैप् पार्क्काद तूय्मैयै उडैयवऩाय्, तलैवऩ् – तॊण्डऩ् ऎऩ्ऩुम् नीदि माऱामल् नडक्कुम् परमबदत्तै आळ्बवऩाय्, नीण्ड मदिळ्गळाले सूऴप्पट्ट तिरुवरङ्गत्तिल् सयनित्तरुळुम् ऎऩ् स्वामिये! उऩ्ऩुडैय तिरुवडिगळ् ताऩे वन्दु ऎऩ् कण्गळुक्कुळ्ळे पुगुन्ददऩवे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**मॊदलनॆय पासुरम् :-**  
+  
+ई पासुरदल्लि आऴ्वाररु दिव्य पादगळ वैभववन्नु पॆरिय पॆरुमाळ् तोरिसिदंतॆ आनंदिसुत्तारॆ. पॆरिय पॆरुमाळिन विशिष्ट गुणवाद परिशुद्धतॆयन्नु आह्लादिसुत्तारॆ.  
+पॆरुमाळ् आऴ्वाररन्नु केवल तन्न सेवकनन्नागि मात्र माडदे, तन्न अडियार्‌गळिगू सेवकनन्नागि माडिद्दुद्दन्नु आनंदिसुत्तारॆ.  
+  
+**अमलनादिपिरान् अडियार्कॆन्नै आट्पडुत्त  
+विमलन् , विण्णवर्‌कोन् विरैयार् पॊऴिल् वेङ्गडवन्  
+निमलन् निन्मलन् नीदिवानवन् नीण्मदिळ् अरङ्गत्तम्मा, तिरु  
+क्कमल पादम् वन्दु ऎन् कण्णिनुळ्ळन वॊक्किन्‌ऱदे॥**  
+  
+कॊंच कूडा कळंकविल्लद, ऎल्लरिगू कारणकर्तनाद, आदरॆ तनगॆ यारू कर्तृविल्लद, मोक्ष कॊडलु शक्तनादवनु नन्नन्नु तम्म दासरिगे दासनन्नागि माडिद विमलनु. (शुद्धवादवनु, निश्कळंकित).  
+तन्नन्नु नोडलु भक्तरिगॆ कष्टवागबारदॆंदु परिमळयुक्त तोटगळिंद कूडिद वॆंकटाचलदल्लि निंत वॆंकटेष्वरनु , सुलभवागि काण सिगुत्तानॆ. अवनु लीला विभूतिगळिगू (ई जगत्तिनल्लिरुववरिगॆ) , मत्तु नित्यविभूतिगळिगू (नित्यसूरिगळिगॆ) न्यायवन्नु नीडुत्तानॆ. अंतह श्रेष्ठवादवनु , वैकुंठवन्ने आळुववनु ई श्रीरंगदल्लू इद्दानॆ. अंतह श्रीरंगनाथर पादकमलगळु नन्नंतह केवल मनुष्यन कण्णिनॊळगे ताने बंदु हॊक्किदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- **पॆरिय पॆरुमाळ् व्यक्त परचिन तम दिव्य चरणमुलनु वीक्षिंचिन आळ्वार् वाटिनि कीर्तिस्तुन्नारु.
+
+ए अपेक्षनु आशिंचकुंड  तननु दासुनिगा स्वीकरिंचि, आपै तन दासुलकु दासुनिगा चेसि नंदुकु पॆरिय पॆरुमाळ् यॊक्क शुद्धमैन मंगळ गुणालनु आळ्वार् कीर्तिस्तुन्नारु.
+
+अमल नादिपिरान् अडियार्कॆन्नै आट्पडुत्त  
+विमलन् विण्णवर् कोन् विरै यार् पॊळिल् वेंगडवन्  
+निमलन् निन्मलन् नीदिवानवन् नीळ् मदिळ् अरगत्तम्मान्  
+तिरुक्कमलपादं वन्दु ऎन् कण्णिन् उळ्लन वॊक्किन्ऱते  (1)
+
+ऎत्तैन गोडलतो निर्मिंपबडि उन्न तिरुवरंगंलो शयनिंचि उन्न ओ स्वामी! ना नुंचि ए फलमुनु आशिंचनि अत्यंत पवित्रमैन वाडिवि नीवु; नीकु दासुनिगा चेसुकोवडमेगाक नी  अनुचरुलकु कूडा दासुगा चेसे स्वच्चत गलिगिन वाडिवि; नित्यसूरुलकु यजमानुडिवि नीवु; सुवासनलु वॆदजल्ले पूल तोटलतो निंडि उन्न तिरुवेंगडंलो नित्य निवासमु उन्नवाडिवि नीवु; नी अनुचरुलु सुलभमुगा समीपिंचे  स्वच्चत गलिगिन वाडा; नी अनुचरुल लोपालनु चूडनि गुणमु गलिगिन वाडा; नीवु स्वामित्वमु – शेशत्वमु अविच्चिन्नमुगा उंडे परमपदमुनु एलु वाडवु. नी दिव्य चरणमुलु तमकु तामुगा वच्चि तन कन्नुललोकि प्रवेशिंचायनि आळ्वार् सागिंचारु .
+</details>
+</details>
 </details>
 
 ## ०२ उवन्दवुळ्ळत्तनाय् उलहमळन्दुण्डमुऱ
@@ -2139,6 +2452,55 @@ Upon the red clothes around the waist On the °golden clothes, which are as thou
 
 kaṭṭ’uṇṭa eṉ cintai, ivaṉ tiru aṭikaḷai paṟṟi, eṉṉālum mīṭka oṇṇāta-paṭi tiru pītāmbarattilē ceṉṟu tuvakk’ uṇṭatu. eṉ cintaṉai ceṉṟat’ ām eṉkaiyālē āścaryam tōṟṟukiṟatu. ceṉṟatu nāṉ prerikka pōnt’ aṉṟu. viṣayavailakṣaṇyattālē ākṛṣṭam āyiṟṟu.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्।
+
+आऴ्वार् पॆरिय पॆरुमाळ् उडुत्तियिरुक्कुम् तिरुप्पीदाम्बरत्तै अऩुबविक्किऱार्। कडलिल् अलैगळाऩवै ऎप्पडि ऒरु मरक्कलत्तै सिऱिदु सिऱिदागत् तळ्ळिच् चॆल्लुमो, अदुबोले आऴ्वारुम् ऎम्बॆरुमाऩिऩ् तिरुमेऩियिल् उळ्ळ अवयवङ्गळाल् तळ्ळप्पट्टु, अडुत्तडुत्त अवयवङ्गळै अऩुबविक्किऱार्।
+
+ऎम्बॆरुमाऩ् तऩ् निर्हेदुग क्रुबैयै ऎङ्गावदु काट्टियुळ्ळाऩा ऎऩ्ऱ केळ्वियॆऴ, अदऱ्कु, ऎम्बॆरुमाऩिऩ् त्रिविक्रमावदार सरित्रत्तैक् काट्टि अऩुबविक्किऱार्।
+
+*उवन्द उळ्ळत्तऩाय् उलगम् अळन्दु अण्डम् उऱ  
+निवन्द नीळ् मुडियऩ् अऩ्ऱु नेर्न्द निसासररैक्  
+कवर्न्द वॆङ्गणैक् कागुत्तऩ् कडियार् पॊऴिल् अरङ्गत्तु अम्माऩ् अरैच्* *  
+चिवन्द आडैयिऩ् मेल् सॆऩ्ऱदु आम् ऎऩ सिन्दऩैये*
+
+इऩ्बम् मिगुन्द मऩत्तै उडैयवऩाय् तिरुवुलगळन्दरुळिऩ ऎम्बॆरुमाऩिऩ् तिरुमुडि (किरीडम्) अक्कालत्तिल् अण्डत्तिऩ् ऎल्लै वरै नीण्डदु। त्रेदा युगत्तिल्, ऎदिर्त्तु वन्द राक्षसर्गळै अऴित्त क्रूरमाऩ अम्बुगळैयुडैय श्रीरामऩ् ऎम्बॆरुमाऩ्, नऱुमणम् मिगुन्द सोलैगळैयुडैय तिरुवरङ्गत्तिल् पॆरिय पॆरुमाळाय् सयऩित्तिरुक्किऱाऩ्। अन्द ऎम्बॆरुमाऩुडैय तिरुवरैयिले इरुक्कुम् पीदामबरत्तिल् ऎऩ् सिन्दऩैयाऩदु पदिन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऎरडनॆय पासुरम्--**  
+  
+आऴ्वाररु तिरुपीतांबरवन्नु (हळदि बण्णद पंचॆ) आनंदिसुत्तारॆ. हेगॆ दोणियॊंदन्नु नीरिन अलॆगळु मृदुवागि पक्कक्कॆ दूडुत्तवॆयो, हागॆये आऴ्वारर कण्णुगळु पॆरिय पॆरुमाळिन ऒंदु अंगदिंद इन्नॊंदु अंगक्कॆ सागुत्तदॆ.  
+  
+**उवन्द उळ्ळत्तनाय् उलगम् अळन्दु अण्डमुऱ  
+निवन्द नीण्मुडियन् अन्‌ऱुनेर्न्द निशाचररै  
+क्कवर्न्द वॆङ्गणै काकुत्तन् कडियार् पोऴिल् अरङ्गत्तम्मान्, अरै  
+च्चिवन्द आगैयिन्मेल् शॆन्‍ऱदाम् ऎन् शिन्दनैये॥  **
+  
+ऎंबॆरुमानर दिव्य किरीटवु ई लोकगळन्नु त्रिविक्रमनागि अळॆयुवाग ब्रह्मांडद मेल्भागद छावणियन्नु मुट्टुत्तदॆ.  
+  
+तन्न क्रूरवाद बाणगळिंद राक्षसरन्नु कॊंद श्रीरामरे, श्रीरंगदल्लि मलगिकॊंडिरुव पॆरिय पॆरुमाळ्! नन्न दृष्टि मत्तु योचनॆयु अवरु सुत्तिकॊंडिरुव दिव्य पीतांबरदल्ले नाटिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- **तिरु पीतांबरमुनु आळ्वारुलु आस्वादिस्तुन्नारु. ऎलागैते समुद्र अललु पडवनु मॆल्लिगा तोस्तायो, पॆरुमाळ् यॊक्क दिव्य तिरुमेनिलो आळ्वार् ऒक अंगमु नुंडि इंकॊक अंगमु वैपु तोयबडुतुन्नारु.
+
+पॆरुमाळ् यॊक्क निर्हेतुक कृप इंकेक्कडैना प्रदर्शिंचारा अनि प्रश्निंचि नप्पुडु, आळ्वार् त्रिविक्रमुनि वृत्तांतमु चूपिस्तू आनंदिस्तुन्नारु.
+
+उवंद उळ्ळत्तनाय् उलगं अळंदंडं उऱ  
+निवंद नीळ्मुडियन् अन्ऱु नेरंद निशाशररै  
+कवरंद वॆंगणै क्कागुत्तन् कडियार् पॊळिल् अरंगत्तम्मान्  
+अरैच्चिवंद आडैयिन् मेल् शॆन्ऱदां ऎन शिंदनैये (2)
+
+मुल्लोकालनु कॊलिचेटप्पुडु पॆरुमाळ् यॊक्क आ दिव्य किरीटमु ई ब्रह्मांडमुनंता व्यापिंचिनदि. क्रूरंगा बाधिंचुनट्टि तन बाणमुलतो असुरुलनु  वधिंचिन श्री रामुडे सुवासनलु वॆदजल्ले पूलतोटलतो चुट्टु मुट्टि उन्न श्रीरंगमुलो पॆरिय पॆरुमाळ् रूपमुलो शयनिंचि उन्नाडु. वारि दिव्य नडुमुनु चुट्टि उन्न आ दिव्य पीतांबरमुपै ना मनस्सु निलिचि उंदि.
+</details>
+</details>
 </details>
 
 ## ०३ मन्दिपाय् वडवेङ्गडमामलै
@@ -2685,6 +3047,55 @@ Or else, saying above it—is it not? means that it [my soul] indeed holds this 
 [^755]: {ER}
 
 aṭiyēṉ uḷḷatt’ iṉ uyirē “ātmadāsyaṃ hareḥ svāmyaṃ svabhāvaṃ ca sadā smara” eṉkiṟa-paṭiyē, paramakāruṇikakaṭākṣattālē svabhāvadāsyapratibodham uṭaiyēṉ-āṉa eṉṉuṭaiya sattvottaram-āṉa manassilē prakāśikkiṟa svādutamam-āṉa eṉ ātmasvarūpaṃ. uḷḷam eṉṟu hṛdayapradeśattai collavum-ām. iṉ uyir eṉṟu bhagavadanubhavattukku anurūpam-ākaiyālē iṉit’āṉa prāṇādikaḷai collavum-ām. “jñānī tu paramaikāntī parāyattātma jīvanaḥ”, “mac cittā mat gataprāṇāḥ” ityādikaḷai iṅkē anusandhippatu.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्।
+
+इदिल्, ऎम्बॆरुमाऩिऩ् तिरुनाबीगमलत्तै आऴ्वार् अऩुबविक्किऱार्। प्रह्मावैप् पॆऱ्ऱॆडुत्तबिऩ् अन्द तिरुनाबीगमलम् मेलुम् अऴगुबॆऱ्ऱदु ऎऩ्ऱु अऩुबविक्किऱार्।
+
+मुऩ् पासुरत्तिल् अऩुबवित्त अन्द त्रिविक्रमऩ् इप्पॊऴुदु तिरुवेङ्गडमुडैयाऩाग सेवै सादिक्किऱाऩ् ऎऩ्ऱुम्, पॆरिय पॆरुमाळुम् तिरुवेङ्गडमुडैयाऩुम् ऒरे ऎम्बॆरुमाऩिऩ् इरण्डु तिरुमेऩिगळ् ऎऩ्बदैयुम् अऩुबविक्किऱार्।
+
+*मन्दि पाय् वड वेङ्गड मा मलै वाऩवर्गळ्  
+सन्दि सॆय्य निऩ्ऱाऩ् अरङ्गत्तु अरविऩ् अणैयाऩ्  
+अन्दि पोल् निऱत्तु आडैयुम् अदऩ् मेल् अयऩैप् पडैत्तदु ओर् ऎऴिल्  
+उन्दि मेलदु अऩ्ऱो अडियेऩ् उळ्ळत्तिऩ्ऩुयिरे*
+
+कुरङ्गुगळ् पाय्न्दु विळैयाडुम् तमिऴ् तेसत्तिऩ् वडदिसैयिल् उळ्ळ तिरुवेङ्गडमलैयिल् नित्यसूरिगळ् वन्दु वणङ्गुम्बडि निऱ्कुम् श्रीनिवासऩाय्, तिरुवरङ्गत्तिल् तिरुवऩन्दाऴ्वाऩागिय इऩिमैयाऩ पडुक्कैयै उडैयवऩाऩ पॆरिय पॆरुमाळिऩ् अऴगिय सॆव्वाऩम् पोऩ्ऱ निऱत्तैयुडैय तिरुप्पीदाम्बरमुम् अदऱ्कु मेले इरुक्कुम् प्रह्मावैप् पडैत्तु अदऩाल् मेलुम् अऴगुबॆऱ्ऱ तिरुनाबीगमलमुम् आगिय इवऱ्ऱिऩ् मेलऩ्ऱो ऎऩ्ऩुडैय नॆञ्जिले विळङ्गुगिऱ आत्मावाऩदु सॆऩ्ऱु पडिन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**मूरनॆय पासुरम्--**  
+  
+नंतर आऴ्वाररु दिव्य कमलद हॊक्कुळन्नु आनंदिसुत्तारॆ. ब्रह्मनन्नु हडॆद नंतर आ नाभियु मत्तष्टु सुंदरवागिदॆ ऎंदु वर्णिसुत्तारॆ.  
+हिंदिन पासुरदल्लि त्रिविक्रम पॆरुमाळन्नु आनंदिसिद आऴ्वाररु , ई पासुरदल्लि तिरुवेंगडमुडैयान् नन्नु आराधिसुत्तारॆ, मत्तु तिरुवेंगडमुडैयान् हागु पॆरिय पॆरुमाळ् इब्बरू ऒब्बने ऎंबॆरुमानर ऎरडु दिव्य रूपगळु ऎंदु दृढीकरिसुत्तारॆ.  
+  
+**मन्दिपाय् वडवॆङ्गड मामलै वानवर्गळ्  
+शन्दिशॆय्यनिन्‍ऱान् अरङ्गत्तरविनणैयान्  
+अन्दिपोल् निऱत्ताडैयुम् अदन्मेल् अयनै प्पडैत्तदोरॆऴिल्  
+उन्दिमेल् अदन्‍ऱो अडियेन् उळ्ळत्तिल् उयिरे॥**  
+  
+ऎंपॆरुमानरु तिरुवेंगड महा मलॆयल्लि , तमिळुनादिन उत्तर दिक्किनल्लि स्थापितगॊंडिद्दारॆ. अल्लि कोतिगळु आनंददिंद जिगिदु आडुत्तिरुत्तवॆ. नित्यसूरिगळु अल्लिगॆ बंदु पॆरुमाळन्नु ‘श्रीनिवास’ नॆंदु पूजिसुत्तारॆ.  
+अदे पॆरुमाळ्, श्रीरंगदल्लि तिरुवनंदाळ्वान् (आदिशेष)न मॆत्तगिन हासिगॆय मेलॆ मलगि श्रीरंगनाथरॆंदु पूजिसल्पडुत्तारॆ. नन्न आत्मवु स्वल्प मुंचॆ कॆंपगिन आकाशदंतिरुव पीतांबरदल्लि नाटित्तु. ईग अदर मेल्भागद सुंदर नाभियन्नु नोडुत्तिदॆ. ब्रह्मनन्नु हडॆद मेलॆ आ नाभियु इन्नू सुंदरवागि काणुत्तिदॆयल्लवे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- **इंदुलो, भगवान् यॊक्क दिव्य नाभिकमलमुनु अनुभविस्तुन्नारु. ब्रह्म अधीष्टिंचिन तरुवात आ दिव्य नाभि यॊक्क सौंदर्यमु मरिंत पॆरिगिनदनि वारु तॆलियजेस्तुन्नारु.
+
+मुनुपटि पाशुरमुलो त्रिविक्रम अनुभवान्नि पॊंदिन आळ्वार्, ई पाशुरमुलो तिरुवेंकटनाधुनिगा प्रत्यक्षमैन भगवानुडिनि परमानंदिस्तुन्नारु. पॆरिय पॆरुमाळ् मरियु तिरुवेंकटनाधुडु इरुवुरु ऒके ऎंबॆरुमान् यॊक्क रॆंडु दिव्य स्वरूपालु अनि तॆलियजेस्तुन्नारु.
+
+मंदि पाय् वडवेंगड मामलै वानवर्गळ्  
+शंदिशॆय्य निन्ऱान् अरंगत्तर विनणैयान्  
+अंदि पोल् निऱै त्ताडैयुं अदन् मेल् अयनै प्पडैत्तदोर् ऎळिल्  
+उंदि मेलदन्ऱो अडियेन् उळ्ळत्तिन् उयिरे (3)
+
+तमिळ देशानिकि उत्तरान उन्न तिरुमल कॊंडपै पॆरुमाळ् निलुचॊनि उन्नारु, कोतुलु गेंतुकुंटू आडुकॊने ई कॊंडकु नित्यसूरुलु वेंचेसि पॆरुमाळ्नि श्रीनिवासुनि रूपंगा आराधिस्तारु. वारे श्रीरंगंलो मॆत्तनि शेष शॆय्यपै (आदिशेषुनिपै) पवळिंचिउन्नारु. ना मनस्सुलो उन्न ना आत्म, ऎर्रटि आकाशमु वलॆ कनिपिंचे पॆरुमाळ् यॊक्क दिव्य पीतांबरमु, आ दिव्य पीतांबरमुपैन उन्न ब्रह्मासीनुलैन दिव्य नाभीकमलमुपै निलवदा?
+</details>
 </details>
 </details>
 
@@ -3296,6 +3707,54 @@ The golden belt around the holy belly stays inside my heart and pervades [it] Ar
 
 [^836]: In a personal communication, Harunaga Isaacson pointed out the following to me: “This should be dāmodaraṃ bandhagataḥ (or, with sandhi with what should follow applied, dāmodaraṃ bandhagato). This could well be a quotation of Viṣṇudharma 40.22c. Viṣṇudharma 40.22cd reads dāmodaraṃ bandhagato nityam eva japen naraḥ । ‘A person who is prison/confinement should always recite Dāmodara’.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्।
+
+इदिल् तिरुनाबीगमलत्तुडऩ् सेर्न्द तिरुवयिऱ्ऱै आऴ्वार् अऩुबविक्किऱार्। तिरुनाबीगमलम् प्रह्मावै मट्टुमे पडैत्तदु आऩाल् तिरुवयिऱाऩ नाऩो उलगम् मुऴुवदैयुम् ऎऩ्ऩुळ् अडैक्कि वैत्तुळ्ळेऩ् ऎऩ्गिऱदु।
+
+ऎम्बॆरुमाऩ् ऒरुवरैक् कैक्कॊळ्ळुम् मुऩ् अहङ्गार ममगारङ्गळ् अऴियवेण्डुमे ऎऩ्ऱु ऒरु केळ्वि वर, आऴ्वार् ऎप्पडि ऎम्बॆरुमाऩ् इलङ्गैयैच् चुऱ्ऱियुळ्ळ मदिळ्गळैत् तगर्त्ताऩो, अदुबोल ऎऩ्ऩुडैय विरोदिगळैयुम् पोक्कुवाऩ् ऎऩ्ऱु सॊल्लि अऩुबविक्किऱार्।
+
+*सदुर मा मदिळ्* *सूऴ् इलङ्गैक्कु इऱैवऩ् तलै पत्तु  
+उदिर ओट्टि ओर् वॆङ्गणै उय्त्तवऩ् ओदवण्णऩ्  
+मदुर मा वण्डु पाड मा मयिल् आडु अरङ्गत्तु अम्माऩ् तिरु वयिऱ्ऱु  
+उदर पन्दम् ऎऩ् उळ्ळत्तुळ् निऩ्ऱु उलागिऩ्ऱदे*
+
+नाऩ्गु विदमाऩ अरण्गळै उडैय इलङ्गैक्कुत् तलैवऩाऩ इरावणऩै युत्तत्तिल् इरुन्दु विरट्टि, अदऱ्कुप् पिऩ् अवऩुडैय पत्तुत् तलैगळैयुम् उदिरुम्बडि ऒप्पऱ्ऱ ऒरु क्रूरमाऩ अम्बै ऎय्दवऩुम्, कडल् वण्णऩुम्, वण्डुगळाऩवै इऩिमैयाग इसै पाड, सिऱन्द मयिल्गळ् आडप्पॆऱ्ऱ तिरुवरङ्गत्तिल् सयऩित्तिरुक्कुम् स्वामियाऩ पॆरिय पॆरुमाळिऩ् तिरुवयिऱ्ऱै अलङ्गरिक्कुम् आबरणमाऩ उदरबन्दम् ऎऩ्ऩुडैय नॆञ्जुळ् निलैत्तु निऩ्ऱु उलावुगिऩ्ऱदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**नाल्कनॆय पासुरम्--**  
+  
+आऴ्वाररु दिव्यवाद नाभिय सुत्त इरुव उदरबंधवन्नु आनंदिसुत्तारॆ. दिव्यवाद नाभियु ब्रह्मरन्नु हॊंदिद्दरॆ , उदरबंधवु (सॊंटद पट्टि, डाबु) समस्त लोकगळन्ने ऒळगॊंडिदॆ.  
+भगवंतनु नम्मन्नु स्वीकरिसुवुदक्कॆ मॊदलु नम्म अहंकारवन्नू , नम्म स्वाधीनतॆयन्नू तॆगॆदु हाकि बिडुत्तानॆ. हेगॆ रावणनन्नु कॊल्लुव मॊदलु, लंकॆय सुभद्र कोतॆगळन्नु मॊदलु कॆळवुत्तानो, हागॆये नम्मल्लिरुव वैरिगळन्नु नाशमाडुत्तानॆ.  
+  
+**शदुर मामदिळ् शूऴ् इलङ्गैक्किऱैवन् तलैपत्तु  
+उदिरवोट्टि ओर् वॆङ्गणैयुय्‍त्तवन् ओदवण्णन्  
+मदुरमा वण्डुपाड मामयिलाड अरङ्गत्तम्मान्, तिरुवयिट्रु  
+उदिरबन्दम् ऎन्नुळ्ळत्तुळ् निन्‍ऱु उलागिन्‍ऱदे॥**  
+  
+ऎल्लि दुंबिगळु सवियागि ध्वनि माडुत्तवॆयो, ऎल्लि नविलुगळु नृत्यवाडुत्तवॆयो अंतह श्रीरंगदल्लि पॆरिय पॆरुमाळ् मलगिद्दारॆ. अंतह पॆरुमाळ्, नाल्कु रीतिय भद्र कोटॆगळिरुव लंकॆयन्ने ऒडॆदु नुग्गि रावणनन्नु ओडिसिबिट्टिद्दारॆ. नील कडलिन बण्णदल्लिरुव ऎंपॆरुमानरु नंतरदल्लि रावणन हत्तु तलॆगळन्नु क्रूर बाणगळिंद कत्तरिसिद्दारॆ. अंतह पॆरिय पॆरुमाळिन उदरबंधवु नन्न हृदयदल्लि भद्रवागि स्थापनॆगॊंडु ऎल्लॆडॆ हरियुत्तिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नाल्गव पाशुरमु- **ऎंबॆरुमान् यॊक्क दिव्य नाभितो कूडिन उदर भागान्नि दर्शिंचि आळ्वार् आनंदिस्तुन्नारु. आ दिव्य नाभिनि व्यापिंचि उन्नदि ब्रह्म अयिते, “समस्थ लोकालनु नालो उंचुकुन्नानु, कादा!” अनि आ दिव्य उदरमु चॆबुतुंदि.
+
+ऎंबॆरुमान् मनल्नि स्वीकरिंचे मुंदु मन अहंकार ममकारमुलु तॊलगिंचरा? लंकनु चुट्टि उन्न ऎत्तैन प्रहरी गोडलनु पडगॊट्टिनट्टुगा, वारि शत्रुवुलनु कूडा तॊलगिस्तारु अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+शदुर मामदिळ् शूळ् इलंगैक्किरैवन् तलैपत्तु  
+उदिर ओट्टि ओर् वॆंगणनै उयत्तवन् ओद वण्णन्  
+मदुर मावंडु पाड मा मयिलाडरंगत्तम्मान् तिरु वयित्तु  
+उदर बंदं ऎन् उळ्ळत्तुळ् निन्ऱुलागिन्ऱदे (4)
+
+कूनिरागमुलु पाडुतुन्न तुम्मॆदलु मरियु नाट्यमु चेस्तुन्न नॆमलुलु उन्न श्रीरंगमुलो पॆरिय पॆरुमाळ् शयनिंचि उन्नारु. अटुवंटि पॆरिय पॆरुमाळ् नालुगु विधमुलैन रक्षणमुलु उन्न लंका नायकुडैन रावणुडिनि युद्दमुलो वणुकुपुट्टिंचाडु. सागर वर्णमु गल ऎंबॆरुमान् आ तरुवात दश मुख रावणुडिनि वधिंचाडु. पॆरिय पॆरुमाळ् यॊक्क उदर भागान्नि अलंकरिंचिन दिव्याभरणमु ना यॊक्क हृदयमुलो दृढमुगा निलिचिपोयिंदि.
+</details>
+</details>
 </details>
 
 ## ०५ पारमाय पऴविनै
@@ -3843,6 +4302,53 @@ In the order of this song’s words, [the following] meanings of the word ‘Nā
 
 i-p-pāṭṭil padaṅkaḷiṉ aṭaivē nārāyaṇaśabdattil vivakṣitam-āṉa aniṣṭanivartakatvamum, iṣṭaprāpakatvamum, uḷḷum puṟampum vyāpittu niṟkum paṭiyum, nityakṛpaiyum, upāyattukku pradhānam-āṉa saulabhyamum, prāpyattukku pradhānam-āṉa svāmitvamum, sarvānuguṇam-āṉa śriyaḥpatitvamum, bhūṣaṇāstrarūpaṅkaḷ-āka bhuvanaṅkaḷai dharikkiṟa bhogyatamam-āṉa vigrahayogamum, nāraśabdārtham-āṉa dāsabhūtaṉ svarūpamum, dāsyaphalam-āka prārthikkappaṭum kaiṅkaryamum anusandheyam. (5)
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्।
+
+इदिल् आऴ्वार् पॆरिय पॆरुमाळिऩ् तिरुमार्बै अऩुबविक्किऱार्। प्रळय कालत्तिल् उलगङ्गळै वैत्तिरुक्कुम् मदिप्पैक् काट्टिलुम् ऎप्पॊऴुदुम् सेदऩ असेदऩ तत्तुवङ्गळैक् कुऱिक्कुम् श्रीवत्स कौस्तुबङ्गळैयुम् तरिक्कुम्, ऎम्बॆरुमाऩै अडैयाळम् काट्टुम् पॆरिय पिराट्टियिऩ् स्ताऩमाऩ ऎऩ्ऩैप् पारीर् ऎऩ्ऱु तिरुमार्बु अऴैक्क अदै आऴ्वार् अऩुबविक्किऱार्।
+
+अहङ्गार ममगारङ्गळ् अऴिन्द पिऱगुम्, अनादि कालमागत् तॊडरुम् पुण्य पाबङ्गळ् इरुक्कुमे ऎऩ्ऱ केळ्वि वर, आऴ्वार् ऎम्बॆरुमाऩ् अवऱ्ऱैयुम् पोक्कुवाऩ् ऎऩ्गिऱार्।
+
+*पारम् आय पऴविऩै पऱ्ऱु अऱुत्तु ऎऩ्ऩैत् तऩ्  
+वारम् आक्कि वैत्ताऩ् वैत्तदु अऩ्ऱि ऎऩ् उळ् पुगुन्दाऩ्  
+कोर मादवम् सॆय्दऩऩ् कॊल्? अऱियेऩ् अरङ्गत्तु अम्माऩ् तिरु  
+आर मार्वु अदु अऩ्ऱो अडियेऩै आट्कॊण्डदे*
+
+पॆरिय सुमैयाऩ, अनादि कालमागत् तॊडरुम् विऩैगळिऩ् तॊडर्बै नीक्कि, ऎऩ्ऩैत् तऩ्ऩिडत्तिल् अऩ्बुगॊळ्ळुम्बडि सॆय्द पॆरिय पॆरुमाळ्, अत्तुडऩ् निल्लामल् ऎऩ् नॆञ्जिलुम् पुगुन्दाऩ्। इप्पडिप्पट्ट पाक्यत्तैप् पॆऱ नाऩ् मुऱ्पिऱवियिल् ऎत्तऩै पॆरिय तवम् सॆय्दिरुप्पेऩ् ऎऩ्ऱु तॆरियविल्लै। अल्लदु, इप्पडिप्पट्ट पाक्यत्तै नाऩ् पॆऱ अवऩ् ऎत्तऩै पॆरिय तवत्तैच् चॆय्दु वन्दुळ्ळाऩ् ऎऩ्ऱु तॆरियविल्लै। तिरुवरङ्गत्तिल् इरुक्कुम् स्वामियाऩ अप्पडिप्पट्ट पॆरिय पॆरुमाळिऩ् तिरुवैयुम् (पिराट्टियैयुम्) आरत्तैयुम् उडैय तिरुमार्बु अडियवऩाऩ ऎऩ्ऩै आट्कॊण्डदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऐदनॆय पासुरम्--**  
+  
+ई पासुरदल्लि पॆरिय पॆरुमाळर दिव्य वक्षस्थलवन्नु आनंदिसुत्तारॆ. पॆरुमाळिन वक्षस्थलदल्लिरुव श्रीवत्स मत्तु कौस्तुभ हारगळु चेतन मत्तु अचेतनगळन्नु प्रतिबिंबिसुत्तवॆ. वक्षस्थलवु दिव्य नाभि मत्तु उदरबंधक्किंता हॆच्चु महत्वपूर्ण . एकॆंदरॆ प्रळय कालदल्लि अदु ऎल्ला लोकगळन्नू हॊंदित्तु. अदु पॆरिय पिराट्टिय वासस्थळवू आगिरुवुदरिंद अदु अमूल्यवागिदॆ. आऴ्वाररु वक्षस्थलवन्नु अदु आमंत्रिसिदंतॆ आनंदिसुत्तारॆ.  
+  
+**पारमाय पऴविनै पत्तऱुत्तु, ऎन्नैत्तन्  
+वारमाक्कि वैत्तान् वैत्तदन्‍ऱि ऎन्नुळ् पुहुन्दान्  
+कोरमादवम् शॆय्‍दनन् कॊल् अऱियेन् अरङ्गत्तम्मान्, तिरु  
+वारमार्बदन्‍ऱो अडियेनै आट्कॊण्डदे॥  **
+  
+नानु हलवु जन्मगळिंद नन्न ज्ञापकदल्लिरद नानु माडिद कर्मगळ भारवन्नु ऎंपॆरुमानरु कत्तरिसिद्दारॆ. अवर मेलॆ प्रीतियन्नु हॊंदुवंतॆ माडिद्दारॆ. अल्लिगे निल्लिसदे, नन्न हृदयदॊळगॆ प्रवेशिसिद्दारॆ. होद जन्मगळल्लि नानु ऎष्टु पुण्य, तपस्सु माडिद्दॆनो, ई रीतिय अदृष्टवन्नु पडॆयलु. श्रीरंगक्कॆ नायकनाद श्रीरंगनाथर तिरु (श्री महालक्ष्मि) यन्नू, दिव्य हारगळन्नू हॊंदिरुव वक्षस्थलवु नन्नन्नु तन्न सेवकनागि परिवर्तिसिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु**: ई पाशुरमुलो आळ्वार् पॆरिय पॆरुमाळ् यॊक्क दिव्य वक्षस्थलमुनु आनंदिस्तुन्नारु. ऎंबॆरुमान् यॊक्क आ दिव्य वक्षस्थलमुलो चित् मरियु अचित्तुलकु गुर्तिंपुगा श्रीवत्समु मरियु कौस्तुभमुलु उंटायि. प्रळय कालमुलो मुल्लोकालनु तन कडुपुलो उंचु कुन्न वारि दिव्य उधर भागमु कंटे अवि चाला विलुवैनवि. पॆरुमाळ् यॊक्क गुर्तिंपैन पॆरिय पिराट्टि निवास स्थलमु कूडा ई वक्षस्थलमे. वारि वक्षस्थल सौंदर्यान्नि वीक्षिंचमनि आह्वानिंपबडिन आळ्वार्, दानिनि चूसि परमानंदिस्तुन्नारु.
+
+अहंकार ममकारमुलु नशिंचिन तरुवात आत्मनु पाप पुण्यमुलु वॆंटाडवा? ऎंबॆरुमान् वाटिनि कूडा नशिंपजेस्ताडनि आळ्वार् विवरिस्तुन्नारु.
+
+पारमाय पळविनै पत्तऱुत्तु ऎन्नै त्तन्  
+वारमाक्कि वैत्तान् वैत्तदन्ऱि ऎन्नुळ् पुगुंदान्  
+कोर मादवं शॆय् दनन् कॊल् अऱियेन् अरंगत्तम्मान्  
+तिरु आरमार्वदन्ऱो अडियेनै आट्कॊडदे (5)
+
+ऎन्नो जन्मललो चेसिन कर्मलु कूडि कूडि पॆद्द मूट अय्यि, नन्नु वॆंटादुतू उन्नायि, अयिना स्वामि तन पैन आप्यायत पॆरिगेला तानु चेशारु. अंतटितो आगक, अयन ना हृदयमुलो प्रवेशिंचारु. ना पूर्व जन्मललो नेनु ए घोर तपस्सु चेशानो एमो, ई रोजु नाकु इंतटि अदृष्टमु दक्किनदि. आ श्रीरंगानिकि नाथुडैन पॆरिय पॆरुमाळ् यॊक्क दिव्य वक्षस्थलमु, आ दिव्य वक्षस्थलमुलो श्री महालक्ष्मि, दिव्य आभरणालु ई दासुडिनि सेवकुडिगा चेसिनवि.
+</details>
+</details>
 </details>
 
 ## ०६ तुण्डवॆण् पिऱैयन्
@@ -4352,6 +4858,54 @@ You see, the throat, which swallowed all, the seven chief mountain [ranges], the
 
 [^952]: EV has aṉṟu, and therefore reads it as ‘because he speaks one by one of the mountain ranges, etc., which are smaller than the [cosmic] eggs, etc., it can be understood that even swallowing them is not a matter of surprise’. But Velukkudi (2018: 6.5) follows EP.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्।
+
+इदिल् आऴ्वार् ऎम्बॆरुमाऩुडैय तिरुक्कऴुत्तै अऩुबविक्किऱार्। तिरुमार्बिल् सेदऩासेदऩङ्गळुम् पिराट्टियुम् इरुन्दालुम्, आबत्तुक् कालत्तिले उलगङ्गळै नाऩ्दाऩे विऴुङ्गि अवैगळै रक्षिक्किऱेऩ् ऎऩ्ऱ तिरुक्कऴुत्तिऩ् वार्त्तैयैक् केट्टु अदै आऴ्वार् अऩुबविक्किऱार्।
+
+ऎम्बॆरुमाऩ् इप्पडि यारुक्कावदु पाबङ्गळै पोक्कियिरुक्किऱाऩा ऎऩ्ऱ केळ्वि वर, रुत्रऩुक्कु प्रह्माविऩाल् एऱ्पट्ट साबत्तैयुम्, सन्द्रऩुक्कु ऒळि मङ्गिय कालत्तिले अन्द साबत्तैयुम् पोक्किक् कॊडुत्ताळ्ळाऩ् ऎऩ्ऱु आऴ्वार् अऩुबविक्किऱार्।
+
+*तुण्ड वॆण् पिऱैयऩ् तुयर् तीर्त्तवऩ् अञ्जिऱैय  
+वण्डु वाऴ् पॊऴिल् सूऴ् अरङ्ग नगर् मेय अप्पऩ्  
+अण्डरण्ड पगिरण्डत्तु ऒरु मा निलम् ऎऴु माल् वरै मुऱ्ऱुम्  
+उण्ड कण्डम् कण्डीर् अडियेऩै उयक् कॊण्डदे*
+
+ऒरु पिऱै वडिविल् इरुक्कुम् निलावैत् तलैयिल् उडैयवऩाऩ रुत्रऩिऩ् तुयरैप् पोक्कियवऩुम् अल्लदु ऒरु पिऱै वडिविल् इरुक्कुम् सन्द्रऩिऩ् तुयरैप् पोक्कियवऩुम्, अऴगिय सिऱगुगळै उडैय वण्डुगळ् निऱैन्दिरुक्कुम् सोलैगळै उडैय तिरुवरङ्गत्तुळ् पॊरुन्दि इरुक्कुम् स्वामियाऩ पॆरिय पॆरुमाळ्। अण्डत्तिल् वसिप्पवर्गळैयुम्, अण्डङ्गळैयुम्, अण्डत्तुक्कु वॆळियिल् इरुक्कुम् आवरणङ्गळैयुम्, ऒप्पऱ्ऱ पॆरिय पूमियैयुम्, मऱ्ऱ ऎल्लाप् पदार्त्तङ्गळैयुम् विऴुङ्गुम् अन्दप्  पॆरिय पॆरुमाळिऩ् तिरुक्कऴुत्तु अडियवऩाऩ ऎऩ्ऩै वाऴवैत्तदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**आरनॆय पासुरम्--**  
+  
+आऴ्वाररु पॆरुमाळिन दिव्यवाद कुत्तिगॆयन्नु ई पासुरदल्लि आनंदिसुत्तारॆ. आ कुत्तिगॆये हेळिदंतॆ ऎंपॆरुमानर ऎदॆयल्लि पॆरिय पिराट्टि, ऎल्ला जीवत्मगळू, अचेतनगळू इरबहुदु. आदरॆ अपाय बरुव समयदल्लि , नानु अनंतवन्नू कुडिदु रक्षिसुत्तेनॆ ऎंदु हेळुत्तदॆ. ई मातन्नु केळि आऴ्वाररु आनंदिसुत्तारॆ.  
+ऎंपॆरुमानरु यारदादरू शापवन्नु होगलाडिसिद्दारॆये? ब्रह्मरु रुद्ररिगॆ कॊट्ट शापवन्नु ऎंबॆरुमानरु विमोचनॆ माडिद्दु मत्तु चंद्रन हॊळपु कडिमॆयागुव शापवन्नु तडॆदद्दु आऴ्वाररु मॆलुकु हाकुत्तारॆ.  
+  
+**तुण्डवॆण् पिऱैयन् तुयर् तीर्तवन्, अञ्जिऱैय  
+वण्डुवाऴ् पॊऴिल् शूऴ् अरङ्गनगर् मेय अप्पन्  
+अण्डरण्ड बहिरण्डत्तु ऒरुमानिलम् ऎऴुमाल्वरै, मुट्रुम्  
+उण्ड कण्डम् कण्डीर् अडियेनै उय्यक्कॊण्डदे॥**  
+  
+ऎंबॆरुमानरु रुद्रर शोकवन्नु निवारणॆ माडिद्दरु. ऎंबॆरुमानरु रुद्रर तलॆय मेलिरुव अर्धाकृतिय चंद्रन शापविमोचनॆ माडिद्दरु. अवरे पॆरिय पॆरुमाळ् आद लोकक्के नायकरु. अवरु विधविधवाद रॆक्कॆहुळगळन्नॊळगॊंड उद्यानवनगळन्नु हॊंदिरुव श्रीरंगदल्लि श्रीरंगनाथरागि प्रतिष्ठितरागिद्दारॆ. आ पॆरुमाळिन दिव्यवाद कुत्तिगॆयु अंडाकारद ब्रह्मांडवन्नु नुंगिबिट्टिदॆ. अदर जॊतॆगॆ अनेक ब्रह्मांडगळु , अदर हॊरवलयगळु, अनन्य भूमियन्नू नुंगिदॆ. ई कुत्तिगॆयु नन्नन्नु कष्टगळिंद मेलक्कॆत्तिदॆ ऎंदु आऴ्वाररु हाडिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  ई पासुरमुलो आळ्वार् ऎंबॆरुमान् यॊक्क दिव्य कंठभागमुनु अनुभविस्तुन्नारु. प्रळय कालमुन पिराट्टितो पाटु चिदचित्तुलु ऎंबॆरुमान् यॊक्क वक्षस्थलमुलो उंटायि, अन्नि लोकालनु नेनु म्रिंगि रक्षिस्तानु अनि दिव्य  कंठभागमु पलिकिन पलुकुलु विनि आळ्वार् आनंदानुभवमु पॊंदुतुन्नारु.
+
+ऎंबॆरुमान् इंतकु मुंदु ऎप्पुडैना ऎवरि पापालैना इला तॊलगिंचारा? ब्रह्म शापमुतो बाध पडुतुन्न शिवुडिनि ऎंबॆरुमान् शाप विमोचनमु चेशारु, चंद्रुडु तन प्रकाशान्नि कोल्पोतुंडगा  शाप विमोचनमु चेशारु अनि आळ्वार् गुर्तुचेसुकुंटुन्नारु.
+
+तुंड वॆण्पिऱै यान् तुयर् तीर्तवन् अंजिरै  
+वंडुवाळ् पॊळिल् शूळ् अरंगनगर् मेय अप्पन्  
+अंडर् रंड बगिरंडत्तु ऒरु मानिलं ऎळुमाल् वरै मुत्तुम्  
+उण्ड कंड कंडीर् अडियेनै उय्यक्कॊंडदे (6)
+
+अर्थ चंद्राकारुडिनि तलपै धरिंचिन शिवुडि बाधनु ऎंबॆरुमान् तॊलगिंचि वॆशारु. इंका अर्थ चंद्राकारुनि बाधनु कूडा ऎंबॆरुमान् मायमु चेशारु. अंदमैन रॆक्कलतो उन्न तूनीगलु विहरिस्तुन्न तोटलतो चुट्टु मुट्टि उन्न श्रीरंगमुलो पॆरिय पॆरुमाळ् चक्कगा ऒप्पि उन्नारु. अन्नि अंडमुललो उन्न जीवरासुलनु, लॊकालनु, आ विश्वालपै उन्न पॊरलन्नी मरियु अन्नि तत्वालनु म्रिंगिन पॆरिय पॆरुमाळ् यॊक्क आ दिव्य कंठमु तननि उद्दरिंप जेसिंदि अनि आळ्वार् तॆलियजेस्तुन्नारु.
+</details>
+</details>
 </details>
 
 ## ०७ कैयिनार् शुरिङ्गनलाऴियर्
@@ -4850,6 +5404,53 @@ Aiyō! The red mouth has stolen my mind [of such a wonderful Being]—the red mo
 The Wonderful [Lord] who dwells upon the serpent-bed—being fit to be enjoyed by the surrenderors like a pool of nectar brimming limitlessly, [lying] upon the favourable divine bed that is °Anant’ Āḻvāṉ, who is as though His knowledge and might had become embodied, He is so wonderful a Being that one says “[I take shelter in Him, ] who is as though the wish-fulfilling Gem was emitted onto the lap of Serpent Ananta” (RS 1.8).[^1004]
 
 [^1004]: This interpretation and translation follow Appaṅkār (maṉmata v°: 9), Aṇṇaṅkarācāryar (1928: 13), Puttūr (2009: 253), and Velukkudi (2018: 7.8), with the latter adding ‘as though the wish-fulfilling Gem [had been] emitted by the serpent Ananta’. Please note that all these four Ācāryas have the variant udvāntam, which they take to mean ‘spit, vomit’ (umiḻ). As Victor D’Avella pointed out to me in a personal communication, this part of the verse has a number of issues: udvānta is supposed to be translated as ‘emit, eject’ rather than ‘vomit, spit’; the variant udbhāntam (‘that shines’) also exists, as noted by Appaṅkār (but not by any of the editions of the MVB that I have used for this book); traditionally, it was believed that snakes had gems on their heads, not on the laps, but here the verse compares Nārāyaṇa to a wish-fulfilling Gem that lies on the lap of Ananta, His serpent bed. Because it is beyond the scope of this book to discuss such issues, I have notified here all these issues, but chosen to follow the traditional way of interpreting this verse.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्।
+
+इदिल् आऴ्वार् ऎम्बॆरुमाऩुडैय तिरुवायैयुम् तिरुप्पवळङ्गळैयुम् (उदडुगळ्) अऩुबविक्किऱार्। तिरुक्कऴुत्तु विऴुङ्गिऩालुम्, नाऩल्लवा मुदलिल् उलगङ्गळै उट्कॊळ्ळ वेण्डुम् ऎऩ्ऱुम् नाऩ्दाऩे “मा सुस:” पोऩ्ऱ वार्त्तैगळैक् कूऱि ऎल्लोरुक्कुम् आऱुदल् तरुगिऱेऩ् ऎऩ्ऱु कूऱ, आऴ्वार् अवऱ्ऱै अऩुबविक्किऱार्।
+
+रुत्रऩ् पोऩ्ऱवर्गळ् तेवदैगळ् आदलाल् ऎम्बॆरुमाऩ् अवर्गळिऩ् तुऩ्बत्तैप् पोक्कि रक्षित्ताऩ्, उम्मैप् पोऩ्ऱवर्गळै रक्षिप्पाऩा ऎऩ्ऱ केळ्वि वर, मऱ्ऱ प्रयोजऩङ्गळै विरुम्बुम् तेवदैगळैक् काट्टिलुम्, अवऩैये आसैप्पडुम् नम्मैये अवऩ् मुक्यमाग रक्षिप्पाऩ् ऎऩ्ऱु अऩुबविक्किऱार्।
+
+*कैयिऩ् आर् सुरि सङ्गु अऩलाऴियर् नीळ् वरैबोल्  
+मॆय्यऩार् तुळब विरैयार् कमऴ् नीळ् मुडि ऎम्  
+ऐयऩार् अणि अरङ्गऩार् अरविऩ् अणैमिसै मेय मायऩार्  
+सॆय्य वाय् ऐयो ऎऩ्ऩैच् चिन्दै कवर्न्ददुवे*
+
+तिरुक्कैयिले पॊरुन्दि इरुक्कुम् सुरियैयुडैय तिरुच्चङ्गिऩैयुम् नॆरुप्पैक् कक्कुम् तिरुवाऴियैयुम् उडैयवराय्, पॆरिय मलै पोऩ्ऱ तिरुमेऩियै उडैयवराय्, तिरुत्तुऴायिऩ् परिमळत्तिऩाले नऱुमणम् वीसुम् उयर्न्द तिरुमुडियै (किरीडत्तै) उडैयवराय्, ऎऩक्कु स्वामियाय्, अऴगिय तिरुवरङ्गत्तिल् तिरुवऩन्दाऴ्वाऩ् ऎऩ्गिऱ इऩिय पडुक्कैयिले सयऩित्तिरुप्पवराय्, आच्चर्यमाऩ सॆयल्गळैयुडैय पॆरिय पॆरुमाळिऩ् सिवन्द तिरुवाय् ऎऩ्ऩुडैय उळ्ळत्तैक् कवर्न्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**एळनॆय पासुरम्--**  
+  
+आऴ्वाररु पॆरुमाळिन दिव्य बायियन्नू, दिव्य तुटिगळन्नू आनंदिसुत्तारॆ. आ दिव्यवाद बायि हेळुत्तदॆ ‘कुत्तिगॆयु अनंतवन्नू नुंगिदॆ आदरॆ ऎल्लवू नन्न बायियिंदले ऒळहोगिदॆ. मत्तु नानु मात्र ‘मा शुचः’ ऎंब सांत्वनद मातुगळन्नु हेळबल्लॆ’ . इदन्नु केळिद आऴ्वाररु आनंदितरागुत्तारॆ.  
+  
+**कैय्यिनार् शुरिशङ्गनलाऴियर् , नीळ्वरैपोल्  
+मैय्यनार् तुळबविरैयार् कमऴ् नीण्मुडि ऎम्  
+ऐयनार् अणियरङ्गनार् अरविनणै मिशै मेय मायनार्  
+शॆय्यवाय् ऐय्यो ऎन्नै शिन्दै कवर्न्ददुवे॥**  
+  
+पॆरिय पॆरुमाळिन हत्तिर सुरुळिकॊंडिरुव शंखवू, बॆंकियन्नु उगुळुव दिव्यचक्रवू इवॆ. अवर स्वरूपवु दॊड्ड पर्वतदंतॆयू , नीळवाद किरीटवु तुळसिगळिंद सुगंधितवागिदॆ. अवरे नन्न स्वामि, श्रीरंगदल्लि आदिशेषन मेलॆ शयनिसिरुव लीला महिमनु. आ पॆरुमाळिन दिव्यवाद तुटियु नन्नन्नु आकर्षिसिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु- **इंदुलो आळ्वार् ऎंबॆरुमान् यॊक्क दिव्यमैन नोटिनि मरियु वारि अधरमुलनु सेविंचि आनंदिस्तुन्नारु. आ दिव्यमैन नोरु आळ्वार् तो “दिव्य कंठमु लोकालन्नीटिनि मिंगिनप्पटिकी, मॊदट लोकालन्निटिनी तानु तीसुकॊनि वाटितो मा शुचः (चिंतिंचवद्दु) अनि वूरटनिच्चे माटलु पलुकुतानु” अनि आ दिव्य नोरु पलिकिन माटलनु विन्न आळ्वार् आनंदिस्तुन्नारु.
+
+रुद्रुडु मॊदलैन वारि रक्षण ऎंबॆरुमान् वहिस्ताडु. कानी निन्नु रक्षिस्ताडा? इतर लाभालनु आशिंचे देवलोक वासुलकन्ना ऎक्कुवगा नेनु ऎंबॆरुमान् नि आशिस्तानु, नन्नु तप्पक रक्षिस्तारनि आळ्वार् तम मनस्सुकु बदुलिस्तुन्नारु.
+
+कैयिनार् शुरि शंगन लाळियर् नीळ्वरै पोल्  
+मॆय्यनार् तुळबविरैयार् कमळ नीळ् मुडियम्  
+ऐय्यनार् अणि अरंगनार् अरविन् अणैमिशै मेय मायनार्  
+शॆय्य वाय् अय्यो ऎन् च्चिंदै कवरंददुवे (7)
+
+पॆरिय पॆरुमाळ् वद्द मुडुचुकॊनि उन्न दिव्य शंखमु, कोटि कांतुलनु वॆदजल्ले दिव्य चक्रमु, विशालमैन पर्वतमु वंटि दिव्य तिरुमेनि, सुवासनलु वॆदजल्ले दिव्य तुळसितो अलंकरिंपबडिन पॊडुगाटि दिव्य किरीटमु उन्नायि. अंदमैन श्री रंगमुलो आदिशेषुनिपै शयनिंचि उन्नारु. आ दिव्य क्रियाकलापालतो उन्नवारु ना स्वामि. आ स्वामि यॊक्क ऎर्रनि दिव्य नोरु नन्नु आकर्षिंचिंदि.
+</details>
 </details>
 </details>
 
@@ -5363,6 +5964,55 @@ Those great eyes—dark, broad, gleaming, red-streaked, long, on the face [His] 
 
 kariya-v-āki puṭai paṭarntu miḷirntu cem vari ōṭi nīṇṭa a-p-periya-v-āya kaṇkaḷ nikar-illāta nīlaratnam-pōlē irukkiṟa tārakaiyiṉ niṟattālē nīlotpalavarṇaṅkaḷ-āy, āśritadarśanaprītiyālē aṉṟ’ alarnta tāmarai pū-pōlē ativikasitaṅkaḷ-āy, āsannar ellār pakkalilum ādaram tōṉṟum-paṭi-y-āṉa ullāsattai uṭaiyavai-y-āy, ananyar pakkal anurāgattukku kīṟṟ’ eṭukkalām paṭi-y-āṉa civanta varikaḷālē vyāptaṅkaḷ-āy, svabhāvasiddhaṅkaḷ-āṉa āyāmavistāraṅkaḷai uṭaiya-v-āṉa tiru kaṇkaḷ—a-p-periya eṉṟatukku, ippōtu kāṇkiṟa aḷav’aṉṟikkē śāstravedyam-āy, anavachinnam-āṉa bhogyatāprakarṣattaiyum, māhātmyattaiyum uṭaiya eṉṟu tātparyam ākavumām. eṉṉai pētaimai ceytaṉavē i-v-v-anubhavarasattilē amiḻnta eṉṉai allātat’oru jñānānuṣṭhānaṅkaḷukku anarhaṉ ām-paṭi paṇṇiṟṟaṉa. (8)
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्।
+
+इदिल् आऴ्वार् ऎम्बॆरुमाऩुडैय अऴगिय तिरुक्कण्गळै अऩुबविक्किऱार्। वाय् ऎऩ्ऩ वार्त्तै सॊऩ्ऩालुम्, कण्णाऩ नाऩ् ताऩे वात्सल्यत्तैक् काट्टुगिऱेऩ्। मेलुम् नाऩे ऎम्बॆरुमाऩैप् परमबुरुषऩाग अडैयाळम् काट्टुगिऱेऩ् आगैयाल् ऎऩ्ऩैप् पार् ऎऩ्ऱु सॊल्ल अक्कण्गळै आऴ्वार् अऩुबविक्किऱार्।
+
+नाऩ्गु मऱ्ऱुम् ऐन्दाम् पासुरङ्गळिल् काट्टप्पट्टबडि अहङ्गारम्, ममगारम् मऱ्ऱुम् कर्मङ्गळ् अऴिक्कप्पट्टालुम्, अवित्यै इरुन्दाल् मीण्डुम् अवै वरुमे ऎऩ्ऱ केळ्वि वर, ऎम्बॆरुमाऩ् ऎप्पडि अवित्यैयिऩ् प्रदिनिदियाऩ तमो कुणत्तैक् काट्टुम् हिरण्यगसिबुवै अऴित्ताऩो, अदेबोल नम् तमो कुणत्तैयुम् अऴिप्पाऩ् ऎऩ्ऱु अऩुबविक्किऱार्।
+
+*परियऩ् आगि वन्द अवुणऩ् उडल् कीण्ड अमरर्क्कु  
+अरिय आदिप्पिराऩ् अरङ्गत्तु अमलऩ् मुगत्तुक् \|  
+करिय आगिप् पुडै परन्दु मिळिर्न्दु सॆव्वरि ओडि नीण्ड अप्  
+पॆरिय आय कण्गळ् ऎऩ्ऩैप् पेदैमै सॆय्दऩवे*
+
+मिगप् पॆरिय उरुवैक्कॊण्डु वन्द असुरऩाऩ हिरण्यऩुडैय उडलैक् किऴित्तुप् पोट्टवऩुम्, प्रह्मा मुदलाऩ तेवर्गळुक्कुम् अणुगमुडियादवऩुम्, ऎल्लोरुक्कुम् कारणबूदऩुम्, नऩ्मैयैच् चॆय्बवऩुम् आऩ तिरुवरङ्गत्तिल् सयऩित्तुक् कॊण्डिरुक्कुम् परम परिसुत्तियै उडैय पॆरिय पॆरुमाळिऩ् तिरुमुगत्तिल् कऱुत्त निऱत्तिल्, परन्दिरुप्पदाऩ, ऒळिबडैत्त, सॆव्वरिगळ् पडर्न्दिरुप्पदाऩ, नीण्डदाऩ, पॆरुमै पॊरुन्दिय तिरुक्कण्गळ् अडियेऩैप् पित्तुप्पिडित्तवऩाग आक्कि विट्टऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऎंटनॆय पासुरम्--**  
+  
+आऴ्वाररु पॆरुमाळिन दिव्य चक्षुवन्नु ई पासुरदल्लि आनंदिसुत्तारॆ. बायि एनन्नादरू हेळबहुदु. आदरॆ कण्णुगळु मात्र तायिय वात्सल्यवन्नु तुळुकिसबल्लदु. आद्दरिंद ऎल्लदक्किंता कण्णुगळे श्रेष्ठवादुदु ऎंदु आऴ्वाररु कण्णुगळन्नु आनंदिसुत्तारॆ.  
+नाल्कनॆय मत्तु ऐदनॆय पासुरगळल्लि  
+नाल्कनॆय मत्तु ऐदनॆय पासुरगळल्लि अहंकार , स्वाधीनतॆगळु मत्तु हळॆय कर्मगळु निवारिसल्पट्टवु. इवॆल्लवू निर्मूलनॆगॊंडरू , अविद्या(अज्ञान) इन्नू इरुवुदरिंद , ई अहंकार मुंतादुवुगळु मत्तॆ हिंतिरुगि बंदु बिट्टरे? ऎंपॆरुमानरु राक्षसनाद हिरण्य कशिपुवन्नु संहार माडिदाग तमो गुणवन्नू (अज्ञान , सोमारितनवन्नू) सह निर्मूलनॆ माडिदरु ऎंदु आऴ्वाररु हेळुत्तारॆ.  
+  
+**परियनाहि वन्द अवुणनुडल् कीण्ड , अमरर्कु  
+अरिय आदिप्पिरान् अरङ्गत्तमलन् मुगत्तु  
+करियवाहि प्पुडैपरन्दु मिळिर्न्दु शॆव्वरियोडि, नीण्डव  
+प्पॆरियवाय् कण्‍गळ् ऎन्नै प्पेदैमै शॆय्दनवे॥  **
+  
+ऎंपॆरुमानरु दॊड्ड गात्रद राक्षसनाद हिरण्यकशिपुवन्नु सीळि हाकिदरु. अंतह ऎंपॆरुमानर हत्तिर सुलभवागि बरलागुवुदिल्ल. ब्रह्म मत्तितर नित्यसूरिगळिगू सह. अवरे ऎल्लदक्कू कारणी भूतरु. अवरे अन्यरिगू प्रयोजनवन्नुंटुमाडलु श्रीरंगदल्लि शयन रीतियल्लिरुत्तारॆ. नीळवाद, श्रेष्ठवाद, दिव्यवाद अंतह ऎंपॆरुमानर कण्णुगळु, गाढवाद कप्पु बण्णदिंद कूडिद्दु ऎंपॆरुमानर दिव्यमुखदल्लि कॆंपुगॆरॆगळिंद कूडिदॆ. अवु नन्नन्नु आश्चर्यचकितनन्नागि माडिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु- **ई पाशुरमुलो आळ्वार् ऎंबॆरुमान् यॊक्क दिव्य नेत्रालनु आनंदिस्तुन्नारु. वारि दिव्य नोरु एं चॆप्पिना कानी, वारि आधिपत्यान्नि सूचिंचे वात्सल्यान्नि कुरिपिंचेदि वारि नेत्रालु मात्रमे. कावुन आळ्वार् भगवान् दिव्य नेत्रालनु आनंदिस्तुन्नारु.
+
+नालुगु मरियु ऐदव पाशुरमुललो मन पूर्व कर्मलु, अहंकार ममकारमुलु निर्मूलिंचबडतायनि चूपबडिंदि. अवि तॊलगिंचबडिना कानी, आ मनिषिलो “अविध्य” (अज्ञानमु) इंका उंटे अतनि अहंकार ममकारमुलु मॊदलैनवु तिरिगि रावच्चु कदा? अविध्यकु चिह्नमैन तमो गुणानिकि प्रतिरूपमैन हिरण्य कशिपुडिनि ऎंबॆरुमान् वधिंचिनट्टुगा, मन तमो गुणान्नि कूडा ऎंबॆरुमान् तॊलगिस्ताडु अनि आळ्वार् तॆलियजेस्तुन्नारु.
+
+परियन् आगि वंद अवुणन् उडल् कींड अमरर् क्कु  
+अरिय आदि पिरान् अरंगत्तमलन् मुगत्तु  
+करियवागिप्पुडै परंदु मिळिरिंदु शॆव्वरि ओडि नींद अ  
+प्पॆरिय वाय कण्गळ् ऎन्नै प्पेदैमै शॆय्दनवे (8)
+
+विशाल स्वरूपमुतो दिगिवच्चि हिरण्य कशिपुनि चील्चि वेसिनाडु; ब्रह्मादि देवतलकु कूडा चिक्कनि आ सर्वकारकुडु, सकल जनुलकु शुभालनु ऒसगेवाडु श्री रंगमुलो शयनिंचि उन्नाडु. वारि दिव्य श्री मुखमुलोनि पॊडगाटि नल्लनि दिव्य नेत्रमुलु, विशालमुगा, ऎर्रनि रेखलतो अद्भुतमुगा उन्न वारि नेत्रमुलु नन्नु कॊल्लगॊट्टिनवि अनि आळ्वार् तॆलियजेस्तुन्नारु.
+</details>
+</details>
 </details>
 
 ## ०९ आलमामरत्तिनिलैमेलॊरुपालहनाय् ञालमॆऴु
@@ -5780,6 +6430,52 @@ The blue body with a unique, infinite beauty It is a °body which destroys fatig
 Aiyō! It has pervaded my heart My heart, which previously enjoyed [His different] divine limbs one by one, experienced a placidity filled with pride [deriving from an imagined] completeness [of the enjoyment]. Having removed [that placidity] by [offering] an enjoyment of the overall [beauty], [His body] made [my heart] need [that enjoyment] forever, saying “Many thousands of years without separation!” (PeTM 1.1.2), greatly fearing, ‘What to do if an interruption occurs in this complete enjoyment?’
 
 aiyō niṟaikoṇṭat’ eṉ neñciṉaiyē taṉi-t-taṉiyē divyāvayavaṅkaḷai anubhavitta eṉ neñcai, samudāyānubhavattālē muṉp’ uṟṟa pūrṇatvābhimānagarbham-āṉa gāmbhīryattai kaḻittu, ‘i-p-pūrṇānubhavattukku vichedam varil ceyvat’ eṉ?’ eṉkiṟa atiśaṅkaiyālē, “piriv’ iṉṟi āyiram pallāṇṭu!” eṉṟu nityasāpekṣam-ām paṭi paṇṇiṟṟu. (9)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्।
+
+इदिल् आऴ्वार् पॆरिय पॆरुमाळिऩ् तिरुमेऩि मुऴुवदैयुम् सेर्त्तु अऩुबविक्किऱार्।
+
+आऴ्वार् ऎम्बॆरुमाऩुडैय अगडिदगडना सामर्त्यत्तै अऩुबविक्किऱार्। वेदान्द ञाऩम् इरुन्दाल्दाऩे तमो कुणत्तैप् पोक्किक्कॊळ्ळ मुडियुम्, नीरो वेदान्दत्तैप् पयिलुम् जन्मत्तिल् पिऱक्कविल्लैये ऎऩ्ऱु ऒरु केळ्वि वर, ऎम्बॆरुमाऩ् ऎप्पडि उलगॆल्लाम् उण्डु, ऒरु सिऱु आलिलैयिल् सयऩित्तु नम्माल् निऩैक्कमुडियाददै नडत्तिक् काट्टिऩाऩो अदुबोल ऎऩक्कुम् तमो कुणत्तैत् तऩ् सक्तियाल् पोक्किक् कॊडुप्पाऩ् ऎऩ्ऱु अऩुबविक्किऱार्।
+
+*आल मा मरत्तिऩ् इलै मेल् ऒरु पालगऩाय्  
+ञालम् एऴुम् उण्डाऩ् अरङ्गत्तु अरविऩ् अणैयाऩ्  
+कोल मा मणि आरमुम् मुत्तुत् ताममुम् मुडिवु इल्लदु ओर् ऎऴिल्  
+नील मेऩि ऐयो निऱैगॊण्डदु ऎऩ् नॆञ्जिऩैये*
+
+उलगॆल्लाम् उण्डु पॆरियदाऩ आल मरत्तिऩ् सिऱिय इलैयिल् ऒरु सिऱु कुऴन्दैयाय् सयऩित्तु इरुन्दवऩुम्, तिरुवरङ्गत्तिल् तिरुवऩन्दाऴ्वाऩ् ऎऩ्गिऱ इऩिय पडुक्कैयिल् सयऩित्तु इरुप्पवऩुमाऩ पॆरिय पॆरुमाळिऩ् अऴगिय, उयर्न्ददाऩ रत्ऩङ्गळाल् सॆय्यप्पट्ट हारमुम् मुत्तु मालै पोऩ्ऱ पल आबरणङ्गळुम् अणियप्पट्टदुम्, ऎल्लै इल्लाद ऒप्पऱ्ऱ अऴगैयुडैयदुमाऩ कऱुत्त तिरुमेऩियाऩदु ऎऩ्ऩुडैय नॆञ्जिऩ् अडक्कत्तैक् कवर्न्ददु। ऐयो! इदऱ्कु नाऩ् ऎऩ् सॆय्वेऩ्!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऒंबत्तनॆय पासुरम्--**  
+  
+ई पासुरदल्लि आऴ्वाररु पूर्ति ऎंपॆरुमानर दिव्य रूपवन्नु आनंदिसुत्तारॆ. आऴ्वाररु ऎंपॆरुमानर अगधितगटन गुण(यावुदन्नु ऒट्टु सेरिसलागुवुदिल्लवो , अवुगळन्नु ऒट्टु सेरिसि ऒंदु रूप कॊडुव गुण) वन्नु आनंदिसुत्तारॆ.  
+यारॊब्बरिगॆ वेदांतगळ (वेदगळ कॊनॆय भाग, उपनिशत्तु) ज्ञानविदॆयो अवर तमो गुणगळु नाशवागल्पडुत्तदॆ. आदरॆ आऴ्वाररु वेदवन्नु ओदुव कुलदल्लि हुट्टिरलिल्ल. ई प्रश्नॆ आऴ्वाररिगॆ बंदाग अवरु “ऎंपॆरुमानरु ऎल्ला लोकगळन्नु नुंगि कोमलवाद अरळी ऎलॆय मेलॆ मलगिकॊंडाग , अवरु यारिंदलू तिळिदुकॊळ्ळलु साध्यविल्लद गुणवन्नु तोरिसिदरु. अदे गुणवुळ्ळ पॆरुमाळ् नन्न तमो गुणवन्नू तॆगॆदुहाकुत्तारॆ” ऎंदु हेळुत्तारॆ.  
+  
+**आलमामरत्तिन् इलै मेल् ऒरु बालकनाय्  
+ञालमेऴुमुण्डान् अरङ्गत्तरविनणैयान्  
+कोल मामणियारमुम् मुत्तुत्ताममुम् मुडिविल्लदोरॆऴिल्  
+नीलमेनि ऐय्यो! निऱै कॊण्डदु ऎन्नॆञ्जिनैये॥  **
+  
+यारु इडी भूमंडलवन्नॆल्ला , ब्रह्मांडवन्नॆल्ला नुंगि आलद मरद ऎलॆय मेलॆ मलगिरुत्तारो अदे पॆरुमाळ् श्रीरंगदल्लि , आदिशेषन सवियाद मॆत्तनॆय हासिगॆयल्लि शयनिसिरुत्तारॆ. आ श्रीरंगनाथर करिय कप्पु बण्ण हॊंदिद तिरुमेनियन्नु यावुदक्कू होलिसलागुवुदिल्ल. अदे तिरुमेनि श्रेष्ठ रत्नगळिंदलू, मुत्तुरत्नगळिंदलू अलंकरिसल्पट्टु नन्न हृदयवन्नु कद्दिदॆ. अय्यो! नानु इदक्कागि एनु माडलि! ऎंदु आऴ्वाररु अत्यंत आनंदितरागि उद्गरिसुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-** ई पाशुरमुलो आळ्वार् ऎंबॆरुमान् यॊक्क संपूर्ण दिव्य तिरुमेनिनि आस्वादिस्तुन्नारु. ऎंबॆरुमान् यॊक्क अगडितघटना गुणान्नि (बंधिंचलेनि तत्वालनु बंधिंचगल लक्षणमु) आनंदिस्तुन्नारु. वेदांत परिज्ञानमु (वेदमुल यॊक्क चिवरि भागमु, दीनिने उपनिषत्तुलु अनि कूडा अंटारु) उन्नट्लैतेने तमो गुणमु तॊलगुतुंदि. कानी आळ्वार् वेदाध्ययानिकि अर्हतलेनि वंशमुलो जन्मिंचारु. ई प्रश्न तलॆत्तिनप्पुडु, ” ऎंबॆरुमान् ऎव्वरू ऊहिंचलेनि रीतिलो अन्नि लोकालनु म्रिंगि वटपत्र शायि रूपमुलो ऒक रागि आकु पैन ऎलागैते शयनिंचारो, तन तमो गुणान्नि कूडा अलाने निर्मूलिस्तारु” अनि आळ्वार् बदुलिच्चिरु.
+
+आलमा मरत्तिन् इलै मेल् ऒरु पालकनाय्  
+ज्ञालं एळुं उंडान् अरंगत्तरविन् अणैयान्  
+कोलमा मणि आरमुं मुत्तु त्ताममुं मुडि विल्लदोर् ऎळिल्  
+नील मेनि ऐयो निऱै कॊंडदु ऎन् नॆंजिनैये (9)
+
+अन्नि लोकालनु म्रिंगि लेत रागि आकुपै शयनिंचि उन्नवाडे श्री रंगमुलो आदिशेषुनिपै शयनिंचि उन्नाडु. मुत्यालु मरियु वज्र वैडूर्यालतो  तयारु चेयबडिन दिव्य तिरु आभरणालतो अलंकरिंपबडिन आ अद्वितीयमैन वारि नल्लनि तिरुमेनि नन्नु आकर्षिंचिनदि . अय्यॊ! नेनु एमि चॆयगलनु!
+</details>
 </details>
 </details>
 
@@ -10425,5 +11121,58 @@ May this Munivāhanabhoga, comparable to the nectar that is the liberated souls�
 Always make us successful[^1147] thanks to Raṅganātha’s grace.
 
 [^1147]: Puttūr (2009: 335) suggests that success in getting that divine enjoyment is what is meant here.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। इऱुदियिल् आऴ्वार् कण्णऩ् ऎम्बॆरुमाऩैप् पॆरिय पॆरुमाळिल् कण्डु इऩि वेऱॊऩ्ऱैप् पार्प्पदऱ्कु विरुप्पम् इल्लै ऎऩ्ऱु तॆरिवित्तु अन्द ऎम्बॆरुमाऩ् तिरुवडिगळिल् सेर्न्दु परमबदत्तै अडैगिऱार्।
+
+*कॊण्डल् वण्णऩैक् कोवलऩाय् वॆण्णॆय्  
+उण्ड वायऩ् ऎऩ् उळ्ळम् कवर्न्दाऩै  
+अण्डर्गोऩ् अणि अरङ्गऩ् ऎऩ् अमुदिऩैक्  
+कण्ड कण्गळ् मऱ्ऱु ऒऩ्ऱिऩैक् काणावे*
+
+मेगत्तै पोऩ्ऱ निऱत्तैयुम् कुणत्तैयुम् उडैयवऩुम्, इडैयर् कुलत्तिल् तोऩ्ऱि, वॆण्णॆयैत् तिरुडि उण्ड तिरुवायुडऩ् इरुप्पवऩुम्, ऎऩ् उळ्ळत्तैक् कवर्न्दवऩुम्, नित्यसूरिगळुक्कुत् तलैवऩुम्, तिरुवरङ्गत्तिल् सयऩित्तिरुप्पवऩुम्, ऎऩक्कु आरवामुदमाऩ पॆरिय पॆरुमाळैक् कण्ड कण्गळ् इऩि वेऱॊऩ्ऱैक् काणादु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**हत्तनॆय पासुरम्--**  
+  
+अंत्यदल्लि आऴ्वाररु कृष्णनन्नु पॆरिय पॆरुमाळिनल्लि काणुत्तारॆ. अवरु तानु इन्नेनन्नू जीवनदल्लि नोडलु बयसुवुदिल्ल ऎंदु आ पॆरुमाळिन दिव्यपाद कमलवन्नु सेरि श्रीवैकुंठवन्नू ,मुक्तियन्नू पडॆयुत्तारॆ.  
+  
+**कॊण्डल् वण्णनै क्कोवलनाय् वॆण्णॆ  
+युण्डवायन् , ऎन्नुळ्ळम् कवर्न्दानै  
+अण्डर्‌कोन् अणियरङ्गन् ऎन्नमुदिनै  
+क्कण्ड कण्‍गळ् मत्तॊन्‍ऱिनै क्काणावे॥**  
+  
+करुप्पाद, मुगिलिन बण्णदिंद कूडिद तिरुमेनियन्नु हॊंदिरुव, हसुमेयिसुव जातियल्लि हुट्टि तन्न दिव्य बायियिंद बॆण्णॆयन्नु कद्दु तिन्नुव कृष्णनु नन्न चित्तवन्नु आकर्षिसिद्दानॆ. यारु नित्यसूरिगळिगॆल्ला नायकनो अंतह श्रीरंगनाथनन्नु नोडिद नन्न कण्णुगळु इन्नु मुंदॆ एनन्नू नोडलु बयसुवुदिल्ल ऎंदु आऴ्वाररु श्रीवैकुंठवन्नु हॊंदुत्तारॆ.  
+  
+**तिरुप्पाणाऴ्वार् तिरुवडिगळे शरणम्**
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- **चिवर्लो आळ्वार् पॆरिय पॆरुमाळ् स्वरूपमुलो श्री कृष्णुडिनि चूसि, इंक देनिनि चूसे आश लेदनि, ऎंबॆरुमान् दिव्य चरणमुलनु पॊंदि श्रीवैकुंठानि चेरुकुन्नारु.
+
+कॊंडल् वण्णनै क्कोवलनाय् वॆण्णॆय्  
+उण्ड वायन् ऎन् उळ्ळं कवर्दानै  
+अण्डर् कोन् अणि अरंगन् ऎन् अमुदिनै  
+कंड कण्गळ् मत्तोन्ऱिनै क्काणावे (10)
+
+मेघ वर्णमुलो मरियु मेघमु यॊक्क गुणालतो उन्नवाडु, यदु वंशमुलो पुट्टि वॆन्न दॊंगिलिंचिनवाडु, ना मनस्सु दोचिनवाडु, नित्यसूरुलकु नायकुडैनवाडु श्रीरंगमुलो शयनिंचि उन्नाडु. संतुष्टमैन ऎंबॆरुमान् नि चूसिन ना कळ्ळु इकपै देनिनि चूडवु.
+
+अडियॆन् श्रीदेवि रामानुज दासि
+
+मूलमु-
+
+इक्कड भद्रपरचबडि उन्नायि :
+
+प्रमाणमु (प्रमाण ग्रंथमुलु) –  
+प्रमात (आचार्युलु) –  
+श्रीवैष्णव विद्य / पिल्लल कोसं–
+</details>
 </details>
 </details>
